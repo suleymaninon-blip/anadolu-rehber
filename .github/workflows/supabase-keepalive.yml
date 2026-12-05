@@ -1,0 +1,25 @@
+# Supabase ücretsiz planı, 1 hafta işlem görmeyen projeyi duraklatır.
+# Bu iş her 3 günde bir veritabanına küçük bir okuma isteği atarak projeyi uyanık tutar.
+# Anahtar, sitenin kendi kodunda zaten herkese açık olan publishable key'dir.
+name: Supabase keep-alive
+
+on:
+  schedule:
+    - cron: "17 6 */3 * *"   # her 3 günde bir, 09:17 (TR saati)
+  workflow_dispatch: {}        # Actions sekmesinden elle de çalıştırılabilir
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Veritabanına okuma isteği at
+        env:
+          SUPABASE_URL: https://vdtfjxyktzbuyyvwbufl.supabase.co
+          SUPABASE_KEY: sb_publishable_i-I5FvMSIONTUDuiROoCqA_ilt-aBpG
+        run: |
+          code=$(curl -s -o /tmp/out.json -w "%{http_code}" \
+            "$SUPABASE_URL/rest/v1/yorumlar?select=id&limit=1" \
+            -H "apikey: $SUPABASE_KEY" \
+            -H "Authorization: Bearer $SUPABASE_KEY")
+          echo "HTTP $code"; cat /tmp/out.json; echo
+          test "$code" = "200"
