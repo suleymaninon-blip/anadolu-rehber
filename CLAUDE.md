@@ -6,10 +6,22 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 > **Pre-launch:** `index.html` is a temporary "Coming soon" page for anatoliaguides.com (custom domain via `CNAME`). The mobile app lives at `uygulama.html` until launch; at launch move it back to `index.html`.
 
-**Anadolu Rehberi** is a Turkish historical-site travel guide delivered as two standalone HTML files with no build toolchain. Open either file directly in a browser; there is no compile step, no `npm install`, and no dev server.
+**Anadolu Rehberi** (brand: **Anatolia Guides**, anatoliaguides.com) is a Turkish historical-site travel guide delivered as standalone HTML files with no build toolchain. Open any file directly in a browser; there is no compile step, no `npm install`, and no dev server.
 
-- `index.html` — Mobile-first user app (~6 600 lines). Simulates a 430 px phone viewport on desktop.
-- `admin-panel.html` — Desktop admin dashboard (~1 400 lines). Login via Supabase Auth (email + password).
+On `main`:
+
+- `index.html` — temporary "Coming soon" page (4 languages, Kaunos photo). `?degerlendirme=` links are forwarded to `uygulama.html`.
+- `uygulama.html` — mobile-first user app (~6 600 lines, `noindex`). Simulates a 430 px phone viewport on desktop. All data (`YERLER` etc.) is inline here.
+- `admin-panel.html` — desktop admin dashboard (~1 400 lines). Login via Supabase Auth (email + password).
+- `robots.txt` blocks `/uygulama.html`, `/admin-panel.html` and `/web.html`.
+
+On branch `claude/web-sitesi` (not merged yet):
+
+- `web.html` — desktop website with hash routes (`#/`, `#/yerler`, `#/yer/:id`, `#/rehberler`, `#/tur-planla`, `#/hakkimizda`, `#/rehber-ol`, `#/iletisim`), its own 4-language `T` dictionary, `ILETISIM` config (still empty). Screens < 760 px redirect to the mobile app.
+- `veri.js` — shared data (YERLER, translations, GALERI_MAP, KOORDINATLAR, LEZZETLER, EFSANELER, UNLULER, UNLULER_DETAY, DONEM_META) used by both the app and `web.html`.
+- That branch's `index.html` is the mobile app with a desktop redirect (≥ 1024 px, no query string) to `web.html`. Git does not detect the `index.html` → `uygulama.html` rename on main, so merging needs manual care.
+
+In the sections below, "the app" means `uygulama.html` on main (or `index.html` once launched).
 
 ## No build system
 
@@ -23,7 +35,7 @@ There are no scripts to run. To work on this project:
 
 ### Data model
 
-All 118 historical sites are hardcoded in `YERLER` (line ~1867 in `index.html`). Each entry is a plain JS object:
+All 118 historical sites are hardcoded in `YERLER` (in `uygulama.html` on main; in `veri.js` on the web branch). Each entry is a plain JS object:
 
 ```js
 {
@@ -86,8 +98,36 @@ Row Level Security is defined in `supabase/guvenlik_1_hazirlik.sql` and `supabas
 
 ## Adding or editing historical sites
 
-Edit the `YERLER` array in `index.html`. The site immediately reflects the change — no rebuild needed. Keep the `id` unique and never reuse or renumber ids (Supabase rows reference them via `oren_yeri_id`). Ids 115, 119 and 121 were removed on purpose (119 duplicated 33 Anavarza, 121 duplicated 101 Smyrna), so ids are not contiguous; new sites continue from 122. If a site has audio-guide support, add `audioGuideSlug: '<slug>'`; omitting it hides the audio-guide button automatically.
+Edit the `YERLER` array in `uygulama.html` (main) — or `veri.js` once `claude/web-sitesi` is merged; until then, keep both in sync. The site immediately reflects the change — no rebuild needed. Keep the `id` unique and never reuse or renumber ids (Supabase rows reference them via `oren_yeri_id`). Ids 115, 119 and 121 were removed on purpose (119 duplicated 33 Anavarza, 121 duplicated 101 Smyrna), so ids are not contiguous; new sites continue from 122. If a site has audio-guide support, add `audioGuideSlug: '<slug>'`; omitting it hides the audio-guide button automatically.
 
 ## Image handling
 
-Cloudinary images are transformed via `cldUrl(key, width)` (line ~2574 in `index.html`), which constructs `https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_{w}/{key}`. Wikipedia images and fallback emoji are also used; `foto: null` on a `YERLER` entry triggers the emoji fallback.
+Cloudinary images are transformed via `cldUrl(key, width)` in the app, which constructs `https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_{w}/{key}`. Wikipedia images and fallback emoji are also used; `foto: null` on a `YERLER` entry triggers the emoji fallback.
+
+## Durum ve yapılacaklar (5 Aralık 2026)
+
+The project owner writes in Turkish; answer in Turkish. They are not a developer: give step-by-step panel instructions, and never ask them to paste passwords or API keys into chat (secrets go only into Supabase/Resend panels).
+
+### Yayın durumu
+- anatoliaguides.com (+ .com.tr bought) on GitHub Pages via `CNAME`; DNS at Natro: 4 A records 185.199.108–111.153 and `www` CNAME → `suleymaninon-blip.github.io`.
+- Site is intentionally offline behind the "Yakında" page until everything is ready.
+- Supabase project `vdtfjxyktzbuyyvwbufl` is on the free plan and **pauses after ~1 week of inactivity**; a GitHub Actions keep-alive pings it every 3 days. If requests still fail, ask the owner to resume it in the dashboard.
+
+### Tamamlananlar
+- Security: both `supabase/guvenlik_*.sql` files have been run; RLS verified from outside (personal guide data, reservations and commissions are closed to anon). Admin panel uses Supabase Auth; `mail-gonder` Edge Function deployed (returns 401 without login); Resend key and old admin password removed from HTML.
+- Content: 118 sites; 4-language descriptions and coordinates 118/118; galleries 113/118 (checked photo by photo); efsaneler 118 (TR only); ünlü kişiler 100 people on 85 sites (TR only, 40 without portrait); audio guide only Efes.
+- Dönem Penceresi (Pollinations images, no auto-open) works.
+
+### Kalan işler
+1. EN/DE/RU translations of the 118 efsaneler and 100 ünlü kişiler.
+2. Gallery photos for: İstanbul Tarihi Yarımadası, Daskyleion, Diyarbakır Surları, Pompeiopolis, Arsameia (their Cloudinary files were missing or wrong). Minor: Bergama photos 1 and 2 are identical; Teos photo 3 looks like the Pergamon theatre; an Asklepion photo shows the acropolis theatre; Doğubayazıt photos show the mountain.
+3. 40 missing portraits for ünlü kişiler.
+4. Cost protection: spending limits on Gemini and Replicate; make Dönem Penceresi texts static (7 dönem × 4 dil); rate limits in the `tur-planlayici` and `generate-period-portrait` Edge Functions (their code is not in this repo).
+5. Supabase pausing: `.github/workflows/supabase-keepalive.yml` pings the DB every 3 days — check in GitHub → Actions that it runs green.
+6. Website: contact info (`ILETISIM`), guide photos and bios, final brand name decision.
+7. Redirect anatoliaguides.com.tr → .com (Natro URL forwarding, 301) once the domain is active.
+8. Check that "Verify JWT with legacy secret" is OFF on `mail-gonder`, and that "Enforce HTTPS" is on in GitHub Pages.
+9. At launch: merge `claude/web-sitesi` into main, move `uygulama.html` back to `index.html` (keep the `?degerlendirme=` handling), remove the Yakında page and the `noindex`/`robots.txt` blocks.
+
+### Sonraki oturum
+The owner wants to talk about the "Stoa yönetim merkezi" built in the Stoikos project. That lives in a separate repo (`stoikos-app`); add it with `add_repo` to read it.
