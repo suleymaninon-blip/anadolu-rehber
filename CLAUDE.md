@@ -129,5 +129,10 @@ The project owner writes in Turkish; answer in Turkish. They are not a developer
 8. Check that "Verify JWT with legacy secret" is OFF on `mail-gonder`, and that "Enforce HTTPS" is on in GitHub Pages.
 9. At launch: merge `claude/web-sitesi` into main, move `uygulama.html` back to `index.html` (keep the `?degerlendirme=` handling), remove the Yakında page and the `noindex`/`robots.txt` blocks.
 
-### Sonraki oturum
-The owner wants to talk about the "Stoa yönetim merkezi" built in the Stoikos project. That lives in a separate repo (`stoikos-app`); add it with `add_repo` to read it.
+### Anadolu Yönetim Merkezi (5 Aralık 2026)
+Desktop "management centre" app, adapted from Stoikos' Stoa Yönetim Merkezi (`stoikos-app/docs/yonetim/stoa-yonetim.html`). Artifact https://claude.ai/artifact/PqaVGps5goDTfvxcsa7g6v (slug `b8f1638c-7650-48cd-a0e3-4477efefbc53`); source `docs/yonetim/anadolu-yonetim.html` (keep the artifact and this file in sync).
+- Flow: Süleyman → Genel Müdür splits the task → 1-4 agents report → Genel Müdür checks (max 1 rework round, 2 in "Dikkatli") and writes one summary → Süleyman approves / asks for a fix / rejects.
+- 8 agents (internal ids kept from Stoa for the building layout): `dev` Geliştirme, `qa` Kalite & Test, `sup` Rehber & Rezervasyon, `mkt` Pazarlama & Sosyal Medya, `ads` Maliyet & Bütçe, `cnt` Tarih & İçerik (incl. galleries), `grw` Çeviri, `cmp` Rakip & Görünürlük. Web-reading agents: cmp, sup, mkt, cnt (Claude app browser, Mac only).
+- Agents never spend money or send email/posts. Approved code tasks: the code task text is copied to the clipboard and pasted into a new Claude Code session with `anadolu-rehber` selected; Süleyman merges the PR.
+- "Bulutta" tasks fire the scheduled task **"Anadolu Yönetim · bulut görevi"** (`trig_012xFv6n2q4Ew4R7U5xtGgZj`, no schedule, new session per firing, push notification); the task text arrives as the second message and the session writes its report back with ArtifactData to `tasks/<id>`.
+- Capabilities: db (owner writes), desktop, sample, user, mcp (Claude Code Remote: fire_trigger, list_triggers; host:claude_browser: navigate, get_page_text).
