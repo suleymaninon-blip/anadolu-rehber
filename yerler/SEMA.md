@@ -1,12 +1,12 @@
 # Ören yeri sayfası içerik şeması (anatoliaguides.com)
 
-Her ören yeri için bir içerik dosyası yazılır: `/home/claude/yerler/icerik/<slug>.json`.
+Her ören yeri için bir içerik dosyası yazılır: `/home/claude/anadolu-rehber/yerler/icerik/<slug>.json`.
 Bu dosyadan anatoliaguides.com/<slug>/ (Türkçe) ve anatoliaguides.com/en/<slug>/ (İngilizce) sayfaları üretilir.
 Tasarım ve ton, magnesia.com.tr ana sayfasıyla aynıdır. Örnek metin ve ton için Magnesia sayfasının
 betiğindeki `i18n`, `timelineData`, `monumentsData`, `sourcesData`, `faqData` verilerine bakın:
 `/home/claude/magnesia/index.html` (bu dosyayı değiştirmeyin, sadece okuyun).
 
-Tohum veri (uygulamadan): `/home/claude/yerler/tohum/<slug>.json` — isim, şehir, kısa açıklama, koordinat,
+Tohum veri (uygulamadan): `/home/claude/anadolu-rehber/yerler/tohum/<slug>.json` — isim, şehir, kısa açıklama, koordinat,
 galeri fotoğrafları (3 adet), efsane metni (`efsane`), ünlü kişiler (`unluler`), ücret/saat (eski olabilir).
 
 ## Kurallar
