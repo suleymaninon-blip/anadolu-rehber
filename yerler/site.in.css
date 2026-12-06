@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components {
+  .glass-nav { background: rgba(21,24,28,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  .filter-btn { @apply px-4 py-2 rounded-full text-xs font-semibold bg-white text-slateink border border-stone-300 hover:border-obsidian transition-all; }
+  .filter-btn.is-on { @apply bg-obsidian text-white border-obsidian; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.faq[open] .faq-icon { transform: rotate(45deg); }
+  .faq-icon { transition: transform .2s; display: inline-block; }
+  .leaflet-container { z-index: 10; font-family: 'Inter', sans-serif; }
+}
