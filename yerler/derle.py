@@ -22,7 +22,7 @@ UI = {
                directions="Yol tarifi al", distances="Yaklaşık mesafeler (araçla)", **{"from": "Nereden"}, distance="Mesafe", time="Süre",
                transport="Toplu taşıma", tips="İpuçları", faqShort="SSS", faq="Sık Sorulan Sorular",
                nearby="Yakındaki ören yerleri", footerDesc="Anadolu'nun ören yerlerini tanıtan bağımsız rehber.",
-               footerNote="Tarihler ve ölçüler genel kabul gören kaynaklara dayanır.", credits="Fotoğraf künyeleri",
+               footerNote="Tarihler ve ölçüler genel kabul gören kaynaklara dayanır.", credits="Fotoğraf künyeleri", enlarge="Fotoğrafı büyüt", close="Kapat", prev="Önceki fotoğraf", next="Sonraki fotoğraf",
                nav=[("story", "Tanıtım"), ("history", "Tarihçe"), ("monuments", "Yapılar"), ("sources", "Kaynaklar"), ("visit", "Ziyaret"), ("faq", "SSS")]),
     "en": dict(menu="Open menu", explore="Explore", visitInfo="Visitor Info", history="HISTORY", all="All",
                monuments="KEY MONUMENTS", more="Read more", legend="LEGEND", people="FAMOUS PEOPLE",
@@ -32,7 +32,7 @@ UI = {
                directions="Get directions", distances="Approximate distances (by car)", **{"from": "From"}, distance="Distance", time="Time",
                transport="Public transport", tips="Tips", faqShort="FAQ", faq="Frequently Asked Questions",
                nearby="Nearby ancient sites", footerDesc="An independent guide to the ancient sites of Anatolia.",
-               footerNote="Dates and measurements are based on generally accepted sources.", credits="Photo credits",
+               footerNote="Dates and measurements are based on generally accepted sources.", credits="Photo credits", enlarge="Enlarge photo", close="Close", prev="Previous photo", next="Next photo",
                nav=[("story", "About"), ("history", "History"), ("monuments", "Monuments"), ("sources", "Sources"), ("visit", "Visit"), ("faq", "FAQ")]),
 }
 
@@ -88,15 +88,15 @@ def main():
             else:
                 hero = gallery[0] if gallery else ""; og = CLD.format(w=1200, k=keys[0]) if keys else hero
             if ph.get("gallery"):
-                side = [dict(url=commons(g, 800), alt=g.get(lang, "")) for g in ph["gallery"][:2]]
+                side = [dict(url=commons(g, 800), full=commons(g, 1920), alt=g.get(lang, "")) for g in ph["gallery"][:2]]
                 for g in ph["gallery"][:2]: credit(g)
             else:
-                side = [dict(url=g, alt="") for g in gallery_sm[1:3]]
+                side = [dict(url=g, full=g, alt="") for g in gallery[1:3]]
             mon = {}
             for mid, x in (ph.get("monuments") or {}).items():
-                mon[mid] = commons(x, 800); credit(x)
+                mon[mid] = dict(sm=commons(x, 800), full=commons(x, 1920)); credit(x)
             if not ph:
-                mon = {m["id"]: gallery_sm[m["image"]] for m in c["monuments"]["items"] if m.get("image") is not None and m["image"] < len(gallery_sm)}
+                mon = {m["id"]: dict(sm=gallery_sm[m["image"]], full=gallery[m["image"]]) for m in c["monuments"]["items"] if m.get("image") is not None and m["image"] < len(gallery_sm)}
             url = BASE + page_path(lang, slug)
             jsonld = {"@context": "https://schema.org", "@graph": [
                 {"@type": "TouristAttraction", "name": c["name"], "description": c["seoDescription"], "url": url,

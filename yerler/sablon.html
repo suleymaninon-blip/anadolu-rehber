@@ -98,7 +98,7 @@
           <p class="text-sm text-slateink mt-1 leading-relaxed">{{ c.story.note.text }}</p>
         </div>{% endif %}
         {% if side_photos %}<div class="grid grid-cols-2 gap-3">
-          {% for g in side_photos %}<figure><img src="{{ g.url }}" alt="{{ g.alt }}" loading="lazy" class="w-full h-40 object-cover rounded-2xl" />{% if g.alt %}<figcaption class="text-xs text-stone-500 mt-1.5">{{ g.alt }}</figcaption>{% endif %}</figure>{% endfor %}
+          {% for g in side_photos %}<figure><button type="button" class="zoom block w-full" data-full="{{ g.full }}" data-cap="{{ g.alt or c.name }}" aria-label="{{ ui.enlarge }}"><img src="{{ g.url }}" alt="{{ g.alt }}" loading="lazy" class="w-full h-40 object-cover rounded-2xl" /></button>{% if g.alt %}<figcaption class="text-xs text-stone-500 mt-1.5">{{ g.alt }}</figcaption>{% endif %}</figure>{% endfor %}
         </div>{% endif %}
       </div>
     </div>
@@ -142,7 +142,7 @@
     </div>
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       {% for m in c.monuments['items'] %}<article data-group="{{ m.category }}" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
-        {% if mon_photos.get(m.id) %}<div class="h-48 overflow-hidden bg-obsidian"><img src="{{ mon_photos[m.id] }}" alt="{{ m.title }}" loading="lazy" class="w-full h-full object-cover" /></div>{% endif %}
+        {% if mon_photos.get(m.id) %}<button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="{{ mon_photos[m.id].full }}" data-cap="{{ m.title }}" aria-label="{{ ui.enlarge }}: {{ m.title }}"><img src="{{ mon_photos[m.id].sm }}" alt="{{ m.title }}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>{% endif %}
         <div class="p-6 flex-1 flex flex-col">
           <div class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">{{ m.tag }}</div>
           <h3 class="font-display text-xl font-bold text-obsidian mt-1">{{ m.title }}</h3>
@@ -283,6 +283,14 @@
     </details>{% endif %}
   </footer>
 
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/90 flex-col items-center justify-center p-4 sm:p-10" role="dialog" aria-modal="true" aria-label="{{ ui.enlarge }}">
+    <button type="button" id="lb-close" class="absolute top-4 right-4 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl" aria-label="{{ ui.close }}">×</button>
+    <button type="button" id="lb-prev" class="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl" aria-label="{{ ui.prev }}">‹</button>
+    <button type="button" id="lb-next" class="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl" aria-label="{{ ui.next }}">›</button>
+    <img id="lb-img" src="" alt="" class="max-w-full max-h-[82vh] object-contain rounded-lg shadow-2xl" />
+    <p id="lb-cap" class="text-stone-200 text-sm mt-4 text-center"></p>
+  </div>
+
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
   <script>
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
@@ -295,6 +303,24 @@
         document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
       });
     });
+    {
+      const box = document.getElementById('lightbox'), img = document.getElementById('lb-img'), cap = document.getElementById('lb-cap');
+      const items = [...document.querySelectorAll('.zoom')];
+      let i = 0, last = null;
+      const show = n => { i = (n + items.length) % items.length; img.src = items[i].dataset.full; img.alt = cap.textContent = items[i].dataset.cap; };
+      const open = n => { last = document.activeElement; show(n); box.classList.remove('hidden'); box.classList.add('flex'); document.body.style.overflow = 'hidden'; document.getElementById('lb-close').focus(); };
+      const close = () => { box.classList.add('hidden'); box.classList.remove('flex'); img.src = ''; document.body.style.overflow = ''; last && last.focus(); };
+      items.forEach((b, n) => b.addEventListener('click', () => open(n)));
+      document.getElementById('lb-close').addEventListener('click', close);
+      document.getElementById('lb-prev').addEventListener('click', e => { e.stopPropagation(); show(i - 1); });
+      document.getElementById('lb-next').addEventListener('click', e => { e.stopPropagation(); show(i + 1); });
+      box.addEventListener('click', e => { if (e.target === box) close(); });
+      document.addEventListener('keydown', e => {
+        if (box.classList.contains('hidden')) return;
+        if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(i - 1); else if (e.key === 'ArrowRight') show(i + 1);
+      });
+      if (items.length < 2) { document.getElementById('lb-prev').hidden = document.getElementById('lb-next').hidden = true; }
+    }
     window.addEventListener('load', () => {
       const el = document.getElementById('map');
       if (!el || !window.L) return;
