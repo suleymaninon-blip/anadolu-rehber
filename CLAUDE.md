@@ -31,8 +31,9 @@ Magnesia (magnesia.com.tr) tasarımında, her ören yeri için TR/EN statik sayf
 - Tohum veri: `node yerler/tohum.js` uygulamadaki YERLER/GALERI_MAP/KOORDINATLAR/EFSANELER/UNLULER'den `yerler/tohum/` ve `yerler/yerler.json` üretir.
 - Derleme: `python3 yerler/derle.py` (Jinja2) → kök klasöre `<slug>/index.html` ve `en/<slug>/index.html`. Şablon: `yerler/sablon.html`.
 - CSS: Tailwind 3.4 ile `yerler/site.in.css` + `yerler/tailwind.config.js` → `yerler/site.css` (`npx tailwindcss@3.4.17 -c yerler/tailwind.config.js -i yerler/site.in.css -o yerler/site.css --minify`).
-- `derle.py` içindeki `YAYINDA = False` iken sayfalar `noindex`; site açılınca `True` yapılıp yeniden derlenir.
-- Durum (6 Aralık 2026): pilot olarak Efes, Göbeklitepe, Sümela yayında (gizli). Sahibi onaylayınca kalan 115 yer ajanlarla bölge bölge hazırlanacak.
+- `derle.py` içindeki `YAYINDA = True`: sayfalar arama motorlarına açık, derleme `sitemap.xml` (kökte) da üretir; `robots.txt` site haritasını gösterir.
+- Ajan talimatı `yerler/AJAN.md`, denetim `python3 yerler/kontrol.py <slug>`. Doğrulanmış efsaneleri uygulamaya yazmak için: `python3 yerler/efsane_esitle.py uygulama.html` (web dalında `veri.js`).
+- Durum (7 Aralık 2026): 53/118 yer yayında ve açık. Kalanlar ajanlarla 10'ar 10'ar ekleniyor (Sonnet, aynı anda 5 ajan; Claude kullanım limiti sınırlayıcı). Fotoğrafı az olanlar (Stratonikeia, Daskyleion, Kolophon, Arykanda, Selge, Assos, İshak Paşa) için ayrı fotoğraf turu planlı.
 
 ## No build system
 

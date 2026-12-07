@@ -10,7 +10,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent
 BASE = "https://anatoliaguides.com"
 # Sayfalar onaylanıp yayına açılana kadar arama motorlarına kapalı tutulur
-YAYINDA = False
+YAYINDA = True
 CLD = "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_{w}/{k}"
 
 UI = {
@@ -117,5 +117,18 @@ def main():
         print("yazıldı:", slug)
     return errors
 
+def sitemap():
+    built = sorted(p.stem for p in (HERE / "icerik").glob("*.json"))
+    rows = []
+    for slug in built:
+        for lang in ("tr", "en"):
+            alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{page_path(l, slug)}"/>' for l in ("tr", "en"))
+            rows.append(f"<url><loc>{BASE}{page_path(lang, slug)}</loc>{alt}</url>")
+    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8")
+    print("sitemap.xml:", len(rows), "adres")
+
 if __name__ == "__main__":
-    sys.exit(main())
+    rc = main()
+    if YAYINDA:
+        sitemap()
+    sys.exit(rc)
