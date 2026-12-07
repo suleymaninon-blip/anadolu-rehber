@@ -27,6 +27,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg?width=800",
   "summary_tr": "Efes antik kenti rehberi: Celsus Kütüphanesi, Büyük Tiyatro ve Yamaç Evler, Artemis'in kentinin tarihi, güncel giriş ücreti, ziyaret saatleri ve ulaşım.",
   "summary_en": "Your guide to Ephesus: the Library of Celsus, the Great Theatre and Terrace Houses, the history of Artemis' city, plus current ticket prices, hours and travel.",
+  "intro_tr": "Küçük Menderes'in bir zamanlar denize açılan ağzında kurulan Efes, Roma'nın Asia eyaletinin başkenti ve antik dünyanın en kalabalık liman kentlerinden biriydi. Celsus Kütüphanesi'nin iki katlı cephesi, Panayır Dağı'na yaslanan dev tiyatrosu ve fresklerle bezeli yamaç evleriyle bugün Akdeniz'in en iyi korunmuş Roma kentlerinden biridir. 2015'ten beri UNESCO Dünya Mirası Listesi'ndedir.",
+  "intro_en": "Founded where the Little Maeander once met the sea, Ephesus was the capital of Rome's province of Asia and one of the busiest harbour cities of the ancient world. With the two-storey façade of the Library of Celsus, a vast theatre set into Mount Panayır and fresco-lined terrace houses, it is among the best-preserved Roman cities in the Mediterranean. It has been a UNESCO World Heritage Site since 2015.",
+  "stats_tr": [
+   {
+    "value": "2015",
+    "label": "UNESCO Dünya Mirası"
+   },
+   {
+    "value": "~25.000",
+    "label": "Büyük Tiyatro'nun oturma kapasitesi"
+   },
+   {
+    "value": "1895",
+    "label": "Avusturya kazılarının başlangıcı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "2015",
+    "label": "UNESCO World Heritage"
+   },
+   {
+    "value": "~25,000",
+    "label": "Seating capacity of the Great Theatre"
+   },
+   {
+    "value": "1895",
+    "label": "Start of the Austrian excavations"
+   }
+  ],
+  "photos": 9,
   "featured": true
  },
  {
@@ -54,6 +85,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/APHRODISIAS_Ancient_City_-_The_monumental_gateway_or_tetrapylon.jpg?width=800",
   "summary_tr": "Afrodisyas rehberi: Tetrapylon, Sebasteion kabartmaları, stadyum ve Afrodit Tapınağı; heykeltıraşlar kentinin tarihi, güncel giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Your guide to Aphrodisias: the Tetrapylon, the Sebasteion reliefs, the stadium and the Temple of Aphrodite, plus current tickets, opening hours and travel.",
+  "intro_tr": "Babadağ'ın eteğindeki verimli Dandalaz vadisinde kurulan Afrodisyas, aşk tanrıçasına adanmış kutsal alanı ve hemen yanı başındaki mermer ocaklarıyla Roma dünyasının en ünlü heykel merkezlerinden biri oldu. Anıtsal Tetrapylon kapısı, imparatorlara adanmış kabartmalı Sebasteion ve Akdeniz'in en iyi korunmuş stadyumlarından biri bu kentin mirasıdır. 2017'den beri UNESCO Dünya Mirası Listesi'ndedir.",
+  "intro_en": "Set in the fertile Dandalaz valley at the foot of Mount Babadağ, Aphrodisias grew around a sanctuary of the goddess of love and, thanks to marble quarries right on its doorstep, became one of the most famous centres of sculpture in the Roman world. The monumental Tetrapylon, the relief-covered Sebasteion dedicated to the emperors and one of the best-preserved stadiums in the Mediterranean are its legacy. It has been a UNESCO World Heritage Site since 2017.",
+  "stats_tr": [
+   {
+    "value": "2017",
+    "label": "UNESCO Dünya Mirası"
+   },
+   {
+    "value": "~30.000",
+    "label": "Stadyumun seyirci kapasitesi"
+   },
+   {
+    "value": "1961",
+    "label": "Sistemli kazıların başlangıcı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "2017",
+    "label": "UNESCO World Heritage"
+   },
+   {
+    "value": "~30,000",
+    "label": "Seating capacity of the stadium"
+   },
+   {
+    "value": "1961",
+    "label": "Start of systematic excavations"
+   }
+  ],
+  "photos": 8,
   "featured": true
  },
  {
@@ -81,6 +143,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pergamon_Acropolis.jpg?width=800",
   "summary_tr": "Pergamon akropolü rehberi: dik tiyatro, Zeus Sunağı, Trajan Tapınağı ve Kızıl Avlu; Attalos krallarının başkentinin tarihi, giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Your guide to the Pergamon acropolis: the steep theatre, Altar of Zeus, Trajaneum and Red Basilica, the Attalid capital's history, tickets, hours and travel.",
+  "intro_tr": "Bakırçay ovasının üzerinde yükselen sarp bir tepeye kurulan Pergamon, Helenistik çağda Attalos hanedanının başkenti ve Akdeniz dünyasının en parlak kültür merkezlerinden biriydi. Yamaca oyulmuş dik tiyatrosu, Zeus Sunağı'nın temelleri ve beyaz mermerden Trajan Tapınağı'yla akropol, aşağıdaki Kızıl Avlu ile birlikte 2014'ten beri UNESCO Dünya Mirası Listesi'ndedir.",
+  "intro_en": "Perched on a steep hill above the Bakırçay (ancient Caicus) plain, Pergamon was the capital of the Attalid dynasty and one of the brightest cultural centres of the Hellenistic world. With its vertiginous theatre, the foundations of the Altar of Zeus and the white marble Temple of Trajan, the acropolis, together with the Red Basilica in the lower town, has been a UNESCO World Heritage Site since 2014.",
+  "stats_tr": [
+   {
+    "value": "2014",
+    "label": "UNESCO Dünya Mirası"
+   },
+   {
+    "value": "MÖ 281–133",
+    "label": "Attalos krallığının başkenti"
+   },
+   {
+    "value": "~10.000",
+    "label": "Akropol tiyatrosunun oturma kapasitesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "2014",
+    "label": "UNESCO World Heritage"
+   },
+   {
+    "value": "281–133 BC",
+    "label": "Capital of the Attalid kingdom"
+   },
+   {
+    "value": "~10,000",
+    "label": "Seating capacity of the acropolis theatre"
+   }
+  ],
+  "photos": 8,
   "featured": true
  },
  {
@@ -109,6 +202,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pamukkale_Travertines_-_2014.10_-_panoramio.jpg?width=800",
   "summary_tr": "Hierapolis–Pamukkale rehberi: beyaz travertenler, antik tiyatro, Ploutonion ve Philippus Martyrionu; kentin tarihi, güncel giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Your guide to Hierapolis–Pamukkale: white travertines, the Roman theatre, Pluto's Gate and the Martyrium of St Philip, plus current tickets, hours and travel.",
+  "intro_tr": "Kireçli sıcak suların yüzyıllar boyunca yamaçtan aşağı akarak ördüğü bembeyaz travertenlerin hemen üstünde, Roma dünyasının ünlü kaplıca kenti Hierapolis yükselir. Tiyatrosu, anıtsal kapıları, yeraltı tanrılarına adanmış mağarası ve Anadolu'nun en büyük antik mezarlıklarından biriyle burası hem doğa hem kültür mirasıdır. 1988'den beri UNESCO Dünya Mirası Listesi'ndedir.",
+  "intro_en": "Just above the snow-white travertines that calcium-rich hot springs have built up over the ages rises Hierapolis, one of the Roman world's most celebrated spa towns. With its theatre, monumental gates, a cave sacred to the gods of the underworld and one of the largest ancient cemeteries in Anatolia, it is both a natural and a cultural treasure. It has been a UNESCO World Heritage Site since 1988.",
+  "stats_tr": [
+   {
+    "value": "1988",
+    "label": "UNESCO Dünya Mirası (karma alan)"
+   },
+   {
+    "value": "MÖ 2. yy",
+    "label": "Kentin kuruluşu"
+   },
+   {
+    "value": "1957",
+    "label": "İtalyan kazılarının başlangıcı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1988",
+    "label": "UNESCO World Heritage (mixed site)"
+   },
+   {
+    "value": "2nd c. BC",
+    "label": "Founding of the city"
+   },
+   {
+    "value": "1957",
+    "label": "Start of the Italian excavations"
+   }
+  ],
+  "photos": 9,
   "featured": true
  },
  {
@@ -135,6 +259,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_01.jpg?width=800",
   "summary_tr": "Milet antik kenti rehberi: Thales'in kenti, dev Roma tiyatrosu, Bouleuterion ve İlyas Bey Camii; Didim yakınındaki ören yerinin ücreti, saatleri ve ulaşımı.",
   "summary_en": "Your guide to Miletus: home of Thales, a vast Roman theatre, the Bouleuterion and İlyas Bey Mosque, plus ticket prices, opening hours and travel near Didim.",
+  "intro_tr": "Büyük Menderes'in ağzında, bugün ovanın ortasında kalmış Milet, Arkaik çağda Ege'nin en güçlü İyon kentiydi ve Karadeniz'den Mısır'a onlarca koloni kurdu. Thales, Anaksimandros ve Anaksimenes burada evreni tanrılar yerine doğayla açıklamaya çalıştı. Bugün dev Roma tiyatrosu, mermer caddeleri ve 15. yüzyıldan kalma İlyas Bey Camii ile geniş, sakin bir ören yeri olarak gezilir.",
+  "intro_en": "Set at the mouth of the Great Maeander and now stranded in the middle of a plain, Miletus was the most powerful Ionian city of the Archaic Aegean and founded dozens of colonies from the Black Sea to Egypt. Here Thales, Anaximander and Anaximenes first tried to explain the world through nature rather than the gods. Today it is a wide, quiet site with a colossal Roman theatre, marble streets and a 15th-century mosque.",
+  "stats_tr": [
+   {
+    "value": "MÖ 494",
+    "label": "Persler tarafından yıkılış"
+   },
+   {
+    "value": "~15.000",
+    "label": "Roma tiyatrosunun kapasitesi"
+   },
+   {
+    "value": "1899",
+    "label": "Büyük ölçekli Alman kazılarının başlangıcı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "494 BC",
+    "label": "Destroyed by the Persians"
+   },
+   {
+    "value": "~15,000",
+    "label": "Capacity of the Roman theatre"
+   },
+   {
+    "value": "1899",
+    "label": "Start of large-scale German excavations"
+   }
+  ],
+  "photos": 9,
   "featured": true
  },
  {
@@ -159,6 +314,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Apollo%2C_Didyma_01.jpg?width=800",
   "summary_tr": "Didim'deki Didyma Apollon Tapınağı rehberi: antik dünyanın ünlü kehanet merkezi, dev sütunlar, adyton ve Medusa başı; giriş ücreti, gece ziyareti ve ulaşım.",
   "summary_en": "Your guide to the Temple of Apollo at Didyma: a famous ancient oracle, giant columns, the adyton and the Medusa head, plus ticket prices, night visits and travel.",
+  "intro_tr": "Didim'in Hisar Mahallesi'nde, evlerin arasında yükselen Apollon Tapınağı, Delfi ile birlikte Yunan dünyasının en saygın kehanet merkezlerinden biriydi. Milet'e kutsal bir yolla bağlanan kutsal alanın Hellenistik tapınağı, yaklaşık 20 metrelik sütunları ve üstü açık iç avlusuyla antik çağın en büyük tapınakları arasında yer alır. Yüzyıllarca süren inşaata rağmen hiçbir zaman tamamlanmadı.",
+  "intro_en": "Rising among the houses of Didim's Hisar quarter, the Temple of Apollo was, alongside Delphi, one of the most revered oracles of the Greek world. Linked to Miletus by a sacred road, the sanctuary's Hellenistic temple, with columns almost 20 metres tall and a roofless inner court, ranks among the largest temples of antiquity. Despite centuries of building work, it was never completed.",
+  "stats_tr": [
+   {
+    "value": "MÖ 300 dolayı",
+    "label": "Hellenistik tapınağın başlangıcı"
+   },
+   {
+    "value": "~19,7 m",
+    "label": "Sütunların ortalama yüksekliği"
+   },
+   {
+    "value": "~16 km",
+    "label": "Milet'e uzanan Kutsal Yol"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "c. 300 BC",
+    "label": "Hellenistic temple begun"
+   },
+   {
+    "value": "~19.7 m",
+    "label": "Average height of the columns"
+   },
+   {
+    "value": "~16 km",
+    "label": "Sacred Way to Miletus"
+   }
+  ],
+  "photos": 6,
   "featured": true
  },
  {
@@ -186,6 +372,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_(16391012853).jpg?width=800",
   "summary_tr": "Sardes rehberi: Lidya'nın başkenti, Kroisos'un altını, Artemis Tapınağı, gymnasium ve antik dünyanın en büyük sinagogu; güncel ücret, saatler ve ulaşım.",
   "summary_en": "Guide to Sardis: the Lydian capital, Croesus's gold, the Temple of Artemis, the gymnasium and the ancient world's largest synagogue; current fees, hours and transport.",
+  "intro_tr": "Bozdağ'ın (antik Tmolos) eteğinde, Gediz ovasına bakan Sardes, zenginliğiyle efsaneleşen Lidya Krallığı'nın başkentiydi. Altın ve gümüşün arıtıldığı atölyeleri, dünyanın en büyük İon tapınaklarından biri olan Artemis Tapınağı, Roma'nın görkemli hamam-gymnasium yapısı ve antik dünyanın bilinen en büyük sinagogu aynı ören yerinde buluşur. Kent, Bin Tepe tümülüsleriyle birlikte 2025'te UNESCO Dünya Mirası Listesi'ne girdi.",
+  "intro_en": "At the foot of Bozdağ (ancient Tmolus), overlooking the Gediz plain, Sardis was the capital of the Lydian kingdom, whose wealth became the stuff of legend. Workshops where gold and silver were refined, the Temple of Artemis, one of the largest Ionic temples ever built, Rome's grand bath-gymnasium and the largest known synagogue of the ancient world all meet on a single site. Together with the tumuli of Bin Tepe, the city was inscribed on the UNESCO World Heritage List in 2025.",
+  "stats_tr": [
+   {
+    "value": "2025",
+    "label": "UNESCO Dünya Mirası"
+   },
+   {
+    "value": "MÖ 7.–6. yy",
+    "label": "Lidya Krallığı'nın başkenti"
+   },
+   {
+    "value": "4.",
+    "label": "Antik dünyanın en büyük İon tapınakları arasında Artemis Tapınağı'nın sırası"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "2025",
+    "label": "UNESCO World Heritage"
+   },
+   {
+    "value": "7th–6th c. BC",
+    "label": "Capital of the Lydian kingdom"
+   },
+   {
+    "value": "4th",
+    "label": "Rank of the Temple of Artemis among the largest Ionic temples of antiquity"
+   }
+  ],
+  "photos": 8,
   "featured": false
  },
  {
@@ -212,6 +429,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Temple_of_Athena_Polias%2C_Priene%2C_Turkey_(8395514280).jpg?width=800",
   "summary_tr": "Priene antik kenti rehberi: Athena Tapınağı, Meclis Binası ve tiyatro, ızgara planlı Hellenistik kentin tarihi, güncel giriş ücreti, ziyaret saatleri ve ulaşım.",
   "summary_en": "Guide to ancient Priene: the Temple of Athena, the council house and theatre, the history of a grid-planned Hellenistic city, current fees, opening hours and transport.",
+  "intro_tr": "Dilek Dağları'nın (antik Mykale) güney yamacına teraslar halinde yerleşen Priene, Büyük Menderes ovasına bakan küçük ama son derece düzenli bir İon kentidir. Dik açıyla kesişen sokakları, Büyük İskender'in adını taşıyan Athena Tapınağı ve neredeyse bütünüyle ayakta kalan meclis binasıyla Hellenistik kent planlamasının en iyi korunmuş örneklerinden biri sayılır. Çam ormanları arasındaki sakin ören yeri, bu yüzden 'Anadolu'nun Pompeisi' diye anılır.",
+  "intro_en": "Terraced into the southern slope of the Dilek Mountains (ancient Mycale), Priene is a small but remarkably orderly Ionian city overlooking the plain of the Büyük Menderes. With its streets meeting at right angles, a Temple of Athena bearing Alexander the Great's name and an almost intact council house, it is one of the best-preserved examples of Hellenistic town planning. Hence the name often given to this quiet site among the pines: the 'Pompeii of Anatolia'.",
+  "stats_tr": [
+   {
+    "value": "MÖ 4. yy ortası",
+    "label": "Bugünkü kentin kuruluşu"
+   },
+   {
+    "value": "MÖ 334",
+    "label": "Büyük İskender'in ziyareti"
+   },
+   {
+    "value": "~500–700",
+    "label": "Meclis binasının oturma kapasitesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "Mid-4th c. BC",
+    "label": "Foundation of the present city"
+   },
+   {
+    "value": "334 BC",
+    "label": "Alexander the Great's visit"
+   },
+   {
+    "value": "~500–700",
+    "label": "Seats in the council house"
+   }
+  ],
+  "photos": 7,
   "featured": true
  },
  {
@@ -239,6 +487,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Athena%2C_Assos_1.jpg?width=800",
   "summary_tr": "Assos rehberi: Archaik Dor düzenindeki Athena Tapınağı, Aristoteles'in Assos yılları, tiyatro, agora ve surlar; tarihi, giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Guide to Assos: the Archaic Doric Temple of Athena, Aristotle's years in Assos, the theatre, agora and walls; history, tickets, hours and transport.",
+  "intro_tr": "Midilli Adası'nın tam karşısında, denizden yaklaşık 238 metre yükselen volkanik bir kayanın üstünde duran Assos, Anadolu'daki tek Archaik Dor tapınağına ev sahipliği yapar. Aristoteles'in MÖ 348'den sonra bu kentte yaşadığı bilinir. Bugün Behramkale köyünün taş evleri, Osmanlı camisi ve antik kalıntılar aynı yamaçta iç içe durur.",
+  "intro_en": "Directly opposite the island of Lesbos, on a volcanic rock rising about 238 metres from the sea, Assos holds the only Archaic Doric temple in Anatolia. Aristotle is known to have lived in the city after 348 BC. Today the stone houses of Behramkale village, an Ottoman mosque and the ancient remains share the same slope.",
+  "stats_tr": [
+   {
+    "value": "MÖ 348",
+    "label": "Aristoteles'in Assos'a gelişi"
+   },
+   {
+    "value": "~238 m",
+    "label": "Akropolün deniz seviyesinden yüksekliği"
+   },
+   {
+    "value": "~5.000",
+    "label": "Helenistik tiyatronun seyirci kapasitesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "348 BC",
+    "label": "Aristotle arrives in Assos"
+   },
+   {
+    "value": "~238 m",
+    "label": "Height of the acropolis above sea level"
+   },
+   {
+    "value": "~5,000",
+    "label": "Seating capacity of the Hellenistic theatre"
+   }
+  ],
+  "photos": 3,
   "featured": false
  },
  {
@@ -266,6 +545,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aizanoi_Zeus_temple_2114.jpg?width=800",
   "summary_tr": "Aizanoi rehberi: Kütahya Çavdarhisar'daki Zeus Tapınağı, tiyatro-stadyum kompleksi, macellum ve köprüler; tarihçe, güncel ücret, saatler ve ulaşım.",
   "summary_en": "Aizanoi guide: the Temple of Zeus, theatre-stadium complex, macellum and bridges at Çavdarhisar, Kütahya; history, current fees, opening hours and transport.",
+  "intro_tr": "Kütahya'nın Çavdarhisar ilçesinde, yaklaşık 1000 metre yükseklikteki bir yaylada kurulan Aizanoi, Roma döneminin Anadolu'daki en iyi korunmuş kentlerinden biridir. Dünyanın en iyi korunmuş Zeus tapınaklarından birine, antik dünyada eşi olmayan bitişik tiyatro-stadyum kompleksine ve Diocletianus'un fiyat fermanının yazılı olduğu yuvarlak pazar yapısına ev sahipliği yapar.",
+  "intro_en": "Founded on a plateau about 1,000 metres above sea level in Çavdarhisar, Kütahya, Aizanoi is one of the best-preserved Roman-period cities in Anatolia. It is home to one of the best-preserved temples of Zeus anywhere, a combined theatre and stadium unique in the ancient world, and a round market building inscribed with a copy of Diocletian's price edict.",
+  "stats_tr": [
+   {
+    "value": "MÖ 3. binyıl",
+    "label": "Tapınak tepesindeki en eski yerleşim izleri"
+   },
+   {
+    "value": "MS 2.–3. yy",
+    "label": "Kentin altın çağı"
+   },
+   {
+    "value": "8 × 15",
+    "label": "Zeus Tapınağı'nın İon sütun düzeni"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "3rd millennium BC",
+    "label": "Earliest settlement traces on the temple hill"
+   },
+   {
+    "value": "2nd–3rd c. AD",
+    "label": "The city's golden age"
+   },
+   {
+    "value": "8 × 15",
+    "label": "Ionic columns of the Temple of Zeus"
+   }
+  ],
+  "photos": 4,
   "featured": false
  },
  {
@@ -294,6 +604,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laodikeia%2C_Tempel.jpg?width=800",
   "summary_tr": "Laodikeia rehberi: Denizli'de Yedi Kilise'den biri; Anadolu'nun en büyük stadyumu, Suriye Caddesi, tiyatrolar ve kilise; güncel ücret, saatler, ulaşım.",
   "summary_en": "Laodikeia guide: one of the Seven Churches near Denizli; Anatolia's largest stadium, Syria Street, two theatres and the church; fees, hours and transport.",
+  "intro_tr": "Denizli'nin yaklaşık 6 km kuzeyinde, Pamukkale yolunun kenarındaki Laodikeia, Hellenistik çağdan Bizans'a Lykos Vadisi'nin en zengin kentlerinden biriydi. Anadolu'nun en büyük antik stadyumu, sütunlu caddeleri, iki tiyatrosu ve Vahiy'de adı geçen yedi kiliseden birinin izleri bugün kazılarla yeniden gün ışığına çıkıyor.",
+  "intro_en": "About 6 km north of Denizli beside the road to Pamukkale, Laodikeia was one of the richest cities of the Lycus Valley from the Hellenistic age to Byzantium. The largest ancient stadium in Anatolia, its colonnaded streets, two theatres and the traces of one of the Seven Churches of Revelation are being brought back to light by excavation.",
+  "stats_tr": [
+   {
+    "value": "MÖ 5500 dolayı",
+    "label": "Kalkolitik çağdan beri yerleşim"
+   },
+   {
+    "value": "285 × 70 m",
+    "label": "Anadolu'nun en büyük antik stadyumu"
+   },
+   {
+    "value": "7",
+    "label": "Vahiy'de adı geçen yedi kiliseden biri"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "c. 5500 BC",
+    "label": "Settled since the Chalcolithic"
+   },
+   {
+    "value": "285 × 70 m",
+    "label": "Anatolia's largest ancient stadium"
+   },
+   {
+    "value": "7",
+    "label": "One of the Seven Churches of Revelation"
+   }
+  ],
+  "photos": 6,
   "featured": false
  },
  {
@@ -321,6 +662,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stratonicea_Gymnasium_Elaeothesium_in_2015_4052.jpg?width=800",
   "summary_tr": "Stratonikeia rehberi: Yatağan'da gladyatörler ve ölümsüz aşkların kenti; gymnasion, bouleuterion, yaşayan Eskihisar köyü, giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Guide to Stratonikeia, the city of gladiators and eternal love in Yatağan: gymnasium, bouleuterion, the living village of Eskihisar, tickets, hours and travel.",
+  "intro_tr": "Yatağan'ın Eskihisar köyünde, Hellenistik çağda adını alan Stratonikeia, antik kentle Türk dönemi köy dokusunun iç içe durduğu Anadolu'daki nadir yerlerden biridir. Dev gymnasionu, Diokletianus'un fiyat fermanından bir bölümü taşıyan bouleuterionu ve Lagina'daki Hekate Kutsal Alanı'na uzanan kutsal yoluyla Karya'nın en önemli kentlerinden biriydi. Bugün UNESCO Dünya Mirası Geçici Listesi'nde yer alıyor.",
+  "intro_en": "In the village of Eskihisar near Yatağan, Stratonikeia received its name in the Hellenistic age and is one of the rare places in Anatolia where an ancient city and a Turkish-period village stand intertwined. With its vast gymnasium, a bouleuterion carrying part of Diocletian's price edict, and a sacred road leading to the Sanctuary of Hekate at Lagina, it was one of the most important cities of Caria. Today it is on UNESCO's Tentative List of World Heritage.",
+  "stats_tr": [
+   {
+    "value": "MÖ 3. yy",
+    "label": "Hellenistik kuruluş"
+   },
+   {
+    "value": "2015",
+    "label": "UNESCO Geçici Liste'ye giriş"
+   },
+   {
+    "value": "1977",
+    "label": "Bilimsel kazıların başlangıcı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "3rd c. BC",
+    "label": "Hellenistic foundation"
+   },
+   {
+    "value": "2015",
+    "label": "Added to UNESCO Tentative List"
+   },
+   {
+    "value": "1977",
+    "label": "Start of scientific excavations"
+   }
+  ],
+  "photos": 1,
   "featured": false
  },
  {
@@ -350,6 +722,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Knidos-H%C3%A4fen.jpg?width=800",
   "summary_tr": "Knidos rehberi: Praksiteles'in Afroditi, iki limanı ve dairesel tapınağıyla Datça'nın ucundaki antik kent; tarihi, yapıları, giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Guide to Knidos: Praxiteles' Aphrodite, two harbours and a circular temple at the tip of the Datça peninsula; history, monuments, tickets, hours and travel.",
+  "intro_tr": "Datça Yarımadası'nın en ucunda, Tekir Burnu'nda kurulan Knidos, iki limanı, ızgara planlı sokakları ve Praksiteles'in ünlü Afrodit heykeliyle antik dünyanın en tanınmış kentlerinden biriydi. Dor Altılı Birliği'nin üyesi olan kent, bir ticaret, sanat ve bilim merkeziydi. Bugün denize bakan kalıntıları, tiyatroları ve dairesel Afrodit Tapınağı'yla Türkiye'nin en etkileyici ören yerlerinden biridir.",
+  "intro_en": "Set at Cape Tekir at the very tip of the Datça peninsula, Knidos was one of the best-known cities of the ancient world, with two harbours, a grid of streets and Praxiteles' famous statue of Aphrodite. A member of the Dorian Hexapolis, it was a centre of trade, art and science. Today its ruins, theatres and circular Temple of Aphrodite, all facing the sea, make it one of the most striking archaeological sites in Türkiye.",
+  "stats_tr": [
+   {
+    "value": "MÖ 4. yy",
+    "label": "Tekir Burnu'ndaki kent"
+   },
+   {
+    "value": "2",
+    "label": "Liman: savaş ve ticaret"
+   },
+   {
+    "value": "5",
+    "label": "Bizans kilisesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "4th c. BC",
+    "label": "City on Cape Tekir"
+   },
+   {
+    "value": "2",
+    "label": "Harbours: war and trade"
+   },
+   {
+    "value": "5",
+    "label": "Byzantine churches"
+   }
+  ],
+  "photos": 4,
   "featured": false
  },
  {
@@ -378,6 +781,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Teos%2C_S%C4%B1%C4%9Fac%C4%B1k.jpg?width=800",
   "summary_tr": "Teos antik kenti rehberi: Hermogenes'e atfedilen Dionysos Tapınağı, tiyatro, bouleuterion ve liman, kentin tarihi, giriş ücreti, saatler ve Sığacık'a ulaşım.",
   "summary_en": "Guide to Teos: the Temple of Dionysus attributed to Hermogenes, theatre, bouleuterion and harbour, the city's history, ticket price, opening hours and how to get there.",
+  "intro_tr": "Sığacık'ın hemen güneyinde, iki limanı olan dar bir yarımada kıstağında kurulan Teos, on iki İon kentinden biriydi. Hellenistik mimar Hermogenes'e atfedilen Dionysos Tapınağı, Anadolu'nun şarap ve tiyatro tanrısına adanmış en büyük yapılarından biridir. Kent, antik dünyanın oyuncu ve müzisyen loncasına da ev sahipliği yaptı.",
+  "intro_en": "Founded on a narrow isthmus with a harbour on either side, just south of Sığacık, Teos was one of the twelve Ionian cities. Its Temple of Dionysus, attributed to the Hellenistic architect Hermogenes, is among the largest ever built for the god of wine and theatre in Anatolia. The city was also home to the ancient world's guild of actors and musicians.",
+  "stats_tr": [
+   {
+    "value": "MÖ 11. yy",
+    "label": "Protogeometrik dönem yerleşimi"
+   },
+   {
+    "value": "6 × 11",
+    "label": "Dionysos Tapınağı'nın sütun düzeni"
+   },
+   {
+    "value": "~3,7 km",
+    "label": "Hellenistik kent suru"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "11th c. BC",
+    "label": "Protogeometric-period settlement"
+   },
+   {
+    "value": "6 × 11",
+    "label": "Column plan of the Temple of Dionysus"
+   },
+   {
+    "value": "~3.7 km",
+    "label": "Hellenistic city wall"
+   }
+  ],
+  "photos": 4,
   "featured": false
  },
  {
@@ -403,6 +837,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolophon_SS_4468_Rv.JPG?width=800",
   "summary_tr": "Kolophon antik kenti rehberi: Menderes Değirmendere'deki İon kenti, süvarileri, Xenophanes, Klaros ve Notion bağlantısı, araştırma tarihi ve ziyaret notları.",
   "summary_en": "Guide to Colophon: the Ionian city at Değirmendere in Menderes, its cavalry, Xenophanes, the link to Klaros and Notion, the research history and visiting notes.",
+  "intro_tr": "Değirmendere'nin doğusundaki üç tepe üzerinde kurulan Kolophon, on iki İon kentinden biri ve bu kentler arasında doğrudan denize kıyısı olmayan tek kentti. Süvarileri, müzisyenleri ve Xenophanes gibi düşünürleriyle ünlüydü; kitapların sonundaki 'kolofon' sözcüğü bile adını bu kentin adından alır. Bugün görünür kalıntıları çok azdır, ama araştırmalar kentin planını yeniden çiziyor.",
+  "intro_en": "Founded on three hills east of Değirmendere, Colophon was one of the twelve Ionian cities and the only one not directly on the sea. It was famed for its cavalry, its musicians and thinkers such as Xenophanes, and even the word 'colophon' at the end of a book takes its name from the city. Little survives above ground today, but recent research is redrawing the plan of the city.",
+  "stats_tr": [
+   {
+    "value": "12",
+    "label": "İon Birliği kentlerinden biri"
+   },
+   {
+    "value": "MÖ 302",
+    "label": "Lysimakhos'un kenti boşalttığı yıl"
+   },
+   {
+    "value": "~13 km",
+    "label": "Klaros kutsal alanına uzaklık (kuş uçuşu)"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "12",
+    "label": "Cities of the Ionian League"
+   },
+   {
+    "value": "302 BC",
+    "label": "Year Lysimachus emptied the city"
+   },
+   {
+    "value": "~13 km",
+    "label": "Distance to the sanctuary at Klaros (as the crow flies)"
+   }
+  ],
+  "photos": 1,
   "featured": false
  },
  {
@@ -430,6 +895,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Legendary_walls_of_Troy_(8708672267).jpg?width=800",
   "summary_tr": "Çanakkale'deki Troya: dokuz katmanlı höyük, Homeros'un İlyada'sı, Troya Müzesi ve güncel giriş ücreti, ziyaret saatleri ve ulaşım bilgileriyle rehber.",
   "summary_en": "Troy near Çanakkale: the nine-layered mound, Homer's Iliad, the Troy Museum, plus current entrance fees, opening hours and how to get there.",
+  "intro_tr": "Çanakkale Boğazı'nın güney ağzına bakan Hisarlık höyüğü, yaklaşık beş bin yıl boyunca üst üste kurulan kentlerin izini taşır. Homeros'un İlyada'sıyla dünyanın en ünlü kenti olan Troya'da Tunç Çağı surlarından Roma tiyatrosuna uzanan katmanları adım adım gezebilir, ardından hemen yanındaki Troya Müzesi'nde hikâyeyi tamamlayabilirsiniz.",
+  "intro_en": "Overlooking the southern mouth of the Dardanelles, the mound of Hisarlık holds some five thousand years of cities built one on top of another. At Troy, made world-famous by Homer's Iliad, you can walk from Bronze Age walls to a Roman theatre, then round off the story at the Troy Museum next door.",
+  "stats_tr": [
+   {
+    "value": "MÖ ~2920",
+    "label": "İlk yerleşim (Troya I)"
+   },
+   {
+    "value": "9",
+    "label": "Ana yerleşim katmanı"
+   },
+   {
+    "value": "1871",
+    "label": "Schliemann'ın ilk kazısı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "c. 2920 BC",
+    "label": "First settlement (Troy I)"
+   },
+   {
+    "value": "9",
+    "label": "Main settlement layers"
+   },
+   {
+    "value": "1871",
+    "label": "Schliemann's first dig"
+   }
+  ],
+  "photos": 9,
   "featured": true
  },
  {
@@ -458,6 +954,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_Mars_2013.jpg?width=800",
   "summary_tr": "İstanbul'un Tarihi Alanları: Ayasofya, Sultanahmet Camii, Topkapı Sarayı, Yerebatan, Süleymaniye ve Kara Surları için tarih, bilet ve ziyaret rehberi.",
   "summary_en": "The Historic Areas of Istanbul: Hagia Sophia, the Blue Mosque, Topkapı Palace, the Basilica Cistern, Süleymaniye and the Land Walls, with tickets and tips.",
+  "intro_tr": "Haliç, Boğaz ve Marmara'nın kuşattığı yarımada, yaklaşık 1.600 yıl boyunca önce Doğu Roma'nın, sonra Osmanlı'nın başkentiydi. Ayasofya'nın kubbesinden Süleymaniye'nin silüetine, Topkapı'nın avlularından kara surlarının burçlarına kadar UNESCO'nun 'İstanbul'un Tarihi Alanları' adıyla koruduğu bu bölge, tek bir ören yeri değil, yürüyerek keşfedilen yaşayan bir kenttir.",
+  "intro_en": "Wrapped by the Golden Horn, the Bosphorus and the Sea of Marmara, this peninsula was the capital first of the Eastern Roman Empire and then of the Ottomans for some 1,600 years. From the dome of Hagia Sophia to the skyline of Süleymaniye, from the courtyards of Topkapı to the towers of the Land Walls, the area UNESCO protects as the Historic Areas of Istanbul is not a single site but a living city best explored on foot.",
+  "stats_tr": [
+   {
+    "value": "MÖ ~660",
+    "label": "Byzantion'un kuruluşu (gelenek)"
+   },
+   {
+    "value": "330",
+    "label": "Konstantinopolis'in açılışı"
+   },
+   {
+    "value": "1453",
+    "label": "Osmanlı fethi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "c. 660 BC",
+    "label": "Byzantion founded (tradition)"
+   },
+   {
+    "value": "330",
+    "label": "Constantinople inaugurated"
+   },
+   {
+    "value": "1453",
+    "label": "Ottoman conquest"
+   }
+  ],
+  "photos": 9,
   "featured": true
  },
  {
@@ -483,6 +1010,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulucami%2CBursa_-_panoramio.jpg?width=800",
   "summary_tr": "Yıldırım Bayezid'in 1399'da tamamlattığı Bursa Ulu Cami: 20 kubbesi, kündekâri minberi, 192 hat yazısı; ziyaret kuralları ve ulaşım rehberi.",
   "summary_en": "Bursa's Ulu Cami, completed for Bayezid I around 1399: 20 domes, a joinery minbar, 192 calligraphic panels, plus visiting etiquette and transport tips.",
+  "intro_tr": "Bursa'nın çarşı yüreğinde, Atatürk Caddesi'nin kenarında yükselen Ulu Cami, sade taş cephesinin ardında yirmi kubbeli ve hat yazılarıyla dolu bir iç mekân saklar. I. Bayezid'in Niğbolu zaferinin ardından yaptırdığı yapı, Osmanlı'nın çok kubbeli büyük camilerinin ilk ve en etkileyici örneğidir; bugün de her gün ibadete açık, yaşayan bir camidir.",
+  "intro_en": "Rising beside Atatürk Avenue in the heart of Bursa's old bazaar, the Ulu Cami hides a twenty-domed interior filled with calligraphy behind a plain stone exterior. Built for Bayezid I after his victory at Nicopolis, it is the first and most impressive of the Ottoman multi-domed grand mosques, and it is still a living place of worship open every day.",
+  "stats_tr": [
+   {
+    "value": "1396–1399",
+    "label": "İnşa dönemi (kitabe: 1399–1400)"
+   },
+   {
+    "value": "20",
+    "label": "Kubbe"
+   },
+   {
+    "value": "55 × 69 m",
+    "label": "Yapı ölçüsü"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1396–1399",
+    "label": "Construction (inscription: 1399–1400)"
+   },
+   {
+    "value": "20",
+    "label": "Domes"
+   },
+   {
+    "value": "55 × 69 m",
+    "label": "Building size"
+   }
+  ],
+  "photos": 8,
   "featured": false
  },
  {
@@ -511,6 +1069,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_(Kyzikos)%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075776374.jpg?width=800",
   "summary_tr": "Balıkesir Erdek'teki Kyzikos: Marmara'nın üç limanlı antik başkenti, dünyanın sekizinci harikası denen Hadrian Tapınağı, amfiteatr ve ziyaret rehberi.",
   "summary_en": "Cyzicus in Erdek, Balıkesir: the three-harbour ancient capital of the Marmara, the Temple of Hadrian called the eighth wonder, the amphitheatre and a visitor guide.",
+  "intro_tr": "Kapıdağ Yarımadası'nın anakaraya bağlandığı kıstakta kurulan Kyzikos, Antik Çağ'da Marmara'nın en güçlü liman kentlerinden biriydi. Boyutlarıyla tüm Roma dünyasında ün yapan Hadrian Tapınağı bu kentin simgesidir; antik kaynaklarda anılan bu devasa yapıya bugün 'dünyanın sekizinci harikası' denir.",
+  "intro_en": "Founded on the isthmus where the Kapıdağ Peninsula joins the mainland, Cyzicus was one of the most powerful port cities of the Marmara in antiquity. Its symbol is the Temple of Hadrian, famous across the Roman world for its size; this colossal building mentioned by ancient authors is today called the eighth wonder of the world.",
+  "stats_tr": [
+   {
+    "value": "MÖ 8. yy",
+    "label": "Kuruluş (Miletos kolonisi)"
+   },
+   {
+    "value": "3",
+    "label": "Doğal liman"
+   },
+   {
+    "value": "~21 m",
+    "label": "Hadrian Tapınağı'nın sütun yüksekliği"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "8th c. BC",
+    "label": "Foundation (Milesian colony)"
+   },
+   {
+    "value": "3",
+    "label": "Natural harbours"
+   },
+   {
+    "value": "~21 m",
+    "label": "Column height of the Temple of Hadrian"
+   }
+  ],
+  "photos": 4,
   "featured": false
  },
  {
@@ -536,6 +1125,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Manyas_Ku%C5%9F_Cenneti.jpg?width=800",
   "summary_tr": "Bandırma'daki Daskyleion: Perslerin Anadolu'daki satraplık merkezi. Hisartepe, kazılar, buluntular, ziyaret bilgisi ve ulaşım rehberi.",
   "summary_en": "Daskyleion near Bandırma: the Persian satrapal capital of Hellespontine Phrygia. Hisartepe, excavations, finds, visiting tips and directions.",
+  "intro_tr": "Manyas (Kuş) Gölü'nün kıyısındaki Hisartepe'de yükselen Daskyleion, Pers İmparatorluğu'nun Hellespontos Frigyası satraplığının merkeziydi. Frig, Lidya ve Pers katmanlarının üst üste bindiği bu höyükte kazılar bugün de sürüyor ve her sezon Anadolu'nun Pers çağı hakkında yeni bir sayfa açıyor.",
+  "intro_en": "On the mound of Hisartepe beside Lake Manyas (Kuş Gölü), Daskyleion was the seat of the Persian satrapy of Hellespontine Phrygia. Phrygian, Lydian and Persian layers are piled up here, and every excavation season still adds a new page to the story of Persian Anatolia.",
+  "stats_tr": [
+   {
+    "value": "MÖ 6. yy",
+    "label": "Satraplık merkezi"
+   },
+   {
+    "value": "~200 yıl",
+    "label": "Pers egemenliği"
+   },
+   {
+    "value": "1952",
+    "label": "Yerin tanımlanması"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "6th c. BC",
+    "label": "Satrapal capital"
+   },
+   {
+    "value": "~200 years",
+    "label": "Persian rule"
+   },
+   {
+    "value": "1952",
+    "label": "Site identified"
+   }
+  ],
+  "photos": 1,
   "featured": false
  },
  {
@@ -562,6 +1182,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aspendos_Amphitheatre.jpg?width=800",
   "summary_tr": "Aspendos rehberi: dünyanın en iyi korunmuş Roma tiyatrosu, sifonlu su kemerleri, kentin tarihi, güncel giriş ücreti, ziyaret saatleri ve ulaşım bilgileri.",
   "summary_en": "Aspendos guide: the best-preserved Roman theatre in the world, the siphon aqueduct, the city's history, current admission fees, opening hours and transport.",
+  "intro_tr": "Köprüçay'ın, antik adıyla Eurymedon'un kıyısındaki tepelere kurulan Aspendos, Pamphylia'nın en zengin kentlerinden biriydi. Marcus Aurelius döneminde yapılan tiyatrosu, sahne binası ayakta kalmış en iyi korunmuş antik tiyatrolardan biridir ve bugün hâlâ opera ile bale temsillerine ev sahipliği yapar. Kentin kuzeyindeki sifonlu su kemerleri ise Roma mühendisliğinin Anadolu'daki en çarpıcı örneklerindendir.",
+  "intro_en": "Set on low hills above the Köprüçay, the ancient Eurymedon, Aspendos was one of the richest cities of Pamphylia. Its theatre, built under Marcus Aurelius, still has its stage building standing to full height and ranks among the best-preserved theatres of antiquity; it hosts opera and ballet to this day. North of the city, the arches and siphon towers of the aqueduct are among the most striking feats of Roman engineering in Anatolia.",
+  "stats_tr": [
+   {
+    "value": "MS 161–180",
+    "label": "Tiyatronun yapım dönemi"
+   },
+   {
+    "value": "~96 m",
+    "label": "Oturma alanının çapı"
+   },
+   {
+    "value": "1994",
+    "label": "Opera ve bale festivalinin başlangıcı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "AD 161–180",
+    "label": "Theatre built"
+   },
+   {
+    "value": "~96 m",
+    "label": "Diameter of the seating"
+   },
+   {
+    "value": "1994",
+    "label": "First opera and ballet festival"
+   }
+  ],
+  "photos": 6,
   "featured": true
  },
  {
@@ -589,6 +1240,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Patara_Ruins_(7023429755).jpg?width=800",
   "summary_tr": "Antalya Kaş'taki Patara: Likya Birliği'nin başkenti. Meclis binası, fener, zafer takı, Aziz Nikolaos geleneği, giriş ücreti, saatler ve ulaşım rehberi.",
   "summary_en": "Patara in Kaş, Antalya: capital of the Lycian League. Assembly hall, lighthouse, triumphal arch, St Nicholas tradition, tickets, hours and how to get there.",
+  "intro_tr": "Eşen Çayı'nın denize döküldüğü yerde, uzun bir kumsalın ve kum tepelerinin yanında kurulan Patara, antik çağda Likya'nın başlıca limanı ve Likya Birliği'nin başkentiydi. Kentte birlik meclisinin toplandığı bouleuterion, Neron'un fener yapısı, zafer takı ve hamamlar bir arada görülür; Aziz Nikolaos'un doğduğu yer olarak da anılır.",
+  "intro_en": "Founded where the Eşen River meets the sea, beside a long beach and sand dunes, Patara was in antiquity Lycia's main harbour and the capital of the Lycian League. The city has the assembly hall where the League met, Nero's lighthouse, a triumphal arch and baths; it is also remembered as the birthplace of St Nicholas.",
+  "stats_tr": [
+   {
+    "value": "MÖ 13. yy",
+    "label": "Hitit metinlerinde adı"
+   },
+   {
+    "value": "23",
+    "label": "Likya Birliği'ndeki kent"
+   },
+   {
+    "value": "3 oy",
+    "label": "Patara'nın birlikteki oy hakkı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "13th c. BC",
+    "label": "Named in Hittite texts"
+   },
+   {
+    "value": "23",
+    "label": "Cities in the Lycian League"
+   },
+   {
+    "value": "3 votes",
+    "label": "Patara's weight in the League"
+   }
+  ],
+  "photos": 6,
   "featured": false
  },
  {
@@ -616,6 +1298,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lycian_monumental_tombs%2C_the_Harpy_tomb_and_the_pillared_sarcophagus%2C_Xanthos%2C_Lycia%2C_Turkey_(8825052666).jpg?width=800",
   "summary_tr": "Xanthos rehberi: Likya'nın başkentinin tarihi, Harpy ve Nereid anıtları, yazıtlı sütun, güncel giriş ücreti, ziyaret saatleri ve Letoon'la birleşik rota.",
   "summary_en": "Xanthos guide: history of Lycia's capital, the Harpy and Nereid monuments, the Inscribed Pillar, current ticket prices, hours and a combined route with Letoon.",
+  "intro_tr": "Eşen Çayı vadisine hâkim iki tepede kurulan Xanthos, Likya'nın en büyük kenti ve Likya Birliği'nin başkentiydi. Sütun üstünde yükselen mezarları, Likçe'nin en uzun yazıtı ve kentten Londra'ya taşınan Nereid Anıtı'yla Anadolu'nun en özgün anıt mezar mimarisini barındırır. 1988'de, 4 km güneyindeki Letoon kutsal alanıyla birlikte UNESCO Dünya Mirası Listesi'ne girdi.",
+  "intro_en": "Founded on two hills above the Eşen valley, Xanthos was Lycia's largest city and the capital of the Lycian League. With its pillar tombs, the longest Lycian inscription and the Nereid Monument now in London, it holds Anatolia's most distinctive tomb architecture. It was inscribed on the UNESCO World Heritage List in 1988 together with the sanctuary of Letoon, 4 km to the south.",
+  "stats_tr": [
+   {
+    "value": "1988",
+    "label": "UNESCO Dünya Mirası (Letoon ile birlikte)"
+   },
+   {
+    "value": "MÖ 8. yy",
+    "label": "Bilinen en eski yerleşim izleri"
+   },
+   {
+    "value": "MÖ 42",
+    "label": "Brutus'un kuşatması"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1988",
+    "label": "UNESCO World Heritage (with Letoon)"
+   },
+   {
+    "value": "8th c. BC",
+    "label": "Earliest known traces of settlement"
+   },
+   {
+    "value": "42 BC",
+    "label": "Siege by Brutus"
+   }
+  ],
+  "photos": 8,
   "featured": true
  },
  {
@@ -644,6 +1357,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Apollo_Side_Wide.jpg?width=800",
   "summary_tr": "Side antik kenti rehberi: Apollon ve Athena tapınakları, tiyatro, Side Müzesi, Pamphylia'nın liman kentinin tarihi, güncel ücretler, saatler ve ulaşım.",
   "summary_en": "Side ancient city guide: the temples of Apollo and Athena, the theatre, Side Museum, the history of a Pamphylian port, current fees, opening hours, transport.",
+  "intro_tr": "Side, Pamphylia kıyısında denize uzanan dar bir yarımadaya kurulmuş antik bir liman kentidir. Kara surlarından girildiğinde sütunlu cadde, agoralar ve dev tiyatro sizi yarımadanın ucundaki Apollon ve Athena tapınaklarına kadar götürür. Antik kent bugün tatil kasabasıyla iç içe yaşar; kalıntıların arasında dolaşmak, gün batımında tapınak sütunlarının önünde durmak Side deneyiminin parçasıdır.",
+  "intro_en": "Side is an ancient port city built on a narrow peninsula reaching into the sea along the Pamphylian coast. From the land walls, a colonnaded street leads past agoras and a huge theatre to the temples of Apollo and Athena at the tip of the peninsula. The ancient city now lives side by side with a resort town, and wandering among the ruins and watching the sun set behind the temple columns is part of the Side experience.",
+  "stats_tr": [
+   {
+    "value": "MÖ 7. yy",
+    "label": "Kuruluş (Kymeli göçmenler)"
+   },
+   {
+    "value": "~15.000",
+    "label": "Tiyatronun yaklaşık kapasitesi"
+   },
+   {
+    "value": "1947",
+    "label": "Kazıların başlangıcı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "7th c. BC",
+    "label": "Founded by settlers from Kyme"
+   },
+   {
+    "value": "~15,000",
+    "label": "Approximate theatre capacity"
+   },
+   {
+    "value": "1947",
+    "label": "Excavations began"
+   }
+  ],
+  "photos": 7,
   "featured": true
  },
  {
@@ -669,6 +1413,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Termessos_-_Theater.jpg?width=800",
   "summary_tr": "Antalya'daki Termessos: İskender'in alamadığı Pisidya dağ kenti. Tiyatrosu, nekropolü, ilk kazı sezonu, giriş ücreti, saatler ve ulaşım rehberi.",
   "summary_en": "Termessos near Antalya: the Pisidian mountain city Alexander never took. Theatre, necropolis, first excavation season, tickets, hours and how to get there.",
+  "intro_tr": "Güllük Dağı'nın yamacında, deniz seviyesinden yaklaşık bin metre yukarıda kurulan Termessos, Anadolu'nun en iyi korunmuş ve en az kazılmış antik kentlerinden biridir. Çam ve meşe ormanının içinde kayalara yaslanan tiyatro, tapınaklar ve binlerce mezar, burada yüzyıllarca bağımsızlığını koruyan sert bir dağ halkının izini taşır.",
+  "intro_en": "Built on the slopes of Mount Güllük roughly a thousand metres above sea level, Termessos is among the best preserved and least excavated ancient cities in Anatolia. Amid pine and oak forest, a theatre leaning on bare rock, temples and thousands of tombs tell of a tough mountain people who guarded their independence for centuries.",
+  "stats_tr": [
+   {
+    "value": "MÖ 333",
+    "label": "İskender'in kuşatması"
+   },
+   {
+    "value": "~1.050 m",
+    "label": "Kentin yüksekliği"
+   },
+   {
+    "value": "1.665 m",
+    "label": "Güllük Dağı zirvesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "333 BC",
+    "label": "Alexander's siege"
+   },
+   {
+    "value": "~1,050 m",
+    "label": "City elevation"
+   },
+   {
+    "value": "1,665 m",
+    "label": "Summit of Mount Güllük"
+   }
+  ],
+  "photos": 7,
   "featured": false
  },
  {
@@ -696,6 +1471,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Colonnade%2C_Perge_01.jpg?width=800",
   "summary_tr": "Perge antik kenti rehberi: Hellenistik kapı kuleleri, sütunlu cadde, stadyum ve agora; Pamphylia'nın başkentinin tarihi, giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Guide to ancient Perge near Antalya: Hellenistic gate towers, colonnaded street, stadium and agora, plus history, entrance fees, opening hours and transport.",
+  "intro_tr": "Antalya'nın yalnızca 17 km doğusunda, eski adı Kestros olan Aksu Çayı'nın yakınındaki Perge, Pamphylia'nın en önemli kentlerinden biriydi. Hellenistik kapı kuleleri, ortasından su kanalı akan sütunlu caddesi ve Anadolu'nun en iyi korunmuş stadyumlarından biriyle Roma kent planını adım adım okumanızı sağlar. 1946'dan beri kesintisiz kazılan alan, 2009'dan bu yana UNESCO Dünya Mirası Geçici Listesi'ndedir.",
+  "intro_en": "Just 17 km east of Antalya, near the river once called the Kestros, Perge was one of the leading cities of Pamphylia. Its round Hellenistic gate towers, a colonnaded street with a water channel down the middle and one of the best-preserved stadiums in Anatolia let you read a Roman city plan step by step. Excavated without interruption since 1946, the site has been on UNESCO's World Heritage Tentative List since 2009.",
+  "stats_tr": [
+   {
+    "value": "MÖ 13. yy",
+    "label": "Hitit metinlerinde 'Parha' adıyla"
+   },
+   {
+    "value": "1946",
+    "label": "Kesintisiz süren kazıların başlangıcı"
+   },
+   {
+    "value": "2009",
+    "label": "UNESCO Dünya Mirası Geçici Listesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "13th c. BC",
+    "label": "Named 'Parha' in Hittite texts"
+   },
+   {
+    "value": "1946",
+    "label": "Start of continuous excavations"
+   },
+   {
+    "value": "2009",
+    "label": "UNESCO World Heritage Tentative List"
+   }
+  ],
+  "photos": 7,
   "featured": true
  },
  {
@@ -724,6 +1530,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra_theatre.jpg?width=800",
   "summary_tr": "Demre'de Myra'nın Likya kaya mezarları ve Roma tiyatrosu ile Noel Baba'nın kilisesi Aziz Nikolaos: tarihçe, ayrı biletler, ücretler, saatler ve ulaşım.",
   "summary_en": "Myra's Lycian rock tombs and Roman theatre and the Church of St Nicholas, the real Santa Claus, in Demre: history, separate tickets, fees, hours and transport.",
+  "intro_tr": "Demre'nin kuzey ucunda, kayalık yamaca oyulmuş ev ve tapınak cepheli mezarların altında büyük bir Roma tiyatrosu yükselir: burası Likya Birliği'nin en güçlü kentlerinden Myra'dır. İlçe merkezindeki Aziz Nikolaos Kilisesi ise Noel Baba efsanesine ilham veren Myra piskoposunun anıldığı yerdir. Ören yeri ile kilise birbirine yaklaşık 2 km uzaklıktadır ve ayrı biletle gezilir.",
+  "intro_en": "At the northern edge of Demre, a great Roman theatre sits beneath a cliff carved with house- and temple-fronted tombs: this is Myra, one of the most powerful cities of the Lycian League. In the town centre, the Church of St Nicholas honours the bishop of Myra whose story inspired Santa Claus. The ancient site and the church lie about 2 km apart and need separate tickets.",
+  "stats_tr": [
+   {
+    "value": "3 oy",
+    "label": "Likya Birliği'nde Myra'nın oy hakkı"
+   },
+   {
+    "value": "~11.000",
+    "label": "Tiyatronun oturma kapasitesi"
+   },
+   {
+    "value": "1087",
+    "label": "Azizin kemiklerinin Bari'ye götürülüşü"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "3 votes",
+    "label": "Myra's voting power in the Lycian League"
+   },
+   {
+    "value": "~11,000",
+    "label": "Seating capacity of the theatre"
+   },
+   {
+    "value": "1087",
+    "label": "The saint's bones taken to Bari"
+   }
+  ],
+  "photos": 6,
   "featured": false
  },
  {
@@ -750,6 +1587,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagalassos_-_Nymphaeum.jpg?width=800",
   "summary_tr": "Burdur Ağlasun'daki Sagalassos: Pisidya'nın 1. şehri. Antoninler Çeşmesi, tiyatro, heroon, kazı tarihi, giriş ücreti, saatler ve ulaşım rehberi.",
   "summary_en": "Sagalassos in Burdur's Ağlasun: the first city of Pisidia. The Antonine Fountain, theatre, heroon, excavation history, fees, hours and directions.",
+  "intro_tr": "Toros Dağları'nın yamacında, yaklaşık 1.500 metre yükseklikte kurulan Sagalassos, Roma çağında kendine \"Pisidya'nın ilk kenti\" diyecek kadar zengin ve güçlüydü. Büyük bir depremin toprakla örttüğü anıtlar, yüzyıllar sonra Belçikalı kazı ekibinin sabrıyla yeniden ayağa kalkıyor; yeniden kurulan Antoninler Çeşmesi bugün kentin simgesi.",
+  "intro_en": "Founded high on the slopes of the Taurus at around 1,500 metres, Sagalassos was rich and powerful enough in Roman times to call itself the first city of Pisidia. Monuments buried under earth by a great earthquake are rising again thanks to the patient work of a Belgian excavation team; the rebuilt Antonine Fountain is now the city's emblem.",
+  "stats_tr": [
+   {
+    "value": "1.400–1.600 m",
+    "label": "Kent terasları"
+   },
+   {
+    "value": "~9.000",
+    "label": "Tiyatro kapasitesi"
+   },
+   {
+    "value": "3.500–5.000",
+    "label": "Tarih boyunca nüfus"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1,400–1,600 m",
+    "label": "City terraces"
+   },
+   {
+    "value": "~9,000",
+    "label": "Theatre capacity"
+   },
+   {
+    "value": "3,500–5,000",
+    "label": "Population over time"
+   }
+  ],
+  "photos": 6,
   "featured": true
  },
  {
@@ -777,6 +1645,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arykanda_Thermen.jpg?width=800",
   "summary_tr": "Antalya Finike'deki Arykanda: Likya'nın teraslı dağ kenti, tiyatrosu, stadionu, Büyük Hamam'ı ve mozaikleriyle tarihçe, ücretsiz giriş ve ulaşım rehberi.",
   "summary_en": "Arykanda near Finike, Antalya: a terraced Lycian mountain city with a theatre, stadium, Great Bath and mosaics. History, free entry and how to get there.",
+  "intro_tr": "Bey Dağları'nın güney eteğinde, Şahinkaya'nın hemen altında beş ayrı terasa yayılan Arykanda, Doğu Likya'nın en etkileyici kentlerinden biridir. Hellenistik ve Roma dönemlerinde en parlak yıllarını yaşayan kent; tiyatrosu, stadionu, agorası ve neredeyse bütün ayakta kalan Büyük Hamam'ıyla yamacın her basamağında başka bir yüzünü gösterir. Giriş ücretsizdir ve çoğu zaman kalabalıktan uzaktır.",
+  "intro_en": "Spread across five terraces on the southern flank of the Bey Mountains, right beneath the cliff of Şahinkaya, Arykanda is one of the most striking cities of eastern Lycia. It flourished in the Hellenistic and Roman periods, and every terrace reveals another side of it: a theatre, a stadium, an agora and a Great Bath that still stands almost to its full height. Entry is free and the site is often quiet.",
+  "stats_tr": [
+   {
+    "value": "MÖ 6.–5. yy",
+    "label": "Bilinen en eski buluntular"
+   },
+   {
+    "value": "5 teras",
+    "label": "Kentin yamaca yayılışı"
+   },
+   {
+    "value": "7",
+    "label": "Hamam yapısı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "6th–5th c. BC",
+    "label": "Earliest known finds"
+   },
+   {
+    "value": "5 terraces",
+    "label": "The city on the slope"
+   },
+   {
+    "value": "7",
+    "label": "Bath buildings"
+   }
+  ],
+  "photos": 2,
   "featured": false
  },
  {
@@ -804,6 +1703,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SelgeTheater.jpg?width=800",
   "summary_tr": "Köprülü Kanyon Milli Parkı'ndaki Selge: Pisidya'nın dağ kenti, tiyatrosu, tapınakları ve Oluk Köprüsü ile tarihçe, ziyaret bilgisi ve ulaşım rehberi.",
   "summary_en": "Selge in Köprülü Canyon National Park: a Pisidian mountain city with a theatre, hilltop temples and the Oluk Bridge. History, visitor information, getting there.",
+  "intro_tr": "Köprülü Kanyon Milli Parkı'nın içinde, deniz seviyesinden yaklaşık bin metre yukarıda kurulu Selge, Pisidya'nın en güçlü ve en bağımsız kentlerinden biriydi. Tiyatrosu, tepedeki tapınakları ve çevresindeki taş köprülerle vadinin üzerinde kalan kent bugün Altınkaya köyünün evleriyle iç içedir. Kalıntıların arasında dolaşırken her yönde dağ manzarası sizi karşılar.",
+  "intro_en": "Set about a thousand metres above sea level inside Köprülü Canyon National Park, Selge was one of the strongest and most independent cities of Pisidia. Above the valley, with its theatre, hilltop temples and stone bridges along the approach, the city now shares its ground with the houses of Altınkaya village. Walking among the ruins you are met by mountain views in every direction.",
+  "stats_tr": [
+   {
+    "value": "MÖ 333",
+    "label": "İskender'le dostluk"
+   },
+   {
+    "value": "~950 m",
+    "label": "Deniz seviyesinden yükseklik"
+   },
+   {
+    "value": "45 sıra",
+    "label": "Tiyatro oturma sırası (30 + 15)"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "333 BC",
+    "label": "Friendship with Alexander"
+   },
+   {
+    "value": "~950 m",
+    "label": "Above sea level"
+   },
+   {
+    "value": "45 rows",
+    "label": "Theatre seating (30 + 15)"
+   }
+  ],
+  "photos": 2,
   "featured": false
  },
  {
@@ -832,6 +1762,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phaselis.jpg?width=800",
   "summary_tr": "Phaselis antik kenti rehberi: üç limanı, Hadrianus Kapısı, tiyatrosu ve su kemeri; Kemer'deki Likya kentinin tarihi, giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Your guide to Phaselis: three harbours, Hadrian's Gate, the theatre and the aqueduct; the history of this Lycian city near Kemer, plus tickets, hours and travel.",
+  "intro_tr": "Likya ile Pamfilya'nın sınırında, dar bir kıstağın iki yanına açılan üç limanıyla kurulan Phaselis, antik Akdeniz'in en işlek ticaret duraklarından biriydi. Bugün çam ormanının içinde, denize dökülen sütunlu caddesi, tiyatrosu ve su kemeriyle Türkiye'nin en atmosferik ören yerlerinden biri sayılır.",
+  "intro_en": "Founded on a narrow isthmus with a harbour on either side and a third nearby, Phaselis stood on the border of Lycia and Pamphylia and was one of the busiest trading stops of the ancient Mediterranean. Today, with its colonnaded street running down to the sea, its theatre and its aqueduct, it is one of the most atmospheric archaeological sites in Türkiye.",
+  "stats_tr": [
+   {
+    "value": "3",
+    "label": "Doğal liman"
+   },
+   {
+    "value": "MÖ 334",
+    "label": "İskender'in kış konaklaması"
+   },
+   {
+    "value": "~1.500",
+    "label": "Tiyatronun oturma kapasitesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "3",
+    "label": "Natural harbours"
+   },
+   {
+    "value": "334 BC",
+    "label": "Alexander's winter stay"
+   },
+   {
+    "value": "~1,500",
+    "label": "Seats in the theatre"
+   }
+  ],
+  "photos": 9,
   "featured": false
  },
  {
@@ -860,6 +1821,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anemurium_8773.jpg?width=800",
   "summary_tr": "Anemurium antik kenti rehberi: Anamur Burnu'ndaki Roma-Bizans kentinin tarihi, odeon, hamamlar, nekropol, güncel giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Your guide to Anemurium: the Roman-Byzantine city at Cape Anamur, its odeon, baths and necropolis, plus current ticket prices, hours and travel information.",
+  "intro_tr": "Kıbrıs'a en yakın Anadolu kıyısında, Anamur Burnu'nun eteklerinde kurulan Anemurium, Roma ve Bizans çağlarında Kilikya'nın en canlı liman kentlerinden biriydi. Bugün çoğu yapısı ayakta kalan hamamları, odeonu, mezar evleriyle dolu nekropolü ve kıyıdaki sakin yıkıntılarıyla Türkiye'nin en etkileyici ve en az kalabalık ören yerlerinden biridir.",
+  "intro_en": "Built on the stretch of the Anatolian coast closest to Cyprus, below Cape Anamur, Anemurium was one of the liveliest port cities of Cilicia in Roman and Byzantine times. With bath houses whose vaults still stand, an odeon, a hillside necropolis full of tomb houses and calm ruins by the sea, it is one of the most impressive and least crowded archaeological sites in Türkiye.",
+  "stats_tr": [
+   {
+    "value": "~350",
+    "label": "Nekropoldeki mezar yapısı"
+   },
+   {
+    "value": "64 km",
+    "label": "Kıbrıs'a uzaklık"
+   },
+   {
+    "value": "~60 m",
+    "label": "Tiyatronun çapı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "~350",
+    "label": "Tomb buildings in the necropolis"
+   },
+   {
+    "value": "64 km",
+    "label": "Distance to Cyprus"
+   },
+   {
+    "value": "~60 m",
+    "label": "Diameter of the theatre"
+   }
+  ],
+  "photos": 8,
   "featured": false
  },
  {
@@ -887,6 +1879,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anazarbe_vue_g%C3%A9n%C3%A9rale_1.jpg?width=800",
   "summary_tr": "Adana Kozan'daki Anavarza (Anazarbos): zafer takı, sütunlu cadde, kaya üstü kalesi ve Dioskorides'in izleri; güncel saatler ve ulaşım rehberi.",
   "summary_en": "Anazarbos (Anavarza) near Kozan, Adana: triumphal arch, colonnaded street, rock-top castle and Dioscorides' birthplace, with visiting hours and travel tips.",
+  "intro_tr": "Verimli Çukurova Ovası'nın ortasında yükselen tek bir kayanın eteğinde kurulan Anavarza, Roma ve Bizans döneminde Kilikya'nın en önemli kentlerinden biriydi. Zafer takı, sütunlu caddesi, tiyatro ve arena kalıntıları ile kayanın tepesindeki kalesi, yaklaşık bin yıllık bir başkent geçmişinin üzerinde bugün sessizce yükseliyor.",
+  "intro_en": "Founded at the foot of a single rock rising from the fertile Çukurova plain, Anazarbos was one of the most important cities of Cilicia in Roman and Byzantine times. Its triumphal arch, colonnaded street, theatre and arena remains, and the castle crowning the rock stand quietly above a long history as a provincial capital.",
+  "stats_tr": [
+   {
+    "value": "MÖ 1. yy",
+    "label": "Kaisareia olarak kuruluş"
+   },
+   {
+    "value": "~220 m",
+    "label": "Kale kayasının ovadan yüksekliği"
+   },
+   {
+    "value": "~100 ha",
+    "label": "Roma kentinin kapladığı alan"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1st c. BC",
+    "label": "Founded as Caesarea"
+   },
+   {
+    "value": "~220 m",
+    "label": "Height of the castle rock above the plain"
+   },
+   {
+    "value": "~100 ha",
+    "label": "Area of the Roman city"
+   }
+  ],
+  "photos": 6,
   "featured": false
  },
  {
@@ -913,6 +1936,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_12.jpg?width=800",
   "summary_tr": "Konya Çumra'daki Çatalhöyük: 9.000 yılı aşkın Neolitik yerleşim, damdan girilen evler, duvar resimleri, kazı tarihi, giriş ücreti, ziyaret saatleri ve ulaşım.",
   "summary_en": "Çatalhöyük near Çumra, Konya: a Neolithic settlement over 9,000 years old, roof-entry houses, wall paintings, excavations, admission, hours and directions.",
+  "intro_tr": "Konya Ovası'nın ortasında yükselen iki höyük, dünyanın bilinen en eski ve en büyük çiftçi yerleşimlerinden birini saklar. Çatalhöyük'te binlerce insan, aralarında sokak olmayan, birbirine yaslanmış kerpiç evlerde yaşadı; evlere damdaki açıklıktan merdivenle girdi. Duvar resimleri, boğa boynuzları ve ev tabanlarının altındaki gömüler, Neolitik insanın düşünce dünyasına eşsiz bir pencere açar. Alan 2012'den beri UNESCO Dünya Mirası Listesi'ndedir.",
+  "intro_en": "Two mounds rising from the middle of the Konya Plain hide one of the oldest and largest early farming settlements known anywhere. At Çatalhöyük thousands of people lived in mud-brick houses packed wall to wall with no streets between them, climbing in and out by ladder through an opening in the roof. Wall paintings, bulls' horns and burials beneath the house floors offer a rare window onto the Neolithic mind. The site has been on UNESCO's World Heritage List since 2012.",
+  "stats_tr": [
+   {
+    "value": "MÖ 7400",
+    "label": "Doğu Höyüğü'nde ilk yerleşim"
+   },
+   {
+    "value": "18",
+    "label": "Neolitik yerleşim katı"
+   },
+   {
+    "value": "~20 m",
+    "label": "Höyüklerin ovadan yüksekliği"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "7400 BC",
+    "label": "First settlement on the East Mound"
+   },
+   {
+    "value": "18",
+    "label": "Neolithic occupation levels"
+   },
+   {
+    "value": "~20 m",
+    "label": "Height of the mounds above the plain"
+   }
+  ],
+  "photos": 7,
   "featured": true
  },
  {
@@ -938,6 +1992,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_10.jpg?width=800",
   "summary_tr": "Çorum Boğazkale'deki Hattuşa: Hitit başkentinin tarihi, Aslanlı Kapı, Yerkapı tüneli, Büyük Tapınak, Yazılıkaya, giriş ücreti, ziyaret saatleri ve ulaşım.",
   "summary_en": "Hattusa near Boğazkale, Çorum: history of the Hittite capital, the Lion Gate, Yerkapı tunnel, Great Temple, Yazılıkaya, admission, opening hours, directions.",
+  "intro_tr": "Orta Anadolu'nun sert ve rüzgârlı sırtlarında kurulan Hattuşa, Tunç Çağı'nda Mısır ve Babil'le boy ölçüşen Hitit İmparatorluğu'nun başkentiydi. Aslanlı ve Kral kapıları, sfenksli Yerkapı'nın altından geçen taş tünel ve kayalara işlenmiş Yazılıkaya tanrıları, bugün de bu gücün izlerini taşır. Alan 1986'dan beri UNESCO Dünya Mirası Listesi'ndedir.",
+  "intro_en": "Spread across the rugged, wind-swept ridges of central Anatolia, Hattusa was the capital of the Hittite Empire, a Bronze Age power that dealt with Egypt and Babylon as an equal. The Lion and King's Gates, the stone tunnel beneath the sphinx-guarded Yerkapı and the rock-carved gods of Yazılıkaya still speak of that power today. The site has been on UNESCO's World Heritage List since 1986.",
+  "stats_tr": [
+   {
+    "value": "MÖ 17. yy",
+    "label": "Hitit başkenti oluşu"
+   },
+   {
+    "value": "~6 km",
+    "label": "İmparatorluk dönemi surları"
+   },
+   {
+    "value": "25.000+",
+    "label": "Çivi yazılı tablet ve parça"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "17th c. BC",
+    "label": "Becomes the Hittite capital"
+   },
+   {
+    "value": "~6 km",
+    "label": "Imperial-era city walls"
+   },
+   {
+    "value": "25,000+",
+    "label": "Cuneiform tablets and fragments"
+   }
+  ],
+  "photos": 9,
   "featured": true
  },
  {
@@ -965,6 +2050,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6reme%2C_Love_Valley%2C_fairy_chimneys_(11894167096).jpg?width=800",
   "summary_tr": "Göreme Açık Hava Müzesi, peribacaları, Uçhisar, Zelve ve vadileriyle Kapadokya: tarihi, öne çıkan yerleri, güncel bilet ücretleri ve ziyaret saatleri.",
   "summary_en": "Cappadocia's Göreme Open-Air Museum, fairy chimneys, Uçhisar, Zelve and valleys: history, highlights, current ticket prices and opening hours.",
+  "intro_tr": "Erciyes ve Hasandağı'nın püskürttüğü küllerden doğan yumuşak tüf, rüzgâr ve yağmurla binlerce peribacasına, vadiye ve kayalığa dönüştü. İnsanlar da bu kayayı yüzyıllar boyunca evlere, güvercinliklere, manastırlara ve freskli kiliselere oydu. Bugün UNESCO Dünya Mirası olan Göreme Milli Parkı ve Kapadokya Kaya Alanları, doğa ile insan elinin bu kadar iç içe geçtiği ender yerlerden biridir.",
+  "intro_en": "The soft tuff laid down by the ash of Erciyes and Hasandağı has been sculpted by wind and rain into thousands of fairy chimneys, valleys and cliffs. For centuries people hollowed this rock into homes, dovecotes, monasteries and frescoed churches. Today Göreme National Park and the Rock Sites of Cappadocia, a UNESCO World Heritage Site, is one of the rare places where nature and human work are this closely intertwined.",
+  "stats_tr": [
+   {
+    "value": "1985",
+    "label": "UNESCO Dünya Mirası"
+   },
+   {
+    "value": "200+",
+    "label": "Kayaya oyulmuş kilise"
+   },
+   {
+    "value": "4.–13. yy",
+    "label": "Göreme'de manastır yaşamı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1985",
+    "label": "UNESCO World Heritage"
+   },
+   {
+    "value": "200+",
+    "label": "Rock-cut churches"
+   },
+   {
+    "value": "4th–13th c.",
+    "label": "Monastic life at Göreme"
+   }
+  ],
+  "photos": 9,
   "featured": true
  },
  {
@@ -989,6 +2105,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derinkuyu_Underground_City_T%C3%BCrkiye.jpg?width=800",
   "summary_tr": "Nevşehir'deki Derinkuyu Yeraltı Şehri: yaklaşık 85 m derinlik, sürgü taşları, havalandırma bacaları; güncel ücret, saat ve ulaşım rehberi.",
   "summary_en": "Derinkuyu Underground City in Nevşehir: about 85 m deep, with rolling stone doors and ventilation shafts; current fees, hours and travel tips.",
+  "intro_tr": "Kapadokya'nın yumuşak volkanik tüfüne oyulan Derinkuyu, yaklaşık 85 metre derinliğe inen ve binlerce kişiyi barındırabilecek kadar geniş bir yeraltı şehridir. Tüneller, havalandırma bacaları, kilise ve ahır gibi bölümleriyle bu yer, insanların tehlike anında yerin altına nasıl bir yaşam kurduğunu gösterir.",
+  "intro_en": "Cut into Cappadocia's soft volcanic tuff, Derinkuyu descends about 85 metres and was large enough to shelter thousands of people. With its tunnels, ventilation shafts, church and stables, it shows how people built an entire life underground when danger threatened.",
+  "stats_tr": [
+   {
+    "value": "~85 m",
+    "label": "Tahmini derinlik"
+   },
+   {
+    "value": "8 kat",
+    "label": "Ziyarete açık bölüm"
+   },
+   {
+    "value": "~20.000",
+    "label": "Tahmini barındırma kapasitesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "~85 m",
+    "label": "Estimated depth"
+   },
+   {
+    "value": "8 levels",
+    "label": "Open to visitors"
+   },
+   {
+    "value": "~20,000",
+    "label": "Estimated capacity"
+   }
+  ],
+  "photos": 6,
   "featured": true
  },
  {
@@ -1014,6 +2161,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tumulus_of_King_Midas_01.jpg?width=800",
   "summary_tr": "Ankara Polatlı'daki UNESCO Dünya Mirası Gordion: Frig başkentinin tarihi, Midas Tümülüsü, kale kapısı, Gordion Düğümü, ziyaret saatleri ve ulaşım.",
   "summary_en": "Gordion, the UNESCO World Heritage Phrygian capital near Polatlı, Ankara: its history, the Midas Mound, citadel gate, the Gordian Knot, visiting hours and directions.",
+  "intro_tr": "Gordion, Hitit İmparatorluğu'nun çöküşünden sonra yükselen Frig Krallığı'nın başkentiydi. Sakarya Nehri vadisinde, 53 metrelik Midas Tümülüsü'nün gölgesinde, Demir Çağı'nın en etkileyici kale kapısı ve kral mezarları aynı manzarada durur. 2023'te UNESCO Dünya Mirası Listesi'ne giren kent, İskender'in ünlü düğümü kestiği yer olarak da bilinir.",
+  "intro_en": "Gordion was the capital of the Phrygian kingdom that rose after the collapse of the Hittite Empire. In the Sakarya river valley, in the shadow of the 53-metre Midas Mound, the best-preserved Iron Age citadel gate in Anatolia and the tombs of Phrygian rulers share a single landscape. Inscribed on the UNESCO World Heritage List in 2023, it is also the place where Alexander is said to have cut the famous knot.",
+  "stats_tr": [
+   {
+    "value": "53 m",
+    "label": "Midas Tümülüsü'nün yüksekliği"
+   },
+   {
+    "value": "MÖ 740 dolayı",
+    "label": "Tümülüs MM'nin yapımı"
+   },
+   {
+    "value": "MÖ 333",
+    "label": "İskender'in Gordion'a gelişi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "53 m",
+    "label": "Height of the Midas Mound"
+   },
+   {
+    "value": "c. 740 BCE",
+    "label": "Construction of Tumulus MM"
+   },
+   {
+    "value": "333 BCE",
+    "label": "Alexander arrives at Gordion"
+   }
+  ],
+  "photos": 8,
   "featured": false
  },
  {
@@ -1041,6 +2219,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sphinx_Gate%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg?width=800",
   "summary_tr": "Çorum Alaca'daki Alacahöyük: Hitit Sfenksli Kapısı, Hatti kral mezarları, kazı tarihi, müze, ziyaret saatleri ve Hattuşa ile birlikte gezi önerileri.",
   "summary_en": "Alacahöyük near Alaca, Çorum: the Hittite Sphinx Gate, the Hattian royal tombs, excavation history, the museum, visiting hours and tips for combining it with Hattusa.",
+  "intro_tr": "Alacahöyük, Hattuşa'nın kuzeydoğusunda, yaklaşık altı bin yıllık yerleşim tarihini tek bir höyükte toplar. Burada Hatti halkının zengin kral mezarları, Hitit kentinin sfenksli kapısı ve Cumhuriyet'in ilk milli arkeoloji kazısı bir arada durur.",
+  "intro_en": "Alacahöyük, northeast of Hattusa, gathers some six thousand years of settlement in a single mound. The rich royal tombs of the Hattian people, the sphinx gate of a Hittite city and the Republic's first national archaeological excavation all meet here.",
+  "stats_tr": [
+   {
+    "value": "MÖ 4000",
+    "label": "İlk yerleşim (Kalkolitik)"
+   },
+   {
+    "value": "MÖ 2500–2000",
+    "label": "Hatti kral mezarları"
+   },
+   {
+    "value": "MÖ 14.–13. yy",
+    "label": "Sfenksli Kapı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "4000 BCE",
+    "label": "First settlement (Chalcolithic)"
+   },
+   {
+    "value": "2500–2000 BCE",
+    "label": "Hattian royal tombs"
+   },
+   {
+    "value": "14th–13th c. BCE",
+    "label": "The Sphinx Gate"
+   }
+  ],
+  "photos": 8,
   "featured": false
  },
  {
@@ -1066,6 +2275,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Divrigi_complex_DSCF3028.jpg?width=800",
   "summary_tr": "UNESCO mirası Divriği Ulu Camii ve Darüşşifası: Ahmet Şah ve Turan Melek'in 1228-29'da yaptırdığı külliye, Hürrem Şah'ın taçkapıları ve ziyaret rehberi.",
   "summary_en": "UNESCO-listed Divriği Great Mosque and Hospital: the complex built in 1228-29 by Ahmet Shah and Turan Melek, Hürrem Shah's portals and a visitor guide.",
+  "intro_tr": "Divriği'nin yamacında, 13. yüzyılın başında bir bey ile bir hatunun bitişik yaptırdığı cami ve şifahane, Selçuklu taş işçiliğinin en sıra dışı örneği sayılır. Sade iç mekânının dışında, Ahlatlı Hürrem Şah'ın oyduğu taçkapılar neredeyse boşluk bırakmaz; UNESCO bu külliyeyi 1985'te Dünya Mirası Listesi'ne aldı.",
+  "intro_en": "On a slope in Divriği, a mosque and a hospital commissioned side by side by a ruler and his wife in the early 13th century are regarded as the most extraordinary examples of Seljuk stone carving. Behind a plain interior, the portals carved by Hürrem Shah of Ahlat leave almost no surface bare; UNESCO inscribed the complex on the World Heritage List in 1985.",
+  "stats_tr": [
+   {
+    "value": "1228–29",
+    "label": "Kitabeli yapım tarihi"
+   },
+   {
+    "value": "1985",
+    "label": "UNESCO Dünya Mirası"
+   },
+   {
+    "value": "4",
+    "label": "Taçkapı (3 cami, 1 darüşşifa)"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1228–29",
+    "label": "Date on the inscriptions"
+   },
+   {
+    "value": "1985",
+    "label": "UNESCO World Heritage"
+   },
+   {
+    "value": "4",
+    "label": "Portals (3 mosque, 1 hospital)"
+   }
+  ],
+  "photos": 7,
   "featured": false
  },
  {
@@ -1089,6 +2329,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mevlana_M%C3%BCzesi_01.jpg?width=800",
   "summary_tr": "Konya Mevlana Müzesi rehberi: Yeşil Kubbe, Mevlana'nın türbesi, semahane ve derviş hücreleri; Mevlevîliğin tarihi, ücretsiz giriş, ziyaret saatleri ve ulaşım.",
   "summary_en": "Your guide to Konya's Mevlana Museum: the Green Dome, Rumi's tomb, the semahane and dervish cells, the story of the Mevlevi order, free entry, hours and travel.",
+  "intro_tr": "Konya'nın ortasında yükselen turkuaz çinili Yeşil Kubbe, Mevlana Celaleddin Rumi'nin türbesini ve yüzyıllar boyunca Mevlevîliğin merkezi olan dergâhı taşır. 1926'da müzeye dönüştürülen külliye, türbesi, semahanesi, derviş hücreleri ve el yazmalarıyla bugün Türkiye'nin en çok ziyaret edilen müzelerinden biridir.",
+  "intro_en": "Rising in the heart of Konya, the turquoise-tiled Green Dome crowns the tomb of Mevlana Jalaluddin Rumi and the lodge that was the centre of the Mevlevi order for centuries. Turned into a museum in 1926, the complex, with its tomb, ceremonial hall, dervish cells and manuscripts, is now one of the most visited museums in Türkiye.",
+  "stats_tr": [
+   {
+    "value": "1274",
+    "label": "Türbenin yapımı"
+   },
+   {
+    "value": "1207–1273",
+    "label": "Mevlana'nın yaşamı"
+   },
+   {
+    "value": "1926",
+    "label": "Müzeye dönüştürülüş"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1274",
+    "label": "Tomb built"
+   },
+   {
+    "value": "1207–1273",
+    "label": "Rumi's lifetime"
+   },
+   {
+    "value": "1926",
+    "label": "Turned into a museum"
+   }
+  ],
+  "photos": 7,
   "featured": true
  },
  {
@@ -1114,6 +2385,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karahantepe2.jpg?width=800",
   "summary_tr": "Şanlıurfa'daki 11 bin yıllık Karahantepe: T biçimli sütunlar, insan başı oymaları, AB yapısı ve Taş Tepeler Projesi. Tarihi, kazılar ve ziyaret rehberi.",
   "summary_en": "Karahantepe, an 11,000-year-old site near Şanlıurfa: T-shaped pillars, carved human heads, Structure AB and the Taş Tepeler project. History, digs and visitor guide.",
+  "intro_tr": "Tek Tek Dağları Milli Parkı'ndaki kireçtaşı bir sırtta duran Karahantepe, Göbeklitepe ile aynı çağın Taş Tepeler yerleşimlerinden biridir. T biçimli sütunları, anakayaya oyulmuş yapıları ve insan başı betimleriyle, çiftçilikten önceki dünyaya açılan en çarpıcı kapılardan biri sayılır.",
+  "intro_en": "On a limestone ridge in Tek Tek Mountains National Park, Karahantepe is one of the Stone Mounds (Taş Tepeler) settlements of the same age as Göbeklitepe. With its T-shaped pillars, structures cut into bedrock and depictions of human heads, it is one of the most striking windows into the world before farming.",
+  "stats_tr": [
+   {
+    "value": "~MÖ 9400",
+    "label": "Yerleşimin başlangıcı"
+   },
+   {
+    "value": "1997",
+    "label": "Keşif yılı"
+   },
+   {
+    "value": "23 m",
+    "label": "AD yapısının iç çapı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "~9400 BC",
+    "label": "Start of the settlement"
+   },
+   {
+    "value": "1997",
+    "label": "Year of discovery"
+   },
+   {
+    "value": "23 m",
+    "label": "Inner diameter of Structure AD"
+   }
+  ],
+  "photos": 6,
   "featured": false
  },
  {
@@ -1139,6 +2441,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kultepe_Karum_trenches_and_mound_(1993).jpg?width=800",
   "summary_tr": "Kayseri Kültepe-Kaniş: Asur ticaret kolonileri çağının merkezi, 23.500 çivi yazılı tablet, saray ve karum kalıntıları. Ücretsiz giriş, saatler ve ulaşım rehberi.",
   "summary_en": "Kültepe-Kanesh near Kayseri: hub of the Assyrian trading colonies, 23,500 cuneiform tablets, palace and karum remains. Free entry, opening hours and how to get there.",
+  "intro_tr": "Kayseri'nin yaklaşık 20 kilometre kuzeydoğusunda, Erciyes'in eteğindeki ovada yükselen Kültepe, antik adıyla Kaniş, Anadolu'nun yazılı tarihinin başladığı yerdir. Höyükte saraylar, çevresindeki karum denen aşağı şehirde ise Asurlu tüccarların taş döşeli sokaklardaki evleri ve on binlerce çivi yazılı tablet bulundu. 1948'den beri kazılan alan, bugün UNESCO Dünya Mirası Geçici Listesi'nde yer alıyor.",
+  "intro_en": "About 20 kilometres northeast of Kayseri, on the plain beneath Mount Erciyes, Kültepe is ancient Kanesh, the place where Anatolia's written history begins. The mound held palaces, while the lower town around it, known as the karum, yielded the stone-paved streets and houses of Assyrian merchants and tens of thousands of cuneiform tablets. Excavated since 1948, the site is now on UNESCO's World Heritage Tentative List.",
+  "stats_tr": [
+   {
+    "value": "MÖ 20.–18. yy",
+    "label": "Asur ticaret kolonileri çağı"
+   },
+   {
+    "value": "~23.500",
+    "label": "Bugüne dek bulunan tablet ve zarf"
+   },
+   {
+    "value": "1948",
+    "label": "Sistemli kazıların başlangıcı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "20th–18th c. BC",
+    "label": "Assyrian trading colony period"
+   },
+   {
+    "value": "~23,500",
+    "label": "Tablets and envelopes found so far"
+   },
+   {
+    "value": "1948",
+    "label": "Start of systematic excavation"
+   }
+  ],
+  "photos": 7,
   "featured": false
  },
  {
@@ -1164,6 +2497,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Castillo_de_Ankara%2C_Ankara%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_04.jpg?width=800",
   "summary_tr": "Ankara Kalesi: Roma, Bizans, Selçuklu ve Osmanlı izleri taşıyan iç ve dış sur hattı, Akkale, Alaeddin Camii ve kale içi sokaklar. Tarihçe ve ziyaret rehberi.",
   "summary_en": "Ankara Castle: inner and outer walls with Roman, Byzantine, Seljuk and Ottoman traces, Akkale, the Alaeddin Mosque and the lanes inside. History and visitor guide.",
+  "intro_tr": "Ankara'nın tam ortasında, kente hâkim bir tepede yükselen Ankara Kalesi, birbirini sarmalayan iç ve dış sur hattıyla yüzyıllarca kentin kalbi oldu. Surların taşları Roma lahitlerinden ve yazıtlarından devşirilmiştir; kapılarda ve burçlarda Bizans, Selçuklu, İlhanlı ve Osmanlı onarımlarının izleri okunur. Bugün kale içi, eski Ankara evleri, küçük dükkânlar ve kentin en güzel manzaralarıyla yürünerek gezilen canlı bir mahalledir.",
+  "intro_en": "Rising on a hill that commands the middle of Ankara, Ankara Castle was the heart of the city for centuries, ringed by an inner and an outer wall. The stones of the walls were taken from Roman sarcophagi and inscriptions, and the gates and towers carry traces of Byzantine, Seljuk, Ilkhanid and Ottoman repairs. Today the interior is a living neighbourhood to explore on foot, with old Ankara houses, small shops and some of the best views in the city.",
+  "stats_tr": [
+   {
+    "value": "7. yy",
+    "label": "Bugünkü sur hattının oluştuğu dönem"
+   },
+   {
+    "value": "859",
+    "label": "III. Mikhail onarım yazıtı"
+   },
+   {
+    "value": "~350 × 150 m",
+    "label": "İç sur hattının kapladığı alan"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "7th c.",
+    "label": "When today's wall circuit took shape"
+   },
+   {
+    "value": "859",
+    "label": "Inscription of Michael III's repair"
+   },
+   {
+    "value": "~350 × 150 m",
+    "label": "Area of the inner wall circuit"
+   }
+  ],
+  "photos": 7,
   "featured": false
  },
  {
@@ -1189,6 +2553,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/hacibektash_1_lxcn1l",
   "summary_tr": "Hacı Bektaş Veli'nin türbesi ve dergâhı.",
   "summary_en": "The tomb and lodge of Haji Bektash Veli.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1215,6 +2584,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6bekli_Tepe%2C_Urfa.jpg?width=800",
   "summary_tr": "Şanlıurfa'daki Göbeklitepe: 11.000 yılı aşkın T biçimli dikilitaşlar, A–D yapıları, kazı tarihi, güncel giriş ücreti, ziyaret saatleri ve ulaşım rehberi.",
   "summary_en": "Göbekli Tepe in Şanlıurfa: T-shaped pillars over 11,000 years old, Enclosures A–D, excavation history, current admission fees, opening hours and directions.",
+  "intro_tr": "Şanlıurfa'nın kuzeydoğusunda, Harran Ovası'na bakan bir tepede yükselen Göbeklitepe, avcı-toplayıcıların yaklaşık 11.500 yıl önce diktiği T biçimli dev taşlarıyla insanlığın bilinen en eski anıtsal yapılarını barındırır. Hayvan kabartmalarıyla süslü bu çemberler, Neolitik dönemin nasıl başladığına dair bildiklerimizi kökten sorgulatmıştır. 2018'den bu yana UNESCO Dünya Mirası Listesi'ndedir.",
+  "intro_en": "Rising on a ridge north-east of Şanlıurfa and overlooking the Harran Plain, Göbekli Tepe holds some of humanity's oldest known monumental buildings: giant T-shaped pillars raised by hunter-gatherers around 11,500 years ago. Its circles of animal-carved stones have forced archaeologists to rethink how the Neolithic began. It has been a UNESCO World Heritage Site since 2018.",
+  "stats_tr": [
+   {
+    "value": "MÖ 9600",
+    "label": "En eski anıtsal yapılar"
+   },
+   {
+    "value": "5,5 m",
+    "label": "Merkezî dikilitaşların yüksekliği"
+   },
+   {
+    "value": "~9 ha",
+    "label": "Höyüğün kapladığı alan"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "9600 BC",
+    "label": "Earliest monumental buildings"
+   },
+   {
+    "value": "5.5 m",
+    "label": "Height of the central pillars"
+   },
+   {
+    "value": "~9 ha",
+    "label": "Area covered by the mound"
+   }
+  ],
+  "photos": 7,
   "featured": true
  },
  {
@@ -1240,6 +2640,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_da%C4%9F%C4%B1_1.jpg?width=800",
   "summary_tr": "Kral I. Antiokhos'un 2.150 metredeki tümülüsü ve dev tanrı heykelleriyle Nemrut Dağı: tarihi, terasları, gün doğumu, güncel ücret, saatler ve ulaşım.",
   "summary_en": "Mount Nemrut, King Antiochus I's tumulus with colossal gods at 2,150 m: history, terraces, sunrise, current ticket prices, opening hours and transport.",
+  "intro_tr": "Doğu Toroslar'da, Fırat'a bakan 2.150 metrelik bir zirvede, Kommagene Kralı I. Antiokhos'un kendisi için yaptırdığı kutsal alan yükselir. Kırma taşlardan yığılmış dev tümülüsün üç yanındaki teraslarda tanrılarla yan yana oturan kral heykelleri ve yere düşmüş dev başlar, Pers ve Yunan dünyalarının eşsiz bir karışımını sergiler. 1987'den beri UNESCO Dünya Mirası olan Nemrut, gün doğumu ve gün batımıyla da ünlüdür.",
+  "intro_en": "On a 2,150-metre summit of the Eastern Taurus overlooking the Euphrates stands the sanctuary that King Antiochus I of Commagene built for himself. On the terraces around a huge tumulus of crushed stone, statues of the king enthroned beside the gods and their fallen colossal heads display a unique blend of the Persian and Greek worlds. A UNESCO World Heritage Site since 1987, Nemrut is also famous for its sunrises and sunsets.",
+  "stats_tr": [
+   {
+    "value": "MÖ 1. yy",
+    "label": "Yapım dönemi"
+   },
+   {
+    "value": "2.150 m",
+    "label": "Zirve yüksekliği"
+   },
+   {
+    "value": "~50 m",
+    "label": "Tümülüs yüksekliği"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1st c. BC",
+    "label": "Date of construction"
+   },
+   {
+    "value": "2,150 m",
+    "label": "Summit altitude"
+   },
+   {
+    "value": "~50 m",
+    "label": "Height of the tumulus"
+   }
+  ],
+  "photos": 8,
   "featured": true
  },
  {
@@ -1264,6 +2695,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_city_of_Harran_Ruins_-_Sanliurfa.jpg?width=800",
   "summary_tr": "Şanlıurfa Harran: Emevi başkenti, Sin kültünün kenti, Ulu Cami, kale ve konik kubbeli evleriyle binlerce yıllık tarih; güncel saatler ve ulaşım rehberi.",
   "summary_en": "Harran near Şanlıurfa: Umayyad capital, city of the moon-god Sin, with a Great Mosque, castle and conical-domed houses; current hours and how to get there.",
+  "intro_tr": "Şanlıurfa'nın 44 km güneyinde, Harran Ovası'nın ortasında yer alan Harran, Mezopotamya'nın en eski yerleşimlerinden biridir. Asur'un son başkenti, Emevilerin başkenti, Sabii inancının merkezi ve ünlü bir bilim ocağı olan kentte bugün Ulu Cami kalıntıları, kale, surlar ve konik kubbeli evler görülür.",
+  "intro_en": "Set in the middle of the Harran Plain, 44 km south of Şanlıurfa, Harran is one of Mesopotamia's oldest settlements. Last capital of Assyria, capital of the Umayyads, centre of the Sabian faith and a renowned seat of learning, the city today shows the ruins of the Great Mosque, a castle, walls and conical-domed houses.",
+  "stats_tr": [
+   {
+    "value": "MÖ ~6000",
+    "label": "En eski yerleşim buluntuları"
+   },
+   {
+    "value": "744-750",
+    "label": "Emevilerin başkenti"
+   },
+   {
+    "value": "1979",
+    "label": "Kümbet evlerin sit ilanı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "c. 6000 BC",
+    "label": "Earliest settlement finds"
+   },
+   {
+    "value": "744-750",
+    "label": "Umayyad capital"
+   },
+   {
+    "value": "1979",
+    "label": "Beehive houses declared a protected site"
+   }
+  ],
+  "photos": 8,
   "featured": false
  },
  {
@@ -1288,6 +2750,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ZeugmaMuseum3.jpg?width=800",
   "summary_tr": "Gaziantep Zeugma Mozaik Müzesi: Çingene Kızı, Okeanos ve Tethys mozaikleri, bronz Mars heykeli, Belkıs'taki antik Zeugma ve güncel ziyaret bilgileri.",
   "summary_en": "Gaziantep's Zeugma Mosaic Museum: the Gypsy Girl, Oceanus and Tethys mosaics, the bronze Mars statue, ancient Zeugma at Belkis and current visitor information.",
+  "intro_tr": "Gaziantep'in Şehitkamil ilçesindeki müze, Fırat kıyısındaki antik Zeugma'nın villalarından kurtarılan taban mozaiklerini, duvar resimlerini ve heykelleri bir araya getirir. Çingene Kızı'nın bakışı, Okeanos ile Tethys'in deniz sahnesi ve bronz Mars heykeli, Roma çağının zenginliğini bugüne taşıyan başlıca eserlerdir.",
+  "intro_en": "The museum in Gaziantep's Şehitkamil district brings together the floor mosaics, wall paintings and statues rescued from the villas of ancient Zeugma on the Euphrates. The gaze of the Gypsy Girl, the sea scene of Oceanus and Tethys, and the bronze statue of Mars carry the wealth of the Roman age into the present.",
+  "stats_tr": [
+   {
+    "value": "2011",
+    "label": "Ziyarete açılış"
+   },
+   {
+    "value": "30.000 m²",
+    "label": "Toplam alan"
+   },
+   {
+    "value": "2.448 m²",
+    "label": "Mozaik yüzeyi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "2011",
+    "label": "Opened to visitors"
+   },
+   {
+    "value": "30,000 m²",
+    "label": "Total area"
+   },
+   {
+    "value": "2,448 m²",
+    "label": "Mosaic surface"
+   }
+  ],
+  "photos": 8,
   "featured": false
  },
  {
@@ -1314,6 +2807,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": null,
   "summary_tr": "Çin Seddi'nden sonra dünyanın en uzun bazalt taş surları.",
   "summary_en": "The world's longest basalt stone walls after the Great Wall of China.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1339,6 +2837,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/mardin_1_gfz32a",
   "summary_tr": "Mezopotamya ovasına bakan teraslar üzerine kurulu sarı taşlı şehir.",
   "summary_en": "A golden stone city built on terraces overlooking the Mesopotamian plain.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1364,6 +2867,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/dara_1_wmwauw",
   "summary_tr": "Mezopotamya sınırında Bizans'ın önemli askeri üssü.",
   "summary_en": "Important Byzantine military base on the Mesopotamian border.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1390,6 +2898,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/samsat_1_zlr1ip",
   "summary_tr": "Kommagene Krallığı'nın önemli bir kenti.",
   "summary_en": "An important city of the Commagene Kingdom.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1415,6 +2928,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/karakus_1_jf8nyh",
   "summary_tr": "Kommagene kraliyet ailesinin mezarı üzerine inşa edilmiş anıtsal tümülüs.",
   "summary_en": "A monumental tumulus built over the tomb of the Commagene royal family.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1440,6 +2958,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AniCathedral.JPG?width=800",
   "summary_tr": "Kars'taki Ani Ören Yeri: Bagratlı başkenti, katedrali, kiliseleri ve Ebu'l-Menuçehr Camii ile güncel giriş ücreti, ziyaret saatleri ve ulaşım rehberi.",
   "summary_en": "Ani near Kars: the Bagratid Armenian capital, its cathedral, churches and the Mosque of Manuchihr, with current entrance fees, opening hours and directions.",
+  "intro_tr": "Kars'ın 42 kilometre doğusunda, Arpaçay'ın oyduğu derin vadinin kenarındaki üçgen bir platoda Orta Çağ'ın en etkileyici kent kalıntılarından biri uzanır. 10. ve 11. yüzyıllarda Ermeni Bagratlı Krallığı'nın başkenti olan, ardından Bizans, Selçuklu, Şeddadi ve Gürcü yönetimleri altında İpek Yolu'nun önemli bir kavşağı olarak yaşayan Ani; surları, kiliseleri, camileri ve sarayıyla 2016'dan beri UNESCO Dünya Mirası Listesi'ndedir.",
+  "intro_en": "Some 42 km east of Kars, on a triangular plateau above the deep gorge of the Arpaçay (Akhurian) River, lie some of the most haunting urban ruins of the Middle Ages. Capital of the Armenian Bagratid kingdom in the 10th and 11th centuries, then a major Silk Road crossroads under Byzantine, Seljuk, Shaddadid and Georgian rule, Ani – with its walls, churches, mosques and palace – has been a UNESCO World Heritage Site since 2016.",
+  "stats_tr": [
+   {
+    "value": "961",
+    "label": "Bagratlı başkenti oluşu"
+   },
+   {
+    "value": "~5 km",
+    "label": "Surların uzunluğu"
+   },
+   {
+    "value": "~250 ha",
+    "label": "Dünya Mirası alanı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "961",
+    "label": "Becomes the Bagratid capital"
+   },
+   {
+    "value": "~5 km",
+    "label": "Length of the city walls"
+   },
+   {
+    "value": "~250 ha",
+    "label": "World Heritage property"
+   }
+  ],
+  "photos": 9,
   "featured": true
  },
  {
@@ -1466,6 +3015,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/akdamar_1_xynydj",
   "summary_tr": "Van Gölü'ndeki adacıkta yükselen 10.",
   "summary_en": "A 10th century Armenian church rising on a small island in Lake Van.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1491,6 +3045,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/cavustepe_1_b7leok",
   "summary_tr": "M.Ö.",
   "summary_en": "A Urartu Kingdom fortress from the 8th century BC.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1514,6 +3073,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishakpa%C5%9Fa_sarayiii.jpg?width=800",
   "summary_tr": "Ağrı Doğubayazıt'taki İshak Paşa Sarayı: taçkapıları, haremi, camisi ve türbesiyle tarihçesi; güncel giriş ücreti, ziyaret saatleri ve ulaşım rehberi.",
   "summary_en": "Ishak Pasha Palace in Doğubayazıt: its carved portals, harem, mosque and tomb, with history, current entrance fees, opening hours and directions.",
+  "intro_tr": "Doğubayazıt'ın birkaç kilometre güneydoğusunda, ovaya hâkim bir yamaca kurulan İshak Paşa Sarayı, Osmanlı'nın 18. yüzyıldan kalan en görkemli sivil yapılarından biridir. Harem kapısındaki kitabeye göre 1784'te Çıldıroğulları ailesinden İshak Paşa tarafından tamamlanan külliye; avluları, haremi, camisi, türbesi ve olağanüstü taş işçiliğiyle karşısındaki Ağrı Dağı kadar etkileyicidir.",
+  "intro_en": "A few kilometres southeast of Doğubayazıt, on a hillside commanding the plain, Ishak Pasha Palace is one of the most magnificent civil buildings to survive from the 18th-century Ottoman world. Completed in 1784 by Ishak Pasha of the Çıldıroğulları family, according to the inscription above its harem gate, the complex – with its courtyards, harem, mosque, tomb and extraordinary stone carving – is as striking as Mount Ararat across the valley.",
+  "stats_tr": [
+   {
+    "value": "1784",
+    "label": "Kitabedeki bitiş tarihi"
+   },
+   {
+    "value": "115 × 50 m",
+    "label": "Külliyenin boyutları"
+   },
+   {
+    "value": "~7.600 m²",
+    "label": "Kapladığı alan"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1784",
+    "label": "Completion date in the inscription"
+   },
+   {
+    "value": "115 × 50 m",
+    "label": "Size of the complex"
+   },
+   {
+    "value": "~7,600 m²",
+    "label": "Area covered"
+   }
+  ],
+  "photos": 3,
   "featured": false
  },
  {
@@ -1542,6 +3132,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/van_kalesi_1_bhfb3a",
   "summary_tr": "Gölün kıyısında yükselen Urartu kaya kalesi.",
   "summary_en": "Urartu rock fortress rising by the lake.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1568,6 +3163,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/ahlat_1_zfky2a",
   "summary_tr": "Dünyanın en büyük Selçuklu mezarlığı.",
   "summary_en": "The world's largest Seljuk cemetery.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1593,6 +3193,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/dogubayazit_1_edi7wp",
   "summary_tr": "Ağrı Dağı'nın eteklerinde tarihi şehir kalıntıları.",
   "summary_en": "Historical city ruins at the foot of Mount Ararat.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1616,6 +3221,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumela_From_Across_Valley.JPG?width=800",
   "summary_tr": "Trabzon Maçka'daki Sümela Manastırı: kayaya oyulmuş kilisesi, fresk katmanları ve tarihçesiyle güncel giriş ücreti, ziyaret saatleri ve ulaşım rehberi.",
   "summary_en": "Sumela Monastery near Trabzon: its rock-cut church, layered frescoes and long history, plus current entrance fees, opening hours and how to get there.",
+  "intro_tr": "Altındere Vadisi'nin ormanlı yamaçlarında, vadi tabanından yaklaşık 300 metre yukarıda bir kaya oyuğuna yerleşen Sümela, Karadeniz'in en çarpıcı manzaralarından birini sunar. Rivayete göre 4. yüzyılın sonunda kurulan ve Trabzon İmparatorluğu döneminde altın çağını yaşayan manastır; kayaya oyulmuş kilisesi, katman katman freskleri ve uçurum boyunca dizilen balkonlu yapılarıyla yüzyıllara yayılan bir inanç ve mimarlık hikâyesi anlatır.",
+  "intro_en": "Set into a rock hollow some 300 metres above the floor of the forested Altındere Valley, Sumela offers one of the most dramatic sights on the Black Sea coast. Founded, according to tradition, in the late 4th century and at its height under the Empire of Trebizond, the monastery tells a story of faith and architecture spanning centuries through its cave church, layered frescoes and balconied buildings lined along the cliff.",
+  "stats_tr": [
+   {
+    "value": "MS 386",
+    "label": "Geleneksel kuruluş tarihi"
+   },
+   {
+    "value": "~1.200 m",
+    "label": "Deniz seviyesinden yükseklik"
+   },
+   {
+    "value": "~300 m",
+    "label": "Vadi tabanından yükseklik"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "AD 386",
+    "label": "Traditional founding date"
+   },
+   {
+    "value": "~1,200 m",
+    "label": "Above sea level"
+   },
+   {
+    "value": "~300 m",
+    "label": "Above the valley floor"
+   }
+  ],
+  "photos": 4,
   "featured": true
  },
  {
@@ -1642,6 +3278,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/trabzon_1_o3l7rm",
   "summary_tr": "13.",
   "summary_en": "A Byzantine church from the 13th century.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1670,6 +3311,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/sinop_1_c4wxii",
   "summary_tr": "Karadeniz'in en iyi doğal limanına sahip antik kent.",
   "summary_en": "Ancient city with the best natural harbor on the Black Sea.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1695,6 +3341,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/safranbolu_1_knrsjq",
   "summary_tr": "Osmanlı konut mimarisinin en iyi korunmuş örneği.",
   "summary_en": "The best preserved example of Ottoman residential architecture.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1722,6 +3373,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/amasya_1_qjucaa",
   "summary_tr": "Yeşilırmak vadisine hakim kaya kalesi.",
   "summary_en": "A rock fortress dominating the Yeşilırmak valley.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1750,6 +3406,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/amisos_1_pc7n3d",
   "summary_tr": "Karadeniz'in en eski Yunan kolonilerinden biri.",
   "summary_en": "One of the oldest Greek colonies on the Black Sea.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1775,6 +3436,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kastamonu_1_rwwnvy",
   "summary_tr": "Kasabanın üzerinde yükselen tarihi kale.",
   "summary_en": "The historic castle rising above the town.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1803,6 +3469,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Letoon_Temple_Area_2019.jpg?width=800",
   "summary_tr": "Letoon rehberi: Leto, Apollon ve Artemis tapınakları, nymphaeum, üç dilli yazıt, güncel giriş ücreti, ziyaret saatleri ve Xanthos ile birleşik rota.",
   "summary_en": "Letoon guide: the temples of Leto, Apollo and Artemis, the nymphaeum, the trilingual inscription, current ticket prices, hours and a combined route with Xanthos.",
+  "intro_tr": "Letoon, Likya Birliği'nin ortak kutsal alanıydı ve Leto ile çocukları Apollon ile Artemis'e adanmıştı. Yan yana dizili üç tapınağı, sular altında kalan nymphaeum'u ve Likçe'nin çözülmesine yardım eden üç dilli yazıtıyla bölgenin dinî yüzünü gösterir. 1988'de, 4 km kuzeydeki Likya başkenti Xanthos ile birlikte UNESCO Dünya Mirası Listesi'ne girdi.",
+  "intro_en": "Letoon was the common sanctuary of the Lycian League, dedicated to Leto and her children Apollo and Artemis. Its three temples side by side, its flooded nymphaeum and a trilingual inscription that helped decipher Lycian show the religious face of the region. It was inscribed on the UNESCO World Heritage List in 1988 together with the Lycian capital Xanthos, 4 km to the north.",
+  "stats_tr": [
+   {
+    "value": "1988",
+    "label": "UNESCO Dünya Mirası (Xanthos ile birlikte)"
+   },
+   {
+    "value": "MÖ 7. yy",
+    "label": "Kült izlerinin başlangıcı"
+   },
+   {
+    "value": "3",
+    "label": "Yan yana tapınak: Leto, Artemis, Apollon"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1988",
+    "label": "UNESCO World Heritage (with Xanthos)"
+   },
+   {
+    "value": "7th c. BC",
+    "label": "Earliest traces of the cult"
+   },
+   {
+    "value": "3",
+    "label": "Adjacent temples: Leto, Artemis, Apollo"
+   }
+  ],
+  "photos": 5,
   "featured": false
  },
  {
@@ -1831,6 +3528,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/olympos_2_abv3ed",
   "summary_tr": "Likya'nın en büyük antik kentlerinden biri.",
   "summary_en": "One of the major cities of Lycia.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1859,6 +3561,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/elaiussa_3_dg9xlz",
   "summary_tr": "Kilikya kıyısında yarımada üzerinde kurulu Roma ve Bizans kenti.",
   "summary_en": "A Roman and Byzantine city built on a peninsula on the Cilician coast.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1886,6 +3593,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/nysa_3_rrwy3t",
   "summary_tr": "Maiandros vadisinde kurulu Helenistik kent.",
   "summary_en": "A Hellenistic city in the Maeander valley.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1912,6 +3624,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/tralles_1_fiepnt",
   "summary_tr": "Güçlü surları ve \"Üç Gözler\" adıyla bilinen Roma kemerleriyle ünlü antik kent.",
   "summary_en": "An ancient city famed for its strong walls and the Roman arches known as the \"Three Eyes\".",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1936,6 +3653,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnesia_Stadium.jpg?width=800",
   "summary_tr": "Aydın Germencik'teki Menderes Magnesiası: Hermogenes'in Artemis Tapınağı, antik dünyanın en etkileyici stadyumlarından biri, agora, güncel ücret, saatler ve ulaşım.",
   "summary_en": "Magnesia on the Maeander in Aydın's Germencik: Hermogenes' Temple of Artemis, one of antiquity's great stadiums, the agora, with current prices, hours and travel.",
+  "intro_tr": "Menderes Ovası'nın kuzey kıyısında, Gümüşdağ'ın eteğinde kurulan Magnesia, Hellenistik dönemde Artemis Leukophryene'nin kutsal kenti ve Ionia'nın en gösterişli yarış merkezlerinden biriydi. Mimar Hermogenes'in tasarladığı Artemis Tapınağı bütün antik dünyada ün saldı; yaklaşık 30.000 kişilik stadyum bugün de Anadolu'nun en iyi korunmuş yarış alanlarından biri olarak yerinde duruyor.",
+  "intro_en": "Set on the northern edge of the Maeander plain at the foot of Mount Gümüşdağ, Magnesia was the sacred city of Artemis Leukophryene and one of Ionia's grandest centres of athletic games in the Hellenistic age. The Temple of Artemis designed by the architect Hermogenes became famous across the ancient world, and its stadium of roughly 30,000 spectators still stands among the best-preserved in Anatolia.",
+  "stats_tr": [
+   {
+    "value": "~30.000",
+    "label": "Stadyumun tahmini seyirci kapasitesi"
+   },
+   {
+    "value": "~67 × 40 m",
+    "label": "Artemis Tapınağı'nın ölçüsü"
+   },
+   {
+    "value": "26.000 m²",
+    "label": "Agoranın alanı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "~30,000",
+    "label": "Estimated stadium capacity"
+   },
+   {
+    "value": "~67 × 40 m",
+    "label": "Size of the Temple of Artemis"
+   },
+   {
+    "value": "26,000 m²",
+    "label": "Area of the agora"
+   }
+  ],
+  "photos": 7,
   "featured": true
  },
  {
@@ -1962,6 +3710,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/alabanda_1_ubegnj",
   "summary_tr": "Karya bölgesinin önemli antik kenti.",
   "summary_en": "An important ancient city of Caria.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -1988,6 +3741,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/alinda_3_xxcgrg",
   "summary_tr": "Karia bölgesinin dağlık yamacına kurulu antik kent.",
   "summary_en": "An ancient city on a mountain slope in Caria.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2014,6 +3772,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/euromos_1_u1kuzk",
   "summary_tr": "Türkiye'nin en iyi korunmuş Zeus tapınaklarından birine ev sahipliği yapar.",
   "summary_en": "Home to one of the best-preserved Temples of Zeus in Türkiye.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2040,6 +3803,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/labranda_1_jlvzvh",
   "summary_tr": "Muğla'nın dağlarında Zeus Labraundos kutsal alanı.",
   "summary_en": "The sanctuary of Zeus Labraundos in the mountains of Muğla.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2067,6 +3835,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/herakleia_3_qufsru",
   "summary_tr": "Bafa Gölü kıyısında kayalık dağların eteklerinde kurulu antik kent.",
   "summary_en": "An ancient city at the foot of rocky mountains on the shore of Lake Bafa.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2095,6 +3868,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/iassos_2_dbpvpd",
   "summary_tr": "Yarımada üzerine kurulu antik balıkçı ve ticaret kenti.",
   "summary_en": "An ancient fishing and trading town built on a peninsula.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2122,6 +3900,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/keramos_2_p29zyu",
   "summary_tr": "Adını çömlek üretimiyle ün kazanmış Karya kentidir.",
   "summary_en": "A Carian city whose name comes from its renowned pottery production.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2149,6 +3932,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kaunos_3_n6ey0p",
   "summary_tr": "Dalyan nehri kıyısında kayaya oyulmuş tapınak cepheli kaya mezarlarıyla ünlü antik liman kenti.",
   "summary_en": "An ancient harbour city on the Dalyan river, famous for its rock-cut tombs with temple façades.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2176,6 +3964,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kadyanda_1_lft6xz",
   "summary_tr": "Fethiye yakınlarındaki dağlık alanda kurulu Likya kenti.",
   "summary_en": "A Lycian city in the mountains near Fethiye.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2202,6 +3995,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/pinara_3_uj8tkm",
   "summary_tr": "Ksanthos ve Letoon'un yakınındaki önemli Likya kenti.",
   "summary_en": "Part of the Xanthos–Letoon area.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2229,6 +4027,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/tlos_1_jeutyb",
   "summary_tr": "Likya'nın altı büyük kentinden biri ve en eski yerleşimlerden biri.",
   "summary_en": "One of the six great cities of Lycia and one of its oldest settlements.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2255,6 +4058,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kibyra_3_ar4wid",
   "summary_tr": "Kibyratlar Birliği'nin başkenti ve Pisidya'nın en büyük kentlerinden biri.",
   "summary_en": "Capital of the Cibyratic League and one of the largest cities of the region.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2281,6 +4089,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kremna_3_kpnz8s",
   "summary_tr": "Toros Dağları'nın sarp kayalıklarında Roma askeri kolonisi.",
   "summary_en": "A Roman military colony on the steep cliffs of the Taurus Mountains.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2307,6 +4120,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/adada_1_ck6ro5",
   "summary_tr": "Yüksek dağlarda konumlanan Pisidya kenti.",
   "summary_en": "A Pisidian city set high in the mountains.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2334,6 +4152,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/antiocheia_2_nyfg51",
   "summary_tr": "Aziz Pavlus'un ilk vaaz verdiği Hristiyan topluluklarından birinin bulunduğu yer.",
   "summary_en": "Site of one of the first Christian communities to which St Paul preached.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2360,6 +4183,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/olba_1_d3vson",
   "summary_tr": "Zeus Olbios'a adanmış tapınağı ve helenistik kulesiyle ünlü Dağlık Kilikya kenti.",
   "summary_en": "A city of Rough Cilicia famed for its temple of Zeus Olbios and Hellenistic tower.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2386,6 +4214,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/uzuncaburc_1_fdvkho",
   "summary_tr": "Dağlık Kilikya'nın en iyi korunmuş antik kentlerinden Diocaesarea.",
   "summary_en": "Diocaesarea, one of the best-preserved ancient cities of Rough Cilicia.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2413,6 +4246,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/soli_1_huquxg",
   "summary_tr": "Dilbozukluk anlamına gelen \"solecism\" kelimesinin doğduğu antik liman kenti.",
   "summary_en": "The ancient harbour city that gave us the word \"solecism\" (a grammatical error).",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2441,6 +4279,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/aigeai_3_qjawiw",
   "summary_tr": "Kilikya'nın önemli antik liman kenti.",
   "summary_en": "An important ancient harbour city of Cilicia.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2467,6 +4310,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/pessinus_1_jzdc9o",
   "summary_tr": "Kibele kültünün doğduğu kutsal Frig kenti.",
   "summary_en": "The sacred Phrygian city where the cult of Cybele was born.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2494,6 +4342,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/metropolis_2_hrjalv",
   "summary_tr": "İzmir yakınlarında Helenistik dönem kenti.",
   "summary_en": "A Hellenistic city near İzmir.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2521,6 +4374,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/klaros_2_dio4pe",
   "summary_tr": "Apollon'a adanmış kutsal kehanet merkezi.",
   "summary_en": "A sacred oracle of Apollo and a rival of Delphi, where prophecies were given in an underground chamber.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2548,6 +4406,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/notion_1_huzqq8",
   "summary_tr": "Kolophon'un liman kenti olarak hizmet veren İyon yerleşimi.",
   "summary_en": "An Ionian settlement that served as the harbour of Colophon.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2576,6 +4439,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/erythrai_1_orkw2t",
   "summary_tr": "12 İyon kentinden biri.",
   "summary_en": "One of the twelve Ionian cities.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2603,6 +4471,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/phokaia_1_ucr06a",
   "summary_tr": "Akdeniz'i keşfeden Foçalı denizcilerin yurdu.",
   "summary_en": "Home of the Phocaean sailors who explored the Mediterranean; the settlers who founded Marseille set out from here.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2630,6 +4503,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/klazomenai_1_jzhppt",
   "summary_tr": "Filosof Anaksagoras'ın doğduğu 12 İyon kentinden biri.",
   "summary_en": "One of the twelve Ionian cities and birthplace of the philosopher Anaxagoras.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2657,6 +4535,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/smyrna_2_faenbe",
   "summary_tr": "Modern İzmir'in altında yatan antik kent.",
   "summary_en": "The ancient city lying beneath modern İzmir.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2684,6 +4567,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/aigai_1_liqkw3",
   "summary_tr": "Aiol bölgesinin antik kenti.",
   "summary_en": "An ancient city of Aeolis with a temple of Zeus and a theatre.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2711,6 +4599,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/thyateira_3_q0cgel",
   "summary_tr": "Yeni Ahit'te adı geçen yedi kiliseden biri.",
   "summary_en": "One of the seven churches mentioned in the New Testament.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2738,6 +4631,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/philadelphia_2_jmtlbi",
   "summary_tr": "Yeni Ahit'in yedi kilisesinden biri.",
   "summary_en": "One of the seven churches of the New Testament.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2765,6 +4663,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kyme_1_cqmmej",
   "summary_tr": "Aiol Birliği'nin en büyük kenti ve Hesiodos'un babasının doğduğu yer.",
   "summary_en": "The largest city of the Aeolian League and the hometown of Hesiod's father.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2792,6 +4695,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/myrina_1_hlnful",
   "summary_tr": "Pişmiş toprak heykelcikleriyle dünyaca ünlü Aiol kenti.",
   "summary_en": "An Aeolian city world-famous for its terracotta figurines.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2819,6 +4727,37 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanctuary_of_Asclepius%2C_Pergamon.jpg?width=800",
   "summary_tr": "Bergama Asklepion rehberi: Galenos'un şifa tapınağı, Via Tecta, yuvarlak tapınak, tedavi merkezi ve tiyatro; tarihi, giriş ücreti, saatler ve ulaşım.",
   "summary_en": "Guide to the Asklepion of Pergamon: Galen's healing sanctuary, the Via Tecta, round temple, treatment centre and theatre; history, tickets, hours and transport.",
+  "intro_tr": "Pergamon'un hemen eteğindeki küçük bir vadide kurulan Asklepion, antik dünyanın en saygın şifa merkezlerinden biriydi. Hastalar burada kutsal suyla yıkanır, rüyalarını yorumlatır, diyet ve yürüyüşle tedavi olurdu; hekim Galenos da bu çevrede yetişti. Bugün gördüğümüz yapıların çoğu, 2. yüzyılda Roma imparatorlarının desteğiyle kazandığı görkemli hâlin kalıntılarıdır.",
+  "intro_en": "Tucked into a small valley below Pergamon, the Asklepion was one of the most respected healing sanctuaries of the ancient world. Patients bathed in sacred water, had their dreams interpreted and followed diets and walks; the physician Galen grew up in this setting. Most of what we see today belongs to its 2nd-century heyday under the Roman emperors.",
+  "stats_tr": [
+   {
+    "value": "MÖ 4. yy",
+    "label": "Kutsal alanın kuruluşu"
+   },
+   {
+    "value": "~820 m",
+    "label": "Kenti Asklepion'a bağlayan Via Tecta"
+   },
+   {
+    "value": "MS 129",
+    "label": "Galenos'un doğum yılı (Pergamon)"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "4th c. BC",
+    "label": "Founding of the sanctuary"
+   },
+   {
+    "value": "~820 m",
+    "label": "Via Tecta linking the city to the Asklepion"
+   },
+   {
+    "value": "AD 129",
+    "label": "Birth of Galen in Pergamon"
+   }
+  ],
+  "photos": 6,
   "featured": false
  },
  {
@@ -2845,6 +4784,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/adramytteion_3_cs4kkr",
   "summary_tr": "Edremit Körfezi'ndeki antik liman kenti.",
   "summary_en": "An ancient harbour city on the Gulf of Edremit.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2872,6 +4816,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/alexandreia_2_hna5oa",
   "summary_tr": "İskender'in generallerinden Antigonos tarafından kurulan liman kenti.",
   "summary_en": "A harbour city founded by Antigonus, one of Alexander's generals.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2899,6 +4848,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/nikaia_2_wt4iyl",
   "summary_tr": "MS 325'te İznik Konsili'nin toplandığı tarihi kent.",
   "summary_en": "The historic city where the Council of Nicaea met in AD 325 and set out the core beliefs of Christianity.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2926,6 +4880,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/prusias_1_vulyhd",
   "summary_tr": "Batı Karadeniz'in antik Bitinya kenti.",
   "summary_en": "An ancient Bithynian city in the western Black Sea region.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2954,6 +4913,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/amastris_1_ynpcau",
   "summary_tr": "Pontus'un önemli antik liman kenti.",
   "summary_en": "An important ancient harbour city on the Black Sea.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -2979,6 +4943,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": null,
   "summary_tr": "Pompeius tarafından kurulan ve Karadeniz'in iç kesimlerini kontrol eden Roma kenti.",
   "summary_en": "A Roman city founded by Pompey to control the Black Sea hinterland.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -3005,6 +4974,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/neokaisareia_1_ciwmlb",
   "summary_tr": "Pontus bölgesinin önemli Roma kenti.",
   "summary_en": "An important Roman city of Pontus and hometown of the 3rd-century bishop Gregory Thaumaturgus (the Wonderworker).",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -3030,6 +5004,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": null,
   "summary_tr": "Kommagene Krallığı'nın yazlık başkenti.",
   "summary_en": "The summer capital of the Kingdom of Commagene.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -3056,6 +5035,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/perre_1_le3o0f",
   "summary_tr": "Kaya mezarları ve kaya kilisesiyle ünlü Kommagene bölgesi kenti.",
   "summary_en": "A city of the Commagene region famous for its rock tombs.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -3084,6 +5068,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kelenderis_1_cpeqzl",
   "summary_tr": "Kilikya kıyısındaki antik liman kenti.",
   "summary_en": "An ancient harbour city on the Cilician coast.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  },
  {
@@ -3110,6 +5099,11 @@ window.ANATOLIA_SITES_DATA = [
   "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kastabala_3_gaxcy7",
   "summary_tr": "Ceyhan Nehri kıyısında kurulu Hierapolis Kastabala olarak da bilinen antik kent.",
   "summary_en": "An ancient city on the Ceyhan river, also known as Hierapolis Kastabala.",
+  "intro_tr": null,
+  "intro_en": null,
+  "stats_tr": null,
+  "stats_en": null,
+  "photos": 0,
   "featured": false
  }
 ];

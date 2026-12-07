@@ -92,6 +92,9 @@ const out = YERLER.map(y => {
     image,
     summary_tr: c ? c.tr.seoDescription : firstSentence(y.aciklama),
     summary_en: c ? c.en.seoDescription : firstSentence(ACK_EN[y.id] || ''),
+    intro_tr: c ? c.tr.heroIntro : null, intro_en: c ? c.en.heroIntro : null,
+    stats_tr: c ? c.tr.stats.slice(0, 3) : null, stats_en: c ? c.en.stats.slice(0, 3) : null,
+    photos: c && c.photos ? 1 + (c.photos.gallery || []).length + Object.keys(c.photos.monuments || {}).length : 0,
     rank: FAMOUS.includes(slug) ? FAMOUS.indexOf(slug) : 999,
   };
 });

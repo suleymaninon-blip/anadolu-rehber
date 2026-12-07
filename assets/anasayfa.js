@@ -45,7 +45,7 @@
       tab_visual: 'Visual Selection (24)', tab_full: 'Full Index (118)', all_regions: 'All 7 Regions',
       atlas_kicker: 'GEOGRAPHIC ATLAS', atlas_title: 'Explore by Region & Proximity',
       atlas_all: 'All Anatolia', atlas_aegean: 'Aegean', atlas_lycia: 'Lycia & Pamphylia', atlas_tas: 'Taş Tepeler',
-      mag_kicker: 'FLAGSHIP MONOGRAPH', mag_btn: 'Read Full Monograph', mag_title: 'Magnesia on the Maeander',
+      mag_kicker: 'GUIDE OF THE WEEK', mag_btn: 'Read the Guide', mag_title: 'Magnesia on the Maeander',
       mag_desc: 'Discover the architectural genius of Hermogenes, the sacred precinct of Artemis Leucophryene and one of the largest marble stadiums of antiquity.',
       mag_v1: '400 BCE', mag_s1: 'Refounded', mag_v2: '~30,000', mag_s2: 'Stadium Seats', mag_s3: 'From Ephesus',
       sea_kicker: 'SEASONAL CURATION', sea_title: 'When to Walk Anatolia',
@@ -94,7 +94,7 @@
       tab_visual: 'Görsel Seçki (24)', tab_full: 'Tam Dizin (118)', all_regions: 'Tüm 7 Bölge',
       atlas_kicker: 'COĞRAFİ ATLAS', atlas_title: 'Bölge ve Yakınlığa Göre Keşfet',
       atlas_all: 'Tüm Anadolu', atlas_aegean: 'Ege', atlas_lycia: 'Likya & Pamfilya', atlas_tas: 'Taş Tepeler',
-      mag_kicker: 'ÖNE ÇIKAN REHBER', mag_btn: 'Rehberi Oku', mag_title: 'Menderes Magnesiası',
+      mag_kicker: 'HAFTANIN REHBERİ', mag_btn: 'Rehberi Oku', mag_title: 'Menderes Magnesiası',
       mag_desc: 'Mimar Hermogenes’in dehasını, Artemis Leukophryene’nin kutsal alanını ve antik dünyanın en büyük mermer stadyumlarından birini keşfedin.',
       mag_v1: 'MÖ 400', mag_s1: 'Yeniden kuruluş', mag_v2: '~30.000', mag_s2: 'Stadyum kapasitesi', mag_s3: 'Efes’e uzaklık',
       sea_kicker: 'MEVSİMLERE GÖRE', sea_title: 'Anadolu’yu Ne Zaman Gezmeli?',
@@ -136,9 +136,25 @@
     document.querySelectorAll('[data-i18n]').forEach(el => { const v = t(el.getAttribute('data-i18n')); if (typeof v === 'string') el.textContent = v; });
     document.getElementById('hero-search').placeholder = t('search_hero');
     document.getElementById('index-search').placeholder = t('search_idx');
-    document.getElementById('magnesia-flagship-link').href = siteUrl(SITES.find(s => s.slug === 'magnesia') || {}) || '#index-118';
+    renderFeatured();
     const note = document.getElementById('ready-note'); if (note) note.textContent = t('ready_note')(READY);
     renderSites(); renderSaved(); renderMapMarkers();
+  }
+
+  // Haftanın rehberi: fotoğrafı bol, hazır rehberler arasından her hafta (pazartesi) sıradaki
+  const FEAT_POOL = SITES.filter(s => s.ready && s.photos >= 5 && s.stats_tr);
+  const weekNo = Math.floor((Date.now() / 86400000 + 3) / 7); // 1 Ocak 1970 perşembe; +3 ile hafta pazartesi başlar
+  const FEAT = FEAT_POOL.length ? FEAT_POOL[weekNo % FEAT_POOL.length] : SITES.find(s => s.slug === 'magnesia');
+  function renderFeatured() {
+    if (!FEAT) return;
+    const tr = currentLang === 'tr';
+    document.getElementById('feat-title').textContent = nameOf(FEAT);
+    document.getElementById('feat-desc').textContent = (tr ? FEAT.intro_tr : FEAT.intro_en) || (tr ? FEAT.summary_tr : FEAT.summary_en);
+    document.getElementById('feat-stats').innerHTML = ((tr ? FEAT.stats_tr : FEAT.stats_en) || []).map(x =>
+      `<div><div class="font-serif-display text-2xl text-olive">${esc(x.value)}</div><div class="text-[10px] uppercase tracking-wider text-stone">${esc(x.label)}</div></div>`).join('');
+    const img = document.getElementById('feat-img'); const u = photo(FEAT.slug, 1200);
+    if (u && img.src !== u) img.src = u; img.alt = nameOf(FEAT);
+    document.getElementById('magnesia-flagship-link').href = siteUrl(FEAT) || '#index-118';
   }
 
   function switchView(view) {
