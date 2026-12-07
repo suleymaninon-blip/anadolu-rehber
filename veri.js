@@ -808,7 +808,7 @@ const KOORDINATLAR = {
   '4':[37.9200,29.1233],'5':[37.5300,27.2700],'6':[37.3800,27.2500],
   '7':[38.4800,28.0500],'8':[37.6600,27.2900],'9':[39.4900,26.3400],
   '10':[39.0567,29.6458],'11':[37.8394,29.1072],'12':[37.3300,28.0600],
-  '13':[36.6900,27.3700],'14':[38.1800,26.7900],'15':[38.9500,26.3700],
+  '13':[36.6900,27.3700],'14':[38.1800,26.7900],'15':[38.1085,27.1392],
   '16':[39.9573,26.2388],'17':[41.0082,28.9784],'18':[40.1828,29.0614],
   '19':[40.3800,27.8900],'20':[40.1500,27.9500],
   '21':[36.9400,31.1700],'22':[36.2600,29.3200],'23':[36.3500,29.3200],
@@ -1054,41 +1054,41 @@ Bugün 2. yüzyıldan kalma sütunlar hâlâ ayakta. Köylüler yüzyıllardır 
 Antik tarihçi Tacitus, MS 60 dolayında kenti yıkan büyük depremden sonra Laodikeia'nın Roma'dan yardım istemeden kendi gücüyle yeniden kurulduğunu aktarır. Zengin bir ticaret kenti için bu, gururun da ötesinde bir özgüven göstergesiydi.
 
 Bugün kazılar, kentin neden böyle bir özgüvene sahip olduğunu gösteriyor: anıtsal caddeler, devasa stadyum, iki tiyatro ve görkemli bir kilise.` },
-'13': { baslik: 'Güzelliğin Bedeli', icerik: `Knidos'un en büyük hazinesi antik dünyanın ilk çıplak kadın heykeli Afrodit'ti. Praksiteles'in eseri, banyoya girmek üzere olan tanrıçayı gösteriyordu.
+'13': { baslik: 'Güzelliğin Bedeli', icerik: `Knidos'un en büyük hazinesi, antik dünyanın ilk çıplak kadın tanrıça heykeli sayılan Afrodit'ti. Praksiteles'in eseri, banyoya girmek üzere olan tanrıçayı gösteriyordu.
 
-Rivayete göre bu heykeli gece tapınağa giren biri öptü — dudak izi sabah görüldü. Bu dedikodu bütün antik dünyaya yayıldı ve Knidos daha da ünlendi.
+Rivayete göre bir gece tapınağa gizlice giren biri heykele âşık oldu ve onu öptü; sabah heykelde bir iz görüldü. Bu dedikodu bütün antik dünyaya yayıldı ve Knidos daha da ünlendi.
 
-Bir denizci heykele o kadar çok baktı ki sonunda denize atlayarak kendini öldürdü. Güzelliğin bedeli bu muydu?` },
-'14': { baslik: 'Şarabın Tanrısına Adanmış Kent', icerik: `Dionysos şarap tanrısıydı, şairlerin hamisiydi. Teos ona o kadar bağlıydı ki şehrin sikkesinde hep üzüm salkımı vardı.
+Başka bir rivayete göre bir denizci heykele o kadar uzun baktı ki sonunda kendini denize attı. Güzelliğin bedeli bu muydu?` },
+'14': { baslik: 'Şarabın Tanrısına Adanmış Kent', icerik: `Dionysos şarap tanrısıydı, şairlerin hamisiydi. Teos ona o kadar bağlıydı ki kent, tanrının görkemli tapınağı ve şenlikleriyle ünlendi; kentin sikkelerinde ise efsanevi grifon yer alırdı.
 
-Şair Anakreon burada doğdu. "Yaşarken yaşa" diyordu. Onun adını taşıyan şiir formu "anakreontik" bugün hâlâ kullanılır.
+Şair Anakreon burada doğdu. Derler ki 'yaşarken yaşa' diyen bir şairdi; adını taşıyan 'anakreontik' şiir türü bugün hâlâ kullanılır.
 
-Teos aynı zamanda en güçlü oyuncu ve müzisyen loncasının merkeziydi. Eğlencenin kutsal sayıldığı nadir kentlerden biriydi.` },
-'15': { baslik: 'Zeytinliklere Gömülen Şehir', icerik: `Kolophon bir zamanlar 12 İyon kenti arasındaydı. Düşünür Xenophanes burada doğdu; "Tanrılar insanlar gibi değildir, onları biz hayal ediyoruz" dedi.
+Teos aynı zamanda oyuncu ve müzisyenlerin loncasının merkeziydi. Eğlencenin kutsal sayıldığı nadir kentlerden biriydi.` },
+'15': { baslik: 'Zeytinliklere Gömülen Şehir', icerik: `Kolophon bir zamanlar on iki İon kenti arasındaydı. Düşünür Xenophanes burada doğdu; insanların tanrıları kendi suretlerinde tasarladığını söyleyen ilk düşünürlerden biri olarak anılır.
 
 Sonra liman kenti Notion yükseldi, Kolophon geriledi. Zeytinlikler eski sokakların üzerine büyüdü.
 
-Halk arasında şöyle denir: Her ilkbahar zeytinlikler çiçek açtığında toprak altından müzik sesi gelir — Kolophon'un unutulmuş şairleri hâlâ söylüyor.` },
+Halk arasında şöyle denir: Her ilkbahar zeytinlikler çiçek açtığında toprak altından müzik sesi gelir; Kolophon'un unutulmuş şairleri hâlâ söylüyor.` },
 '17': { baslik: 'Rüyada Kurulan Şehir', icerik: `Bir anlatıya göre İmparator Konstantinos yeni başkentini ararken bir rüya gördü: Yaşlı, yorgun bir kadın gözlerinin önünde genç ve güzel bir kıza dönüştü. İmparator bu rüyayı, eski Byzantion'un yeniden doğup yeni bir başkent olacağının işareti saydı ve kenti büyüterek kendi adıyla yeniden kurdu.
 
 Konstantinopolis yüzyıllar boyunca Akdeniz dünyasının en büyük ve en zengin kentlerinden biri oldu. Theodosius'un kara surları bin yıl boyunca karadan gelen hiçbir kuşatmaya geçit vermedi; 1453'te Fatih Sultan Mehmed ancak dev toplarla bu surlarda gedik açabildi.
 
 Bir başka rivayete göre Osmanlı askerleri Ayasofya'ya girdiğinde mihrapta ayin yöneten rahipler, ellerinde kutsal kaplarla duvarın içine çekilip kayboldu. Halk arasında, bir gün duvarın yeniden açılacağı ve yarım kalan ayinin tamamlanacağı anlatılır.` },
-'18': { baslik: 'Osman\'ın Rüyası', icerik: `Osman Gazi bir gece uyurken rüya gördü: Göğsünden bir ağaç çıktı, büyüdü, gölgesi tüm dünyayı kapladı. Altından ırmaklar aktı.
+'18': { baslik: 'Osman\'ın Rüyası', icerik: `Osmanlı kuruluş anlatısına göre Osman Gazi bir gece rüyasında göğsünden bir ağacın çıktığını, bu ağacın büyüyüp gölgesiyle dünyayı kapladığını ve köklerinin altından ırmaklar aktığını gördü. Rüyayı yorumlayan âlim, soyundan büyük bir devletin çıkacağını söyledi.
 
-Rüyayı yorumlayan âlim dedi ki: "Soyundan büyük bir devlet çıkacak."
+Anlatıya göre Osman Gazi Bursa'yı alamadan öldü, ancak şehir alındığında oraya gömülmeyi vasiyet etmişti. Oğlu Orhan Gazi şehri fethetti ve babasını vasiyet ettiği yere defnetti.
 
-Osman Gazi Bursa'yı alamadan öldü. Ama vasiyeti açıktı: "Bursa alındığında buraya gömün." Oğlu Orhan şehri fethetti ve babasını vasiyet ettiği yere gömdü.` },
-'19': { baslik: 'Yedi Harikadan Biri', icerik: `Antik dünyada yedi harika vardı ve Kyzikos'taki Zeus Tapınağı bunlardan biriydi. Sütunları tek parça beyaz mermerden yonulmuştu. "Bir başka diyardan getirildi sanırsınız" diye yazılmış antik kaynaklarda.
+Ulu Cami'nin kendi menkıbesi ise yirmi kubbeyle ilgilidir: Sultan Bayezid zaferin ardından yirmi cami yaptırmayı adar, ancak Emir Sultan'ın önerisiyle tek bir camiyi yirmi kubbeyle örter. Böylece Bursa, hem devletin doğduğu şehir hem de Osmanlı'nın ilk büyük camisinin şehri olarak anılır.` },
+'19': { baslik: 'Dünyanın Sekizinci Harikası', icerik: `Antik dünyanın yedi harikası bilinir, ama Kyzikos'ta yükselen tapınak için yüzyıllar boyunca hep aynı söz söylenmiştir: bu yapı bir harikadır. Bizanslı vakanüvis Ioannes Malalas tapınağı harikalardan biri olarak anar; bugün de halk arasında 'dünyanın sekizinci harikası' denir.
 
-Kyzikos yarımadası fırtınalarda adaya dönüşürdü. Sakinler buna alışmıştı — hem kara hem deniz insanıydılar.
+Kapıdağ bir zamanlar bir adaydı; kent de bir ada kentiydi. Zamanla anakarayla birleşti ve sakinleri hem kara hem deniz insanı oldu. Kentin kuruluş mitinde de deniz vardır: Argonautlar, geceleyin yanlışlıkla kral Kyzikos'u öldürür.
 
-Bugün tapınaktan yalnızca birkaç kaide kaldı. Dünyanın yedi harikasından biri bu kadar sessizce yok oldu.` },
-'20': { baslik: 'Perslerin Gözü', icerik: `Daskyleion Perslerin Anadolu'ya baktığı pencereydi. Büyük Kral'ın gözü, kulağı, eli buradaydı.
+Bugün tapınaktan geriye yalnızca temeller, kaide parçaları ve kazıda çıkarılan devasa sütun parçaları kaldı. Dünyanın en büyük tapınaklarından biri bu kadar sessizce yok olmuştur; ama kazılar sürdükçe parçalar birer birer yerine oturuyor.` },
+'20': { baslik: 'Perslerin Gözü', icerik: `Daskyleion, Perslerin Anadolu'ya baktığı pencereydi. Büyük Kral'ın gözü, kulağı ve eli burada olduğu söylenir; satrap, uzak başkentin sözünü bu ovaya taşırdı.
 
-Kazılarda bulunan Aramice yazılı mühürler bürokrasinin ne kadar gelişmiş olduğunu gösteriyor. Binlerce tablet, binlerce işlem kaydı.
+Kazılarda bulunan Aramice yazılı mühür baskıları, bürokrasinin ne kadar gelişmiş olduğunu gösterir: vergiler, yazışmalar, belgeler bu mühürlerle onaylanırdı.
 
-En ilginç bulgu bir kapı tokmaklığı: İki hayvan figürü birbirini yiyor. Arkeologlar bunu "güçlünün zayıfı yuttuğu düzenin simgesi" olarak yorumluyor.` },
+Bu anlatı yer yer efsane tadındadır; ama göl kıyısındaki bu höyüğün gerçekten Büyük Kral'ın Anadolu'daki idari merkezi olduğu, kazılarla doğrulanmış bir gerçektir.` },
 '21': { baslik: 'Hiçbir Zaman Susmayan Sahne', icerik: `Aspendos Tiyatrosu'nun akustiği bir efsanedir: anlatılana göre sahnenin ortasında fısıldanan bir söz en üst sıradaki seyirciye kadar ulaşır. Mimar Zenon'un bu sesi nasıl yakaladığını kimse tam olarak bilmez.
 
 Rivayete göre Zenon bir yarışmada ikinci olmuş, yenilgiyi kabullenemeyip kendini sahneden aşağı atmıştı. Kral onun tiyatrosunu gördüğünde pişman oldu, çünkü bu yapı yarışmayı kazanan eserden çok daha güzeldi.
@@ -1114,21 +1114,21 @@ Bayram günlerinde tiyatroda 15.000 kişi toplanırdı; coşku, dua, müzik ve k
 Büyük bir kıtlık sırasında limana buğday yüklü bir gemi geldi. Nikolaos kaptandan halk için buğday istedi ve ona şöyle dedi: 'Verdiğin miktarı İskenderiye'ye varınca eksiksiz bulacaksın.' Kaptan buğdayı verdi ve gerçekten de yükünü eksiksiz buldu.
 
 Nikolaos öldükten sonra aziz ilan edildi. Myralılara göre ruhu her zaman kentinde kaldı; Noel Baba diye tanıdığımız hediye getiren yaşlı adamın hikâyesi de burada başlar.` },
-'28': { baslik: 'Suyun Hiç Kesilmediği Çeşme', icerik: `Sagalassos'ta Antoninler Çeşmesi'nden hâlâ su akıyor. 2000 yıl önce inşa edilen bu çeşme depremlere, yağmalara rağmen suyu kesmedi.
+'28': { baslik: 'Suyun Hiç Kesilmediği Çeşme', icerik: `Sagalassos'ta Antoninler Çeşmesi'nin simgesel bir yeri vardır: kentin meydanında, yüksek dağların ortasında akan su, bu yerin hayatta olduğunun işareti sayılır.
 
-Efsanelere göre bu su kutsal bir kaynaktan geliyor. Apollon'un dokunduğu yerden fışkırıyor.
+Anlatılana göre bu su, kutsal bir kaynaktan gelir ve Apollon'un dokunduğu yerden fışkırır. Yöre halkı yüzyıllardır bu kaynağı kutsal sayar.
 
-Gerçek şu ki Roma mühendisliği o kadar mükemmeldi ki su kanalları hâlâ işliyor. Sagalassos'u Türkiye'nin en iyi korunmuş antik kentlerinden biri yapan da bu.` },
-'29': { baslik: 'Kartalların Yuvası', icerik: `Arykanda dağın yamacına yapışmış gibiydi. Kurucuları buraya kaçmak için değil, görmek için çıkmışlardı — vadiye hâkim bu noktadan hem denizi hem dağı izliyorlardı.
+Gerçek ise daha ilginç: çeşme depremlerle yıkılmış, sonra kazı ekibinin parçaları birleştirmesiyle yeniden ayağa kalkmıştır. Roma mühendisliğinin su kanallarıyla yerleşimi besleme becerisi, kentin bu kadar uzun yaşamasının nedenlerinden biridir.` },
+'29': { baslik: 'Kartalların Yuvası', icerik: `Arykanda dağın yamacına yapışmış gibiydi. Kurucuları buraya kaçmak için değil, görmek için çıkmışlardı; vadiye hâkim bu noktadan hem denizi hem dağı izliyorlardı.
 
-Arykanda'nın en büyük sırrı borçlarıydı: Bu kent sürekli borçlanıyordu. Büyük festivaller, büyük yapılar, büyük harcamalar.
+Anlatılana göre Arykanda'nın en büyük sırrı borçlarıydı: Kent sürekli borçlanıyordu. Büyük festivaller, büyük yapılar, büyük harcamalar.
 
 Bugün ormana gömülmüş kalıntılarını ziyaret edenler şunu fark ediyor: Tiyatro hâlâ mükemmel. Belki Arykanda borcunu taşlara ödedi.` },
-'30': { baslik: 'Kanyon\'un Üzerindeki Şehir', icerik: `Selge'ye gitmek için önce Köprülü Kanyon'u geçmek gerekir. Bu derin vadinin üzerinden geçen antik taş köprü hâlâ ayaktadır — iki bin yıldır sular altında kalmamış.
+'30': { baslik: 'Kanyon\'un Üzerindeki Şehir', icerik: `Selge'ye gitmek için önce Köprülü Kanyon'un derin vadisini geçmek gerekir. Vadinin üzerinden geçen antik taş köprüler yüzyıllardır ayaktadır; sular onları bugüne kadar götürememiştir.
 
-Selgeliler o kadar savaşçıydı ki İskender bile onlardan çekinmişti. Kendi kanunlarını koymuş, kendi sikkelerini basmışlardı. Romalılar onları "özgür Selgeliler" diye çağırdı.
+Selgeliler, dağlı savaşçıları olarak ünlüydü. Kendi yasalarını koymuşlar, kendi sikkelerini basmışlardı; İskender'le dost olmuş, Roma altında da özerkliklerini korumuşlardı. Romalılar onları özgür kent olarak tanırdı.
 
-Zeus Tapınağı'nın sütunları bugün koyun sürülerinin arasında duruyor. Tarih ile günlük hayat bu kadar iç içe geçmiş başka yer az bulunur.` },
+Bugün tapınağın kalıntıları köy evleriyle iç içe duruyor. Tarih ile günlük hayat bu kadar yakın olan başka yer az bulunur.` },
 '31': { baslik: 'İskender\'in Kış Konaklığı', icerik: `M.Ö. 334, kış ayları. Büyük İskender Phaselis'e geldi. Şehrin kapıları açıldı, büyük hediyeler verildi. İskender kışı burada geçirmeye karar verdi.
 
 Phaselis'in üç limanı vardı: Biri kuzeye, biri güneye, biri doğuya bakıyordu. Rüzgâra göre liman değiştirilirdi. Bu akıllıca tasarım kenti antik dünyanın en önemli ticaret noktalarından biri yaptı.
@@ -1275,11 +1275,11 @@ Günlerce tartışıldı. Sonunda "İsa hem insan hem tanrı" kararı çıktı. 
 
 Bugün o konsilin yapıldığı kiliseden çok az şey kaldı. Ama o binada alınan karar iki milyar insanı hâlâ etkiliyor.` },
 
-'12': { baslik: 'Köy ile Tarihin Buluşması', icerik: `Stratonikeia'nın en tuhaf özelliği şu: Antik tiyatro ve tapınak üzerine bir Osmanlı köyü kurulmuş. Villalar antik sütunların arasında, tiyatro sahnesinde çocuklar oynuyor.
+'12': { baslik: 'Aşkın Bedeli: Stratonike\'nin Hikâyesi', icerik: `Kentin adı, Seleukos kralı I. Antiokhos'un eşi Stratonike'den gelir. Antik yazarların anlattığına göre Stratonike önce Antiokhos'un babası Seleukos'un eşiydi. Genç Antiokhos, üvey annesine duyduğu aşkı kimseye söyleyemedi ve gün geçtikçe hastalıktan eriyip gitti.
 
-Kenti kuran Seleukos, adını üvey annesinden almıştı. Oğlu ona âşık olmuş, hastalıktan ölüme gidiyordu. Baba, oğlunun yaşaması için karısını ona verdi.
+Hekim, prensin derdinin Stratonike'yi görünce hızlanan nabzından anladı. Seleukos oğlunun yaşaması için karısını ona vermeye razı oldu ve Antiokhos'u hem tahtın ortağı hem de Stratonike'nin eşi yaptı. Bu hikâye antik dünyanın en çok anlatılan saray öykülerinden biri oldu.
 
-Bu yasak aşk antik kaynakların en çok anlattığı hikâyelerden biridir. Taşlar çürüdü, köy kuruldu — ama isim kaldı.` },
+Ölümsüz aşk anlatısı kentin kimliğine öylesine işledi ki Stratonikeia bugün hâlâ ‘gladyatörler ve ölümsüz aşkların kenti’ diye anılıyor.` },
 '53': { baslik: 'Fırat\'ın Geçidi', icerik: `Samosata, Fırat Nehri'nin en önemli geçit noktasıydı. Kim bu şehri tutarsa doğudan batıya geçen kervanları tutardı.
 
 Kommagene Krallığı bu stratejik konumu sonuna kadar kullandı. Hem Romalılardan hem Partlardan vergi aldı — iki süper güç arasında ustalıkla denge kurdu.
@@ -1610,7 +1610,7 @@ const UNLULER = {
   ],
   '18': [
     {isim:'Osman Gazi',unvan:'Osmanlı Devleti Kurucusu',donem:'1258–1326',ozet:'Osmanlı Devleti\'nin kurucusu. Bursa\'yı fethedemeyen Osman Gazi, ölüm döşeğinde şehrin düşeceğini oğluna müjdeledi.',foto:'https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_osmangazi_bdadwv'},
-    {isim:'Orhan Gazi',unvan:'Osmanlı Padişahı',donem:'1281–1362',ozet:'Bursa\'yı fetheden ikinci Osmanlı hükümdarı. Ulu Cami\'nin temelini attı, ilk Osmanlı sikkesini kestirdi.',foto:'https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_orhangazi_ez8chf'},
+    {isim:'Orhan Gazi',unvan:'Osmanlı Padişahı',donem:'1281–1362',ozet:'Bursa\'yı fetheden ikinci Osmanlı hükümdarı; Bursa\'da Orhan Gazi Camii ve külliyesini yaptırdı, ilk Osmanlı sikkesini kestirdi.',foto:'https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_orhangazi_ez8chf'},
   ],
   '22': [
     {isim:'Aziz Nikolaos',unvan:'Din Adamı',donem:'M.S. 270–343',ozet:'Noel Baba geleneğinin kaynağı olan piskoposun Patara\'da doğduğu rivayet edilir. Yoksullara altın dağıtmasıyla efsaneleşti.',foto:'https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_nikolaos_etspex'},
@@ -1923,7 +1923,7 @@ const UNLULER_DETAY = {
   },
   'Orhan Gazi': {
     sozler: ['Adil ol; adalet tahtın temelidir.'],
-    eserler: ['Bursa\'yı fethetti (1326) — ilk Osmanlı başkenti','İlk Osmanlı sikkesini kestirdi','İlk düzenli Osmanlı ordusunu (yaya ve müsellem) kurdu','Ulu Cami\'nin temellerini attı','İznik ve İzmit\'i fethetti'],
+    eserler: ['Bursa\'yı fethetti (1326) — ilk Osmanlı başkenti','İlk Osmanlı sikkesini kestirdi','İlk düzenli Osmanlı ordusunu (yaya ve müsellem) kurdu','Bursa\'da Orhan Gazi Külliyesi\'ni yaptırdı (1339)','İznik ve İzmit\'i fethetti'],
   },
   'Büyük İskender': {
     sozler: ['Başka dünyalar olsaydı onları da fethederdim.','Sonunda, önemli olan ne kadar yaşadığın değil, nasıl yaşadığındır.','Ben acıdan değil, fırsatı kaçırmaktan korkarım.','Yenilmez olduğuma inanıyorum; ama şans hâlâ benim yanımda.'],
