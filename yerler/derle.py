@@ -109,7 +109,7 @@ def main():
             html = tpl.render(noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=ui["nav"], url=url, url_tr=BASE + page_path("tr", slug),
                               url_en=BASE + page_path("en", slug), path_tr=page_path("tr", slug), path_en=page_path("en", slug),
                               og_image=og, hero=hero, side_photos=side, mon_photos=mon, credits=credits, coords=coords,
-                              unesco=seed.get("unesco"), nearby=nearby, home=BASE + ("/" if lang == "tr" else "/?lang=en"),
+                              unesco=data.get("unesco", seed.get("unesco")), nearby=nearby, home=BASE + ("/" if lang == "tr" else "/?lang=en"),
                               jsonld=json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/"))
             out = OUT / page_path(lang, slug).strip("/") / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
