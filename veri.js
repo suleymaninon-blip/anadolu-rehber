@@ -989,16 +989,16 @@ Halk arasında Mevlana'nın sesi diye bilinen bir çağrı vardır: "Gel, gel, n
 İlk Hristiyanlar ise bu coğrafyaya başka bir gözle baktı. Anlatılara göre zulümden kaçan inananlar peribacalarını ve kayalıkları oyarak kiliseler, manastırlar kurdu; tehlike anında sığınmak için toprağın altına Derinkuyu gibi yeraltı şehirleri kazdı.
 
 Kapadokya onlar için yalnızca bir barınak değil, inançlarını yaşattıkları kutsal bir yurt oldu.` },
-'25': { baslik: 'Kimsenin Fethedemediği Şehir', icerik: `M.Ö. 333'te Büyük İskender Anadolu'yu fethediyordu. Her şehir ya teslim oluyor ya da kısa sürede düşüyordu. Ta ki Termessos'a gelene dek.
+'25': { baslik: 'Kimsenin Fethedemediği Şehir', icerik: `MÖ 333'te Büyük İskender Anadolu'yu fethediyordu. Her şehir ya teslim oluyor ya da kısa sürede düşüyordu. Ta ki Termessos'a gelene dek.
 
-Dağın tepesinde, 1665 metre yükseklikte kurulmuş bu Pisidya kenti surlarına güveniyordu. İskender ordusuyla dar geçide girdi — Termessoslular yukarıdan kaya ve ok yağdırdı. Kayıplar çok fazlaydı. İskender kuşatmayı kaldırıp gitti.
+Güllük Dağı'nın yamacında kurulmuş bu Pisidya kenti surlarına ve dağına güveniyordu. Anlatıya göre İskender ordusuyla dar geçide girdi; Termessoslular yukarıdan kaya ve ok yağdırdı. Kayıplar çok fazlaydı ve İskender kuşatmayı kaldırıp gitti.
 
-"Kartalların yuvası" diye anılan bu şehri hiçbir düşman alamadı. Bugün ormana gömülmüş kalıntılar arasında dolaşırken o gururlu dağ kentinin izlerini hissedebilirsiniz.` },
-'23': { baslik: 'İki Kez Yanan Şehir', icerik: `Persler Xanthos'un kapısına dayandığında Likalılar teslim olmayı reddetti. Yenilmek yerine kendi şehirlerini yaktılar — kadınlarını, çocuklarını, hazinelerini ateşe verdiler. Sonra Perslere karşı son savaşa çıktılar ve hepsi öldü.
+"Kartal yuvası" diye anılan bu kenti hiçbir düşman alamadı. Bugün ormana gömülmüş kalıntılar arasında dolaşırken o gururlu dağ kentinin izlerini hissedebilirsiniz.` },
+'23': { baslik: 'İki Kez Yanan Kent', icerik: `Persler Xanthos'un kapısına dayandığında Likyalılar teslim olmayı reddetti. Kadınlarını, çocuklarını ve değerli eşyalarını akropole topladılar, akropolü ateşe verdiler ve sonra büyük yeminler ederek son savaşa çıktılar. Erkeklerin hiçbiri sağ kalmadı.
 
-Yıllar sonra Xanthos yeniden kuruldu. M.Ö. 42'de Roma iç savaşı sırasında Brutus'un ordusu şehri kuşattı. Xanthos'lular yine aynı şeyi yaptı — şehri yakıp son savaşa çıktılar.
+Yüzyıllar sonra Xanthos yeniden kuruldu. MÖ 42'de Roma iç savaşı sırasında Brutus'un ordusu kenti kuşattığında Xanthoslular yine aynı yolu seçti: kenti yakıp son savaşa çıktılar. Plutarkhos, Brutus'un kenti kurtarmaya çalıştığını anlatır; yine de çok azı sağ kalabildi.
 
-İki kez toplu direniş, iki kez külden diriliş. Bu trajik cesaret efsanesi antik kaynaklarda "Xanthos ruhu" olarak geçer.` },
+İki kez toplu direniş, iki kez külden diriliş: Xanthos bugün hâlâ Anadolu'nun direniş hikâyelerinin başında anılır.` },
 '50': { baslik: 'Siyah Surların Efsanesi', icerik: `Diyarbakır'ın siyah bazalt surları için şöyle denir: "Bu taşlar Nemrut'un cehenneminden getirildi." Gerçekte ise bu volkanik taşlar milyonlarca yıl önce Karacadağ'dan aktı.
 
 Evliya Çelebi 17. yüzyılda buraya geldiğinde "Cin ve devlerin inşa etmiş olmasından başka açıklaması yoktur" diye yazmış. Çünkü bazı taşlar o dönemin teknolojisiyle taşınamayacak kadar büyüktür.
@@ -1019,11 +1019,11 @@ Bugün Sümela'ya tırmanan herkesin aklına aynı soru gelir: Böylesine dik bi
 Büyük İskender bir gün onu ziyarete gitti. "Diyojen, senden ne istersen yerine getireyim" dedi. Diyojen başını kaldırdı: "Güneşimin önünden çekil yeter."
 
 İskender dönüp giderken "Ben İskender olmasaydım, Diyojen olmak isterdim" dedi. Diyojen'in mezarı Sinop'ta, doğduğu kenttedir.` },
-'48': { baslik: 'İbrahim\'in Yurdu', icerik: `Üç büyük dinin kutsal kitabı da aynı şeyi söyler: İbrahim Harran'da yaşadı. Tevrat'a göre babası onu buraya götürdü, Kuran'a göre putperest düzene karşı çıktı ve buradan Kenan'a göç etti.
+'48': { baslik: 'İbrahim\'in Yurdu', icerik: `Tevrat'a göre İbrahim'in babası Terah, ailesini Ur'dan alıp Kenan'a gitmek üzere yola çıktı ve Harran'da yerleşti. İbrahim yetmiş beş yaşındayken Tanrı'nın çağrısıyla buradan Kenan'a göç etti. Kuran'da Harran adı geçmez; ancak İslam geleneği İbrahim'i Urfa ve Harran bölgesiyle ilişkilendirir ve putperest düzene karşı çıkışını bu coğrafyaya yerleştirir.
 
-Harran'ın konik damlı evleri bugün hâlâ ayakta. Bu sivri kubbeler yazın serinletici, kışın ısı tutucu — binlerce yıllık bilgeliğin mimarisi.
+Harran'ın konik kubbeli evleri bugün hâlâ ayaktadır. Bu sivri kubbeler yazın serinletici, kışın ısı tutucudur; yüzyılların bilgisini taşıyan bir mimari geleneğin ürünüdür.
 
-Harran aynı zamanda dünyanın ilk üniversitesine ev sahipliği yaptı. 9. yüzyılda Harran Okulu'nda Yunan felsefesi Arapça'ya çevrildi — bu çeviriler olmasa Aristoteles Avrupa'ya ulaşamayacaktı.` },
+Harran aynı zamanda ünlü bir okula ev sahipliği yaptı. 9. yüzyılda Harran Okulu'nun bilginleri Yunanca ve Süryanice eserleri Arapça'ya çevirdi; bu çeviri hareketi, antik felsefe ve bilimin sonraki dünyalara ulaşmasında önemli bir halka oldu.` },
 '2': { baslik: 'Afrodit\'in Kenti', icerik: `Anlatılana göre güzellik tanrıçası Afrodit, Anadolu'yu baştan başa dolaştıktan sonra Babadağ'ın eteğindeki bu verimli ovayı gördü ve 'İşte benim kentim bu olsun' dedi.
 
 Afrodisyas'ın en büyük hazinesi, tapınağında duran tanrıçanın heykeliydi. Önü kabartmalarla bezeli, sütun gibi dik duran bu kült heykeli başka hiçbir kentte görülmeyen bir Afrodit'ti; kopyaları uzak diyarlara kadar yayıldı ve hacılar onu görmek için yollara düştü.
@@ -1039,21 +1039,21 @@ Thales'in ve ondan sonra gelen Miletli düşünürlerin sorduğu soru, Batı fel
 Gerçekte bugün gezdiğimiz Priene, MÖ 4. yüzyılda dik açılı sokakları, merkezî agorası ve düzenli bloklarıyla sıfırdan planlanmış bir kenttir. Bu ızgara düzeni, Miletli Hippodamos'un adıyla anılan planlama geleneğinden gelir ve bugün dünyanın pek çok modern kentinde hâlâ kullanılır.
 
 Priene'ye 'Anadolu'nun Pompeisi' denmesinin nedeni de budur: Terk edildikten sonra üzerine yeni bir kent kurulmadığı için, sanki zamanın içinde donup kalmıştır.` },
-'9': { baslik: 'Aristoteles\'in Bahçesi', icerik: `Aristoteles Platon'un ölümünden sonra Assos'a geldi. Denize bakan Athena Tapınağı'nın gölgesinde okul kurdu. Öğrencileriyle sahil boyunca yürüyerek ders yaptı — bu yüzden okuluna "Yürüyenler" anlamında Peripatetik dendi.
+'9': { baslik: 'Aristoteles\'in Bahçesi', icerik: `Aristoteles, Platon'un ölümünden sonra Assos'a geldi. Denize bakan Athena Tapınağı'nın gölgesinde bir okul kurduğu anlatılır. Öğrencileriyle sahil boyunca yürüyerek ders yaptığı için okuluna "Yürüyenler" anlamında Peripatetik denildiği söylenir.
 
-Buradaki yıllarda biyolojiye âşık oldu. Ege'nin deniz canlılarını inceledi, sınıflandırdı. "Hayvanlar Tarihi" modern biyolojinin ilk büyük eseridir.
+Buradaki yıllarda biyolojiye ilgi duydu; Ege'nin deniz canlılarını inceledi ve sınıflandırdı. "Hayvanların Tarihi" adlı eseri, biyolojinin ilk büyük eserlerinden biridir.
 
-Denize bakan bu kaya kentin havası ona hem felsefe hem bilim ilhamı verdi.` },
-'10': { baslik: 'Zeus\'un Son Kalesi', icerik: `Efsaneye göre Zeus burada doğmuştu. Annesi Rhea onu babası Kronos'tan korumak için bu dağlara saklamıştı. Zeus büyüyüp babasını tahttan indirince minnetle döndü ve kutsal tapınak yaptırdı.
+Denize bakan bu kaya kentin havası ona hem felsefe hem bilim için ilham verdi.` },
+'10': { baslik: 'Zeus\'un Son Kalesi', icerik: `Klasik anlatılarda Zeus Girit'te büyür; yöredeki söylence ise başka bir şey anlatır: Annesi Rhea, onu babası Kronos'tan korumak için bu dağlara saklamıştı. Zeus büyüyüp babasını tahttan indirince minnetle buraya döndü ve kutsal bir tapınak yaptırdı.
 
-Frig Krallığı yıkılmıştı, Lidyalılar gelip geçmişti, Persler hükmünü sürmüştü. Ama Aizanoi'deki Zeus Tapınağı ayaktaydı. Romalılar bile ona dokunmadı.
+Tarih ise bu söylenceye başka türlü eşlik eder. Frigler, Lidyalılar, Persler ve Hellenistik krallar gelip geçti; tapınak tepesi çağlar boyunca kutsal bir alan olarak kaldı. Roma döneminde tepeye bugünkü tapınak yükseldi, Orta Çağ'da aynı yer bir hisar oldu ve Çavdarhisar adını verdi.
 
-Bugün 2. yüzyıldan kalma sütunlar hâlâ ayakta — sanki Zeus'un gölgesi o taşları koruyordu.` },
-'11': { baslik: 'Yedi Kilisenin Biri', icerik: `Aziz Yuhanna bu kente özel bir mektup yazdı. Vahiy kitabında Laodikeia'ya sert uyarı var: "Ne sıcak ne soğuksun, ılıksın — seni ağzımdan tüküreceğim."
+Bugün 2. yüzyıldan kalma sütunlar hâlâ ayakta. Köylüler yüzyıllardır aynı sezgiyi paylaşır: sanki Zeus'un gölgesi o taşları korumuştur.` },
+'11': { baslik: 'Yedi Kilisenin Biri', icerik: `Vahiy kitabı, Laodikeia kilisesine sert bir mektup içerir: ‘Ne sıcaksın ne soğuk, ılıksın; seni ağzımdan kusacağım.’ Yorumcular bu sözü zaman zaman kentin zenginliği ve gururuyla ilişkilendirmiştir.
 
-Laodikeia o dönemde Anadolu'nun en zengin bankacılık merkeziydi. M.S. 60'taki büyük depremden sonra Roma'dan yardım istemedi: "Kendi paramızla kendi şehrimizi yaparız" dedi.
+Antik tarihçi Tacitus, MS 60 dolayında kenti yıkan büyük depremden sonra Laodikeia'nın Roma'dan yardım istemeden kendi gücüyle yeniden kurulduğunu aktarır. Zengin bir ticaret kenti için bu, gururun da ötesinde bir özgüven göstergesiydi.
 
-Gurur mu, özgüven mi? Her ikisi de bu antik kentin ruhuna işlemişti.` },
+Bugün kazılar, kentin neden böyle bir özgüvene sahip olduğunu gösteriyor: anıtsal caddeler, devasa stadyum, iki tiyatro ve görkemli bir kilise.` },
 '13': { baslik: 'Güzelliğin Bedeli', icerik: `Knidos'un en büyük hazinesi antik dünyanın ilk çıplak kadın heykeli Afrodit'ti. Praksiteles'in eseri, banyoya girmek üzere olan tanrıçayı gösteriyordu.
 
 Rivayete göre bu heykeli gece tapınağa giren biri öptü — dudak izi sabah görüldü. Bu dedikodu bütün antik dünyaya yayıldı ve Knidos daha da ünlendi.
@@ -1094,11 +1094,11 @@ En ilginç bulgu bir kapı tokmaklığı: İki hayvan figürü birbirini yiyor. 
 Rivayete göre Zenon bir yarışmada ikinci olmuş, yenilgiyi kabullenemeyip kendini sahneden aşağı atmıştı. Kral onun tiyatrosunu gördüğünde pişman oldu, çünkü bu yapı yarışmayı kazanan eserden çok daha güzeldi.
 
 Bölgede anlatılan bir başka hikâyede ise kral, kızını kente en yararlı eseri yapana vereceğini duyurur; biri su kemerlerini, Zenon tiyatroyu inşa eder. Gerçek ne olursa olsun, sahne yaklaşık iki bin yıldır ayakta ve bugün hâlâ opera dinletiyor.` },
-'22': { baslik: 'Noel Baba\'nın Yurdu', icerik: `Patara'nın en ünlü sakini Piskopos Nikolaos'tu. Zengin bir aileden gelmesine rağmen parasını fakirlere dağıtırdı.
+'22': { baslik: 'Noel Baba\'nın Yurdu', icerik: `Patara'nın en ünlü sakini olarak anılan Piskopos Nikolaos, rivayete göre zengin bir aileden geliyordu ve parasını yoksullara dağıtırdı.
 
-Rivayete göre evlenemeyecek kadar fakir üç kız kardeş vardı. Nikolaos geceleri pencerelerinden altın torbalar attı. Bu gizli iyilik Noel Baba efsanesinin çekirdeği oldu.
+Anlatıya göre evlenemeyecek kadar fakir üç kız kardeş vardı. Nikolaos geceleri pencerelerinden altın torbalar attı. Bu gizli iyilik Noel Baba efsanesinin çekirdeği oldu.
 
-Patara aynı zamanda Lykia'nın en önemli kehanet merkeziydi. İki mucize bir kentte: Kehanet ve iyilik.` },
+Patara aynı zamanda Likya'nın önemli kehanet merkezlerinden biriydi. İki ün bir kentte: kehanet ve iyilik.` },
 '24': { baslik: 'Güneş Batarken Tanrılar Görünür', icerik: `Anlatılana göre Apollon Tapınağı, güneşin tam battığı yöne, denize bakan noktaya kurulmuştu. Güneş ufka indiğinde ışık sütunların arasından süzülür, sanki tanrı tapınağın içinden dışarıya bakardı.
 
 Bu manzarayı görmek için uzak diyarlardan insanlar gelirdi; şairler, gezginler, tüccarlar hep bu sahneyi kendi gözleriyle görmek istedi.
@@ -1179,11 +1179,11 @@ Ama asıl define belki de taşların kendisidir. Bir kaleyi dört medeniyet payl
 Bir başka rivayet: Gençliğinde kırk gün oruç tuttu. Bu kırk günde tüm sırlara erişti. Çıktığında yüzü parıl parıl parlıyordu.
 
 Bugün her yıl ağustos ayında milyonlarca insan buraya gelir. "Eline, diline, beline sahip ol" öğüdü hâlâ kulaklarda yankılanır.` },
-'49': { baslik: 'Mozaiklerin Altındaki Şehir', icerik: `MS 253'te Persler Zeugma'yı yakıp yıktı. Sakinler kaçarken mozaiklerin üzerini toprak ve enkazla örttüler.
+'49': { baslik: 'Mozaiklerin Altındaki Şehir', icerik: `Anlatıya göre MS 253'te Persler Zeugma'yı yakıp yıktı. Sakinler kaçarken evlerinin mozaiklerinin üzerini toprak ve enkazla örttü.
 
-1800 yıl sonra arkeologlar toprağı kaldırdığında mozaikler neredeyse bozulmamış çıktı. Çingene Kız'ın bakışları 1800 yıl sonra da insanı büyülüyordu.
+Yaklaşık 1800 yıl sonra arkeologlar toprağı kaldırdığında mozaikler, yaşananlara şaşırtıcı biçimde sağlam çıktı. Çingene Kızı'nın bakışları, aradan geçen onca zamana rağmen insanı hâlâ büyülüyordu.
 
-Bugün müzede gördükleriniz sadece kurtarılabilenler. Zeugma'nın geri kalanı Fırat'ın altında uyuyor.` },
+Bugün müzede gördüğünüz eserler, kurtarılabilenlerdir. Zeugma'nın bir bölümü ise Birecik Barajı'nın sularının altında kaldı.` },
 '51': { baslik: 'Altın Sarısı Şehir', icerik: `Mardin taşının rengi gün içinde değişir: Sabah pembe, öğlen altın sarısı, akşam kan kırmızısı.
 
 Deyrulzafaran Manastırı'nda binlerce yıldır dua okunuyor. Hristiyanlar, Müslümanlar, Ezidiler — Mardin hepsine ev sahipliği yaptı. Efsaneye göre manastırın altında katman katman tapınaklar var.
@@ -1254,21 +1254,21 @@ Bu efsane "mithridatism" adıyla tıp literatürüne girdi. Bu yöntemi bilim bu
 Efsaneye göre kalenin kuyusu denize bağlıydı. Tatlı su değildi ama içilebilirdi. Bu yüzden kuşatmalar sonuç vermezdi.
 
 Kaleye çıkan yol bugün hâlâ dar ve sarptır. Bekçi uyumadıkça kimse yaklaşamazdı.` },
-'69': { baslik: 'Tanrıların Annesi', icerik: `Leto, Zeus'un çocuklarını karnında taşıyordu. Hera kıskanıyordu ve ona yer vermeyen ülkelere emir gönderdi.
+'69': { baslik: 'Kurbağalara Dönen Köylüler', icerik: `Leto, Zeus'tan hamileydi ve ikizlerini karnında taşıyordu. Hera kıskançlıktan dolayı hiçbir ülkenin ona barınak vermemesini emretmişti. Leto sürgünde dolaşırken Likya'ya geldi.
 
-Leto Likya'ya geldi. Kuyu başındaki çobanlardan su istedi — çobanlar verdiler. Bunun üzerine Leto bu toprakları sonsuza dek kutsal kıldı. Apollon ve Artemis burada doğdu.
+Susuzluktan bitkin düşen Leto bir göletin kıyısında su içmek istedi; ancak orada çalışan köylüler onu kovdu, suyu bulandırdılar ve içmesine izin vermediler. Leto öfkelenip onlara sonsuza dek o gölette yaşamalarını diledi; köylüler kurbağaya dönüştü.
 
-Binlerce yıl önce o kuyudan su içen çobanların jestiyle başlayan kutsiyet bugün hâlâ hissediliyor.` },
+Leto ikizleri Apollon ve Artemis'i Delos'ta doğurdu; Likya halkı onu ve çocuklarını ulusal tanrıları olarak benimsedi. Bugün Letoon'un sular altındaki nymphaeum'unda kurbağaların ötmesi, yerel anlatılarda o köylülerin hikâyesine bağlanır.` },
 '70': { baslik: 'Yanmayan Ateş', icerik: `Olympos'un yakınında yer altından alevler çıkar. Binlerce yıldır yanıyor — hiç söndürülemiyor.
 
 Efsaneye göre bu ateş, Bellerophon'un öldürdüğü Chimaera canavarının nefesinin kalıntısıdır. Canavar düştüğü yerde son nefesini verdi — ve o nefes söndürülemiyor.
 
 Eski denizciler burada Zeus'a kurban keserdi. Ateş yanıyor — ne olursa olsun.` },
-'107': { baslik: 'Şifa Tanrısının Evi', icerik: `Asklepios o kadar iyi iyileştiriyordu ki ölüleri bile diriltiyor du. Zeus buna kızdı ve onu yıldırımla öldürdü.
+'107': { baslik: 'Şifa Tanrısının Evi', icerik: `Efsaneye göre Asklepios öylesine iyi bir hekimdi ki ölüleri bile diriltiyordu. Bu durum Zeus'u kızdırdı; düzenin bozulmasından korkan tanrıların tanrısı, Asklepios'u yıldırımla öldürdü.
 
-Pergamon'daki Asklepion'da hastalar tapınağa gelir, kutsal havuzda yıkanır ve rüya odasına girerdi. Rüyalarında tanrı onlara ne yapmaları gerektiğini söylerdi.
+Yine de Asklepios'a olan inanç sönmedi. Pergamon'daki Asklepion'da hastalar tapınağa gelir, kutsal suda yıkanır ve geceyi kutsal alanda geçirirdi. Rüyalarında tanrının onlara ne yapmaları gerektiğini söylediğine inanılırdı.
 
-Hekim Galenos burada yetişti. Gladyatörlerin cerrahıydı önce. Pergamon'da öğrendikleri 1400 yıl boyunca tıp dünyasına yol gösterdi.` },
+Hekim Galenos da bu çevrede yetişti. Gladyatörlerin hekimi olarak başladığı Pergamon yıllarının ardından Roma'ya gitti; yazdıkları yüzyıllar boyunca tıbbın başvuru kaynağı oldu.` },
 '110': { baslik: 'İmanın Şehri', icerik: `İznik Konsili'nde 318 piskopos dünyanın dört bir yanından gelmişti. Soru tek: İsa kimdir?
 
 Günlerce tartışıldı. Sonunda "İsa hem insan hem tanrı" kararı çıktı. Bu karar Hristiyan inancının temelini attı.
