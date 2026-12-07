@@ -1,77 +1,404 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anatolia Guides — Coming soon</title>
-<meta name="description" content="Expert guides to Türkiye's ancient sites. Coming soon.">
-<link rel="icon" type="image/png" href="https://res.cloudinary.com/dsnmabr1p/image/upload/v1776530616/u2791417416_anadolu_kltrndeki_ana_tanra_kibelenin_mermerden_b_44c980b9-ad85-4973-8768-f04a1de1f095_3_tsqin4.png">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
-<script>
-  // Eski değerlendirme linkleri (?degerlendirme=…) uygulamada açılmaya devam etsin
-  if (/[?&]degerlendirme=/.test(location.search)) location.replace('uygulama.html' + location.search);
-</script>
-<style>
-  :root { --vurgu: #B85C2A; --altin: #C9A84C; --gece: #0E0D0B; }
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
-  body { font-family: 'Crimson Pro', Georgia, serif; color: #F1ECE3; background: var(--gece); overflow-x: hidden; }
-  .arka { position: fixed; inset: 0; background: url('https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_2000/kaunos_1_usvci0') center 40% / cover; transform: scale(1.06); animation: yaklas 22s ease-out forwards; }
-  @keyframes yaklas { to { transform: scale(1); } }
-  .arka::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,9,8,.55) 0%, rgba(10,9,8,.45) 40%, rgba(10,9,8,.9) 100%); }
-  .sayfa { position: relative; z-index: 1; min-height: 100%; display: flex; flex-direction: column; padding: 32px 48px; }
-  .ust { display: flex; justify-content: space-between; align-items: center; }
-  .logo { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 600; letter-spacing: 4px; white-space: nowrap; }
-  .logo span { color: var(--vurgu); }
-  .diller { display: flex; gap: 4px; }
-  .diller button { background: none; border: 1px solid transparent; color: rgba(241,236,227,.7); font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 2px; padding: 5px 10px; border-radius: 20px; cursor: pointer; }
-  .diller button.aktif { border-color: rgba(241,236,227,.6); color: #fff; }
-  main { flex: 1; display: flex; flex-direction: column; justify-content: center; max-width: 820px; padding: 60px 0; }
-  .etiket { font-family: 'Cinzel', serif; font-size: 13px; letter-spacing: 6px; color: var(--altin); margin-bottom: 26px; }
-  h1 { font-family: 'Cinzel', serif; font-weight: 500; font-size: clamp(36px, 6vw, 68px); line-height: 1.12; margin-bottom: 26px; }
-  .alt { font-size: clamp(19px, 2.2vw, 24px); font-weight: 300; color: rgba(241,236,227,.82); max-width: 640px; line-height: 1.6; }
-  .cizgi { width: 56px; height: 1px; background: var(--vurgu); margin: 36px 0; }
-  .yakinda { font-family: 'Cinzel', serif; font-size: 15px; letter-spacing: 4px; text-transform: uppercase; }
-  footer { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; font-size: 14px; color: rgba(241,236,227,.6); }
-  footer i { font-size: 13px; }
-  @media (max-width: 640px) { .sayfa { padding: 22px 20px; } .logo { font-size: 14px; letter-spacing: 2px; } .diller button { padding: 4px 6px; } footer { flex-direction: column; align-items: flex-start; } }
-</style>
+  <script>
+    // Eski değerlendirme linkleri (?degerlendirme=…) uygulamada açılmaya devam etsin
+    if (/[?&]degerlendirme=/.test(location.search)) location.replace('uygulama.html' + location.search);
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnatoliaGuides — Independent Field Guides to the Civilizations of Anatolia</title>
+  <meta name="description" content="An independent guide to 118 archaeological sites across Türkiye: history, monuments, sources and up-to-date visitor information. Türkçe ve İngilizce." />
+  <link rel="canonical" href="https://anatoliaguides.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/anasayfa.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Anatolia Guides" />
+  <meta property="og:title" content="Anatolia Guides — Independent Field Guides to the Civilizations of Anatolia" />
+  <meta property="og:description" content="An independent guide to 118 archaeological sites across Türkiye: history, monuments, sources and up-to-date visitor information." />
+  <meta property="og:url" content="https://anatoliaguides.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    body { background-color: #FAF8F4; color: #1C1E1B; font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-serif-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .hero-zoom { animation: slowZoom 22s ease-in-out infinite alternate; }
+    @keyframes slowZoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+    .glass-nav { background: rgba(250, 248, 244, 0.92); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(28,30,27,0.08); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    #atlas-map { z-index: 10; }
+  </style>
 </head>
-<body>
-<div class="arka"></div>
-<div class="sayfa">
-  <header class="ust">
-    <div class="logo">ANATOLIA <span>G</span>UIDES</div>
-    <div class="diller" id="diller"></div>
+<body class="antialiased selection:bg-terracotta/20 selection:text-olive">
+
+  <!-- HEADER / NAVIGATION -->
+  <header id="main-nav" class="fixed top-0 inset-x-0 z-40 transition-all duration-300 text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <a href="#top" class="flex flex-col leading-none group">
+        <span class="font-serif-display text-2xl sm:text-3xl tracking-tight">Anatolia<span class="italic font-normal opacity-90">Guides</span></span>
+        <span class="text-[9px] tracking-[0.26em] uppercase opacity-75 mt-0.5">ANATOLIAGUIDES.COM</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-xs tracking-[0.16em] uppercase font-medium">
+        <a href="#films" class="hover:opacity-70 transition" data-i18n="nav_films">Films</a>
+        <a href="#timeline" class="hover:opacity-70 transition" data-i18n="nav_timeline">Timeline</a>
+        <a href="#atlas" class="hover:opacity-70 transition" data-i18n="nav_atlas">Atlas</a>
+        <a href="#index-118" class="hover:opacity-70 transition" data-i18n="nav_index">Index 118</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <!-- Language Toggle -->
+        <div class="flex items-center rounded-full border border-current/25 p-0.5 text-[11px] font-medium">
+          <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-full bg-olive text-travertine transition">EN</button>
+          <button id="btn-lang-tr" onclick="setLanguage('tr')" class="px-2.5 py-1 rounded-full transition">TR</button>
+        </div>
+
+        <!-- Saved Drawer Trigger -->
+        <button onclick="toggleSavedDrawer(true)" class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-current/25 text-xs hover:bg-white/10 transition" aria-label="Saved sites">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/></svg>
+          <span id="saved-count" class="bg-terracotta text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-semibold">0</span>
+        </button>
+      </div>
+    </div>
   </header>
-  <main>
-    <div class="etiket" id="etiket"></div>
-    <h1 id="baslik"></h1>
-    <p class="alt" id="alt"></p>
-    <div class="cizgi"></div>
-    <div class="yakinda" id="yakinda"></div>
-  </main>
-  <footer>
-    <span>© <span id="yil"></span> Anatolia Guides · anatoliaguides.com</span>
-    <i id="imza"></i>
+
+  <!-- HERO SECTION -->
+  <section id="top" class="relative min-h-[92vh] flex items-end pb-16 sm:pb-24 pt-32 overflow-hidden bg-olive text-travertine">
+    <img id="hero-img" src="" data-photo="efes" data-w="2000" alt="Ephesus — Library of Celsus" class="absolute inset-0 w-full h-full object-cover opacity-55 hero-zoom" />
+    <div class="absolute inset-0 bg-gradient-to-t from-olive via-olive/45 to-olive/30"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 w-full">
+      <p class="text-[11px] sm:text-xs tracking-[0.28em] uppercase text-sand/85 mb-4" data-i18n="hero_kicker">TWELVE MILLENNIA · 118 ARCHAEOLOGICAL SITES · 7 REGIONS</p>
+      <h1 class="font-serif-display text-5xl sm:text-7xl lg:text-[82px] leading-[0.98] font-normal max-w-4xl mb-6">
+        <span data-i18n="hero_title_1">Independent Field Guides to the</span> <em class="italic text-sand" data-i18n="hero_title_2">Civilizations of Anatolia.</em>
+      </h1>
+      <p class="text-sand/85 text-sm sm:text-base max-w-2xl leading-relaxed mb-10 font-light" data-i18n="hero_sub">
+        Researched, curated, and published independently for discerning travelers—free from tours, tickets, and commercial noise.
+      </p>
+
+      <!-- Quick Search Bar -->
+      <div class="max-w-2xl bg-travertine/12 backdrop-blur-md border border-travertine/25 rounded-full p-1.5 flex items-center gap-2">
+        <svg class="w-4 h-4 ml-4 text-sand/75 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z"/></svg>
+        <input id="hero-search" type="text" placeholder="Search 118 sites: Ephesus, Magnesia, Göbeklitepe, Sagalassos..." class="w-full bg-transparent text-sm text-travertine placeholder-sand/70 focus:outline-none py-2.5 pr-2" />
+        <button onclick="scrollToIndex()" class="px-5 py-2.5 rounded-full bg-travertine text-olive text-xs font-medium tracking-wider uppercase hover:bg-sand transition shrink-0" data-i18n="hero_btn">Explore</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 ATMOSPHERE CARDS -->
+  <section class="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <p class="text-[11px] tracking-[0.22em] uppercase text-bronze mb-2" data-i18n="atm_kicker">DISCOVER BY ATMOSPHERE</p>
+        <h2 class="font-serif-display text-3xl sm:text-5xl text-olive" data-i18n="atm_title">How Do You Wish to Walk Anatolia?</h2>
+      </div>
+      <button onclick="resetFilters()" class="text-xs tracking-[0.16em] uppercase text-terracotta hover:underline self-start sm:self-auto" data-i18n="reset_all">View All 118 Sites →</button>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+      <button onclick="filterByAtmosphere('quiet')" class="group text-left p-6 rounded-2xl bg-sand/70 hover:bg-olive hover:text-travertine border border-olive/10 transition duration-300">
+        <span class="text-[10px] tracking-[0.2em] uppercase opacity-65">01</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-1" data-i18n="atm_1">Quiet & Uncrowded</h3>
+        <p class="text-xs opacity-75 leading-relaxed" data-i18n="atm_ex_1">Magnesia, Priene, Sagalassos, Arykanda</p>
+      </button>
+      <button onclick="filterByAtmosphere('coastal')" class="group text-left p-6 rounded-2xl bg-sand/70 hover:bg-olive hover:text-travertine border border-olive/10 transition duration-300">
+        <span class="text-[10px] tracking-[0.2em] uppercase opacity-65">02</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-1" data-i18n="atm_2">Where Stone Meets Sea</h3>
+        <p class="text-xs opacity-75 leading-relaxed" data-i18n="atm_ex_2">Knidos, Assos, Patara, Phaselis</p>
+      </button>
+      <button onclick="filterByAtmosphere('theatres')" class="group text-left p-6 rounded-2xl bg-sand/70 hover:bg-olive hover:text-travertine border border-olive/10 transition duration-300">
+        <span class="text-[10px] tracking-[0.2em] uppercase opacity-65">03</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-1" data-i18n="atm_3">Monumental Theatres</h3>
+        <p class="text-xs opacity-75 leading-relaxed" data-i18n="atm_ex_3">Aspendos, Miletus, Termessos, Kibyra</p>
+      </button>
+      <button onclick="filterByAtmosphere('neolithic')" class="group text-left p-6 rounded-2xl bg-sand/70 hover:bg-olive hover:text-travertine border border-olive/10 transition duration-300">
+        <span class="text-[10px] tracking-[0.2em] uppercase opacity-65">04</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-1" data-i18n="atm_4">Dawn of Humanity</h3>
+        <p class="text-xs opacity-75 leading-relaxed" data-i18n="atm_ex_4">Göbeklitepe, Karahantepe, Çatalhöyük</p>
+      </button>
+      <button onclick="filterByAtmosphere('unesco')" class="group text-left p-6 rounded-2xl bg-sand/70 hover:bg-olive hover:text-travertine border border-olive/10 transition duration-300">
+        <span class="text-[10px] tracking-[0.2em] uppercase opacity-65">05</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-1" data-i18n="atm_5">UNESCO World Heritage</h3>
+        <p class="text-xs opacity-75 leading-relaxed" data-i18n="atm_ex_5">Ephesus, Aphrodisias, Hattusa, Ani</p>
+      </button>
+    </div>
+  </section>
+
+  <!-- 12,000-YEAR CIVILIZATIONS TIMELINE -->
+  <section id="timeline" class="border-y border-olive/10 bg-sand/45 py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <p class="text-[11px] tracking-[0.22em] uppercase text-bronze mb-2" data-i18n="tl_kicker">12,000 YEARS OF CONTINUITY</p>
+      <h2 class="font-serif-display text-3xl sm:text-5xl text-olive mb-8" data-i18n="tl_title">Civilizations Timeline</h2>
+      <div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+        <button onclick="filterByEra('Neolithic')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+          <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d1">9600 – 5500 BCE</div>
+          <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l1">Neolithic & Taş Tepeler</div>
+        </button>
+        <button onclick="filterByEra('Hittite')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+          <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d2">1650 – 1180 BCE</div>
+          <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l2">Hittite Empire</div>
+        </button>
+        <button onclick="filterByEra('Phrygian')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+          <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d3">1200 – 546 BCE</div>
+          <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l3">Phrygian & Lydian</div>
+        </button>
+        <button onclick="filterByEra('Ionian')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+          <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d4">1000 – 334 BCE</div>
+          <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l4">Ionian, Carian & Lycian</div>
+        </button>
+        <button onclick="filterByEra('Hellenistic')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+          <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d5">334 – 133 BCE</div>
+          <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l5">Hellenistic Kingdoms</div>
+        </button>
+        <button onclick="filterByEra('Roman')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+          <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d6">133 BCE – 395 CE</div>
+          <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l6">Roman Asia</div>
+        </button>
+        <button onclick="filterByEra('Byzantine')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+          <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d7">395 – 1453 CE</div>
+          <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l7">Byzantine & Medieval</div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUAL CHRONICLES / FIELD FILMS (CINEMA MODE) -->
+  <section id="films" class="bg-olive text-travertine py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="text-[11px] tracking-[0.24em] uppercase text-sand/70 mb-2" data-i18n="films_kicker">VISUAL CHRONICLES · FIELD FILMS</p>
+          <h2 class="font-serif-display text-4xl sm:text-5xl" data-i18n="films_title">Short Films from the Ancient World</h2>
+        </div>
+        <p class="text-sm text-sand/75 max-w-md font-light" data-i18n="films_sub">One-minute cinematic essays bringing Homer's epics, forgotten sanctuaries, and architectural masterpieces to life.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 relative aspect-video rounded-2xl overflow-hidden border border-travertine/15 bg-black group">
+          <img src="" data-photo="truva" data-w="1400" alt="Troy — the walls" class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-between p-6 sm:p-8">
+            <div class="flex justify-between items-center">
+              <span class="px-3 py-1 rounded-full bg-travertine/15 backdrop-blur text-[10px] tracking-[0.2em] uppercase" data-i18n="film_label_1">01 · 01:00 MIN</span>
+              <span class="text-[11px] tracking-widest uppercase text-sand/75">TROAS · ÇANAKKALE</span>
+            </div>
+            <div>
+              <h3 class="font-serif-display text-3xl sm:text-4xl mb-2" data-i18n="film_troy_title">Homer's Iliad: The Walls of Troy</h3>
+              <p class="text-xs sm:text-sm text-sand/80 max-w-xl" data-i18n="film_troy_desc">From the Aegean fleet to the Bronze Age ramparts of Hisarlık—six striking scenes from antiquity's foundational epic.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 space-y-4">
+          <div class="p-5 rounded-xl bg-travertine/5 border border-travertine/10">
+            <span class="text-[10px] tracking-[0.2em] uppercase text-sand/60" data-i18n="film_label_2">COMING NEXT · 02</span>
+            <h4 class="font-serif-display text-2xl mt-1" data-i18n="film_2_title">Hermogenes & The Marble of Magnesia</h4>
+            <p class="text-xs text-sand/70 mt-1" data-i18n="film_2_desc">The architectural revolution of the pseudodipteral temple in the Meander Valley.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-travertine/5 border border-travertine/10">
+            <span class="text-[10px] tracking-[0.2em] uppercase text-sand/60" data-i18n="film_label_3">COMING NEXT · 03</span>
+            <h4 class="font-serif-display text-2xl mt-1" data-i18n="film_3_title">Taş Tepeler: Before Agriculture</h4>
+            <p class="text-xs text-sand/70 mt-1" data-i18n="film_3_desc">Göbeklitepe and Karahantepe under the first light of Upper Mesopotamia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 118 ARCHAEOLOGICAL SITES HUB -->
+  <section id="index-118" class="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-24">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+      <div>
+        <p class="text-[11px] tracking-[0.22em] uppercase text-bronze mb-2" data-i18n="idx_kicker">THE COMPLETE DIRECTORY</p>
+        <h2 class="font-serif-display text-4xl sm:text-5xl text-olive" data-i18n="idx_title">118 Archaeological Sites</h2>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="tab-visual" onclick="switchView('visual')" class="px-4 py-2 rounded-full text-xs tracking-wider uppercase bg-olive text-travertine transition" data-i18n="tab_visual">Visual Selection (24)</button>
+        <button id="tab-full" onclick="switchView('full')" class="px-4 py-2 rounded-full text-xs tracking-wider uppercase border border-olive/20 text-olive hover:bg-sand transition" data-i18n="tab_full">Full Index (118)</button>
+      </div>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="flex flex-wrap items-center gap-3 pb-8 mb-8 border-b border-olive/10">
+      <input id="index-search" type="text" placeholder="Filter by site name, era, or region..." class="px-4 py-2.5 rounded-full bg-white border border-olive/15 text-sm w-full sm:w-72 focus:outline-none focus:border-terracotta" />
+      <select id="region-filter" class="px-4 py-2.5 rounded-full bg-white border border-olive/15 text-sm focus:outline-none focus:border-terracotta">
+        <option value="all" data-i18n="all_regions">All 7 Regions</option>
+        <option value="Aegean">Aegean (Ege)</option>
+        <option value="Mediterranean">Mediterranean (Akdeniz)</option>
+        <option value="Central Anatolia">Central Anatolia (İç Anadolu)</option>
+        <option value="Southeastern Anatolia">Southeastern Anatolia (Güneydoğu)</option>
+        <option value="Eastern Anatolia">Eastern Anatolia (Doğu Anadolu)</option>
+        <option value="Marmara">Marmara</option>
+        <option value="Black Sea">Black Sea (Karadeniz)</option>
+      </select>
+      <span id="active-filter-badge" class="hidden px-3 py-1.5 rounded-full bg-terracotta/15 text-terracotta text-xs font-medium items-center gap-2">
+        <span id="active-filter-text"></span>
+        <button onclick="resetFilters()" class="font-bold">×</button>
+      </span>
+      <span id="results-count" class="ml-auto text-xs text-stone">118 sites</span>
+    </div>
+
+    <!-- Visual Cards Grid -->
+    <div id="visual-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+    <!-- Full 118 Directory List -->
+    <div id="full-index-list" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3"></div>
+  </section>
+
+  <!-- INTERACTIVE ATLAS (LEAFLET) -->
+  <section id="atlas" class="bg-sand/55 border-y border-olive/10 py-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-[11px] tracking-[0.22em] uppercase text-bronze mb-2" data-i18n="atlas_kicker">GEOGRAPHIC ATLAS</p>
+          <h2 class="font-serif-display text-4xl sm:text-5xl text-olive" data-i18n="atlas_title">Explore by Region & Proximity</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <button onclick="focusRegion(38.9, 34.5, 6)" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" data-i18n="atlas_all">All Anatolia</button>
+          <button onclick="focusRegion(37.85, 27.6, 8)" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" data-i18n="atlas_aegean">Aegean</button>
+          <button onclick="focusRegion(36.7, 30.3, 8)" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" data-i18n="atlas_lycia">Lycia & Pamphylia</button>
+          <button onclick="focusRegion(37.4, 38.8, 8)" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" data-i18n="atlas_tas">Taş Tepeler</button>
+        </div>
+      </div>
+      <div id="atlas-map" class="w-full h-[460px] rounded-2xl border border-olive/15 shadow-sm"></div>
+    </div>
+  </section>
+
+  <!-- FLAGSHIP MONOGRAPH SHOWCASE: MAGNESIA (ON ANATOLIAGUIDES.COM) -->
+  <section class="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+    <div class="grid lg:grid-cols-12 gap-10 items-center bg-white rounded-3xl overflow-hidden border border-olive/10 shadow-sm">
+      <div class="lg:col-span-6 h-80 lg:h-full min-h-[420px]">
+        <img src="" data-photo="magnesia" data-w="1200" alt="Magnesia on the Maeander" class="w-full h-full object-cover" />
+      </div>
+      <div class="lg:col-span-6 p-8 sm:p-12">
+        <p class="text-[11px] tracking-[0.24em] uppercase text-terracotta mb-3" data-i18n="mag_kicker">FLAGSHIP MONOGRAPH</p>
+        <h2 class="font-serif-display text-4xl sm:text-5xl text-olive mb-4" data-i18n="mag_title">Magnesia on the Maeander</h2>
+        <p class="text-sm text-stone leading-relaxed mb-6" data-i18n="mag_desc">
+          Discover the architectural genius of Hermogenes, the sacred precinct of Artemis Leucophryene and one of the largest marble stadiums of antiquity.
+        </p>
+        <div class="grid grid-cols-3 gap-4 py-5 border-y border-olive/10 mb-7 text-center">
+          <div><div class="font-serif-display text-2xl text-olive" data-i18n="mag_v1">400 BCE</div><div class="text-[10px] uppercase tracking-wider text-stone" data-i18n="mag_s1">Refounded</div></div>
+          <div><div class="font-serif-display text-2xl text-olive" data-i18n="mag_v2">~30,000</div><div class="text-[10px] uppercase tracking-wider text-stone" data-i18n="mag_s2">Stadium Seats</div></div>
+          <div><div class="font-serif-display text-2xl text-olive">25 km</div><div class="text-[10px] uppercase tracking-wider text-stone" data-i18n="mag_s3">From Ephesus</div></div>
+        </div>
+        <a id="magnesia-flagship-link" href="/magnesia/" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-olive text-travertine text-xs tracking-[0.16em] uppercase hover:bg-terracotta transition">
+          <span data-i18n="mag_btn">Read Full Monograph</span> →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHEN TO WALK ANATOLIA (SEASONAL) -->
+  <section class="max-w-7xl mx-auto px-5 sm:px-8 pb-20">
+    <p class="text-[11px] tracking-[0.22em] uppercase text-bronze mb-2" data-i18n="sea_kicker">SEASONAL CURATION</p>
+    <h2 class="font-serif-display text-3xl sm:text-5xl text-olive mb-10" data-i18n="sea_title">When to Walk Anatolia</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="p-6 rounded-2xl bg-sand/60 border border-olive/10">
+        <span class="text-[10px] tracking-[0.2em] uppercase text-terracotta" data-i18n="sea_1_k">SPRING · APR–MAY</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-2" data-i18n="sea_1_t">Meander Valley in Bloom</h3>
+        <p class="text-xs text-stone leading-relaxed" data-i18n="sea_1_d">Wildflowers carpet Magnesia, Priene, and Aphrodisias under soft morning light.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-sand/60 border border-olive/10">
+        <span class="text-[10px] tracking-[0.2em] uppercase text-terracotta" data-i18n="sea_2_k">SUMMER · JUN–AUG</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-2" data-i18n="sea_2_t">Highland Sanctuaries</h3>
+        <p class="text-xs text-stone leading-relaxed" data-i18n="sea_2_d">Escape coastal heat at 1,500m in Sagalassos, Ani, and the cool valleys of Sumela.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-sand/60 border border-olive/10">
+        <span class="text-[10px] tracking-[0.2em] uppercase text-terracotta" data-i18n="sea_3_k">AUTUMN · SEP–NOV</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-2" data-i18n="sea_3_t">Taş Tepeler & Lycia</h3>
+        <p class="text-xs text-stone leading-relaxed" data-i18n="sea_3_d">Ideal temperatures for Göbeklitepe, Mount Nemrut, and quiet Lycian coastal walks.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-sand/60 border border-olive/10">
+        <span class="text-[10px] tracking-[0.2em] uppercase text-terracotta" data-i18n="sea_4_k">WINTER · DEC–MAR</span>
+        <h3 class="font-serif-display text-2xl mt-2 mb-2" data-i18n="sea_4_t">Solitude Among Marble</h3>
+        <p class="text-xs text-stone leading-relaxed" data-i18n="sea_4_d">Walk Ephesus, Pergamon, and Side in crisp winter light without crowds.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL STANDARD & NEWSLETTER -->
+  <section class="border-t border-olive/10 bg-sand/40 py-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid md:grid-cols-3 gap-8 pb-16 border-b border-olive/10">
+        <div>
+          <h3 class="font-serif-display text-2xl text-olive mb-2" data-i18n="ed_1">Excavation-Grade Sources</h3>
+          <p class="text-xs text-stone leading-relaxed" data-i18n="ed_1_d">Every guide draws on excavation reports, academic publications and official sources, listed at the end of each page.</p>
+        </div>
+        <div>
+          <h3 class="font-serif-display text-2xl text-olive mb-2" data-i18n="ed_2">Zero Commercial Noise</h3>
+          <p class="text-xs text-stone leading-relaxed" data-i18n="ed_2_d">No banners and no sponsored listings — the focus is on the sites themselves.</p>
+        </div>
+        <div>
+          <h3 class="font-serif-display text-2xl text-olive mb-2" data-i18n="ed_3">Field-Verified Notes</h3>
+          <p class="text-xs text-stone leading-relaxed" data-i18n="ed_3_d">Opening hours and admission fees are checked against official Ministry sources; where they conflict, we say so.</p>
+        </div>
+      </div>
+
+      <div class="max-w-xl mx-auto text-center pt-16">
+        <p class="font-serif-display italic text-2xl sm:text-3xl text-olive mb-6" data-i18n="news_quote">
+          “Twice a month: one ancient city, one architectural detail, one enduring story.”
+        </p>
+        <p class="text-sm text-stone" data-i18n="news_soon">The newsletter is coming soon.</p>
+        <p id="newsletter-msg" class="text-xs text-terracotta mt-3 hidden"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (UNIFIED ANATOLIAGUIDES.COM) -->
+  <footer class="bg-travertine border-t border-olive/10 py-14">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row justify-between gap-8 pb-10 border-b border-olive/10">
+        <div class="max-w-md">
+          <div class="font-serif-display text-3xl text-olive">Anatolia<span class="italic">Guides</span></div>
+          <p class="font-serif-display italic text-terracotta text-lg mt-1" data-i18n="footer_tagline">Independent Field Guides to the Civilizations of Anatolia</p>
+          <p class="text-xs text-stone leading-relaxed mt-3" data-i18n="footer_desc">
+            Anatolia Guides is an independent cultural guide to 118 archaeological sites across Türkiye.
+          </p>
+        </div>
+        <div class="flex flex-col justify-between gap-6">
+          <div class="flex flex-wrap gap-6 text-xs tracking-[0.18em] uppercase text-olive">
+            <a href="#films" class="hover:text-terracotta" data-i18n="nav_films">Films</a>
+            <a href="#timeline" class="hover:text-terracotta" data-i18n="nav_timeline">Timeline</a>
+            <a href="#atlas" class="hover:text-terracotta" data-i18n="nav_atlas">Atlas</a>
+            <a href="#index-118" class="hover:text-terracotta" data-i18n="nav_index">Index 118</a>
+          </div>
+          <div class="text-xs font-medium text-olive">
+            <a href="/" class="hover:text-terracotta transition">anatoliaguides.com ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px] text-stone">
+        <span data-i18n="footer_copy">© 2026 AnatoliaGuides · Independent Cultural Publication</span>
+        <span data-i18n="footer_count">118 Archaeological Sites · 7 Regions of Anatolia</span>
+      </div>
+    </div>
+    <details class="max-w-7xl mx-auto px-5 sm:px-8 mt-6 text-[11px] opacity-70">
+      <summary class="cursor-pointer" data-i18n="credits">Photo credits</summary>
+      <ul id="photo-credits" class="mt-2 space-y-0.5"></ul>
+    </details>
   </footer>
-</div>
-<script>
-const M = {
-  en: { etiket: 'ANATOLIA GUIDES', baslik: 'Expert guides to Türkiye\'s ancient sites', alt: '118 ancient sites, ten thousand years of history, and the guides who tell it best — in English, German, Russian and Turkish.', yakinda: 'Coming soon', imza: 'Rock tombs of Kaunos, Dalyan — 4th century BC' },
-  de: { etiket: 'ANATOLIA GUIDES', baslik: 'Erfahrene Reiseleiter für die antiken Stätten der Türkei', alt: '118 antike Stätten, zehntausend Jahre Geschichte und die Reiseleiter, die sie am besten erzählen – auf Deutsch, Englisch, Russisch und Türkisch.', yakinda: 'Bald verfügbar', imza: 'Felsgräber von Kaunos, Dalyan — 4. Jh. v. Chr.' },
-  ru: { etiket: 'ANATOLIA GUIDES', baslik: 'Опытные гиды по античным памятникам Турции', alt: '118 памятников, десять тысяч лет истории и гиды, которые расскажут её лучше всех — на русском, английском, немецком и турецком.', yakinda: 'Скоро открытие', imza: 'Скальные гробницы Кавна, Дальян — IV в. до н. э.' },
-  tr: { etiket: 'ANADOLU REHBERİ', baslik: 'Türkiye\'nin ören yerlerinde uzman rehberler', alt: '118 ören yeri, on bin yıllık tarih ve onu en iyi anlatan rehberler — Türkçe, İngilizce, Almanca ve Rusça.', yakinda: 'Çok yakında', imza: 'Kaunos kaya mezarları, Dalyan — M.Ö. 4. yüzyıl' }
-};
-let dil = (navigator.language || 'en').slice(0, 2);
-if (!M[dil]) dil = 'en';
-function ciz() {
-  document.documentElement.lang = dil;
-  for (const k of ['etiket', 'baslik', 'alt', 'yakinda', 'imza']) document.getElementById(k).textContent = M[dil][k];
-  document.getElementById('diller').innerHTML = ['en', 'de', 'ru', 'tr'].map(d => `<button class="${d === dil ? 'aktif' : ''}" onclick="dil='${d}';ciz()">${d.toUpperCase()}</button>`).join('');
-}
-document.getElementById('yil').textContent = new Date().getFullYear();
-ciz();
-</script>
+
+  <!-- SAVED / FIELD NOTES DRAWER -->
+  <div id="saved-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleSavedDrawer(false)" class="absolute inset-0 bg-olive/50 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-travertine shadow-2xl p-6 sm:p-8 flex flex-col">
+      <div class="flex items-center justify-between pb-4 border-b border-olive/10">
+        <div>
+          <h3 class="font-serif-display text-2xl text-olive" data-i18n="saved_title">Field Notes & Saved</h3>
+          <p class="text-xs text-stone" data-i18n="saved_sub">Your personal reading & exploration list</p>
+        </div>
+        <button onclick="toggleSavedDrawer(false)" class="w-8 h-8 rounded-full border border-olive/15 flex items-center justify-center hover:bg-sand">✕</button>
+      </div>
+      <div id="saved-list" class="flex-1 overflow-y-auto py-5 space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- SITE DATA & APP LOGIC -->
+  <script src="sites-data.js"></script>
+  <script src="assets/anasayfa.js"></script>
 </body>
 </html>

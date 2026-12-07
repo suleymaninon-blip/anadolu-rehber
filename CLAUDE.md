@@ -4,13 +4,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project overview
 
-> **Pre-launch:** `index.html` is a temporary "Coming soon" page for anatoliaguides.com (custom domain via `CNAME`). The mobile app lives at `uygulama.html` until launch; at launch move it back to `index.html`.
+> **Ana sayfa (7 Aralık 2026):** `index.html` artık sahibinin tasarladığı TR/EN ana sayfa (harita, zaman çizelgesi, 118 yer dizini). Mantığı `assets/anasayfa.js`, stili `assets/anasayfa.css` (Tailwind: `yerler/anasayfa.tailwind.config.js`), yer verisi kökteki `sites-data.js` — bu dosya `node yerler/anasayfa.js` ile uygulamadaki YERLER + hazır sayfalardan ÜRETİLİR, elle düzenlenmez (derle.py her derlemede çalıştırır). Sayfası olmayan yerler "Rehber hazırlanıyor" görünür. `?degerlendirme=` yönlendirmesi korunuyor. Mobil uygulama hâlâ `uygulama.html`.
 
 **Anadolu Rehberi** (brand: **Anatolia Guides**, anatoliaguides.com) is a Turkish historical-site travel guide delivered as standalone HTML files with no build toolchain. Open any file directly in a browser; there is no compile step, no `npm install`, and no dev server.
 
 On `main`:
 
-- `index.html` — temporary "Coming soon" page (4 languages, Kaunos photo). `?degerlendirme=` links are forwarded to `uygulama.html`.
+- `index.html` — public TR/EN homepage (see note above). `?degerlendirme=` links are forwarded to `uygulama.html`.
 - `uygulama.html` — mobile-first user app (~6 600 lines, `noindex`). Simulates a 430 px phone viewport on desktop. All data (`YERLER` etc.) is inline here.
 - `admin-panel.html` — desktop admin dashboard (~1 400 lines). Login via Supabase Auth (email + password).
 - `robots.txt` blocks `/uygulama.html`, `/admin-panel.html` and `/web.html`.
@@ -122,7 +122,7 @@ The project owner writes in Turkish; answer in Turkish. They are not a developer
 
 ### Yayın durumu
 - anatoliaguides.com (+ .com.tr bought) on GitHub Pages via `CNAME`; DNS at Natro: 4 A records 185.199.108–111.153 and `www` CNAME → `suleymaninon-blip.github.io`.
-- Site is intentionally offline behind the "Yakında" page until everything is ready.
+- Site is public since 7 Dec 2026: homepage + ören yeri pages. The app (`uygulama.html`) is still noindex/pre-launch.
 - Supabase project `vdtfjxyktzbuyyvwbufl` is on the free plan and **pauses after ~1 week of inactivity**; a GitHub Actions keep-alive pings it every 3 days. If requests still fail, ask the owner to resume it in the dashboard.
 
 ### Tamamlananlar

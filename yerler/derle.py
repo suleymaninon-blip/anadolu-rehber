@@ -131,4 +131,6 @@ if __name__ == "__main__":
     rc = main()
     if YAYINDA:
         sitemap()
+    import subprocess
+    subprocess.run(["node", str(HERE / "anasayfa.js")], check=True)
     sys.exit(rc)
