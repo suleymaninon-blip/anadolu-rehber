@@ -10,7 +10,7 @@ const YERLER = [
   {id:'4',isim:'Hierapolis - Pamukkale',sehir:'Denizli',bolge:'ege',baslangic:-190,bitis:1334,donem:'4',unesco:true,renk:'#A8C4D4',emoji:'💧',foto:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pamukkale_2.jpg/1280px-Pamukkale_2.jpg',medeniyetler:['Helenistik','Roma','Bizans'],aciklama:'Beyaz travertenleri ve antik kentiyle eşsiz doğal-tarihi alan. Roma döneminin önemli termal spa merkezi.',ucret:450,saatler:'06:00–21:00',park:true},
   {id:'5',isim:'Milet',sehir:'Aydın',bolge:'ege',baslangic:-1000,bitis:600,donem:'4',unesco:false,renk:'#6B8E9A',emoji:'🌊',foto:null,medeniyetler:['İyon','Pers','Roma'],aciklama:'Thales ve Anaximandros gibi ilk filozofların yetiştiği İyon kenti. 15.000 kişilik tiyatrosu hâlâ ayaktadır.',ucret:120,saatler:'08:00–18:00',park:true},
   {id:'6',isim:'Didim (Didyma)',sehir:'Aydın',bolge:'ege',baslangic:-700,bitis:300,donem:'4',unesco:false,renk:'#C4B08A',emoji:'☀️',foto:null,medeniyetler:['İyon','Helenistik'],aciklama:'Apollon\'a adanmış dev tapınağıyla ünlü kehanet merkezi. Delphi\'den sonra antik dünyanın en önemli oracle merkezidir.',ucret:100,saatler:'08:00–18:00',park:true},
-  {id:'7',isim:'Sardes',sehir:'Manisa',bolge:'ege',baslangic:-700,bitis:400,donem:'3',unesco:false,renk:'#C4A060',emoji:'👑',foto:null,medeniyetler:['Lidya','Pers','Roma'],aciklama:'Dünyada ilk madeni parayı basan Lidya Krallığı\'nın başkenti. Efsanevi Kral Kroisos\'un hazineleri bu topraklarda saklıdır.',ucret:80,saatler:'08:00–18:00',park:false},
+  {id:'7',isim:'Sardes',sehir:'Manisa',bolge:'ege',baslangic:-700,bitis:400,donem:'3',unesco:true,renk:'#C4A060',emoji:'👑',foto:null,medeniyetler:['Lidya','Pers','Roma'],aciklama:'Dünyada ilk madeni parayı basan Lidya Krallığı\'nın başkenti. Efsanevi Kral Kroisos\'un hazineleri bu topraklarda saklıdır.',ucret:80,saatler:'08:00–18:00',park:false},
   {id:'8',isim:'Priene',sehir:'Aydın',bolge:'ege',baslangic:-350,bitis:500,donem:'4',unesco:false,renk:'#8B9E7A',emoji:'⛩️',foto:null,medeniyetler:['Helenistik','Roma'],aciklama:'"Anadolu\'nun Pompeisi" olarak anılır. Izgaravari sokak düzeni modern şehirciliğin ilham kaynağıdır.',ucret:80,saatler:'08:30–17:30',park:false},
   {id:'9',isim:'Assos',sehir:'Çanakkale',bolge:'ege',baslangic:-600,bitis:500,donem:'4',unesco:false,renk:'#9A8A7A',emoji:'🏛',foto:null,medeniyetler:['Yunan','Roma'],aciklama:'Aristoteles\'in felsefe okulunu kurduğu antik liman kenti. Denize bakan Athena tapınağı kalıntıları nefes kesici bir manzara sunar.',ucret:80,saatler:'08:00–18:00',park:false},
   {id:'10',isim:'Aizanoi (Zeus Tapınağı)',sehir:'Kütahya',bolge:'ege',baslangic:-100,bitis:400,donem:'4',unesco:false,renk:'#B4A080',emoji:'⛩️',foto:null,medeniyetler:['Frig','Roma'],aciklama:'Anadolu\'nun en iyi korunmuş Zeus tapınağı. Stadyum ve tiyatro kalıntıları etkileyicidir.',ucret:60,saatler:'08:00–17:30',park:false},
@@ -924,71 +924,71 @@ const LEZZETLER = {
 };
 
 const EFSANELER = {
-'1': { baslik: 'Androklos\'un Kehaneti', icerik: `Atina Kralı Kodros'un oğlu Androklos, yeni bir yurt aramak için denize açıldı. Delphi'deki Apollon Tapınağı'nın kahinleri ona şöyle dedi: "Bir balık ve bir domuzun sana yol göstereceği yerde şehri kur."
+'1': { baslik: 'Androklos\'un Kehaneti', icerik: `Atina kralı Kodros'un oğlu Androklos, arkadaşlarıyla birlikte yeni bir yurt aramak için denize açılmadan önce Delfi'deki Apollon kâhinine danıştı. Aldığı cevap kısaydı ama gizemliydi: Kenti, bir balıkla bir yaban domuzunun gösterecekleri yerde kuracaktı.
 
-Androklos ve arkadaşları Kaystros Nehri kıyısına çıktıklarında ateş yakıp balık pişirmeye başladılar. Tam o sırada çalıların arasından bir yaban domuzu fırlayıp balığı kaparak kaçtı. Androklos bunun kutsal işaret olduğunu anlayarak şehri bu noktada kurdu — böylece Efes doğdu.
+Androklos ve yol arkadaşları Kaystros ırmağının kıyısına vardıklarında ateş yakıp balık pişirmeye koyuldular. O sırada ateşten sıçrayan bir kıvılcım çalılıkları tutuşturdu, ürken bir yaban domuzu saklandığı yerden fırlayıp balığı kaptı ve kaçtı. Androklos hayvanın peşine düşüp onu yakaladığı noktada kehanetin gerçekleştiğini anladı ve kenti orada kurdu; Efes böyle doğdu.
 
-Bir başka rivayete göre ise şehrin temellerini Amazon savaşçı kadınlar atmıştır. Bu yiğit kadınların kenti, ana tanrıça Artemis'e adandı. Efes'teki Artemis Tapınağı zamanla dünyanın yedi harikasından biri haline geldi.` },
-'3': { baslik: 'Telephos ve Pergamon\'un Yükselişi', icerik: `Efsaneye göre Bergama'yı kuran, Herakles'in oğlu Telephos'tur. Annesi Auge bir tapınak rahibesiydi; yasak aşkın ürünü olan Telephos doğar doğmaz ormana terk edildi. Onu bir dişi geyik emzirdi ve büyüttü.
+Başka bir anlatıya göre ise kentin ilk temellerini savaşçı kadınlar, Amazonlar attı ve kenti ana tanrıça Artemis'e adadılar. Tanrıça için yükselen tapınak zamanla Dünyanın Yedi Harikası'ndan biri sayılacak kadar büyüdü.` },
+'3': { baslik: 'Telephos ve Pergamon\'un Yükselişi', icerik: `Efsaneye göre Pergamon'un soyu, Herakles'in oğlu Telephos'a dayanır. Annesi Auge, Athena'nın rahibesiydi; yasak bir aşkın meyvesi olan bebek doğar doğmaz dağlara bırakıldı. Onu bir dişi geyik emzirdi, çobanlar büyüttü.
 
-Telephos yıllar sonra babasını bulmak için Yunanistan'a gitti. Bir kehanet ona Mysialıların kralı olacağını söylemişti — bu kehanet Bergama topraklarında gerçekleşti.
+Telephos büyüyünce kökenini öğrenmek için Delfi kâhinine danıştı. Kâhin onu denizin ötesine, Mysia'ya gönderdi. Orada Kral Teuthras'ın yanında annesini buldu, kralın güvenini kazandı ve sonunda Mysialıların kralı oldu; kehanet Bergama topraklarında gerçekleşti. Attalos kralları kendilerini Telephos'un torunları sayar, hikâyesini Zeus Sunağı'nın iç frizine işletirlerdi.
 
-Roma döneminde ise Bergama'nın asıl efsanesi tıpla yazıldı. Tanrı Asklepios'a adanan şifa merkezinde hastalar kutsal rüyalar görür, kutsal sularda yıkanır ve müzik dinleyerek iyileşirdi. Hekim Galenos bu topraklarda yetişti ve kaleme aldığı tıp eserleri 1400 yıl boyunca dünyaya yol gösterdi.` },
-'16': { baslik: 'Troya\'nın Düşüşü', icerik: `On yıl süren kuşatma boyunca ne Akhalar Troya'yı geçebildi ne de Trojalılar onları geri çekebildi. Ta ki Odysseus'un aklına olmadık bir plan gelinceye dek: İçi askerle dolu devasa bir tahta at.
+Roma döneminde ise Bergama'nın asıl efsanesi tıpla yazıldı. Tanrı Asklepios'a adanan şifa merkezinde hastalar kutsal rüyalar görür, kutsal sularda yıkanır, müzikle dinlenirdi. Bergamalı hekim Galenos bu ortamda yetişti; kaleme aldığı tıp eserleri yaklaşık bin dört yüz yıl boyunca hekimlere yol gösterdi.` },
+'16': { baslik: 'Troya\'nın Düşüşü', icerik: `On yıl süren kuşatma boyunca ne Akhalar Troya'nın surlarını aşabildi ne de Troyalılar onları kıyıdan söküp atabildi. Sonunda kurnazlığıyla ünlü Odysseus bir plan kurdu: İçi seçme askerlerle dolu, devasa bir tahta at.
 
-Trojalılar sabah uyandıklarında kıyıda kocaman bir tahta at gördüler. "Athena'ya adak" diye kandırıldılar ve atı surların içine çektiler. Gece yarısı atın karnından çıkan askerler kapıları açtı — Troya o gece yandı.
+Bir sabah Troyalılar, Akhaların gemileriyle çekip gittiğini ve kıyıda kocaman bir tahta atın kaldığını gördü. Atın tanrıça Athena'ya bırakılmış bir adak olduğuna inandırıldılar ve onu surların içine çektiler. Gece atın karnından çıkan askerler kapıları açtı; geri dönen ordu kente girdi ve Troya o gece ateşe verildi.
 
-Ancak arkeologlar şunu buldu: Troya gerçekten var olmuştu. Homeros'un anlattığı efsane, gerçek bir savaşın yankısıydı. Dokuz farklı Troya kenti üst üste kurulmuştu — her biri bir öncekinin küllerinden doğmuştu.` },
-'46': { baslik: 'Zamanın Başladığı Tepe', icerik: `Arkeologlar 1994'te bu tepeyi kazmaya başladığında tarihin yeniden yazılacağını bilmiyorlardı. M.Ö. 9600'e ait T biçimli devasa taşlar ortaya çıktı — insanlık tarihinin bilinen ilk tapınağı.
+Arkeoloji, Homeros'un anlattığı kentin hayal ürünü olmadığını gösterdi. Hisarlık'ta birbirinin küllerinden doğmuş dokuz ana kent katmanı bulundu; bunların bazıları yangın ve yıkım izleri taşıyor. Tahta at belki hiçbir zaman var olmadı, ama surları, kapıları ve düşüşüyle Troya gerçekti.` },
+'46': { baslik: 'Zamanın Başladığı Tepe', icerik: `Klaus Schmidt 1994 sonbaharında bu çıplak tepeye çıktığında, tarihin yeniden yazılacağını bilmiyordu. Ertesi yıl başlayan kazılarda MÖ 10. binyıla ait T biçimli dev taşlar ortaya çıktı; Schmidt onları insanlığın bilinen ilk tapınakları olarak tanıttı.
 
-O güne kadar "Önce tarım geldi, sonra şehirler, sonra din" deniyordu. Göbekli Tepe her şeyi tersine çevirdi: Din önce gelmiş, tapınak önce inşa edilmişti. Henüz çiftçiliği bilmeyen avcı-toplayıcı insanlar, onlarca ton ağırlığındaki taşları taşımış ve ustalıkla işlemişlerdi.
+O güne kadar genel kanı "önce tarım, sonra köyler ve kentler, en son anıtsal inanç yapıları" yönündeydi. Göbeklitepe bu sırayı tersine çevirdi: Henüz çiftçiliği bilmeyen avcı-toplayıcılar, tonlarca ağırlıktaki taşları kesip taşımış ve ustalıkla işlemişlerdi. Schmidt'e göre önce tapınak gelmiş, tarım onu izlemişti.
 
-Üstelik tapınak binlerce yıl sonra kasıtlı olarak toprağa gömülmüştü — sanki kutsal bir sır saklanır gibi. Kim gömmüştü, neden gömmüştü? Bu soru hâlâ yanıtsız.` },
-'47': { baslik: 'Tanrıların Tahtı', icerik: `I. Antiokhos hem Yunan hem Pers kanı taşıyan bir kraldı. Kendini tanrıların torunu sayıyor, ölümünden sonra da tapılmasını istiyordu. Bu yüzden 2150 metre yüksekliğindeki Nemrut Dağı'nın tepesine dev bir tümülüs yaptırdı.
+Üstelik yapılar binlerce yıl sonra toprak altında kalmıştı; uzun süre bunun kutsal bir sırrı saklamak için kasıtlı bir gömme olduğu düşünüldü. Bugün bazı araştırmacılar dolgunun yamaçtan kayan molozdan oluştuğunu savunuyor. Kim gömdü, neden gömdü, yoksa toprak kendiliğinden mi örttü? Bu soru hâlâ tartışılıyor.` },
+'47': { baslik: 'Tanrıların Tahtı', icerik: `I. Antiokhos hem Yunan hem Pers kanı taşıyan bir kraldı. Kendini tanrıların torunu sayıyor, ölümünden sonra da tapılmak istiyordu. Bu yüzden 2.150 metre yüksekliğindeki Nemrut Dağı'nın tepesine dev bir tümülüs yaptırdı.
 
-Tümülüsün etrafına Zeus, Apollon, Herakles ve kendisinin devasa taş heykellerini diktirdi. Her gün güneş doğarken ve batarken bu heykellerin silueti kana boyanıyordu.
+Tümülüsün çevresine Zeus, Apollon, Herakles ve kendisinin devasa taş heykellerini diktirdi. Anlatılır ki güneş her doğduğunda ve battığında bu heykellerin siluetleri kızıla boyanırdı.
 
-Bugün o heykellerin başları yerinden düşmüş, yüzleri binlerce yıllık rüzgâra karşı durmuş olarak zeminde yatıyor. Ama her gün binlerce insan o muhteşem gün doğumunu görmek için dağa çıkıyor — Antiokhos'un hayali bir bakıma gerçek oldu.` },
-'35': { baslik: 'Tarihin İlk Barış Antlaşması', icerik: `M.Ö. 1274'te Mısır Firavunu II. Ramses ile Hitit Kralı III. Hattusili, Kadeş'te karşı karşıya geldi. İki süper güç birbirini yok edemedi — savaş beraberliyle bitti.
+Bugün heykellerin başları yerinden düşmüş, yüzleri binlerce yıllık rüzgâra karşı zeminde duruyor. Ama her gün yüzlerce insan o gün doğumunu görmek için dağa tırmanıyor; Antiokhos'un hayali bir bakıma gerçek oldu.` },
+'35': { baslik: 'Tarihin İlk Barış Antlaşması', icerik: `MÖ 1274'te Mısır Firavunu II. Ramses ile Hitit Kralı II. Muvatalli'nin orduları, bugünkü Suriye'deki Kadeş'te karşı karşıya geldi. Ramses tapınak duvarlarına büyük bir zafer kazandığını yazdırdı; oysa iki güç de birbirini yenemedi ve sınır neredeyse yerinde kaldı.
 
-Bunun üzerine iki kral tarihin bilinen ilk barış antlaşmasını imzaladı. Antlaşma hem hiyeroglif hem çivi yazısıyla yazıldı. Hattuşa'dan çıkan Hitit versiyonu bugün BM'nin New York merkezinde sergileniyor.
+Yaklaşık on beş yıl sonra, Muvatalli'nin kardeşi III. Hattuşili ile Ramses kalıcı bir barış üzerinde anlaştı. Antlaşma, iki tarafın birbirine saldırmamasını, ortak düşmana karşı yardımlaşmayı ve kaçakların iadesini öngörüyordu. Hattuşa'da Akadca yazılmış kil tablet nüshası bulundu; Mısır nüshası ise hiyerogliflerle tapınak duvarlarına kazındı. Hattuşa tabletinin büyütülmüş bir kopyası bugün New York'taki Birleşmiş Milletler binasında sergileniyor.
 
-Şehir M.Ö. 1200'de gizemli bir şekilde terk edildi — yangın izleri var ama kim yaktığı hâlâ bilinmiyor.` },
-'34': { baslik: 'İnsanlığın İlk Şehri', icerik: `M.Ö. 7500'de Konya ovasında bir topluluk çamurdan evler inşa etmeye başladı. Ama bu evlerin kapısı yoktu — insanlar çatıdaki delikten merdivenle girip çıkıyordu. Ölülerini de evin içine, yatakların altına gömdüler.
+Yaklaşık bir yüzyıl sonra, MÖ 1200 dolaylarında imparatorluk çöktü ve başkent terk edildi. Kentte yangın izleri var; ancak kazılar, yangınlardan önce kentin büyük ölçüde boşaltıldığını gösteriyor. Hattuşa'yı kimin, neden yaktığı hâlâ yanıt bekliyor.` },
+'34': { baslik: 'İnsanlığın İlk Kentlerinden Biri', icerik: `Yaklaşık MÖ 7400'de Konya Ovası'nda bir topluluk kerpiçten evler yapmaya başladı. Bu evlerin sokağa açılan kapısı yoktu; insanlar damdaki açıklıktan merdivenle girip çıkıyordu. Ölülerini de evin içinde, oturdukları sekilerin altına gömüyorlardı.
 
-Çatalhöyük'te 8000 insan bir arada yaşıyordu. Ana tanrıça heykelcikleri, boğa kafataslı duvarlar, avlanma sahneleri... Arkeologlar kazı yaptıkça hayrete düştü.
+En kalabalık döneminde Çatalhöyük'te birkaç bin, bazı tahminlere göre 8.000'e yakın insan bir arada yaşıyordu. Kadın heykelcikleri, boğa boynuzlarıyla süslü duvarlar, av sahneleri... Arkeologlar kazdıkça şaşırdı.
 
-İlginç olan şu: Çatalhöyük'te zengin-fakir farkı yoktu. Tüm evler aynı büyüklükte, tüm kemikler aynı beslenmeden iz taşıyordu. İnsanlığın ilk şehri aynı zamanda belki de en eşit şehriydi.` },
-'4': { baslik: 'Gözyaşından Doğan Beyaz Cennet', icerik: `Efsaneye göre bir zamanlar Leukippos adında genç bir adam Apollon'un peşinden koşan Daphne'ye âşık oldu. Ama Apollon da aynı güzeli seviyordu. Tanrı kıskanç çıktı ve Leukippos'u öldürttü.
+İlginç olan şu: Çatalhöyük'te belirgin bir zengin-yoksul ayrımına rastlanmadı. Evler birbirine benziyordu ve araştırmalar kadın ve erkeklerin benzer besinlerle beslendiğini gösterdi. İnsanlığın ilk büyük yerleşimlerinden biri, belki de en eşitlikçi olanlarından biriydi.` },
+'4': { baslik: 'Gözyaşından Doğan Beyaz Cennet', icerik: `Anlatılana göre bir zamanlar Leukippos adında genç bir adam, Apollon'un peşinden koştuğu güzel Daphne'ye âşık oldu. Ama Apollon da aynı güzeli seviyordu; kıskanç tanrı rakibine dayanamadı ve Leukippos'u öldürttü.
 
-Daphne ağladı, gözyaşları yere düştü ve beyaz kayalara dönüştü. İşte Pamukkale'nin bembeyaz travertenleri bu gözyaşlarından oluşmuştu.
+Daphne ağladı; gözyaşları yere düştü ve bembeyaz kayalara dönüştü. Pamukkale'nin karlı bir yamacı andıran beyaz travertenlerinin bu gözyaşlarından oluştuğu söylenir.
 
-Roma döneminde Hierapolis kenti bu mucizevi suların üzerine kuruldu. Stoacı filozofu Epiktetos burada doğdu — köle olarak dünyaya gelmişti ama özgür düşüncenin en büyük temsilcisi oldu.` },
-'6': { baslik: 'Apollon\'un Sesi', icerik: `Tanrı Apollon, genç Brankhos'u o kadar çok sevdi ki ona kehanet gücü bahşetti. Brankhos'un soyundan gelenler yüzyıllarca Didim'deki kutsal tapınağı yönetti.
+Roma döneminde Hierapolis kenti bu mucizevi suların üzerinde yükseldi. Stoacı filozof Epiktetos da bu kentte doğdu: köle olarak dünyaya gelmişti ama özgür düşüncenin en büyük temsilcilerinden biri oldu.` },
+'6': { baslik: 'Apollon\'un Sesi', icerik: `Anlatılana göre tanrı Apollon, Didyma'da karşılaştığı genç çoban Brankhos'u o kadar sevdi ki ona kehanet gücü bağışladı. Brankhos'un soyundan geldiğine inanılan Brankhidler, yüzyıllar boyunca Didyma'daki kutsal alanın kâhinliğini üstlendi.
 
-Antik dünyanın en büyük ikinci kehanet merkezinde kahin kadınlar yer altındaki odaya inerek kutsal sudan içer ve transa geçerdi. O halden çıkan sözler Apollon'un kehaneti sayılırdı.
+Kehanet merkezinde kâhin kadın, tapınağın kalbindeki kutsal kaynağın başında esrime haline geçerdi. O halde söylediği sözler Apollon'un sesi sayılır, rahipler tarafından yorumlanarak soru soranlara iletilirdi.
 
-Büyük İskender sefere çıkmadan önce Didim'e danıştı. Aldığı yanıt onu cesaretlendirdi — gerçekten de Asya'yı fethetti.` },
-'7': { baslik: 'Altına Dokunan Kral', icerik: `Kral Midas tanrı Dionysos'a iyilik yapmıştı. Tanrı teşekkür olarak ona bir dilek hakkı tanıdı. Midas düşünmeden "Dokunduğum her şey altına dönsün" dedi.
+Pers yıkımından sonra kaynak kurudu ve tanrı sustu. Antik yazarlara göre Büyük İskender bölgeye geldiğinde kaynak yeniden fışkırdı; kehanet, İskender'in Zeus'un soyundan geldiğini ve kazanacağı zaferleri bildirdi. İskender gerçekten de Asya'yı fethetti.` },
+'7': { baslik: 'Altına Dokunan Kral', icerik: `Frigya kralı Midas, tanrı Dionysos'un yaşlı hocası Silenos'u konuk edip ona iyilik yapmıştı. Tanrı teşekkür olarak ona bir dilek hakkı tanıdı. Midas düşünmeden 'Dokunduğum her şey altına dönsün' dedi.
 
-İlk başta harika görünüyordu. Ta ki yemek yemek isteyene kadar. Ekmek altına döndü, su altına döndü. Sevgili kızını sarmaladığında o da altına döndü. Midas ağlayarak Dionysos'a yalvardı.
+İlk başta harika görünüyordu; ta ki yemek yemek isteyene kadar. Ekmek altına döndü, su altına döndü. Anlatının sonraki biçimlerine göre sevgili kızını kucakladığında o da altına döndü. Midas ağlayarak Dionysos'a yalvardı; tanrı ona Sardes'in yanından akan Paktolos ırmağının kaynağında yıkanmasını söyledi. Kral suya girince lanetten kurtuldu, altın gücü ise ırmağa geçti. Antik çağ insanları Paktolos'un kumlarındaki altını bu öyküyle açıkladı.
 
-Kral Midas'ın gerçek adının Mita olduğunu arkeologlar kanıtladı. Onun için yapılan tümülüs açıldığında içinde sarı boyalı ahşap kaplar bulundu — altın değil ama altın renkli. Belki efsane buradan doğmuştu.` },
+Midas gerçek bir kraldı: Asur kayıtlarında 'Mita' adıyla geçen Frig hükümdarıyla özdeşleştirilir. Ama Lidya'nın gerçek altını efsaneden değil, Paktolos'un Bozdağ'dan sürüklediği altın tozundan geliyordu.` },
 '38': { baslik: 'Gordion Düğümü', icerik: `Gordion'da bir tapınağın direğine bağlanmış eski bir araba duruyordu. Düğüm o kadar girift sarılmıştı ki kimse çözemiyordu. Kehanet şöyleydi: "Bu düğümü kim çözerse bütün Asya'ya hükmedecek."
 
 M.Ö. 333'te genç Büyük İskender şehre girdi. Kalabalık düğümün etrafında toplandı. İskender uzun uzun baktı, sonra kılıcını çekip tek hamlede kesti. "Düğümü çözdüm" dedi.
 
 Bu cesur hareket bir efsane yarattı. "Gordion Düğümü" o günden bu yana çözülmesi zor görünen problemleri cesurca çözmenin simgesi oldu.` },
-'41': { baslik: 'Aşkın ve Hoşgörünün Piri', icerik: `1207'de Belh'te doğan Celaleddin, henüz çocukken babasıyla birlikte Moğol istilasından kaçtı. Konya'ya yerleştiklerinde Celaleddin bir din âlimiydi — ta ki Şems-i Tebrizi'yle karşılaşana dek.
+'41': { baslik: 'Aşkın ve Hoşgörünün Piri', icerik: `1207'de Belh'te doğan Celaleddin, henüz çocukken Moğol tehlikesi yaklaşırken babasıyla birlikte uzun bir yolculuğa çıktı. Aile yıllar sonra Konya'ya yerleştiğinde Celaleddin saygın bir din âlimi oldu; ta ki gezgin derviş Şems-i Tebrizî'yle karşılaşana dek.
 
-Gezgin derviş Şems ona gerçek aşkı öğretti. Şems'in ölümünden sonra Rumi acısını şiirle anlattı — Mesnevi doğdu.
+Şems ona kitapların ötesindeki aşkı öğretti. Şems ortadan kaybolunca Mevlana'nın acısı Dîvân-ı Kebîr'in binlerce dizesine döküldü; yıllar sonra öğrencisi Hüsameddin Çelebi'nin isteğiyle Mesnevî'yi yazdırmaya başladı.
 
-"Gel, gel, ne olursan ol yine gel" dedi. Kâfir de olsan, günahkâr da olsan. Bu çağrı asırlar boyunca milyonlara ulaştı. Bugün yeşil kubbeli türbesine dünyanın dört bir yanından insanlar geliyor.` },
-'36': { baslik: 'Peribacalarının Sırrı', icerik: `Halk arasında şöyle anlatılır: Bir zamanlar iki köy sürekli kavga ederdi. Tanrı onlara kızıp hepsini taşa çevirdi — işte peribacaları bunlardır.
+Halk arasında Mevlana'nın sesi diye bilinen bir çağrı vardır: "Gel, gel, ne olursan ol yine gel; kâfir, mecusi, putperest olsan da yine gel." Araştırmacılar bu rubainin onun eserlerinde bulunmadığını, ondan önce yaşamış Ebû Saîd Ebu'l-Hayr'a da atfedildiğini söyler; yine de yüzyıllardır Mevlana'nın kapısının herkese açık olduğu inancını dile getirir. Bugün yeşil kubbeli türbesine dünyanın dört bir yanından insanlar geliyor.` },
+'36': { baslik: 'Peribacalarının Sırrı', icerik: `Halk arasında şöyle anlatılır: Bir zamanlar iki köy durmadan birbiriyle kavga edermiş. Sonunda Tanrı onlara öfkelenmiş ve hepsini taşa çevirmiş. Vadilerde yükselen peribacaları, işte o taşa dönmüş insanlarmış.
 
-İlk Hristiyanlar ise bu coğrafyayı farklı gördü. Roma zulmünden kaçan inananlar peribacalarını oyup kilise ve manastır yaptılar. Yeraltı şehirleri kazdılar — Derinkuyu'da 18 katlı, 20.000 kişilik bir şehir gizliydi toprakların altında.
+İlk Hristiyanlar ise bu coğrafyaya başka bir gözle baktı. Anlatılara göre zulümden kaçan inananlar peribacalarını ve kayalıkları oyarak kiliseler, manastırlar kurdu; tehlike anında sığınmak için toprağın altına Derinkuyu gibi yeraltı şehirleri kazdı.
 
-Kapadokya onlar için sadece barınak değil, inançlarını yaşattıkları kutsal bir vatan oldu.` },
+Kapadokya onlar için yalnızca bir barınak değil, inançlarını yaşattıkları kutsal bir yurt oldu.` },
 '25': { baslik: 'Kimsenin Fethedemediği Şehir', icerik: `M.Ö. 333'te Büyük İskender Anadolu'yu fethediyordu. Her şehir ya teslim oluyor ya da kısa sürede düşüyordu. Ta ki Termessos'a gelene dek.
 
 Dağın tepesinde, 1665 metre yükseklikte kurulmuş bu Pisidya kenti surlarına güveniyordu. İskender ordusuyla dar geçide girdi — Termessoslular yukarıdan kaya ve ok yağdırdı. Kayıplar çok fazlaydı. İskender kuşatmayı kaldırıp gitti.
@@ -1004,16 +1004,16 @@ Yıllar sonra Xanthos yeniden kuruldu. M.Ö. 42'de Roma iç savaşı sırasında
 Evliya Çelebi 17. yüzyılda buraya geldiğinde "Cin ve devlerin inşa etmiş olmasından başka açıklaması yoktur" diye yazmış. Çünkü bazı taşlar o dönemin teknolojisiyle taşınamayacak kadar büyüktür.
 
 Surlar boyunca dolaşırken dikkat edin — bazı taşlarda aslan, yılan ve kartal kabartmaları var. Bunlar kötü göze karşı konulmuş koruyuculardır.` },
-'55': { baslik: 'Bozkırın Ortasındaki Kayıp Şehir', icerik: `Orta Çağ'da Ani, dünyanın en büyük şehirlerinden biriydi — 100.000 kişilik nüfusuyla Paris'le boy ölçüşüyordu. "Bin Bir Kilise Şehri" diye anılırdı.
+'55': { baslik: 'Bozkırın Ortasındaki Kayıp Şehir', icerik: `Anlatılara göre Ani, Orta Çağ'da dünyanın en büyük şehirlerinden biriydi; nüfusunun yüz bine ulaştığı, Avrupa'nın büyük kentleriyle boy ölçüştüğü söylenir. Halk ona “bin bir kilise şehri” derdi.
 
-Sonra her şey değişti. Depremler, Moğol istilası ve ticaret yollarının kayması... Ani yavaş yavaş terk edildi. Binalar çürüdü, surlar yıkıldı, katedraller boşaldı.
+Sonra her şey değişti. Depremler, Moğol istilası ve ticaret yollarının kayması Ani'yi yavaş yavaş terk edilmiş bir kente çevirdi. Evler çöktü, surlar yıkıldı, katedraller boşaldı.
 
-Bugün Ani bir hayalet şehir. Bozkırın ortasında dev surlar ve yarı yıkık kiliseler duruyor. Ses yok, insan yok — sadece tarihin ağır sessizliği.` },
-'62': { baslik: 'Kayalara Asılan İman', icerik: `Efsaneye göre M.S. 4. yüzyılda iki Atinalı keşiş, yanlarında Meryem Ana'nın mucizevi ikonasını taşıyarak Karadeniz'e açıldı. Bir fırtınada gemileri parçalandı — ikonanın ışığı onlara yol gösterdi ve bu kayalığa sürüklendiler.
+Bugün Ani, bozkırın ortasında bir hayalet şehir gibi durur. Dev surların ve yarı yıkık kiliselerin arasında ses yoktur; yalnızca rüzgâr ve tarihin ağır sessizliği.` },
+'62': { baslik: 'Kayalara Asılan İman', icerik: `Anlatılara göre 4. yüzyılın sonlarında Atina'da yaşayan iki keşiş, Barnabas ve yeğeni Sophronios, rüyalarında Meryem Ana'yı gördü. Meryem onlara, Aziz Luka'nın yaptığına inanılan mucizevi ikonasının Karadeniz'in ardındaki Mela Dağı'na taşındığını ve onu orada aramalarını söyledi.
 
-Kayanın üzerinde bir mağara vardı. Keşişler burayı manastıra dönüştürdü. Sonraki yüzyıllarda duvarlar kazındı, freskler yapıldı, hazineler birikti.
+Uzun ve zorlu bir yolculuğun sonunda keşişler, Altındere Vadisi'nin üzerindeki sarp kayalıkta bir mağaraya ulaştı; ikona oradaydı. Mağarayı ilk kiliseye dönüştüren ikili, kayaya ilk hücreleri oydu. Sonraki yüzyıllarda duvarlar resimlerle kaplandı, hücreler çoğaldı ve manastır uçurum boyunca büyüdü.
 
-Bugün Sümela'ya tırmanan ziyaretçiler şunu hisseder: Bu kadar dik bir kayaya bu kadar büyük bir yapıyı inşa etmek nasıl mümkün olmuş?` },
+Bugün Sümela'ya tırmanan herkesin aklına aynı soru gelir: Böylesine dik bir kayanın yüzüne bu kadar büyük bir yapı nasıl kurulabildi?` },
 '64': { baslik: 'Fıçıdaki Filozof', icerik: `Sinoplu Diyojen'in serveti yoktu, evi yoktu — ama umursamıyordu. Bir fıçıda yaşıyor, insanlarla alay ediyordu. Gündüz elinde fenerle dolaşıyor, "Dürüst bir insan arıyorum" diyordu.
 
 Büyük İskender bir gün onu ziyarete gitti. "Diyojen, senden ne istersen yerine getireyim" dedi. Diyojen başını kaldırdı: "Güneşimin önünden çekil yeter."
@@ -1024,21 +1024,21 @@ Büyük İskender bir gün onu ziyarete gitti. "Diyojen, senden ne istersen yeri
 Harran'ın konik damlı evleri bugün hâlâ ayakta. Bu sivri kubbeler yazın serinletici, kışın ısı tutucu — binlerce yıllık bilgeliğin mimarisi.
 
 Harran aynı zamanda dünyanın ilk üniversitesine ev sahipliği yaptı. 9. yüzyılda Harran Okulu'nda Yunan felsefesi Arapça'ya çevrildi — bu çeviriler olmasa Aristoteles Avrupa'ya ulaşamayacaktı.` },
-'2': { baslik: 'Afrodit\'in Kenti', icerik: `Efsaneye göre güzellik tanrıçası Afrodit, tüm Anadolu'yu dolaştıktan sonra bu verimli ovayı gördü ve "İşte benim kentim bu olsun" dedi.
+'2': { baslik: 'Afrodit\'in Kenti', icerik: `Anlatılana göre güzellik tanrıçası Afrodit, Anadolu'yu baştan başa dolaştıktan sonra Babadağ'ın eteğindeki bu verimli ovayı gördü ve 'İşte benim kentim bu olsun' dedi.
 
-Antik dünyada Afrodisyas'ın en büyük hazinesi bir heykeldi: Praksiteles'in yonttuğu çıplak Afrodit. Bu heykel o kadar güzeldi ki uzak diyarlardan gemiler kalkıp onu görmeye gelirdi.
+Afrodisyas'ın en büyük hazinesi, tapınağında duran tanrıçanın heykeliydi. Önü kabartmalarla bezeli, sütun gibi dik duran bu kült heykeli başka hiçbir kentte görülmeyen bir Afrodit'ti; kopyaları uzak diyarlara kadar yayıldı ve hacılar onu görmek için yollara düştü.
 
-Afrodisyas'ın heykeltıraşları zamanla dünyanın en iyileri arasına girdi. Bir kentin tamamı sanata adanmıştı — taş yontmak burada ibadet kadar kutsaldı.` },
-'5': { baslik: 'Felsefenin Doğduğu Kıyı', icerik: `M.Ö. 6. yüzyılda Milet'in limanında garip bir adam yaşıyordu. Thales adındaki bu zat günleri gökyüzüne bakarak geçiriyor, yıldızları hesaplıyordu. Bir gece yürürken yıldızlara dalmış çukura düşmüş.
+Afrodisyas'ın heykeltıraşları zamanla dünyanın en iyileri arasına girdi. Bir kentin tamamı sanata adanmıştı; taş yontmak burada ibadet kadar kutsaldı.` },
+'5': { baslik: 'Felsefenin Doğduğu Kıyı', icerik: `MÖ 6. yüzyılda Milet'te günlerini gökyüzünü izleyerek, yıldızların hareketini hesaplayarak geçiren bir adam yaşardı: Thales. Anlatılana göre bir gece yıldızlara dalmış yürürken bir çukura düştü; onu gören bir hizmetçi kız, gökte olanı bilmek isteyip ayağının dibindekini görmediği için onunla alay etti.
 
-Thales haksız çıkmadı: M.Ö. 585'teki güneş tutulmasını tam olarak önceden hesapladı. Savaşan iki ordu tutulmayla korkup silah bırakarak barış yaptı.
+Ama Thales'in gökyüzüne bakması boşuna değildi. Herodot'un anlattığına göre, Lidyalılarla Medler arasındaki savaşın ortasında gündüz birden geceye döndüğünde, iki ordu bunu tanrıların bir işareti sayıp silahlarını bırakarak barış yaptı; Thales bu tutulmanın yılını önceden haber vermişti.
 
-Milet okulu Batı felsefesinin ilk sorusunu sordu: "Her şeyin temel maddesi nedir?" Bu soru burada, bu kıyıda doğdu.` },
-'8': { baslik: 'Anadolu\'nun Pompeisi', icerik: `Priene'nin kuruluş efsanesinde Amazon kraliçesi vardır. Bu yiğit savaşçı kadın, dağlara bakan bu korunaklı konumu seçip şehrin ilk taşını koydu.
+Thales'in ve ondan sonra gelen Miletli düşünürlerin sorduğu soru, Batı felsefesinin ilk sorusu oldu: Her şeyin temelindeki madde nedir? Bu soru burada, bu kıyıda doğdu.` },
+'8': { baslik: 'Anadolu\'nun Pompeisi', icerik: `Yörede anlatılan bir halk hikâyesine göre Priene'nin ilk taşını bir Amazon kraliçesi koydu: Dağlara yaslanan, ovaya hâkim bu korunaklı yeri seçen yiğit savaşçı kadındı. Antik yazarlar ise başka bir kuruluş öyküsü aktarır; onlara göre kenti Neleus'un oğlu Aipytos ile Thebai'den gelen Philotas kurmuştu.
 
-Gerçekte Priene, M.Ö. 4. yüzyılda modern şehirciliğin ilk örneği oldu. Mimar Hippodamos'un ızgara planı, dik açılı sokaklar, merkezi agora — bugün hâlâ aynı plan kullanılıyor.
+Gerçekte bugün gezdiğimiz Priene, MÖ 4. yüzyılda dik açılı sokakları, merkezî agorası ve düzenli bloklarıyla sıfırdan planlanmış bir kenttir. Bu ızgara düzeni, Miletli Hippodamos'un adıyla anılan planlama geleneğinden gelir ve bugün dünyanın pek çok modern kentinde hâlâ kullanılır.
 
-"Anadolu'nun Pompeisi" denir Priene'ye — terk edildikten sonra zamanın içinde dondu.` },
+Priene'ye 'Anadolu'nun Pompeisi' denmesinin nedeni de budur: Terk edildikten sonra üzerine yeni bir kent kurulmadığı için, sanki zamanın içinde donup kalmıştır.` },
 '9': { baslik: 'Aristoteles\'in Bahçesi', icerik: `Aristoteles Platon'un ölümünden sonra Assos'a geldi. Denize bakan Athena Tapınağı'nın gölgesinde okul kurdu. Öğrencileriyle sahil boyunca yürüyerek ders yaptı — bu yüzden okuluna "Yürüyenler" anlamında Peripatetik dendi.
 
 Buradaki yıllarda biyolojiye âşık oldu. Ege'nin deniz canlılarını inceledi, sınıflandırdı. "Hayvanlar Tarihi" modern biyolojinin ilk büyük eseridir.
@@ -1069,11 +1069,11 @@ Teos aynı zamanda en güçlü oyuncu ve müzisyen loncasının merkeziydi. Eğl
 Sonra liman kenti Notion yükseldi, Kolophon geriledi. Zeytinlikler eski sokakların üzerine büyüdü.
 
 Halk arasında şöyle denir: Her ilkbahar zeytinlikler çiçek açtığında toprak altından müzik sesi gelir — Kolophon'un unutulmuş şairleri hâlâ söylüyor.` },
-'17': { baslik: 'Rüyada Kurulan Şehir', icerik: `İmparator Konstantinos bir rüya gördü: Yaşlı kadın kılığına girmiş bir şehir, sonra genç bir bakire oldu. Bu işareti "yeni başkent" olarak yorumladı.
+'17': { baslik: 'Rüyada Kurulan Şehir', icerik: `Bir anlatıya göre İmparator Konstantinos yeni başkentini ararken bir rüya gördü: Yaşlı, yorgun bir kadın gözlerinin önünde genç ve güzel bir kıza dönüştü. İmparator bu rüyayı, eski Byzantion'un yeniden doğup yeni bir başkent olacağının işareti saydı ve kenti büyüterek kendi adıyla yeniden kurdu.
 
-Bizans 1000 yıl boyunca dünyanın en büyük şehriydi. Surları hiç düşmedi — ta ki 1453'e kadar. Fatih topla yıkmak zorunda kaldı.
+Konstantinopolis yüzyıllar boyunca Akdeniz dünyasının en büyük ve en zengin kentlerinden biri oldu. Theodosius'un kara surları bin yıl boyunca karadan gelen hiçbir kuşatmaya geçit vermedi; 1453'te Fatih Sultan Mehmed ancak dev toplarla bu surlarda gedik açabildi.
 
-Efsaneye göre Osmanlılar şehre girdiğinde Ayasofya'da dua eden rahipler duvara çekildi. Kıyamet günü duvar açılacak ve rahipler dua etmeye devam edecekler.` },
+Bir başka rivayete göre Osmanlı askerleri Ayasofya'ya girdiğinde mihrapta ayin yöneten rahipler, ellerinde kutsal kaplarla duvarın içine çekilip kayboldu. Halk arasında, bir gün duvarın yeniden açılacağı ve yarım kalan ayinin tamamlanacağı anlatılır.` },
 '18': { baslik: 'Osman\'ın Rüyası', icerik: `Osman Gazi bir gece uyurken rüya gördü: Göğsünden bir ağaç çıktı, büyüdü, gölgesi tüm dünyayı kapladı. Altından ırmaklar aktı.
 
 Rüyayı yorumlayan âlim dedi ki: "Soyundan büyük bir devlet çıkacak."
@@ -1089,31 +1089,31 @@ Bugün tapınaktan yalnızca birkaç kaide kaldı. Dünyanın yedi harikasından
 Kazılarda bulunan Aramice yazılı mühürler bürokrasinin ne kadar gelişmiş olduğunu gösteriyor. Binlerce tablet, binlerce işlem kaydı.
 
 En ilginç bulgu bir kapı tokmaklığı: İki hayvan figürü birbirini yiyor. Arkeologlar bunu "güçlünün zayıfı yuttuğu düzenin simgesi" olarak yorumluyor.` },
-'21': { baslik: 'Hiçbir Zaman Susmayan Sahne', icerik: `Aspendos Tiyatrosu'nun akustiği bir efsanedir: Sahne ortasında fısıldasanız en üst sıradaki seyirci duyar. Mimar Zenon bu mucizevi akustiği nasıl yarattı? Kimse bilmiyor.
+'21': { baslik: 'Hiçbir Zaman Susmayan Sahne', icerik: `Aspendos Tiyatrosu'nun akustiği bir efsanedir: anlatılana göre sahnenin ortasında fısıldanan bir söz en üst sıradaki seyirciye kadar ulaşır. Mimar Zenon'un bu sesi nasıl yakaladığını kimse tam olarak bilmez.
 
-Rivayete göre Zenon bir yarışta ikinci geldi, yenilgiyi kabullenemedi ve kendini sahneye attı. Kral onun tiyatrosunu görünce pişman oldu — bu yapı ötekinden çok daha güzeldi.
+Rivayete göre Zenon bir yarışmada ikinci olmuş, yenilgiyi kabullenemeyip kendini sahneden aşağı atmıştı. Kral onun tiyatrosunu gördüğünde pişman oldu, çünkü bu yapı yarışmayı kazanan eserden çok daha güzeldi.
 
-2000 yıldır ayakta olan bu tiyatroda bugün hâlâ opera oynanıyor.` },
+Bölgede anlatılan bir başka hikâyede ise kral, kızını kente en yararlı eseri yapana vereceğini duyurur; biri su kemerlerini, Zenon tiyatroyu inşa eder. Gerçek ne olursa olsun, sahne yaklaşık iki bin yıldır ayakta ve bugün hâlâ opera dinletiyor.` },
 '22': { baslik: 'Noel Baba\'nın Yurdu', icerik: `Patara'nın en ünlü sakini Piskopos Nikolaos'tu. Zengin bir aileden gelmesine rağmen parasını fakirlere dağıtırdı.
 
 Rivayete göre evlenemeyecek kadar fakir üç kız kardeş vardı. Nikolaos geceleri pencerelerinden altın torbalar attı. Bu gizli iyilik Noel Baba efsanesinin çekirdeği oldu.
 
 Patara aynı zamanda Lykia'nın en önemli kehanet merkeziydi. İki mucize bir kentte: Kehanet ve iyilik.` },
-'24': { baslik: 'Güneş Batarken Tanrılar Görünür', icerik: `Apollon tapınağı tam gün batımında denize bakan yere yapılmıştı. Güneş battığında tapınağın sütunları arasından ışık süzülür, sanki tanrı içeriden bakıyordu.
+'24': { baslik: 'Güneş Batarken Tanrılar Görünür', icerik: `Anlatılana göre Apollon Tapınağı, güneşin tam battığı yöne, denize bakan noktaya kurulmuştu. Güneş ufka indiğinde ışık sütunların arasından süzülür, sanki tanrı tapınağın içinden dışarıya bakardı.
 
-Bu manzara için uzak diyarlardan insanlar gelirdi. Şair, gezgin, tüccar — hepsi bu sahneyi görmek istedi.
+Bu manzarayı görmek için uzak diyarlardan insanlar gelirdi; şairler, gezginler, tüccarlar hep bu sahneyi kendi gözleriyle görmek istedi.
 
-Bugün bu sahneyi her gün turistler yaşıyor. Bazı güzellikler 2000 yıldır değişmemiş.` },
-'26': { baslik: 'İskender\'in Anahtarı', icerik: `Perge, Büyük İskender'in Anadolu seferinde kapılarını gönüllü olarak açan ilk kentlerden biriydi. Kapı bekçileri şehrin anahtarlarını uzattılar.
+Bugün aynı sahneyi her akşam yüzlerce ziyaretçi yaşıyor. Bazı güzellikler iki bin yıldır hiç değişmemiş.` },
+'26': { baslik: 'İskender\'in Anahtarı', icerik: `Anlatıya göre Perge, Büyük İskender'in Anadolu seferinde kapılarını gönüllü olarak açan ilk kentlerden biriydi. Kapı bekçileri kentin anahtarlarını genç krala uzattılar.
 
-İskender içeri girdi, şehri yağmalamadı, halkına dokunmadı. Bu jestin karşılığını ödedi Perge: Dev bir zafer anıtı yaptırdılar.
+İskender içeri girdi; kenti yağmalamadı, halkına dokunmadı. Pergeliler bu iyiliği unutmadı ve onun adına görkemli bir anıt yaptırdılar.
 
-Bayram günleri tiyatroda 15.000 kişi toplanırdı — coşku, dua, müzik ve et kokusu karışırdı.` },
-'27': { baslik: 'Yılbaşı Baba\'nın Mucizesi', icerik: `Nikolaos'un en ünlü mucizesi denizde yaşandı. Fırtınada batan gemiden "Nikolaos'u çağırın!" dediler. O an Nikolaos koşarak kıyıya indi — deniz sakinleşti, herkes kurtuldu.
+Bayram günlerinde tiyatroda 15.000 kişi toplanırdı; coşku, dua, müzik ve kurban etinin kokusu birbirine karışırdı.` },
+'27': { baslik: 'Yılbaşı Baba\'nın Mucizesi', icerik: `Nikolaos'un en ünlü mucizesi denizde yaşandı. Fırtınada batmak üzere olan bir gemideki denizciler 'Nikolaos'u çağırın!' diye yakardılar. O anda Nikolaos koşarak kıyıya indi; deniz sakinleşti ve herkes kurtuldu.
 
-Büyük kıtlıkta ise limana gelen buğday gemisinden şunu söyledi: "Verdiğim miktarı İskenderiye'ye varınca eksiksiz bulacaksın." Kaptan verdi — ve gerçekten eksiksiz buldu.
+Büyük bir kıtlık sırasında limana buğday yüklü bir gemi geldi. Nikolaos kaptandan halk için buğday istedi ve ona şöyle dedi: 'Verdiğin miktarı İskenderiye'ye varınca eksiksiz bulacaksın.' Kaptan buğdayı verdi ve gerçekten de yükünü eksiksiz buldu.
 
-Nikolaos öldükten sonra aziz ilan edildi. Ruhu Myra'da kaldı.` },
+Nikolaos öldükten sonra aziz ilan edildi. Myralılara göre ruhu her zaman kentinde kaldı; Noel Baba diye tanıdığımız hediye getiren yaşlı adamın hikâyesi de burada başlar.` },
 '28': { baslik: 'Suyun Hiç Kesilmediği Çeşme', icerik: `Sagalassos'ta Antoninler Çeşmesi'nden hâlâ su akıyor. 2000 yıl önce inşa edilen bu çeşme depremlere, yağmalara rağmen suyu kesmedi.
 
 Efsanelere göre bu su kutsal bir kaynaktan geliyor. Apollon'un dokunduğu yerden fışkırıyor.
@@ -1209,11 +1209,11 @@ Su ve rüzgâr 1100 yıldır bu sahneleri silemedi.` },
 Bu yazıtın yanında aslan heykeli varmış. Efsaneye göre gerçekten kükrediğini gören çobanlar varmış.
 
 Kale bir gün düşmanın eline geçti. Aslan heykeli parçalandı. Ama Kral'ın yazıtı kaldı — 2700 yıllık bir kral sesi taşın içinde.` },
-'58': { baslik: 'Bulutların Üzerindeki Saray', icerik: `İshak Paşa Sarayı'nın inşası 99 yıl sürdü. Başladığında çocuk olan ustalar tamamlandığında ihtiyardı. Her kuşak bir bölüm yaptı.
+'58': { baslik: 'Bulutların Üzerindeki Saray', icerik: `Anlatılara göre İshak Paşa Sarayı'nın yapımı tam 99 yıl sürdü. Başladığında genç olan ustalar, saray tamamlandığında yaşlanmıştı; her kuşak bir bölümünü yaptı.
 
-Sarayın altın kaplı kapıları Rus askerleri tarafından alındı — bugün Hermitage Müzesi'nde. Halk "kapılar gidince ruh da gitti" diyor.
+Halk arasında, sarayın altın kaplı kapılarının işgal yıllarında Rus askerlerince söküldüğü ve bugün Hermitage Müzesi'nde bulunduğu anlatılır. Yaşlılar “kapılar gidince sarayın ruhu da gitti” der.
 
-Her kış tipi sarayı örter. Baharın ilk günlerinde kar erir, saray yeniden belirir. Bu yüzden halk onu "Kayıp Saray" der.` },
+Her kış tipi sarayı örter; baharın ilk günlerinde karlar eriyince saray yeniden belirir. Bu yüzden kimileri ona “Kayıp Saray” der.` },
 '59': { baslik: 'Göl Kıyısının Kalesi', icerik: `Van Kalesi'nin yazıtları 19. yüzyılda çözüldü: "Ben I. Sarduri, bu kaya üzerine şehri kurdum. Suyu ben getirdim. Kanalı ben açtım."
 
 Efsaneye göre kalenin derinliklerinde Urartu hazinesi var. Her yıl birkaç hazine avcısı gece inerek kazıyor. Hiçbiri bulamamış.
