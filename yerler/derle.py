@@ -119,7 +119,7 @@ def main():
 
 def sitemap():
     built = sorted(p.stem for p in (HERE / "icerik").glob("*.json"))
-    rows = []
+    rows = [f"<url><loc>{BASE}/</loc></url>"]
     for slug in built:
         for lang in ("tr", "en"):
             alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{page_path(l, slug)}"/>' for l in ("tr", "en"))
