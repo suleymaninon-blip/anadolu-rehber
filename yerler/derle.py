@@ -10,7 +10,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent
 BASE = "https://anatoliaguides.com"
 # Sayfalar onaylanıp yayına açılana kadar arama motorlarına kapalı tutulur
-YAYINDA = True
+YAYINDA = False  # ön izleme kilidi açıkken arama motorlarına kapalı
 # Onaylı rehber olana kadar yer sayfalarındaki kutu rehber başvurusuna yönlendirir
 REHBER_VAR = False
 CLD = "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_{w}/{k}"
