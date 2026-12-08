@@ -3433,9 +3433,9 @@ window.ANATOLIA_SITES_DATA = [
  {
   "id": 61,
   "slug": "dogubayazit-eski-sehir",
-  "ready": false,
-  "name_tr": "Doğubayazıt Eski Şehir",
-  "name_en": "Doğubayazıt Old Town",
+  "ready": true,
+  "name_tr": "Doğubayazıt Eski Şehir (Eski Bayezid)",
+  "name_en": "Doğubayazıt Old Town (Old Bayezid)",
   "city": "Ağrı",
   "region": "Eastern Anatolia",
   "region_tr": "Doğu Anadolu",
@@ -3450,14 +3450,40 @@ window.ANATOLIA_SITES_DATA = [
   "unesco": false,
   "lat": 39.55,
   "lng": 44.05,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/dogubayazit_1_edi7wp",
-  "summary_tr": "Ağrı Dağı'nın eteklerinde tarihi şehir kalıntıları.",
-  "summary_en": "Historical city ruins at the foot of Mount Ararat.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%90%D1%80%D1%88%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0%D0%BD%2C_%D0%91%D0%B0%D1%8F%D0%B7%D0%B5%D1%82.JPG?width=800",
+  "summary_tr": "Ağrı Dağı eteğindeki Eski Bayezid: kale, Eski Bayezid Camii, Ahmed-i Hani Türbesi ve saray mezarlığıyla terk edilmiş sınır kentinin tarihi ve ziyaret rehberi.",
+  "summary_en": "Old Bayezid below Mount Ararat: the castle, Old Bayezid Mosque, Tomb of Ahmed-i Hani and palace cemetery of an abandoned frontier town, with a visitor guide.",
+  "intro_tr": "Bugünkü Doğubayazıt'ın yedi sekiz kilometre güneydoğusunda, kayalık bir sırtın eteğinde Eski Bayezid uzanır. Urartulardan Osmanlılara, Doğu İpek Yolu'nun bu sınır kenti yüzyıllarca kale, cami ve saray çevresinde yaşadı; yirminci yüzyılda halk ovaya inince geriye kalıntılar, mezarlıklar ve İshak Paşa Sarayı'nın siluetini çevreleyen bir hatıra manzarası kaldı.",
+  "intro_en": "Seven or eight kilometres south-east of today's Doğubayazıt, Old Bayezid lies at the foot of a rocky ridge. From Urartu to the Ottomans, this frontier town on the eastern Silk Road lived for centuries around its castle, mosque and palace; when the population moved down to the plain in the 20th century, it left behind ruins, graveyards and a landscape of memory around the silhouette of Ishak Pasha Palace.",
+  "stats_tr": [
+   {
+    "value": "Urartu",
+    "label": "En eski bilinen yerleşim"
+   },
+   {
+    "value": "1514",
+    "label": "Osmanlı hâkimiyetinin başlangıcı"
+   },
+   {
+    "value": "1.810–1.930 m",
+    "label": "Eski şehrin yükseltisi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "Urartu",
+    "label": "Earliest known settlement"
+   },
+   {
+    "value": "1514",
+    "label": "Start of Ottoman rule"
+   },
+   {
+    "value": "1,810–1,930 m",
+    "label": "Elevation of the old town"
+   }
+  ],
+  "photos": 5,
   "featured": false
  },
  {
@@ -3517,9 +3543,9 @@ window.ANATOLIA_SITES_DATA = [
  {
   "id": 63,
   "slug": "trabzon-ayasofyasi",
-  "ready": false,
+  "ready": true,
   "name_tr": "Trabzon Ayasofyası",
-  "name_en": "Trabzon Hagia Sophia",
+  "name_en": "Hagia Sophia of Trabzon",
   "city": "Trabzon",
   "region": "Black Sea",
   "region_tr": "Karadeniz",
@@ -3535,20 +3561,46 @@ window.ANATOLIA_SITES_DATA = [
   "unesco": false,
   "lat": 41.0028,
   "lng": 39.7197,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/trabzon_1_o3l7rm",
-  "summary_tr": "13.",
-  "summary_en": "A Byzantine church from the 13th century.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_Trabzon.jpg?width=800",
+  "summary_tr": "Trabzon Ayasofyası: 13. yüzyıl Trabzon İmparatorluğu kilisesi, narteks freskleri, portal kabartmaları, çan kulesi ve camiye dönüşen yapının ziyaret rehberi.",
+  "summary_en": "Hagia Sophia of Trabzon: a 13th-century church of the Empire of Trebizond with narthex frescoes, relief portals and a bell tower, now a mosque. Visitor guide.",
+  "intro_tr": "Trabzon'un batı yakasında, denize bakan bir teraste duran Ayasofya, 13. yüzyılda Trabzon İmparatorluğu döneminde yapılmış, Bizans, Kafkasya ve Selçuklu sanatını bir arada taşıyan nadir bir yapıdır. Yüzyıllar içinde kilise, cami, depo ve müze olan bina bugün yeniden cami olarak kullanılır; yine de narteksteki freskleri, kabartmalı portalları ve çan kulesiyle şehrin en çok ziyaret edilen tarihî yapılarından biridir.",
+  "intro_en": "Standing on a terrace facing the sea on Trabzon's western side, Hagia Sophia was built in the 13th century under the Empire of Trebizond and rare in combining Byzantine, Caucasian and Seljuk art. Over the centuries a church, mosque, store and museum, the building is used as a mosque again today; with its narthex frescoes, relief portals and bell tower it remains one of the city's most visited historic buildings.",
+  "stats_tr": [
+   {
+    "value": "1238–1263",
+    "label": "I. Manuel dönemi (yapım dönemi)"
+   },
+   {
+    "value": "1461",
+    "label": "Osmanlı fethi"
+   },
+   {
+    "value": "1964",
+    "label": "Müze olarak açılış"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1238–1263",
+    "label": "Reign of Manuel I (period of construction)"
+   },
+   {
+    "value": "1461",
+    "label": "Ottoman conquest"
+   },
+   {
+    "value": "1964",
+    "label": "Opened as a museum"
+   }
+  ],
+  "photos": 7,
   "featured": false
  },
  {
   "id": 64,
   "slug": "sinop-kalesi",
-  "ready": false,
+  "ready": true,
   "name_tr": "Sinop Kalesi",
   "name_en": "Sinop Castle",
   "city": "Sinop",
@@ -3568,20 +3620,46 @@ window.ANATOLIA_SITES_DATA = [
   "unesco": false,
   "lat": 42.0258,
   "lng": 35.1536,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/sinop_1_c4wxii",
-  "summary_tr": "Karadeniz'in en iyi doğal limanına sahip antik kent.",
-  "summary_en": "Ancient city with the best natural harbor on the Black Sea.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinop-Castle.jpg?width=800",
+  "summary_tr": "Sinop Kalesi: Milet kolonisi Sinope'nin surları, Selçuklu iç kalesi ve Anadolu'nun Alkatrazı Tarihi Sinop Cezaevi Müzesi. Tarih ve ziyaret rehberi.",
+  "summary_en": "Sinop Castle: walls of the Milesian colony Sinope, the Seljuk inner citadel and the Sinop Historical Prison Museum, Anatolia's Alcatraz. History and visiting guide.",
+  "intro_tr": "Boztepe Yarımadası'nın en dar noktasında yükselen Sinop Kalesi, antik Sinope'den günümüze Karadeniz kıyılarının en önemli kalelerinden biridir. Surların altında Milet kolonisinin ve Pontus krallarının, üstünde ise Selçuklu fethinin izi vardır; içinde de 1887'den 1997'ye hapishane olarak kullanılan, bugün müzeye çevrilmiş \"Anadolu'nun Alkatrazı\" bulunur.",
+  "intro_en": "Rising at the narrowest point of the Boztepe Peninsula, Sinop Castle is one of the most important fortresses on the Black Sea coast and descends from ancient Sinope. Beneath the walls lie traces of the Milesian colony and the kings of Pontus, above them the mark of the Seljuk conquest; inside stands the former prison, used from 1887 to 1997 and now a museum, nicknamed Anatolia's Alcatraz.",
+  "stats_tr": [
+   {
+    "value": "~MÖ 700",
+    "label": "Milet kolonisi Sinope'nin kuruluş çağı"
+   },
+   {
+    "value": "1214",
+    "label": "Selçuklu fethi ve iç kalenin onarımı"
+   },
+   {
+    "value": "1887–1997",
+    "label": "Kale içindeki cezaevi dönemi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "~700 BC",
+    "label": "Founding era of the Milesian colony Sinope"
+   },
+   {
+    "value": "1214",
+    "label": "Seljuk conquest and rebuilding of the inner citadel"
+   },
+   {
+    "value": "1887–1997",
+    "label": "Years of the prison inside the castle"
+   }
+  ],
+  "photos": 7,
   "featured": false
  },
  {
   "id": 65,
   "slug": "safranbolu",
-  "ready": false,
+  "ready": true,
   "name_tr": "Safranbolu",
   "name_en": "Safranbolu",
   "city": "Karabük",
@@ -3598,20 +3676,46 @@ window.ANATOLIA_SITES_DATA = [
   "unesco": true,
   "lat": 41.25,
   "lng": 32.6939,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/safranbolu_1_knrsjq",
-  "summary_tr": "Osmanlı konut mimarisinin en iyi korunmuş örneği.",
-  "summary_en": "The best preserved example of Ottoman residential architecture.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Safranbolu_traditional_houses.jpg?width=800",
+  "summary_tr": "Safranbolu: UNESCO Dünya Mirası Osmanlı kenti. Konaklar, Eski Çarşı, Cinci Han, saat kulesi ve müzeleriyle tarih ve ziyaret rehberi.",
+  "summary_en": "Safranbolu: a UNESCO World Heritage Ottoman town. History and visiting guide to its mansions, Old Bazaar, Cinci Han, clock tower and museums.",
+  "intro_tr": "Safranbolu, yüzyıllar boyunca doğu ile batı arasındaki kervan ticaretinin durağı olmuş, bu zenginlikle konaklarını, hanını, camilerini ve çarşısını inşa etmiş bir Osmanlı kentidir. 1994'te UNESCO Dünya Mirası Listesi'ne giren şehir, geleneksel sokak dokusunu ve ahşap-taş evlerini bugüne taşır.",
+  "intro_en": "For centuries Safranbolu was a stop on the caravan trade between East and West, and it used that wealth to build its mansions, inn, mosques and bazaar. Inscribed on the UNESCO World Heritage List in 1994, the town still carries its traditional street pattern and its timber and stone houses.",
+  "stats_tr": [
+   {
+    "value": "1994",
+    "label": "UNESCO Dünya Mirası'na kabul"
+   },
+   {
+    "value": "~2.000",
+    "label": "Geleneksel ev ve konak (TDV)"
+   },
+   {
+    "value": "3",
+    "label": "Tarihî bölge: Çarşı, Kıranköy, Bağlar"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "1994",
+    "label": "Inscribed on the UNESCO World Heritage List"
+   },
+   {
+    "value": "~2,000",
+    "label": "Traditional houses and mansions (TDV)"
+   },
+   {
+    "value": "3",
+    "label": "Historic districts: Çarşı, Kıranköy, Bağlar"
+   }
+  ],
+  "photos": 8,
   "featured": false
  },
  {
   "id": 66,
   "slug": "amasya-kalesi",
-  "ready": false,
+  "ready": true,
   "name_tr": "Amasya Kalesi",
   "name_en": "Amasya Castle",
   "city": "Amasya",
@@ -3630,20 +3734,46 @@ window.ANATOLIA_SITES_DATA = [
   "unesco": false,
   "lat": 40.65,
   "lng": 35.83,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/amasya_1_qjucaa",
-  "summary_tr": "Yeşilırmak vadisine hakim kaya kalesi.",
-  "summary_en": "A rock fortress dominating the Yeşilırmak valley.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kral_Kaya_Mezarlar%C4%B1%2C_Amasya.jpg?width=800",
+  "summary_tr": "Amasya Harşena Kalesi: Pontus Krallığı'ndan Osmanlı'ya tarihi, Kızlar Sarayı, kaya tüneli, Kral Kaya Mezarları ve ziyaret bilgileri.",
+  "summary_en": "Amasya Castle on Mount Harşena: its history from the Pontic kings to the Ottomans, the Maidens' Palace, rock tunnel, royal rock tombs and visiting tips.",
+  "intro_tr": "Harşena Dağı'nın kayalık sırtında, Yeşilırmak'ın yaklaşık 300 metre üzerinde yükselen Amasya Kalesi, kentin simgesi ve bir zamanlar Pontus krallarının başkentinin kalbi. Pers, Pontus, Roma, Bizans, Selçuklu ve Osmanlı dönemlerinde onarılıp yeniden kullanılan kale; kayaya oyulmuş tünelleri, Kızlar Sarayı terası ve yamacındaki Kral Kaya Mezarları ile Anadolu'nun en etkileyici kale alanlarından biridir.",
+  "intro_en": "Rising on the rocky ridge of Mount Harşena some 300 metres above the Yeşilırmak, Amasya Castle is the symbol of the city and once stood at the heart of the Pontic kings' capital. Repaired and reused under Persians, Pontic kings, Romans, Byzantines, Seljuks and Ottomans, the fortress, with its rock-cut tunnel, the terrace of the Maidens' Palace and the royal rock tombs on its slope, is one of the most striking castle sites in Anatolia.",
+  "stats_tr": [
+   {
+    "value": "~700 m",
+    "label": "Deniz seviyesinden yükseklik"
+   },
+   {
+    "value": "~300 m",
+    "label": "Yeşilırmak'ın üzerinde"
+   },
+   {
+    "value": "150",
+    "label": "Basamaklı kaya tüneli"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "~700 m",
+    "label": "Above sea level"
+   },
+   {
+    "value": "~300 m",
+    "label": "Above the Yeşilırmak"
+   },
+   {
+    "value": "150",
+    "label": "Steps in the rock tunnel"
+   }
+  ],
+  "photos": 5,
   "featured": false
  },
  {
   "id": 67,
   "slug": "amisos",
-  "ready": false,
+  "ready": true,
   "name_tr": "Amisos (Samsun)",
   "name_en": "Amisos (Samsun)",
   "city": "Samsun",
@@ -3663,20 +3793,46 @@ window.ANATOLIA_SITES_DATA = [
   "unesco": false,
   "lat": 41.28,
   "lng": 36.33,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/amisos_1_pc7n3d",
-  "summary_tr": "Karadeniz'in en eski Yunan kolonilerinden biri.",
-  "summary_en": "One of the oldest Greek colonies on the Black Sea.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amisos_Tepesi_kuzey_t%C3%BCm%C3%BCl%C3%BCs%C3%BC_giri%C5%9Fi.JPG?width=800",
+  "summary_tr": "Samsun'daki Amisos: Miletli kolonistlerin kurduğu Karadeniz limanı, Pontus dönemi tümülüsleri, Amisos Hazinesi ve Samsun Müzesi ziyaret rehberi.",
+  "summary_en": "Amisos in Samsun: a Black Sea port founded by Milesian colonists, Pontic-era tumuli, the Amisos Treasure and a visitor guide to the Samsun Museum.",
+  "intro_tr": "Samsun'un en eski çekirdeği olan Amisos, Karadeniz kıyısında Miletli kolonistlerce kurulan ve sonraki yüzyıllarda Pontus krallarının önemli kentlerinden biri hâline gelen bir liman kentiydi. Bugün kentin büyük bölümü modern Samsun'un altında kalmış olsa da Amisos Tepesi'ndeki tümülüsler, nekropol buluntuları ve Samsun Müzesi'nde sergilenen Amisos Hazinesi bu geçmişi gözler önüne seriyor.",
+  "intro_en": "Amisos, the oldest core of Samsun, was a port city founded by Milesian colonists on the Black Sea coast, which in later centuries became one of the important cities of the Pontic kings. Although most of the city now lies beneath modern Samsun, the tumuli on Amisos Hill, the necropolis finds and the Amisos Treasure displayed in the Samsun Museum still bring this past into view.",
+  "stats_tr": [
+   {
+    "value": "MÖ 6. yy",
+    "label": "Bulgularla belgelenen ilk yerleşim"
+   },
+   {
+    "value": "MÖ 330–30",
+    "label": "Tepedeki tümülüslerin dönemi"
+   },
+   {
+    "value": "1995",
+    "label": "Amisos Hazinesi'nin bulunuşu"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "6th c. BC",
+    "label": "Earliest documented settlement"
+   },
+   {
+    "value": "330–30 BC",
+    "label": "Period of the hilltop tumuli"
+   },
+   {
+    "value": "1995",
+    "label": "Amisos Treasure discovered"
+   }
+  ],
+  "photos": 3,
   "featured": false
  },
  {
   "id": 68,
   "slug": "kastamonu-kalesi",
-  "ready": false,
+  "ready": true,
   "name_tr": "Kastamonu Kalesi",
   "name_en": "Kastamonu Castle",
   "city": "Kastamonu",
@@ -3693,14 +3849,40 @@ window.ANATOLIA_SITES_DATA = [
   "unesco": false,
   "lat": 41.38,
   "lng": 33.78,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/kastamonu_1_rwwnvy",
-  "summary_tr": "Kasabanın üzerinde yükselen tarihi kale.",
-  "summary_en": "The historic castle rising above the town.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kastamonu1.jpg?width=800",
+  "summary_tr": "Kastamonu Kalesi rehberi: Komnenos kalesinin tarihi, Moni efsanesi, burçları, sarnıçları, Bayraklı Sultan Türbesi, manzara noktası ve ziyaret notları.",
+  "summary_en": "Kastamonu Castle guide: history of the Komnenos fortress, the legend of Moni, bastions, cisterns, Bayrakli Sultan tomb, the best city viewpoint and visiting notes.",
+  "intro_tr": "Kastamonu Kalesi, kentin batısında bir ana kaya kütlesinin üzerinde yükselir ve şehre yaklaşık 120 metre yukarıdan bakar. Adı 'Komnenosların kalesi' anlamına gelen Kastra Komnenon'dan türeyen kale, Bizans'tan Osmanlı'ya uzanan yüzyıllarda defalarca el değiştirdi. Bugün hem Kastamonu'nun en iyi panoramasını hem de şehrin adını açıklayan efsaneyi sunar.",
+  "intro_en": "Kastamonu Castle rises on a great rock mass to the west of the city, looking down on the town from about 120 metres up. Its name comes from Kastra Komnenon, 'the castle of the Komnenoi', and it changed hands many times between the Byzantines and the Ottomans. Today it offers both the best panorama of Kastamonu and the legend that explains the city's name.",
+  "stats_tr": [
+   {
+    "value": "~120 m",
+    "label": "Kentten yüksekliği"
+   },
+   {
+    "value": "30–50 m",
+    "label": "Kalenin genişliği"
+   },
+   {
+    "value": "15",
+    "label": "Burç (Vikipedi'ye göre)"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "~120 m",
+    "label": "Height above the city"
+   },
+   {
+    "value": "30–50 m",
+    "label": "Width of the castle"
+   },
+   {
+    "value": "15",
+    "label": "Bastions (per Wikipedia)"
+   }
+  ],
+  "photos": 3,
   "featured": false
  },
  {
@@ -3765,7 +3947,7 @@ window.ANATOLIA_SITES_DATA = [
  {
   "id": 70,
   "slug": "olympos",
-  "ready": false,
+  "ready": true,
   "name_tr": "Olympos",
   "name_en": "Olympos",
   "city": "Antalya",
@@ -3780,25 +3962,52 @@ window.ANATOLIA_SITES_DATA = [
   ],
   "atmosphere": [
    "coastal",
+   "theatres",
    "quiet"
   ],
   "unesco": false,
   "lat": 36.39,
   "lng": 30.47,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/olympos_2_abv3ed",
-  "summary_tr": "Likya'nın en büyük antik kentlerinden biri.",
-  "summary_en": "One of the major cities of Lycia.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympos_Gesamtansicht.JPG?width=800",
+  "summary_tr": "Olympos antik kenti rehberi: Likya Birliği'nin üç oylu kenti, korsan Zeniketes, nekropolis, Bizans kiliseleri, Yanartaş, giriş ücreti, saatler ve ulaşım.",
+  "summary_en": "Olympos ancient city guide: the three-vote Lycian League city, pirate Zeniketes, necropolis, Byzantine churches, the Chimaera flames, tickets, hours and access.",
+  "intro_tr": "Olympos, Beydağları Sahil Milli Parkı'nda denize akan bir ırmağın iki yakasında kurulmuş, Likya Birliği'nde üç oy hakkı olan bir kenttir. Ormanın sardığı nekropolisi, anıt mezarları, tapınağı ve Bizans bazilikalarıyla bugün hem bir antik kent hem de bir doğa yürüyüşüdür. Yakındaki Yanartaş'ın yer altından yanan alevleri, bu yeri antik çağdan beri anlatıların konusu yapmıştır.",
+  "intro_en": "Olympos lies on both banks of a river running to the sea in Beydağları Coastal National Park, and it held three votes in the Lycian League. With its forest-covered necropolis, monumental tombs, temple and Byzantine basilicas, it is today both an ancient city and a woodland walk. The underground flames of nearby Yanartaş have made this place the subject of stories since antiquity.",
+  "stats_tr": [
+   {
+    "value": "3",
+    "label": "Likya Birliği'ndeki oy hakkı"
+   },
+   {
+    "value": "MÖ 167",
+    "label": "Birlik sikkelerinde ilk görülüşü"
+   },
+   {
+    "value": "MS 130",
+    "label": "Hadrianus'un ziyareti"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "3",
+    "label": "Votes in the Lycian League"
+   },
+   {
+    "value": "167 BC",
+    "label": "First seen on League coins"
+   },
+   {
+    "value": "AD 130",
+    "label": "Visit of Hadrian"
+   }
+  ],
+  "photos": 6,
   "featured": false
  },
  {
   "id": 71,
   "slug": "elaiussa-sebaste",
-  "ready": false,
+  "ready": true,
   "name_tr": "Elaiussa Sebaste",
   "name_en": "Elaiussa Sebaste",
   "city": "Mersin",
@@ -3816,22 +4025,48 @@ window.ANATOLIA_SITES_DATA = [
    "quiet"
   ],
   "unesco": false,
-  "lat": 36.71,
-  "lng": 34.23,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/elaiussa_3_dg9xlz",
-  "summary_tr": "Kilikya kıyısında yarımada üzerinde kurulu Roma ve Bizans kenti.",
-  "summary_en": "A Roman and Byzantine city built on a peninsula on the Cilician coast.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "lat": 36.485,
+  "lng": 34.172,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elaiussa_Sebaste_approaching_theatre_9228.jpg?width=800",
+  "summary_tr": "Elaiussa Sebaste rehberi: Kilikya kıyısındaki Roma-Bizans liman kenti, tiyatro, agora, Bizans Sarayı, nekropol, kazı tarihi ve Erdemli'de ziyaret bilgileri.",
+  "summary_en": "Guide to Elaiussa Sebaste: a Roman and Byzantine port on the Cilician coast with a theatre, agora, Byzantine Palace and necropolis, plus excavation history and tips.",
+  "intro_tr": "Elaiussa Sebaste, Akdeniz'e uzanan küçük bir yarımadanın iki yanında, iki doğal limanın arasında kurulmuş Hellenistik, Roma ve Erken Bizans kentidir. Adını 'zeytin' anlamına gelen elaion sözcüğünden alır; Augustus onuruna 'Sebaste' sıfatı da MÖ 20'den sonra eklenmiştir. Karayolunun hemen kenarında, çoğu ziyaretçinin fark etmeden geçtiği bu kentte tiyatro, agora, Bizans Sarayı ve büyük bir nekropol bir arada görülür.",
+  "intro_en": "Elaiussa Sebaste is a Hellenistic, Roman and Early Byzantine city that grew on either side of a small peninsula between two natural harbours. Its name comes from elaion, the Greek word for olive oil, and the epithet Sebaste, in honour of Augustus, was added after 20 BC. Just beside a busy highway, where most travellers drive past without noticing, the site brings together a theatre, an agora, a Byzantine Palace and a large necropolis.",
+  "stats_tr": [
+   {
+    "value": "MÖ 2. yy",
+    "label": "Hellenistik kentin kuruluşu"
+   },
+   {
+    "value": "1995",
+    "label": "Sistematik kazıların başlangıcı"
+   },
+   {
+    "value": "~2.300",
+    "label": "Roma tiyatrosunun seyirci kapasitesi"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "2nd c. BC",
+    "label": "Founding of the Hellenistic city"
+   },
+   {
+    "value": "1995",
+    "label": "Start of systematic excavation"
+   },
+   {
+    "value": "~2,300",
+    "label": "Seating capacity of the Roman theatre"
+   }
+  ],
+  "photos": 7,
   "featured": false
  },
  {
   "id": 72,
   "slug": "nysa",
-  "ready": false,
+  "ready": true,
   "name_tr": "Nysa",
   "name_en": "Nysa",
   "city": "Aydın",
@@ -3848,16 +4083,42 @@ window.ANATOLIA_SITES_DATA = [
    "quiet"
   ],
   "unesco": false,
-  "lat": 37.87,
-  "lng": 28.12,
-  "image": "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_800/nysa_3_rrwy3t",
-  "summary_tr": "Maiandros vadisinde kurulu Helenistik kent.",
-  "summary_en": "A Hellenistic city in the Maeander valley.",
-  "intro_tr": null,
-  "intro_en": null,
-  "stats_tr": null,
-  "stats_en": null,
-  "photos": 0,
+  "lat": 37.9,
+  "lng": 28.147,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_gerontikon_(Council_House_of_the_Elders)%2C_originally_built_during_the_Hellenistic_and_adapted_as_an_odeon_in_the_2nd_century_AD%2C_the_capacity_was_700%2C_Nysa_on_the_Meander%2C_Turkey_(20678728039).jpg?width=800",
+  "summary_tr": "Nysa antik kenti rehberi: Sultanhisar'daki çift yakalı Karia kenti, kütüphane, tiyatro, gerontikon, Strabon, güncel giriş ücreti, saatler ve ulaşım.",
+  "summary_en": "Guide to Nysa on the Maeander: the twin-banked Carian city near Sultanhisar, with its library, theatre, gerontikon, Strabo, current ticket prices, hours and transport.",
+  "intro_tr": "Büyük Menderes vadisine bakan yamaçta, bir sel yatağının ikiye böldüğü Nysa, antik yazarların 'çift yakalı kent' dediği bir yerleşimdir. Roma çağının en iyi korunmuş kütüphanelerinden biri, tiyatrosu, gerontikonu ve dere üzerindeki tünel benzeri köprü yapısıyla eğitim, kültür ve mühendislik bir arada görülür. Coğrafyacı Strabon gençliğinde burada öğrenim gördü.",
+  "intro_en": "On a slope overlooking the Büyük Menderes valley, Nysa is split in two by a flood bed, a settlement ancient writers called a 'twin city'. One of the best-preserved libraries of the Roman world, a theatre, a gerontikon and a tunnel-like bridge structure over the stream bring learning, culture and engineering together. The geographer Strabo studied here as a young man.",
+  "stats_tr": [
+   {
+    "value": "MÖ 3. yy",
+    "label": "Athymbra'dan Nysa'ya, Antiokhos I dönemi"
+   },
+   {
+    "value": "MS ~130",
+    "label": "Kütüphanenin yapım tarihi"
+   },
+   {
+    "value": "1907",
+    "label": "İlk arkeolojik kazı"
+   }
+  ],
+  "stats_en": [
+   {
+    "value": "3rd c. BC",
+    "label": "From Athymbra to Nysa, under Antiochus I"
+   },
+   {
+    "value": "c. AD 130",
+    "label": "Date of the library"
+   },
+   {
+    "value": "1907",
+    "label": "First archaeological excavation"
+   }
+  ],
+  "photos": 4,
   "featured": false
  },
  {
@@ -5367,4 +5628,4 @@ window.ANATOLIA_SITES_DATA = [
   "featured": false
  }
 ];
-window.ANATOLIA_PHOTO_CREDITS = [{"name":"Efes","author":"Benh LIEU SONG","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg"},{"name":"Afrodisyas","author":"Feridun F. Alkaya","license":"CC0 1.0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","page":"https://commons.wikimedia.org/wiki/File:APHRODISIAS_Ancient_City_-_The_monumental_gateway_or_tetrapylon.jpg"},{"name":"Bergama (Pergamon)","author":"Ingo Mehling","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Pergamon_Acropolis.jpg"},{"name":"Hierapolis – Pamukkale","author":"rheins","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","page":"https://commons.wikimedia.org/wiki/File:Pamukkale_Travertines_-_2014.10_-_panoramio.jpg"},{"name":"Milet","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Miletus_-_Ancient_Greek_theatre_01.jpg"},{"name":"Didyma Apollon Tapınağı","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Temple_of_Apollo%2C_Didyma_01.jpg"},{"name":"Sardes","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_(16391012853).jpg"},{"name":"Priene","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:The_Temple_of_Athena_Polias%2C_Priene%2C_Turkey_(8395514280).jpg"},{"name":"Assos (Behramkale)","author":"David Spender","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Temple_of_Athena%2C_Assos_1.jpg"},{"name":"Aizanoi","author":"Dosseman","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Aizanoi_Zeus_temple_2114.jpg"},{"name":"Laodikeia","author":"Torsten62","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Laodikeia%2C_Tempel.jpg"},{"name":"Stratonikeia","author":"Dosseman (Dick Osseman)","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Stratonicea_Gymnasium_Elaeothesium_in_2015_4052.jpg"},{"name":"Knidos","author":"Tischbeinahe","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Knidos-H%C3%A4fen.jpg"},{"name":"Teos","author":"Kadıköylü","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Teos%2C_S%C4%B1%C4%9Fac%C4%B1k.jpg"},{"name":"Kolophon","author":"HJunghans","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Kolophon_SS_4468_Rv.JPG"},{"name":"Troya","author":"Jorge Láscar","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Legendary_walls_of_Troy_(8708672267).jpg"},{"name":"İstanbul Tarihi Yarımada","author":"Arild Vågen","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg"},{"name":"Bursa Ulu Cami","author":"HALUK COMERTEL","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","page":"https://commons.wikimedia.org/wiki/File:Ulucami%2CBursa_-_panoramio.jpg"},{"name":"Kyzikos","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_(Kyzikos)%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075776374.jpg"},{"name":"Daskyleion","author":"Ibrahimarslanca","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Manyas_Ku%C5%9F_Cenneti.jpg"},{"name":"Aspendos","author":"Saffron Blaze","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Aspendos_Amphitheatre.jpg"},{"name":"Patara","author":"William Neuheisel from DC, US","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Patara_Ruins_(7023429755).jpg"},{"name":"Xanthos","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Lycian_monumental_tombs%2C_the_Harpy_tomb_and_the_pillared_sarcophagus%2C_Xanthos%2C_Lycia%2C_Turkey_(8825052666).jpg"},{"name":"Side","author":"Saffron Blaze","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Temple_Apollo_Side_Wide.jpg"},{"name":"Termessos","author":"Ingo Mehling","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Termessos_-_Theater.jpg"},{"name":"Perge","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Colonnade%2C_Perge_01.jpg"},{"name":"Myra ve Aziz Nikolaos Kilisesi","author":"Ingo Mehling","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Myra_theatre.jpg"},{"name":"Sagalassos","author":"Ingo Mehling","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Sagalassos_-_Nymphaeum.jpg"},{"name":"Arykanda","author":"Getüm","license":"CC BY-SA 2.0 DE","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/de/","page":"https://commons.wikimedia.org/wiki/File:Arykanda_Thermen.jpg"},{"name":"Selge","author":"Klaus-Peter Simon","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","page":"https://commons.wikimedia.org/wiki/File:SelgeTheater.jpg"},{"name":"Phaselis","author":"Zamir94","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Phaselis.jpg"},{"name":"Anemurium","author":"Dosseman","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Anemurium_8773.jpg"},{"name":"Anavarza (Anazarbos)","author":"Kydmos","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Anazarbe_vue_g%C3%A9n%C3%A9rale_1.jpg"},{"name":"Çatalhöyük","author":"Murat Özsoy 1958","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_12.jpg"},{"name":"Hattuşa","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Lion_Gate%2C_Hattusa_10.jpg"},{"name":"Kapadokya","author":"Arian Zwegers","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:G%C3%B6reme%2C_Love_Valley%2C_fairy_chimneys_(11894167096).jpg"},{"name":"Derinkuyu Yeraltı Şehri","author":"Joe Wallace","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_T%C3%BCrkiye.jpg"},{"name":"Gordion","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Tumulus_of_King_Midas_01.jpg"},{"name":"Alacahöyük","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Sphinx_Gate%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg"},{"name":"Divriği Ulu Camii ve Darüşşifası","author":"R Prazeres","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Divrigi_complex_DSCF3028.jpg"},{"name":"Mevlana Müzesi","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg"},{"name":"Karahantepe","author":"Vincent Vega","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Karahantepe2.jpg"},{"name":"Kültepe (Kaniş-Karum)","author":"Mark Landon","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0","page":"https://commons.wikimedia.org/wiki/File:Kultepe_Karum_trenches_and_mound_(1993).jpg"},{"name":"Ankara Kalesi","author":"Diego Delso","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Castillo_de_Ankara%2C_Ankara%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_04.jpg"},{"name":"Hacı Bektaş Veli Külliyesi","author":"Maarten (Superchango)","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Hacibektas-04-superchango.jpg"},{"name":"Göbeklitepe","author":"Teomancimit","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg"},{"name":"Nemrut Dağı","author":"Ferit Gölgül","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Nemrut_da%C4%9F%C4%B1_1.jpg"},{"name":"Harran","author":"Theugursevinc","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Ancient_city_of_Harran_Ruins_-_Sanliurfa.jpg"},{"name":"Zeugma Mozaik Müzesi","author":"Klaus-Peter Simon (Kpisimon)","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:ZeugmaMuseum3.jpg"},{"name":"Diyarbakır Surları ve Hevsel Bahçeleri","author":"Brian Dell","license":"Public domain","licenseUrl":"https://commons.wikimedia.org/wiki/File:Diyarbakir_walls.JPG","page":"https://commons.wikimedia.org/wiki/File:Diyarbakir_walls.JPG"},{"name":"Mardin Eski Şehir","author":"MSinjari","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Mardin%2C_Turkey.JPG"},{"name":"Dara Antik Kenti","author":"Procopius","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:DaraFortifications.JPG"},{"name":"Samsat (Samosata)","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Dam.jpg"},{"name":"Karakuş Tümülüsü","author":"Zorka Sojka","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Turecko_Karaku%C5%9F_Tumulus_(01).jpg"},{"name":"Ani Ören Yeri","author":"Mustapilvi","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:AniCathedral.JPG"},{"name":"Akdamar Kilisesi","author":"Mglatz","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/","page":"https://commons.wikimedia.org/wiki/File:Insel_Akdamar_im_Vansee_und_die_Kirche_zum_Heiligen_Kreuz.jpg"},{"name":"Çavuştepe Kalesi","author":"Martijn Munneke","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Urartian_fort_in_%C3%87avu%C5%9Ftepe.jpg"},{"name":"İshak Paşa Sarayı","author":"Volcanicaaa","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Ishakpa%C5%9Fa_sarayiii.jpg"},{"name":"Van Kalesi","author":"Bjørn Christian Tørrissen","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Van_Fortress_From_Northwest.JPG"},{"name":"Ahlat Selçuklu Meydan Mezarlığı","author":"Dosseman","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Ahlat_Gravestones_8597.jpg"},{"name":"Sümela Manastırı","author":"Bjørn Christian Tørrissen","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Sumela_From_Across_Valley.JPG"},{"name":"Letoon","author":"Bjørn Christian Tørrissen","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Letoon_Temple_Area_2019.jpg"},{"name":"Magnesia","author":"Feridun F. Alkaya","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Magnesia_Stadium.jpg"},{"name":"Pergamon Asklepion","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Sanctuary_of_Asclepius%2C_Pergamon.jpg"}];
+window.ANATOLIA_PHOTO_CREDITS = [{"name":"Efes","author":"Benh LIEU SONG","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg"},{"name":"Afrodisyas","author":"Feridun F. Alkaya","license":"CC0 1.0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","page":"https://commons.wikimedia.org/wiki/File:APHRODISIAS_Ancient_City_-_The_monumental_gateway_or_tetrapylon.jpg"},{"name":"Bergama (Pergamon)","author":"Ingo Mehling","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Pergamon_Acropolis.jpg"},{"name":"Hierapolis – Pamukkale","author":"rheins","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","page":"https://commons.wikimedia.org/wiki/File:Pamukkale_Travertines_-_2014.10_-_panoramio.jpg"},{"name":"Milet","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Miletus_-_Ancient_Greek_theatre_01.jpg"},{"name":"Didyma Apollon Tapınağı","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Temple_of_Apollo%2C_Didyma_01.jpg"},{"name":"Sardes","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_(16391012853).jpg"},{"name":"Priene","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:The_Temple_of_Athena_Polias%2C_Priene%2C_Turkey_(8395514280).jpg"},{"name":"Assos (Behramkale)","author":"David Spender","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Temple_of_Athena%2C_Assos_1.jpg"},{"name":"Aizanoi","author":"Dosseman","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Aizanoi_Zeus_temple_2114.jpg"},{"name":"Laodikeia","author":"Torsten62","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Laodikeia%2C_Tempel.jpg"},{"name":"Stratonikeia","author":"Dosseman (Dick Osseman)","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Stratonicea_Gymnasium_Elaeothesium_in_2015_4052.jpg"},{"name":"Knidos","author":"Tischbeinahe","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Knidos-H%C3%A4fen.jpg"},{"name":"Teos","author":"Kadıköylü","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Teos%2C_S%C4%B1%C4%9Fac%C4%B1k.jpg"},{"name":"Kolophon","author":"HJunghans","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Kolophon_SS_4468_Rv.JPG"},{"name":"Troya","author":"Jorge Láscar","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Legendary_walls_of_Troy_(8708672267).jpg"},{"name":"İstanbul Tarihi Yarımada","author":"Arild Vågen","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg"},{"name":"Bursa Ulu Cami","author":"HALUK COMERTEL","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","page":"https://commons.wikimedia.org/wiki/File:Ulucami%2CBursa_-_panoramio.jpg"},{"name":"Kyzikos","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_(Kyzikos)%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075776374.jpg"},{"name":"Daskyleion","author":"Ibrahimarslanca","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Manyas_Ku%C5%9F_Cenneti.jpg"},{"name":"Aspendos","author":"Saffron Blaze","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Aspendos_Amphitheatre.jpg"},{"name":"Patara","author":"William Neuheisel from DC, US","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Patara_Ruins_(7023429755).jpg"},{"name":"Xanthos","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Lycian_monumental_tombs%2C_the_Harpy_tomb_and_the_pillared_sarcophagus%2C_Xanthos%2C_Lycia%2C_Turkey_(8825052666).jpg"},{"name":"Side","author":"Saffron Blaze","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Temple_Apollo_Side_Wide.jpg"},{"name":"Termessos","author":"Ingo Mehling","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Termessos_-_Theater.jpg"},{"name":"Perge","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Colonnade%2C_Perge_01.jpg"},{"name":"Myra ve Aziz Nikolaos Kilisesi","author":"Ingo Mehling","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Myra_theatre.jpg"},{"name":"Sagalassos","author":"Ingo Mehling","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Sagalassos_-_Nymphaeum.jpg"},{"name":"Arykanda","author":"Getüm","license":"CC BY-SA 2.0 DE","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/de/","page":"https://commons.wikimedia.org/wiki/File:Arykanda_Thermen.jpg"},{"name":"Selge","author":"Klaus-Peter Simon","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","page":"https://commons.wikimedia.org/wiki/File:SelgeTheater.jpg"},{"name":"Phaselis","author":"Zamir94","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Phaselis.jpg"},{"name":"Anemurium","author":"Dosseman","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Anemurium_8773.jpg"},{"name":"Anavarza (Anazarbos)","author":"Kydmos","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Anazarbe_vue_g%C3%A9n%C3%A9rale_1.jpg"},{"name":"Çatalhöyük","author":"Murat Özsoy 1958","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_12.jpg"},{"name":"Hattuşa","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Lion_Gate%2C_Hattusa_10.jpg"},{"name":"Kapadokya","author":"Arian Zwegers","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:G%C3%B6reme%2C_Love_Valley%2C_fairy_chimneys_(11894167096).jpg"},{"name":"Derinkuyu Yeraltı Şehri","author":"Joe Wallace","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_T%C3%BCrkiye.jpg"},{"name":"Gordion","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Tumulus_of_King_Midas_01.jpg"},{"name":"Alacahöyük","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Sphinx_Gate%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg"},{"name":"Divriği Ulu Camii ve Darüşşifası","author":"R Prazeres","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Divrigi_complex_DSCF3028.jpg"},{"name":"Mevlana Müzesi","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg"},{"name":"Karahantepe","author":"Vincent Vega","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Karahantepe2.jpg"},{"name":"Kültepe (Kaniş-Karum)","author":"Mark Landon","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0","page":"https://commons.wikimedia.org/wiki/File:Kultepe_Karum_trenches_and_mound_(1993).jpg"},{"name":"Ankara Kalesi","author":"Diego Delso","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Castillo_de_Ankara%2C_Ankara%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_04.jpg"},{"name":"Hacı Bektaş Veli Külliyesi","author":"Maarten (Superchango)","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Hacibektas-04-superchango.jpg"},{"name":"Göbeklitepe","author":"Teomancimit","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg"},{"name":"Nemrut Dağı","author":"Ferit Gölgül","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Nemrut_da%C4%9F%C4%B1_1.jpg"},{"name":"Harran","author":"Theugursevinc","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Ancient_city_of_Harran_Ruins_-_Sanliurfa.jpg"},{"name":"Zeugma Mozaik Müzesi","author":"Klaus-Peter Simon (Kpisimon)","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:ZeugmaMuseum3.jpg"},{"name":"Diyarbakır Surları ve Hevsel Bahçeleri","author":"Brian Dell","license":"Public domain","licenseUrl":"https://commons.wikimedia.org/wiki/File:Diyarbakir_walls.JPG","page":"https://commons.wikimedia.org/wiki/File:Diyarbakir_walls.JPG"},{"name":"Mardin Eski Şehir","author":"MSinjari","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Mardin%2C_Turkey.JPG"},{"name":"Dara Antik Kenti","author":"Procopius","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:DaraFortifications.JPG"},{"name":"Samsat (Samosata)","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Dam.jpg"},{"name":"Karakuş Tümülüsü","author":"Zorka Sojka","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Turecko_Karaku%C5%9F_Tumulus_(01).jpg"},{"name":"Ani Ören Yeri","author":"Mustapilvi","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:AniCathedral.JPG"},{"name":"Akdamar Kilisesi","author":"Mglatz","license":"Public domain","licenseUrl":"https://creativecommons.org/publicdomain/mark/1.0/","page":"https://commons.wikimedia.org/wiki/File:Insel_Akdamar_im_Vansee_und_die_Kirche_zum_Heiligen_Kreuz.jpg"},{"name":"Çavuştepe Kalesi","author":"Martijn Munneke","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","page":"https://commons.wikimedia.org/wiki/File:Urartian_fort_in_%C3%87avu%C5%9Ftepe.jpg"},{"name":"İshak Paşa Sarayı","author":"Volcanicaaa","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Ishakpa%C5%9Fa_sarayiii.jpg"},{"name":"Van Kalesi","author":"Bjørn Christian Tørrissen","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Van_Fortress_From_Northwest.JPG"},{"name":"Ahlat Selçuklu Meydan Mezarlığı","author":"Dosseman","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Ahlat_Gravestones_8597.jpg"},{"name":"Doğubayazıt Eski Şehir (Eski Bayezid)","author":"Mishukdero","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%90%D1%80%D1%88%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0%D0%BD%2C_%D0%91%D0%B0%D1%8F%D0%B7%D0%B5%D1%82.JPG"},{"name":"Sümela Manastırı","author":"Bjørn Christian Tørrissen","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Sumela_From_Across_Valley.JPG"},{"name":"Trabzon Ayasofyası","author":"İhsan Deniz Kılıçoğlu","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Trabzon.jpg"},{"name":"Sinop Kalesi","author":"Ertly","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Sinop-Castle.jpg"},{"name":"Safranbolu","author":"Uğur Başak","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Safranbolu_traditional_houses.jpg"},{"name":"Amasya Kalesi","author":"Zeynel Cebeci","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Kral_Kaya_Mezarlar%C4%B1%2C_Amasya.jpg"},{"name":"Amisos (Samsun)","author":"Cobija","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Amisos_Tepesi_kuzey_t%C3%BCm%C3%BCl%C3%BCs%C3%BC_giri%C5%9Fi.JPG"},{"name":"Kastamonu Kalesi","author":"Bertramz","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Kastamonu1.jpg"},{"name":"Letoon","author":"Bjørn Christian Tørrissen","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Letoon_Temple_Area_2019.jpg"},{"name":"Olympos","author":"Gunthram","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Olympos_Gesamtansicht.JPG"},{"name":"Elaiussa Sebaste","author":"Dosseman","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","page":"https://commons.wikimedia.org/wiki/File:Elaiussa_Sebaste_approaching_theatre_9228.jpg"},{"name":"Nysa","author":"Carole Raddato","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:The_gerontikon_(Council_House_of_the_Elders)%2C_originally_built_during_the_Hellenistic_and_adapted_as_an_odeon_in_the_2nd_century_AD%2C_the_capacity_was_700%2C_Nysa_on_the_Meander%2C_Turkey_(20678728039).jpg"},{"name":"Magnesia","author":"Feridun F. Alkaya","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","page":"https://commons.wikimedia.org/wiki/File:Magnesia_Stadium.jpg"},{"name":"Pergamon Asklepion","author":"Bernard Gagnon","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","page":"https://commons.wikimedia.org/wiki/File:Sanctuary_of_Asclepius%2C_Pergamon.jpg"}];
