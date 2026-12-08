@@ -830,8 +830,8 @@ const KOORDINATLAR = {
   '65':[41.2500,32.6939],'66':[40.6500,35.8300],'67':[41.2800,36.3300],
   '68':[41.3800,33.7800],
   // Yeni ören yerleri
-  '69':[36.3300,29.2800],'70':[36.3900,30.4700],'71':[36.7100,34.2300],
-  '72':[37.8700,28.1200],'73':[37.8500,27.8400],'74':[37.8600,27.5200],
+  '69':[36.3300,29.2800],'70':[36.3900,30.4700],'71':[36.4850,34.1720],
+  '72':[37.9000,28.1470],'73':[37.8500,27.8400],'74':[37.8600,27.5200],
   '75':[37.6300,28.1700],'76':[37.6100,27.9000],'77':[37.4100,27.7200],
   '78':[37.4200,27.8100],'79':[37.4900,27.5600],'80':[37.2800,27.6200],
   '81':[37.1900,28.0000],'82':[36.8400,28.5800],'83':[36.7000,29.1800],
@@ -1014,11 +1014,11 @@ Bugün Ani, bozkırın ortasında bir hayalet şehir gibi durur. Dev surların v
 Uzun ve zorlu bir yolculuğun sonunda keşişler, Altındere Vadisi'nin üzerindeki sarp kayalıkta bir mağaraya ulaştı; ikona oradaydı. Mağarayı ilk kiliseye dönüştüren ikili, kayaya ilk hücreleri oydu. Sonraki yüzyıllarda duvarlar resimlerle kaplandı, hücreler çoğaldı ve manastır uçurum boyunca büyüdü.
 
 Bugün Sümela'ya tırmanan herkesin aklına aynı soru gelir: Böylesine dik bir kayanın yüzüne bu kadar büyük bir yapı nasıl kurulabildi?` },
-'64': { baslik: 'Fıçıdaki Filozof', icerik: `Sinoplu Diyojen'in serveti yoktu, evi yoktu — ama umursamıyordu. Bir fıçıda yaşıyor, insanlarla alay ediyordu. Gündüz elinde fenerle dolaşıyor, "Dürüst bir insan arıyorum" diyordu.
+'64': { baslik: 'Fıçıdaki Filozof', icerik: `Sinoplu Diyojen'in serveti yoktu, evi yoktu; ama umursamıyordu. Anlatıldığına göre bir fıçıda yaşıyor, insanlarla alay ediyordu. Gündüz elinde fenerle dolaşıp "Dürüst bir insan arıyorum" diyordu.
 
-Büyük İskender bir gün onu ziyarete gitti. "Diyojen, senden ne istersen yerine getireyim" dedi. Diyojen başını kaldırdı: "Güneşimin önünden çekil yeter."
+Büyük İskender bir gün onu ziyaret etti. "Diyojen, senden ne istersen yerine getireyim" dedi. Diyojen başını kaldırdı: "Güneşimin önünden çekil yeter."
 
-İskender dönüp giderken "Ben İskender olmasaydım, Diyojen olmak isterdim" dedi. Diyojen'in mezarı Sinop'ta, doğduğu kenttedir.` },
+İskender dönüp giderken "Ben İskender olmasaydım, Diyojen olmak isterdim" demiş. Antik kaynaklar filozofun Korint'te öldüğünü anlatsa da Sinop onu hep kendi evladı sayar.` },
 '48': { baslik: 'İbrahim\'in Yurdu', icerik: `Tevrat'a göre İbrahim'in babası Terah, ailesini Ur'dan alıp Kenan'a gitmek üzere yola çıktı ve Harran'da yerleşti. İbrahim yetmiş beş yaşındayken Tanrı'nın çağrısıyla buradan Kenan'a göç etti. Kuran'da Harran adı geçmez; ancak İslam geleneği İbrahim'i Urfa ve Harran bölgesiyle ilişkilendirir ve putperest düzene karşı çıkışını bu coğrafyaya yerleştirir.
 
 Harran'ın konik kubbeli evleri bugün hâlâ ayaktadır. Bu sivri kubbeler yazın serinletici, kışın ısı tutucudur; yüzyılların bilgisini taşıyan bir mimari geleneğin ürünüdür.
@@ -1222,46 +1222,46 @@ Van Gölü'nün rengi de mevsimlere göre değişir: Baharda türkuaz, yazın ma
 Efsaneye göre her kümbetin içinde ölümsüz bir bekçi uyur. Mezarların bu kadar güzel yapılmasının sebebi, uyuyacak yerin güzel olmasıdır.
 
 Bir çoban şöyle anlatmış: Gece geç vakit mezarlıktan geçerken taşların üzerinde mum ışıkları görmüş. Sabah baktığında mum izi yokmuş. Rüya mıydı, gerçek miydi, bilinmez.` },
-'61': { baslik: 'Nuh\'un Dağı', icerik: `Neden bu dağa "Ağrı" dendi? Efsane şöyle: Hz. Nuh Tufan'dan sonra gemisini bu dağa yanaştırdı. Karaya çıkmak isterken ayağı kayaya takıldı, acı çekti.
+'61': { baslik: 'Nuh\'un Dağı', icerik: `Bu dağa neden Ağrı denildiği sorusunun halk arasında bir cevabı vardır. Anlatıya göre Hz. Nuh, Tufan'dan sonra gemisini bu dağa yanaştırdı; karaya çıkmak isterken ayağı bir kayaya takıldı ve acı çekti.
 
-Geminin parçalarını arayanlara göre dağın zirvesine yakın tahta parçaları var. Her on yılda bir biri çıkmaya çalışıyor.
+Gemiyi arayanların anlattığına göre dağın zirvesine yakın yerlerde tahta parçaları vardır ve birileri her on yılda bir oraya çıkmayı dener.
 
-Belki Nuh'un gemisi orada, belki değil. Ama Ağrı Dağı her sabah güneşle kızarır. Ve bu dağın altındaki insanlar hâlâ aynı efsaneyi anlatır.` },
+Nuh'un gemisi orada mıdır, bilinmez. Ama Ağrı Dağı her sabah güneşle kızarır ve dağın altında yaşayan insanlar aynı efsaneyi hâlâ anlatır.` },
 '63': { baslik: 'Hüzünlü Freskler', icerik: `Trabzon Ayasofyası'nın fresklerini yapan ustanın adı bilinmiyor. Ama her yüzde ince bir hüzün var.
 
-Bir efsane: Ustanın oğlu inşaat sırasında öldü. Baba acısını fresklere işledi — her figürün yüzüne oğlunun gözlerini koydu.
+Anlatılan bir efsaneye göre ustanın oğlu inşaat sırasında öldü. Baba acısını fresklere işledi; her figürün yüzüne oğlunun gözlerini koydu.
 
-Trabzon İmparatorluğu düşünce freskler badana ile örtüldü. Yüzyıllar sonra badana sıyrılınca yüzler yeniden ortaya çıktı — sanki hiç gitmemişti.` },
-'65': { baslik: 'Zamanın Durduğu Şehir', icerik: `Safranbolu'da eskiden kimse eski bir evi yıkıp yeni bina yapamazdı. "Atalarımızın ruhu bu duvarlarda" denirdi.
+Osmanlı döneminde freskler badanayla örtüldü. Yüzyıllar sonra badana sıyrılınca yüzler yeniden ortaya çıktı; sanki hiç gitmemişti.` },
+'65': { baslik: 'Zamanın Durduğu Şehir', icerik: `Anlatılır ki Safranbolu'da eskiden kimse eski bir evi yıkıp yeni bina yapamazdı. "Atalarımızın ruhu bu duvarlarda" denirdi.
 
-Osmanlı tüccarları zenginleşince İstanbul'a taşınmak istediler. Ama her gidişte bir şey bıraktılar — bir oda, bir pencere, bir cumba. Geri geleceklermiş gibi.
+Osmanlı tüccarları zenginleşince İstanbul'a taşınmak istediler. Ama her gidişte bir şey bıraktılar: bir oda, bir pencere, bir cumba. Geri gelecekmiş gibi.
 
-Bugün o odalar hâlâ duruyor. Her yıl milyonlarca insan zamanın durduğu bu şehre geliyor.` },
-'66': { baslik: 'Dünyanın Haritasını Çizen Adam', icerik: `Strabon Amasya'da doğdu. Geographika adlı eseri 17 ciltti.
+Bugün o odalar hâlâ duruyor. Şehir, zamanın durduğu yer olarak anılır.` },
+'66': { baslik: 'Dünyanın Haritasını Çizen Adam', icerik: `Antik dünyanın büyük coğrafyacısı Strabon, Amasya'da doğdu. Geographika adlı eseri 17 ciltti.
 
-Efsaneye göre Strabon bir gün bir çiftçiyle konuşmuş. Çiftçi "Şehrin dışına hiç çıkmadım" demiş. Strabon şaşırmış. Çiftçi gülerek yanıtlamış: "Senin kitaplarından dünyayı öğrendim."
+Halk anlatısına göre Strabon bir gün bir çiftçiyle konuşmuş. Çiftçi "Şehrin dışına hiç çıkmadım" demiş. Strabon şaşırmış. Çiftçi gülerek yanıtlamış: "Senin kitaplarından dünyayı öğrendim."
 
-Strabon öldükten bin yıl sonra bile insanlara dünyanın nerede ne olduğunu anlatıyordu.` },
-'67': { baslik: 'Demir Yürekli Kral', icerik: `Pontus Kralı VI. Mithridates zehire karşı bağışıklık kazanmak için her gün az miktarda zehir içermiş. Düşmanları onu zehirlemeye çalışınca hiç etkilenmemiş.
+Strabon öldükten yüzyıllar sonra bile insanlara dünyanın nerede ne olduğunu anlatıyordu.` },
+'67': { baslik: 'Demir Yürekli Kral', icerik: `Anlatıya göre Pontus Kralı VI. Mithridates, zehire karşı bağışıklık kazanmak için her gün az miktarda zehir içermiş. Düşmanları onu zehirlemeye çalışınca hiç etkilenmemiş.
 
-Sonunda yenik düştüğünde kendi canına kıymak istedi. Ama zehir tutmadı. Bir askere kılıcıyla öldürtmek zorunda kaldı.
+Sonunda yenik düştüğünde kendi canına kıymak istemiş. Ama zehir tutmamış. Bir askere kılıcıyla öldürtmek zorunda kalmış.
 
-Bu efsane "mithridatism" adıyla tıp literatürüne girdi. Bu yöntemi bilim bugün de kullanıyor — aşıların mantığı aynı.` },
-'68': { baslik: 'Karadeniz\'in Kilit Noktası', icerik: `Kastamonu Kalesi için şöyle denir: "Bu kaleyi almak isteyen ya çıldırdı ya döndü." Bizans döneminde hiç alınamadı.
+Bu anlatı "mithridatism" adıyla tıp literatürüne girdi. Aşıların mantığı da benzer bir düşünceye dayanır: vücudu azar azar tanıdığı tehlikeye alıştırmak.` },
+'68': { baslik: 'Karadeniz\'in Kilit Noktası', icerik: `Kastamonu Kalesi için halk arasında 'Bu kaleyi almak isteyen ya çıldırdı ya döndü' denir. Anlatıya göre Bizans döneminde kale hiç alınamadı.
 
-Efsaneye göre kalenin kuyusu denize bağlıydı. Tatlı su değildi ama içilebilirdi. Bu yüzden kuşatmalar sonuç vermezdi.
+Efsaneye göre kalenin kuyusu denize bağlıydı; su tatlı değildi ama içilebilirdi. Bu yüzden kuşatmalar sonuç vermezdi. Kaleye çıkan yol bugün de dar ve sarptır; bekçi uyumadıkça kimse yaklaşamazdı.
 
-Kaleye çıkan yol bugün hâlâ dar ve sarptır. Bekçi uyumadıkça kimse yaklaşamazdı.` },
+Şehrin adını açıklayan ikinci efsane ise Moni'nindir: Bizans valisinin kızı Moni, kale kapısının anahtarlarını bir Türk komutana verir. Babası durumu anlayınca onu kuleden atar; düştüğü yer Kırk Kızlar adıyla anılır.` },
 '69': { baslik: 'Kurbağalara Dönen Köylüler', icerik: `Leto, Zeus'tan hamileydi ve ikizlerini karnında taşıyordu. Hera kıskançlıktan dolayı hiçbir ülkenin ona barınak vermemesini emretmişti. Leto sürgünde dolaşırken Likya'ya geldi.
 
 Susuzluktan bitkin düşen Leto bir göletin kıyısında su içmek istedi; ancak orada çalışan köylüler onu kovdu, suyu bulandırdılar ve içmesine izin vermediler. Leto öfkelenip onlara sonsuza dek o gölette yaşamalarını diledi; köylüler kurbağaya dönüştü.
 
 Leto ikizleri Apollon ve Artemis'i Delos'ta doğurdu; Likya halkı onu ve çocuklarını ulusal tanrıları olarak benimsedi. Bugün Letoon'un sular altındaki nymphaeum'unda kurbağaların ötmesi, yerel anlatılarda o köylülerin hikâyesine bağlanır.` },
-'70': { baslik: 'Yanmayan Ateş', icerik: `Olympos'un yakınında yer altından alevler çıkar. Binlerce yıldır yanıyor — hiç söndürülemiyor.
+'70': { baslik: 'Yanmayan Ateş', icerik: `Olympos'un yakınında yer altından alevler çıkar. Binlerce yıldır yanıyor ve hiç söndürülemiyor.
 
-Efsaneye göre bu ateş, Bellerophon'un öldürdüğü Chimaera canavarının nefesinin kalıntısıdır. Canavar düştüğü yerde son nefesini verdi — ve o nefes söndürülemiyor.
+Efsaneye göre bu ateş, Bellerophon'un öldürdüğü Chimaera canavarının nefesinin kalıntısıdır. Canavar düştüğü yerde son nefesini verdi ve o nefes söndürülemiyor.
 
-Eski denizciler burada Zeus'a kurban keserdi. Ateş yanıyor — ne olursa olsun.` },
+Anlatıya göre eski denizciler burada Zeus'a kurban keserdi. Alevlerin hemen altındaki Hephaistos tapınağı kalıntıları da ateşin bu yerde kutsal sayıldığını gösterir.` },
 '107': { baslik: 'Şifa Tanrısının Evi', icerik: `Efsaneye göre Asklepios öylesine iyi bir hekimdi ki ölüleri bile diriltiyordu. Bu durum Zeus'u kızdırdı; düzenin bozulmasından korkan tanrıların tanrısı, Asklepios'u yıldırımla öldürdü.
 
 Yine de Asklepios'a olan inanç sönmedi. Pergamon'daki Asklepion'da hastalar tapınağa gelir, kutsal suda yıkanır ve geceyi kutsal alanda geçirirdi. Rüyalarında tanrının onlara ne yapmaları gerektiğini söylediğine inanılırdı.
@@ -1283,16 +1283,16 @@ Hekim, prensin derdinin Stratonike'yi görünce hızlanan nabzından anladı. Se
 Kommagene Krallığı bu stratejik konumu sonuna kadar kullandı; anlatıya göre hem Romalılardan hem Partlardan vergi aldı ve iki süper güç arasında ustalıkla denge kurdu.
 
 Bugün Samosata baraj gölünün altında. Atatürk Barajı dolduğunda şehir suya gömüldü. Efsaneye göre sular çekilince kadim geçidin sesleri hâlâ duyulur.` },
-'71': { baslik: 'Denize Bakan Yarımada', icerik: `Elaiussa Sebaste bir yarımada üzerine kurulmuştu — üç tarafı denizle çevriliydi. Bu konumu hem güvenli hem de ticarete açık yapıyordu.
+'71': { baslik: 'Denize Bakan Yarımada', icerik: `Elaiussa Sebaste, üç yanı denizle çevrili bir yarımada üzerinde kurulmuştu. Antik yazar Strabon, kentin bir kısmının karada, bir kısmının karşıdaki adada bulunduğunu, iki yerleşimin birleşerek tek bir kent olduğunu anlatır. Bu konum kenti hem güvenli hem de ticarete açık yapıyordu.
 
-Romalı dönemde buranın en ünlü sakini Kilikya korsanlarıyla mücadele eden Pompeius'un generalleri oldu. Deniz haydutları bu kıyılarda at koşturuyordu.
+Bu kıyılar, Roma'nın düzenini kurmasından önceki yüzyıllarda deniz haydutlarının, Kilikya korsanlarının at koşturduğu yerlerdi; Akdeniz'in bu bölümü, Roma'nın korsanlıkla mücadelesinin sahnelerinden biri olarak hatırlanır. Kentin adada saray yaptıran kralı Archelaos'u ise Augustus'a bağlılığıyla anarlar.
 
-Bugün yarımada üzerindeki tiyatro ve köprü kalıntıları hâlâ ayakta. Deniz aşındırdıkça taşlar biraz daha kıyıya yaklaşıyor.` },
-'72': { baslik: 'Maiandros\'un Şehri', icerik: `Nysa kıvrıla kıvrıla akan Maiandros Nehri'nin vadisinde kurulmuştu. "Kıvrımlar" anlamına gelen "meander" kelimesi bu nehirden gelir — bugün dünyanın her dilinde kullanılır.
+Bugün adayı yarımadaya çeviren kum, kentin büyük kısmını da örtmüştür. Tiyatro ve saray kalıntıları hâlâ ayakta; deniz kıyıya bir zamanlar yaklaştığı gibi, bugün kum ve zaman da taşları biraz daha yutmaya devam ediyor.` },
+'72': { baslik: 'Maiandros\'un Şehri', icerik: `Nysa, kıvrıla kıvrıla akan Maiandros Nehri'nin vadisine bakan yamaçta kurulmuştu. 'Kıvrımlar' anlamına gelen 'meander' sözcüğü bu nehirden gelir ve bugün dünyanın pek çok dilinde kullanılır.
 
-Şehrin en büyük sırrı tünelleriydi. Şehrin ortasından bir dere geçiyordu — Nysalılar onu tünel içine aldılar, üstüne pazar yeri kurdular. Bu çözüm antik mühendisliğin parlak örneklerinden biri sayılır.
+Şehrin en büyük sırrı, bir sel yatağının onu ikiye bölmesiydi. Strabon, bu yatağın üzerinden iki yakayı birleştiren bir köprüden ve altından sel sularının aktığı gizli bir kanalı olan bir stadyumdan söz eder. Bu çözümler antik mühendisliğin parlak örneklerinden biri sayılır.
 
-Coğrafyacı Strabon burayı "büyük ve güzel" diye tanımlamış. 15.000 kişilik tiyatrosu o günlerin en büyüklerinden biriydi.` },
+Antik efsaneye göre kenti, Athymbros, Athymbrados ve Hydrelos adlı üç kardeşten Athymbros kurmuştu; Nysalılar bunu hiç unutmadı. Coğrafyacı Strabon burayı gençliğinde dolaşıp ders aldığı bir şehir olarak anlatır ve vadinin iki yakasına yayılan bu kenti 'çift kent' diye adlandırır.` },
 '73': { baslik: 'Trallesli Deha', icerik: `Tralles'in en ünlü sakini bir matematikçiydi: Anthemios. Miletli İsidoros ile birlikte Ayasofya'yı tasarlayan iki mimardan biri. O dev kubbeyi hesaplayan beyin Tralles'te yetişmişti.
 
 Kubbe, döneminin bütün sınırlarını zorluyordu. Gerçekten de bir depremden sonra çöktü; yeğeni Genç İsidoros onu daha yüksek ve sağlam biçimde yeniden kurdu. O kubbe 1400 yılı aşkın süredir İstanbul'un üzerinde duruyor.
