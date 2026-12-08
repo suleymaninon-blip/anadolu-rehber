@@ -224,10 +224,11 @@
         </div>{% endfor %}
         <p class="text-xs text-stone-500">{{ ui.checkNote }}</p>
         <div class="bg-obsidian text-white rounded-2xl p-5">
-          <h3 class="font-semibold text-sm">{{ ui.guideTitle }}</h3>
-          <p class="text-sm text-stone-300 mt-1 leading-relaxed">{{ ui.guideText }}</p>
+          <h3 class="font-semibold text-sm">{{ ui.guideTitle if rehber_var else ui.guideSoonTitle }}</h3>
+          <p class="text-sm text-stone-300 mt-1 leading-relaxed">{{ ui.guideText if rehber_var else ui.guideSoonText }}</p>
           <div class="flex flex-wrap gap-2 mt-4">
-            <a href="/uygulama.html?rehber={{ site_id }}" class="px-4 py-2 rounded-full bg-terracotta hover:bg-terracotta/90 text-white text-xs font-semibold">{{ ui.guideBtn }}</a>
+            {% if rehber_var %}<a href="/uygulama.html?rehber={{ site_id }}" class="px-4 py-2 rounded-full bg-terracotta hover:bg-terracotta/90 text-white text-xs font-semibold">{{ ui.guideBtn }}</a>
+            {% else %}<a href="/uygulama.html?basvuru=1" class="px-4 py-2 rounded-full bg-terracotta hover:bg-terracotta/90 text-white text-xs font-semibold">{{ ui.guideApplyBtn }}</a>{% endif %}
             <a href="/uygulama.html?yer={{ site_id }}" class="px-4 py-2 rounded-full border border-white/30 hover:bg-white/10 text-xs font-semibold">{{ ui.appBtn }}</a>
           </div>
         </div>
