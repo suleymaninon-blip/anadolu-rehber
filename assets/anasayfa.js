@@ -19,7 +19,13 @@
 
   const i18n = {
     en: {
-      nav_films: 'Films', nav_timeline: 'Timeline', nav_atlas: 'Atlas', nav_index: 'Index 118',
+      nav_films: 'Films', nav_timeline: 'Timeline', nav_atlas: 'Atlas', nav_index: 'Index 118', nav_guides: 'Guides',
+      gd_kicker: 'LICENSED GUIDES · MOBILE APP', gd_title: 'Walk the Ruins with a Licensed Guide',
+      gd_desc: 'Book a certified local guide for the site you want to visit, or carry all 118 sites in your pocket with the Anatolia Guides app: map, legends, famous people and nearby sites.',
+      gd_btn_guide: 'Find a Guide', gd_btn_app: 'Open the App',
+      gd_1_t: 'Certified guides', gd_1_d: 'Licensed guides by region, with languages, experience and visitor reviews.',
+      gd_2_t: 'Easy booking', gd_2_d: 'Choose a date and send your request; you are notified by e-mail once it is confirmed.',
+      gd_3_t: 'In your pocket', gd_3_d: 'The app works in the browser on any phone — no download needed.',
       hero_kicker: 'TWELVE MILLENNIA · 118 ARCHAEOLOGICAL SITES · 7 REGIONS',
       hero_title_1: 'Independent Field Guides to the', hero_title_2: 'Civilizations of Anatolia.',
       hero_sub: 'Researched, curated and published independently for curious travellers — no ads, no sponsored listings.',
@@ -68,7 +74,13 @@
       ready_note: n => `${n} of 118 guides published — more are added every week.`,
     },
     tr: {
-      nav_films: 'Filmler', nav_timeline: 'Zaman Çizelgesi', nav_atlas: 'Atlas', nav_index: 'Dizin 118',
+      nav_films: 'Filmler', nav_timeline: 'Zaman Çizelgesi', nav_atlas: 'Atlas', nav_index: 'Dizin 118', nav_guides: 'Rehberler',
+      gd_kicker: 'SERTİFİKALI REHBERLER · MOBİL UYGULAMA', gd_title: 'Ören Yerlerini Bir Rehberle Gezin',
+      gd_desc: 'Gitmek istediğiniz yer için sertifikalı bir yerel rehber ayırtın ya da 118 ören yerini Anatolia Guides uygulamasıyla cebinizde taşıyın: harita, efsaneler, ünlü kişiler ve yakındaki yerler.',
+      gd_btn_guide: 'Rehber Bul', gd_btn_app: 'Uygulamayı Aç',
+      gd_1_t: 'Sertifikalı rehberler', gd_1_d: 'Bölgelere göre lisanslı rehberler; dilleri, deneyimleri ve ziyaretçi yorumlarıyla.',
+      gd_2_t: 'Kolay rezervasyon', gd_2_d: 'Tarihi seçip talebinizi gönderin; onaylanınca e-postayla bilgilendirilirsiniz.',
+      gd_3_t: 'Cebinizde', gd_3_d: 'Uygulama her telefonda tarayıcıdan çalışır — indirmeye gerek yok.',
       hero_kicker: 'ON İKİ BİN YIL · 118 ÖREN YERİ · 7 BÖLGE',
       hero_title_1: 'Anadolu Uygarlıkları İçin', hero_title_2: 'Bağımsız Alan Rehberleri.',
       hero_sub: 'Meraklı gezginler için araştırılmış, özenle derlenmiş ve bağımsız yayımlanan kültür rehberi — reklamsız, sponsorlu içeriksiz.',

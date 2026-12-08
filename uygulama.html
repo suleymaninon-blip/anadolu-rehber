@@ -5929,6 +5929,17 @@ async function quizPaylasVeyaKopyala() {
 
 kartlarGoster();
 tokenKontrol();
+// Web sitesinden gelen bağlantılar: ?yer=<id> yerin sayfasını, ?rehber=<id|1> rehber listesini açar
+(function derinBaglanti() {
+  const p = new URLSearchParams(window.location.search);
+  const yer = p.get('yer'), rehber = p.get('rehber');
+  if (!yer && rehber === null) return;
+  setTimeout(() => {
+    const yerId = [yer, rehber].find(v => v && YERLER.some(x => x.id === v));
+    if (yerId) detayAc(yerId);
+    if (rehber !== null) rehberModalAc(yerId);
+  }, 300);
+})();
 function yakinHesapla(kulLat, kulLon) {
   function mesafeHesapla(lat1, lon1, lat2, lon2) {
     const R = 6371;

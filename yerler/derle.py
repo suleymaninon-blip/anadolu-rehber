@@ -22,7 +22,7 @@ UI = {
                directions="Yol tarifi al", distances="Yaklaşık mesafeler (araçla)", **{"from": "Nereden"}, distance="Mesafe", time="Süre",
                transport="Toplu taşıma", tips="İpuçları", faqShort="SSS", faq="Sık Sorulan Sorular",
                nearby="Yakındaki ören yerleri", footerDesc="Anadolu'nun ören yerlerini tanıtan bağımsız rehber.",
-               footerNote="Tarihler ve ölçüler genel kabul gören kaynaklara dayanır.", credits="Fotoğraf künyeleri", enlarge="Fotoğrafı büyüt", close="Kapat", prev="Önceki fotoğraf", next="Sonraki fotoğraf",
+               footerNote="Tarihler ve ölçüler genel kabul gören kaynaklara dayanır.", credits="Fotoğraf künyeleri", guideTitle="Rehberle gezin", guideText="Bu yer için sertifikalı bir yerel rehber ayırtın ya da yeri uygulamada harita ve efsaneleriyle açın.", guideBtn="Rehber bul", appBtn="Uygulamada aç", enlarge="Fotoğrafı büyüt", close="Kapat", prev="Önceki fotoğraf", next="Sonraki fotoğraf",
                nav=[("story", "Tanıtım"), ("history", "Tarihçe"), ("monuments", "Yapılar"), ("sources", "Kaynaklar"), ("visit", "Ziyaret"), ("faq", "SSS")]),
     "en": dict(menu="Open menu", explore="Explore", visitInfo="Visitor Info", history="HISTORY", all="All",
                monuments="KEY MONUMENTS", more="Read more", legend="LEGEND", people="FAMOUS PEOPLE",
@@ -32,7 +32,7 @@ UI = {
                directions="Get directions", distances="Approximate distances (by car)", **{"from": "From"}, distance="Distance", time="Time",
                transport="Public transport", tips="Tips", faqShort="FAQ", faq="Frequently Asked Questions",
                nearby="Nearby ancient sites", footerDesc="An independent guide to the ancient sites of Anatolia.",
-               footerNote="Dates and measurements are based on generally accepted sources.", credits="Photo credits", enlarge="Enlarge photo", close="Close", prev="Previous photo", next="Next photo",
+               footerNote="Dates and measurements are based on generally accepted sources.", credits="Photo credits", guideTitle="Visit with a guide", guideText="Book a certified local guide for this site, or open it in the app with its map and legends.", guideBtn="Find a guide", appBtn="Open in the app", enlarge="Enlarge photo", close="Close", prev="Previous photo", next="Next photo",
                nav=[("story", "About"), ("history", "History"), ("monuments", "Monuments"), ("sources", "Sources"), ("visit", "Visit"), ("faq", "FAQ")]),
 }
 
@@ -106,7 +106,7 @@ def main():
                 {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in c["faq"]]},
             ]}
             ui = UI[lang]
-            html = tpl.render(noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=ui["nav"], url=url, url_tr=BASE + page_path("tr", slug),
+            html = tpl.render(site_id=data["id"], noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=ui["nav"], url=url, url_tr=BASE + page_path("tr", slug),
                               url_en=BASE + page_path("en", slug), path_tr=page_path("tr", slug), path_en=page_path("en", slug),
                               og_image=og, hero=hero, side_photos=side, mon_photos=mon, credits=credits, coords=coords,
                               unesco=data.get("unesco", seed.get("unesco")), nearby=nearby, home=BASE + ("/" if lang == "tr" else "/?lang=en"),

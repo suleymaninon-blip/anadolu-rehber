@@ -223,6 +223,14 @@
           <p class="text-sm text-slateink mt-2 leading-relaxed">{{ val }}</p>
         </div>{% endfor %}
         <p class="text-xs text-stone-500">{{ ui.checkNote }}</p>
+        <div class="bg-obsidian text-white rounded-2xl p-5">
+          <h3 class="font-semibold text-sm">{{ ui.guideTitle }}</h3>
+          <p class="text-sm text-stone-300 mt-1 leading-relaxed">{{ ui.guideText }}</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <a href="/uygulama.html?rehber={{ site_id }}" class="px-4 py-2 rounded-full bg-terracotta hover:bg-terracotta/90 text-white text-xs font-semibold">{{ ui.guideBtn }}</a>
+            <a href="/uygulama.html?yer={{ site_id }}" class="px-4 py-2 rounded-full border border-white/30 hover:bg-white/10 text-xs font-semibold">{{ ui.appBtn }}</a>
+          </div>
+        </div>
       </div>
       <div class="lg:col-span-7 space-y-6">
         {% if coords %}<div id="map" class="h-80 rounded-3xl overflow-hidden border border-stone-200 bg-travertine" data-lat="{{ coords[0] }}" data-lng="{{ coords[1] }}" data-name="{{ c.name }}"></div>
