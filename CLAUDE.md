@@ -34,7 +34,7 @@ Magnesia (magnesia.com.tr) tasarımında, her ören yeri için TR/EN statik sayf
 - `derle.py` içindeki `YAYINDA = True`: sayfalar arama motorlarına açık, derleme `sitemap.xml` (kökte) da üretir; `robots.txt` site haritasını gösterir.
 - Rehber bağlantıları: uygulama `?yer=<id>`, `?rehber=<id|hepsi>`, `?basvuru=1` derin bağlantılarını destekler. Onaylı rehber yokken `derle.py` içinde `REHBER_VAR = False` (yer sayfaları başvuruya yönlendirir) ve ana sayfadaki rehber bölümü başvuru çağrısıdır; ilk rehberler onaylanınca `REHBER_VAR = True` yapılıp ana sayfa bölümü rezervasyona çevrilmeli.
 - Ajan talimatı `yerler/AJAN.md`, denetim `python3 yerler/kontrol.py <slug>`. Doğrulanmış efsaneleri uygulamaya yazmak için: `python3 yerler/efsane_esitle.py uygulama.html` (web dalında `veri.js`).
-- Durum (7 Aralık 2026): 53/118 yer yayında ve açık. Kalanlar ajanlarla 10'ar 10'ar ekleniyor (Sonnet, aynı anda 5 ajan; Claude kullanım limiti sınırlayıcı). Fotoğrafı az olanlar (Stratonikeia, Daskyleion, Kolophon, Arykanda, Selge, Assos, İshak Paşa) için ayrı fotoğraf turu planlı.
+- Durum (7 Aralık 2026): 64/118 yer yayında ve açık. Kalanlar ajanlarla 10'ar 10'ar ekleniyor (Sonnet, aynı anda 5 ajan; Claude kullanım limiti sınırlayıcı). Fotoğrafı az olanlar (Stratonikeia, Daskyleion, Kolophon, Arykanda, Selge, Assos, İshak Paşa) için ayrı fotoğraf turu planlı.
 
 ## No build system
 
