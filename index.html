@@ -3822,7 +3822,11 @@ tokenKontrol();
 // Web sitesinden gelen bağlantılar: ?yer=<id> yerin sayfasını, ?rehber=<id|1> rehber listesini açar
 (function derinBaglanti() {
   const p = new URLSearchParams(window.location.search);
-  const yer = p.get('yer'), rehber = p.get('rehber');
+  const yer = p.get('yer'), rehber = p.get('rehber'), basvuru = p.get('basvuru');
+  if (basvuru !== null) {
+    setTimeout(() => { rehberModalAc(); rehberTabSec('basvuru', [...document.querySelectorAll('.rehber-tab')].find(t => t.textContent.includes('Rehber Ol'))); }, 300);
+    return;
+  }
   if (!yer && rehber === null) return;
   setTimeout(() => {
     const yerId = [yer, rehber].find(v => v && YERLER.some(x => x.id === v));
