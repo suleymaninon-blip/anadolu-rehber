@@ -10,7 +10,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AnatoliaGuides — Independent Field Guides to the Civilizations of Anatolia</title>
-  <meta name="description" content="An independent guide to 118 archaeological sites across Türkiye: history, monuments, sources and up-to-date visitor information. Türkçe ve İngilizce." />
+  <meta name="description" content="An independent guide to 118 archaeological sites across Türkiye: history, monuments, sources and up-to-date visitor information. Türkçe, English, Deutsch, Русский, 日本語." />
   <link rel="canonical" href="https://anatoliaguides.com/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -55,9 +55,15 @@
 
       <div class="flex items-center gap-3">
         <!-- Language Toggle -->
-        <div class="flex items-center rounded-full border border-current/25 p-0.5 text-[11px] font-medium">
+        <select id="lang-select" onchange="setLanguage(this.value)" aria-label="Language" class="sm:hidden bg-transparent rounded-full border border-current/25 px-2 py-1 text-[11px] font-medium">
+          <option value="en">EN</option><option value="tr">TR</option><option value="de">DE</option><option value="ru">RU</option><option value="ja">日本語</option>
+        </select>
+        <div class="hidden sm:flex items-center rounded-full border border-current/25 p-0.5 text-[11px] font-medium">
           <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-full bg-olive text-travertine transition">EN</button>
           <button id="btn-lang-tr" onclick="setLanguage('tr')" class="px-2.5 py-1 rounded-full transition">TR</button>
+          <button id="btn-lang-de" onclick="setLanguage('de')" class="px-2.5 py-1 rounded-full transition">DE</button>
+          <button id="btn-lang-ru" onclick="setLanguage('ru')" class="px-2.5 py-1 rounded-full transition">RU</button>
+          <button id="btn-lang-ja" onclick="setLanguage('ja')" class="px-2.5 py-1 rounded-full transition">JA</button>
         </div>
 
         <!-- Saved Drawer Trigger -->

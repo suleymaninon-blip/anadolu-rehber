@@ -57,6 +57,70 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of the Austrian excavations"
    }
   ],
+  "name_de": "Ephesos",
+  "region_de": "Ägäis",
+  "era_de": "Griechisch · Römisch · Byzantinisch",
+  "summary_de": "Reiseführer zu Ephesos: Celsus-Bibliothek, Großes Theater und Hanghäuser, Geschichte der Stadt der Artemis, aktuelle Eintrittspreise, Öffnungszeiten, Anreise.",
+  "intro_de": "Ephesos wurde an der Stelle gegründet, wo der Kleine Mäander einst ins Meer mündete. Die Stadt war Hauptstadt der römischen Provinz Asia und eine der lebhaftesten Hafenstädte der Antike. Mit der zweigeschossigen Fassade der Celsus-Bibliothek, einem gewaltigen Theater am Hang des Panayır Dağı und freskengeschmückten Hanghäusern zählt sie zu den am besten erhaltenen römischen Städten des Mittelmeerraums. Seit 2015 ist sie UNESCO-Welterbe.",
+  "stats_de": [
+   {
+    "value": "2015",
+    "label": "UNESCO-Welterbe"
+   },
+   {
+    "value": "~25.000",
+    "label": "Sitzplätze im Großen Theater"
+   },
+   {
+    "value": "1895",
+    "label": "Beginn der österreichischen Ausgrabungen"
+   }
+  ],
+  "name_ru": "Эфес",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Греческий · Римский · Византийский",
+  "summary_ru": "Путеводитель по Эфесу: библиотека Цельса, Большой театр, дома на склоне, история города Артемиды, а также актуальные цены, часы работы и дорога.",
+  "intro_ru": "Эфес основали там, где Малый Меандр когда-то впадал в море. Он был столицей римской провинции Азия и одним из самых оживлённых портов древнего мира. С двухъярусным фасадом библиотеки Цельса, огромным театром на склоне горы Панайыр и домами на склоне с фресками он остаётся одним из лучше всего сохранившихся римских городов Средиземноморья. С 2015 года Эфес входит в список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "2015",
+    "label": "Всемирное наследие ЮНЕСКО"
+   },
+   {
+    "value": "~25 000",
+    "label": "Вместимость Большого театра"
+   },
+   {
+    "value": "1895",
+    "label": "Начало австрийских раскопок"
+   }
+  ],
+  "name_ja": "エフェソス",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Greek · Roman · Byzantine",
+  "summary_ja": "セルシウス図書館、大劇場、テラスハウス、アルテミスの都の歴史、最新の料金・開場時間・アクセスまで、エフェソスを詳しく紹介します。",
+  "intro_ja": "エフェソスは、かつて小メンデレス川が海に注ぐ場所に築かれ、ローマ帝国のアジア属州の首都として、古代世界屈指の港湾都市に栄えました。二層構造のファサードをもつセルシウス図書館、パナユル山の斜面に築かれた巨大な劇場、フレスコ画で飾られたテラスハウスなど、地中海世界で最も保存状態のよいローマ都市の一つです。2015年にユネスコ世界遺産に登録されました。",
+  "stats_ja": [
+   {
+    "value": "2015",
+    "label": "ユネスコ世界遺産登録"
+   },
+   {
+    "value": "~25,000",
+    "label": "大劇場の収容人数"
+   },
+   {
+    "value": "1895",
+    "label": "オーストリア隊の発掘開始"
+   }
+  ],
+  "langs": [
+   "tr",
+   "en",
+   "de",
+   "ru",
+   "ja"
+  ],
   "photos": 9,
   "featured": true
  },
@@ -115,6 +179,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of systematic excavations"
    }
   ],
+  "name_de": "Aphrodisias",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Diese der Aphrodite geweihte antike Stadt war eines der wichtigsten Zentren der römischen Bildhauerkunst.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Афродисиас",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Этот античный город, посвящённый Афродите, был одним из важнейших центров римского скульптурного искусства.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Aphrodisias",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 8,
   "featured": true
  },
@@ -172,6 +258,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~10,000",
     "label": "Seating capacity of the acropolis theatre"
    }
+  ],
+  "name_de": "Pergamon",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Die hellenistische Hauptstadt, die eine der größten Bibliotheken der Antike beherbergte.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Пергам",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Эллинистическая столица, в которой находилась одна из крупнейших библиотек античного мира.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Pergamon (Bergama)",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 8,
   "featured": true
@@ -232,6 +340,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of the Italian excavations"
    }
   ],
+  "name_de": "Hierapolis - Pamukkale",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch · Byzantinisch",
+  "summary_de": "Ein einzigartiges Natur-Geschichts-Areal mit weißen Travertinen und einer antiken Stadt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Иераполис - Памуккале",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский · Византийский",
+  "summary_ru": "Уникальный природно-исторический объект с белыми травертинами и античным городом.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Hierapolis – Pamukkale",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 9,
   "featured": true
  },
@@ -289,6 +419,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of large-scale German excavations"
    }
   ],
+  "name_de": "Milet",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Persisch · Römisch",
+  "summary_de": "Die ionische Stadt, in der erste Philosophen wie Thales und Anaximandros geboren wurden.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Милет",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Персидский · Римский",
+  "summary_ru": "Ионийский город, где родились первые философы — Фалес и Анаксимандр.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Miletus",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Persian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 9,
   "featured": true
  },
@@ -343,6 +495,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~16 km",
     "label": "Sacred Way to Miletus"
    }
+  ],
+  "name_de": "Didyma",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Hellenistisch",
+  "summary_de": "Ein berühmtes Orakelzentrum mit einem riesigen Apollo-Tempel.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Дидим",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Эллинистический",
+  "summary_ru": "Знаменитый оракульный центр с огромным храмом Аполлона.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Temple of Apollo at Didyma",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Hellenistic",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 6,
   "featured": true
@@ -402,6 +576,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Rank of the Temple of Artemis among the largest Ionic temples of antiquity"
    }
   ],
+  "name_de": "Sardes",
+  "region_de": "Ägäis",
+  "era_de": "Lydisch · Persisch · Römisch",
+  "summary_de": "Hauptstadt des Lydischen Königreichs, der ersten Zivilisation, die Münzen prägte.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Сарды",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Лидийский · Персидский · Римский",
+  "summary_ru": "Столица Лидийского царства — первой цивилизации, чеканившей монеты.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Sardis",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Lydian · Persian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 8,
   "featured": false
  },
@@ -458,6 +654,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~500–700",
     "label": "Seats in the council house"
    }
+  ],
+  "name_de": "Priene",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Bekannt als das \"Pompeji Anatoliens\".",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Приена",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Известен как \"Помпеи Анатолии\".",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Priene",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 7,
   "featured": true
@@ -517,6 +735,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Seating capacity of the Hellenistic theatre"
    }
   ],
+  "name_de": "Assos",
+  "region_de": "Ägäis",
+  "era_de": "Griechisch · Römisch",
+  "summary_de": "Die antike Hafenstadt, in der Aristoteles seine Philosophieschule gründete.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Ассос",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Греческий · Римский",
+  "summary_ru": "Античный портовый город, где Аристотель основал свою философскую школу.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Assos (Behramkale)",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Greek · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 3,
   "featured": false
  },
@@ -574,6 +814,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "8 × 15",
     "label": "Ionic columns of the Temple of Zeus"
    }
+  ],
+  "name_de": "Aizanoi",
+  "region_de": "Ägäis",
+  "era_de": "Phrygisch · Römisch",
+  "summary_de": "Der am besten erhaltene Zeus-Tempel Anatoliens.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Айзанои",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Фригийский · Римский",
+  "summary_ru": "Лучше всего сохранившийся храм Зевса в Анатолии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Aizanoi",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Phrygian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 4,
   "featured": false
@@ -634,6 +896,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "One of the Seven Churches of Revelation"
    }
   ],
+  "name_de": "Laodikeia",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch · Byzantinisch",
+  "summary_de": "Eine der sieben Gemeinden, die im Neuen Testament erwähnt werden.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Лаодикея",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский · Византийский",
+  "summary_ru": "Одна из семи церквей, упомянутых в Новом Завете.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Laodikeia",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -691,6 +975,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1977",
     "label": "Start of scientific excavations"
    }
+  ],
+  "name_de": "Stratonikeia",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Eine der seltenen antiken Städte mit einem darüber gebauten Dorf.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Стратоникея",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Один из редких античных городов, поверх которого построена деревня.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Stratonikeia",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 1,
   "featured": false
@@ -752,6 +1058,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Byzantine churches"
    }
   ],
+  "name_de": "Knidos",
+  "region_de": "Ägäis",
+  "era_de": "Dorisch · Hellenistisch · Römisch",
+  "summary_de": "Antike Stadt, die die berühmte Aphrodite-Statue von Praxiteles beherbergte.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Книд",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Дорийский · Эллинистический · Римский",
+  "summary_ru": "Античный город, хранивший знаменитую статую Афродиты работы Праксителя.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Knidos",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Dorian · Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -811,6 +1139,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Hellenistic city wall"
    }
   ],
+  "name_de": "Teos",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Römisch",
+  "summary_de": "Berühmte ionische Stadt mit einem Dionysos-Tempel, dem Gott des Weins.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Теос",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Римский",
+  "summary_ru": "Знаменитый ионийский город с храмом Диониса, бога вина.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Teos",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -866,6 +1216,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~13 km",
     "label": "Distance to the sanctuary at Klaros (as the crow flies)"
    }
+  ],
+  "name_de": "Kolophon",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch",
+  "summary_de": "Eine der 12 ionischen Städte.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Колофон",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский",
+  "summary_ru": "Один из 12 ионийских городов.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Colophon",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 1,
   "featured": false
@@ -924,6 +1296,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1871",
     "label": "Schliemann's first dig"
    }
+  ],
+  "name_de": "Troja",
+  "region_de": "Marmara",
+  "era_de": "Bronzezeit · Hethitisch · Griechisch",
+  "summary_de": "Die legendäre Stadt, die in Homers Ilias verewigt wurde.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Троя",
+  "region_ru": "Мраморноморский регион",
+  "era_ru": "Бронзовый век · Хеттский · Греческий",
+  "summary_ru": "Легендарный город, увековеченный в \"Илиаде\" Гомера.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Troy",
+  "region_ja": "マルマラ地方",
+  "era_ja": "Bronze Age · Hittite · Greek",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 9,
   "featured": true
@@ -984,6 +1378,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Ottoman conquest"
    }
   ],
+  "name_de": "Historische Halbinsel Istanbul",
+  "region_de": "Marmara",
+  "era_de": "Griechisch · Römisch · Byzantinisch · Osmanisch",
+  "summary_de": "Geschichtete Geschichte vom byzantinischen Konstantinopel zum osmanischen Istanbul.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Исторический полуостров Стамбула",
+  "region_ru": "Мраморноморский регион",
+  "era_ru": "Греческий · Римский · Византийский · Османский",
+  "summary_ru": "Многослойная история от византийского Константинополя до османского Стамбула.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Historic Peninsula of Istanbul",
+  "region_ja": "マルマラ地方",
+  "era_ja": "Greek · Roman · Byzantine · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 9,
   "featured": true
  },
@@ -1039,6 +1455,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "55 × 69 m",
     "label": "Building size"
    }
+  ],
+  "name_de": "Bursa Große Moschee",
+  "region_de": "Marmara",
+  "era_de": "Osmanisch",
+  "summary_de": "Die erste große Moschee der osmanischen Architektur.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Бурса Улу Джами",
+  "region_ru": "Мраморноморский регион",
+  "era_ru": "Османский",
+  "summary_ru": "Первая великая мечеть османской архитектуры.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Grand Mosque of Bursa (Ulu Cami)",
+  "region_ja": "マルマラ地方",
+  "era_ja": "Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 8,
   "featured": false
@@ -1099,6 +1537,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Column height of the Temple of Hadrian"
    }
   ],
+  "name_de": "Kyzikos",
+  "region_de": "Marmara",
+  "era_de": "Griechisch · Römisch",
+  "summary_de": "Die stärkste antike Hafenstadt der Marmararegion.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кизик",
+  "region_ru": "Мраморноморский регион",
+  "era_ru": "Греческий · Римский",
+  "summary_ru": "Сильнейший античный портовый город Мраморного моря.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Cyzicus (Kyzikos)",
+  "region_ja": "マルマラ地方",
+  "era_ja": "Greek · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -1154,6 +1614,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1952",
     "label": "Site identified"
    }
+  ],
+  "name_de": "Daskyleion",
+  "region_de": "Marmara",
+  "era_de": "Persisch",
+  "summary_de": "Das wichtigste Verwaltungszentrum der Perser in Anatolien nach den Phrygern.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Даскилеон",
+  "region_ru": "Мраморноморский регион",
+  "era_ru": "Персидский",
+  "summary_ru": "Важнейший административный центр персов в Анатолии после фригийцев.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Daskyleion",
+  "region_ja": "マルマラ地方",
+  "era_ja": "Persian",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 1,
   "featured": false
@@ -1211,6 +1693,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1994",
     "label": "First opera and ballet festival"
    }
+  ],
+  "name_de": "Aspendos",
+  "region_de": "Mittelmeer",
+  "era_de": "Griechisch · Römisch",
+  "summary_de": "Das am besten erhaltene antike römische Theater der Welt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Аспендос",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Греческий · Римский",
+  "summary_ru": "Лучше всего сохранившийся античный римский театр в мире.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Aspendos",
+  "region_ja": "地中海地方",
+  "era_ja": "Greek · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 6,
   "featured": true
@@ -1270,6 +1774,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Patara's weight in the League"
    }
   ],
+  "name_de": "Patara",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Römisch",
+  "summary_de": "Hauptstadt der Lykischen Liga und Geburtsort des Weihnachtsmanns.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Патара",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Римский",
+  "summary_ru": "Столица Ликийского союза и родина Деда Мороза.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Patara",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -1327,6 +1853,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "42 BC",
     "label": "Siege by Brutus"
    }
+  ],
+  "name_de": "Xanthos",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Persisch · Römisch",
+  "summary_de": "Hauptstadt der lykischen Zivilisation.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Ксантос",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Персидский · Римский",
+  "summary_ru": "Столица ликийской цивилизации.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Xanthos",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Persian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 8,
   "featured": true
@@ -1387,6 +1935,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Excavations began"
    }
   ],
+  "name_de": "Side",
+  "region_de": "Mittelmeer",
+  "era_de": "Griechisch · Römisch · Byzantinisch",
+  "summary_de": "Die romantischste antike Stadt am Meer mit den Tempeln von Apollo und Athena.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Сиде",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Греческий · Римский · Византийский",
+  "summary_ru": "Самый романтичный античный город у моря с храмами Аполлона и Афины.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Side",
+  "region_ja": "地中海地方",
+  "era_ja": "Greek · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": true
  },
@@ -1442,6 +2012,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1,665 m",
     "label": "Summit of Mount Güllük"
    }
+  ],
+  "name_de": "Termessos",
+  "region_de": "Mittelmeer",
+  "era_de": "Pisidisch",
+  "summary_de": "Eine Bergstadt, die selbst Alexander der Große nicht erobern konnte.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Термесс",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Писидийский",
+  "summary_ru": "Горный город, который не смог завоевать даже Александр Македонский.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Termessos",
+  "region_ja": "地中海地方",
+  "era_ja": "Pisidian",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 7,
   "featured": false
@@ -1500,6 +2092,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "2009",
     "label": "UNESCO World Heritage Tentative List"
    }
+  ],
+  "name_de": "Perge",
+  "region_de": "Mittelmeer",
+  "era_de": "Hethitisch · Griechisch · Römisch",
+  "summary_de": "Die Stadt, durch die Alexander auf seinem anatolischen Feldzug zog.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Перге",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Хеттский · Греческий · Римский",
+  "summary_ru": "Город, через который прошёл Александр в своём анатолийском походе.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Perge",
+  "region_ja": "地中海地方",
+  "era_ja": "Hittite · Greek · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 7,
   "featured": true
@@ -1560,6 +2174,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "The saint's bones taken to Bari"
    }
   ],
+  "name_de": "Myra - Demre",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Römisch · Byzantinisch",
+  "summary_de": "Heimatstadt des Heiligen Nikolaus, bekannt als Weihnachtsmann.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Мира - Демре",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Римский · Византийский",
+  "summary_ru": "Родина Святого Николая, известного как Дед Мороз.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Myra and the Church of St Nicholas",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -1616,6 +2252,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "3,500–5,000",
     "label": "Population over time"
    }
+  ],
+  "name_de": "Sagalassos",
+  "region_de": "Mittelmeer",
+  "era_de": "Pisidisch · Römisch",
+  "summary_de": "Der Antoninus-Brunnen fließt noch!",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Сагалассос",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Писидийский · Римский",
+  "summary_ru": "Фонтан Антонинов до сих пор течёт!",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Sagalassos",
+  "region_ja": "地中海地方",
+  "era_ja": "Pisidian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 6,
   "featured": true
@@ -1675,6 +2333,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Bath buildings"
    }
   ],
+  "name_de": "Arykanda",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Römisch",
+  "summary_de": "Eine lykische Stadt auf 1500 Metern an den Hängen des Taurusgebirges.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Арыканда",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Римский",
+  "summary_ru": "Ликийский город на высоте 1500 метров на склонах гор Тавра.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Arykanda",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 2,
   "featured": false
  },
@@ -1732,6 +2412,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "45 rows",
     "label": "Theatre seating (30 + 15)"
    }
+  ],
+  "name_de": "Selge",
+  "region_de": "Mittelmeer",
+  "era_de": "Pisidisch · Römisch",
+  "summary_de": "Eine pisidische Stadt auf dem Köprülü-Canyon.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Селге",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Писидийский · Римский",
+  "summary_ru": "Писидийский город на вершине каньона Кёпрюлю.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Selge",
+  "region_ja": "地中海地方",
+  "era_ja": "Pisidian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 2,
   "featured": false
@@ -1792,6 +2494,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Seats in the theatre"
    }
   ],
+  "name_de": "Phaselis",
+  "region_de": "Mittelmeer",
+  "era_de": "Griechisch · Lykisch · Römisch",
+  "summary_de": "Eine antike Stadt mit drei Häfen als Handelszentrum.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Фаселис",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Греческий · Ликийский · Римский",
+  "summary_ru": "Античный город с тремя гаванями как центр торговли.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Phaselis",
+  "region_ja": "地中海地方",
+  "era_ja": "Greek · Lycian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 9,
   "featured": false
  },
@@ -1851,6 +2575,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Diameter of the theatre"
    }
   ],
+  "name_de": "Anemurion",
+  "region_de": "Mittelmeer",
+  "era_de": "Römisch · Byzantinisch",
+  "summary_de": "Eine antike Stadt, die am Kap Anamur mit dem Meer verwoben ist.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Анемурион",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Римский · Византийский",
+  "summary_ru": "Античный город, вплетённый в море на мысе Анамур.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Anemurium",
+  "region_ja": "地中海地方",
+  "era_ja": "Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 8,
   "featured": false
  },
@@ -1909,6 +2655,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Area of the Roman city"
    }
   ],
+  "name_de": "Anavarza",
+  "region_de": "Mittelmeer",
+  "era_de": "Römisch · Byzantinisch",
+  "summary_de": "Eine antike Stadt auf einem hohen Felsen in der kilikischen Ebene.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Анаварза",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Римский · Византийский",
+  "summary_ru": "Античный город на высокой скале среди Киликийской равнины.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Anazarbos (Anavarza)",
+  "region_ja": "地中海地方",
+  "era_ja": "Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -1966,6 +2734,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Height of the mounds above the plain"
    }
   ],
+  "name_de": "Çatalhöyük",
+  "region_de": "Zentralanatolien",
+  "era_de": "Neolithisch",
+  "summary_de": "Eine der ältesten bekannten städtischen Siedlungen der Welt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Чатал-Хёюк",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Неолитический",
+  "summary_ru": "Одно из старейших известных городских поселений в мире.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Çatalhöyük",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Neolithic",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": true
  },
@@ -2021,6 +2811,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "25,000+",
     "label": "Cuneiform tablets and fragments"
    }
+  ],
+  "name_de": "Hattuscha",
+  "region_de": "Zentralanatolien",
+  "era_de": "Hethitisch",
+  "summary_de": "Hauptstadt des Hethitischen Reiches.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Хаттуша",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Хеттский",
+  "summary_ru": "Столица Хеттской империи.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Hattusa",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Hittite",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 9,
   "featured": true
@@ -2080,6 +2892,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Monastic life at Göreme"
    }
   ],
+  "name_de": "Kappadokien",
+  "region_de": "Zentralanatolien",
+  "era_de": "Hethitisch · Römisch · Byzantinisch",
+  "summary_de": "Die einzigartigste Natur-Geschichts-Region der Welt mit Feenkaminen und unterirdischen Städten.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Каппадокия",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Хеттский · Римский · Византийский",
+  "summary_ru": "Самый уникальный природно-исторический регион мира с каменными грибами и подземными городами.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Cappadocia",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Hittite · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 9,
   "featured": true
  },
@@ -2134,6 +2968,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~20,000",
     "label": "Estimated capacity"
    }
+  ],
+  "name_de": "Unterstadt Derinkuyu",
+  "region_de": "Zentralanatolien",
+  "era_de": "Phrygisch · Christlich",
+  "summary_de": "Die tiefste unterirdische Stadt der Welt mit 18 Stockwerken und Kapazität für 20.000 Menschen.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Деринкуйу",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Фригийский · Христианский",
+  "summary_ru": "Самый глубокий подземный город мира: 18 этажей вместимостью 20 000 человек.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Derinkuyu Underground City",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Phrygian · Christian",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 6,
   "featured": true
@@ -2190,6 +3046,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "333 BCE",
     "label": "Alexander arrives at Gordion"
    }
+  ],
+  "name_de": "Gordion",
+  "region_de": "Zentralanatolien",
+  "era_de": "Phrygisch",
+  "summary_de": "Hauptstadt des phrygischen Königreichs, besucht von Alexander, der den legendären gordischen Knoten durchhieb.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Гордион",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Фригийский",
+  "summary_ru": "Столица Фригийского царства, которую посетил Александр, разрубив легендарный Гордиев узел.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Gordion",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Phrygian",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 8,
   "featured": false
@@ -2249,6 +3127,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "The Sphinx Gate"
    }
   ],
+  "name_de": "Alacahöyük",
+  "region_de": "Zentralanatolien",
+  "era_de": "Chalkolithisch · Hethitisch",
+  "summary_de": "Enthält die frühesten Spuren der anatolischen Zivilisation mit seinem Sphinxtor und hethitischen Reliefs aus der Bronzezeit.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Алачахёюк",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Халколитический · Хеттский",
+  "summary_ru": "Содержит древнейшие следы анатолийской цивилизации: сфинксовые ворота и хеттские рельефы эпохи Бронзового века.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Alacahöyük",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Chalcolithic · Hittite",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 8,
   "featured": false
  },
@@ -2305,6 +3205,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Portals (3 mosque, 1 hospital)"
    }
   ],
+  "name_de": "Divriği Große Moschee",
+  "region_de": "Zentralanatolien",
+  "era_de": "Seldschukisch",
+  "summary_de": "Meisterwerk seldschukischer Steinmetzkunst.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Мечеть Улу в Дивриги",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Сельджукский",
+  "summary_ru": "Шедевр сельджукского каменного зодчества.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Divriği Great Mosque and Hospital",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Seljuk",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": false
  },
@@ -2358,6 +3280,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1926",
     "label": "Turned into a museum"
    }
+  ],
+  "name_de": "Mevlana-Museum",
+  "region_de": "Zentralanatolien",
+  "era_de": "Seldschukisch",
+  "summary_de": "Das Grab und die Loge von Mevlana Celaleddin Rumi.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Музей Мевляны",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Сельджукский",
+  "summary_ru": "Гробница и обитель Мевляны Джалал ад-Дина Руми.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Mevlana Museum",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Seljuk",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 7,
   "featured": true
@@ -2415,6 +3359,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Inner diameter of Structure AD"
    }
   ],
+  "name_de": "Karahantepe",
+  "region_de": "Zentralanatolien",
+  "era_de": "Vor-Neolithisch",
+  "summary_de": "Eine neue Entdeckung, die älter als Göbekli Tepe sein soll.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Карахантепе",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Докерамический неолит",
+  "summary_ru": "Новая находка, предположительно старше Гёбекли-Тепе.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Karahantepe",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Pre-Neolithic",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -2470,6 +3436,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1948",
     "label": "Start of systematic excavation"
    }
+  ],
+  "name_de": "Kültepe (Kanesch)",
+  "region_de": "Zentralanatolien",
+  "era_de": "Assyrisch · Hethitisch",
+  "summary_de": "Das älteste bekannte Handelszentrum Anatoliens.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кюльтепе",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Ассирийский · Хеттский",
+  "summary_ru": "Древнейший известный торговый центр Анатолии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kültepe (Kanesh-Karum)",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Assyrian · Hittite",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 7,
   "featured": false
@@ -2527,6 +3515,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Area of the inner wall circuit"
    }
   ],
+  "name_de": "Burg Ankara",
+  "region_de": "Zentralanatolien",
+  "era_de": "Byzantinisch · Seldschukisch · Osmanisch",
+  "summary_de": "Die historische Burg im Herzen Ankaras.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Анкарская крепость",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Византийский · Сельджукский · Османский",
+  "summary_ru": "Историческая крепость в центре Анкары.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Ankara Castle",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Byzantine · Seljuk · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": false
  },
@@ -2582,6 +3592,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1964",
     "label": "Opened as a museum"
    }
+  ],
+  "name_de": "Hacibektasch-Komplex",
+  "region_de": "Zentralanatolien",
+  "era_de": "Seldschukisch · Osmanisch",
+  "summary_de": "Das Grab und die Loge von Hadschi Bektasch Veli.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Комплекс Хаджибекташ",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Сельджукский · Османский",
+  "summary_ru": "Гробница и обитель Хаджи Бекташа Вели.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Haji Bektash Veli Complex",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Seljuk · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 2,
   "featured": false
@@ -2640,6 +3672,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Area covered by the mound"
    }
   ],
+  "name_de": "Göbekli Tepe",
+  "region_de": "Südostanatolien",
+  "era_de": "Vor-Neolithisch",
+  "summary_de": "Der älteste bekannte Tempelkomplex der Welt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Гёбекли-Тепе",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Докерамический неолит",
+  "summary_ru": "Древнейший известный храмовый комплекс в мире.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Göbekli Tepe",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Pre-Neolithic",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": true
  },
@@ -2696,6 +3750,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Height of the tumulus"
    }
   ],
+  "name_de": "Nemrut Dağ",
+  "region_de": "Südostanatolien",
+  "era_de": "Kommagenisch",
+  "summary_de": "Das Tumulus des Kommagene-Königreichs umgeben von riesigen Götterfiguren auf 2150 Metern.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Гора Немрут",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Коммагенский",
+  "summary_ru": "Тумулус Коммагенского царства, окружённый гигантскими статуями богов на высоте 2150 метров.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Mount Nemrut",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Commagene",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 8,
   "featured": true
  },
@@ -2751,6 +3827,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Beehive houses declared a protected site"
    }
   ],
+  "name_de": "Harran",
+  "region_de": "Südostanatolien",
+  "era_de": "Sumerisch · Assyrisch · Islamisch",
+  "summary_de": "Eine der ältesten dauerhaft bewohnten Städte der Welt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Харран",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Шумерский · Ассирийский · Исламский",
+  "summary_ru": "Один из старейших постоянно обитаемых городов мира.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Harran",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Sumerian · Assyrian · Islamic",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 8,
   "featured": false
  },
@@ -2805,6 +3903,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "2,448 m²",
     "label": "Mosaic surface"
    }
+  ],
+  "name_de": "Zeugma-Mosaik-Museum",
+  "region_de": "Südostanatolien",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Das weltgrößte Mosaik-Museum.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Зеугма",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Крупнейший мозаичный музей в мире.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Zeugma Mosaic Museum",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 8,
   "featured": false
@@ -2863,6 +3983,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Main gates: Dağ, Urfa, Mardin, Yeni"
    }
   ],
+  "name_de": "Diyarbakır-Mauern",
+  "region_de": "Südostanatolien",
+  "era_de": "Römisch · Byzantinisch · Seldschukisch",
+  "summary_de": "Die längsten Basaltstein-Mauern der Welt nach der Großen Mauer Chinas.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Стены Диярбакыра",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Римский · Византийский · Сельджукский",
+  "summary_ru": "Самые длинные базальтовые стены в мире после Великой Китайской стены.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Diyarbakır City Walls and Hevsel Gardens",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Roman · Byzantine · Seljuk",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 9,
   "featured": false
  },
@@ -2919,6 +4061,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Urban conservation area"
    }
   ],
+  "name_de": "Mardin Altstadt",
+  "region_de": "Südostanatolien",
+  "era_de": "Seldschukisch · Artuqidisch · Osmanisch",
+  "summary_de": "Eine goldsteinerne Stadt auf Terrassen mit Blick auf die mesopotamische Ebene.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Старый город Мардин",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Сельджукский · Артукидский · Османский",
+  "summary_ru": "Золотистый каменный город на террасах с видом на Месопотамскую равнину.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Old Mardin",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Seljuk · Artuqid · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": false
  },
@@ -2974,6 +4138,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "530",
     "label": "Battle of Dara"
    }
+  ],
+  "name_de": "Dara Antike Stadt",
+  "region_de": "Südostanatolien",
+  "era_de": "Byzantinisch",
+  "summary_de": "Wichtiger byzantinischer Militärstützpunkt an der mesopotamischen Grenze.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Дара",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Византийский",
+  "summary_ru": "Важный византийский военный форпост на месопотамской границе.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Dara Ancient City",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 4,
   "featured": false
@@ -3032,6 +4218,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Salvage excavations"
    }
   ],
+  "name_de": "Samosata",
+  "region_de": "Südostanatolien",
+  "era_de": "Kommagenisch · Römisch",
+  "summary_de": "Eine wichtige Stadt des Kommagene-Königreichs.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Самосата",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Коммагенский · Римский",
+  "summary_ru": "Важный город Коммагенского царства.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Samsat (Samosata)",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Commagene · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -3088,6 +4296,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Column height"
    }
   ],
+  "name_de": "Karakuş-Tumulus",
+  "region_de": "Südostanatolien",
+  "era_de": "Kommagenisch",
+  "summary_de": "Ein monumentales Tumulus über dem Grab der kommagenischen Königsfamilie.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Тумулус Каракуш",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Коммагенский",
+  "summary_ru": "Монументальный тумулус над гробницей коммагенской королевской семьи.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Karakuş Tumulus",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Commagene",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -3143,6 +4373,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~250 ha",
     "label": "World Heritage property"
    }
+  ],
+  "name_de": "Ani-Ruinen",
+  "region_de": "Ostanatolien",
+  "era_de": "Armenisch · Seldschukisch",
+  "summary_de": "Die armenische Hauptstadt, eine der größten Städte des Mittelalters.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Руины Ани",
+  "region_ru": "Восточная Анатолия",
+  "era_ru": "Армянский · Сельджукский",
+  "summary_ru": "Армянская столица — один из крупнейших городов Средневековья.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Ani Archaeological Site",
+  "region_ja": "東アナトリア",
+  "era_ja": "Armenian · Seljuk",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 9,
   "featured": true
@@ -3201,6 +4453,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Interior size"
    }
   ],
+  "name_de": "Akdamar-Kirche",
+  "region_de": "Ostanatolien",
+  "era_de": "Armenisch",
+  "summary_de": "Eine armenische Kirche aus dem 10.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Церковь Акдамар",
+  "region_ru": "Восточная Анатолия",
+  "era_ru": "Армянский",
+  "summary_ru": "Армянская церковь X века на маленьком острове в озере Ван.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Akdamar Church",
+  "region_ja": "東アナトリア",
+  "era_ja": "Armenian",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": false
  },
@@ -3257,6 +4531,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Excavations begin"
    }
   ],
+  "name_de": "Çavuştepe-Burg",
+  "region_de": "Ostanatolien",
+  "era_de": "Urartäisch",
+  "summary_de": "Eine Urartu-Königsfestung aus dem 8.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Крепость Чавуштепе",
+  "region_ru": "Восточная Анатолия",
+  "era_ru": "Урартский",
+  "summary_ru": "Крепость Урартского царства VIII века до н.э.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Çavuştepe Fortress",
+  "region_ja": "東アナトリア",
+  "era_ja": "Urartian",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 1,
   "featured": false
  },
@@ -3310,6 +4606,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~7,600 m²",
     "label": "Area covered"
    }
+  ],
+  "name_de": "Ishak-Pascha-Palast",
+  "region_de": "Ostanatolien",
+  "era_de": "Osmanisch",
+  "summary_de": "Ein osmanischer Palast auf 2200 Metern am Fuß des Ararat-Gebirges.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Дворец Исхак-Паши",
+  "region_ru": "Восточная Анатолия",
+  "era_ru": "Османский",
+  "summary_ru": "Османский дворец на высоте 2200 метров у подножия горы Арарат.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Ishak Pasha Palace",
+  "region_ja": "東アナトリア",
+  "era_ja": "Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 3,
   "featured": false
@@ -3370,6 +4688,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Rock tombs (4 royal tombs)"
    }
   ],
+  "name_de": "Van-Burg",
+  "region_de": "Ostanatolien",
+  "era_de": "Urartäisch · Persisch · Osmanisch",
+  "summary_de": "Urartu-Felsenfestung am See.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Ванская крепость",
+  "region_ru": "Восточная Анатолия",
+  "era_ru": "Урартский · Персидский · Османский",
+  "summary_ru": "Урартская скальная крепость у озера.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Van Fortress",
+  "region_ja": "東アナトリア",
+  "era_ja": "Urartian · Persian · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -3427,6 +4767,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Graves recorded on the Ministry plan"
    }
   ],
+  "name_de": "Ahlat Seldschuken-Friedhof",
+  "region_de": "Ostanatolien",
+  "era_de": "Seldschukisch · Schah-Armen",
+  "summary_de": "Der weltgrößte seldschukische Friedhof.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Сельджукское кладбище Ахлат",
+  "region_ru": "Восточная Анатолия",
+  "era_ru": "Сельджукский · Шах-Армены",
+  "summary_ru": "Крупнейшее в мире сельджукское кладбище.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Ahlat Seljuk Square Cemetery",
+  "region_ja": "東アナトリア",
+  "era_ja": "Seljuk · Shah-Armens",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -3483,6 +4845,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Elevation of the old town"
    }
   ],
+  "name_de": "Doğubayazıt Altstadt",
+  "region_de": "Ostanatolien",
+  "era_de": "Seldschukisch · Osmanisch",
+  "summary_de": "Historische Stadtruinen am Fuß des Ararat.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Старый Догубаязит",
+  "region_ru": "Восточная Анатолия",
+  "era_ru": "Сельджукский · Османский",
+  "summary_ru": "Исторические руины города у подножия Арарата.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Doğubayazıt Old Town (Old Bayezid)",
+  "region_ja": "東アナトリア",
+  "era_ja": "Seljuk · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -3536,6 +4920,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~300 m",
     "label": "Above the valley floor"
    }
+  ],
+  "name_de": "Sumela-Kloster",
+  "region_de": "Schwarzmeer",
+  "era_de": "Byzantinisch",
+  "summary_de": "Das legendäre byzantinische Kloster, das an den steilen Klippen der Schwarzmeerberge klebt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Монастырь Сумела",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Византийский",
+  "summary_ru": "Легендарный византийский монастырь, прилепившийся к крутым скалам Черноморских гор.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Sumela Monastery",
+  "region_ja": "黒海地方",
+  "era_ja": "Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 4,
   "featured": true
@@ -3593,6 +4999,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1964",
     "label": "Opened as a museum"
    }
+  ],
+  "name_de": "Trabzon Hagia Sophia",
+  "region_de": "Schwarzmeer",
+  "era_de": "Kaiserreich Trapezunt",
+  "summary_de": "Eine byzantinische Kirche aus dem 13.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Трабзонская Айя-София",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Трапезундская империя",
+  "summary_ru": "Византийская церковь XIII века.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Hagia Sophia of Trabzon",
+  "region_ja": "黒海地方",
+  "era_ja": "Empire of Trebizond",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 7,
   "featured": false
@@ -3653,6 +5081,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Years of the prison inside the castle"
    }
   ],
+  "name_de": "Sinop-Burg",
+  "region_de": "Schwarzmeer",
+  "era_de": "Griechisch · Römisch · Osmanisch",
+  "summary_de": "Antike Stadt mit dem besten natürlichen Hafen am Schwarzen Meer.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Синопская крепость",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Греческий · Римский · Османский",
+  "summary_ru": "Античный город с лучшей естественной гаванью на Чёрном море.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Sinop Castle",
+  "region_ja": "黒海地方",
+  "era_ja": "Greek · Roman · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": false
  },
@@ -3708,6 +5158,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "3",
     "label": "Historic districts: Çarşı, Kıranköy, Bağlar"
    }
+  ],
+  "name_de": "Safranbolu",
+  "region_de": "Schwarzmeer",
+  "era_de": "Osmanisch",
+  "summary_de": "Das am besten erhaltene Beispiel osmanischer Wohnarchitektur.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Сафранболу",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Османский",
+  "summary_ru": "Лучший сохранившийся образец османской жилой архитектуры.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Safranbolu",
+  "region_ja": "黒海地方",
+  "era_ja": "Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 8,
   "featured": false
@@ -3766,6 +5238,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "150",
     "label": "Steps in the rock tunnel"
    }
+  ],
+  "name_de": "Amasya-Burg",
+  "region_de": "Schwarzmeer",
+  "era_de": "Pontisch · Römisch · Osmanisch",
+  "summary_de": "Eine Felsenfestung, die das Yeşilırmak-Tal dominiert.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Амасийская крепость",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Понтийский · Римский · Османский",
+  "summary_ru": "Скальная крепость, господствующая над долиной Ешилырмак.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Amasya Castle",
+  "region_ja": "黒海地方",
+  "era_ja": "Pontic · Roman · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 5,
   "featured": false
@@ -3826,6 +5320,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Amisos Treasure discovered"
    }
   ],
+  "name_de": "Amisos (Samsun)",
+  "region_de": "Schwarzmeer",
+  "era_de": "Griechisch · Pontisch · Römisch",
+  "summary_de": "Eine der ältesten griechischen Kolonien am Schwarzen Meer.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Амисос (Самсун)",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Греческий · Понтийский · Римский",
+  "summary_ru": "Одна из старейших греческих колоний на Черном море.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Amisos (Samsun)",
+  "region_ja": "黒海地方",
+  "era_ja": "Greek · Pontic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 3,
   "featured": false
  },
@@ -3881,6 +5397,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "15",
     "label": "Bastions (per Wikipedia)"
    }
+  ],
+  "name_de": "Kastamonu-Burg",
+  "region_de": "Schwarzmeer",
+  "era_de": "Byzantinisch · Seldschukisch · Osmanisch",
+  "summary_de": "Die historische Burg über der Stadt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Крепость Кастамону",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Византийский · Сельджукский · Османский",
+  "summary_ru": "Историческая крепость над городом.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kastamonu Castle",
+  "region_ja": "黒海地方",
+  "era_ja": "Byzantine · Seljuk · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 3,
   "featured": false
@@ -3940,6 +5478,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "3",
     "label": "Adjacent temples: Leto, Artemis, Apollo"
    }
+  ],
+  "name_de": "Letoon",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Hellenistisch · Römisch",
+  "summary_de": "Das heilige Zentrum Lykiens: ein Tempelbezirk, geweiht Leto, der Mutter von Apollon und Artemis.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Летоон",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Эллинистический · Римский",
+  "summary_ru": "Священный центр Ликии — храмовый комплекс, посвящённый Лето, матери Аполлона и Артемиды.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Letoon",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 5,
   "featured": false
@@ -4001,6 +5561,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Visit of Hadrian"
    }
   ],
+  "name_de": "Olympos",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Römisch · Byzantinisch",
+  "summary_de": "Eine der großen Städte Lykiens.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Олимпос",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Римский · Византийский",
+  "summary_ru": "Один из крупных городов Ликии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Olympos",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -4060,6 +5642,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Seating capacity of the Roman theatre"
    }
   ],
+  "name_de": "Elaiussa Sebaste",
+  "region_de": "Mittelmeer",
+  "era_de": "Römisch · Byzantinisch",
+  "summary_de": "Eine römische und byzantinische Stadt auf einer Halbinsel an der kilikischen Küste.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Элеуса Себасте",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Римский · Византийский",
+  "summary_ru": "Римский и византийский город на полуострове у побережья Киликии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Elaiussa Sebaste",
+  "region_ja": "地中海地方",
+  "era_ja": "Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": false
  },
@@ -4117,6 +5721,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1907",
     "label": "First archaeological excavation"
    }
+  ],
+  "name_de": "Nysa",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Eine hellenistische Stadt im Mäandertal.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Ниса",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Эллинистический город в долине Меандра.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Nysa",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 4,
   "featured": false
@@ -4176,6 +5802,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Pool of the cold room"
    }
   ],
+  "name_de": "Tralleis",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Eine antike Stadt, berühmt für ihre starken Mauern und die als „Drei Augen“ bekannten römischen Bögen.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Траллы",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Античный город, знаменитый мощными стенами и римскими арками «Три глаза».",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Tralleis (Tralles)",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 3,
   "featured": false
  },
@@ -4230,6 +5878,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "26,000 m²",
     "label": "Area of the agora"
    }
+  ],
+  "name_de": "Magnesia am Mäander",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Eine hellenistische Stadt am Mäander, berühmt für den Tempel der Artemis Leukophryene, eines der schönsten Beispiele ionischer Architektur.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Магнесия-на-Меандре",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Эллинистический город на Меандре, знаменитый храмом Артемиды Левкофриены — одним из прекраснейших образцов ионического ордера.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Magnesia on the Maeander",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 7,
   "featured": true
@@ -4289,6 +5959,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Length of the city walls"
    }
   ],
+  "name_de": "Alabanda",
+  "region_de": "Ägäis",
+  "era_de": "Karisch · Römisch",
+  "summary_de": "Eine bedeutende antike Stadt Kariens.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Алабанда",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Карийский · Римский",
+  "summary_ru": "Важный античный город Карии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Alabanda",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Carian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -4346,6 +6038,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~100 m",
     "label": "Length of the three-storey market building"
    }
+  ],
+  "name_de": "Alinda",
+  "region_de": "Ägäis",
+  "era_de": "Karisch · Hellenistisch",
+  "summary_de": "Eine antike Stadt an einem Berghang in Karien.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Алинда",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Карийский · Эллинистический",
+  "summary_ru": "Античный город на горном склоне в Карии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Alinda",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Carian · Hellenistic",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 5,
   "featured": false
@@ -4405,6 +6119,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Architectural blocks studied in restoration"
    }
   ],
+  "name_de": "Euromos",
+  "region_de": "Ägäis",
+  "era_de": "Karisch · Römisch",
+  "summary_de": "Hier steht einer der am besten erhaltenen Zeustempel der Türkei.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Эвромос",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Карийский · Римский",
+  "summary_ru": "Здесь стоит один из лучше всего сохранившихся храмов Зевса в Турции.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Euromos",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Carian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -4461,6 +6197,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1948",
     "label": "Excavations and research begin"
    }
+  ],
+  "name_de": "Labraunda",
+  "region_de": "Ägäis",
+  "era_de": "Karisch · Persisch · Hellenistisch",
+  "summary_de": "Das Heiligtum des Zeus Labraundos in den Bergen von Muğla.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Лабраунда",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Карийский · Персидский · Эллинистический",
+  "summary_ru": "Святилище Зевса Лабрандского в горах Муглы.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Labranda",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Carian · Persian · Hellenistic",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 5,
   "featured": false
@@ -4519,6 +6277,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1,367 m",
     "label": "Mount Latmos (Beşparmak)"
    }
+  ],
+  "name_de": "Herakleia am Latmos",
+  "region_de": "Ägäis",
+  "era_de": "Karisch · Hellenistisch · Römisch",
+  "summary_de": "Eine antike Stadt am Fuß felsiger Berge am Ufer des Bafa-Sees.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Гераклея Латмосская",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Карийский · Эллинистический · Римский",
+  "summary_ru": "Античный город у подножия скалистых гор на берегу озера Бафа.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Herakleia (Latmos)",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Carian · Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 2,
   "featured": false
@@ -4580,6 +6360,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "In the medieval castle on the acropolis"
    }
   ],
+  "name_de": "Iasos",
+  "region_de": "Ägäis",
+  "era_de": "Karisch · Hellenistisch · Römisch",
+  "summary_de": "Eine antike Fischer- und Handelsstadt auf einer Halbinsel.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Иасос",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Карийский · Эллинистический · Римский",
+  "summary_ru": "Античный рыбацкий и торговый город на полуострове.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Iasos",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Carian · Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -4637,6 +6439,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "129 BC",
     "label": "Joins the Roman province of Asia"
    }
+  ],
+  "name_de": "Keramos",
+  "region_de": "Ägäis",
+  "era_de": "Karisch · Hellenistisch · Römisch",
+  "summary_de": "Eine karische Stadt, deren Name auf ihre berühmte Töpferei zurückgeht.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Керамос",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Карийский · Эллинистический · Римский",
+  "summary_ru": "Карийский город, название которого связано с его знаменитым гончарным производством.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Keramos",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Carian · Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 2,
   "featured": false
@@ -4697,6 +6521,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of excavations"
    }
   ],
+  "name_de": "Kaunos",
+  "region_de": "Ägäis",
+  "era_de": "Karisch · Lykisch · Römisch",
+  "summary_de": "Eine antike Hafenstadt am Dalyan-Fluss, berühmt für ihre in den Fels gehauenen Gräber mit Tempelfassaden.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кавн",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Карийский · Ликийский · Римский",
+  "summary_ru": "Античный портовый город на реке Дальян, знаменитый скальными гробницами с храмовыми фасадами.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kaunos",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Carian · Lycian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -4755,6 +6601,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Known inscriptions"
    }
   ],
+  "name_de": "Kadyanda",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Römisch",
+  "summary_de": "Eine lykische Stadt in den Bergen bei Fethiye.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кадианда",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Римский",
+  "summary_ru": "Ликийский город в горах близ Фетхие.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kadyanda",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 2,
   "featured": false
  },
@@ -4812,6 +6680,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "330–715 m",
     "label": "Elevation of the city terraces"
    }
+  ],
+  "name_de": "Pinara",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Römisch",
+  "summary_de": "Teil des Gebiets Xanthos–Letoon.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Пинара",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Римский",
+  "summary_ru": "Часть территории Ксантос–Летоон.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Pinara",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 7,
   "featured": false
@@ -4872,6 +6762,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Length of the stadium"
    }
   ],
+  "name_de": "Tlos",
+  "region_de": "Mittelmeer",
+  "era_de": "Lykisch · Römisch · Osmanisch",
+  "summary_de": "Eine der sechs großen Städte Lykiens und eine ihrer ältesten Siedlungen.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Тлос",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Ликийский · Римский · Османский",
+  "summary_ru": "Один из шести великих городов Ликии и одно из её древнейших поселений.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Tlos",
+  "region_ja": "地中海地方",
+  "era_ja": "Lycian · Roman · Ottoman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -4930,6 +6842,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Infantry and cavalry (Strabo)"
    }
   ],
+  "name_de": "Kibyra",
+  "region_de": "Mittelmeer",
+  "era_de": "Pisidisch · Römisch",
+  "summary_de": "Hauptstadt des Kibyratischen Bundes und eine der größten Städte der Region.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кибира",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Писидийский · Римский",
+  "summary_ru": "Столица Кибиратского союза и один из крупнейших городов региона.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kibyra",
+  "region_ja": "地中海地方",
+  "era_ja": "Pisidian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 7,
   "featured": false
  },
@@ -4961,6 +6895,25 @@ window.ANATOLIA_SITES_DATA = [
   "intro_en": null,
   "stats_tr": null,
   "stats_en": null,
+  "name_de": "Kremna",
+  "region_de": "Mittelmeer",
+  "era_de": "Pisidisch · Römisch",
+  "summary_de": "Eine römische Militärkolonie auf den steilen Felsen des Taurusgebirges.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кремна",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Писидийский · Римский",
+  "summary_ru": "Римская военная колония на крутых скалах Таврских гор.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kremna",
+  "region_ja": "地中海地方",
+  "era_ja": "Pisidian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [],
   "photos": 0,
   "featured": false
  },
@@ -4992,6 +6945,25 @@ window.ANATOLIA_SITES_DATA = [
   "intro_en": null,
   "stats_tr": null,
   "stats_en": null,
+  "name_de": "Adada",
+  "region_de": "Mittelmeer",
+  "era_de": "Pisidisch · Römisch",
+  "summary_de": "Eine pisidische Stadt hoch in den Bergen.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Адада",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Писидийский · Римский",
+  "summary_ru": "Писидийский город высоко в горах.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Adada",
+  "region_ja": "地中海地方",
+  "era_ja": "Pisidian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [],
   "photos": 0,
   "featured": false
  },
@@ -5051,6 +7023,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Great Basilica"
    }
   ],
+  "name_de": "Antiochia in Pisidien",
+  "region_de": "Mittelmeer",
+  "era_de": "Hellenistisch · Römisch · Christlich",
+  "summary_de": "Ort einer der ersten christlichen Gemeinden, vor der der Apostel Paulus predigte.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Антиохия Писидийская",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Эллинистический · Римский · Христианский",
+  "summary_ru": "Место одной из первых христианских общин, где проповедовал апостол Павел.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Antioch of Pisidia",
+  "region_ja": "地中海地方",
+  "era_ja": "Hellenistic · Roman · Christian",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 8,
   "featured": false
  },
@@ -5109,6 +7103,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Length of the aqueduct"
    }
   ],
+  "name_de": "Olba",
+  "region_de": "Mittelmeer",
+  "era_de": "Griechisch · Römisch",
+  "summary_de": "Eine Stadt des Rauen Kilikien, berühmt für ihren Tempel des Zeus Olbios und ihren hellenistischen Turm.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Ольба",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Греческий · Римский",
+  "summary_ru": "Город Горной Киликии, знаменитый храмом Зевса Ольбийского и эллинистической башней.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Olba",
+  "region_ja": "地中海地方",
+  "era_ja": "Greek · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -5166,6 +7182,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~250 m",
     "label": "Length of the colonnaded street"
    }
+  ],
+  "name_de": "Uzuncaburç (Diokaisareia)",
+  "region_de": "Mittelmeer",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Diokaisareia, eine der am besten erhaltenen antiken Städte des Rauen Kilikien.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Узунджабурч (Диокесария)",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Диокесария — один из лучше всего сохранившихся античных городов Горной Киликии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Uzuncaburç",
+  "region_ja": "地中海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 5,
   "featured": false
@@ -5226,6 +7264,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Estimated original columns on the street"
    }
   ],
+  "name_de": "Soloi-Pompeiopolis",
+  "region_de": "Mittelmeer",
+  "era_de": "Griechisch · Römisch",
+  "summary_de": "Die antike Hafenstadt, von der das Wort „Solözismus“ (grammatischer Fehler) stammt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Солы-Помпейополь",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Греческий · Римский",
+  "summary_ru": "Античный портовый город, давший название слову «солецизм» (грамматическая ошибка).",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Soli-Pompeiopolis",
+  "region_ja": "地中海地方",
+  "era_ja": "Greek · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -5285,6 +7345,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Necropolis area in the 2026 excavation"
    }
   ],
+  "name_de": "Aigeai",
+  "region_de": "Mittelmeer",
+  "era_de": "Griechisch · Römisch",
+  "summary_de": "Eine bedeutende antike Hafenstadt Kilikiens.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Эги",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Греческий · Римский",
+  "summary_ru": "Важный античный портовый город Киликии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Aigeai",
+  "region_ja": "地中海地方",
+  "era_ja": "Greek · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -5342,6 +7424,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1967",
     "label": "Start of the Ghent University excavations"
    }
+  ],
+  "name_de": "Pessinus",
+  "region_de": "Zentralanatolien",
+  "era_de": "Phrygisch · Römisch",
+  "summary_de": "Die heilige phrygische Stadt, in der der Kult der Kybele entstand.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Пессинунт",
+  "region_ru": "Центральная Анатолия",
+  "era_ru": "Фригийский · Римский",
+  "summary_ru": "Священный фригийский город, где зародился культ Кибелы.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Pessinus",
+  "region_ja": "中央アナトリア",
+  "era_ja": "Phrygian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 2,
   "featured": false
@@ -5401,6 +7505,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of systematic excavations"
    }
   ],
+  "name_de": "Metropolis",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Eine hellenistische Stadt bei İzmir.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Метрополис",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Эллинистический город близ Измира.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Metropolis",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 3,
   "featured": false
  },
@@ -5459,6 +7585,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Height of the cult statues"
    }
   ],
+  "name_de": "Klaros",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Hellenistisch · Römisch",
+  "summary_de": "Ein heiliges Orakel des Apollon und Rivale von Delphi, wo die Weissagungen in einer unterirdischen Kammer erteilt wurden.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кларос",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Эллинистический · Римский",
+  "summary_ru": "Священный оракул Аполлона и соперник Дельф, где пророчества давались в подземной камере.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Claros",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 3,
   "featured": false
  },
@@ -5491,6 +7639,25 @@ window.ANATOLIA_SITES_DATA = [
   "intro_en": null,
   "stats_tr": null,
   "stats_en": null,
+  "name_de": "Notion",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Römisch",
+  "summary_de": "Eine ionische Siedlung, die als Hafen von Kolophon diente.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Нотион",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Римский",
+  "summary_ru": "Ионийское поселение, служившее гаванью Колофона.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Notion",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [],
   "photos": 0,
   "featured": false
  },
@@ -5549,6 +7716,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~5 km",
     "label": "City walls"
    }
+  ],
+  "name_de": "Erythrai",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Römisch",
+  "summary_de": "Eine der zwölf ionischen Städte.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Эритры",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Римский",
+  "summary_ru": "Один из двенадцати ионийских городов.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Erythrai",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 2,
   "featured": false
@@ -5609,6 +7798,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Persian siege and exodus"
    }
   ],
+  "name_de": "Phokaia",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Römisch",
+  "summary_de": "Heimat der phokäischen Seefahrer, die das Mittelmeer erkundeten; von hier brachen die Gründer Marseilles auf.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Фокея",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Римский",
+  "summary_ru": "Родина фокейских мореплавателей, исследовавших Средиземноморье; отсюда отправились основатели Марселя.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Phokaia",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -5666,6 +7877,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "15",
     "label": "Basins in the olive oil workshop"
    }
+  ],
+  "name_de": "Klazomenai",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Römisch",
+  "summary_de": "Eine der zwölf ionischen Städte und Geburtsort des Philosophen Anaxagoras.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Клазомены",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Римский",
+  "summary_ru": "Один из двенадцати ионийских городов и родина философа Анаксагора.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Klazomenai",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 6,
   "featured": false
@@ -5726,6 +7959,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of the agora excavations"
    }
   ],
+  "name_de": "Smyrna",
+  "region_de": "Ägäis",
+  "era_de": "Ionisch · Hellenistisch · Römisch",
+  "summary_de": "Die antike Stadt unter dem heutigen İzmir.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Смирна",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Ионийский · Эллинистический · Римский",
+  "summary_ru": "Античный город под современным Измиром.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Smyrna",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Ionian · Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -5784,6 +8039,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of current excavations"
    }
   ],
+  "name_de": "Aigai",
+  "region_de": "Ägäis",
+  "era_de": "Äolisch · Römisch",
+  "summary_de": "Eine antike Stadt der Aiolis mit einem Zeustempel und einem Theater.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Эги (Эолида)",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эолийский · Римский",
+  "summary_ru": "Античный город Эолиды с храмом Зевса и театром.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Aigai",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Aeolian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -5841,6 +8118,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "2011",
     "label": "Start of current excavations"
    }
+  ],
+  "name_de": "Thyateira",
+  "region_de": "Ägäis",
+  "era_de": "Lydisch · Makedonisch · Römisch",
+  "summary_de": "Eine der sieben im Neuen Testament genannten Gemeinden.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Фиатира",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Лидийский · Македонский · Римский",
+  "summary_ru": "Одна из семи церквей, упомянутых в Новом Завете.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Thyateira",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Lydian · Macedonian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 2,
   "featured": false
@@ -5901,6 +8200,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Surviving piers of St John's Church"
    }
   ],
+  "name_de": "Philadelphia",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch · Byzantinisch",
+  "summary_de": "Eine der sieben Gemeinden des Neuen Testaments.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Филадельфия",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский · Византийский",
+  "summary_ru": "Одна из семи церквей Нового Завета.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Philadelphia",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -5959,6 +8280,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "500+",
     "label": "Graves identified in excavations"
    }
+  ],
+  "name_de": "Kyme",
+  "region_de": "Ägäis",
+  "era_de": "Äolisch · Römisch",
+  "summary_de": "Die größte Stadt des Äolischen Bundes und Heimat des Vaters von Hesiod.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кима",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эолийский · Римский",
+  "summary_ru": "Крупнейший город Эолийского союза и родина отца Гесиода.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kyme",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Aeolian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 4,
   "featured": false
@@ -6019,6 +8362,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Hills: Beriki and Öteki"
    }
   ],
+  "name_de": "Myrina",
+  "region_de": "Ägäis",
+  "era_de": "Äolisch · Römisch",
+  "summary_de": "Eine äolische Stadt, weltberühmt für ihre Terrakotta-Figuren.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Мирина",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эолийский · Римский",
+  "summary_ru": "Эолийский город, всемирно известный терракотовыми статуэтками.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Myrina",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Aeolian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -6077,6 +8442,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Birth of Galen in Pergamon"
    }
   ],
+  "name_de": "Asklepieion von Pergamon",
+  "region_de": "Ägäis",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Das berühmteste Heilzentrum der Antike, an dem große Ärzte wie Galen ausgebildet wurden.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Асклепион Пергама",
+  "region_ru": "Эгейский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Самый знаменитый лечебный центр античного мира, где учились великие врачи, такие как Гален.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Pergamon Asklepion",
+  "region_ja": "エーゲ海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -6133,6 +8520,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "2012",
     "label": "Start of the current excavations"
    }
+  ],
+  "name_de": "Adramyttion",
+  "region_de": "Marmara",
+  "era_de": "Äolisch · Persisch · Römisch",
+  "summary_de": "Eine antike Hafenstadt am Golf von Edremit.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Адрамиттий",
+  "region_ru": "Мраморноморский регион",
+  "era_ru": "Эолийский · Персидский · Римский",
+  "summary_ru": "Античный портовый город в заливе Эдремит.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Adramytteion",
+  "region_ja": "マルマラ地方",
+  "era_ja": "Aeolian · Persian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 2,
   "featured": false
@@ -6193,6 +8602,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Area covered by the city"
    }
   ],
+  "name_de": "Alexandria Troas",
+  "region_de": "Marmara",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Eine Hafenstadt, gegründet von Antigonos, einem der Generäle Alexanders.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Александрия Троадская",
+  "region_ru": "Мраморноморский регион",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Портовый город, основанный Антигоном, одним из полководцев Александра.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Alexandria Troas",
+  "region_ja": "マルマラ地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 5,
   "featured": false
  },
@@ -6252,6 +8683,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Held in 325 and 787"
    }
   ],
+  "name_de": "Nikaia (İznik)",
+  "region_de": "Marmara",
+  "era_de": "Hellenistisch · Römisch · Byzantinisch",
+  "summary_de": "Die historische Stadt, in der 325 n.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Никея (Изник)",
+  "region_ru": "Мраморноморский регион",
+  "era_ru": "Эллинистический · Римский · Византийский",
+  "summary_ru": "Исторический город, где в 325 г.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Nicaea (İznik)",
+  "region_ja": "マルマラ地方",
+  "era_ja": "Hellenistic · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 8,
   "featured": false
  },
@@ -6309,6 +8762,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "1323",
     "label": "Conquest by Konur Alp Bey"
    }
+  ],
+  "name_de": "Prusias ad Hypium",
+  "region_de": "Schwarzmeer",
+  "era_de": "Bithynisch · Römisch",
+  "summary_de": "Eine antike bithynische Stadt in der westlichen Schwarzmeerregion.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Прусиас-ад-Гипиум",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Вифинский · Римский",
+  "summary_ru": "Античный вифинский город в западном Причерноморье.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Prusias ad Hypium",
+  "region_ja": "黒海地方",
+  "era_ja": "Bithynian · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 1,
   "featured": false
@@ -6369,6 +8844,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Natural harbours of the peninsula"
    }
   ],
+  "name_de": "Amastris",
+  "region_de": "Schwarzmeer",
+  "era_de": "Hellenistisch · Römisch · Byzantinisch",
+  "summary_de": "Eine wichtige antike Hafenstadt am Schwarzen Meer.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Амастрида",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Эллинистический · Римский · Византийский",
+  "summary_ru": "Важный античный портовый город на Чёрном море.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Amastris (Amasra)",
+  "region_ja": "黒海地方",
+  "era_ja": "Hellenistic · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -6399,6 +8896,25 @@ window.ANATOLIA_SITES_DATA = [
   "intro_en": null,
   "stats_tr": null,
   "stats_en": null,
+  "name_de": "Pompeiopolis",
+  "region_de": "Schwarzmeer",
+  "era_de": "Römisch",
+  "summary_de": "Eine von Pompeius gegründete römische Stadt zur Kontrolle des Schwarzmeer-Hinterlands.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Помпейополь",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Римский",
+  "summary_ru": "Римский город, основанный Помпеем для контроля над внутренними районами Причерноморья.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Pompeiopolis",
+  "region_ja": "黒海地方",
+  "era_ja": "Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [],
   "photos": 0,
   "featured": false
  },
@@ -6456,6 +8972,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Length of the castle walls"
    }
   ],
+  "name_de": "Neokaisareia",
+  "region_de": "Schwarzmeer",
+  "era_de": "Römisch · Byzantinisch",
+  "summary_de": "Eine bedeutende römische Stadt in Pontos und Heimat des Bischofs Gregor des Wundertäters aus dem 3.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Неокесария",
+  "region_ru": "Черноморский регион",
+  "era_ru": "Римский · Византийский",
+  "summary_ru": "Важный римский город Понта и родина епископа III века Григория Чудотворца.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Neokaisareia (Niksar)",
+  "region_ja": "黒海地方",
+  "era_ja": "Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 4,
   "featured": false
  },
@@ -6512,6 +9050,28 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Annexation by Rome"
    }
   ],
+  "name_de": "Arsameia",
+  "region_de": "Südostanatolien",
+  "era_de": "Kommagenisch",
+  "summary_de": "Die Sommerhauptstadt des Königreichs Kommagene.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Арсамея",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Коммагенский",
+  "summary_ru": "Летняя столица Коммагенского царства.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Arsameia (Eski Kale)",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Commagene",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
+  ],
   "photos": 6,
   "featured": false
  },
@@ -6543,6 +9103,25 @@ window.ANATOLIA_SITES_DATA = [
   "intro_en": null,
   "stats_tr": null,
   "stats_en": null,
+  "name_de": "Perre",
+  "region_de": "Südostanatolien",
+  "era_de": "Römisch · Byzantinisch",
+  "summary_de": "Eine Stadt der Region Kommagene, berühmt für ihre Felsgräber.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Перре",
+  "region_ru": "Юго-Восточная Анатолия",
+  "era_ru": "Римский · Византийский",
+  "summary_ru": "Город Коммагены, знаменитый скальными гробницами.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Perre",
+  "region_ja": "南東アナトリア",
+  "era_ja": "Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [],
   "photos": 0,
   "featured": false
  },
@@ -6576,6 +9155,25 @@ window.ANATOLIA_SITES_DATA = [
   "intro_en": null,
   "stats_tr": null,
   "stats_en": null,
+  "name_de": "Kelenderis",
+  "region_de": "Mittelmeer",
+  "era_de": "Griechisch · Römisch · Byzantinisch",
+  "summary_de": "Eine antike Hafenstadt an der kilikischen Küste.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Келендерис",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Греческий · Римский · Византийский",
+  "summary_ru": "Античный портовый город на побережье Киликии.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kelenderis",
+  "region_ja": "地中海地方",
+  "era_ja": "Greek · Roman · Byzantine",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [],
   "photos": 0,
   "featured": false
  },
@@ -6633,6 +9231,28 @@ window.ANATOLIA_SITES_DATA = [
     "value": "~80%",
     "label": "Share of the Roman theatre still standing"
    }
+  ],
+  "name_de": "Kastabala",
+  "region_de": "Mittelmeer",
+  "era_de": "Hellenistisch · Römisch",
+  "summary_de": "Eine antike Stadt am Fluss Ceyhan, auch Hierapolis Kastabala genannt.",
+  "intro_de": null,
+  "stats_de": null,
+  "name_ru": "Кастабала",
+  "region_ru": "Средиземноморье",
+  "era_ru": "Эллинистический · Римский",
+  "summary_ru": "Античный город на реке Джейхан, известный также как Иераполь Кастабала.",
+  "intro_ru": null,
+  "stats_ru": null,
+  "name_ja": "Kastabala",
+  "region_ja": "地中海地方",
+  "era_ja": "Hellenistic · Roman",
+  "summary_ja": null,
+  "intro_ja": null,
+  "stats_ja": null,
+  "langs": [
+   "tr",
+   "en"
   ],
   "photos": 1,
   "featured": false

@@ -38,6 +38,39 @@ UI = {
                nav=[("story", "About"), ("history", "History"), ("monuments", "Monuments"), ("sources", "Sources"), ("visit", "Visit"), ("faq", "FAQ")]),
 }
 
+UI["de"] = dict(menu="Menü öffnen", explore="Entdecken", visitInfo="Besucherinfos", history="GESCHICHTE", all="Alle",
+               monuments="SEHENSWÜRDIGKEITEN", more="Mehr lesen", legend="LEGENDE", people="BERÜHMTE PERSÖNLICHKEITEN",
+               sources="QUELLEN", sourcesTitle="Fachliteratur und Standardwerke", openSource="Zur Quelle",
+               visitGuide="BESUCHERFÜHRER", address="Adresse", hours="Öffnungszeiten", fee="Eintritt",
+               facilities="Einrichtungen & Zeitbedarf", checkNote="Öffnungszeiten und Preise können sich ändern; prüfen Sie vor dem Besuch die offizielle Museumswebsite.",
+               directions="Route planen", distances="Ungefähre Entfernungen (mit dem Auto)", **{"from": "Von"}, distance="Entfernung", time="Fahrzeit",
+               transport="Öffentliche Verkehrsmittel", tips="Tipps", faqShort="FAQ", faq="Häufige Fragen",
+               nearby="Antike Stätten in der Nähe", footerDesc="Ein unabhängiger Führer zu den antiken Stätten Anatoliens.",
+               footerNote="Daten und Maße beruhen auf allgemein anerkannten Quellen.", credits="Bildnachweise", guideTitle="Mit Guide besichtigen", guideText="Buchen Sie für diese Stätte einen zertifizierten lokalen Guide oder öffnen Sie sie in der App mit Karte und Legenden.", guideBtn="Guide finden", guideSoonTitle="Unser Guide-Netzwerk entsteht", guideSoonText="Die Buchung zertifizierter Guides startet bald. Wenn Sie in dieser Region führen, bewerben Sie sich jetzt; bis dahin können Sie die Stätte in der App mit Karte und Legenden öffnen.", guideApplyBtn="Als Guide bewerben", appBtn="In der App öffnen", enlarge="Foto vergrößern", close="Schließen", prev="Vorheriges Foto", next="Nächstes Foto",
+               nav=[("story", "Überblick"), ("history", "Geschichte"), ("monuments", "Bauwerke"), ("sources", "Quellen"), ("visit", "Besuch"), ("faq", "FAQ")])
+UI["ru"] = dict(menu="Открыть меню", explore="Исследовать", visitInfo="Для посетителей", history="ИСТОРИЯ", all="Все",
+               monuments="ГЛАВНЫЕ ПАМЯТНИКИ", more="Подробнее", legend="ЛЕГЕНДА", people="ИЗВЕСТНЫЕ ЛЮДИ",
+               sources="ИСТОЧНИКИ", sourcesTitle="Научные публикации и основные труды", openSource="Открыть источник",
+               visitGuide="ПУТЕВОДИТЕЛЬ", address="Адрес", hours="Часы работы", fee="Стоимость входа",
+               facilities="Удобства и время посещения", checkNote="Часы работы и цены могут меняться; перед поездкой проверьте официальный сайт музея.",
+               directions="Проложить маршрут", distances="Примерные расстояния (на машине)", **{"from": "Откуда"}, distance="Расстояние", time="Время",
+               transport="Общественный транспорт", tips="Советы", faqShort="Вопросы", faq="Часто задаваемые вопросы",
+               nearby="Древние памятники поблизости", footerDesc="Независимый путеводитель по древним памятникам Анатолии.",
+               footerNote="Даты и размеры основаны на общепринятых источниках.", credits="Авторы фотографий", guideTitle="Экскурсия с гидом", guideText="Закажите сертифицированного местного гида или откройте это место в приложении с картой и легендами.", guideBtn="Найти гида", guideSoonTitle="Сеть гидов скоро откроется", guideSoonText="Бронирование сертифицированных гидов скоро станет доступно. Если вы работаете гидом в этом регионе, подайте заявку; а пока откройте место в приложении с картой и легендами.", guideApplyBtn="Стать гидом", appBtn="Открыть в приложении", enlarge="Увеличить фото", close="Закрыть", prev="Предыдущее фото", next="Следующее фото",
+               nav=[("story", "Обзор"), ("history", "История"), ("monuments", "Памятники"), ("sources", "Источники"), ("visit", "Посещение"), ("faq", "Вопросы")])
+UI["ja"] = dict(menu="メニューを開く", explore="詳しく見る", visitInfo="訪問情報", history="歴史", all="すべて",
+               monuments="主な見どころ", more="詳しく読む", legend="伝説", people="ゆかりの人物",
+               sources="参考文献", sourcesTitle="学術文献と主要文献", openSource="資料を開く",
+               visitGuide="訪問ガイド", address="住所", hours="開館時間", fee="入場料",
+               facilities="施設と所要時間", checkNote="開館時間と料金は変更されることがあります。お出かけ前に公式の博物館サイトでご確認ください。",
+               directions="経路を表示", distances="おおよその距離（車）", **{"from": "出発地"}, distance="距離", time="所要時間",
+               transport="公共交通機関", tips="ヒント", faqShort="FAQ", faq="よくある質問",
+               nearby="近くの古代遺跡", footerDesc="アナトリアの古代遺跡を紹介する独立系ガイド。",
+               footerNote="年代と寸法は一般に認められた資料に基づいています。", credits="写真クレジット", guideTitle="ガイドと巡る", guideText="この遺跡の公認現地ガイドを予約するか、地図と伝説付きでアプリで開きましょう。", guideBtn="ガイドを探す", guideSoonTitle="ガイドネットワークを準備中", guideSoonText="公認ガイドの予約はまもなく開始します。この地域でガイドをされている方はご応募ください。それまではアプリで地図と伝説をご覧いただけます。", guideApplyBtn="ガイドとして応募", appBtn="アプリで開く", enlarge="写真を拡大", close="閉じる", prev="前の写真", next="次の写真",
+               nav=[("story", "概要"), ("history", "歴史"), ("monuments", "見どころ"), ("sources", "文献"), ("visit", "訪問"), ("faq", "FAQ")])
+LANGS = ("tr", "en", "de", "ru", "ja")
+LOCALE = {"tr": "tr_TR", "en": "en_US", "de": "de_DE", "ru": "ru_RU", "ja": "ja_JP"}
+
 def commons(photo, w):
     return "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(photo["file"].replace(" ", "_")) + f"?width={w}"
 
@@ -47,7 +80,24 @@ def km(a, b):
     return 2 * r * math.asin(math.sqrt(h))
 
 def page_path(lang, slug):
-    return f"/{slug}/" if lang == "tr" else f"/en/{slug}/"
+    return f"/{slug}/" if lang == "tr" else f"/{lang}/{slug}/"
+
+def load_lang(slug, lang, data=None):
+    """Bir yerin içeriği ve foto altyazıları; tr/en kaynakta, diğerleri yerler/ceviri/<dil>/<slug>.json"""
+    data = data or json.loads((HERE / "icerik" / f"{slug}.json").read_text(encoding="utf-8"))
+    if lang in ("tr", "en"):
+        ph = data.get("photos") or {}
+        caps = dict(hero=(ph.get("hero") or {}).get(lang, ""), gallery=[g.get(lang, "") for g in ph.get("gallery") or []],
+                    monuments={k: v.get(lang, "") for k, v in (ph.get("monuments") or {}).items()})
+        return data[lang], caps
+    p = HERE / "ceviri" / lang / f"{slug}.json"
+    if not p.exists():
+        return None, None
+    t = json.loads(p.read_text(encoding="utf-8"))
+    return t["content"], t.get("photos") or {}
+
+def langs_of(slug):
+    return [l for l in LANGS if l in ("tr", "en") or (HERE / "ceviri" / l / f"{slug}.json").exists()]
 
 def main():
     env = Environment(loader=FileSystemLoader(HERE), autoescape=select_autoescape(["html"]))
@@ -64,10 +114,13 @@ def main():
         gallery_sm = [CLD.format(w=800, k=k) for k in keys] or gallery
         coords = seed.get("koordinat")
         photos = {u["isim"]: u.get("foto") for u in seed.get("unluler", [])}
-        for lang in ("tr", "en"):
-            c = data[lang]
-            for p in c.get("people") or []:
-                p["photo"] = photos.get(p["name"])
+        avail = langs_of(slug)
+        for lang in avail:
+            c, caps = load_lang(slug, lang, data)
+            c = json.loads(json.dumps(c))
+            trp = data["tr"].get("people") or []
+            for i, p in enumerate(c.get("people") or []):
+                p["photo"] = photos.get(p["name"]) or (photos.get(trp[i]["name"]) if i < len(trp) else None)
             nearby = []
             if coords:
                 for o in built:
@@ -75,28 +128,30 @@ def main():
                         continue
                     d = km(coords, seeds[o]["koordinat"])
                     if d <= 250:
-                        od = json.loads((HERE / "icerik" / f"{o}.json").read_text(encoding="utf-8"))[lang]
+                        olang = lang if lang in langs_of(o) else "en"
+                        od, _ = load_lang(o, olang)
                         ok = [g.rsplit("/", 1)[1] for g in seeds[o].get("galeri", [])]
-                        nearby.append(dict(name=od["name"], city=seeds[o]["sehir"], km=round(d), href=page_path(lang, o),
+                        nearby.append(dict(name=od["name"], city=seeds[o]["sehir"], km=round(d), href=page_path(olang, o),
                                            img=CLD.format(w=600, k=ok[0]) if ok else seeds[o].get("foto")))
                 nearby = sorted(nearby, key=lambda n: n["km"])[:4]
             ph = data.get("photos") or {}
             credits = []
             def credit(x):
-                credits.append(dict(alt=x.get(lang) or c["name"], author=x.get("author", ""), license=x.get("license", ""),
+                credits.append(dict(alt=x.get("_cap") or c["name"], author=x.get("author", ""), license=x.get("license", ""),
                                     licenseUrl=x.get("licenseUrl", ""), page="https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(x["file"].replace(" ", "_"))))
             if ph.get("hero"):
-                hero = commons(ph["hero"], 1920); og = commons(ph["hero"], 1200); credit(ph["hero"])
+                hero = commons(ph["hero"], 1920); og = commons(ph["hero"], 1200); credit(dict(ph["hero"], _cap=caps.get("hero")))
             else:
                 hero = gallery[0] if gallery else ""; og = CLD.format(w=1200, k=keys[0]) if keys else hero
             if ph.get("gallery"):
-                side = [dict(url=commons(g, 800), full=commons(g, 1920), alt=g.get(lang, "")) for g in ph["gallery"][:2]]
-                for g in ph["gallery"][:2]: credit(g)
+                gcap = caps.get("gallery") or []
+                side = [dict(url=commons(g, 800), full=commons(g, 1920), alt=gcap[i] if i < len(gcap) else "") for i, g in enumerate(ph["gallery"][:2])]
+                for i, g in enumerate(ph["gallery"][:2]): credit(dict(g, _cap=gcap[i] if i < len(gcap) else ""))
             else:
                 side = [dict(url=g, full=g, alt="") for g in gallery[1:3]]
             mon = {}
             for mid, x in (ph.get("monuments") or {}).items():
-                mon[mid] = dict(sm=commons(x, 800), full=commons(x, 1920)); credit(x)
+                mon[mid] = dict(sm=commons(x, 800), full=commons(x, 1920)); credit(dict(x, _cap=(caps.get("monuments") or {}).get(mid)))
             if not ph:
                 mon = {m["id"]: dict(sm=gallery_sm[m["image"]], full=gallery[m["image"]]) for m in c["monuments"]["items"] if m.get("image") is not None and m["image"] < len(gallery_sm)}
             url = BASE + page_path(lang, slug)
@@ -108,10 +163,11 @@ def main():
                 {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in c["faq"]]},
             ]}
             ui = UI[lang]
+            alts = [dict(code=l, url=BASE + page_path(l, slug), path=page_path(l, slug)) for l in avail]
             html = tpl.render(rehber_var=REHBER_VAR, site_id=data["id"], noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=ui["nav"], url=url, url_tr=BASE + page_path("tr", slug),
-                              url_en=BASE + page_path("en", slug), path_tr=page_path("tr", slug), path_en=page_path("en", slug),
+                              url_en=BASE + page_path("en", slug), path_tr=page_path("tr", slug), path_en=page_path("en", slug), alts=alts, locale=LOCALE[lang],
                               og_image=og, hero=hero, side_photos=side, mon_photos=mon, credits=credits, coords=coords,
-                              unesco=data.get("unesco", seed.get("unesco")), nearby=nearby, home=BASE + ("/" if lang == "tr" else "/?lang=en"),
+                              unesco=data.get("unesco", seed.get("unesco")), nearby=nearby, home=BASE + ("/" if lang == "tr" else f"/?lang={lang}"),
                               jsonld=json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/"))
             out = OUT / page_path(lang, slug).strip("/") / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
@@ -123,8 +179,9 @@ def sitemap():
     built = sorted(p.stem for p in (HERE / "icerik").glob("*.json"))
     rows = [f"<url><loc>{BASE}/</loc></url>"]
     for slug in built:
-        for lang in ("tr", "en"):
-            alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{page_path(l, slug)}"/>' for l in ("tr", "en"))
+        avail = langs_of(slug)
+        for lang in avail:
+            alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}{page_path(l, slug)}"/>' for l in avail)
             rows.append(f"<url><loc>{BASE}{page_path(lang, slug)}</loc>{alt}</url>")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8")
     print("sitemap.xml:", len(rows), "adres")

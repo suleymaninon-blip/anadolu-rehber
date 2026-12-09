@@ -9,8 +9,10 @@
   };
 
   const qs = new URLSearchParams(location.search);
-  let currentLang = qs.get('lang') === 'tr' || qs.get('lang') === 'en' ? qs.get('lang')
-    : (store.get('ag_lang', null) || ((navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en'));
+  const LANGS = ['tr', 'en', 'de', 'ru', 'ja'];
+  const navLang = (navigator.language || '').toLowerCase().slice(0, 2);
+  let currentLang = LANGS.includes(qs.get('lang')) ? qs.get('lang')
+    : (LANGS.includes(store.get('ag_lang', null)) ? store.get('ag_lang', null) : (LANGS.includes(navLang) ? navLang : 'en'));
   let currentView = 'visual';
   let activeAtmosphere = null;
   let activeEra = null;
@@ -128,23 +130,202 @@
       filter: { quiet: 'Kalabalıktan Uzak & Sakin', coastal: 'Denizle Buluşan Kentler', theatres: 'Anıtsal Tiyatrolar', neolithic: 'İnsanlığın Şafağı', unesco: 'UNESCO Dünya Mirası' },
       ready_note: n => `118 rehberden ${n} tanesi yayında — her hafta yenileri ekleniyor.`,
     },
+    de: {
+      nav_films: 'Filme', nav_timeline: 'Zeitleiste', nav_atlas: 'Atlas', nav_index: 'Index 118', nav_guides: 'Guides',
+      gd_kicker: 'GUIDE-NETZWERK · MOBILE APP', gd_title: 'Unser Guide-Netzwerk entsteht',
+      gd_desc: 'Bald können Sie zertifizierte lokale Guides direkt über Anatolia Guides buchen. Wir suchen jetzt unsere ersten lizenzierten Guides — wenn Sie in Anatolien führen, bewerben Sie sich noch heute. Bis dahin haben Sie mit der App alle 118 Stätten in der Tasche: Karte, Legenden, berühmte Persönlichkeiten und Orte in der Nähe.',
+      gd_btn_guide: 'Als Guide bewerben', gd_btn_app: 'App öffnen',
+      gd_1_t: 'Bewerben', gd_1_d: 'Senden Sie uns in einem kurzen Formular Lizenz, Regionen, Sprachen und Erfahrung.',
+      gd_2_t: 'Freigabe erhalten', gd_2_d: 'Wir prüfen Ihre Bewerbung und veröffentlichen Ihr Profil.',
+      gd_3_t: 'Reisende treffen', gd_3_d: 'Besucher finden und buchen Sie über die Stättenseiten und die App.',
+      hero_kicker: 'ZWÖLF JAHRTAUSENDE · 118 ARCHÄOLOGISCHE STÄTTEN · 7 REGIONEN',
+      hero_title_1: 'Unabhängige Reiseführer zu den', hero_title_2: 'Kulturen Anatoliens.',
+      hero_sub: 'Recherchiert, kuratiert und unabhängig veröffentlicht für neugierige Reisende — ohne Werbung, ohne gesponserte Einträge.',
+      hero_btn: 'Entdecken', atm_kicker: 'NACH STIMMUNG ENTDECKEN', atm_title: 'Wie möchten Sie Anatolien erleben?',
+      reset_all: 'Alle 118 Stätten ansehen →', atm_1: 'Ruhig & abseits der Massen', atm_2: 'Wo Stein auf Meer trifft',
+      atm_3: 'Monumentale Theater', atm_4: 'Morgenröte der Menschheit', atm_5: 'UNESCO-Welterbe',
+      atm_ex_1: 'Priene, Sagalassos, Arykanda, Labranda', atm_ex_2: 'Knidos, Assos, Patara, Phaselis',
+      atm_ex_3: 'Aspendos, Milet, Termessos, Kibyra', atm_ex_4: 'Göbekli Tepe, Karahan Tepe, Çatalhöyük',
+      atm_ex_5: 'Ephesos, Aphrodisias, Hattuša, Ani',
+      tl_kicker: '12.000 JAHRE KONTINUITÄT', tl_title: 'Zeitleiste der Kulturen',
+      tl_d1: '9600 – 5500 v. Chr.', tl_l1: 'Neolithikum & Taş Tepeler', tl_d2: '1650 – 1180 v. Chr.', tl_l2: 'Hethiterreich',
+      tl_d3: '1200 – 546 v. Chr.', tl_l3: 'Phryger & Lyder', tl_d4: '1000 – 334 v. Chr.', tl_l4: 'Ionien, Karien & Lykien',
+      tl_d5: '334 – 133 v. Chr.', tl_l5: 'Hellenistische Königreiche', tl_d6: '133 v. Chr. – 395 n. Chr.', tl_l6: 'Römische Provinz Asia',
+      tl_d7: '395 – 1453 n. Chr.', tl_l7: 'Byzanz & Mittelalter',
+      films_kicker: 'BILDCHRONIKEN · KURZFILME', films_title: 'Kurzfilme aus der Antike',
+      films_sub: 'Einminütige filmische Essays, die Homers Epen, vergessene Heiligtümer und architektonische Meisterwerke lebendig werden lassen.',
+      film_label_1: '01 · 01:03 MIN', film_1_place: 'ANATOLIEN · 10 STÄTTEN', film_label_2: 'DEMNÄCHST · 02', film_label_3: 'DEMNÄCHST · 03',
+      film_troy_title: 'Anatolien: Eine Geschichte von zwölftausend Jahren',
+      film_troy_desc: 'Von Göbekli Tepe bis Ani — zehn Stätten, eine Reise durch die Kulturen Anatoliens. (Film mit englischer Erzählstimme)',
+      film_2_title: 'Hermogenes & der Marmor von Magnesia', film_2_desc: 'Die architektonische Revolution des pseudodipteralen Tempels im Mäandertal.',
+      film_3_title: 'Taş Tepeler: Vor dem Ackerbau', film_3_desc: 'Göbekli Tepe und Karahan Tepe im ersten Licht Obermesopotamiens.',
+      idx_kicker: 'DAS VOLLSTÄNDIGE VERZEICHNIS', idx_title: '118 archäologische Stätten',
+      tab_visual: 'Bildauswahl (24)', tab_full: 'Gesamtindex (118)', all_regions: 'Alle 7 Regionen',
+      atlas_kicker: 'GEOGRAFISCHER ATLAS', atlas_title: 'Nach Region und Nähe entdecken',
+      atlas_all: 'Ganz Anatolien', atlas_aegean: 'Ägäis', atlas_lycia: 'Lykien & Pamphylien', atlas_tas: 'Taş Tepeler',
+      mag_kicker: 'GUIDE DER WOCHE', mag_btn: 'Guide lesen', mag_title: 'Magnesia am Mäander',
+      mag_desc: 'Entdecken Sie das architektonische Genie des Hermogenes, den heiligen Bezirk der Artemis Leukophryene und eines der größten Marmorstadien der Antike.',
+      mag_v1: '400 v. Chr.', mag_s1: 'Neugründung', mag_v2: '~30.000', mag_s2: 'Plätze im Stadion', mag_s3: 'Von Ephesos',
+      sea_kicker: 'NACH JAHRESZEIT', sea_title: 'Wann man Anatolien bereisen sollte',
+      sea_1_k: 'FRÜHLING · APR–MAI', sea_1_t: 'Das blühende Mäandertal', sea_1_d: 'Wildblumen bedecken Magnesia, Priene und Aphrodisias im weichen Morgenlicht.',
+      sea_2_k: 'SOMMER · JUN–AUG', sea_2_t: 'Heiligtümer im Hochland', sea_2_d: 'Entfliehen Sie der Hitze der Küste ins Hochland von Sagalassos und Ani oder in die kühlen Täler um Sumela.',
+      sea_3_k: 'HERBST · SEP–NOV', sea_3_t: 'Taş Tepeler & Lykien', sea_3_d: 'Milde Temperaturen für Göbekli Tepe, den Nemrut Dağı und ruhige Küstenwanderungen in Lykien.',
+      sea_4_k: 'WINTER · DEZ–MÄR', sea_4_t: 'Stille zwischen Marmor', sea_4_d: 'Erleben Sie Ephesos, Pergamon und Side im klaren Winterlicht ohne Gedränge.',
+      ed_1: 'Quellenbasiert', ed_1_d: 'Jeder Guide stützt sich auf Grabungsberichte, Fachliteratur und offizielle Quellen, die am Ende jeder Seite aufgeführt sind.',
+      ed_2: 'Werbefrei', ed_2_d: 'Keine Banner, keine gesponserten Einträge — im Mittelpunkt stehen die Stätten selbst.',
+      ed_3: 'Aktuelle Besucherinfos', ed_3_d: 'Öffnungszeiten und Eintrittspreise werden mit offiziellen Quellen des Ministeriums abgeglichen; wo sie sich widersprechen, sagen wir es.',
+      news_quote: '„Zweimal im Monat: eine antike Stadt, ein architektonisches Detail, eine zeitlose Geschichte.“', news_soon: 'Der Newsletter startet bald.',
+      footer_tagline: 'Unabhängige Reiseführer zu den Kulturen Anatoliens',
+      footer_desc: 'Anatolia Guides ist ein unabhängiger Kulturführer zu 118 archäologischen Stätten in der Türkei.',
+      footer_copy: '© 2026 Anatolia Guides · Unabhängige Kulturpublikation', footer_count: '118 archäologische Stätten · 7 Regionen Anatoliens',
+      saved_title: 'Notizen & Gemerkt', saved_sub: 'Ihre persönliche Lese- und Entdeckungsliste', credits: 'Bildnachweise',
+      search_hero: '118 Stätten durchsuchen: Ephesos, Magnesia, Göbekli Tepe, Sagalassos…', search_idx: 'Nach Name, Stadt, Epoche oder Region filtern…',
+      sites: 'Stätten', read: 'Guide öffnen →', soon: 'Guide in Vorbereitung', soon_short: 'Bald',
+      no_saved: 'Noch keine Stätten gemerkt. Klicken Sie bei einer Stätte auf ☆, um sie hinzuzufügen.', unesco: 'UNESCO',
+      filter: { quiet: 'Ruhig & abseits der Massen', coastal: 'Wo Stein auf Meer trifft', theatres: 'Monumentale Theater', neolithic: 'Morgenröte der Menschheit', unesco: 'UNESCO-Welterbe' },
+      ready_note: n => `${n} von 118 Guides veröffentlicht — jede Woche kommen neue hinzu.`,
+    },
+    ru: {
+      nav_films: 'Фильмы', nav_timeline: 'Хронология', nav_atlas: 'Атлас', nav_index: 'Указатель 118', nav_guides: 'Гиды',
+      gd_kicker: 'СЕТЬ ГИДОВ · МОБИЛЬНОЕ ПРИЛОЖЕНИЕ', gd_title: 'Наша сеть гидов скоро откроется',
+      gd_desc: 'Скоро сертифицированных местных гидов можно будет заказать прямо через Anatolia Guides. Сейчас мы приглашаем первых лицензированных гидов — если вы проводите экскурсии в Анатолии, подайте заявку уже сегодня. А пока все 118 памятников всегда с вами в приложении: карта, легенды, известные люди и места поблизости.',
+      gd_btn_guide: 'Стать гидом', gd_btn_app: 'Открыть приложение',
+      gd_1_t: 'Подайте заявку', gd_1_d: 'Укажите в короткой форме лицензию, регионы, языки и опыт.',
+      gd_2_t: 'Получите одобрение', gd_2_d: 'Мы рассмотрим заявку и опубликуем ваш профиль.',
+      gd_3_t: 'Встречайте путешественников', gd_3_d: 'Посетители находят и бронируют вас на страницах памятников и в приложении.',
+      hero_kicker: 'ДВЕНАДЦАТЬ ТЫСЯЧЕЛЕТИЙ · 118 АРХЕОЛОГИЧЕСКИХ ПАМЯТНИКОВ · 7 РЕГИОНОВ',
+      hero_title_1: 'Независимые путеводители', hero_title_2: 'по цивилизациям Анатолии.',
+      hero_sub: 'Исследованы, отобраны и опубликованы независимо для любознательных путешественников — без рекламы и спонсорских материалов.',
+      hero_btn: 'Исследовать', atm_kicker: 'ВЫБЕРИТЕ НАСТРОЕНИЕ', atm_title: 'Какой вы хотите увидеть Анатолию?',
+      reset_all: 'Все 118 памятников →', atm_1: 'Тихие и безлюдные', atm_2: 'Где камень встречает море',
+      atm_3: 'Монументальные театры', atm_4: 'Заря человечества', atm_5: 'Всемирное наследие ЮНЕСКО',
+      atm_ex_1: 'Приена, Сагалассос, Арикана, Лабранда', atm_ex_2: 'Книд, Ассос, Патара, Фаселис',
+      atm_ex_3: 'Аспендос, Милет, Термессос, Кибира', atm_ex_4: 'Гёбекли-Тепе, Карахан-Тепе, Чатал-Хююк',
+      atm_ex_5: 'Эфес, Афродисиас, Хаттуса, Ани',
+      tl_kicker: '12 000 ЛЕТ НЕПРЕРЫВНОЙ ИСТОРИИ', tl_title: 'Хронология цивилизаций',
+      tl_d1: '9600 – 5500 до н. э.', tl_l1: 'Неолит и Таш-Тепелер', tl_d2: '1650 – 1180 до н. э.', tl_l2: 'Хеттская держава',
+      tl_d3: '1200 – 546 до н. э.', tl_l3: 'Фригия и Лидия', tl_d4: '1000 – 334 до н. э.', tl_l4: 'Иония, Кария и Ликия',
+      tl_d5: '334 – 133 до н. э.', tl_l5: 'Эллинистические царства', tl_d6: '133 до н. э. – 395 н. э.', tl_l6: 'Римская провинция Азия',
+      tl_d7: '395 – 1453 н. э.', tl_l7: 'Византия и Средневековье',
+      films_kicker: 'ВИЗУАЛЬНЫЕ ХРОНИКИ · КОРОТКИЕ ФИЛЬМЫ', films_title: 'Короткие фильмы о древнем мире',
+      films_sub: 'Минутные кинематографические очерки, оживляющие эпос Гомера, забытые святилища и шедевры архитектуры.',
+      film_label_1: '01 · 01:03 МИН', film_1_place: 'АНАТОЛИЯ · 10 ПАМЯТНИКОВ', film_label_2: 'СКОРО · 02', film_label_3: 'СКОРО · 03',
+      film_troy_title: 'Анатолия: история длиной в двенадцать тысяч лет',
+      film_troy_desc: 'От Гёбекли-Тепе до Ани — десять памятников, одно путешествие по цивилизациям Анатолии. (Фильм с английским дикторским текстом)',
+      film_2_title: 'Гермоген и мрамор Магнесии', film_2_desc: 'Архитектурная революция псевдодиптерального храма в долине Меандра.',
+      film_3_title: 'Таш-Тепелер: до земледелия', film_3_desc: 'Гёбекли-Тепе и Карахан-Тепе в первом свете Верхней Месопотамии.',
+      idx_kicker: 'ПОЛНЫЙ УКАЗАТЕЛЬ', idx_title: '118 археологических памятников',
+      tab_visual: 'Избранное (24)', tab_full: 'Полный указатель (118)', all_regions: 'Все 7 регионов',
+      atlas_kicker: 'ГЕОГРАФИЧЕСКИЙ АТЛАС', atlas_title: 'По регионам и расстоянию',
+      atlas_all: 'Вся Анатолия', atlas_aegean: 'Эгейский регион', atlas_lycia: 'Ликия и Памфилия', atlas_tas: 'Таш-Тепелер',
+      mag_kicker: 'ПУТЕВОДИТЕЛЬ НЕДЕЛИ', mag_btn: 'Читать путеводитель', mag_title: 'Магнесия на Меандре',
+      mag_desc: 'Откройте архитектурный гений Гермогена, святилище Артемиды Левкофриены и один из крупнейших мраморных стадионов античности.',
+      mag_v1: '400 до н. э.', mag_s1: 'Новое основание', mag_v2: '~30 000', mag_s2: 'Мест на стадионе', mag_s3: 'От Эфеса',
+      sea_kicker: 'ПО СЕЗОНАМ', sea_title: 'Когда путешествовать по Анатолии',
+      sea_1_k: 'ВЕСНА · АПР–МАЙ', sea_1_t: 'Цветущая долина Меандра', sea_1_d: 'Полевые цветы покрывают Магнесию, Приену и Афродисиас в мягком утреннем свете.',
+      sea_2_k: 'ЛЕТО · ИЮН–АВГ', sea_2_t: 'Святилища нагорий', sea_2_d: 'Спасайтесь от прибрежной жары на высокогорьях Сагалассоса и Ани или в прохладных долинах вокруг Сумелы.',
+      sea_3_k: 'ОСЕНЬ · СЕН–НОЯ', sea_3_t: 'Таш-Тепелер и Ликия', sea_3_d: 'Мягкая погода для Гёбекли-Тепе, горы Немрут и тихих прогулок по ликийскому побережью.',
+      sea_4_k: 'ЗИМА · ДЕК–МАР', sea_4_t: 'Тишина среди мрамора', sea_4_d: 'Эфес, Пергам и Сиде в ясном зимнем свете — без толп.',
+      ed_1: 'На основе источников', ed_1_d: 'Каждый путеводитель опирается на отчёты о раскопках, научные публикации и официальные источники, перечисленные в конце страницы.',
+      ed_2: 'Без рекламы', ed_2_d: 'Никаких баннеров и спонсорских материалов — в центре внимания сами памятники.',
+      ed_3: 'Актуальная информация', ed_3_d: 'Часы работы и цены сверяются с официальными источниками министерства; если они расходятся, мы так и пишем.',
+      news_quote: '«Дважды в месяц: один древний город, одна архитектурная деталь, одна вечная история».', news_soon: 'Рассылка скоро появится.',
+      footer_tagline: 'Независимые путеводители по цивилизациям Анатолии',
+      footer_desc: 'Anatolia Guides — независимый культурный путеводитель по 118 археологическим памятникам Турции.',
+      footer_copy: '© 2026 Anatolia Guides · Независимое культурное издание', footer_count: '118 археологических памятников · 7 регионов Анатолии',
+      saved_title: 'Заметки и избранное', saved_sub: 'Ваш личный список для чтения и поездок', credits: 'Авторы фотографий',
+      search_hero: 'Поиск по 118 памятникам: Эфес, Магнесия, Гёбекли-Тепе, Сагалассос…', search_idx: 'Фильтр по названию, городу, эпохе или региону…',
+      sites: 'памятников', read: 'Открыть путеводитель →', soon: 'Путеводитель готовится', soon_short: 'Скоро',
+      no_saved: 'В избранном пока пусто. Нажмите ☆ у любого памятника, чтобы добавить его.', unesco: 'ЮНЕСКО',
+      filter: { quiet: 'Тихие и безлюдные', coastal: 'Где камень встречает море', theatres: 'Монументальные театры', neolithic: 'Заря человечества', unesco: 'Всемирное наследие ЮНЕСКО' },
+      ready_note: n => `Опубликовано ${n} из 118 путеводителей — новые появляются каждую неделю.`,
+    },
+    ja: {
+      nav_films: '映像', nav_timeline: '年表', nav_atlas: '地図', nav_index: '118遺跡一覧', nav_guides: 'ガイド',
+      gd_kicker: 'ガイドネットワーク · モバイルアプリ', gd_title: 'ガイドネットワークを準備中です',
+      gd_desc: 'まもなくAnatolia Guidesから公認の現地ガイドを予約できるようになります。現在、最初の公認ガイドを募集しています。アナトリアでガイドをされている方は、ぜひご応募ください。それまでは、地図・伝説・ゆかりの人物・周辺の遺跡を収めたアプリで、118の遺跡をいつでも持ち歩けます。',
+      gd_btn_guide: 'ガイドとして応募', gd_btn_app: 'アプリを開く',
+      gd_1_t: '応募する', gd_1_d: '資格、担当地域、言語、経験を短いフォームでお送りください。',
+      gd_2_t: '承認を受ける', gd_2_d: '応募内容を確認し、プロフィールを公開します。',
+      gd_3_t: '旅行者と出会う', gd_3_d: '遺跡ページやアプリから、旅行者があなたを見つけて予約します。',
+      hero_kicker: '1万2千年 · 118の遺跡 · 7つの地方',
+      hero_title_1: 'アナトリア文明を巡る', hero_title_2: '独立系フィールドガイド',
+      hero_sub: '好奇心あふれる旅人のために、独自に調査・編集・発行しています。広告も、スポンサー掲載もありません。',
+      hero_btn: '探索する', atm_kicker: '雰囲気から探す', atm_title: 'どんなアナトリアを歩きたいですか？',
+      reset_all: '118の遺跡をすべて見る →', atm_1: '静かで人の少ない遺跡', atm_2: '海と石が出会う場所',
+      atm_3: '壮大な古代劇場', atm_4: '人類の夜明け', atm_5: 'ユネスコ世界遺産',
+      atm_ex_1: 'プリエネ、サガラッソス、アリカンダ、ラブランダ', atm_ex_2: 'クニドス、アッソス、パタラ、ファセリス',
+      atm_ex_3: 'アスペンドス、ミレトス、テルメッソス、キビラ', atm_ex_4: 'ギョベクリ・テペ、カラハン・テペ、チャタルヒュユク',
+      atm_ex_5: 'エフェソス、アフロディシアス、ハットゥシャ、アニ',
+      tl_kicker: '1万2千年の連続性', tl_title: '文明の年表',
+      tl_d1: '紀元前9600 – 5500年', tl_l1: '新石器時代とタシュ・テペレル', tl_d2: '紀元前1650 – 1180年', tl_l2: 'ヒッタイト帝国',
+      tl_d3: '紀元前1200 – 546年', tl_l3: 'フリュギアとリュディア', tl_d4: '紀元前1000 – 334年', tl_l4: 'イオニア、カリア、リュキア',
+      tl_d5: '紀元前334 – 133年', tl_l5: 'ヘレニズム諸王国', tl_d6: '紀元前133年 – 紀元後395年', tl_l6: 'ローマ属州アシア',
+      tl_d7: '紀元後395 – 1453年', tl_l7: 'ビザンツと中世',
+      films_kicker: '映像クロニクル · ショートフィルム', films_title: '古代世界のショートフィルム',
+      films_sub: 'ホメロスの叙事詩、忘れられた聖域、建築の傑作をよみがえらせる1分間の映像エッセイ。',
+      film_label_1: '01 · 1分03秒', film_1_place: 'アナトリア · 10遺跡', film_label_2: '次回作 · 02', film_label_3: '次回作 · 03',
+      film_troy_title: 'アナトリア：1万2千年の物語',
+      film_troy_desc: 'ギョベクリ・テペからアニまで。10の遺跡を巡る、アナトリア文明の旅。（英語ナレーション）',
+      film_2_title: 'ヘルモゲネスとマグネシアの大理石', film_2_desc: 'メアンドロス渓谷に生まれた擬二重周柱式神殿という建築革命。',
+      film_3_title: 'タシュ・テペレル：農耕以前', film_3_desc: '上部メソポタミアの最初の光に照らされたギョベクリ・テペとカラハン・テペ。',
+      idx_kicker: '完全版一覧', idx_title: '118の考古遺跡',
+      tab_visual: 'ビジュアル選集（24）', tab_full: '全遺跡一覧（118）', all_regions: '全7地方',
+      atlas_kicker: '地図で探す', atlas_title: '地方と距離から探す',
+      atlas_all: 'アナトリア全域', atlas_aegean: 'エーゲ海地方', atlas_lycia: 'リュキアとパンフィリア', atlas_tas: 'タシュ・テペレル',
+      mag_kicker: '今週のガイド', mag_btn: 'ガイドを読む', mag_title: 'メアンドロス河畔のマグネシア',
+      mag_desc: '建築家ヘルモゲネスの才能、アルテミス・レウコフリュエネの聖域、そして古代最大級の大理石スタジアムを訪ねましょう。',
+      mag_v1: '紀元前400年', mag_s1: '再建', mag_v2: '約3万', mag_s2: 'スタジアムの収容人数', mag_s3: 'エフェソスから',
+      sea_kicker: '季節のおすすめ', sea_title: 'アナトリアを歩くベストシーズン',
+      sea_1_k: '春 · 4〜5月', sea_1_t: '花咲くメアンドロス渓谷', sea_1_d: 'やわらかな朝の光の中、マグネシア、プリエネ、アフロディシアスが野の花に覆われます。',
+      sea_2_k: '夏 · 6〜8月', sea_2_t: '高原の聖域', sea_2_d: '海岸の暑さを避けて、サガラッソスやアニの高原、スメラ周辺の涼しい谷へ。',
+      sea_3_k: '秋 · 9〜11月', sea_3_t: 'タシュ・テペレルとリュキア', sea_3_d: 'ギョベクリ・テペ、ネムルト山、静かなリュキア海岸の散策に最適な穏やかな気候。',
+      sea_4_k: '冬 · 12〜3月', sea_4_t: '大理石の中の静けさ', sea_4_d: '澄んだ冬の光の中、混雑のないエフェソス、ペルガモン、シデを歩けます。',
+      ed_1: '資料に基づく', ed_1_d: 'すべてのガイドは発掘報告書、学術文献、公的資料に基づいており、各ページの最後に一覧を掲載しています。',
+      ed_2: '広告なし', ed_2_d: 'バナー広告もスポンサー掲載もありません。主役は遺跡そのものです。',
+      ed_3: '最新の訪問情報', ed_3_d: '開館時間と入場料は文化観光省の公式情報で確認しています。情報が食い違う場合は、その旨を明記します。',
+      news_quote: '「月に2回：ひとつの古代都市、ひとつの建築の細部、ひとつの物語。」', news_soon: 'ニュースレターは近日開始予定です。',
+      footer_tagline: 'アナトリア文明を巡る独立系フィールドガイド',
+      footer_desc: 'Anatolia Guidesは、トルコ各地の118の考古遺跡を紹介する独立系の文化ガイドです。',
+      footer_copy: '© 2026 Anatolia Guides · 独立系文化メディア', footer_count: '118の考古遺跡 · アナトリアの7地方',
+      saved_title: 'フィールドノートと保存済み', saved_sub: 'あなただけの読書・探訪リスト', credits: '写真クレジット',
+      search_hero: '118の遺跡を検索：エフェソス、マグネシア、ギョベクリ・テペ…', search_idx: '遺跡名、都市、時代、地方で絞り込み…',
+      sites: '遺跡', read: 'ガイドを開く →', soon: 'ガイド準備中', soon_short: '近日公開',
+      no_saved: '保存した遺跡はまだありません。☆を押して追加してください。', unesco: 'ユネスコ',
+      filter: { quiet: '静かで人の少ない遺跡', coastal: '海と石が出会う場所', theatres: '壮大な古代劇場', neolithic: '人類の夜明け', unesco: 'ユネスコ世界遺産' },
+      ready_note: n => `118のガイドのうち${n}件を公開中。毎週追加しています。`,
+    },
   };
   const ERA_LABEL = {
     en: { Neolithic: 'Neolithic & Taş Tepeler', Hittite: 'Hittite Empire', Phrygian: 'Phrygian & Lydian', Ionian: 'Ionian, Carian & Lycian', Hellenistic: 'Hellenistic Kingdoms', Roman: 'Roman Asia', Byzantine: 'Byzantine & Medieval' },
     tr: { Neolithic: 'Neolitik & Taş Tepeler', Hittite: 'Hitit İmparatorluğu', Phrygian: 'Frig & Lidya', Ionian: 'İyonya, Karya & Likya', Hellenistic: 'Helenistik Krallıklar', Roman: 'Roma Asya’sı', Byzantine: 'Bizans & Orta Çağ' },
+    de: { Neolithic: 'Neolithikum & Taş Tepeler', Hittite: 'Hethiterreich', Phrygian: 'Phryger & Lyder', Ionian: 'Ionien, Karien & Lykien', Hellenistic: 'Hellenistische Königreiche', Roman: 'Römische Provinz Asia', Byzantine: 'Byzanz & Mittelalter' },
+    ru: { Neolithic: 'Неолит и Таш-Тепелер', Hittite: 'Хеттская держава', Phrygian: 'Фригия и Лидия', Ionian: 'Иония, Кария и Ликия', Hellenistic: 'Эллинистические царства', Roman: 'Римская Азия', Byzantine: 'Византия и Средневековье' },
+    ja: { Neolithic: '新石器時代とタシュ・テペレル', Hittite: 'ヒッタイト帝国', Phrygian: 'フリュギアとリュディア', Ionian: 'イオニア、カリア、リュキア', Hellenistic: 'ヘレニズム諸王国', Roman: 'ローマ属州アシア', Byzantine: 'ビザンツと中世' },
   };
   const t = k => i18n[currentLang][k];
-  const siteUrl = s => s.ready ? (currentLang === 'tr' ? `/${s.slug}/` : `/en/${s.slug}/`) : null;
-  const nameOf = s => currentLang === 'tr' ? s.name_tr : s.name_en;
+  const L = (s, f) => (s[f + '_' + currentLang] != null ? s[f + '_' + currentLang] : (currentLang === 'tr' ? s[f + '_tr'] : s[f + '_en']));
+  const siteUrl = s => { if (!s.ready) return null; if (currentLang === 'tr') return `/${s.slug}/`; return (s.langs || []).includes(currentLang) ? `/${currentLang}/${s.slug}/` : `/en/${s.slug}/`; };
+  const nameOf = s => L(s, 'name') || s.name_en;
+  const regionOf = s => currentLang === 'tr' ? s.region_tr : (currentLang === 'en' ? s.region : (s['region_' + currentLang] || s.region));
   const photo = (slug, w) => { const s = SITES.find(x => x.slug === slug); return s && s.image ? s.image.replace(/([?&](?:width|w_)=?)\d+/, (m, a) => a + w).replace(/w_\d+/, 'w_' + w) : ''; };
   const norm = v => String(v || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i');
 
   function setLanguage(lang) {
     currentLang = lang; store.set('ag_lang', lang);
     document.documentElement.lang = lang;
+    if (lang === 'ja' && !document.getElementById('font-ja')) {
+      const l = document.createElement('link'); l.id = 'font-ja'; l.rel = 'stylesheet';
+      l.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;500;600&display=swap';
+      document.head.appendChild(l);
+      const st = document.createElement('style');
+      st.textContent = 'html[lang=ja] body{font-family:"Noto Sans JP","Plus Jakarta Sans",sans-serif}html[lang=ja] .font-serif-display,html[lang=ja] .font-serif{font-family:"Noto Serif JP",serif;letter-spacing:.02em}html[lang=ja] .italic{font-style:normal}';
+      document.head.appendChild(st);
+    }
     const on = 'px-2.5 py-1 rounded-full bg-olive text-travertine transition', off = 'px-2.5 py-1 rounded-full transition';
-    document.getElementById('btn-lang-en').className = lang === 'en' ? on : off;
-    document.getElementById('btn-lang-tr').className = lang === 'tr' ? on : off;
+    LANGS.forEach(l => { const b = document.getElementById('btn-lang-' + l); if (b) b.className = lang === l ? on : off; });
+    const ls = document.getElementById('lang-select'); if (ls) ls.value = lang;
+    document.querySelectorAll('#region-filter option').forEach(o => { if (o.value === 'all') return; const s = SITES.find(x => x.region === o.value); if (s) o.textContent = lang === 'en' ? o.value : regionOf(s); });
     document.querySelectorAll('[data-i18n]').forEach(el => { const v = t(el.getAttribute('data-i18n')); if (typeof v === 'string') el.textContent = v; });
     document.getElementById('hero-search').placeholder = t('search_hero');
     document.getElementById('index-search').placeholder = t('search_idx');
@@ -174,8 +355,8 @@
     if (!FEAT) return;
     const tr = currentLang === 'tr';
     document.getElementById('feat-title').textContent = nameOf(FEAT);
-    document.getElementById('feat-desc').textContent = (tr ? FEAT.intro_tr : FEAT.intro_en) || (tr ? FEAT.summary_tr : FEAT.summary_en);
-    document.getElementById('feat-stats').innerHTML = ((tr ? FEAT.stats_tr : FEAT.stats_en) || []).map(x =>
+    document.getElementById('feat-desc').textContent = L(FEAT, 'intro') || L(FEAT, 'summary') || FEAT.intro_en;
+    document.getElementById('feat-stats').innerHTML = (L(FEAT, 'stats') || FEAT.stats_en || []).map(x =>
       `<div><div class="font-serif-display text-2xl text-olive">${esc(x.value)}</div><div class="text-[10px] uppercase tracking-wider text-stone">${esc(x.label)}</div></div>`).join('');
     const img = document.getElementById('feat-img'); const u = photo(FEAT.slug, 1200);
     if (u && img.src !== u) img.src = u; img.alt = nameOf(FEAT);
@@ -212,7 +393,7 @@
       if (reg !== 'all' && s.region !== reg) return false;
       if (activeAtmosphere && !s.atmosphere.includes(activeAtmosphere)) return false;
       if (activeEra && !s.eraTags.includes(activeEra)) return false;
-      if (q && !norm([s.name_en, s.name_tr, s.city, s.era_en, s.era_tr, s.region, s.region_tr].join(' ')).includes(q)) return false;
+      if (q && !norm([s.name_en, s.name_tr, s.name_de, s.name_ru, s.name_ja, s.city, s.era_en, s.era_tr, L(s, 'era'), s.region, s.region_tr, regionOf(s)].join(' ')).includes(q)) return false;
       return true;
     }).sort((a, b) => (b.ready - a.ready));
   }
@@ -241,12 +422,12 @@
           <div class="relative h-56 overflow-hidden bg-sand">
             <a href="${url}">${s.image ? `<img src="${esc(s.image)}" alt="${esc(name)}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />` : ''}</a>
             <span class="absolute top-3 right-3 w-8 h-8 rounded-full bg-travertine/90 backdrop-blur flex items-center justify-center text-sm">${star(s)}</span>
-            <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-olive/80 text-travertine text-[10px] tracking-wider uppercase">${esc(currentLang === 'tr' ? s.region_tr : s.region)}${s.unesco ? ' · UNESCO' : ''}</span>
+            <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-olive/80 text-travertine text-[10px] tracking-wider uppercase">${esc(regionOf(s))}${s.unesco ? ' · UNESCO' : ''}</span>
           </div>
           <div class="p-6 flex-1 flex flex-col">
-            <div class="text-[10px] tracking-[0.18em] uppercase text-bronze mb-1">${esc(currentLang === 'tr' ? s.era_tr : s.era_en)}</div>
+            <div class="text-[10px] tracking-[0.18em] uppercase text-bronze mb-1">${esc(L(s, 'era') || s.era_en)}</div>
             <a href="${url}" class="font-serif-display text-2xl text-olive group-hover:text-terracotta transition">${esc(name)}</a>
-            <p class="text-xs text-stone leading-relaxed mt-2 mb-5 flex-1">${esc(currentLang === 'tr' ? s.summary_tr : s.summary_en)}</p>
+            <p class="text-xs text-stone leading-relaxed mt-2 mb-5 flex-1">${esc(L(s, 'summary') || s.summary_en)}</p>
             <div class="pt-3 border-t border-olive/10 flex items-center justify-between text-[11px] text-stone">
               <span>${esc(s.city)}</span>
               <a href="${url}" class="text-olive font-medium hover:text-terracotta">${t('read')}</a>
@@ -258,7 +439,7 @@
       visualGrid.classList.add('hidden'); fullList.classList.remove('hidden');
       fullList.innerHTML = filtered.map(s => {
         const url = siteUrl(s), name = nameOf(s);
-        const meta = `${esc(currentLang === 'tr' ? s.region_tr : s.region)} · ${esc(s.city)}`;
+        const meta = `${esc(regionOf(s))} · ${esc(s.city)}`;
         const body = url
           ? `<a href="${url}" class="flex-1 pr-3"><span class="font-serif-display text-xl text-olive group-hover:text-terracotta transition">${esc(name)}</span><span class="block text-[10px] tracking-wider uppercase text-stone">${meta}</span></a>`
           : `<div class="flex-1 pr-3 opacity-60" title="${t('soon')}"><span class="font-serif-display text-xl text-olive">${esc(name)}</span><span class="block text-[10px] tracking-wider uppercase text-stone">${meta} · ${t('soon_short')}</span></div>`;

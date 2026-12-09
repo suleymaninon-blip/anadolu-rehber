@@ -25,12 +25,22 @@ function block(name) {
 
 const YERLER = block('YERLER'), GALERI = block('GALERI_MAP'), KOORD = block('KOORDINATLAR');
 const ISIM_EN = block('ISIMLER_EN') || {}, ACK_EN = block('ACIKLAMALAR_EN') || {}, MED_EN = block('MEDENIYETLER_EN') || {};
+const ISIM = { de: block('ISIMLER_DE') || {}, ru: block('ISIMLER_RU') || {} };
+const ACK = { de: block('ACIKLAMALAR_DE') || {}, ru: block('ACIKLAMALAR_RU') || {} };
+const MED = { de: block('MEDENIYETLER_DE') || {}, ru: block('MEDENIYETLER_RU') || {} };
+const XL = ['de', 'ru', 'ja'];
+const trans = (slug, l) => { const f = path.join(__dirname, 'ceviri', l, slug + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).content : null; };
 const list = JSON.parse(fs.readFileSync(path.join(__dirname, 'yerler.json'), 'utf8'));
 const slugOf = Object.fromEntries(list.map(x => [x.id, x.slug]));
 
 const REGION = { ege: ['Aegean', 'Ege'], akdeniz: ['Mediterranean', 'Akdeniz'], ic: ['Central Anatolia', 'İç Anadolu'],
   guneydogu: ['Southeastern Anatolia', 'Güneydoğu'], dogu: ['Eastern Anatolia', 'Doğu Anadolu'], marmara: ['Marmara', 'Marmara'],
   karadeniz: ['Black Sea', 'Karadeniz'] };
+const REGION_X = {
+  de: { ege: 'Ägäis', akdeniz: 'Mittelmeer', ic: 'Zentralanatolien', guneydogu: 'Südostanatolien', dogu: 'Ostanatolien', marmara: 'Marmara', karadeniz: 'Schwarzmeer' },
+  ru: { ege: 'Эгейский регион', akdeniz: 'Средиземноморье', ic: 'Центральная Анатолия', guneydogu: 'Юго-Восточная Анатолия', dogu: 'Восточная Анатолия', marmara: 'Мраморноморский регион', karadeniz: 'Черноморский регион' },
+  ja: { ege: 'エーゲ海地方', akdeniz: '地中海地方', ic: '中央アナトリア', guneydogu: '南東アナトリア', dogu: '東アナトリア', marmara: 'マルマラ地方', karadeniz: '黒海地方' },
+};
 const ERA_TAGS = {
   Neolithic: ['Neolitik', 'Neolitik Öncesi', 'Kalkolitik'],
   Hittite: ['Hitit', 'Tunç Çağı', 'Asur', 'Sümer'],
@@ -94,6 +104,18 @@ const out = YERLER.map(y => {
     summary_en: c ? c.en.seoDescription : firstSentence(ACK_EN[y.id] || ''),
     intro_tr: c ? c.tr.heroIntro : null, intro_en: c ? c.en.heroIntro : null,
     stats_tr: c ? c.tr.stats.slice(0, 3) : null, stats_en: c ? c.en.stats.slice(0, 3) : null,
+    ...Object.fromEntries(XL.flatMap(l => {
+      const t = c ? trans(slug, l) : null;
+      return [
+        ['name_' + l, t ? t.name : (ISIM[l] && ISIM[l][y.id]) || (c ? c.en.name : (ISIM_EN[y.id] || y.isim))],
+        ['region_' + l, REGION_X[l][y.bolge]],
+        ['era_' + l, MED[l] ? (y.medeniyetler || []).map(m => MED[l][m] || MED_EN[m] || m).join(' · ') : medEn.join(' · ')],
+        ['summary_' + l, t ? t.seoDescription : (ACK[l] && ACK[l][y.id] ? firstSentence(ACK[l][y.id]) : null)],
+        ['intro_' + l, t ? t.heroIntro : null],
+        ['stats_' + l, t ? t.stats.slice(0, 3) : null],
+      ];
+    })),
+    langs: c ? ['tr', 'en', ...XL.filter(l => fs.existsSync(path.join(__dirname, 'ceviri', l, slug + '.json')))] : [],
     photos: c && c.photos ? 1 + (c.photos.gallery || []).length + Object.keys(c.photos.monuments || {}).length : 0,
     rank: FAMOUS.includes(slug) ? FAMOUS.indexOf(slug) : 999,
   };
