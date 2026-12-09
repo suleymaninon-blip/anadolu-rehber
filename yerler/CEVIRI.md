@@ -29,7 +29,7 @@ Kaynak: `/home/claude/anadolu-rehber/yerler/icerik/<slug>.json`. Bu dosyada `en`
 - Sayılar, yıllar, ücret rakamları, saatler, mesafeler değişmez (yalnızca biçim dilin alışkanlığına uyabilir: `~3 km`, `08:00`).
 - `sources.items[].title` ve `authors`: yayının **özgün adı** kalır (çevirme). Yalnızca `category` ve `desc` çevrilir.
 - Antik kaynak alıntılarının (`quote.cite`) künyesi: eser adı o dilde yerleşik adıyla yazılabilir (ör. Pausanias, *Beschreibung Griechenlands*), bölüm numarası aynı kalır.
-- Adresler (`visit.address`) Türkçe resmî adres olarak kalır.
+- Adresler (`visit.address`): resmî posta adresi kısmı (mahalle, cadde, ilçe / il, posta kodu) Türkçe yazımıyla kalır; arkasındaki tarif cümleleri ("The site lies about 4 km …") ve İngilizce adres sözcükleri ("Neighbourhood", "Village", "Castle", "Avenue") hedef dile çevrilir. Alan asla İngilizce bırakılmaz.
 
 ## Dil ve üslup
 
