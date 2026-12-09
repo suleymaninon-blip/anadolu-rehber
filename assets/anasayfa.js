@@ -42,9 +42,9 @@
       tl_d7: '395 – 1453 CE', tl_l7: 'Byzantine & Medieval',
       films_kicker: 'VISUAL CHRONICLES · FIELD FILMS', films_title: 'Short Films from the Ancient World',
       films_sub: "One-minute cinematic essays bringing Homer's epics, forgotten sanctuaries and architectural masterpieces to life.",
-      film_label_1: '01 · COMING SOON', film_label_2: 'COMING NEXT · 02', film_label_3: 'COMING NEXT · 03',
-      film_troy_title: "Homer's Iliad: The Walls of Troy",
-      film_troy_desc: 'From the Aegean fleet to the Bronze Age ramparts of Hisarlık — six striking scenes from antiquity\'s foundational epic.',
+      film_label_1: '01 · 01:03 MIN', film_1_place: 'ANATOLIA · 10 SITES', film_label_2: 'COMING NEXT · 02', film_label_3: 'COMING NEXT · 03',
+      film_troy_title: 'Anatolia: A Story Twelve Thousand Years Long',
+      film_troy_desc: 'From Göbekli Tepe to Ani — ten sites, one journey across the civilizations of Anatolia.',
       film_2_title: 'Hermogenes & The Marble of Magnesia', film_2_desc: 'The architectural revolution of the pseudodipteral temple in the Meander Valley.',
       film_3_title: 'Taş Tepeler: Before Agriculture', film_3_desc: 'Göbeklitepe and Karahantepe under the first light of Upper Mesopotamia.',
       idx_kicker: 'THE COMPLETE DIRECTORY', idx_title: '118 Archaeological Sites',
@@ -97,9 +97,9 @@
       tl_d7: 'MS 395 – 1453', tl_l7: 'Bizans & Orta Çağ',
       films_kicker: 'GÖRSEL KRONİKLER · KISA FİLMLER', films_title: 'Antik Dünyadan Kısa Filmler',
       films_sub: 'Homeros destanlarını, unutulmuş kutsal alanları ve mimari başyapıtları canlandıran 1 dakikalık sinematik anlatılar.',
-      film_label_1: '01 · YAKINDA', film_label_2: 'SIRADAKİ · 02', film_label_3: 'SIRADAKİ · 03',
-      film_troy_title: 'Homeros’un İlyada’sı: Troya Surları',
-      film_troy_desc: 'Ege’deki donanmadan Hisarlık’ın Tunç Çağı surlarına — antik dünyanın kurucu destanından altı çarpıcı sahne.',
+      film_label_1: '01 · 01:03 DK', film_1_place: 'ANADOLU · 10 ÖREN YERİ', film_label_2: 'SIRADAKİ · 02', film_label_3: 'SIRADAKİ · 03',
+      film_troy_title: 'Anadolu: On İki Bin Yılın Hikâyesi',
+      film_troy_desc: 'Göbeklitepe’den Ani’ye — on ören yeri, Anadolu medeniyetlerinde tek bir yolculuk.',
       film_2_title: 'Hermogenes & Magnesia’nın Mermeri', film_2_desc: 'Menderes Vadisi’nde psödodipteros tapınağın getirdiği mimari devrim.',
       film_3_title: 'Taş Tepeler: Tarımdan Önce', film_3_desc: 'Yukarı Mezopotamya’nın ilk ışığında Göbeklitepe ve Karahantepe.',
       idx_kicker: 'TAM DİZİN', idx_title: '118 Ören Yeri',
@@ -151,7 +151,20 @@
     renderFeatured();
     const note = document.getElementById('ready-note'); if (note) note.textContent = t('ready_note')(READY);
     renderSites(); renderSaved(); renderMapMarkers();
+    setFilmLang();
   }
+
+  // Kısa film: dile göre seslendirme (TR/EN); tıklayınca oynar
+  function setFilmLang() {
+    const v = document.getElementById('film-1-video'); if (!v) return;
+    const src = '/assets/film/anadolu-' + (currentLang === 'tr' ? 'tr' : 'en') + '.mp4';
+    if (v.getAttribute('src') !== src) { const playing = !v.paused; v.setAttribute('src', src); if (playing) v.play(); }
+  }
+  (function () {
+    const v = document.getElementById('film-1-video'), b = document.getElementById('film-1-play'); if (!v || !b) return;
+    b.addEventListener('click', () => { b.classList.add('hidden'); v.controls = true; v.play(); });
+    v.addEventListener('ended', () => { v.controls = false; v.load(); b.classList.remove('hidden'); });
+  })();
 
   // Haftanın rehberi: fotoğrafı bol, hazır rehberler arasından her hafta (pazartesi) sıradaki
   const FEAT_POOL = SITES.filter(s => s.ready && s.photos >= 5 && s.stats_tr);
