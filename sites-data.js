@@ -182,24 +182,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Aphrodisias",
   "region_de": "Ägäis",
   "era_de": "Hellenistisch · Römisch",
-  "summary_de": "Diese der Aphrodite geweihte antike Stadt war eines der wichtigsten Zentren der römischen Bildhauerkunst.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Reiseführer zu Aphrodisias: Tetrapylon, Reliefs des Sebasteions, Stadion und Aphroditetempel, dazu aktuelle Tickets, Öffnungszeiten und Anreise.",
+  "intro_de": "Im fruchtbaren Dandalaz-Tal am Fuß des Babadağ gelegen, wuchs Aphrodisias um ein Heiligtum der Liebesgöttin heran und wurde dank der Marmorbrüche direkt vor seinen Toren zu einem der berühmtesten Bildhauerzentren der römischen Welt. Das monumentale Tetrapylon, das reliefgeschmückte, den Kaisern geweihte Sebasteion und eines der am besten erhaltenen Stadien des Mittelmeerraums sind sein Vermächtnis. Seit 2017 gehört es zum UNESCO-Welterbe.",
+  "stats_de": [
+   {
+    "value": "2017",
+    "label": "UNESCO-Welterbe"
+   },
+   {
+    "value": "~30,000",
+    "label": "Sitzplätze im Stadion"
+   },
+   {
+    "value": "1961",
+    "label": "Beginn der systematischen Ausgrabungen"
+   }
+  ],
   "name_ru": "Афродисиас",
   "region_ru": "Эгейский регион",
   "era_ru": "Эллинистический · Римский",
-  "summary_ru": "Этот античный город, посвящённый Афродите, был одним из важнейших центров римского скульптурного искусства.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Aphrodisias",
+  "summary_ru": "Путеводитель по Афродисиасу: тетрапилон, рельефы Себастейона, стадион и храм Афродиты, а также актуальные билеты, часы работы и дорога.",
+  "intro_ru": "Афродисиас лежит в плодородной долине Дандаляз у подножия горы Бабадаг. Он вырос вокруг святилища богини любви и благодаря мраморным каменоломням прямо у своих ворот стал одним из самых знаменитых центров скульптуры в римском мире. Монументальный тетрапилон, покрытый рельефами Себастейон, посвящённый императорам, и один из лучше всего сохранившихся стадионов Средиземноморья — его наследие. С 2017 года город входит в список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "2017",
+    "label": "Всемирное наследие ЮНЕСКО"
+   },
+   {
+    "value": "~30 000",
+    "label": "Вместимость стадиона"
+   },
+   {
+    "value": "1961",
+    "label": "Начало систематических раскопок"
+   }
+  ],
+  "name_ja": "アフロディシアス",
   "region_ja": "エーゲ海地方",
   "era_ja": "Hellenistic · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "アフロディシアスのガイド。テトラピュロン、セバステイオンのレリーフ、競技場、アフロディテ神殿のほか、最新の料金、開場時間、アクセスを紹介します。",
+  "intro_ja": "アフロディシアスは、バーバダー山のふもとの肥沃なダンダラズ谷に位置し、愛の女神の聖域を中心に発展しました。すぐそばに大理石の採石場があったため、ローマ世界で最も名高い彫刻の中心地の一つとなりました。記念碑的なテトラピュロン、皇帝たちに捧げられたレリーフに覆われたセバステイオン、地中海世界で最も保存状態のよい競技場の一つが、その遺産です。2017年にユネスコ世界遺産に登録されました。",
+  "stats_ja": [
+   {
+    "value": "2017",
+    "label": "ユネスコ世界遺産登録"
+   },
+   {
+    "value": "~30,000",
+    "label": "競技場の収容人数"
+   },
+   {
+    "value": "1961",
+    "label": "組織的な発掘の開始"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 8,
   "featured": true
@@ -259,27 +301,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Seating capacity of the acropolis theatre"
    }
   ],
-  "name_de": "Pergamon",
+  "name_de": "Pergamon (Bergama)",
   "region_de": "Ägäis",
   "era_de": "Hellenistisch · Römisch",
-  "summary_de": "Die hellenistische Hauptstadt, die eine der größten Bibliotheken der Antike beherbergte.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Пергам",
+  "summary_de": "Reiseführer zur Akropolis von Pergamon: steiles Theater, Zeus-Altar, Trajaneum und Rote Halle, Geschichte der Attalidenhauptstadt, Tickets, Zeiten, Anreise.",
+  "intro_de": "Auf einem steilen Hügel über der Ebene des Bakırçay (des antiken Kaikos) gelegen, war Pergamon die Hauptstadt der Attalidendynastie und eines der glänzendsten Kulturzentren der hellenistischen Welt. Mit ihrem schwindelerregenden Theater, den Fundamenten des Zeus-Altars und dem weißen Marmortempel des Trajan gehört die Akropolis zusammen mit der Roten Halle in der Unterstadt seit 2014 zum UNESCO-Welterbe.",
+  "stats_de": [
+   {
+    "value": "2014",
+    "label": "UNESCO-Welterbe"
+   },
+   {
+    "value": "281–133 BC",
+    "label": "Hauptstadt des Attalidenreichs"
+   },
+   {
+    "value": "~10,000",
+    "label": "Sitzplätze im Theater der Akropolis"
+   }
+  ],
+  "name_ru": "Пергам (Бергама)",
   "region_ru": "Эгейский регион",
   "era_ru": "Эллинистический · Римский",
-  "summary_ru": "Эллинистическая столица, в которой находилась одна из крупнейших библиотек античного мира.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Pergamon (Bergama)",
+  "summary_ru": "Путеводитель по акрополю Пергама: крутой театр, алтарь Зевса, Траянеум и Красная базилика, история столицы Атталидов, билеты, часы работы, дорога.",
+  "intro_ru": "Пергам стоит на крутом холме над равниной Бакырчая (древнего Каика). Это была столица династии Атталидов и один из ярчайших культурных центров эллинистического мира. Головокружительный театр, фундамент алтаря Зевса и белый мраморный храм Траяна на акрополе вместе с Красной базиликой в нижнем городе с 2014 года входят в список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "2014",
+    "label": "Всемирное наследие ЮНЕСКО"
+   },
+   {
+    "value": "281–133 до н. э.",
+    "label": "Столица царства Атталидов"
+   },
+   {
+    "value": "~10 000",
+    "label": "Вместимость театра на акрополе"
+   }
+  ],
+  "name_ja": "ペルガモン（ベルガマ）",
   "region_ja": "エーゲ海地方",
   "era_ja": "Hellenistic · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "ペルガモンのアクロポリス（ベルガマ）ガイド。急斜面の劇場、ゼウスの大祭壇、トラヤヌス神殿、赤い大広間、歴史、料金、開場時間、アクセスを紹介。",
+  "intro_ja": "ペルガモンは、バクルチャイ川（古代のカイコス川）の平野を見下ろす急な丘の上に築かれ、アッタロス朝の首都として、ヘレニズム世界で最も輝かしい文化の中心地の一つでした。目もくらむような劇場、ゼウスの大祭壇の基壇、白い大理石のトラヤヌス神殿を擁するアクロポリスは、下の町の赤い大広間とともに、2014年にユネスコ世界遺産に登録されました。",
+  "stats_ja": [
+   {
+    "value": "2014",
+    "label": "ユネスコ世界遺産登録"
+   },
+   {
+    "value": "紀元前281〜133年",
+    "label": "アッタロス朝の首都"
+   },
+   {
+    "value": "~10,000",
+    "label": "アクロポリス劇場の収容人数"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 8,
   "featured": true
@@ -340,27 +424,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Start of the Italian excavations"
    }
   ],
-  "name_de": "Hierapolis - Pamukkale",
+  "name_de": "Hierapolis – Pamukkale",
   "region_de": "Ägäis",
   "era_de": "Hellenistisch · Römisch · Byzantinisch",
-  "summary_de": "Ein einzigartiges Natur-Geschichts-Areal mit weißen Travertinen und einer antiken Stadt.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Иераполис - Памуккале",
+  "summary_de": "Reiseführer zu Hierapolis–Pamukkale: weiße Travertine, Römisches Theater, Plutonion und Philippus-Martyrion, dazu Eintrittspreise, Zeiten und Anreise.",
+  "intro_de": "Oberhalb der schneeweißen Travertine, die kalkreiche heiße Quellen über die Zeiten aufgebaut haben, erhebt sich Hierapolis, eine der berühmtesten Kurstädte der römischen Welt. Mit seinem Theater, monumentalen Toren, einer den Göttern der Unterwelt geweihten Höhle und einer der größten antiken Nekropolen Anatoliens ist es Natur- und Kulturschatz zugleich. Seit 1988 ist es UNESCO-Welterbe.",
+  "stats_de": [
+   {
+    "value": "1988",
+    "label": "UNESCO-Welterbe (gemischte Stätte)"
+   },
+   {
+    "value": "2. Jh. v. Chr.",
+    "label": "Gründung der Stadt"
+   },
+   {
+    "value": "1957",
+    "label": "Beginn der italienischen Ausgrabungen"
+   }
+  ],
+  "name_ru": "Иераполис – Памуккале",
   "region_ru": "Эгейский регион",
   "era_ru": "Эллинистический · Римский · Византийский",
-  "summary_ru": "Уникальный природно-исторический объект с белыми травертинами и античным городом.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Hierapolis – Pamukkale",
+  "summary_ru": "Путеводитель по Иераполису–Памуккале: белые травертины, римский театр, Врата Плутона и мартирий апостола Филиппа, а также актуальные билеты, часы работы и дорога.",
+  "intro_ru": "Прямо над белоснежными травертинами, которые веками наращивали богатые кальцием горячие источники, поднимается Иераполис — один из самых знаменитых курортных городов римского мира. С театром, монументальными воротами, пещерой, посвящённой подземным богам, и одним из крупнейших древних кладбищ Анатолии он является одновременно природным и культурным сокровищем. С 1988 года он входит в список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "1988",
+    "label": "Всемирное наследие ЮНЕСКО (смешанный объект)"
+   },
+   {
+    "value": "II в. до н. э.",
+    "label": "Основание города"
+   },
+   {
+    "value": "1957",
+    "label": "Начало итальянских раскопок"
+   }
+  ],
+  "name_ja": "ヒエラポリス・パムッカレ",
   "region_ja": "エーゲ海地方",
   "era_ja": "Hellenistic · Roman · Byzantine",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "白い石灰棚、ローマ劇場、プルトンの門、聖フィリポの殉教記念堂まで、ヒエラポリス＝パムッカレを最新の料金・開場時間・アクセスとともに紹介します。",
+  "intro_ja": "カルシウムを豊富に含む温泉が長い年月をかけて築いた雪のように白い石灰棚の真上に、ローマ世界で名高い温泉保養都市ヒエラポリスがそびえています。劇場、記念碑的な門、冥界の神々に捧げられた洞窟、アナトリア最大級の古代墓地を備え、自然遺産と文化遺産の両方の価値をもつ場所です。1988年にユネスコ世界遺産に登録されました。",
+  "stats_ja": [
+   {
+    "value": "1988",
+    "label": "ユネスコ世界遺産登録（複合遺産）"
+   },
+   {
+    "value": "紀元前2世紀",
+    "label": "都市の創建"
+   },
+   {
+    "value": "1957",
+    "label": "イタリア隊の発掘開始"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 9,
   "featured": true
@@ -422,24 +548,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Milet",
   "region_de": "Ägäis",
   "era_de": "Ionisch · Persisch · Römisch",
-  "summary_de": "Die ionische Stadt, in der erste Philosophen wie Thales und Anaximandros geboren wurden.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Reiseführer zu Milet: Heimat des Thales, riesiges römisches Theater, Buleuterion und İlyas-Bey-Moschee, dazu Eintrittspreise, Öffnungszeiten und Anreise ab Didim.",
+  "intro_de": "Milet lag an der Mündung des Großen Mäander und liegt heute mitten in einer Ebene. Im archaischen Ägäisraum war es die mächtigste ionische Stadt und gründete Dutzende Kolonien vom Schwarzen Meer bis nach Ägypten. Hier versuchten Thales, Anaximander und Anaximenes erstmals, die Welt aus der Natur statt aus den Göttern zu erklären. Heute ist Milet eine weite, stille Stätte mit einem gewaltigen römischen Theater, Marmorstraßen und einer Moschee aus dem 15. Jahrhundert.",
+  "stats_de": [
+   {
+    "value": "494 v. Chr.",
+    "label": "Zerstörung durch die Perser"
+   },
+   {
+    "value": "~15.000",
+    "label": "Plätze im römischen Theater"
+   },
+   {
+    "value": "1899",
+    "label": "Beginn der großen deutschen Ausgrabungen"
+   }
+  ],
   "name_ru": "Милет",
   "region_ru": "Эгейский регион",
   "era_ru": "Ионийский · Персидский · Римский",
-  "summary_ru": "Ионийский город, где родились первые философы — Фалес и Анаксимандр.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Miletus",
+  "summary_ru": "Путеводитель по Милету: родина Фалеса, огромный римский театр, булевтерий и мечеть Ильяс-бея, а также цены на билеты, часы работы и дорога из Дидима.",
+  "intro_ru": "Милет стоял в устье Большого Меандра, а теперь оказался посреди равнины. Это был самый могущественный ионийский город архаической эпохи, основавший десятки колоний от Чёрного моря до Египта. Здесь Фалес, Анаксимандр и Анаксимен впервые попытались объяснить мир природными причинами, а не волей богов. Сегодня это просторное тихое место с огромным римским театром, мраморными улицами и мечетью XV века.",
+  "stats_ru": [
+   {
+    "value": "494 г. до н. э.",
+    "label": "Разрушен персами"
+   },
+   {
+    "value": "~15,000",
+    "label": "Вместимость римского театра"
+   },
+   {
+    "value": "1899",
+    "label": "Начало масштабных немецких раскопок"
+   }
+  ],
+  "name_ja": "ミレトス",
   "region_ja": "エーゲ海地方",
   "era_ja": "Ionian · Persian · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "タレスの故郷ミレトスの巨大なローマ劇場、ブレウテリオン、イルヤス・ベイ・モスク、料金・開場時間、ディディム周辺の行き方を紹介します。",
+  "intro_ja": "ミレトスは大メンデレス川の河口に築かれましたが、今は平野の真ん中に取り残されています。古拙期のエーゲ海でイオニア最強の都市として栄え、黒海からエジプトまで数十の植民市を建設しました。ここでタレス、アナクシマンドロス、アナクシメネスが、神々ではなく自然によって世界を説明しようと初めて試みました。現在は、巨大なローマ劇場、大理石の通り、15世紀のモスクが残る、広々と静かな遺跡です。",
+  "stats_ja": [
+   {
+    "value": "紀元前494年",
+    "label": "ペルシア軍による破壊"
+   },
+   {
+    "value": "~15,000",
+    "label": "ローマ劇場の収容人数"
+   },
+   {
+    "value": "1899",
+    "label": "ドイツ隊による本格発掘の開始"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 9,
   "featured": true
@@ -496,27 +664,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Sacred Way to Miletus"
    }
   ],
-  "name_de": "Didyma",
+  "name_de": "Apollontempel von Didyma",
   "region_de": "Ägäis",
   "era_de": "Ionisch · Hellenistisch",
-  "summary_de": "Ein berühmtes Orakelzentrum mit einem riesigen Apollo-Tempel.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Дидим",
+  "summary_de": "Reiseführer zum Apollontempel von Didyma: berühmtes antikes Orakel, riesige Säulen, Adyton und Medusenhaupt, dazu Eintrittspreise, Abendöffnungen und Anreise.",
+  "intro_de": "Zwischen den Häusern des Viertels Hisar in Didim erhebt sich der Apollontempel, neben Delphi eines der am meisten verehrten Orakel der griechischen Welt. Durch eine Heilige Straße mit Milet verbunden, zählt der hellenistische Tempel des Heiligtums mit seinen fast 20 Meter hohen Säulen und einem dachlosen Innenhof zu den größten Tempeln der Antike. Trotz jahrhundertelanger Bauarbeiten wurde er nie fertiggestellt.",
+  "stats_de": [
+   {
+    "value": "ca. 300 v. Chr.",
+    "label": "Beginn des hellenistischen Tempels"
+   },
+   {
+    "value": "~19.7 m",
+    "label": "Durchschnittliche Höhe der Säulen"
+   },
+   {
+    "value": "~16 km",
+    "label": "Heilige Straße nach Milet"
+   }
+  ],
+  "name_ru": "Храм Аполлона в Дидимах",
   "region_ru": "Эгейский регион",
   "era_ru": "Ионийский · Эллинистический",
-  "summary_ru": "Знаменитый оракульный центр с огромным храмом Аполлона.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Temple of Apollo at Didyma",
+  "summary_ru": "Путеводитель по храму Аполлона в Дидимах: знаменитый античный оракул, гигантские колонны, адитон и голова Медузы, а также цены, ночные посещения и дорога.",
+  "intro_ru": "Храм Аполлона, возвышающийся среди домов квартала Хисар в Дидиме, был, наряду с Дельфами, одним из самых почитаемых оракулов греческого мира. Эллинистический храм святилища, связанного с Милетом священной дорогой, с колоннами высотой почти 20 метров и внутренним двором без крыши, относится к числу крупнейших храмов античности. Несмотря на века строительства, он так и не был завершён.",
+  "stats_ru": [
+   {
+    "value": "ок. 300 г. до н. э.",
+    "label": "Начало эллинистического храма"
+   },
+   {
+    "value": "~19,7 m",
+    "label": "Средняя высота колонн"
+   },
+   {
+    "value": "~16 km",
+    "label": "Священная дорога до Милета"
+   }
+  ],
+  "name_ja": "ディディマのアポロン神殿",
   "region_ja": "エーゲ海地方",
   "era_ja": "Ionian · Hellenistic",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "ディディマのアポロン神殿を案内。有名な古代の神託所、巨大な円柱、アディトン、メドゥーサの頭、入場料、夜間見学、アクセスを紹介します。",
+  "intro_ja": "ディディムのヒサル地区の家々のあいだにそびえるアポロン神殿は、デルフォイと並ぶギリシア世界で最も崇敬された神託所の一つでした。聖なる道でミレトスと結ばれたこの聖域のヘレニズム時代の神殿は、高さ約20 mの円柱と屋根のない内庭をもち、古代最大級の神殿の一つに数えられます。何世紀にもわたる工事にもかかわらず、完成することはありませんでした。",
+  "stats_ja": [
+   {
+    "value": "紀元前300年ごろ",
+    "label": "ヘレニズム時代の神殿に着工"
+   },
+   {
+    "value": "約19.7 m",
+    "label": "円柱の平均の高さ"
+   },
+   {
+    "value": "約16 km",
+    "label": "ミレトスへの聖なる道"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 6,
   "featured": true
@@ -658,24 +868,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Priene",
   "region_de": "Ägäis",
   "era_de": "Hellenistisch · Römisch",
-  "summary_de": "Bekannt als das \"Pompeji Anatoliens\".",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Reiseführer zum antiken Priene: Athenatempel, Ratshaus und Theater, die Geschichte einer hellenistischen Stadt mit Rasterplan, aktuelle Preise, Öffnungszeiten, Anreise.",
+  "intro_de": "Terrassenförmig am Südhang des Dilek-Gebirges (des antiken Mykale) angelegt, ist Priene eine kleine, aber bemerkenswert geordnete ionische Stadt mit Blick auf die Ebene des Büyük Menderes. Mit ihren sich rechtwinklig kreuzenden Straßen, einem Athenatempel, der den Namen Alexanders des Großen trägt, und einem fast vollständig erhaltenen Ratshaus ist sie eines der besterhaltenen Beispiele hellenistischer Stadtplanung. Daher rührt der oft verwendete Name für diese stille Stätte zwischen Pinien: das „Pompeji Anatoliens“.",
+  "stats_de": [
+   {
+    "value": "Mitte 4. Jh. v. Chr.",
+    "label": "Gründung der heutigen Stadt"
+   },
+   {
+    "value": "334 v. Chr.",
+    "label": "Besuch Alexanders des Großen"
+   },
+   {
+    "value": "~500–700",
+    "label": "Sitzplätze im Ratshaus"
+   }
+  ],
   "name_ru": "Приена",
   "region_ru": "Эгейский регион",
   "era_ru": "Эллинистический · Римский",
-  "summary_ru": "Известен как \"Помпеи Анатолии\".",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Priene",
+  "summary_ru": "Путеводитель по древней Приене: храм Афины, булевтерий и театр, история эллинистического города с регулярной планировкой, цены, часы работы и дорога.",
+  "intro_ru": "Террасами поднимающаяся по южному склону гор Дилек (античная Микале), Приена — небольшой, но удивительно упорядоченный ионийский город над равниной Большого Мендереса. Улицы пересекаются под прямым углом, храм Афины носит имя Александра Македонского, а булевтерий сохранился почти целиком; это один из лучше всего сохранившихся образцов эллинистической градостроительной планировки. Поэтому этот тихий объект среди сосен часто называют «Помпеями Анатолии».",
+  "stats_ru": [
+   {
+    "value": "Середина IV в. до н. э.",
+    "label": "Основание нынешнего города"
+   },
+   {
+    "value": "334 г. до н. э.",
+    "label": "Посещение Александра Македонского"
+   },
+   {
+    "value": "~500–700",
+    "label": "Мест в булевтерии"
+   }
+  ],
+  "name_ja": "プリエネ",
   "region_ja": "エーゲ海地方",
   "era_ja": "Hellenistic · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "古代都市プリエネを案内。アテナ神殿、評議会場、劇場、碁盤目状に設計されたヘレニズム都市の歴史、最新の料金、開場時間、アクセスを紹介します。",
+  "intro_ja": "ディレク山脈（古代のミュカレ）の南斜面に段状に築かれたプリエネは、小さいながらも驚くほど整然としたイオニアの都市で、ビュユク・メンデレス川の平野を見下ろします。直角に交わる街路、アレクサンドロス大王の名を刻んだアテナ神殿、ほぼ完全に残る評議会場を備え、ヘレニズム時代の都市計画の最もよく保存された例の一つです。松林に囲まれたこの静かな遺跡が、しばしば「アナトリアのポンペイ」と呼ばれるゆえんです。",
+  "stats_ja": [
+   {
+    "value": "紀元前4世紀半ば",
+    "label": "現在の都市の建設"
+   },
+   {
+    "value": "紀元前334年",
+    "label": "アレクサンドロス大王の訪問"
+   },
+   {
+    "value": "約500〜700",
+    "label": "評議会場の席数"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 7,
   "featured": true
@@ -735,27 +987,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Seating capacity of the Hellenistic theatre"
    }
   ],
-  "name_de": "Assos",
+  "name_de": "Assos (Behramkale)",
   "region_de": "Ägäis",
   "era_de": "Griechisch · Römisch",
-  "summary_de": "Die antike Hafenstadt, in der Aristoteles seine Philosophieschule gründete.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Ассос",
+  "summary_de": "Reiseführer zu Assos: der archaische dorische Athenatempel, Aristoteles' Jahre in Assos, Theater, Agora und Mauern; Geschichte, Tickets, Zeiten und Anreise.",
+  "intro_de": "Unmittelbar gegenüber der Insel Lesbos, auf einem rund 238 Meter aus dem Meer aufragenden Vulkanfelsen, besitzt Assos den einzigen archaischen dorischen Tempel Anatoliens. Aristoteles lebte nachweislich nach 348 v. Chr. in der Stadt. Heute teilen sich die Steinhäuser des Dorfes Behramkale, eine osmanische Moschee und die antiken Überreste denselben Hang.",
+  "stats_de": [
+   {
+    "value": "348 v. Chr.",
+    "label": "Aristoteles kommt nach Assos"
+   },
+   {
+    "value": "~238 m",
+    "label": "Höhe der Akropolis über dem Meer"
+   },
+   {
+    "value": "~5.000",
+    "label": "Sitzplätze des hellenistischen Theaters"
+   }
+  ],
+  "name_ru": "Ассос (Бехрамкале)",
   "region_ru": "Эгейский регион",
   "era_ru": "Греческий · Римский",
-  "summary_ru": "Античный портовый город, где Аристотель основал свою философскую школу.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Assos (Behramkale)",
+  "summary_ru": "Путеводитель по Ассосу: архаический дорический храм Афины, годы Аристотеля в Ассосе, театр, агора и стены; история, билеты, часы работы и транспорт.",
+  "intro_ru": "Прямо напротив острова Лесбос, на вулканической скале, поднимающейся из моря примерно на 238 метров, в Ассосе стоит единственный в Анатолии архаический дорический храм. Известно, что после 348 года до н. э. в городе жил Аристотель. Сегодня каменные дома деревни Бехрамкале, османская мечеть и античные остатки делят один и тот же склон.",
+  "stats_ru": [
+   {
+    "value": "348 г. до н. э.",
+    "label": "Аристотель прибывает в Ассос"
+   },
+   {
+    "value": "~238 м",
+    "label": "Высота акрополя над уровнем моря"
+   },
+   {
+    "value": "~5 000",
+    "label": "Вместимость эллинистического театра"
+   }
+  ],
+  "name_ja": "アッソス（ベフラムカレ）",
   "region_ja": "エーゲ海地方",
   "era_ja": "Greek · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "アッソスの案内。古拙期のドーリス式アテナ神殿、アリストテレスの滞在、劇場、アゴラ、城壁、歴史、料金、開場時間、アクセスを紹介します。",
+  "intro_ja": "レスボス島の真向かい、海から約238メートルそびえる火山岩の上にあるアッソスには、アナトリアで唯一の古拙期のドーリス式神殿が残っています。アリストテレスは紀元前348年以降、この都市に暮らしたことが知られています。現在は、ベフラムカレ村の石造りの家々、オスマン時代のモスク、古代の遺構が同じ斜面に並んでいます。",
+  "stats_ja": [
+   {
+    "value": "紀元前348年",
+    "label": "アリストテレスがアッソスに到着"
+   },
+   {
+    "value": "~238 m",
+    "label": "アクロポリスの海抜"
+   },
+   {
+    "value": "~5,000",
+    "label": "ヘレニズム時代の劇場の収容人数"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 3,
   "featured": false
@@ -1300,24 +1594,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Troja",
   "region_de": "Marmara",
   "era_de": "Bronzezeit · Hethitisch · Griechisch",
-  "summary_de": "Die legendäre Stadt, die in Homers Ilias verewigt wurde.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Troja bei Çanakkale: der neunschichtige Hügel, Homers Ilias, das Troja-Museum – mit aktuellen Eintrittspreisen, Öffnungszeiten und Anreise.",
+  "intro_de": "Über der südlichen Mündung der Dardanellen birgt der Hügel von Hisarlık rund fünftausend Jahre übereinander errichteter Städte. In Troja, durch Homers Ilias weltberühmt geworden, gehen Sie von bronzezeitlichen Mauern bis zu einem römischen Theater und runden die Geschichte anschließend im benachbarten Troja-Museum ab.",
+  "stats_de": [
+   {
+    "value": "ca. 2920 v. Chr.",
+    "label": "Erste Siedlung (Troja I)"
+   },
+   {
+    "value": "9",
+    "label": "Hauptsiedlungsschichten"
+   },
+   {
+    "value": "1871",
+    "label": "Schliemanns erste Grabung"
+   }
+  ],
   "name_ru": "Троя",
   "region_ru": "Мраморноморский регион",
   "era_ru": "Бронзовый век · Хеттский · Греческий",
-  "summary_ru": "Легендарный город, увековеченный в \"Илиаде\" Гомера.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Troy",
+  "summary_ru": "Троя близ Чанаккале: девятислойный холм, «Илиада» Гомера, Музей Трои, а также актуальная стоимость входа, часы работы и как добраться.",
+  "intro_ru": "Холм Гиссарлык, возвышающийся над южным входом в Дарданеллы, хранит около пяти тысяч лет городов, построенных один поверх другого. В Трое, прославленной «Илиадой» Гомера, можно пройти от стен бронзового века до римского театра, а затем завершить рассказ в расположенном рядом Музее Трои.",
+  "stats_ru": [
+   {
+    "value": "ок. 2920 г. до н. э.",
+    "label": "Первое поселение (Троя I)"
+   },
+   {
+    "value": "9",
+    "label": "Основных слоёв поселений"
+   },
+   {
+    "value": "1871",
+    "label": "Первые раскопки Шлимана"
+   }
+  ],
+  "name_ja": "トロイ",
   "region_ja": "マルマラ地方",
   "era_ja": "Bronze Age · Hittite · Greek",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "チャナッカレ近郊のトロイ。九つの地層をもつ丘、ホメロスの『イリアス』、トロイ博物館と、最新の入場料・開場時間・アクセスを紹介します。",
+  "intro_ja": "ダーダネルス海峡の南の入口を見下ろすヒサルルクの丘には、約5千年にわたって重なり合った都市の跡が眠っています。ホメロスの『イリアス』で世界的に知られるトロイでは、青銅器時代の城壁からローマ時代の劇場までを歩き、隣接するトロイ博物館で物語を締めくくることができます。",
+  "stats_ja": [
+   {
+    "value": "紀元前2920年頃",
+    "label": "最初の集落（トロイI）"
+   },
+   {
+    "value": "9",
+    "label": "主な居住層の数"
+   },
+   {
+    "value": "1871",
+    "label": "シュリーマンの最初の発掘"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 9,
   "featured": true
@@ -1381,24 +1717,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Historische Halbinsel Istanbul",
   "region_de": "Marmara",
   "era_de": "Griechisch · Römisch · Byzantinisch · Osmanisch",
-  "summary_de": "Geschichtete Geschichte vom byzantinischen Konstantinopel zum osmanischen Istanbul.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Die historischen Stätten Istanbuls: Hagia Sophia, Blaue Moschee, Topkapı-Palast, Zisterne, Süleymaniye und Landmauern – mit Tickets und Tipps.",
+  "intro_de": "Umschlossen vom Goldenen Horn, dem Bosporus und dem Marmarameer war diese Halbinsel rund 1.600 Jahre lang zuerst die Hauptstadt des Oströmischen Reiches und dann die der Osmanen. Von der Kuppel der Hagia Sophia bis zur Silhouette der Süleymaniye, von den Höfen des Topkapı bis zu den Türmen der Landmauern: Das von der UNESCO als „Historische Stätten Istanbuls“ geschützte Gebiet ist keine einzelne Stätte, sondern eine lebendige Stadt, die man am besten zu Fuß erkundet.",
+  "stats_de": [
+   {
+    "value": "ca. 660 v. Chr.",
+    "label": "Gründung von Byzantion (Überlieferung)"
+   },
+   {
+    "value": "330",
+    "label": "Einweihung Konstantinopels"
+   },
+   {
+    "value": "1453",
+    "label": "Osmanische Eroberung"
+   }
+  ],
   "name_ru": "Исторический полуостров Стамбула",
   "region_ru": "Мраморноморский регион",
   "era_ru": "Греческий · Римский · Византийский · Османский",
-  "summary_ru": "Многослойная история от византийского Константинополя до османского Стамбула.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Historic Peninsula of Istanbul",
+  "summary_ru": "Исторические районы Стамбула: Айя-София, Голубая мечеть, дворец Топкапы, цистерна Базилика, Сулеймание и Сухопутные стены, с билетами и советами.",
+  "intro_ru": "Этот полуостров, омываемый Золотым Рогом, Босфором и Мраморным морем, около 1600 лет был столицей сначала Восточной Римской империи, а затем османов. От купола Айя-Софии до силуэта Сулеймание, от дворов Топкапы до башен Сухопутных стен: территория, которую ЮНЕСКО охраняет как «Исторические районы Стамбула», — это не один памятник, а живой город, который лучше всего осматривать пешком.",
+  "stats_ru": [
+   {
+    "value": "ок. 660 г. до н. э.",
+    "label": "Основание Византия (по преданию)"
+   },
+   {
+    "value": "330",
+    "label": "Торжественное открытие Константинополя"
+   },
+   {
+    "value": "1453",
+    "label": "Османское завоевание"
+   }
+  ],
+  "name_ja": "イスタンブール歴史地区",
   "region_ja": "マルマラ地方",
   "era_ja": "Greek · Roman · Byzantine · Ottoman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "アヤソフィア、ブルーモスク、トプカプ宮殿、地下宮殿、スュレイマニエ、テオドシウスの城壁を、入場券と見学のコツとともに紹介します。",
+  "intro_ja": "金角湾、ボスポラス海峡、マルマラ海に囲まれたこの半島は、約1,600年にわたって、最初は東ローマ帝国の、のちにオスマン帝国の首都でした。アヤソフィアのドームからスュレイマニエのスカイライン、トプカプ宮殿の中庭から城壁の塔まで、ユネスコが「イスタンブール歴史地区」として保護するこの一帯は、一つの遺跡ではなく、歩いてめぐるのが最もふさわしい生きた都市です。",
+  "stats_ja": [
+   {
+    "value": "紀元前660年頃",
+    "label": "ビュザンティオン創建（伝承）"
+   },
+   {
+    "value": "330",
+    "label": "コンスタンティノポリス開都"
+   },
+   {
+    "value": "1453",
+    "label": "オスマン帝国による征服"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 9,
   "featured": true
@@ -1697,24 +2075,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Aspendos",
   "region_de": "Mittelmeer",
   "era_de": "Griechisch · Römisch",
-  "summary_de": "Das am besten erhaltene antike römische Theater der Welt.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Reiseführer zu Aspendos: das besterhaltene römische Theater der Welt, der Aquädukt mit Druckleitung, Stadtgeschichte, aktuelle Eintrittspreise, Zeiten und Anreise.",
+  "intro_de": "Auf niedrigen Hügeln über dem Köprüçay, dem antiken Eurymedon, gelegen, war Aspendos eine der reichsten Städte Pamphyliens. Sein unter Marc Aurel erbautes Theater besitzt noch ein in voller Höhe aufrecht stehendes Bühnenhaus und zählt zu den besterhaltenen Theatern der Antike; bis heute finden hier Opern- und Ballettaufführungen statt. Nördlich der Stadt gehören die Bögen und Druckürme des Aquädukts zu den eindrucksvollsten Leistungen römischer Ingenieurkunst in Anatolien.",
+  "stats_de": [
+   {
+    "value": "AD 161–180",
+    "label": "Bau des Theaters"
+   },
+   {
+    "value": "~96 m",
+    "label": "Durchmesser des Zuschauerraums"
+   },
+   {
+    "value": "1994",
+    "label": "Erstes Opern- und Ballettfestival"
+   }
+  ],
   "name_ru": "Аспендос",
   "region_ru": "Средиземноморье",
   "era_ru": "Греческий · Римский",
-  "summary_ru": "Лучше всего сохранившийся античный римский театр в мире.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Aspendos",
+  "summary_ru": "Путеводитель по Аспендосу: лучше всего сохранившийся римский театр в мире, акведук с сифоном, история города, цены на вход, часы работы и дорога.",
+  "intro_ru": "Аспендос лежит на невысоких холмах над Кёпрючаем, древним Эвримедонтом, и был одним из богатейших городов Памфилии. Его театр, построенный при Марке Аврелии, сохранил сценическое здание во всю высоту и считается одним из лучше всего сохранившихся театров античности; в нём до сих пор ставят оперу и балет. К северу от города арки и сифонные башни акведука — одно из самых впечатляющих достижений римской инженерии в Анатолии.",
+  "stats_ru": [
+   {
+    "value": "161–180 гг. н. э.",
+    "label": "Строительство театра"
+   },
+   {
+    "value": "~96 m",
+    "label": "Диаметр зрительской части"
+   },
+   {
+    "value": "1994",
+    "label": "Первый фестиваль оперы и балета"
+   }
+  ],
+  "name_ja": "アスペンドス",
   "region_ja": "地中海地方",
   "era_ja": "Greek · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "アスペンドスのガイド。世界で最も保存状態のよいローマ劇場、サイフォン式水道橋、都市の歴史、最新の入場料、開場時間、アクセスを紹介します。",
+  "intro_ja": "アスペンドスは、古代のエウリュメドン川にあたるキョプリュチャイ川を見下ろす低い丘の上にあり、パンフィリア地方で最も豊かな都市の一つでした。マルクス・アウレリウス帝の時代に建てられた劇場は、舞台建物が当時の高さのまま立っており、古代劇場で最も保存状態のよいものの一つです。今もオペラやバレエが上演されています。都市の北にある水道橋のアーチとサイフォン塔は、アナトリアにおけるローマの土木技術の最も印象的な成果の一つです。",
+  "stats_ja": [
+   {
+    "value": "紀元後161〜180年",
+    "label": "劇場の建設時期"
+   },
+   {
+    "value": "~96 m",
+    "label": "客席の直径"
+   },
+   {
+    "value": "1994",
+    "label": "最初のオペラ・バレエ音楽祭"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 6,
   "featured": true
@@ -1777,24 +2197,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Patara",
   "region_de": "Mittelmeer",
   "era_de": "Lykisch · Römisch",
-  "summary_de": "Hauptstadt der Lykischen Liga und Geburtsort des Weihnachtsmanns.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Patara in Kaş, Antalya: Hauptstadt des Lykischen Bundes. Versammlungshalle, Leuchtturm, Triumphbogen, Tradition des Heiligen Nikolaus, Tickets, Zeiten, Anreise.",
+  "intro_de": "Dort gegründet, wo der Fluss Eşen ins Meer mündet, neben einem langen Strand und Sanddünen, war Patara in der Antike Lykiens wichtigster Hafen und die Hauptstadt des Lykischen Bundes. Die Stadt besitzt die Versammlungshalle, in der der Bund tagte, den Leuchtturm des Nero, einen Triumphbogen und Thermen; sie ist zudem als Geburtsort des Heiligen Nikolaus bekannt.",
+  "stats_de": [
+   {
+    "value": "13. Jh. v. Chr.",
+    "label": "In hethitischen Texten genannt"
+   },
+   {
+    "value": "23",
+    "label": "Städte im Lykischen Bund"
+   },
+   {
+    "value": "3 Stimmen",
+    "label": "Gewicht Pataras im Bund"
+   }
+  ],
   "name_ru": "Патара",
   "region_ru": "Средиземноморье",
   "era_ru": "Ликийский · Римский",
-  "summary_ru": "Столица Ликийского союза и родина Деда Мороза.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Patara",
+  "summary_ru": "Патара в Каше (Анталья): столица Ликийского союза. Зал собраний, маяк, триумфальная арка, предание о Святом Николае, билеты, часы работы и дорога.",
+  "intro_ru": "Патара, основанная там, где река Эшен впадает в море, рядом с длинным пляжем и песчаными дюнами, была в древности главной гаванью Ликии и столицей Ликийского союза. В городе сохранились зал, где заседал Союз, маяк Нерона, триумфальная арка и бани; его помнят и как место рождения Святого Николая.",
+  "stats_ru": [
+   {
+    "value": "XIII в. до н. э.",
+    "label": "Упоминается в хеттских текстах"
+   },
+   {
+    "value": "23",
+    "label": "Городов в Ликийском союзе"
+   },
+   {
+    "value": "3 голоса",
+    "label": "Вес Патары в Союзе"
+   }
+  ],
+  "name_ja": "パタラ",
   "region_ja": "地中海地方",
   "era_ja": "Lycian · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "アンタルヤ県カシュのパタラ。リキア同盟の首都で、議事堂、灯台、凱旋門、聖ニコラオス伝承、料金・開場時間・行き方を紹介します。",
+  "intro_ja": "エシェン川が海に注ぐ場所、長い浜辺と砂丘のそばに築かれたパタラは、古代にはリキアの主要な港であり、リキア同盟の首都でした。都市には、同盟が会議を開いた議事堂、ネロの灯台、凱旋門、浴場があります。また、聖ニコラオスの生誕地としても記憶されています。",
+  "stats_ja": [
+   {
+    "value": "紀元前13世紀",
+    "label": "ヒッタイトの文書に登場"
+   },
+   {
+    "value": "23",
+    "label": "リキア同盟の都市数"
+   },
+   {
+    "value": "3票",
+    "label": "同盟におけるパタラの票数"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 6,
   "featured": false
@@ -1857,24 +2319,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Xanthos",
   "region_de": "Mittelmeer",
   "era_de": "Lykisch · Persisch · Römisch",
-  "summary_de": "Hauptstadt der lykischen Zivilisation.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Ксантос",
+  "summary_de": "Xanthos-Führer: Geschichte der lykischen Hauptstadt, Harpyien- und Nereidenmonument, Inschriftenpfeiler, Eintrittspreise, Zeiten und kombinierte Route mit Letoon.",
+  "intro_de": "Auf zwei Hügeln über dem Eşen-Tal gegründet, war Xanthos die größte Stadt Lykiens und Hauptstadt des Lykischen Bundes. Mit seinen Pfeilergräbern, der längsten lykischen Inschrift und dem heute in London stehenden Nereidenmonument besitzt es die eigenwilligste Grabarchitektur Anatoliens. 1988 wurde es zusammen mit dem Heiligtum Letoon, 4 km weiter südlich, in die UNESCO-Welterbeliste eingetragen.",
+  "stats_de": [
+   {
+    "value": "1988",
+    "label": "UNESCO-Welterbe (mit Letoon)"
+   },
+   {
+    "value": "8. Jh. v. Chr.",
+    "label": "Älteste bekannte Siedlungsspuren"
+   },
+   {
+    "value": "42 v. Chr.",
+    "label": "Belagerung durch Brutus"
+   }
+  ],
+  "name_ru": "Ксанф",
   "region_ru": "Средиземноморье",
   "era_ru": "Ликийский · Персидский · Римский",
-  "summary_ru": "Столица ликийской цивилизации.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Xanthos",
+  "summary_ru": "Путеводитель по Ксанфу: история столицы Ликии, памятники Гарпий и Нереид, Надписанный столб, цены, часы работы и общий маршрут с Летооном.",
+  "intro_ru": "Ксанф, основанный на двух холмах над долиной Эшен, был крупнейшим городом Ликии и столицей Ликийского союза. Со своими гробницами на столбах, самой длинной ликийской надписью и Нереидным памятником, который теперь находится в Лондоне, он хранит самую своеобразную гробничную архитектуру Анатолии. В 1988 году он был внесён в список Всемирного наследия ЮНЕСКО вместе со святилищем Летоон, расположенным в 4 км к югу.",
+  "stats_ru": [
+   {
+    "value": "1988",
+    "label": "Всемирное наследие ЮНЕСКО (вместе с Летооном)"
+   },
+   {
+    "value": "VIII в. до н. э.",
+    "label": "Древнейшие известные следы поселения"
+   },
+   {
+    "value": "42 г. до н. э.",
+    "label": "Осада Брута"
+   }
+  ],
+  "name_ja": "クサントス",
   "region_ja": "地中海地方",
   "era_ja": "Lycian · Persian · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "リキアの首都クサントスの歴史、ハルピュイアの墓、ネレイデスの記念碑、碑文柱、最新の料金・開場時間、レトオンとの周遊を紹介します。",
+  "intro_ja": "エシェン川の谷を見下ろす二つの丘に築かれたクサントスは、リキア最大の都市であり、リキア同盟の首都でした。柱状墓、最長のリキア語碑文、現在ロンドンにあるネレイデスの記念碑をそなえ、アナトリアで最も個性的な墓建築を伝えています。1988年には、南へ4 km離れたレトオンの聖域とともにユネスコ世界遺産に登録されました。",
+  "stats_ja": [
+   {
+    "value": "1988",
+    "label": "ユネスコ世界遺産登録（レトオンとともに）"
+   },
+   {
+    "value": "紀元前8世紀",
+    "label": "知られる最古の居住の痕跡"
+   },
+   {
+    "value": "紀元前42年",
+    "label": "ブルートゥスによる包囲"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 8,
   "featured": true
@@ -1938,24 +2442,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Side",
   "region_de": "Mittelmeer",
   "era_de": "Griechisch · Römisch · Byzantinisch",
-  "summary_de": "Die romantischste antike Stadt am Meer mit den Tempeln von Apollo und Athena.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Reiseführer zur antiken Stadt Side: Tempel des Apollon und der Athena, Theater, Museum von Side, Geschichte einer pamphylischen Hafenstadt, Preise, Zeiten, Anreise.",
+  "intro_de": "Side ist eine antike Hafenstadt auf einer schmalen Halbinsel, die an der pamphylischen Küste ins Meer ragt. Von den Landmauern führt eine Säulenstraße an Agoren und einem riesigen Theater vorbei zu den Tempeln des Apollon und der Athena an der Spitze der Halbinsel. Die antike Stadt lebt heute Seite an Seite mit einem Urlaubsort, und das Wandern zwischen den Ruinen und der Sonnenuntergang hinter den Tempelsäulen gehören zum Erlebnis Side.",
+  "stats_de": [
+   {
+    "value": "7. Jh. v. Chr.",
+    "label": "Gegründet von Siedlern aus Kyme"
+   },
+   {
+    "value": "~15,000",
+    "label": "Ungefähres Fassungsvermögen des Theaters"
+   },
+   {
+    "value": "1947",
+    "label": "Beginn der Ausgrabungen"
+   }
+  ],
   "name_ru": "Сиде",
   "region_ru": "Средиземноморье",
   "era_ru": "Греческий · Римский · Византийский",
-  "summary_ru": "Самый романтичный античный город у моря с храмами Аполлона и Афины.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Side",
+  "summary_ru": "Путеводитель по древнему Сиде: храмы Аполлона и Афины, театр, Музей Сиде, история памфилийского порта, цены на вход, часы работы, транспорт.",
+  "intro_ru": "Сиде — древний портовый город на узком полуострове, вдающемся в море вдоль берега Памфилии. От городских стен улица с колоннадой ведёт мимо агор и огромного театра к храмам Аполлона и Афины на оконечности полуострова. Сегодня древний город соседствует с курортным, и прогулки среди руин и закат за колоннами храма стали частью впечатлений от Сиде.",
+  "stats_ru": [
+   {
+    "value": "VII в. до н. э.",
+    "label": "Основан переселенцами из Кимы"
+   },
+   {
+    "value": "~15 000",
+    "label": "Примерная вместимость театра"
+   },
+   {
+    "value": "1947",
+    "label": "Начало раскопок"
+   }
+  ],
+  "name_ja": "シデ",
   "region_ja": "地中海地方",
   "era_ja": "Greek · Roman · Byzantine",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "シデ遺跡のガイド。アポロンとアテナの神殿、劇場、シデ博物館、パンフィリアの港湾都市の歴史、最新の料金、開場時間、アクセスを紹介します。",
+  "intro_ja": "シデは、パンフィリア地方の海岸に沿って海へ伸びる細い半島に築かれた古代の港湾都市です。陸側の城壁から、列柱の通りがアゴラや巨大な劇場の前を通り、半島の先端にあるアポロンとアテナの神殿へと続いています。古代都市は今、リゾートの町と隣り合って生きており、遺跡のあいだを歩き、神殿の柱の向こうに沈む夕日を眺めることが、シデの楽しみの一つです。",
+  "stats_ja": [
+   {
+    "value": "紀元前7世紀",
+    "label": "キュメからの入植者により創建"
+   },
+   {
+    "value": "~15,000",
+    "label": "劇場のおおよその収容人数"
+   },
+   {
+    "value": "1947",
+    "label": "発掘の開始"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 7,
   "featured": true
@@ -2016,24 +2562,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Termessos",
   "region_de": "Mittelmeer",
   "era_de": "Pisidisch",
-  "summary_de": "Eine Bergstadt, die selbst Alexander der Große nicht erobern konnte.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Термесс",
+  "summary_de": "Termessos bei Antalya: die pisidische Bergstadt, die Alexander nie einnahm. Theater, Nekropole, erste Grabungssaison, Tickets, Zeiten und Anfahrt.",
+  "intro_de": "Termessos liegt rund tausend Meter über dem Meer an den Hängen des Güllük Dağı und gehört zu den besterhaltenen und am wenigsten ausgegrabenen antiken Städten Anatoliens. Inmitten von Kiefern- und Eichenwald erzählen ein Theater, das sich an nackten Fels lehnt, Tempel und Tausende von Gräbern von einem zähen Bergvolk, das seine Unabhängigkeit über Jahrhunderte hütete.",
+  "stats_de": [
+   {
+    "value": "333 v. Chr.",
+    "label": "Belagerung durch Alexander"
+   },
+   {
+    "value": "~1.050 m",
+    "label": "Höhe der Stadt"
+   },
+   {
+    "value": "1.665 m",
+    "label": "Gipfel des Güllük Dağı"
+   }
+  ],
+  "name_ru": "Термессос",
   "region_ru": "Средиземноморье",
   "era_ru": "Писидийский",
-  "summary_ru": "Горный город, который не смог завоевать даже Александр Македонский.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Termessos",
+  "summary_ru": "Термессос близ Анталии: горный писидийский город, который не взял Александр. Театр, некрополь, первый сезон раскопок, билеты, часы работы и дорога.",
+  "intro_ru": "Термессос стоит на склонах горы Гюллюк примерно на тысяче метров над уровнем моря и относится к наиболее хорошо сохранившимся и наименее раскопанным древним городам Анатолии. Среди сосново-дубового леса театр, прислонённый к голой скале, храмы и тысячи гробниц рассказывают о суровом горном народе, веками оберегавшем свою независимость.",
+  "stats_ru": [
+   {
+    "value": "333 г. до н. э.",
+    "label": "Осада Александра"
+   },
+   {
+    "value": "~1 050 м",
+    "label": "Высота города"
+   },
+   {
+    "value": "1 665 м",
+    "label": "Вершина горы Гюллюк"
+   }
+  ],
+  "name_ja": "テルメッソス",
   "region_ja": "地中海地方",
   "era_ja": "Pisidian",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "アンタルヤ近郊のテルメッソス。アレクサンドロスも攻略できなかったピシディアの山上都市を、劇場、墓地、料金、開場時間、アクセスとともに紹介します。",
+  "intro_ja": "テルメッソスは、標高およそ1,000メートルのギュリュク山の斜面に築かれ、アナトリアで最も保存状態がよく、発掘がほとんど進んでいない古代都市の一つです。松とオークの森のなかに、むき出しの岩に寄りかかる劇場、神殿、3,000を超える墓が残り、何世紀も独立を守り抜いた屈強な山の民の姿を伝えています。",
+  "stats_ja": [
+   {
+    "value": "紀元前333年",
+    "label": "アレクサンドロスの包囲"
+   },
+   {
+    "value": "~1,050 m",
+    "label": "都市の標高"
+   },
+   {
+    "value": "1,665 m",
+    "label": "ギュリュク山の山頂"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 7,
   "featured": false
@@ -2096,24 +2684,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Perge",
   "region_de": "Mittelmeer",
   "era_de": "Hethitisch · Griechisch · Römisch",
-  "summary_de": "Die Stadt, durch die Alexander auf seinem anatolischen Feldzug zog.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Reiseführer zum antiken Perge bei Antalya: hellenistische Torürme, Säulenstraße, Stadion und Agora, dazu Geschichte, Eintrittspreise, Öffnungszeiten und Anreise.",
+  "intro_de": "Nur 17 km östlich von Antalya, unweit des einst Kestros genannten Flusses, war Perge eine der führenden Städte Pamphyliens. Ihre runden hellenistischen Torürme, eine Säulenstraße mit Wasserkanal in der Mitte und eines der am besten erhaltenen Stadien Anatoliens lassen den römischen Stadtplan Schritt für Schritt nachvollziehen. Die seit 1946 ununterbrochen ausgegrabene Stätte steht seit 2009 auf der Vorschlagsliste für das UNESCO-Welterbe.",
+  "stats_de": [
+   {
+    "value": "13. Jh. v. Chr.",
+    "label": "In hethitischen Texten als „Parha“ genannt"
+   },
+   {
+    "value": "1946",
+    "label": "Beginn der fortlaufenden Ausgrabungen"
+   },
+   {
+    "value": "2009",
+    "label": "UNESCO-Vorschlagsliste für das Welterbe"
+   }
+  ],
   "name_ru": "Перге",
   "region_ru": "Средиземноморье",
   "era_ru": "Хеттский · Греческий · Римский",
-  "summary_ru": "Город, через который прошёл Александр в своём анатолийском походе.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Perge",
+  "summary_ru": "Путеводитель по древнему Перге близ Анталии: эллинистические башни ворот, колоннадная улица, стадион и агора, а также история, цены, часы работы и дорога.",
+  "intro_ru": "Всего в 17 км к востоку от Анталии, рядом с рекой, которую когда-то называли Кестрос, Перге был одним из ведущих городов Памфилии. Круглые эллинистические башни ворот, колоннадная улица с водным каналом посередине и один из лучше всего сохранившихся стадионов Анатолии позволяют шаг за шагом прочесть план римского города. Раскопки здесь ведутся без перерыва с 1946 года, а с 2009 года объект входит в Предварительный список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "XIII в. до н. э.",
+    "label": "Назван «Парха» в хеттских текстах"
+   },
+   {
+    "value": "1946",
+    "label": "Начало непрерывных раскопок"
+   },
+   {
+    "value": "2009",
+    "label": "Предварительный список Всемирного наследия ЮНЕСКО"
+   }
+  ],
+  "name_ja": "ペルゲ",
   "region_ja": "地中海地方",
   "era_ja": "Hittite · Greek · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "アンタルヤ近郊の古代都市ペルゲを案内。ヘレニズム時代の城門塔、列柱道路、競技場、アゴラ、歴史、入場料、開場時間、アクセスを紹介します。",
+  "intro_ja": "アンタルヤの東わずか17 km、かつてケストロスと呼ばれた川の近くにあるペルゲは、パンフィリアを代表する都市の一つでした。丸いヘレニズム時代の城門塔、中央に水路を通した列柱道路、アナトリアで最も保存状態のよい競技場の一つによって、ローマ都市の構造を一歩ずつ読み解くことができます。1946年から途切れなく発掘が続けられ、2009年からユネスコ世界遺産の暫定リストに載っています。",
+  "stats_ja": [
+   {
+    "value": "紀元前13世紀",
+    "label": "ヒッタイトの文書で「パルハ」と記される"
+   },
+   {
+    "value": "1946",
+    "label": "継続的な発掘の開始"
+   },
+   {
+    "value": "2009",
+    "label": "ユネスコ世界遺産暫定リスト記載"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 7,
   "featured": true
@@ -2174,27 +2804,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "The saint's bones taken to Bari"
    }
   ],
-  "name_de": "Myra - Demre",
+  "name_de": "Myra und die Nikolauskirche",
   "region_de": "Mittelmeer",
   "era_de": "Lykisch · Römisch · Byzantinisch",
-  "summary_de": "Heimatstadt des Heiligen Nikolaus, bekannt als Weihnachtsmann.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Мира - Демре",
+  "summary_de": "Myras lykische Felsgräber, römisches Theater und die Nikolauskirche des echten Weihnachtsmanns in Demre: Geschichte, getrennte Tickets, Preise, Zeiten und Anreise.",
+  "intro_de": "Am nördlichen Rand von Demre liegt ein großes römisches Theater unter einer Felswand, in die haus- und tempelförmige Gräber gehauen sind: Das ist Myra, eine der mächtigsten Städte des Lykischen Bundes. Im Stadtzentrum ehrt die Nikolauskirche den Bischof von Myra, dessen Geschichte den Weihnachtsmann inspirierte. Die antike Stätte und die Kirche liegen etwa 2 km auseinander und erfordern getrennte Tickets.",
+  "stats_de": [
+   {
+    "value": "3 Stimmen",
+    "label": "Stimmrecht Myras im Lykischen Bund"
+   },
+   {
+    "value": "~11.000",
+    "label": "Sitzplätze des Theaters"
+   },
+   {
+    "value": "1087",
+    "label": "Die Gebeine des Heiligen werden nach Bari gebracht"
+   }
+  ],
+  "name_ru": "Мира и церковь Святого Николая",
   "region_ru": "Средиземноморье",
   "era_ru": "Ликийский · Римский · Византийский",
-  "summary_ru": "Родина Святого Николая, известного как Дед Мороз.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Myra and the Church of St Nicholas",
+  "summary_ru": "Ликийские скальные гробницы и римский театр Миры, церковь Святого Николая — настоящего Санта-Клауса — в Демре: история, отдельные билеты, цены, часы работы и транспорт.",
+  "intro_ru": "На северной окраине Демре большой римский театр стоит под утёсом, изрезанным гробницами с фасадами в виде домов и храмов: это Мира, один из самых могущественных городов Ликийского союза. В центре города церковь Святого Николая чтит епископа Миры, чья история вдохновила образ Санта-Клауса. Античный памятник и церковь находятся примерно в 2 км друг от друга, и билеты на них продаются отдельно.",
+  "stats_ru": [
+   {
+    "value": "3 голоса",
+    "label": "Голосов Миры в Ликийском союзе"
+   },
+   {
+    "value": "~11 000",
+    "label": "Вместимость театра"
+   },
+   {
+    "value": "1087",
+    "label": "Кости святого увезены в Бари"
+   }
+  ],
+  "name_ja": "ミラと聖ニコラオス教会",
   "region_ja": "地中海地方",
   "era_ja": "Lycian · Roman · Byzantine",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "デムレにあるミラのリュキア式岩窟墓とローマ劇場、本物のサンタクロースの聖ニコラオス教会を紹介。歴史、別々の入場券、料金、開場時間、アクセス。",
+  "intro_ja": "デムレの北のはずれには、家や神殿の正面をかたどった墓が刻まれた断崖の下に、大きなローマ劇場があります。リュキア連邦で最も力のあった都市の一つ、ミラです。町の中心にある聖ニコラオス教会は、サンタクロースの物語の源となったミラの司教をたたえています。古代遺跡と教会は約2 km離れており、入場券は別々です。",
+  "stats_ja": [
+   {
+    "value": "3票",
+    "label": "リュキア連邦でのミラの議決権"
+   },
+   {
+    "value": "~11,000",
+    "label": "劇場の収容人数"
+   },
+   {
+    "value": "1087",
+    "label": "聖人の遺骨がバーリへ運ばれた年"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 6,
   "featured": false
@@ -2256,24 +2928,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Sagalassos",
   "region_de": "Mittelmeer",
   "era_de": "Pisidisch · Römisch",
-  "summary_de": "Der Antoninus-Brunnen fließt noch!",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Sagalassos in Ağlasun bei Burdur: die erste Stadt Pisidiens. Antoninenbrunnen, Theater, Heroon, Grabungsgeschichte, Preise, Zeiten und Anfahrt.",
+  "intro_de": "Hoch am Hang des Taurus auf rund 1.500 Metern gegründet, war Sagalassos in römischer Zeit reich und mächtig genug, sich die erste Stadt Pisidiens zu nennen. Bauten, die ein großes Erdbeben unter der Erde begrub, treten dank der geduldigen Arbeit eines belgischen Grabungsteams wieder zutage; der wiedererrichtete Antoninenbrunnen ist heute das Wahrzeichen der Stadt.",
+  "stats_de": [
+   {
+    "value": "1.400–1.600 m",
+    "label": "Stadtterrassen"
+   },
+   {
+    "value": "~9.000",
+    "label": "Plätze im Theater"
+   },
+   {
+    "value": "3.500–5.000",
+    "label": "Einwohner im Lauf der Zeit"
+   }
+  ],
   "name_ru": "Сагалассос",
   "region_ru": "Средиземноморье",
   "era_ru": "Писидийский · Римский",
-  "summary_ru": "Фонтан Антонинов до сих пор течёт!",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Sagalassos",
+  "summary_ru": "Сагалассос в Ааласуне (Бурдур): первый город Писидии. Фонтан Антонинов, театр, героон, история раскопок, цены, часы работы и дорога.",
+  "intro_ru": "Сагалассос, основанный высоко на склонах Тавра, примерно на высоте 1500 метров, был в римское время настолько богат и могуществен, что называл себя первым городом Писидии. Памятники, погребённые землёй после великого землетрясения, вновь поднимаются благодаря терпеливой работе бельгийской экспедиции; восстановленный фонтан Антонинов стал символом города.",
+  "stats_ru": [
+   {
+    "value": "1,400–1,600 m",
+    "label": "Городские террасы"
+   },
+   {
+    "value": "~9,000",
+    "label": "Вместимость театра"
+   },
+   {
+    "value": "3,500–5,000",
+    "label": "Население в разные эпохи"
+   }
+  ],
+  "name_ja": "サガラッソス",
   "region_ja": "地中海地方",
   "era_ja": "Pisidian · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "ブルドゥル県アウラスンのサガラッソス。ピシディア第一の都市、アントニヌス泉、劇場、英雄廟、発掘の歴史、料金・開場時間・行き方を紹介します。",
+  "intro_ja": "サガラッソスは、タウロス山脈の斜面、標高約1,500メートルの高地に築かれ、ローマ時代には自らを「ピシディア第一の都市」と称するほど豊かで強大でした。大地震で土に埋もれた建造物が、ベルギー隊の根気強い作業によって再び姿を現しつつあります。再建されたアントニヌス泉は、今やこの都市の象徴です。",
+  "stats_ja": [
+   {
+    "value": "1,400–1,600 m",
+    "label": "都市のテラスの標高"
+   },
+   {
+    "value": "~9,000",
+    "label": "劇場の収容人数"
+   },
+   {
+    "value": "3,500–5,000",
+    "label": "時代ごとの人口"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 6,
   "featured": true
@@ -2737,24 +3451,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Çatalhöyük",
   "region_de": "Zentralanatolien",
   "era_de": "Neolithisch",
-  "summary_de": "Eine der ältesten bekannten städtischen Siedlungen der Welt.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Чатал-Хёюк",
+  "summary_de": "Çatalhöyük bei Çumra, Konya: über 9.000 Jahre alte jungsteinzeitliche Siedlung, Häuser mit Dacheinstieg, Wandmalereien, Grabungen, Eintritt, Zeiten und Anfahrt.",
+  "intro_de": "Zwei Hügel, die mitten aus der Konya-Ebene aufsteigen, verbergen eine der ältesten und größten frühen Ackerbausiedlungen, die man überhaupt kennt. In Çatalhöyük lebten Tausende Menschen in Lehmziegelhäusern, die Wand an Wand ohne Straßen dazwischen standen; man stieg über eine Leiter durch eine Öffnung im Dach ein und aus. Wandmalereien, Stierhörner und Bestattungen unter den Hausböden geben seltene Einblicke in die Vorstellungswelt der Jungsteinzeit. Seit 2012 steht die Stätte auf der UNESCO-Welterbeliste.",
+  "stats_de": [
+   {
+    "value": "7400 v. Chr.",
+    "label": "Erste Siedlung auf dem Osthügel"
+   },
+   {
+    "value": "18",
+    "label": "Jungsteinzeitliche Siedlungsschichten"
+   },
+   {
+    "value": "~20 m",
+    "label": "Höhe der Hügel über der Ebene"
+   }
+  ],
+  "name_ru": "Чатал-Хююк",
   "region_ru": "Центральная Анатолия",
   "era_ru": "Неолитический",
-  "summary_ru": "Одно из старейших известных городских поселений в мире.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Çatalhöyük",
+  "summary_ru": "Чатал-Хююк близ Чумры (Конья): неолитическое поселение возрастом более 9000 лет, дома со входом через крышу, фрески, раскопки, билеты, часы работы и дорога.",
+  "intro_ru": "Два кургана посреди Конийской равнины скрывают одно из древнейших и крупнейших известных земледельческих поселений ранней эпохи. В Чатал-Хююке тысячи людей жили в глинобитных домах, прижатых стена к стене, без улиц между ними, и входили и выходили по лестнице через отверстие в крыше. Настенные росписи, бычьи рога и захоронения под полами домов дают редкую возможность заглянуть в мышление неолита. С 2012 года объект входит в список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "7400 г. до н. э.",
+    "label": "Первое поселение на Восточном кургане"
+   },
+   {
+    "value": "18",
+    "label": "Неолитических слоёв обитания"
+   },
+   {
+    "value": "~20 m",
+    "label": "Высота курганов над равниной"
+   }
+  ],
+  "name_ja": "チャタルホユック",
   "region_ja": "中央アナトリア",
   "era_ja": "Neolithic",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "コンヤ県チュムラ近郊のチャタルホユック。9000年以上前の新石器時代の集落、屋根から入る家、壁画、発掘、入場料、開場時間、行き方を紹介します。",
+  "intro_ja": "コンヤ平原の真ん中にそびえる二つの丘の下には、世界でも最古かつ最大級の初期農耕集落が眠っています。チャタルホユックでは、数千人が、通りを挟まず壁を接して並ぶ日干しレンガの家に住み、屋根の開口部から梯子で出入りしていました。壁画、牛の角、床下の埋葬は、新石器時代の人々の精神世界をうかがう貴重な窓です。この遺跡は2012年からユネスコ世界遺産に登録されています。",
+  "stats_ja": [
+   {
+    "value": "紀元前7400年",
+    "label": "東の丘に最初の集落ができた時期"
+   },
+   {
+    "value": "18",
+    "label": "新石器時代の居住層"
+   },
+   {
+    "value": "~20 m",
+    "label": "平原からの丘の高さ"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 7,
   "featured": true
@@ -2812,27 +3568,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Cuneiform tablets and fragments"
    }
   ],
-  "name_de": "Hattuscha",
+  "name_de": "Hattusa",
   "region_de": "Zentralanatolien",
   "era_de": "Hethitisch",
-  "summary_de": "Hauptstadt des Hethitischen Reiches.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Хаттуша",
+  "summary_de": "Hattusa bei Boğazkale, Çorum: Geschichte der hethitischen Hauptstadt, Löwentor, Yerkapı-Tunnel, Großer Tempel, Yazılıkaya, Eintritt, Öffnungszeiten, Anreise.",
+  "intro_de": "Verteilt über die zerklüfteten, windumtosten Höhenrücken Zentralanatoliens war Hattusa die Hauptstadt des Hethiterreiches, einer bronzezeitlichen Macht, die mit Ägypten und Babylon auf Augenhöhe verhandelte. Löwen- und Königstor, der steinerne Tunnel unter dem von Sphingen bewachten Yerkapı und die in den Fels gehauenen Götter von Yazılıkaya zeugen noch heute von dieser Macht. Seit 1986 steht die Stätte auf der UNESCO-Welterbeliste.",
+  "stats_de": [
+   {
+    "value": "17. Jh. v. Chr.",
+    "label": "Wird hethitische Hauptstadt"
+   },
+   {
+    "value": "~6 km",
+    "label": "Stadtmauern der Großreichszeit"
+   },
+   {
+    "value": "25.000+",
+    "label": "Keilschrifttafeln und Fragmente"
+   }
+  ],
+  "name_ru": "Хаттуса",
   "region_ru": "Центральная Анатолия",
   "era_ru": "Хеттский",
-  "summary_ru": "Столица Хеттской империи.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Hattusa",
+  "summary_ru": "Хаттуса близ Богазкале (Чорум): история хеттской столицы, Львиные ворота, туннель Йеркапы, Великий храм, Язылыкая, цены, часы работы и как добраться.",
+  "intro_ru": "Раскинувшаяся на суровых, продуваемых ветрами холмах Центральной Анатолии Хаттуса была столицей Хеттской империи — державы бронзового века, которая говорила с Египтом и Вавилоном на равных. О той мощи и сегодня напоминают Львиные и Царские ворота, каменный туннель под охраняемыми сфинксами воротами Йеркапы и высеченные в скале боги Язылыкаи. С 1986 года объект входит в список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "XVII в. до н. э.",
+    "label": "Становится столицей хеттов"
+   },
+   {
+    "value": "~6 km",
+    "label": "Городские стены имперской эпохи"
+   },
+   {
+    "value": "25 000+",
+    "label": "Клинописных табличек и фрагментов"
+   }
+  ],
+  "name_ja": "ハットゥシャ",
   "region_ja": "中央アナトリア",
   "era_ja": "Hittite",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "チョルム県ボアズカレのハットゥシャ。ヒッタイト首都の歴史、獅子門、イェルカプのトンネル、大神殿、ヤズルカヤ、料金、開場時間、アクセスを紹介します。",
+  "intro_ja": "アナトリア中央部の険しく風の吹き抜ける尾根に広がるハットゥシャは、エジプトやバビロニアと対等に渡り合った青銅器時代の大国、ヒッタイト帝国の首都でした。獅子門と王の門、スフィンクスに守られたイェルカプの下を抜ける石のトンネル、岩に刻まれたヤズルカヤの神々は、今もその力を物語っています。1986年からユネスコ世界遺産に登録されています。",
+  "stats_ja": [
+   {
+    "value": "紀元前17世紀",
+    "label": "ヒッタイトの首都となる"
+   },
+   {
+    "value": "約6 km",
+    "label": "帝国期の城壁"
+   },
+   {
+    "value": "25,000以上",
+    "label": "楔形文字の粘土板と断片"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 9,
   "featured": true
@@ -2895,24 +3693,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Kappadokien",
   "region_de": "Zentralanatolien",
   "era_de": "Hethitisch · Römisch · Byzantinisch",
-  "summary_de": "Die einzigartigste Natur-Geschichts-Region der Welt mit Feenkaminen und unterirdischen Städten.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Kappadokien: Freilichtmuseum Göreme, Feenkamine, Uçhisar, Zelve und Täler – Geschichte, Highlights, aktuelle Eintrittspreise und Öffnungszeiten.",
+  "intro_de": "Der weiche Tuff, den die Asche von Erciyes und Hasan Dağı ablagerte, wurde von Wind und Regen zu Tausenden von Feenkaminen, Tälern und Felswänden modelliert. Jahrhundertelang höhlten Menschen dieses Gestein zu Wohnungen, Taubenschlägen, Klöstern und freskengeschmückten Kirchen aus. Der Nationalpark Göreme und die Felsstätten von Kappadokien, heute UNESCO-Welterbe, gehören zu den seltenen Orten, an denen Natur und Menschenwerk so eng miteinander verwoben sind.",
+  "stats_de": [
+   {
+    "value": "1985",
+    "label": "UNESCO-Welterbe"
+   },
+   {
+    "value": "200+",
+    "label": "Felsenkirchen"
+   },
+   {
+    "value": "4.–13. Jh.",
+    "label": "Klosterleben in Göreme"
+   }
+  ],
   "name_ru": "Каппадокия",
   "region_ru": "Центральная Анатолия",
   "era_ru": "Хеттский · Римский · Византийский",
-  "summary_ru": "Самый уникальный природно-исторический регион мира с каменными грибами и подземными городами.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Cappadocia",
+  "summary_ru": "Каппадокия: музей под открытым небом в Гёреме, «волшебные трубы», Учхисар, Зельве и долины. История, главные места, актуальные цены и часы работы.",
+  "intro_ru": "Мягкий туф, оставшийся от пепла Эрджиеса и Хасандага, ветер и дождь превратили в тысячи «волшебных труб», долин и скал. На протяжении веков люди выдалбливали эту породу, устраивая в ней дома, голубятни, монастыри и церкви с фресками. Сегодня национальный парк Гёреме и скальные памятники Каппадокии, объект Всемирного наследия ЮНЕСКО, остаются одним из тех редких мест, где природа и дело рук человека так тесно сплетены.",
+  "stats_ru": [
+   {
+    "value": "1985",
+    "label": "Всемирное наследие ЮНЕСКО"
+   },
+   {
+    "value": "200+",
+    "label": "Высеченных в скалах церквей"
+   },
+   {
+    "value": "IV–XIII вв.",
+    "label": "Монашеская жизнь в Гёреме"
+   }
+  ],
+  "name_ja": "カッパドキア",
   "region_ja": "中央アナトリア",
   "era_ja": "Hittite · Roman · Byzantine",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "ギョレメ野外博物館、妖精の煙突、ウチヒサル、ゼルヴェと渓谷の歴史・見どころ、最新の料金と開場時間を紹介します。",
+  "intro_ja": "エルジェス山とハサン山の火山灰が積もってできた柔らかい凝灰岩は、風雨に削られて数千もの妖精の煙突、渓谷、断崖になりました。人々は何世紀にもわたってこの岩をくり抜き、住居、鳩小屋、修道院、フレスコ画の教会をつくってきました。ユネスコ世界遺産「ギョレメ国立公園とカッパドキアの岩窟群」は、自然と人の営みがこれほど密接に結びついた、世界でも数少ない場所です。",
+  "stats_ja": [
+   {
+    "value": "1985",
+    "label": "ユネスコ世界遺産登録"
+   },
+   {
+    "value": "200+",
+    "label": "岩窟教会の数"
+   },
+   {
+    "value": "4〜13世紀",
+    "label": "ギョレメの修道生活"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 9,
   "featured": true
@@ -2969,27 +3809,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Estimated capacity"
    }
   ],
-  "name_de": "Unterstadt Derinkuyu",
+  "name_de": "Unterirdische Stadt Derinkuyu",
   "region_de": "Zentralanatolien",
   "era_de": "Phrygisch · Christlich",
-  "summary_de": "Die tiefste unterirdische Stadt der Welt mit 18 Stockwerken und Kapazität für 20.000 Menschen.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Деринкуйу",
+  "summary_de": "Unterirdische Stadt Derinkuyu in Nevşehir: etwa 85 m tief, mit Rollsteintüren und Lüftungsschächten; aktuelle Preise, Öffnungszeiten und Reisetipps.",
+  "intro_de": "In den weichen Vulkantuff Kappadokiens geschlagen, reicht Derinkuyu etwa 85 Meter in die Tiefe und war groß genug, um Tausenden Menschen Schutz zu bieten. Mit seinen Tunneln, Lüftungsschächten, seiner Kirche und seinen Ställen zeigt es, wie Menschen bei Gefahr ein ganzes Leben unter der Erde einrichteten.",
+  "stats_de": [
+   {
+    "value": "~85 m",
+    "label": "Geschätzte Tiefe"
+   },
+   {
+    "value": "8 Ebenen",
+    "label": "Für Besucher geöffnet"
+   },
+   {
+    "value": "~20.000",
+    "label": "Geschätzte Kapazität"
+   }
+  ],
+  "name_ru": "Подземный город Деринкую",
   "region_ru": "Центральная Анатолия",
   "era_ru": "Фригийский · Христианский",
-  "summary_ru": "Самый глубокий подземный город мира: 18 этажей вместимостью 20 000 человек.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Derinkuyu Underground City",
+  "summary_ru": "Подземный город Деринкую в Невшехире: глубина около 85 м, катящиеся каменные двери и вентиляционные шахты; актуальные цены, часы работы и советы.",
+  "intro_ru": "Деринкую, высеченный в мягком вулканическом туфе Каппадокии, уходит вглубь примерно на 85 метров и был достаточно велик, чтобы укрыть тысячи людей. С его туннелями, вентиляционными шахтами, церковью и стойлами он показывает, как люди выстраивали целую жизнь под землёй, когда грозила опасность.",
+  "stats_ru": [
+   {
+    "value": "~85 м",
+    "label": "Оценочная глубина"
+   },
+   {
+    "value": "8 уровней",
+    "label": "Открыто для посетителей"
+   },
+   {
+    "value": "~20 000",
+    "label": "Оценочная вместимость"
+   }
+  ],
+  "name_ja": "デリンクユ地下都市",
   "region_ja": "中央アナトリア",
   "era_ja": "Phrygian · Christian",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "ネヴシェヒル県のデリンクユ地下都市。深さ約85 m、転がし石の扉と通気孔、最新の料金・開場時間・見学のコツを紹介します。",
+  "intro_ja": "カッパドキアの柔らかい火山性凝灰岩を掘って造られたデリンクユは、深さ約85メートルに達し、数千人を収容できる規模でした。トンネル、通気孔、教会、家畜小屋をそなえ、危険が迫ったとき、人々が地下に暮らしのすべてを築いたことを物語っています。",
+  "stats_ja": [
+   {
+    "value": "~85 m",
+    "label": "推定の深さ"
+   },
+   {
+    "value": "8層",
+    "label": "見学可能な層"
+   },
+   {
+    "value": "~20,000",
+    "label": "推定の収容人数"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 6,
   "featured": true
@@ -3284,24 +4166,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Mevlana-Museum",
   "region_de": "Zentralanatolien",
   "era_de": "Seldschukisch",
-  "summary_de": "Das Grab und die Loge von Mevlana Celaleddin Rumi.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Reiseführer zum Mevlana-Museum in Konya: Grüne Kuppel, Rumis Grab, Semahane und Derwischzellen, Geschichte des Mevlevi-Ordens, freier Eintritt, Zeiten, Anreise.",
+  "intro_de": "Im Herzen von Konya krönt die türkisfarben gekachelte Grüne Kuppel das Grab von Mevlana Dschalaladdin Rumi und die Tekke, die jahrhundertelang das Zentrum des Mevlevi-Ordens war. 1926 wurde die Anlage mit Grabmal, Zeremoniensaal, Derwischzellen und Handschriften zum Museum; heute zählt sie zu den meistbesuchten Museen der Türkei.",
+  "stats_de": [
+   {
+    "value": "1274",
+    "label": "Errichtung des Grabmals"
+   },
+   {
+    "value": "1207–1273",
+    "label": "Lebenszeit Rumis"
+   },
+   {
+    "value": "1926",
+    "label": "Umwandlung in ein Museum"
+   }
+  ],
   "name_ru": "Музей Мевляны",
   "region_ru": "Центральная Анатолия",
   "era_ru": "Сельджукский",
-  "summary_ru": "Гробница и обитель Мевляны Джалал ад-Дина Руми.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Mevlana Museum",
+  "summary_ru": "Путеводитель по музею Мевляны в Конье: Зелёный купол, гробница Руми, семахане и кельи дервишей, орден мевлеви, бесплатный вход, часы работы и дорога.",
+  "intro_ru": "В самом центре Коньи возвышается покрытый бирюзовой глазурованной плиткой Зелёный купол — над гробницей Мевляны Джалаладдина Руми и обителью, которая веками была средоточием ордена мевлеви. В 1926 году комплекс с гробницей, залом церемоний, кельями дервишей и коллекцией рукописей превратили в музей, и сегодня это один из самых посещаемых музеев Турции.",
+  "stats_ru": [
+   {
+    "value": "1274",
+    "label": "Год постройки гробницы"
+   },
+   {
+    "value": "1207–1273",
+    "label": "Годы жизни Руми"
+   },
+   {
+    "value": "1926",
+    "label": "Превращён в музей"
+   }
+  ],
+  "name_ja": "メヴラーナ博物館",
   "region_ja": "中央アナトリア",
   "era_ja": "Seljuk",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "コンヤのメヴラーナ博物館を紹介。緑のドーム、ルーミーの廟、セマーハーネ、修行僧の個室、メヴレヴィー教団の歴史、無料入場、開館時間とアクセス。",
+  "intro_ja": "コンヤの中心にそびえるトルコ石色のタイルの「緑のドーム」は、メヴラーナ・ジャラールッディーン・ルーミーの廟と、何世紀にもわたってメヴレヴィー教団の中心だった修道場を見守っています。1926年に博物館となったこの複合施設には、廟、儀礼の間、修行僧の個室、写本が残り、今ではトルコで最も多くの人が訪れる博物館の一つです。",
+  "stats_ja": [
+   {
+    "value": "1274",
+    "label": "廟の建立"
+   },
+   {
+    "value": "1207–1273",
+    "label": "ルーミーの生涯"
+   },
+   {
+    "value": "1926",
+    "label": "博物館になった年"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 7,
   "featured": true
@@ -3359,27 +4283,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Inner diameter of Structure AD"
    }
   ],
-  "name_de": "Karahantepe",
+  "name_de": "Karahan Tepe",
   "region_de": "Zentralanatolien",
   "era_de": "Vor-Neolithisch",
-  "summary_de": "Eine neue Entdeckung, die älter als Göbekli Tepe sein soll.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Karahan Tepe bei Şanlıurfa, 11.000 Jahre alt: T-förmige Pfeiler, gemeißelte Menschenköpfe, Bau AB und das Projekt Taş Tepeler. Geschichte, Grabung, Besucherführer.",
+  "intro_de": "Auf einem Kalksteinrücken im Nationalpark der Tek-Tek-Berge liegt Karahan Tepe, eine der Siedlungen der Steinhügel (Taş Tepeler), die gleich alt sind wie Göbekli Tepe. Mit seinen T-förmigen Pfeilern, in den Fels geschlagenen Bauten und Darstellungen menschlicher Köpfe ist es eines der eindrucksvollsten Fenster in die Welt vor dem Ackerbau.",
+  "stats_de": [
+   {
+    "value": "~9400 v. Chr.",
+    "label": "Beginn der Siedlung"
+   },
+   {
+    "value": "1997",
+    "label": "Jahr der Entdeckung"
+   },
+   {
+    "value": "23 m",
+    "label": "Innendurchmesser von Bau AD"
+   }
+  ],
   "name_ru": "Карахантепе",
   "region_ru": "Центральная Анатолия",
   "era_ru": "Докерамический неолит",
-  "summary_ru": "Новая находка, предположительно старше Гёбекли-Тепе.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Karahantepe",
+  "summary_ru": "Карахантепе близ Шанлыурфы — памятник возрастом 11 000 лет: Т-образные столбы, резные головы, постройка AB и проект «Таш-Тепелер». История, раскопки и путеводитель.",
+  "intro_ru": "На известняковом гребне в национальном парке «Горы Тек-Тек» расположено Карахантепе — одно из поселений «Каменных холмов» (Таш-Тепелер), современное Гёбекли-Тепе. С его Т-образными столбами, постройками, высеченными в коренной породе, и изображениями человеческих голов оно — одно из самых впечатляющих окон в мир до земледелия.",
+  "stats_ru": [
+   {
+    "value": "~9400 г. до н. э.",
+    "label": "Начало поселения"
+   },
+   {
+    "value": "1997",
+    "label": "Год открытия"
+   },
+   {
+    "value": "23 м",
+    "label": "Внутренний диаметр постройки AD"
+   }
+  ],
+  "name_ja": "カラハンテペ",
   "region_ja": "中央アナトリア",
   "era_ja": "Pre-Neolithic",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "シャンルウルファ近郊にある1万1千年前の遺跡カラハンテペ。T字柱、人頭の彫刻、AB建造物、タシュ・テペレル計画と見学案内を紹介します。",
+  "intro_ja": "テクテク山地国立公園の石灰岩の尾根にあるカラハンテペは、ギョベクリ・テペと同じ時代の「石の丘（タシュ・テペレル）」の集落の一つです。T字形の柱、岩盤を掘り込んだ建造物、人間の頭部の表現をそなえ、農耕以前の世界をのぞく最も印象的な窓の一つです。",
+  "stats_ja": [
+   {
+    "value": "紀元前9400年頃",
+    "label": "集落の始まり"
+   },
+   {
+    "value": "1997",
+    "label": "発見の年"
+   },
+   {
+    "value": "23 m",
+    "label": "AD建造物の内径"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 6,
   "featured": false
@@ -3675,24 +4641,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Göbekli Tepe",
   "region_de": "Südostanatolien",
   "era_de": "Vor-Neolithisch",
-  "summary_de": "Der älteste bekannte Tempelkomplex der Welt.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Göbekli Tepe bei Şanlıurfa: über 11.000 Jahre alte T-Pfeiler, Anlagen A–D, Grabungsgeschichte, aktuelle Eintrittspreise, Öffnungszeiten und Anreise.",
+  "intro_de": "Göbekli Tepe erhebt sich auf einem Höhenrücken nordöstlich von Şanlıurfa über der Harran-Ebene und birgt einige der ältesten bekannten Monumentalbauten der Menschheit: gewaltige T-förmige Pfeiler, die Jäger und Sammler vor rund 11.500 Jahren errichteten. Seine Kreise aus tierverzierten Steinen haben die Archäologen gezwungen, den Beginn des Neolithikums neu zu denken. Seit 2018 ist die Stätte UNESCO-Welterbe.",
+  "stats_de": [
+   {
+    "value": "9600 v. Chr.",
+    "label": "Älteste Monumentalbauten"
+   },
+   {
+    "value": "5,5 m",
+    "label": "Höhe der zentralen Pfeiler"
+   },
+   {
+    "value": "~9 ha",
+    "label": "Fläche des Hügels"
+   }
+  ],
   "name_ru": "Гёбекли-Тепе",
   "region_ru": "Юго-Восточная Анатолия",
   "era_ru": "Докерамический неолит",
-  "summary_ru": "Древнейший известный храмовый комплекс в мире.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Göbekli Tepe",
+  "summary_ru": "Гёбекли-Тепе в Шанлыурфе: Т-образные столбы возрастом более 11 000 лет, постройки A–D, история раскопок, актуальная стоимость входа, часы работы и дорога.",
+  "intro_ru": "На гребне к северо-востоку от Шанлыурфы, над равниной Харран, возвышается Гёбекли-Тепе — одно из древнейших известных человечеству монументальных сооружений: гигантские Т-образные столбы, поставленные охотниками-собирателями около 11 500 лет назад. Круги из камней с резными изображениями животных заставили археологов пересмотреть представления о начале неолита. С 2018 года памятник входит в список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "9600 г. до н. э.",
+    "label": "Самые ранние монументальные постройки"
+   },
+   {
+    "value": "5,5 м",
+    "label": "Высота центральных столбов"
+   },
+   {
+    "value": "~9 га",
+    "label": "Площадь холма"
+   }
+  ],
+  "name_ja": "ギョベクリ・テペ",
   "region_ja": "南東アナトリア",
   "era_ja": "Pre-Neolithic",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "シャンルウルファのギョベクリ・テペ。1万1千年以上前のT字形の石柱、囲い遺構A〜D、発掘の歴史、最新の料金・開場時間・アクセスを紹介します。",
+  "intro_ja": "シャンルウルファの北東の尾根に立ち、ハッラン平原を見下ろすギョベクリ・テペには、人類が知る最古級の記念碑的建築が残っています。約1万1,500年前に狩猟採集民が立てた、巨大なT字形の石柱です。動物が刻まれた石の輪は、新石器時代の始まりについて考古学者に再考を迫りました。2018年にユネスコ世界遺産に登録されました。",
+  "stats_ja": [
+   {
+    "value": "紀元前9600年",
+    "label": "最古の記念碑的建築"
+   },
+   {
+    "value": "5.5 m",
+    "label": "中央の石柱の高さ"
+   },
+   {
+    "value": "~9 ha",
+    "label": "丘の面積"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 7,
   "featured": true
@@ -3750,27 +4758,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Height of the tumulus"
    }
   ],
-  "name_de": "Nemrut Dağ",
+  "name_de": "Nemrut Dağı",
   "region_de": "Südostanatolien",
   "era_de": "Kommagenisch",
-  "summary_de": "Das Tumulus des Kommagene-Königreichs umgeben von riesigen Götterfiguren auf 2150 Metern.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Nemrut Dağı, der Grabhügel König Antiochos' I. mit kolossalen Göttern auf 2.150 m: Geschichte, Terrassen, Sonnenaufgang, Eintrittspreise, Zeiten, Anreise.",
+  "intro_de": "Auf einem 2.150 Meter hohen Gipfel des Osttaurus über dem Euphrat steht das Heiligtum, das König Antiochos I. von Kommagene für sich errichten ließ. Auf den Terrassen rund um einen gewaltigen Hügel aus Schotter zeigen Statuen des Königs, der neben den Göttern thront, und deren herabgestürzte Kolossalköpfe eine einzigartige Mischung aus persischer und griechischer Welt. Der seit 1987 zum UNESCO-Welterbe zählende Nemrut ist auch für seine Sonnenaufgänge und Sonnenuntergänge berühmt.",
+  "stats_de": [
+   {
+    "value": "1. Jh. v. Chr.",
+    "label": "Zeit der Errichtung"
+   },
+   {
+    "value": "2.150 m",
+    "label": "Höhe des Gipfels"
+   },
+   {
+    "value": "~50 m",
+    "label": "Höhe des Hügels"
+   }
+  ],
   "name_ru": "Гора Немрут",
   "region_ru": "Юго-Восточная Анатолия",
   "era_ru": "Коммагенский",
-  "summary_ru": "Тумулус Коммагенского царства, окружённый гигантскими статуями богов на высоте 2150 метров.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Mount Nemrut",
+  "summary_ru": "Гора Немрут, курган царя Антиоха I с колоссальными богами на высоте 2150 м: история, террасы, рассвет, актуальные цены на билеты, часы работы и транспорт.",
+  "intro_ru": "На вершине Восточного Тавра высотой 2150 метров, над Евфратом, стоит святилище, которое царь Коммагены Антиох I построил для себя. На террасах вокруг огромного кургана из щебня статуи царя, восседающего рядом с богами, и их упавшие колоссальные головы демонстрируют уникальное сочетание персидского и греческого миров. Немрут, с 1987 года входящий в список Всемирного наследия ЮНЕСКО, славится также своими восходами и закатами.",
+  "stats_ru": [
+   {
+    "value": "I в. до н. э.",
+    "label": "Время строительства"
+   },
+   {
+    "value": "2150 м",
+    "label": "Высота вершины"
+   },
+   {
+    "value": "~50 м",
+    "label": "Высота кургана"
+   }
+  ],
+  "name_ja": "ネムルト山",
   "region_ja": "南東アナトリア",
   "era_ja": "Commagene",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "標高2,150 mの山頂に神々の巨像が並ぶアンティオコス1世の墳墓、ネムルト山。歴史、テラス、日の出、最新の料金・開場時間・交通を紹介します。",
+  "intro_ja": "ユーフラテス川を見下ろす東タウルス山脈の標高2,150 mの山頂に、コンマゲネ王アンティオコス1世が自身のために築いた聖域があります。砕石を積み上げた巨大な墳丘を囲むテラスには、神々と並んで玉座に座る王の像と、倒れた巨大な頭部があり、ペルシアとギリシアの世界が溶け合った他に類のない姿を見せています。1987年からユネスコ世界遺産に登録されているネムルトは、日の出と日の入りでも名高い場所です。",
+  "stats_ja": [
+   {
+    "value": "紀元前1世紀",
+    "label": "建造時期"
+   },
+   {
+    "value": "2,150 m",
+    "label": "山頂の標高"
+   },
+   {
+    "value": "~50 m",
+    "label": "墳丘の高さ"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 8,
   "featured": true
@@ -3904,27 +4954,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "Mosaic surface"
    }
   ],
-  "name_de": "Zeugma-Mosaik-Museum",
+  "name_de": "Zeugma-Mosaikmuseum",
   "region_de": "Südostanatolien",
   "era_de": "Hellenistisch · Römisch",
-  "summary_de": "Das weltgrößte Mosaik-Museum.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Зеугма",
+  "summary_de": "Das Zeugma-Mosaikmuseum in Gaziantep: das Zeugma-Mädchen, die Mosaiken von Okeanos und Tethys, die Bronzestatue des Mars, das antike Zeugma bei Belkıs und Besucherinfos.",
+  "intro_de": "Das Museum im Stadtteil Şehitkamil von Gaziantep vereint die Fußbodenmosaiken, Wandmalereien und Statuen, die aus den Villen des antiken Zeugma am Euphrat gerettet wurden. Der Blick des Zeugma-Mädchens, die Meeresszene von Okeanos und Tethys und die Bronzestatue des Mars tragen den Reichtum der römischen Zeit in die Gegenwart.",
+  "stats_de": [
+   {
+    "value": "2011",
+    "label": "Für Besucher eröffnet"
+   },
+   {
+    "value": "30.000 m²",
+    "label": "Gesamtfläche"
+   },
+   {
+    "value": "2.448 m²",
+    "label": "Mosaikfläche"
+   }
+  ],
+  "name_ru": "Музей мозаик Зеугмы",
   "region_ru": "Юго-Восточная Анатолия",
   "era_ru": "Эллинистический · Римский",
-  "summary_ru": "Крупнейший мозаичный музей в мире.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Zeugma Mosaic Museum",
+  "summary_ru": "Музей мозаик Зеугмы в Газиантепе: «Цыганка», мозаики «Океан и Тетис», бронзовая статуя Марса, древняя Зеугма в Белькисе и актуальная информация для посетителей.",
+  "intro_ru": "Музей в газиантепском районе Шехиткамиль собрал напольные мозаики, настенные росписи и статуи, спасённые из вилл древней Зеугмы на Евфрате. Взгляд «Цыганки», морская сцена «Океан и Тетис» и бронзовая статуя Марса переносят богатство римской эпохи в наши дни.",
+  "stats_ru": [
+   {
+    "value": "2011",
+    "label": "Открытие для посетителей"
+   },
+   {
+    "value": "30 000 м²",
+    "label": "Общая площадь"
+   },
+   {
+    "value": "2 448 м²",
+    "label": "Площадь мозаик"
+   }
+  ],
+  "name_ja": "ゼウグマ・モザイク博物館",
   "region_ja": "南東アナトリア",
   "era_ja": "Hellenistic · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "ガズィアンテプのゼウグマ・モザイク博物館。ジプシーの少女、オーケアノスとテーテュースのモザイク、青銅のマルス像、ベルキスの古代ゼウグマと最新の見学情報。",
+  "intro_ja": "ガズィアンテプのシェヒトカーミル地区にあるこの博物館には、ユーフラテス川沿いの古代都市ゼウグマの邸宅から救い出された床のモザイク、壁画、彫像が集められています。ジプシーの少女のまなざし、オーケアノスとテーテュースの海の情景、青銅のマルス像は、ローマ時代の富を現代に伝えています。",
+  "stats_ja": [
+   {
+    "value": "2011",
+    "label": "一般公開の年"
+   },
+   {
+    "value": "30,000 m²",
+    "label": "総面積"
+   },
+   {
+    "value": "2,448 m²",
+    "label": "モザイクの面積"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 8,
   "featured": false
@@ -4374,27 +5466,69 @@ window.ANATOLIA_SITES_DATA = [
     "label": "World Heritage property"
    }
   ],
-  "name_de": "Ani-Ruinen",
+  "name_de": "Ruinenstadt Ani",
   "region_de": "Ostanatolien",
   "era_de": "Armenisch · Seldschukisch",
-  "summary_de": "Die armenische Hauptstadt, eine der größten Städte des Mittelalters.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Руины Ани",
+  "summary_de": "Ani bei Kars: die armenische Bagratiden-Hauptstadt mit Kathedrale, Kirchen und Manuchihr-Moschee, mit aktuellen Eintrittspreisen, Öffnungszeiten und Anreise.",
+  "intro_de": "Etwa 42 km östlich von Kars liegen auf einem dreieckigen Plateau über der tiefen Schlucht des Arpaçay (Achurjan) einige der eindringlichsten Stadtruinen des Mittelalters. Als Hauptstadt des armenischen Königreichs der Bagratiden im 10. und 11. Jahrhundert und später als bedeutender Knotenpunkt der Seidenstraße unter byzantinischer, seldschukischer, schaddadidischer und georgischer Herrschaft gehört Ani mit seinen Mauern, Kirchen, Moscheen und seinem Palast seit 2016 zum UNESCO-Welterbe.",
+  "stats_de": [
+   {
+    "value": "961",
+    "label": "Wird Hauptstadt der Bagratiden"
+   },
+   {
+    "value": "~5 km",
+    "label": "Länge der Stadtmauern"
+   },
+   {
+    "value": "~250 ha",
+    "label": "Welterbegebiet"
+   }
+  ],
+  "name_ru": "Археологический комплекс Ани",
   "region_ru": "Восточная Анатолия",
   "era_ru": "Армянский · Сельджукский",
-  "summary_ru": "Армянская столица — один из крупнейших городов Средневековья.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Ani Archaeological Site",
+  "summary_ru": "Ани близ Карса: армянская столица Багратидов, собор, церкви и мечеть Манучихра, а также актуальные цены на вход, часы работы и дорога.",
+  "intro_ru": "Примерно в 42 км к востоку от Карса, на треугольном плато над глубоким ущельем реки Арпачай (Ахурян), лежат одни из самых завораживающих городских руин Средневековья. Ани — столица армянского царства Багратидов в X–XI веках, затем крупный перекрёсток Шёлкового пути под властью Византии, сельджуков, Шеддадидов и Грузии — с его стенами, церквями, мечетями и дворцом с 2016 года входит в список Всемирного наследия ЮНЕСКО.",
+  "stats_ru": [
+   {
+    "value": "961",
+    "label": "Становится столицей Багратидов"
+   },
+   {
+    "value": "~5 km",
+    "label": "Длина городских стен"
+   },
+   {
+    "value": "~250 га",
+    "label": "Территория Всемирного наследия"
+   }
+  ],
+  "name_ja": "アニ遺跡",
   "region_ja": "東アナトリア",
   "era_ja": "Armenian · Seljuk",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "カルス近郊のアニ。アルメニア・バグラトゥニ朝の首都で、大聖堂、教会、マヌチフル・モスクが残ります。最新の料金、開場時間、アクセスを紹介します。",
+  "intro_ja": "カルスの東約42 km、アルパチャイ川（アハリャン川）の深い渓谷を見下ろす三角形の台地には、中世で最も心に残る都市遺跡の一つが広がっています。10〜11世紀にはアルメニアのバグラトゥニ朝の首都となり、その後もビザンツ、セルジューク、シャッダード朝、グルジア（ジョージア）の支配のもとでシルクロードの要衝として栄えたアニは、城壁、教会、モスク、宮殿を備え、2016年からユネスコ世界遺産に登録されています。",
+  "stats_ja": [
+   {
+    "value": "961",
+    "label": "バグラトゥニ朝の首都となる"
+   },
+   {
+    "value": "約5 km",
+    "label": "城壁の全長"
+   },
+   {
+    "value": "約250 ha",
+    "label": "世界遺産の範囲"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 9,
   "featured": true
@@ -4610,24 +5744,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Ishak-Pascha-Palast",
   "region_de": "Ostanatolien",
   "era_de": "Osmanisch",
-  "summary_de": "Ein osmanischer Palast auf 2200 Metern am Fuß des Ararat-Gebirges.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Дворец Исхак-Паши",
+  "summary_de": "Ishak-Pascha-Palast in Doğubayazıt: Reliefportale, Harem, Moschee und Grabbau, mit Geschichte, aktuellen Eintrittspreisen, Öffnungszeiten und Anreise.",
+  "intro_de": "Wenige Kilometer südöstlich von Doğubayazıt, auf einem Hang über der Ebene, steht der Ishak-Pascha-Palast, eines der prächtigsten Zivilbauwerke der osmanischen Welt des 18. Jahrhunderts. Nach der Inschrift über dem Haremstor wurde er 1784 von Ishak Pascha aus der Familie der Çıldıroğulları vollendet. Mit seinen Höfen, dem Harem, der Moschee, dem Grabbau und seinem außergewöhnlichen Steinschmuck ist der Komplex so eindrucksvoll wie der Berg Ararat auf der anderen Seite des Tals.",
+  "stats_de": [
+   {
+    "value": "1784",
+    "label": "Vollendung laut Inschrift"
+   },
+   {
+    "value": "115 × 50 m",
+    "label": "Größe der Anlage"
+   },
+   {
+    "value": "~7.600 m²",
+    "label": "Bebaute Fläche"
+   }
+  ],
+  "name_ru": "Дворец Исхак-паши",
   "region_ru": "Восточная Анатолия",
   "era_ru": "Османский",
-  "summary_ru": "Османский дворец на высоте 2200 метров у подножия горы Арарат.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Ishak Pasha Palace",
+  "summary_ru": "Дворец Исхак-паши в Догубаязыте: резные порталы, гарем, мечеть и мавзолей, история, актуальные цены на билеты, часы работы и как добраться.",
+  "intro_ru": "В нескольких километрах к юго-востоку от Догубаязыта, на склоне холма, господствующего над равниной, стоит дворец Исхак-паши — одно из самых великолепных гражданских зданий, дошедших от османского мира XVIII века. Согласно надписи над воротами гарема, комплекс завершил в 1784 году Исхак-паша из рода Чылдыроглу; с его дворами, гаремом, мечетью, мавзолеем и необыкновенной резьбой по камню он так же поразителен, как гора Арарат по ту сторону долины.",
+  "stats_ru": [
+   {
+    "value": "1784",
+    "label": "Дата завершения по надписи"
+   },
+   {
+    "value": "115 × 50 м",
+    "label": "Размеры комплекса"
+   },
+   {
+    "value": "~7 600 м²",
+    "label": "Занимаемая площадь"
+   }
+  ],
+  "name_ja": "イシャク・パシャ宮殿",
   "region_ja": "東アナトリア",
   "era_ja": "Ottoman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "ドゥバヤジットのイシャク・パシャ宮殿。彫刻のある門、ハレム、モスク、墓、歴史、最新の料金・開場時間・アクセスを紹介します。",
+  "intro_ja": "ドゥバヤジットの南東数キロメートル、平野を見下ろす丘の斜面に建つイシャク・パシャ宮殿は、18世紀のオスマン世界に残る最も壮麗な民用建築の一つです。ハレムの門の上の碑文によれば、1784年にチュルドゥル家のイシャク・パシャによって完成しました。中庭、ハレム、モスク、墓、そして見事な石彫をそなえたこの建築群は、谷の向こうにそびえるアララト山にも劣らず印象的です。",
+  "stats_ja": [
+   {
+    "value": "1784",
+    "label": "碑文に記された完成年"
+   },
+   {
+    "value": "115 × 50 m",
+    "label": "建築群の大きさ"
+   },
+   {
+    "value": "~7,600 m²",
+    "label": "敷地面積"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 3,
   "featured": false
@@ -4924,24 +6100,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Sumela-Kloster",
   "region_de": "Schwarzmeer",
   "era_de": "Byzantinisch",
-  "summary_de": "Das legendäre byzantinische Kloster, das an den steilen Klippen der Schwarzmeerberge klebt.",
-  "intro_de": null,
-  "stats_de": null,
+  "summary_de": "Das Sumela-Kloster bei Trabzon: Felsenkirche, übereinanderliegende Fresken und lange Geschichte, dazu aktuelle Eintrittspreise, Öffnungszeiten und Anreise.",
+  "intro_de": "In eine Felsmulde etwa 300 Meter über dem Boden des bewaldeten Altındere-Tals gebaut, bietet Sumela einen der dramatischsten Anblicke der Schwarzmeerküste. Der Überlieferung nach im späten 4. Jahrhundert gegründet und unter dem Kaiserreich Trapezunt auf seinem Höhepunkt, erzählt das Kloster mit seiner Höhlenkirche, seinen übereinanderliegenden Fresken und den an der Felswand aufgereihten Gebäuden mit Balkonen eine Geschichte von Glauben und Baukunst über Jahrhunderte.",
+  "stats_de": [
+   {
+    "value": "386 n. Chr.",
+    "label": "Traditionelles Gründungsdatum"
+   },
+   {
+    "value": "~1,200 m",
+    "label": "Höhe über dem Meeresspiegel"
+   },
+   {
+    "value": "~300 m",
+    "label": "Höhe über dem Talboden"
+   }
+  ],
   "name_ru": "Монастырь Сумела",
   "region_ru": "Черноморский регион",
   "era_ru": "Византийский",
-  "summary_ru": "Легендарный византийский монастырь, прилепившийся к крутым скалам Черноморских гор.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Sumela Monastery",
+  "summary_ru": "Монастырь Сумела близ Трабзона: скальная церковь, многослойные фрески и долгая история, а также актуальные цены на вход, часы работы и дорога.",
+  "intro_ru": "Вписанная в скальную нишу примерно в 300 метрах над дном лесистой долины Алтындере, Сумела открывает одно из самых драматичных зрелищ черноморского побережья. Основанный, по преданию, в конце IV века и достигший расцвета при Трапезундской империи, монастырь рассказывает о вере и архитектуре, охватывающих века: его пещерная церковь, многослойные фрески и здания с балконами выстроились вдоль утёса.",
+  "stats_ru": [
+   {
+    "value": "386 г. н. э.",
+    "label": "Традиционная дата основания"
+   },
+   {
+    "value": "~1 200 m",
+    "label": "Над уровнем моря"
+   },
+   {
+    "value": "~300 m",
+    "label": "Над дном долины"
+   }
+  ],
+  "name_ja": "スメラ修道院",
   "region_ja": "黒海地方",
   "era_ja": "Byzantine",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "トラブゾン近郊のスメラ修道院。岩窟聖堂、重なるフレスコ画、長い歴史、最新の入場料、開場時間、アクセスを紹介します。",
+  "intro_ja": "スメラは、森に覆われたアルトゥンデレ渓谷の谷底から約300メートルの高さにある岩のくぼみに築かれ、黒海沿岸で最も劇的な光景の一つです。伝承では4世紀末の創建とされ、トレビゾンド帝国の時代に最盛期を迎えました。洞窟の聖堂、重なり合うフレスコ画、断崖に沿って並ぶバルコニーつきの建物が、何世紀にもわたる信仰と建築の物語を伝えています。",
+  "stats_ja": [
+   {
+    "value": "紀元後386年",
+    "label": "伝承による創建年"
+   },
+   {
+    "value": "~1,200 m",
+    "label": "海抜"
+   },
+   {
+    "value": "~300 m",
+    "label": "谷底からの高さ"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 4,
   "featured": true
@@ -5882,24 +7100,66 @@ window.ANATOLIA_SITES_DATA = [
   "name_de": "Magnesia am Mäander",
   "region_de": "Ägäis",
   "era_de": "Hellenistisch · Römisch",
-  "summary_de": "Eine hellenistische Stadt am Mäander, berühmt für den Tempel der Artemis Leukophryene, eines der schönsten Beispiele ionischer Architektur.",
-  "intro_de": null,
-  "stats_de": null,
-  "name_ru": "Магнесия-на-Меандре",
+  "summary_de": "Magnesia am Mäander in Germencik, Aydın: Hermogenes' Artemistempel, eines der großen Stadien der Antike, Agora, mit aktuellen Preisen, Zeiten und Anreise.",
+  "intro_de": "Am Nordrand der Mäanderebene, am Fuß des Gümüşdağ gelegen, war Magnesia die heilige Stadt der Artemis Leukophryene und in hellenistischer Zeit eines der glanzvollsten Zentren der Wettkampfspiele Ioniens. Der vom Architekten Hermogenes entworfene Artemistempel wurde in der ganzen antiken Welt berühmt, und sein Stadion für rund 30.000 Zuschauer zählt noch heute zu den am besten erhaltenen Anatoliens.",
+  "stats_de": [
+   {
+    "value": "~30,000",
+    "label": "Geschätztes Fassungsvermögen des Stadions"
+   },
+   {
+    "value": "~67 × 40 m",
+    "label": "Größe des Artemistempels"
+   },
+   {
+    "value": "26,000 m²",
+    "label": "Fläche der Agora"
+   }
+  ],
+  "name_ru": "Магнесия на Меандре",
   "region_ru": "Эгейский регион",
   "era_ru": "Эллинистический · Римский",
-  "summary_ru": "Эллинистический город на Меандре, знаменитый храмом Артемиды Левкофриены — одним из прекраснейших образцов ионического ордера.",
-  "intro_ru": null,
-  "stats_ru": null,
-  "name_ja": "Magnesia on the Maeander",
+  "summary_ru": "Магнесия на Меандре в Герменджике (Айдын): храм Артемиды Гермогена, один из великих стадионов античности, агора, а также цены, часы работы и дорога.",
+  "intro_ru": "Магнесия лежит на северной окраине долины Меандра, у подножия горы Гюмюшдаг. Это был священный город Артемиды Левкофрины и в эллинистическую эпоху один из величайших центров состязаний в Ионии. Храм Артемиды, спроектированный архитектором Гермогеном, прославился по всему античному миру, а стадион на примерно 30 000 зрителей и сегодня остаётся одним из лучше всего сохранившихся в Анатолии.",
+  "stats_ru": [
+   {
+    "value": "~30 000",
+    "label": "Предполагаемая вместимость стадиона"
+   },
+   {
+    "value": "~67 × 40 m",
+    "label": "Размеры храма Артемиды"
+   },
+   {
+    "value": "26 000 m²",
+    "label": "Площадь агоры"
+   }
+  ],
+  "name_ja": "マグネシア（マイアンドロス河畔）",
   "region_ja": "エーゲ海地方",
   "era_ja": "Hellenistic · Roman",
-  "summary_ja": null,
-  "intro_ja": null,
-  "stats_ja": null,
+  "summary_ja": "アイドゥン県ゲルメンジク郡のマグネシア。ヘルモゲネスのアルテミス神殿、古代屈指の競技場、アゴラ、最新の料金・開場時間・アクセスを紹介します。",
+  "intro_ja": "マグネシアは、メンデレス平野の北端、ギュミュシュダー山のふもとに位置し、「白い眉のアルテミス」（レウコプリュエネ）を祀る聖なる都市でした。ヘレニズム時代には、イオニア地方でも屈指の競技祭の中心地として栄えました。建築家ヘルモゲネスが設計したアルテミス神殿は古代世界に名を知られ、約3万人を収容した競技場は、今もアナトリアで最も保存状態のよいものの一つです。",
+  "stats_ja": [
+   {
+    "value": "~30,000",
+    "label": "競技場の推定収容人数"
+   },
+   {
+    "value": "~67 × 40 m",
+    "label": "アルテミス神殿の規模"
+   },
+   {
+    "value": "26,000 m²",
+    "label": "アゴラの面積"
+   }
+  ],
   "langs": [
    "tr",
-   "en"
+   "en",
+   "de",
+   "ru",
+   "ja"
   ],
   "photos": 7,
   "featured": true
