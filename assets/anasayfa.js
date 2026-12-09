@@ -276,7 +276,7 @@
   function initMap() {
     if (!window.L) return;
     map = L.map('atlas-map', { scrollWheelZoom: false }).setView([38.9, 34.5], 6);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { attribution: '&copy; OpenStreetMap &copy; CARTO' }).addTo(map);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
     markersLayer = L.layerGroup().addTo(map);
     renderMapMarkers();
   }
