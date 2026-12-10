@@ -312,11 +312,11 @@
       films_sub: 'ホメロスの叙事詩、忘れられた聖域、建築の傑作をよみがえらせる1分間の映像エッセイ。',
       film_label_1: '01 · 1分03秒', film_1_place: 'アナトリア · 10遺跡', film_label_2: '次回作 · 02', film_label_3: '次回作 · 03',
       film_troy_title: 'アナトリア：1万2千年の物語',
-      film_troy_desc: 'ギョベクリ・テペからアニまで。10の遺跡を巡る、アナトリア文明の旅。（英語ナレーション）',
+      film_troy_desc: 'ギョベクリ・テペからアニまで。10の遺跡を巡る、アナトリア文明の旅。',
       film_2_title: 'ヘルモゲネスとマグネシアの大理石', film_2_desc: 'メアンドロス渓谷に生まれた擬二重周柱式神殿という建築革命。',
       film_label_efes: '02 · 1分00秒', film_efes_place: 'エフェソス · セルチュク', film_label_next: '次回作 · 03',
       film_efes_title: 'エフェソス：消えることのない光',
-      film_efes_desc: 'アルテミス神殿に残る最後の柱から、夕日に染まるケルスス図書館まで。イオニアの大都市を巡る1分間。（英語ナレーション）',
+      film_efes_desc: 'アルテミス神殿に残る最後の柱から、夕日に染まるケルスス図書館まで。イオニアの大都市を巡る1分間。',
       film_3_title: 'タシュ・テペレル：農耕以前', film_3_desc: '上部メソポタミアの最初の光に照らされたギョベクリ・テペとカラハン・テペ。',
       idx_kicker: '完全版一覧', idx_title: '118の考古遺跡',
       tab_visual: 'ビジュアル選集（24）', tab_full: '全遺跡一覧（118）', all_regions: '全7地方',
@@ -390,7 +390,7 @@
     anadolu: { file: 'anadolu', poster: '/assets/film/anadolu-poster.jpg', label: 'film_label_1', place: 'film_1_place', title: 'film_troy_title', desc: 'film_troy_desc' },
     efes: { file: 'efes', poster: '/assets/film/efes-poster.jpg', label: 'film_label_efes', place: 'film_efes_place', title: 'film_efes_title', desc: 'film_efes_desc' },
   };
-  const FILM_LANGS = ['tr', 'en', 'de', 'ru']; // seslendirmesi olan diller; diğerlerinde EN oynar
+  const FILM_LANGS = ['tr', 'en', 'de', 'ru', 'ja']; // seslendirmesi olan diller; diğerlerinde EN oynar
   let activeFilm = 'anadolu';
   function setFilmLang() {
     const v = document.getElementById('film-1-video'); if (!v) return;
