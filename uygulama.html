@@ -189,6 +189,8 @@
   .rehber-ad { font-family: 'Cinzel', serif; font-size: 14px; color: #1A1A18; margin-bottom: 2px; }
   .rehber-sehir { font-size: 12px; color: #9B9B97; }
   .rehber-ucret { font-size: 13px; color: #B85C2A; font-weight: 500; }
+  .rehber-hizmetler { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
+  .rehber-hizmet-badge { font-size: 10px; color: #5F5B52; background: #F4F1EA; border-radius: 999px; padding: 3px 8px; }
   .rehber-diller { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
   .rehber-dil-badge { padding: 2px 8px; border-radius: 10px; background: #F5F4F0; border: 0.5px solid #E8E6E0; font-size: 11px; color: #6B6B67; }
   .rehber-hakkinda { font-size: 12px; color: #6B6B67; line-height: 1.5; margin-bottom: 10px; }
@@ -1817,7 +1819,17 @@
               <div class="form-checkbox"><input type="checkbox" id="dDe" value="Almanca"><label for="dDe">Almanca</label></div>
               <div class="form-checkbox"><input type="checkbox" id="dRu" value="Rusça"><label for="dRu">Rusça</label></div>
               <div class="form-checkbox"><input type="checkbox" id="dFr" value="Fransızca"><label for="dFr">Fransızca</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dEs" value="İspanyolca"><label for="dEs">İspanyolca</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dIt" value="İtalyanca"><label for="dIt">İtalyanca</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dJa" value="Japonca"><label for="dJa">Japonca</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dZh" value="Çince"><label for="dZh">Çince</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dKo" value="Korece"><label for="dKo">Korece</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dAr" value="Arapça"><label for="dAr">Arapça</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dNl" value="Felemenkçe"><label for="dNl">Felemenkçe</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dPt" value="Portekizce"><label for="dPt">Portekizce</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="dFa" value="Farsça"><label for="dFa">Farsça</label></div>
             </div>
+            <input class="form-input" id="bDilDiger" placeholder="Listede olmayan diller (virgülle ayırın)" style="margin-top:8px">
           </div>
           <div class="form-grup">
             <label class="form-label">Uzmanlık Bölgeleri *</label>
@@ -1857,6 +1869,24 @@
             <input class="form-input" id="bOdaBelge" type="file" accept="image/jpeg,image/png,image/webp,application/pdf">
           </div>
           <div class="form-not">🔒 Kimlik ve oda belgeniz yalnızca ruhsat ve oda kaydınızın doğrulanması için kullanılır, gizli bir alanda saklanır ve sitede hiçbir zaman gösterilmez.</div>
+          <div class="form-grup">
+            <label class="form-label">Ek Hizmetler ve Özellikler</label>
+            <div class="form-checkbox-grup">
+              <div class="form-checkbox"><input type="checkbox" id="hArac" value="Kendi aracıyla tur" class="rehber-hizmet"><label for="hArac">Kendi aracıyla tur</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hTransfer" value="Otel / havalimanı karşılama" class="rehber-hizmet"><label for="hTransfer">Otel / havalimanı karşılama</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hRota" value="Kişiye özel rota planlama" class="rehber-hizmet"><label for="hRota">Kişiye özel rota planlama</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hCokGun" value="Çok günlü turlar" class="rehber-hizmet"><label for="hCokGun">Çok günlü turlar</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hAkademik" value="Arkeolojik / akademik anlatım" class="rehber-hizmet"><label for="hAkademik">Arkeolojik / akademik anlatım</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hFoto" value="Fotoğraf turu" class="rehber-hizmet"><label for="hFoto">Fotoğraf turu</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hAile" value="Çocuklu aileye uygun" class="rehber-hizmet"><label for="hAile">Çocuklu aileye uygun</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hErisim" value="Engelli erişimine uygun" class="rehber-hizmet"><label for="hErisim">Engelli erişimine uygun</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hYuruyus" value="Yürüyüş / trekking (Likya Yolu vb.)" class="rehber-hizmet"><label for="hYuruyus">Yürüyüş / trekking (Likya Yolu vb.)</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hInanc" value="İnanç turizmi (7 Kilise vb.)" class="rehber-hizmet"><label for="hInanc">İnanç turizmi (7 Kilise vb.)</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hGastro" value="Yöresel yemek / gastronomi" class="rehber-hizmet"><label for="hGastro">Yöresel yemek / gastronomi</label></div>
+              <div class="form-checkbox"><input type="checkbox" id="hBilet" value="Müze bileti ve kart organizasyonu" class="rehber-hizmet"><label for="hBilet">Müze bileti ve kart organizasyonu</label></div>
+            </div>
+            <input class="form-input" id="bHizmetDiger" placeholder="Diğer hizmetleriniz (isteğe bağlı)" style="margin-top:8px">
+          </div>
           <div class="form-grup">
             <label class="form-label">Deneyim (yıl)</label>
             <select class="form-select" id="bDeneyim">
@@ -5527,7 +5557,7 @@ async function rehberlerYukle(bolge) {
   div.innerHTML = '<div class="rehber-bos">Yükleniyor...</div>';
   try {
     // E-posta ve telefon herkese açık değil; yalnız kartta gösterilen alanlar istenir
-    const alanlar = 'select=id,ad_soyad,sehir,bolgeler,diller,uzmanlik,oren_yerleri,deneyim_yil,hakkinda,gunluk_ucret,foto_url,ortalama_puan,yorum_sayisi,tamamlanan_tur,one_cikan';
+    const alanlar = 'select=id,ad_soyad,sehir,bolgeler,diller,uzmanlik,oren_yerleri,ek_hizmetler,deneyim_yil,hakkinda,gunluk_ucret,foto_url,ortalama_puan,yorum_sayisi,tamamlanan_tur,one_cikan';
     const url = bolge
       ? `${SAPI}/rehberler?${alanlar}&bolgeler=cs.{${bolge}}&onaylandi=eq.true`
       : `${SAPI}/rehberler?${alanlar}&onaylandi=eq.true`;
@@ -5535,7 +5565,7 @@ async function rehberlerYukle(bolge) {
       headers: { 'apikey': SUPABASE_KEY, 'Authorization': `Bearer ${SUPABASE_KEY}` }
     });
     // oren_yerleri sütunu henüz eklenmediyse (rehber_dogrulama.sql çalıştırılmadan) onsuz dene
-    if (!res.ok) res = await fetch(url.replace(',oren_yerleri', ''), { headers: { 'apikey': SUPABASE_KEY, 'Authorization': `Bearer ${SUPABASE_KEY}` } });
+    if (!res.ok) res = await fetch(url.replace(',oren_yerleri,ek_hizmetler', ''), { headers: { 'apikey': SUPABASE_KEY, 'Authorization': `Bearer ${SUPABASE_KEY}` } });
     let rehberler = await res.json();
     if (!rehberler.length) {
       div.innerHTML = '<div class="rehber-bos">Bu bölge için henüz rehber bulunmuyor.<br>İlk rehber siz olun! "Rehber Ol" sekmesine bakın.</div>';
@@ -5586,6 +5616,7 @@ async function rehberlerYukle(bolge) {
           <div class="rehber-ucret">₺${r.gunluk_ucret || '?'}/gün</div>
         </div>
         <div class="rehber-diller">${(r.diller||[]).map(d=>`<span class="rehber-dil-badge">${d}</span>`).join('')}</div>
+        ${(r.ek_hizmetler||[]).length ? `<div class="rehber-hizmetler">${r.ek_hizmetler.map(s=>`<span class="rehber-hizmet-badge">${s}</span>`).join('')}</div>` : ''}
         ${r.hakkinda ? `<div class="rehber-hakkinda">${r.hakkinda}</div>` : ''}
         <button class="rehber-rezerve-btn" onclick="rehberSec('${r.id}','${r.ad_soyad}')">📅 Bu Rehberle Rezervasyon Yap</button>
         <button class="rehber-yorum-btn" onclick="rehberYorumAc('${r.id}','${r.ad_soyad}')">⭐ Değerlendir</button>
@@ -5727,7 +5758,10 @@ async function rehberBasvuruGonder() {
 
   if (!ad || !email || !sehir) { alert('Lütfen zorunlu alanları doldurun.'); return; }
 
-  const diller = ['dTr','dEn','dDe','dRu','dFr'].filter(id => document.getElementById(id).checked).map(id => document.getElementById(id).value);
+  const diller = ['dTr','dEn','dDe','dRu','dFr','dEs','dIt','dJa','dZh','dKo','dAr','dNl','dPt','dFa'].filter(id => document.getElementById(id).checked).map(id => document.getElementById(id).value)
+    .concat(document.getElementById('bDilDiger').value.split(',').map(s => s.trim()).filter(Boolean));
+  const ekHizmetler = [...document.querySelectorAll('.rehber-hizmet:checked')].map(c => c.value)
+    .concat(document.getElementById('bHizmetDiger').value.split(',').map(s => s.trim()).filter(Boolean));
   const bolgeler = ['bolEge','bolAkd','bolIc','bolKar','bolDog','bolGun','bolMar'].filter(id => document.getElementById(id).checked).map(id => document.getElementById(id).value);
 
   if (!diller.length) { alert('En az bir dil seçin.'); return; }
@@ -5762,6 +5796,7 @@ async function rehberBasvuruGonder() {
         ruhsat_no: ruhsat,
         oda_uyelik_no: odaNo,
         oren_yerleri: [...rehberSeciliYerler],
+        ek_hizmetler: ekHizmetler,
         foto_url: `${SUPABASE_URL}/storage/v1/object/public/rehber-fotolar/${fotoYol}`,
         kimlik_dosya: kimlikYol,
         oda_belge_dosya: odaYol,

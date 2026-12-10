@@ -9,15 +9,16 @@ alter table public.rehberler
   add column if not exists oda_belge_dosya text,
   add column if not exists kvkk_onay boolean default false,
   add column if not exists kvkk_onay_tarihi timestamptz,
-  add column if not exists oren_yerleri integer[] default '{}';
+  add column if not exists oren_yerleri integer[] default '{}',
+  add column if not exists ek_hizmetler text[] default '{}';
 
 -- Başvuru formu bu sütunlara YAZABİLİR, ama ruhsat/üyelik no ve belge yolları herkese açık OKUNAMAZ
 -- (anon'un okuma izni guvenlik_2'deki sütun listesiyle sınırlı; foto_url zaten o listede).
-grant insert (foto_url, oren_yerleri, ruhsat_no, oda_uyelik_no, kimlik_dosya, oda_belge_dosya, kvkk_onay, kvkk_onay_tarihi)
+grant insert (foto_url, oren_yerleri, ek_hizmetler, ruhsat_no, oda_uyelik_no, kimlik_dosya, oda_belge_dosya, kvkk_onay, kvkk_onay_tarihi)
   on public.rehberler to anon;
 
 -- Gezdirebildiği ören yerleri herkese açık okunabilir (rehber listesinde "Bu yerin uzmanı" rozeti için)
-grant select (oren_yerleri) on public.rehberler to anon;
+grant select (oren_yerleri, ek_hizmetler) on public.rehberler to anon;
 
 -- 2) Depolama alanları
 -- rehber-belgeler: GİZLİ. Kimlik ve oda kayıt belgesi. Herkes yükleyebilir, yalnız admin görebilir/silebilir.

@@ -1100,6 +1100,7 @@ async function rehberleriYukle() {
           <div style="font-size:11px;color:var(--text3)">${r.email}${r.telefon ? ' · ' + r.telefon : ''}</div>
           <div style="font-size:11px;color:var(--text2);margin-top:4px">Ruhsat: <b>${r.ruhsat_no || r.sertifika || '—'}</b> · Oda üyelik: <b>${r.oda_uyelik_no || '—'}</b></div>
           ${(r.oren_yerleri || []).length ? `<div style="font-size:11px;color:var(--text3);margin-top:2px">Yerler: ${(r.oren_yerleri || []).map(orenIsim).join(', ')}</div>` : ''}
+          ${(r.ek_hizmetler || []).length ? `<div style="font-size:11px;color:var(--text3);margin-top:2px">Hizmetler: ${r.ek_hizmetler.join(', ')}</div>` : ''}
           <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">
             ${r.kimlik_dosya ? `<button class="action-btn" style="font-size:11px;padding:3px 8px" onclick="belgeAc('${r.kimlik_dosya}')">🪪 Kimlik</button>` : ''}
             ${r.oda_belge_dosya ? `<button class="action-btn" style="font-size:11px;padding:3px 8px" onclick="belgeAc('${r.oda_belge_dosya}')">📄 Oda belgesi</button>` : ''}
