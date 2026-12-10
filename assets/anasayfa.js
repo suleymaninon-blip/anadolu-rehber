@@ -164,11 +164,11 @@
       films_sub: 'Einminütige filmische Essays, die Homers Epen, vergessene Heiligtümer und architektonische Meisterwerke lebendig werden lassen.',
       film_label_1: '01 · 01:03 MIN', film_1_place: 'ANATOLIEN · 10 STÄTTEN', film_label_2: 'DEMNÄCHST · 02', film_label_3: 'DEMNÄCHST · 03',
       film_troy_title: 'Anatolien: Eine Geschichte von zwölftausend Jahren',
-      film_troy_desc: 'Von Göbekli Tepe bis Ani — zehn Stätten, eine Reise durch die Kulturen Anatoliens. (Film mit englischer Erzählstimme)',
+      film_troy_desc: 'Von Göbekli Tepe bis Ani — zehn Stätten, eine Reise durch die Kulturen Anatoliens.',
       film_2_title: 'Hermogenes & der Marmor von Magnesia', film_2_desc: 'Die architektonische Revolution des pseudodipteralen Tempels im Mäandertal.',
       film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESOS · SELÇUK', film_label_next: 'DEMNÄCHST · 03',
       film_efes_title: 'Ephesos: Das Licht, das nie erlosch',
-      film_efes_desc: 'Von der letzten Säule des Artemisions bis zur Celsus-Bibliothek im Abendlicht — eine Minute in der großen Stadt Ioniens. (Film mit englischer Erzählstimme)',
+      film_efes_desc: 'Von der letzten Säule des Artemisions bis zur Celsus-Bibliothek im Abendlicht — eine Minute in der großen Stadt Ioniens.',
       film_3_title: 'Taş Tepeler: Vor dem Ackerbau', film_3_desc: 'Göbekli Tepe und Karahan Tepe im ersten Licht Obermesopotamiens.',
       idx_kicker: 'DAS VOLLSTÄNDIGE VERZEICHNIS', idx_title: '118 archäologische Stätten',
       tab_visual: 'Bildauswahl (24)', tab_full: 'Gesamtindex (118)', all_regions: 'Alle 7 Regionen',
@@ -223,11 +223,11 @@
       films_sub: 'Минутные кинематографические очерки, оживляющие эпос Гомера, забытые святилища и шедевры архитектуры.',
       film_label_1: '01 · 01:03 МИН', film_1_place: 'АНАТОЛИЯ · 10 ПАМЯТНИКОВ', film_label_2: 'СКОРО · 02', film_label_3: 'СКОРО · 03',
       film_troy_title: 'Анатолия: история длиной в двенадцать тысяч лет',
-      film_troy_desc: 'От Гёбекли-Тепе до Ани — десять памятников, одно путешествие по цивилизациям Анатолии. (Фильм с английским дикторским текстом)',
+      film_troy_desc: 'От Гёбекли-Тепе до Ани — десять памятников, одно путешествие по цивилизациям Анатолии.',
       film_2_title: 'Гермоген и мрамор Магнесии', film_2_desc: 'Архитектурная революция псевдодиптерального храма в долине Меандра.',
       film_label_efes: '02 · 01:00 МИН', film_efes_place: 'ЭФЕС · СЕЛЬЧУК', film_label_next: 'СКОРО · 03',
       film_efes_title: 'Эфес: свет, который не погас',
-      film_efes_desc: 'От последней колонны Артемисиона до библиотеки Цельса на закате — одна минута в великом городе Ионии. (Фильм с английским дикторским текстом)',
+      film_efes_desc: 'От последней колонны Артемисиона до библиотеки Цельса на закате — одна минута в великом городе Ионии.',
       film_3_title: 'Таш-Тепелер: до земледелия', film_3_desc: 'Гёбекли-Тепе и Карахан-Тепе в первом свете Верхней Месопотамии.',
       idx_kicker: 'ПОЛНЫЙ УКАЗАТЕЛЬ', idx_title: '118 археологических памятников',
       tab_visual: 'Избранное (24)', tab_full: 'Полный указатель (118)', all_regions: 'Все 7 регионов',
@@ -360,10 +360,11 @@
     anadolu: { file: 'anadolu', poster: '/assets/film/anadolu-poster.jpg', label: 'film_label_1', place: 'film_1_place', title: 'film_troy_title', desc: 'film_troy_desc' },
     efes: { file: 'efes', poster: '/assets/film/efes-poster.jpg', label: 'film_label_efes', place: 'film_efes_place', title: 'film_efes_title', desc: 'film_efes_desc' },
   };
+  const FILM_LANGS = ['tr', 'en', 'de', 'ru']; // seslendirmesi olan diller; diğerlerinde EN oynar
   let activeFilm = 'anadolu';
   function setFilmLang() {
     const v = document.getElementById('film-1-video'); if (!v) return;
-    const src = '/assets/film/' + FILMS[activeFilm].file + '-' + (currentLang === 'tr' ? 'tr' : 'en') + '.mp4';
+    const src = '/assets/film/' + FILMS[activeFilm].file + '-' + (FILM_LANGS.includes(currentLang) ? currentLang : 'en') + '.mp4';
     if (v.getAttribute('src') !== src) { const playing = !v.paused; v.setAttribute('src', src); if (playing) v.play(); }
   }
   function showFilm(key) {
