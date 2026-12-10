@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/assets/kilit.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Route Planner — Anatolia Guides</title>
+<meta name="description" content="Plan a day-by-day route through the archaeological sites of Türkiye: pick a region, a starting point and the number of days. Türkçe, English, Deutsch, Русский, 日本語.">
+<link rel="canonical" href="https://anatoliaguides.com/rota/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anatolia Guides">
+<meta property="og:title" content="Route Planner — Anatolia Guides">
+<meta property="og:url" content="https://anatoliaguides.com/rota/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+/* Rota planlayıcı — sitenin renkleri ve yazı tipleri. Veri: /sites-data.js (koordinat, bölge, ad, sayfa).
+   Yapay zekâ kullanmaz; seçim ve sıralama tarayıcıda, aşağıdaki plan() içinde yapılır. */
+:root{--bg:#FAF8F4;--sand:#F1ECE2;--ink:#1C1E1B;--terra:#A85A3A;--bronze:#8A6B42;--stone:#6B6860;--line:rgba(28,30,27,.12);color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+html[lang=ja] body{font-family:"Noto Sans JP","Plus Jakarta Sans",sans-serif}html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] h3{font-family:"Noto Serif JP",serif}
+button,input,select{font:inherit;color:inherit}a{color:inherit}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.nav{border-bottom:1px solid var(--line);background:rgba(250,248,244,.94)}
+.nav .in{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600}.mark i{font-weight:400}
+.mark small{font-size:9px;letter-spacing:.26em;color:var(--stone);margin-top:3px}
+.navr{display:flex;align-items:center;gap:14px;font-size:14px}
+.navr a{text-decoration:none;color:var(--stone)}.navr a:hover{color:var(--ink)}
+.navr select{min-height:40px;border:1px solid var(--line);border-radius:20px;background:#fff;padding:0 10px;font-size:14px}
+@media(max-width:560px){.navr .back{display:none}}
+.top{max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,48px) max(5vw,16px) 18px}
+.kick{font-size:12px;color:var(--bronze);font-weight:600;margin:0 0 10px}
+.top h1{font-size:clamp(36px,5.4vw,56px)}
+.lede{max-width:62ch;color:var(--stone);margin:12px 0 0;font-size:17px}
+</style>
+<header class="nav">
+  <div class="in">
+    <a class="mark" href="/"><b>Anatolia<i>Guides</i></b><small>ANATOLIAGUIDES.COM</small></a>
+    <div class="navr">
+      <a class="back" href="/muzekart/" id="t-navmp">Museum Pass</a>
+      <a class="back" href="/" id="t-home">← Home</a>
+      <select id="lang" aria-label="Language">
+        <option value="tr">TR</option><option value="en">EN</option><option value="de">DE</option><option value="ru">RU</option><option value="ja">日本語</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<section class="top">
+  <p class="kick" id="t-kick">Plan your journey</p>
+  <h1 id="t-title">Route planner</h1>
+  <p class="lede" id="t-lede">Choose a region, a starting point and the number of days; we arrange the sites day by day in a sensible order.</p>
+</section>
+
+<style>
+.form{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f>span{font-size:13px;color:var(--stone);font-weight:500}
+.f select{min-height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:0 12px;font-size:16px}
+.steps{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:#fff;min-height:46px}
+.steps button{width:46px;height:44px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--terra)}
+.steps output{flex:1;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.ints{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ints>span{font-size:13px;color:var(--stone);font-weight:500;margin-right:4px}
+.chip{min-height:40px;padding:0 14px;border:1px solid var(--line);background:#fff;border-radius:20px;cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:860px){.form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<form class="form" id="form" onsubmit="return false">
+  <label class="f"><span id="t-region">Region</span><select id="region"></select></label>
+  <label class="f"><span id="t-start">Starting point</span><select id="start"></select></label>
+  <div class="f"><span id="t-days">Days</span><div class="steps"><button type="button" data-step="-1" aria-label="−">−</button><output id="days">3</output><button type="button" data-step="1" aria-label="+">+</button></div></div>
+  <label class="f"><span id="t-pace">Pace</span><select id="pace"></select></label>
+  <div class="ints" role="group" aria-labelledby="t-ints"><span id="t-ints">Interests</span><span id="ints" style="display:contents"></span></div>
+</form>
+
+<style>
+.out{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:start}
+.mapwrap{position:sticky;top:16px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--sand)}
+#map{height:min(70vh,620px);min-height:340px}
+.sum{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin-bottom:14px}
+.sum h2{font-size:30px}
+.sum p{margin:0;color:var(--stone);font-size:14px}
+.day{border:1px solid var(--line);border-radius:16px;background:rgba(241,236,226,.55);margin-bottom:12px;overflow:hidden}
+.dh{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.dh h3{font-size:22px;flex:1}
+.dh small{color:var(--stone);font-size:13px;white-space:nowrap}
+.stop{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 16px;border-top:1px solid var(--line)}
+.stop:first-of-type{border-top:0}
+.num{width:26px;height:26px;border-radius:50%;color:#fff;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.stop b{font-weight:600;display:block}
+.stop .m{font-size:13px;color:var(--stone)}
+.stop a{font-size:13px;color:var(--terra);white-space:nowrap;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid var(--ink)}
+.btn.p{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn.s{background:none}
+.note{font-size:13px;color:var(--stone);margin:14px 0 0}
+.warn{margin:0;padding:8px 16px;font-size:13px;color:var(--terra);border-bottom:1px solid var(--line)}
+.empty{padding:24px;border:1px dashed var(--line);border-radius:16px;color:var(--stone)}
+.pin{width:26px;height:26px;border-radius:50%;color:#fff;font:600 12px/26px "Plus Jakarta Sans",sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.pin.h{background:var(--ink);width:16px;height:16px;border-width:3px}
+@media(max-width:860px){.out{grid-template-columns:minmax(0,1fr)}.mapwrap{position:static}#map{height:340px}}
+</style>
+<main class="out">
+  <div class="mapwrap"><div id="map" role="img" aria-label="Map"></div></div>
+  <section id="plan" aria-live="polite"></section>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/sites-data.js"></script>
+<script>
+{
+const DATA=(window.ANATOLIA_SITES_DATA||[]).filter(s=>s.lat&&s.lng);
+const REGIONS=['Aegean','Mediterranean','Central Anatolia','Marmara','Southeastern Anatolia','Eastern Anatolia','Black Sea'];
+// Başlangıç noktaları (şehir merkezi koordinatları)
+const HUBS={
+ 'Aegean':[['İzmir',38.4237,27.1428],['Selçuk',37.951,27.368],['Bodrum',37.0344,27.4305],['Denizli',37.7765,29.0864]],
+ 'Mediterranean':[['Antalya',36.8969,30.7133],['Fethiye',36.6214,29.1164],['Kaş',36.2018,29.6377],['Mersin',36.8121,34.6415],['Adana',37.0,35.3213]],
+ 'Central Anatolia':[['Nevşehir',38.6431,34.8289],['Ankara',39.9334,32.8597],['Konya',37.8746,32.4932]],
+ 'Marmara':[['İstanbul',41.0082,28.9784],['Çanakkale',40.1553,26.4142],['Bursa',40.1828,29.0667]],
+ 'Southeastern Anatolia':[['Şanlıurfa',37.1674,38.7955],['Gaziantep',37.0662,37.3833],['Mardin',37.3212,40.7245]],
+ 'Eastern Anatolia':[['Van',38.5012,43.373],['Kars',40.6013,43.0975],['Erzurum',39.9043,41.2679]],
+ 'Black Sea':[['Trabzon',41.0027,39.7168],['Samsun',41.2867,36.33],['Sinop',42.0231,35.1531]]
+};
+const PACE={2:'relaxed',3:'balanced',4:'full'};
+const INTS=['unesco','theatres','coastal','quiet','neolithic'];
+const COLORS=['#A85A3A','#5E7A4A','#3E6A8A','#8A6B42','#7A4A6A','#3E7A72','#55524C'];
+const L={
+tr:{kick:'Yolculuğunu planla',home:'← Ana sayfa',navmp:'Müze kartı',title:'Rota planlayıcı',lede:'Bölgeni, başlangıç noktanı ve gün sayını seç; ören yerlerini gün gün, mantıklı bir sırayla dizelim.',region:'Bölge',start:'Başlangıç noktası',days:'Gün',pace:'Tempo',paces:{relaxed:'Sakin · günde 2 yer',balanced:'Dengeli · günde 3 yer',full:'Yoğun · günde 4 yer'},ints:'İlgi alanları',intn:{unesco:'UNESCO',theatres:'Antik tiyatrolar',coastal:'Deniz kenarı',quiet:'Sakin, kalabalıksız',neolithic:'Tarih öncesi'},sum:'{d} günde {n} yer',total:'Toplam yaklaşık {km} km yol',day:'{d}. gün',dkm:'~{km} km · ~{h} sa yol',from:'{x} noktasından {km} km',read:'Rehberi oku →',soon:'Rehber hazırlanıyor',mp:'Bu rotada müze kartı alınır mı?',share:'Bağlantıyı kopyala',copied:'Kopyalandı',few:'Bu bölgede seçtiğin ölçütlere uyan yeterli yer yok; günleri azalt ya da ilgi alanlarını kaldır.',long:'Uzun bir yol günü; bir yeri çıkarmayı ya da bir gün eklemeyi düşün.',note:'Mesafeler kuş uçuşundan tahmin edildi; gerçek yol daha uzun olabilir. Açılış saatlerini ve ücretleri gitmeden önce yer sayfalarından kontrol et.'},
+en:{kick:'Plan your journey',home:'← Home',navmp:'Museum Pass',title:'Route planner',lede:'Choose a region, a starting point and the number of days; we arrange the sites day by day in a sensible order.',region:'Region',start:'Starting point',days:'Days',pace:'Pace',paces:{relaxed:'Relaxed · 2 sites a day',balanced:'Balanced · 3 sites a day',full:'Full · 4 sites a day'},ints:'Interests',intn:{unesco:'UNESCO',theatres:'Ancient theatres',coastal:'By the sea',quiet:'Quiet, uncrowded',neolithic:'Prehistoric'},sum:'{n} sites in {d} days',total:'About {km} km of travel in total',day:'Day {d}',dkm:'~{km} km · ~{h} h on the road',from:'{km} km from {x}',read:'Read the guide →',soon:'Guide in preparation',mp:'Is a Museum Pass worth it for this route?',share:'Copy link',copied:'Copied',few:'There are not enough sites in this region for your choices; try fewer days or clear the interests.',long:'A long day on the road; consider dropping a site or adding a day.',note:'Distances are estimated from straight lines; real roads can be longer. Check opening hours and fees on the site pages before you go.'},
+de:{kick:'Reise planen',home:'← Startseite',navmp:'Museum Pass',title:'Routenplaner',lede:'Wählen Sie Region, Startpunkt und Anzahl der Tage; wir ordnen die Stätten Tag für Tag in einer sinnvollen Reihenfolge.',region:'Region',start:'Startpunkt',days:'Tage',pace:'Tempo',paces:{relaxed:'Gemütlich · 2 Orte pro Tag',balanced:'Ausgewogen · 3 Orte pro Tag',full:'Intensiv · 4 Orte pro Tag'},ints:'Interessen',intn:{unesco:'UNESCO',theatres:'Antike Theater',coastal:'Am Meer',quiet:'Ruhig, wenig besucht',neolithic:'Vorgeschichte'},sum:'{n} Orte in {d} Tagen',total:'Insgesamt etwa {km} km Fahrt',day:'Tag {d}',dkm:'~{km} km · ~{h} Std. Fahrt',from:'{km} km von {x}',read:'Zum Guide →',soon:'Guide in Vorbereitung',mp:'Lohnt sich ein Museum Pass für diese Route?',share:'Link kopieren',copied:'Kopiert',few:'In dieser Region gibt es nicht genug passende Orte; wählen Sie weniger Tage oder entfernen Sie Interessen.',long:'Ein langer Fahrtag; lassen Sie einen Ort weg oder planen Sie einen Tag mehr ein.',note:'Entfernungen sind Luftlinien-Schätzungen; die Straßen können länger sein. Öffnungszeiten und Preise vor dem Besuch auf den Ortsseiten prüfen.'},
+ru:{kick:'Спланируйте поездку',home:'← Главная',navmp:'Museum Pass',title:'Планировщик маршрута',lede:'Выберите регион, точку старта и число дней — мы расставим места по дням в удобном порядке.',region:'Регион',start:'Точка старта',days:'Дни',pace:'Темп',paces:{relaxed:'Спокойный · 2 места в день',balanced:'Сбалансированный · 3 места в день',full:'Насыщенный · 4 места в день'},ints:'Интересы',intn:{unesco:'ЮНЕСКО',theatres:'Античные театры',coastal:'У моря',quiet:'Тихие, без толп',neolithic:'Доистория'},sum:'{n} мест за {d} дн.',total:'Всего около {km} км в пути',day:'День {d}',dkm:'~{km} км · ~{h} ч в пути',from:'{km} км от: {x}',read:'Путеводитель →',soon:'Путеводитель готовится',mp:'Выгоден ли Museum Pass для этого маршрута?',share:'Скопировать ссылку',copied:'Скопировано',few:'В этом регионе недостаточно подходящих мест; уменьшите число дней или снимите интересы.',long:'Долгий день в пути: уберите одно место или добавьте день.',note:'Расстояния оценены по прямой; реальные дороги могут быть длиннее. Часы работы и цены проверяйте на страницах мест перед поездкой.'},
+ja:{kick:'旅を計画',home:'← ホーム',navmp:'ミュージアムパス',title:'ルートプランナー',lede:'地域・出発地・日数を選ぶと、遺跡を1日ごとに無理のない順番で並べます。',region:'地域',start:'出発地',days:'日数',pace:'ペース',paces:{relaxed:'ゆったり・1日2か所',balanced:'標準・1日3か所',full:'しっかり・1日4か所'},ints:'興味',intn:{unesco:'世界遺産',theatres:'古代劇場',coastal:'海辺',quiet:'静かで人が少ない',neolithic:'先史時代'},sum:'{d}日間で{n}か所',total:'移動距離は合計約{km} km',day:'{d}日目',dkm:'約{km} km・移動約{h}時間',from:'{x}から{km} km',read:'ガイドを読む →',soon:'ガイド準備中',mp:'このルートにミュージアムパスはお得？',share:'リンクをコピー',copied:'コピーしました',few:'この条件に合う遺跡が足りません。日数を減らすか、興味の選択を外してください。',long:'移動の長い日です。1か所減らすか、日数を1日増やすことをおすすめします。',note:'距離は直線距離からの概算で、実際の道路はもっと長い場合があります。開館時間と料金は、訪問前に各遺跡のページでご確認ください。'}
+};
+const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const LANGS=['tr','en','de','ru','ja'];
+const qs=new URLSearchParams(location.search);
+const navLang=(navigator.language||'').toLowerCase().slice(0,2);
+let lang=LANGS.includes(qs.get('lang'))?qs.get('lang'):(LANGS.includes(store.get('ag_lang',null))?store.get('ag_lang',null):(LANGS.includes(navLang)?navLang:'en'));
+const saved=store.get('ag_rota',{});
+const st={
+  region:REGIONS.includes(qs.get('bolge'))?qs.get('bolge'):(REGIONS.includes(saved.region)?saved.region:'Aegean'),
+  start:+(qs.get('bas')??saved.start??0)||0,
+  days:Math.min(7,Math.max(1,+(qs.get('gun')||saved.days||3))),
+  pace:[2,3,4].includes(+(qs.get('tempo')||saved.pace))?+(qs.get('tempo')||saved.pace):3,
+  ints:(qs.get('ilgi')?qs.get('ilgi').split(','):(saved.ints||[])).filter(x=>INTS.includes(x))
+};
+if(st.start>=HUBS[st.region].length)st.start=0;
+const $=s=>document.querySelector(s);
+const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+const T=()=>L[lang];
+const nameOf=s=>s['name_'+lang]||(lang==='tr'?s.name_tr:s.name_en);
+const regionName=r=>{const s=DATA.find(x=>x.region===r);if(!s)return r;return lang==='en'?r:(s['region_'+lang]||r)};
+const pageUrl=s=>{if(!s.ready)return null;if(lang==='tr')return`/${s.slug}/`;return(s.langs||[]).includes(lang)?`/${lang}/${s.slug}/`:`/en/${s.slug}/`};
+const km=(a,b)=>{const R=6371,r=Math.PI/180,dLa=(b[0]-a[0])*r,dLo=(b[1]-a[1])*r;const x=Math.sin(dLa/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
+const road=d=>d*1.3; // kuş uçuşu → yaklaşık yol
+const hours=d=>Math.max(.5,Math.round(road(d)/65*2)/2);
+
+// Seçim: önem puanı − başlangıca uzaklık; sıralama: en yakın komşu; günlere bölme: tempoya göre
+function plan(){
+  const hub=HUBS[st.region][st.start],home=[hub[1],hub[2]];
+  const n=st.days*st.pace,radius=80+70*st.days;
+  const all=DATA.filter(s=>s.region===st.region).map(s=>{
+    let sc=1;if(s.featured)sc+=3;if(s.unesco)sc+=2;if(s.ready)sc+=1;
+    st.ints.forEach(i=>{if((s.atmosphere||[]).includes(i))sc+=2.5});
+    const d=km(home,[s.lat,s.lng]);
+    return{s,d,sc:sc-d/80};
+  });
+  // Önce gün sayısına göre ulaşılabilir yarıçap içindekiler (puana göre), yetmezse en yakın diğerleri
+  const near=all.filter(x=>x.d<=radius).sort((a,b)=>b.sc-a.sc),far=all.filter(x=>x.d>radius).sort((a,b)=>a.d-b.d);
+  const pool=near.concat(far).slice(0,n);
+  // Sıralama: en yakın komşu, sonra 2-opt ile geri dönüşleri düzelt (başlangıç sabit)
+  const left=pool.map(x=>x.s),order=[];let cur=home;
+  while(left.length){let bi=0,bd=Infinity;left.forEach((x,i)=>{const d=km(cur,[x.lat,x.lng]);if(d<bd){bd=d;bi=i}});const x=left.splice(bi,1)[0];order.push(x);cur=[x.lat,x.lng]}
+  // İyileştirme: 2-opt (ters çevirme) ve or-opt (1–3 durağı başka yere taşıma), başlangıç sabit
+  const len=o=>{let t=0,c=home;o.forEach(x=>{t+=km(c,[x.lat,x.lng]);c=[x.lat,x.lng]});return t};
+  let path=order,best=len(path);
+  for(let improved=true,guard=0;improved&&guard<40;guard++){improved=false;
+    const m=path.length;
+    for(let i=0;i<m&&!improved;i++)for(let j=i+1;j<m&&!improved;j++){
+      const t=path.slice(0,i).concat(path.slice(i,j+1).reverse(),path.slice(j+1));const l=len(t);if(l+0.01<best){path=t;best=l;improved=true}
+    }
+    for(let seg=1;seg<=3&&!improved;seg++)for(let i=0;i+seg<=m&&!improved;i++){
+      const piece=path.slice(i,i+seg),rest=path.slice(0,i).concat(path.slice(i+seg));
+      for(let k=0;k<=rest.length&&!improved;k++){if(k===i)continue;
+        for(const pc of [piece,piece.slice().reverse()]){const t=rest.slice(0,k).concat(pc,rest.slice(k));const l=len(t);if(l+0.01<best){path=t;best=l;improved=true;break}}
+      }
+    }
+  }
+  const P=i=>i<0?home:[path[i].lat,path[i].lng];
+  const legs=path.map((x,i)=>({s:x,leg:km(P(i-1),P(i))}));
+  const per=Math.max(1,Math.ceil(legs.length/st.days)),days=[];for(let i=0;i<legs.length;i+=per)days.push(legs.slice(i,i+per));
+  return{hub,home,days,count:legs.length};
+}
+
+let map,layer;
+function initMap(){
+  if(!window.L||map)return;
+  map=L.map('map',{scrollWheelZoom:false});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+  layer=L.layerGroup().addTo(map);
+}
+function drawMap(p){
+  if(!map)return;
+  layer.clearLayers();
+  const pts=[p.home];
+  L.marker(p.home,{icon:L.divIcon({className:'',html:'<div class="pin h"></div>',iconSize:[16,16],iconAnchor:[8,8]}),title:p.hub[0]}).addTo(layer).bindTooltip(esc(p.hub[0]));
+  let prev=p.home,k=0;
+  p.days.forEach((day,di)=>{
+    const c=COLORS[di%COLORS.length],line=[prev];
+    day.forEach(x=>{k++;const ll=[x.s.lat,x.s.lng];line.push(ll);pts.push(ll);
+      L.marker(ll,{icon:L.divIcon({className:'',html:`<div class="pin" style="background:${c}">${k}</div>`,iconSize:[26,26],iconAnchor:[13,13]}),title:nameOf(x.s)}).addTo(layer).bindTooltip(esc(nameOf(x.s)));
+    });
+    L.polyline(line,{color:c,weight:3,opacity:.85}).addTo(layer);
+    prev=line[line.length-1];
+  });
+  map.fitBounds(L.latLngBounds(pts).pad(.15));
+}
+function renderPlan(){
+  const t=T(),p=plan(),el=$('#plan');
+  store.set('ag_rota',{region:st.region,start:st.start,days:st.days,pace:st.pace,ints:st.ints});
+  if(p.count<st.days*st.pace&&p.count<st.days){el.innerHTML=`<div class="empty">${esc(t.few)}</div>`;drawMap(p);return}
+  let k=0,total=0;
+  const days=p.days.map((day,di)=>{
+    const dk=day.reduce((a,x)=>a+x.leg,0);total+=dk;
+    return`<div class="day"><div class="dh"><span class="dot" style="background:${COLORS[di%COLORS.length]}"></span><h3>${esc(fmt(t.day,{d:di+1}))}</h3><small>${esc(fmt(t.dkm,{km:Math.round(road(dk)),h:hours(dk).toLocaleString(lang==='ja'?'ja-JP':lang)}))}</small></div>`+
+      (road(dk)>450?`<p class="warn">${esc(t.long)}</p>`:'')+day.map(x=>{k++;const u=pageUrl(x.s);return`<div class="stop"><span class="num" style="background:${COLORS[di%COLORS.length]}">${k}</span><div><b>${esc(nameOf(x.s))}</b><span class="m">${esc(x.s.city||'')}</span></div>${u?`<a href="${u}">${esc(t.read)}</a>`:`<span class="m">${esc(t.soon)}</span>`}</div>`}).join('')+`</div>`;
+  }).join('');
+  const slugs=p.days.flat().map(x=>x.s.slug).join(',');
+  el.innerHTML=`<div class="sum"><h2>${esc(fmt(t.sum,{n:p.count,d:p.days.length}))}</h2><p>${esc(fmt(t.total,{km:Math.round(road(total))}))}</p></div>${days}
+    <div class="acts"><a class="btn p" href="/muzekart/?yerler=${encodeURIComponent(slugs)}">${esc(t.mp)}</a><button type="button" class="btn s" id="share">${esc(t.share)}</button></div>
+    <p class="note">${esc(t.note)}</p>`;
+  drawMap(p);
+}
+function shareUrl(){const u=new URL(location.href);u.search='';const q=u.searchParams;q.set('bolge',st.region);q.set('bas',st.start);q.set('gun',st.days);q.set('tempo',st.pace);if(st.ints.length)q.set('ilgi',st.ints.join(','));q.set('lang',lang);return u.toString()}
+function fontJa(){if(lang!=='ja'||document.getElementById('font-ja'))return;const l=document.createElement('link');l.id='font-ja';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap';document.head.appendChild(l)}
+function renderForm(){
+  const t=T();document.documentElement.lang=lang;fontJa();document.title=t.title+' — Anatolia Guides';
+  $('#lang').value=lang;
+  [['kick'],['title'],['lede'],['home'],['navmp'],['region'],['start'],['days'],['pace'],['ints']].forEach(([k])=>{const e=$('#t-'+k);if(e)e.textContent=t[k]});
+  $('#region').innerHTML=REGIONS.map(r=>`<option value="${esc(r)}"${r===st.region?' selected':''}>${esc(regionName(r))}</option>`).join('');
+  $('#start').innerHTML=HUBS[st.region].map((h,i)=>`<option value="${i}"${i===st.start?' selected':''}>${esc(h[0])}</option>`).join('');
+  $('#pace').innerHTML=[2,3,4].map(v=>`<option value="${v}"${v===st.pace?' selected':''}>${esc(t.paces[PACE[v]])}</option>`).join('');
+  $('#days').textContent=st.days;
+  $('#ints').innerHTML=INTS.map(i=>`<button type="button" class="chip" data-int="${i}" aria-pressed="${st.ints.includes(i)}">${esc(t.intn[i])}</button>`).join('');
+  renderPlan();
+}
+document.addEventListener('change',e=>{
+  const id=e.target.id;
+  if(id==='lang'){lang=e.target.value;store.set('ag_lang',lang);renderForm()}
+  else if(id==='region'){st.region=e.target.value;st.start=0;renderForm()}
+  else if(id==='start'){st.start=+e.target.value;renderPlan()}
+  else if(id==='pace'){st.pace=+e.target.value;renderPlan()}
+});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.step){st.days=Math.min(7,Math.max(1,st.days+ +b.dataset.step));$('#days').textContent=st.days;renderPlan()}
+  else if(b.dataset.int){const i=b.dataset.int;st.ints=st.ints.includes(i)?st.ints.filter(x=>x!==i):st.ints.concat(i);b.setAttribute('aria-pressed',st.ints.includes(i));renderPlan()}
+  else if(b.id==='share'){const u=shareUrl();const done=()=>{b.textContent=T().copied;setTimeout(()=>b.textContent=T().share,1800)};try{navigator.clipboard.writeText(u).then(done,()=>prompt('',u))}catch(err){prompt('',u)}}
+});
+initMap();
+renderForm();
+}
+</script>
+</body>
+</html>
