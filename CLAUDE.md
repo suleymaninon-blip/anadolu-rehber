@@ -91,6 +91,8 @@ Supabase Edge Function `tur-planlayici` generates AI tour plans and is called by
 
 CRUD wrappers in `admin-panel.html`: `sb()` (GET), `sbPatch()` (PATCH), `sbDelete()` (DELETE).
 
+Rehber doğrulama (10 Aralık 2026): başvuru formu profil fotoğrafı (açık `rehber-fotolar` kovası), ruhsat no, oda üyelik no, kimlik ve oda kayıt belgesi (GİZLİ `rehber-belgeler` kovası, yalnız admin imzalı bağlantıyla görür), gezdirebildiği ören yerleri (`oren_yerleri` int[]) ve KVKK onayı ister. Gerekli SQL: `supabase/rehber_dogrulama.sql` (sahibi panelde çalıştırmalı). Admin panelinde belgeler 5 dk imzalı bağlantıyla açılır, "Belgeleri sil" ve reddetme belgeleri depodan siler. Rehber listesinde o yerin uzmanları "Bu yerin uzmanı" rozetiyle öne çıkar.
+
 Row Level Security is defined in `supabase/guvenlik_1_hazirlik.sql` and `supabase/guvenlik_2_kilitleme.sql`. The public site (anon key) can only read approved rows and non-personal columns; `rehberler.email/telefon/sertifika`, `rezervasyonlar` and `komisyonlar` are admin-only. The public site therefore must request explicit columns from `rehberler` and uses the RPCs `rezervasyon_dogrula` and `degerlendirme_bul` instead of reading `rezervasyonlar`.
 
 ### Admin panel

@@ -1093,9 +1093,20 @@ async function rehberleriYukle() {
 
   const rehberHTML = (list, goster_red) => list.length ? list.map(r => `
     <div class="table-row" style="grid-template-columns:1.5fr 1fr 1fr 1fr 1fr auto">
-      <div>
-        <div>${r.ad_soyad} ${r.one_cikan ? '<span style="color:var(--gold)">⭐</span>' : ''}</div>
-        <div style="font-size:11px;color:var(--text3)">${r.email}</div>
+      <div style="display:flex;gap:10px;align-items:flex-start">
+        ${r.foto_url ? `<img src="${r.foto_url}" alt="" style="width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0">` : ''}
+        <div>
+          <div>${r.ad_soyad} ${r.one_cikan ? '<span style="color:var(--gold)">⭐</span>' : ''}</div>
+          <div style="font-size:11px;color:var(--text3)">${r.email}${r.telefon ? ' · ' + r.telefon : ''}</div>
+          <div style="font-size:11px;color:var(--text2);margin-top:4px">Ruhsat: <b>${r.ruhsat_no || r.sertifika || '—'}</b> · Oda üyelik: <b>${r.oda_uyelik_no || '—'}</b></div>
+          ${(r.oren_yerleri || []).length ? `<div style="font-size:11px;color:var(--text3);margin-top:2px">Yerler: ${(r.oren_yerleri || []).map(orenIsim).join(', ')}</div>` : ''}
+          <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">
+            ${r.kimlik_dosya ? `<button class="action-btn" style="font-size:11px;padding:3px 8px" onclick="belgeAc('${r.kimlik_dosya}')">🪪 Kimlik</button>` : ''}
+            ${r.oda_belge_dosya ? `<button class="action-btn" style="font-size:11px;padding:3px 8px" onclick="belgeAc('${r.oda_belge_dosya}')">📄 Oda belgesi</button>` : ''}
+            ${(r.kimlik_dosya || r.oda_belge_dosya) ? `<button class="action-btn btn-red" style="font-size:11px;padding:3px 8px" onclick="belgeleriSil('${r.id}', this)">Belgeleri sil</button>` : ''}
+            ${r.kvkk_onay ? '<span style="font-size:10px;color:var(--text3);align-self:center">KVKK onayı ✓</span>' : ''}
+          </div>
+        </div>
       </div>
       <span style="color:var(--text2)">${r.sehir}</span>
       <span style="font-size:12px;color:var(--text3)">${(r.diller||[]).join(', ')}</span>
@@ -1114,6 +1125,32 @@ async function rehberleriYukle() {
 
   document.getElementById('rehberListesi').innerHTML = rehberHTML(bekleyenler, true);
   document.getElementById('rehberOnayliListesi').innerHTML = rehberHTML(onayli, false);
+}
+
+// Gizli belge: 5 dakikalık imzalı bağlantıyla yeni sekmede açılır
+async function belgeAc(yol) {
+  const pencere = window.open('', '_blank');
+  try {
+    const res = await fetch(`${SUPABASE_URL}/storage/v1/object/sign/rehber-belgeler/${yol}`, {
+      method: 'POST', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' }, body: JSON.stringify({ expiresIn: 300 })
+    });
+    const j = await res.json();
+    if (!res.ok || !j.signedURL) throw new Error();
+    pencere.location = `${SUPABASE_URL}/storage/v1${j.signedURL}`;
+  } catch (e) { if (pencere) pencere.close(); bildirim('Belge açılamadı', 'hata'); }
+}
+
+// Doğrulama bitince belgeleri depodan siler ve kayıttaki yolları temizler
+async function belgeleriSil(id, btn) {
+  if (!confirm('Kimlik ve oda belgesi kalıcı olarak silinecek. Emin misiniz?')) return;
+  btn.disabled = true;
+  const r = (await sb('rehberler', `id=eq.${id}&select=kimlik_dosya,oda_belge_dosya`))[0] || {};
+  const yollar = [r.kimlik_dosya, r.oda_belge_dosya].filter(Boolean);
+  const del = yollar.length ? await fetch(`${SUPABASE_URL}/storage/v1/object/rehber-belgeler`, {
+    method: 'DELETE', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' }, body: JSON.stringify({ prefixes: yollar })
+  }) : { ok: true };
+  const pt = del.ok ? await sbPatch('rehberler', id, { kimlik_dosya: null, oda_belge_dosya: null }) : { ok: false };
+  if (pt.ok) { bildirim('Belgeler silindi'); rehberleriYukle(); } else { bildirim('Silinemedi', 'hata'); btn.disabled = false; }
 }
 
 async function oneCikarToggle(id, mevcutDurum, btn) {
@@ -1136,6 +1173,14 @@ async function rehberOnayla(id, btn) {
 async function rehberSil(id, btn) {
   if (!confirm('Emin misiniz?')) return;
   btn.disabled = true;
+  // Reddedilen/silinen rehberin belgeleri de depodan silinir
+  try {
+    const r = (await sb('rehberler', `id=eq.${id}&select=kimlik_dosya,oda_belge_dosya,foto_url`))[0] || {};
+    const belgeler = [r.kimlik_dosya, r.oda_belge_dosya].filter(Boolean);
+    if (belgeler.length) await fetch(`${SUPABASE_URL}/storage/v1/object/rehber-belgeler`, { method: 'DELETE', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' }, body: JSON.stringify({ prefixes: belgeler }) });
+    const fm = (r.foto_url || '').match(/rehber-fotolar\/(.+)$/);
+    if (fm) await fetch(`${SUPABASE_URL}/storage/v1/object/rehber-fotolar`, { method: 'DELETE', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' }, body: JSON.stringify({ prefixes: [fm[1]] }) });
+  } catch (e) {}
   const res = await sbDelete('rehberler', id);
   if (res.ok) { bildirim('Rehber silindi'); rehberleriYukle(); verileriYukle(); }
   else { bildirim('Hata oluştu', 'hata'); btn.disabled = false; }
