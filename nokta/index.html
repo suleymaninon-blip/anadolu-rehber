@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<script src="/assets/kilit.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1C1E1B">
+<link rel="icon" href="/assets/ikon-192.png" type="image/png">
+<link rel="manifest" href="/manifest.webmanifest">
+<title>Nokta kaydet — Anatolia Guides</title>
+<style>
+/* Sahibin sahada yapı koordinatı kaydettiği iç araç. Kayıtlar yalnızca bu telefonda (localStorage 'ag_noktalar').
+   "Gönder" ile JSON paylaşılır; işleme: python3 yerler/nokta_isle.py <dosya.json> */
+:root{--bg:#FAF8F4;--sand:#F1ECE2;--ink:#1C1E1B;--terra:#A85A3A;--bronze:#8A6B42;--stone:#6B6860;--ok:#3F7A4A;--line:rgba(28,30,27,.12)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+header{background:var(--ink);color:var(--bg);padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center}
+header b{font-size:17px}header a{color:#C9C3B8;font-size:14px;text-decoration:none}
+main{max-width:640px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+h2{font-size:15px;margin:0 0 10px;color:var(--bronze);text-transform:uppercase;letter-spacing:.08em}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+select,input,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+textarea{min-height:60px}
+.big{width:100%;min-height:64px;border:0;border-radius:32px;background:var(--terra);color:#fff;font-size:18px;font-weight:700;margin-top:14px}
+.big[disabled]{opacity:.55}
+.big.stop{background:var(--ink)}
+.sec{min-height:46px;border:1px solid var(--line);background:#fff;border-radius:24px;padding:0 16px;font:inherit;font-size:15px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.gps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px;text-align:center}
+.gps div{background:var(--sand);border-radius:12px;padding:10px 4px}
+.gps b{display:block;font-size:22px}.gps small{font-size:12px;color:var(--stone)}
+.bar{height:8px;border-radius:4px;background:var(--sand);margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--terra);transition:width .3s}
+.msg{font-size:14px;margin-top:10px;color:var(--stone)}
+.msg.warn{color:#A33A2A}.msg.good{color:var(--ok)}
+.rec{border-top:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:1fr auto;gap:4px 8px;font-size:14px}
+.rec:first-child{border-top:0}
+.rec b{font-size:15px}.rec small{color:var(--stone)}
+.rec button{border:0;background:none;color:#A33A2A;font-size:14px;padding:4px}
+.acc{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:700;color:#fff}
+.tip{font-size:13.5px;color:#4a4740;margin:0;padding-left:18px}
+.tip li{margin:4px 0}
+</style>
+</head>
+<body>
+<header><b>📍 Nokta kaydet</b><a href="/">Ana sayfa</a></header>
+<main>
+  <section class="card">
+    <h2>1 · Nereyi kaydediyorsun?</h2>
+    <label for="yer">Ören yeri</label>
+    <select id="yer"></select>
+    <label for="nokta">Nokta</label>
+    <select id="nokta"></select>
+    <div id="ozelKutu" hidden>
+      <label for="ozel">Yapının adı</label>
+      <input id="ozel" placeholder="Ör. Scholastika Hamamı">
+    </div>
+    <label for="not">Not (isteğe bağlı)</label>
+    <textarea id="not" placeholder="Ör. kütüphane cephesinin tam önü, merdiven başı"></textarea>
+    <p class="msg" id="mevcut"></p>
+  </section>
+
+  <section class="card">
+    <h2>2 · Kaydet</h2>
+    <p class="msg" style="margin-top:0">Ziyaretçinin duracağı yerde dur, telefonu göğüs hizasında tut ve kayıt bitene kadar kıpırdama.</p>
+    <div class="gps">
+      <div><b id="gAnlik">–</b><small>anlık hassasiyet</small></div>
+      <div><b id="gSayi">0</b><small>ölçüm</small></div>
+      <div><b id="gSure">30</b><small>saniye</small></div>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <button class="big" id="kaydet">Kaydı başlat (30 sn)</button>
+    <p class="msg" id="sonuc"></p>
+  </section>
+
+  <section class="card">
+    <h2>3 · Kayıtlar (<span id="adet">0</span>)</h2>
+    <div id="liste"></div>
+    <div class="row" style="margin-top:12px">
+      <button class="sec" id="gonder">📤 Gönder</button>
+      <button class="sec" id="kopyala">Kopyala</button>
+      <button class="sec" id="indir">Dosya indir</button>
+      <button class="sec" id="temizle" style="color:#A33A2A">Hepsini sil</button>
+    </div>
+    <p class="msg" id="gonderMsg"></p>
+  </section>
+
+  <section class="card">
+    <h2>İpuçları</h2>
+    <ul class="tip">
+      <li>Telefonda <b>Hassas konum</b> açık olsun (iPhone: Ayarlar → Gizlilik → Konum Servisleri → Safari/Chrome → Kesin Konum).</li>
+      <li>Ağaç, yüksek duvar ve çatı altından uzak dur. Yamaç Evler gibi kapalı yerlerde kaydı girişte al.</li>
+      <li>Sonuç <b>±5 m</b> ya da daha iyiyse yeşil yanar. Kırmızıysa biraz açıkta tekrar dene.</li>
+      <li>Önemli noktaları iki kez (gidişte ve dönüşte) kaydet; ortalamasını ben alırım.</li>
+      <li>Kayıt sırasında ekran kapanmasın diye sayfa ekranı açık tutar. İnternet gerekmez; gün sonunda "Gönder" ile bana ilet.</li>
+    </ul>
+  </section>
+</main>
+
+<script src="/sites-data.js"></script>
+<script src="/nokta/duraklar.js"></script>
+<script>
+(function(){
+var D=window.NOKTA_DURAKLAR||{}, SITES=(window.ANATOLIA_SITES_DATA||[]).slice().sort(function(a,b){return a.name_tr.localeCompare(b.name_tr,'tr')});
+var $=function(s){return document.querySelector(s)};
+function oku(){try{return JSON.parse(localStorage.getItem('ag_noktalar'))||[]}catch(e){return[]}}
+function yaz(l){try{localStorage.setItem('ag_noktalar',JSON.stringify(l))}catch(e){alert('Telefonda yer kalmadı, kayıt saklanamadı.')}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function mesafe(a,b){var R=6371000,r=Math.PI/180,dLa=(b[0]-a[0])*r,dLo=(b[1]-a[1])*r,x=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dLo/2)*Math.sin(dLo/2);return 2*R*Math.asin(Math.sqrt(x))}
+function renk(a){return a<=5?'#3F7A4A':a<=10?'#B8862B':'#A33A2A'}
+
+// --- seçim
+var sonYer=localStorage.getItem('ag_nokta_yer')||'efes';
+$('#yer').innerHTML=SITES.filter(function(s){return s.ready}).map(function(s){return '<option value="'+s.slug+'"'+(s.slug===sonYer?' selected':'')+'>'+esc(s.name_tr)+(D[s.slug]&&D[s.slug].stops.length?' ★':'')+'</option>'}).join('');
+function noktalar(){
+  var d=D[$('#yer').value]||{stops:[],monuments:[]},h='';
+  h+='<option value="start">Giriş / başlangıç'+(d.start?' — '+esc(d.start):'')+'</option>';
+  if(d.stops.length) h+='<optgroup label="Gezi planı durakları">'+d.stops.map(function(s,i){return '<option value="stop:'+i+'">'+(i+1)+'. '+esc(s.name)+(s.geo?'':' (koordinat yok)')+'</option>'}).join('')+'</optgroup>';
+  if(d.monuments.length) h+='<optgroup label="Sayfadaki yapılar">'+d.monuments.map(function(m){return '<option value="mon:'+esc(m.id)+'">'+esc(m.name)+'</option>'}).join('')+'</optgroup>';
+  h+='<option value="custom">➕ Listede yok — adını yaz</option>';
+  $('#nokta').innerHTML=h; secimDegisti();
+}
+function secim(){
+  var d=D[$('#yer').value]||{stops:[],monuments:[]},v=$('#nokta').value,o={slug:$('#yer').value,site:$('#yer').selectedOptions[0].textContent.replace(' ★','')};
+  if(v==='start'){o.kind='start';o.name='Giriş / başlangıç';o.ref=d.startGeo}
+  else if(v.indexOf('stop:')===0){o.kind='stop';o.index=+v.slice(5);o.name=d.stops[o.index].name;o.ref=d.stops[o.index].geo}
+  else if(v.indexOf('mon:')===0){o.kind='monument';o.monument=v.slice(4);o.name=$('#nokta').selectedOptions[0].textContent}
+  else {o.kind='custom';o.name=$('#ozel').value.trim()}
+  return o;
+}
+function secimDegisti(){
+  $('#ozelKutu').hidden=$('#nokta').value!=='custom';
+  var o=secim();
+  $('#mevcut').textContent=o.ref?'Sitede şu an kayıtlı koordinat var (kaynaklardan). Senin kaydın onunla karşılaştırılacak.':'';
+}
+$('#yer').addEventListener('change',function(){localStorage.setItem('ag_nokta_yer',this.value);noktalar()});
+$('#nokta').addEventListener('change',secimDegisti);
+
+// --- kayıt
+var SURE=30, yokla=null, izle=null, olc=[], t0=0, saat=null, kilit=null;
+function bitir(iptal){
+  if(izle!==null)navigator.geolocation.clearWatch(izle);izle=null;clearInterval(saat);clearInterval(yokla);
+  if(kilit){kilit.release().catch(function(){});kilit=null}
+  $('#kaydet').textContent='Kaydı başlat (30 sn)';$('#kaydet').classList.remove('stop');
+  if(iptal)return;
+  if(!olc.length){$('#sonuc').className='msg warn';$('#sonuc').textContent='Hiç konum alınamadı. Açık bir yerde tekrar dene ve konum iznini kontrol et.';return}
+  // iyi ölçümleri seç: 20 m'den kötüleri at; hepsi kötüyse en iyi yarısını kullan
+  var iyi=olc.filter(function(m){return m.a<=20});
+  if(iyi.length<3){iyi=olc.slice().sort(function(a,b){return a.a-b.a}).slice(0,Math.max(1,Math.ceil(olc.length/2)))}
+  var sw=0,la=0,lo=0;iyi.forEach(function(m){var w=1/(m.a*m.a);sw+=w;la+=m.lat*w;lo+=m.lng*w});
+  var p=[la/sw,lo/sw];
+  var yay=Math.sqrt(iyi.reduce(function(t,m){var d=mesafe(p,[m.lat,m.lng]);return t+d*d},0)/iyi.length);
+  var enIyi=Math.min.apply(null,iyi.map(function(m){return m.a}));
+  var acc=Math.max(1,Math.round(Math.max(yay,enIyi/Math.sqrt(iyi.length))*10)/10);
+  var o=secim();
+  var kayit={id:Date.now(),slug:o.slug,site:o.site,kind:o.kind,index:o.index,monument:o.monument,name:o.name,lat:+p[0].toFixed(7),lng:+p[1].toFixed(7),acc:acc,best:Math.round(enIyi*10)/10,n:iyi.length,total:olc.length,note:$('#not').value.trim(),t:new Date().toISOString()};
+  if(o.ref)kayit.diffFromSite=Math.round(mesafe(p,o.ref));
+  var l=oku();l.unshift(kayit);yaz(l);ciz();
+  $('#sonuc').className='msg '+(acc<=5?'good':acc<=10?'':'warn');
+  $('#sonuc').innerHTML='✓ Kaydedildi: <b>'+esc(o.name)+'</b> · tahmini hassasiyet <b>±'+acc+' m</b> ('+iyi.length+' ölçüm)'+(kayit.diffFromSite!=null?' · sitedeki noktadan '+kayit.diffFromSite+' m uzak':'')+(acc>10?'<br>Hassasiyet zayıf; biraz daha açık bir yerde tekrar kaydetmeni öneririm.':'');
+  $('#not').value='';
+}
+$('#kaydet').addEventListener('click',function(){
+  if(izle!==null){bitir(true);$('#sonuc').textContent='Kayıt iptal edildi.';return}
+  var o=secim();
+  if(o.kind==='custom'&&!o.name){$('#ozel').focus();$('#sonuc').className='msg warn';$('#sonuc').textContent='Önce yapının adını yaz.';return}
+  if(!('geolocation' in navigator)){$('#sonuc').textContent='Bu cihaz konum vermiyor.';return}
+  olc=[];t0=Date.now();$('#sonuc').className='msg';$('#sonuc').textContent='Konum toplanıyor… kıpırdama.';
+  $('#gSayi').textContent='0';$('#gAnlik').textContent='–';$('#bar').style.width='0';
+  this.textContent='İptal et';this.classList.add('stop');
+  if(navigator.wakeLock)navigator.wakeLock.request('screen').then(function(k){kilit=k}).catch(function(){});
+  var sonT=0;
+  function al(pos){
+    if(pos.timestamp&&pos.timestamp===sonT)return; sonT=pos.timestamp; // aynı ölçümü iki kez sayma
+    olc.push({lat:pos.coords.latitude,lng:pos.coords.longitude,a:pos.coords.accuracy||99});
+    $('#gSayi').textContent=olc.length;
+    var a=Math.round(pos.coords.accuracy);$('#gAnlik').textContent='±'+a+' m';$('#gAnlik').style.color=renk(a);
+  }
+  function hata(e){if(e.code!==1)return; // geçici hatalar (sinyal kaybı, zaman aşımı) kaydı durdurmaz
+    bitir(true);$('#sonuc').className='msg warn';$('#sonuc').textContent=e.code===1?'Konum izni verilmedi. Tarayıcı ayarlarından bu siteye konum izni ver.':'Konum alınamadı. Açık bir yerde tekrar dene.'}
+  izle=navigator.geolocation.watchPosition(al,hata,{enableHighAccuracy:true,maximumAge:0});
+  // Telefon yerinde dururken watchPosition seyrek güncelleyebilir: 2 sn'de bir taze ölçüm iste
+  yokla=setInterval(function(){navigator.geolocation.getCurrentPosition(al,function(){},{enableHighAccuracy:true,maximumAge:0,timeout:1900})},2000);
+  saat=setInterval(function(){
+    var g=(Date.now()-t0)/1000;$('#gSure').textContent=Math.max(0,Math.ceil(SURE-g));$('#bar').style.width=Math.min(100,g/SURE*100)+'%';
+    if(g>=SURE)bitir(false);
+  },250);
+});
+
+// --- liste ve gönderme
+function ciz(){
+  var l=oku();$('#adet').textContent=l.length;
+  $('#liste').innerHTML=l.length?l.map(function(k){
+    return '<div class="rec"><div><b>'+esc(k.name)+'</b><br><small>'+esc(k.site)+' · '+new Date(k.t).toLocaleString('tr-TR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+(k.note?' · '+esc(k.note):'')+(k.diffFromSite!=null?' · sitedekinden '+k.diffFromSite+' m':'')+'</small></div><div style="text-align:right"><span class="acc" style="background:'+renk(k.acc)+'">±'+k.acc+' m</span><br><button data-sil="'+k.id+'">Sil</button></div></div>';
+  }).join(''):'<p class="msg" style="margin:0">Henüz kayıt yok.</p>';
+}
+$('#liste').addEventListener('click',function(e){var b=e.target.closest('[data-sil]');if(!b||!confirm('Bu kayıt silinsin mi?'))return;yaz(oku().filter(function(k){return String(k.id)!==b.dataset.sil}));ciz()});
+function paket(){return JSON.stringify({app:'anatoliaguides-nokta',v:1,sent:new Date().toISOString(),ua:navigator.userAgent,points:oku()},null,1)}
+function dosyaAdi(){return 'noktalar-'+new Date().toISOString().slice(0,16).replace(/[:T]/g,'-')+'.json'}
+$('#gonder').addEventListener('click',function(){
+  if(!oku().length){$('#gonderMsg').textContent='Gönderilecek kayıt yok.';return}
+  var f=new File([paket()],dosyaAdi(),{type:'application/json'});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'Anatolia Guides noktaları'}).then(function(){$('#gonderMsg').textContent='Gönderildi. Kayıtlar telefonda duruyor; işlendikten sonra "Hepsini sil" diyebilirsin.'}).catch(function(){})}
+  else if(navigator.share){navigator.share({title:'Anatolia Guides noktaları',text:paket()}).catch(function(){})}
+  else{$('#gonderMsg').textContent='Bu tarayıcı paylaşmayı desteklemiyor; "Dosya indir" ya da "Kopyala"yı kullan.'}
+});
+$('#kopyala').addEventListener('click',function(){navigator.clipboard.writeText(paket()).then(function(){$('#gonderMsg').textContent='Kopyalandı. Sohbete yapıştırabilirsin.'},function(){$('#gonderMsg').textContent='Kopyalanamadı.'})});
+$('#indir').addEventListener('click',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([paket()],{type:'application/json'}));a.download=dosyaAdi();a.click()});
+$('#temizle').addEventListener('click',function(){if(oku().length&&confirm('Bütün kayıtlar silinsin mi? Önce gönderdiğinden emin ol.')){yaz([]);ciz()}});
+noktalar();ciz();
+})();
+</script>
+<script src="/assets/cevrimdisi.js" defer></script>
+</body>
+</html>

@@ -168,7 +168,7 @@ def main():
             ]}
             ui = dict(UI[lang], **WALK_UI[lang], **WALK_MAP_UI[lang])
             alts = [dict(code=l, url=BASE + page_path(l, slug), path=page_path(l, slug)) for l in avail]
-            html = tpl.render(walk_geo=data.get("walkGeo"), rehber_var=REHBER_VAR, site_id=data["id"], noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=[(i, ui["walkNav"] if i == "walk" else l) for i, l in ui["nav"] if i != "walk" or c.get("walk")], url=url, url_tr=BASE + page_path("tr", slug),
+            html = tpl.render(walk_geo=(data.get("walkGeo") if c.get("walk") and data.get("walkGeo") and len(data["walkGeo"].get("stops") or []) == len(c["walk"]["stops"]) and all(data["walkGeo"]["stops"]) else None), rehber_var=REHBER_VAR, site_id=data["id"], noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=[(i, ui["walkNav"] if i == "walk" else l) for i, l in ui["nav"] if i != "walk" or c.get("walk")], url=url, url_tr=BASE + page_path("tr", slug),
                               url_en=BASE + page_path("en", slug), path_tr=page_path("tr", slug), path_en=page_path("en", slug), alts=alts, locale=LOCALE[lang],
                               og_image=og, hero=hero, side_photos=side, mon_photos=mon, credits=credits, coords=coords,
                               unesco=data.get("unesco", seed.get("unesco")), nearby=nearby, home=BASE + ("/" if lang == "tr" else f"/?lang={lang}"),
@@ -190,8 +190,28 @@ def sitemap():
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8")
     print("sitemap.xml:", len(rows), "adres")
 
+def nokta_duraklar():
+    """Nokta kaydetme sayfası (/nokta/) için: her hazır yerin gezi durakları, yapıları ve mevcut koordinatları."""
+    out = {}
+    for f in sorted((HERE / "icerik").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        tr = d.get("tr", {})
+        w = tr.get("walk") or {}
+        g = d.get("walkGeo") or {}
+        out[d["slug"]] = {
+            "name": tr.get("name", d["slug"]),
+            "start": w.get("start"),
+            "startGeo": g.get("start"),
+            "stops": [{"name": st["name"], "geo": (g.get("stops") or [None] * 99)[i] if i < len(g.get("stops") or []) else None} for i, st in enumerate(w.get("stops", []))],
+            "monuments": [{"id": m["id"], "name": m["title"]} for m in tr.get("monuments", {}).get("items", [])],
+        }
+    (OUT / "nokta").mkdir(exist_ok=True)
+    (OUT / "nokta" / "duraklar.js").write_text("// OTOMATİK ÜRETİLİR (yerler/derle.py → nokta_duraklar). Elle düzenlemeyin.\nwindow.NOKTA_DURAKLAR = " + json.dumps(out, ensure_ascii=False) + ";\n", encoding="utf-8")
+    print("nokta/duraklar.js:", len(out), "yer")
+
 if __name__ == "__main__":
     rc = main()
+    nokta_duraklar()
     if YAYINDA:
         sitemap()
     import subprocess
