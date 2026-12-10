@@ -155,7 +155,7 @@
   .yol-tarifi-btn { background: #1A6B3A; border-radius: 14px; padding: 16px; text-align: center; color: #fff; font-family: 'Crimson Pro', serif; font-size: 15px; font-weight: 500; cursor: pointer; border: none; flex: 1; }
   .rehber-btn { background: linear-gradient(135deg, #B85C2A, #8B3A1A); border-radius: 14px; padding: 16px; text-align: center; color: #fff; font-family: 'Crimson Pro', serif; font-size: 15px; font-weight: 500; cursor: pointer; margin-top: 10px; border: none; width: 100%; position: relative; overflow: hidden; }
   .rehber-btn-yakin { position: absolute; top: 6px; right: 10px; background: rgba(255,255,255,0.25); padding: 2px 8px; border-radius: 10px; font-size: 10px; letter-spacing: 0.5px; }
-  .rehber-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 100; display: flex; align-items: flex-end; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+  .rehber-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 300; display: flex; align-items: flex-end; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
   .rehber-modal.acik { opacity: 1; pointer-events: all; }
   .rehber-modal-icerik { background: #FAFAF8; border-radius: 24px 24px 0 0; padding: 0; width: 100%; max-height: 90vh; display: flex; flex-direction: column; overflow: hidden; }
   .rehber-modal-header { padding: 20px 20px 0; flex-shrink: 0; }
@@ -196,7 +196,7 @@
   .rehber-hakkinda { font-size: 12px; color: #6B6B67; line-height: 1.5; margin-bottom: 10px; }
   .rehber-rezerve-btn { background: #B85C2A; color: #fff; border: none; border-radius: 10px; padding: 9px; font-family: 'Crimson Pro', serif; font-size: 13px; cursor: pointer; width: 100%; }
   .rehber-yorum-btn { background: #fff; color: #B85C2A; border: 1px solid #B85C2A; border-radius: 10px; padding: 8px; font-family: 'Crimson Pro', serif; font-size: 13px; cursor: pointer; width: 100%; margin-top: 8px; }
-  .rehber-yorum-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 200; display: flex; align-items: flex-end; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+  .rehber-yorum-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 310; display: flex; align-items: flex-end; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
   .rehber-yorum-modal.acik { opacity: 1; pointer-events: all; }
   .rehber-yorum-icerik { background: #FAFAF8; border-radius: 24px 24px 0 0; padding: 28px 24px 40px; width: 100%; max-height: 85vh; overflow-y: auto; }
   .rehber-yorum-baslik { font-family: 'Cinzel', serif; font-size: 18px; color: #1A1A18; margin-bottom: 4px; }
@@ -1662,11 +1662,11 @@
   <div class="rehber-yorum-modal" id="rehberYorumModal" onclick="rehberYorumModalKapat()">
     <div class="rehber-yorum-icerik" onclick="event.stopPropagation()">
       <div class="rehber-yorum-baslik" id="ryBaslik">Rehberi Değerlendir</div>
-      <div class="rehber-yorum-alt">Yorum yazabilmek için rezervasyon ID'nizi girin</div>
+      <div class="rehber-yorum-alt">Yorum yazabilmek için talep numaranızı girin</div>
       <div id="ryAdim1">
-        <input type="text" class="dogrulama-input" id="ryRezvId" placeholder="Rezervasyon ID">
+        <input type="text" class="dogrulama-input" id="ryRezvId" placeholder="Talep numarası">
         <button class="dogrulama-btn" onclick="rezvDogrula()">Doğrula →</button>
-        <div style="font-size:12px;color:#9B9B97;text-align:center">Rezervasyon onay mailinizde mevcuttur</div>
+        <div style="font-size:12px;color:#9B9B97;text-align:center">Talebiniz rehbere iletildiğinde gelen e-postada yazar</div>
       </div>
       <div id="ryAdim2" style="display:none">
         <div style="font-size:13px;color:#6B6B67;margin-bottom:10px">Puanınız:</div>
@@ -1737,7 +1737,7 @@
       </div>
       <div class="rehber-tabs">
         <div class="rehber-tab aktif" onclick="rehberTabSec('liste',this)">Rehberler</div>
-        <div class="rehber-tab" onclick="rehberTabSec('rezasyon',this)">Rezervasyon</div>
+        <div class="rehber-tab" onclick="rehberTabSec('rezasyon',this)">İletişim</div>
         <div class="rehber-tab" onclick="rehberTabSec('basvuru',this)">Rehber Ol</div>
       </div>
       <!-- REHBER LİSTESİ -->
@@ -1748,7 +1748,7 @@
       <div class="rehber-tab-icerik gizli" id="tabRezasyon">
         <div id="rezervBasarili" style="display:none" class="rezerv-basarili">
           <div class="rezerv-basarili-ikon">✅</div>
-          <div class="rezerv-basarili-text">Rezervasyonunuz alındı!<br>Rehber en kısa sürede sizinle iletişime geçecek.</div>
+          <div class="rezerv-basarili-text">Talebiniz alındı!<br>Rehbere iletilecek; rehber size e-postayla dönecek. Fiyat ve ödeme rehberle aranızda kararlaştırılır.</div>
         </div>
         <div id="rezervForm">
           <div class="form-grup">
@@ -1785,7 +1785,14 @@
             <label class="form-label">Notlar</label>
             <input class="form-input" id="rNotlar" placeholder="Özel istek veya bilgi...">
           </div>
-          <button class="form-gonder-btn" onclick="rezervasyonGonder()">📅  Rezervasyon Yap</button>
+          <label class="form-onay" style="display:flex;gap:8px;align-items:flex-start;font-size:12px;color:#6B6B67;margin:4px 0 12px;line-height:1.45">
+            <input type="checkbox" id="rKvkk" style="margin-top:2px;flex:none">
+            <span>Ad, e-posta ve telefon bilgimin yalnızca bu talep için seçtiğim rehberle paylaşılmasını kabul ediyorum.</span>
+          </label>
+          <div class="form-bilgi" style="font-size:11.5px;color:#9B9B97;background:#F5F3EE;border-radius:8px;padding:10px 12px;margin-bottom:12px;line-height:1.5">
+            Anatolia Guides sizi ruhsatlı rehberlerle buluşturur; ücret almaz ve ödemeye aracılık etmez. Rehberlik hizmeti ve ücreti siz ile rehber arasında kararlaştırılır.
+          </div>
+          <button class="form-gonder-btn" onclick="rezervasyonGonder()">✉️  Talebi Gönder</button>
         </div>
       </div>
       <!-- REHBER BAŞVURU FORMU -->
@@ -5438,7 +5445,7 @@ function rehberYorumModalKapat() {
 
 async function rezvDogrula() {
   const rezvId = document.getElementById('ryRezvId').value.trim();
-  if (!rezvId) { alert('Rezervasyon ID girin'); return; }
+  if (!rezvId) { alert('Talep numaranızı girin'); return; }
   const btn = document.querySelector('#ryAdim1 .dogrulama-btn');
   btn.disabled = true; btn.textContent = 'Doğrulanıyor...';
   try {
@@ -5453,7 +5460,7 @@ async function rezvDogrula() {
       document.getElementById('ryAdim1').style.display = 'none';
       document.getElementById('ryAdim2').style.display = 'block';
     } else {
-      alert('Bu rezervasyon bulunamadı. Lütfen ID\'yi kontrol edin.');
+      alert('Bu talep bulunamadı. Lütfen numarayı kontrol edin.');
     }
   } catch(e) { alert('Hata oluştu, tekrar deneyin.'); }
   btn.disabled = false; btn.textContent = 'Doğrula →';
@@ -5613,12 +5620,12 @@ async function rehberlerYukle(bolge) {
             </div>
             ${tamamlananTur > 0 ? `<div style="font-size:11px;color:#4CAF7A;margin-top:2px">✓ ${tamamlananTur} tur tamamlandı</div>` : ''}
           </div>
-          <div class="rehber-ucret">₺${r.gunluk_ucret || '?'}/gün</div>
+          <div class="rehber-ucret" title="Rehberin belirttiği günlük ücret; rehberle doğrudan kararlaştırılır">${r.gunluk_ucret ? `₺${r.gunluk_ucret}/gün` : ''}</div>
         </div>
         <div class="rehber-diller">${(r.diller||[]).map(d=>`<span class="rehber-dil-badge">${d}</span>`).join('')}</div>
         ${(r.ek_hizmetler||[]).length ? `<div class="rehber-hizmetler">${r.ek_hizmetler.map(s=>`<span class="rehber-hizmet-badge">${s}</span>`).join('')}</div>` : ''}
         ${r.hakkinda ? `<div class="rehber-hakkinda">${r.hakkinda}</div>` : ''}
-        <button class="rehber-rezerve-btn" onclick="rehberSec('${r.id}','${r.ad_soyad}')">📅 Bu Rehberle Rezervasyon Yap</button>
+        <button class="rehber-rezerve-btn" onclick="rehberSec('${r.id}','${r.ad_soyad}')">✉️ Bu Rehberle İletişime Geç</button>
         <button class="rehber-yorum-btn" onclick="rehberYorumAc('${r.id}','${r.ad_soyad}')">⭐ Değerlendir</button>
       </div>`;
     }).join('');
@@ -5646,12 +5653,13 @@ async function rezervasyonGonder() {
   if (!ad) { alert('Lütfen adınızı girin.'); return; }
   if (!email) { alert('Lütfen e-posta adresinizi girin.'); return; }
   if (!tarih) { alert('Lütfen tur tarihini seçin.'); return; }
+  if (!document.getElementById('rKvkk').checked) { alert('Bilgilerinizin rehberle paylaşılmasını onaylamanız gerekiyor.'); return; }
 
   const btn = document.querySelector('#tabRezasyon .form-gonder-btn');
   btn.disabled = true; btn.textContent = 'Gönderiliyor...';
 
   try {
-    // Rezervasyon oluştur
+    // İletişim talebini kaydet (tablo adı geriye uyum için 'rezervasyonlar')
     const res = await fetch(`${SAPI}/rezervasyonlar`, {
       method: 'POST',
       headers: { 'apikey': SUPABASE_KEY, 'Authorization': `Bearer ${SUPABASE_KEY}`, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
@@ -5669,39 +5677,12 @@ async function rezervasyonGonder() {
     });
 
     if (res.ok) {
-      // Komisyon hesapla — rehber seçiliyse
-      if (aktifRehberId) {
-        try {
-          const rehberRes = await fetch(`${SAPI}/rehberler?id=eq.${aktifRehberId}&select=ad_soyad,gunluk_ucret`, {
-            headers: { 'apikey': SUPABASE_KEY, 'Authorization': `Bearer ${SUPABASE_KEY}` }
-          });
-          const rehberler = await rehberRes.json();
-          const rehber = rehberler[0];
-          if (rehber && rehber.gunluk_ucret) {
-            const komisyonTutar = Math.round(rehber.gunluk_ucret * 15 / 100);
-            await fetch(`${SAPI}/komisyonlar`, {
-              method: 'POST',
-              headers: { 'apikey': SUPABASE_KEY, 'Authorization': `Bearer ${SUPABASE_KEY}`, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
-              body: JSON.stringify({
-                rehber_id: aktifRehberId,
-                rehber_adi: rehber.ad_soyad,
-                musteri_adi: ad,
-                oren_yeri_id: aktifOrenYeriIdRehber,
-                tur_tarihi: tarih,
-                rehber_ucreti: rehber.gunluk_ucret,
-                komisyon_orani: 15,
-                komisyon_tutar: komisyonTutar,
-                odeme_durumu: 'bekliyor'
-              })
-            });
-          }
-        } catch(e) { console.log('Komisyon kaydı:', e); }
-      }
+      // Komisyonsuz model (Aralık 2026): talep yalnızca kaydedilir; yönetici rehbere iletir.
       document.getElementById('rezervForm').style.display = 'none';
       document.getElementById('rezervBasarili').style.display = 'block';
     } else { throw new Error(); }
-  } catch(e) { alert('Rezervasyon gönderilemedi, tekrar deneyin.'); }
-  btn.disabled = false; btn.textContent = '📅  Rezervasyon Yap';
+  } catch(e) { alert('Talep gönderilemedi, tekrar deneyin.'); }
+  btn.disabled = false; btn.textContent = '✉️  Talebi Gönder';
 }
 
 const rehberSeciliYerler = new Set();

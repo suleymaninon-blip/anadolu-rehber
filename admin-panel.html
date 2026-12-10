@@ -531,9 +531,10 @@
 
     <div class="nav-section">Yönetim</div>
     <div class="nav-item" onclick="sayfaAc('rezervasyonlar', this)">
-      📅 Rezervasyonlar
+      ✉️ İletişim Talepleri
     </div>
-    <div class="nav-item" onclick="sayfaAc('komisyonlar', this)">
+    <!-- Komisyonsuz model (Aralık 2026): komisyon sayfası gizli; ileride açmak için style'ı kaldır -->
+    <div class="nav-item" style="display:none" onclick="sayfaAc('komisyonlar', this)">
       💰 Komisyonlar
       <span class="nav-badge gold" id="badgeKomisyon">0</span>
     </div>
@@ -576,10 +577,10 @@
         <div class="stat-card">
           <div class="stat-icon">📅</div>
           <div class="stat-value" id="statRezv">—</div>
-          <div class="stat-label">Toplam Rezervasyon</div>
+          <div class="stat-label">İletişim Talebi</div>
           <div class="stat-sub" id="statRezvBu">— bu ay</div>
         </div>
-        <div class="stat-card">
+        <div class="stat-card" style="display:none">
           <div class="stat-icon">💰</div>
           <div class="stat-value" id="statKomis">—</div>
           <div class="stat-label">Toplam Komisyon (₺)</div>
@@ -593,21 +594,21 @@
         </div>
       </div>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px">
+      <div style="display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:32px">
         <div class="chart-container">
-          <div class="section-title">Son 7 Günlük Rezervasyonlar</div>
+          <div class="section-title">Son 7 Günlük İletişim Talepleri</div>
           <div class="chart-bars" id="rezvChart"></div>
         </div>
-        <div class="chart-container">
+        <div class="chart-container" style="display:none">
           <div class="section-title">Son 7 Günlük Komisyon (₺)</div>
           <div class="chart-bars" id="komisChart"></div>
         </div>
       </div>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div style="display:grid;grid-template-columns:1fr;gap:16px">
         <div class="section">
           <div class="section-header">
-            <div class="section-title">Son Rezervasyonlar</div>
+            <div class="section-title">Son İletişim Talepleri</div>
           </div>
           <div class="data-table">
             <div class="table-head" style="grid-template-columns:1fr 1fr 1fr auto">
@@ -616,7 +617,7 @@
             <div id="sonRezv"><div class="loading">Yükleniyor...</div></div>
           </div>
         </div>
-        <div class="section">
+        <div class="section" style="display:none">
           <div class="section-header">
             <div class="section-title">Bekleyen Komisyonlar</div>
           </div>
@@ -680,12 +681,12 @@
     <div class="tab-content" id="tab-rezervasyonlar">
       <div class="section">
         <div class="section-header">
-          <div class="section-title">Tüm Rezervasyonlar</div>
-          <div class="section-count" id="rezvCount">0 rezervasyon</div>
+          <div class="section-title">İletişim Talepleri</div>
+          <div class="section-count" id="rezvCount">0 talep</div>
         </div>
         <div class="data-table">
           <div class="table-head" style="grid-template-columns:1.5fr 1fr 1fr 1fr 1fr auto auto">
-            <span>Müşteri</span><span>Rehber</span><span>Ören Yeri</span><span>Tarih / Kişi</span><span>Durum</span><span>İşlem</span>
+            <span>Ziyaretçi</span><span>Rehber</span><span>Ören Yeri</span><span>Tarih / Kişi</span><span>Durum</span><span>İşlem</span>
           </div>
           <div id="rezvListesi"><div class="loading">Yükleniyor...</div></div>
         </div>
@@ -792,49 +793,64 @@ async function mailGonder(to, subject, html) {
   } catch(e) { console.error('Mail hatası:', e); return false; }
 }
 
-function rezervasyonOnayMaili(rezervasyon) {
-  return `
-    <div style="font-family:Georgia,serif;max-width:600px;margin:0 auto;padding:40px 20px;background:#FAFAF8;color:#1A1A18">
+const MAIL_UST = `
       <div style="text-align:center;margin-bottom:32px">
-        <h1 style="font-family:Georgia,serif;font-size:28px;color:#B85C2A;letter-spacing:4px;margin:0">ANADOLU</h1>
-        <p style="font-size:12px;color:#9B9B97;letter-spacing:2px;text-transform:uppercase;margin:4px 0 0">Tarih Rehberi</p>
-      </div>
+        <h1 style="font-family:Georgia,serif;font-size:26px;color:#B85C2A;letter-spacing:3px;margin:0">ANATOLIA GUIDES</h1>
+        <p style="font-size:12px;color:#9B9B97;letter-spacing:2px;text-transform:uppercase;margin:4px 0 0">anatoliaguides.com</p>
+      </div>`;
+const MAIL_ALT = `<p style="text-align:center;color:#9B9B97;font-size:12px;margin-top:24px">Anatolia Guides ziyaretçileri ruhsatlı rehberlerle buluşturur; ücret almaz ve ödemeye aracılık etmez. Rehberlik hizmeti ve ücreti ziyaretçi ile rehber arasında kararlaştırılır.</p>`;
+const htmlKac = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function talepTablosu(r) {
+  return `<div style="background:#FAFAF8;border-radius:6px;padding:20px;margin-bottom:24px"><table style="width:100%;border-collapse:collapse">
+    <tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">Ören yeri</td><td style="padding:6px 0;font-weight:500">${orenIsim(r.oren_yeri_id)}</td></tr>
+    <tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">İstenen tarih</td><td style="padding:6px 0;font-weight:500">${tarihFormat(r.tur_tarihi)}</td></tr>
+    <tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">Kişi sayısı</td><td style="padding:6px 0;font-weight:500">${htmlKac(r.kisi_sayisi || 1)}</td></tr>
+    <tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">Dil</td><td style="padding:6px 0;font-weight:500">${htmlKac(r.dil || 'Türkçe')}</td></tr>
+    ${r.notlar ? `<tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">Not</td><td style="padding:6px 0">${htmlKac(r.notlar)}</td></tr>` : ''}
+  </table></div>`;
+}
+// Ziyaretçiye: talebi rehbere iletildi
+function rezervasyonOnayMaili(rezervasyon, rehberAd) {
+  return `
+    <div style="font-family:Georgia,serif;max-width:600px;margin:0 auto;padding:40px 20px;background:#FAFAF8;color:#1A1A18">${MAIL_UST}
       <div style="background:#fff;border:1px solid #E8E6E0;border-radius:8px;padding:32px">
-        <h2 style="font-size:22px;color:#1A1A18;margin:0 0 8px">Rezervasyonunuz Onaylandı! ✓</h2>
-        <p style="color:#6B6B67;margin:0 0 24px">Sayın ${rezervasyon.musteri_adi}, tur rezervasyonunuz başarıyla onaylandı.</p>
-        <div style="background:#FAFAF8;border-radius:6px;padding:20px;margin-bottom:24px">
-          <table style="width:100%;border-collapse:collapse">
-            <tr><td style="padding:8px 0;color:#9B9B97;font-size:13px">Ören Yeri</td><td style="padding:8px 0;font-weight:500">${orenIsim(rezervasyon.oren_yeri_id)}</td></tr>
-            <tr><td style="padding:8px 0;color:#9B9B97;font-size:13px">Tur Tarihi</td><td style="padding:8px 0;font-weight:500">${tarihFormat(rezervasyon.tur_tarihi)}</td></tr>
-            <tr><td style="padding:8px 0;color:#9B9B97;font-size:13px">Kişi Sayısı</td><td style="padding:8px 0;font-weight:500">${rezervasyon.kisi_sayisi || 1} kişi</td></tr>
-            <tr><td style="padding:8px 0;color:#9B9B97;font-size:13px">Tur Dili</td><td style="padding:8px 0;font-weight:500">${rezervasyon.dil || 'Türkçe'}</td></tr>
-          </table>
-        </div>
-        <p style="color:#6B6B67;font-size:14px;margin:0 0 24px">Rehberiniz yakında sizinle iletişime geçecektir. Sorularınız için bize ulaşabilirsiniz.</p>
-        <div style="text-align:center">
-          <a href="https://anatoliaguides.com/" style="background:#B85C2A;color:#fff;padding:12px 32px;border-radius:6px;text-decoration:none;font-size:14px;display:inline-block">Uygulamaya Git</a>
-        </div>
-      </div>
-      <p style="text-align:center;color:#9B9B97;font-size:12px;margin-top:24px">© 2026 Anadolu Rehberi · Türkiye'nin Tarihi Mirası</p>
+        <h2 style="font-size:22px;color:#1A1A18;margin:0 0 8px">Talebiniz rehbere iletildi</h2>
+        <p style="color:#6B6B67;margin:0 0 24px">Sayın ${htmlKac(rezervasyon.musteri_adi)}, rehberlik talebinizi ${rehberAd ? `<strong>${htmlKac(rehberAd)}</strong> adlı rehbere` : 'rehbere'} ilettik. Rehber size bu e-posta adresinden ya da verdiğiniz telefondan dönecek; program, fiyat ve ödemeyi doğrudan rehberle konuşacaksınız.</p>
+        ${talepTablosu(rezervasyon)}
+        <p style="color:#6B6B67;font-size:13px;margin:0 0 8px">Talep numaranız: <strong style="font-family:monospace">${rezervasyon.id}</strong></p>
+        <p style="color:#9B9B97;font-size:12px;margin:0">Turdan sonra rehberinizi uygulamada bu numarayla değerlendirebilirsiniz.</p>
+      </div>${MAIL_ALT}
     </div>`;
 }
-
+// Rehbere: ziyaretçinin talebi ve iletişim bilgisi
+function rehberTalepMaili(rezervasyon, rehberAd) {
+  return `
+    <div style="font-family:Georgia,serif;max-width:600px;margin:0 auto;padding:40px 20px;background:#FAFAF8;color:#1A1A18">${MAIL_UST}
+      <div style="background:#fff;border:1px solid #E8E6E0;border-radius:8px;padding:32px">
+        <h2 style="font-size:22px;color:#1A1A18;margin:0 0 8px">Yeni rehberlik talebi</h2>
+        <p style="color:#6B6B67;margin:0 0 24px">Sayın ${htmlKac(rehberAd || 'rehberimiz')}, Anatolia Guides üzerinden size bir talep geldi. Ziyaretçi bilgilerinin sizinle paylaşılmasına onay verdi. Lütfen 48 saat içinde doğrudan ziyaretçiye dönün; uygun değilseniz bize bildirin.</p>
+        ${talepTablosu(rezervasyon)}
+        <div style="background:#FAFAF8;border-radius:6px;padding:20px;margin-bottom:8px"><table style="width:100%;border-collapse:collapse">
+          <tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">Ziyaretçi</td><td style="padding:6px 0;font-weight:500">${htmlKac(rezervasyon.musteri_adi)}</td></tr>
+          <tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">E-posta</td><td style="padding:6px 0"><a href="mailto:${htmlKac(rezervasyon.musteri_email)}">${htmlKac(rezervasyon.musteri_email)}</a></td></tr>
+          ${rezervasyon.musteri_telefon ? `<tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">Telefon</td><td style="padding:6px 0">${htmlKac(rezervasyon.musteri_telefon)}</td></tr>` : ''}
+        </table></div>
+        <p style="color:#9B9B97;font-size:12px;margin:12px 0 0">Bu bilgiler yalnızca bu talep için paylaşılmıştır; başka amaçla kullanılamaz.</p>
+      </div>${MAIL_ALT}
+    </div>`;
+}
+// Ziyaretçiye: uygun rehber bulunamadı
 function rezervasyonIptalMaili(rezervasyon) {
   return `
-    <div style="font-family:Georgia,serif;max-width:600px;margin:0 auto;padding:40px 20px;background:#FAFAF8;color:#1A1A18">
-      <div style="text-align:center;margin-bottom:32px">
-        <h1 style="font-family:Georgia,serif;font-size:28px;color:#B85C2A;letter-spacing:4px;margin:0">ANADOLU</h1>
-        <p style="font-size:12px;color:#9B9B97;letter-spacing:2px;text-transform:uppercase;margin:4px 0 0">Tarih Rehberi</p>
-      </div>
+    <div style="font-family:Georgia,serif;max-width:600px;margin:0 auto;padding:40px 20px;background:#FAFAF8;color:#1A1A18">${MAIL_UST}
       <div style="background:#fff;border:1px solid #E8E6E0;border-radius:8px;padding:32px">
-        <h2 style="font-size:22px;color:#1A1A18;margin:0 0 8px">Rezervasyon Hakkında Bilgi</h2>
-        <p style="color:#6B6B67;margin:0 0 24px">Sayın ${rezervasyon.musteri_adi}, maalesef ${tarihFormat(rezervasyon.tur_tarihi)} tarihli ${orenIsim(rezervasyon.oren_yeri_id)} rezervasyonunuz iptal edilmiştir.</p>
-        <p style="color:#6B6B67;font-size:14px">Başka bir tarih için rezervasyon yaptırmak ister misiniz?</p>
+        <h2 style="font-size:22px;color:#1A1A18;margin:0 0 8px">Talebiniz hakkında</h2>
+        <p style="color:#6B6B67;margin:0 0 24px">Sayın ${htmlKac(rezervasyon.musteri_adi)}, ${tarihFormat(rezervasyon.tur_tarihi)} tarihli ${orenIsim(rezervasyon.oren_yeri_id)} talebiniz için şu anda uygun bir rehber bulamadık.</p>
+        <p style="color:#6B6B67;font-size:14px">Başka bir tarih ya da başka bir rehberle yeniden deneyebilirsiniz.</p>
         <div style="text-align:center;margin-top:24px">
-          <a href="https://anatoliaguides.com/" style="background:#B85C2A;color:#fff;padding:12px 32px;border-radius:6px;text-decoration:none;font-size:14px;display:inline-block">Yeni Rezervasyon</a>
+          <a href="https://anatoliaguides.com/" style="background:#B85C2A;color:#fff;padding:12px 32px;border-radius:6px;text-decoration:none;font-size:14px;display:inline-block">Rehberlere göz at</a>
         </div>
-      </div>
-      <p style="text-align:center;color:#9B9B97;font-size:12px;margin-top:24px">© 2026 Anadolu Rehberi · Türkiye'nin Tarihi Mirası</p>
+      </div>${MAIL_ALT}
     </div>`;
 }
 
@@ -1065,7 +1081,7 @@ async function sonRezvlariYukle() {
       <span>${r.musteri_adi}</span>
       <span style="color:var(--text2)">${r.rehber_id ? '—' : '—'}</span>
       <span style="color:var(--text3)">${tarihFormat(r.tur_tarihi)}</span>
-      <span class="badge badge-${r.durum || 'bekliyor'}">${r.durum || 'bekliyor'}</span>
+      <span class="badge badge-${r.durum || 'bekliyor'}">${DURUM_AD[r.durum || 'bekliyor'] || r.durum}</span>
     </div>`).join('');
 }
 
@@ -1229,11 +1245,12 @@ async function fotoSil(id, btn) {
 }
 
 // REZERVASYONLAR
+const DURUM_AD = { bekliyor: 'bekliyor', onaylandi: 'rehbere iletildi', iptal: 'kapatıldı', tamamlandi: 'tur yapıldı' };
 async function rezervasyonlariYukle() {
   const data = await sb('rezervasyonlar', 'order=olusturma_tarihi.desc');
-  document.getElementById('rezvCount').textContent = `${data.length} rezervasyon`;
+  document.getElementById('rezvCount').textContent = `${data.length} talep`;
   const el = document.getElementById('rezvListesi');
-  if (!data.length) { el.innerHTML = '<div class="empty-state"><div class="empty-icon">📅</div><div class="empty-text">Rezervasyon yok</div></div>'; return; }
+  if (!data.length) { el.innerHTML = '<div class="empty-state"><div class="empty-icon">📅</div><div class="empty-text">Talep yok</div></div>'; return; }
   el.innerHTML = data.map(r => `
     <div class="table-row" style="grid-template-columns:1.5fr 1fr 1fr 1fr 1fr auto auto">
       <div>
@@ -1244,11 +1261,11 @@ async function rezervasyonlariYukle() {
       <span style="color:var(--text2)">${r.rehber_id ? 'Rehberli' : 'Rehbersiz'}</span>
       <span style="color:var(--text3)">${orenIsim(r.oren_yeri_id)}</span>
       <span style="color:var(--text2)">${tarihFormat(r.tur_tarihi)}<br><span style="font-size:11px;color:var(--text3)">${r.kisi_sayisi || 1} kişi · ${r.dil || '—'}</span></span>
-      <span class="badge badge-${r.durum || 'bekliyor'}">${r.durum || 'bekliyor'}</span>
+      <span class="badge badge-${r.durum || 'bekliyor'}">${DURUM_AD[r.durum || 'bekliyor'] || r.durum}</span>
       <div>
-        ${r.durum !== 'onaylandi' ? `<button class="action-btn btn-onayla" onclick="rezvDurumGuncelle('${r.id}', 'onaylandi', this)">✓</button>` : ''}
-        ${r.durum !== 'iptal' ? `<button class="action-btn btn-red" onclick="rezvDurumGuncelle('${r.id}', 'iptal', this)">✗</button>` : ''}
-        ${r.durum === 'onaylandi' && !r.degerlendirme_gonderildi ? `<button class="action-btn btn-odendi" onclick="turTamamlandi('${r.id}', '${r.musteri_email}', '${r.musteri_adi}', '${r.rehber_id || ''}', this)" style="margin-top:4px">✓ Tur Tamamlandı</button>` : ''}
+        ${r.durum !== 'onaylandi' ? `<button class="action-btn btn-onayla" onclick="rezvDurumGuncelle('${r.id}', 'onaylandi', this)" title="Talebi rehbere e-postayla iletir, ziyaretçiye bilgi verir">Rehbere ilet</button>` : ''}
+        ${r.durum !== 'iptal' ? `<button class="action-btn btn-red" onclick="rezvDurumGuncelle('${r.id}', 'iptal', this)" title="Uygun rehber yok: ziyaretçiye bilgi verir">✗</button>` : ''}
+        ${r.durum === 'onaylandi' && !r.degerlendirme_gonderildi ? `<button class="action-btn btn-odendi" onclick="turTamamlandi('${r.id}', '${r.musteri_email}', '${r.musteri_adi}', '${r.rehber_id || ''}', this)" style="margin-top:4px">✓ Tur yapıldı · değerlendirme iste</button>` : ''}
         ${r.degerlendirme_gonderildi ? `<span style="font-size:11px;color:var(--green)">✓ Değerlendirme gönderildi</span>` : ''}
       </div>
     </div>`).join('');
@@ -1295,7 +1312,7 @@ async function turTamamlandi(rezvId, musteriEmail, musteriAdi, rehberId, btn) {
         <p style="text-align:center;color:#9B9B97;font-size:12px;margin-top:24px">© 2026 Anadolu Rehberi · Türkiye'nin Tarihi Mirası</p>
       </div>`;
 
-    await mailGonder(musteriEmail, '⭐ Turunuzu Değerlendirin — Anadolu Rehberi', mailHtml);
+    await mailGonder(musteriEmail, '⭐ Turunuzu değerlendirin — Anatolia Guides', mailHtml);
     bildirim('Tur tamamlandı, değerlendirme maili gönderildi! ✓');
     rezervasyonlariYukle();
   } catch(e) {
@@ -1315,23 +1332,35 @@ async function rezvDurumGuncelle(id, durum, btn) {
       const rezervasyon = rezvData[0];
       if (rezervasyon && rezervasyon.musteri_email) {
         if (durum === 'onaylandi') {
-          const mailGitti = await mailGonder(
+          // Rehbere ilet: önce rehbere, sonra ziyaretçiye e-posta
+          let rehber = null;
+          if (rezervasyon.rehber_id) {
+            const rd = await sb('rehberler', `id=eq.${rezervasyon.rehber_id}&select=ad_soyad,email`);
+            rehber = rd[0] || null;
+          }
+          let rehbereGitti = false;
+          if (rehber && rehber.email) {
+            rehbereGitti = await mailGonder(rehber.email, `Yeni rehberlik talebi — ${orenIsim(rezervasyon.oren_yeri_id)}, ${tarihFormat(rezervasyon.tur_tarihi)}`, rehberTalepMaili(rezervasyon, rehber.ad_soyad));
+          }
+          const ziyaretciyeGitti = await mailGonder(
             rezervasyon.musteri_email,
-            `✓ Rezervasyonunuz Onaylandı — ${orenIsim(rezervasyon.oren_yeri_id)}`,
-            rezervasyonOnayMaili(rezervasyon)
+            `Talebiniz rehbere iletildi — ${orenIsim(rezervasyon.oren_yeri_id)}`,
+            rezervasyonOnayMaili(rezervasyon, rehber && rehber.ad_soyad)
           );
-          bildirim(mailGitti ? 'Rezervasyon onaylandı, mail gönderildi! ✓' : 'Onaylandı (mail gönderilemedi)');
+          if (!rezervasyon.rehber_id) bildirim('Talepte rehber seçilmemiş: ziyaretçiye bilgi gitti, uygun rehberi elle bulun', 'hata');
+          else if (rehbereGitti && ziyaretciyeGitti) bildirim('Talep rehbere iletildi, iki e-posta da gitti ✓');
+          else bildirim(`Durum güncellendi; e-posta: rehber ${rehbereGitti ? '✓' : '✗'}, ziyaretçi ${ziyaretciyeGitti ? '✓' : '✗'}`, 'hata');
         } else {
           const mailGitti = await mailGonder(
             rezervasyon.musteri_email,
-            `Rezervasyon Hakkında — ${orenIsim(rezervasyon.oren_yeri_id)}`,
+            `Talebiniz hakkında — ${orenIsim(rezervasyon.oren_yeri_id)}`,
             rezervasyonIptalMaili(rezervasyon)
           );
-          bildirim(mailGitti ? 'İptal edildi, mail gönderildi' : 'İptal edildi (mail gönderilemedi)');
+          bildirim(mailGitti ? 'Talep kapatıldı, ziyaretçiye bilgi gitti' : 'Talep kapatıldı (e-posta gönderilemedi)');
         }
       }
     } catch(e) {
-      bildirim(durum === 'onaylandi' ? 'Rezervasyon onaylandı! ✓' : 'Rezervasyon iptal edildi');
+      bildirim(durum === 'onaylandi' ? 'Talep iletildi olarak işaretlendi (e-posta hatası)' : 'Talep kapatıldı', 'hata');
     }
     rezervasyonlariYukle();
   } else { bildirim('Hata oluştu', 'hata'); btn.disabled = false; }
