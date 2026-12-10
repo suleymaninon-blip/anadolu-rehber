@@ -48,7 +48,9 @@ const ERA_TAGS = {
   Ionian: ['İyon', 'Karya', 'Likya', 'Aiol', 'Dor', 'Yunan', 'Pisidya', 'Pers'],
   Hellenistic: ['Helenistik', 'Kommagene', 'Makedon', 'Bitinya', 'Pontus'],
   Roman: ['Roma'],
-  Byzantine: ['Bizans', 'Ermeni', 'Hristiyan', 'Trabzon İmparatorluğu', 'Selçuklu', 'Artuklu', 'Ahlatşahlar', 'Osmanlı', 'İslam'],
+  Byzantine: ['Bizans', 'Ermeni', 'Hristiyan', 'Trabzon İmparatorluğu'],
+  Seljuk: ['Selçuklu', 'Artuklu', 'Ahlatşahlar', 'İslam'],
+  Ottoman: ['Osmanlı'],
 };
 const COASTAL = new Set(['knidos', 'assos', 'patara', 'phaselis', 'side', 'olympos', 'anemurium', 'kelenderis', 'elaiussa-sebaste',
   'soli-pompeiopolis', 'aigeai', 'myra-demre', 'iassos', 'notion', 'klazomenai', 'erythrai', 'phokaia', 'teos', 'kyme', 'myrina',
@@ -72,6 +74,8 @@ const out = YERLER.map(y => {
   for (const [tag, list] of Object.entries(ERA_TAGS)) if ((y.medeniyetler || []).some(m => list.includes(m))) tags.add(tag);
   if (y.donem === '1') tags.add('Neolithic');
   if (y.donem === '2') tags.add('Hittite');
+  if (y.donem === '6') tags.add('Seljuk');
+  if (y.donem === '7') tags.add('Ottoman');
   const unesco = !!(c && c.unesco !== undefined ? c.unesco : y.unesco);
   const atm = [];
   if (unesco) atm.push('unesco');

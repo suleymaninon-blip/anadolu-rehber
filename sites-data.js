@@ -1966,7 +1966,8 @@ window.ANATOLIA_SITES_DATA = [
   "eraTags": [
    "Ionian",
    "Roman",
-   "Byzantine"
+   "Byzantine",
+   "Ottoman"
   ],
   "atmosphere": [
    "unesco",
@@ -2087,7 +2088,7 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Ottoman",
   "era_tr": "Osmanlı",
   "eraTags": [
-   "Byzantine"
+   "Ottoman"
   ],
   "atmosphere": [
    "unesco"
@@ -4760,7 +4761,7 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Seljuk",
   "era_tr": "Selçuklu",
   "eraTags": [
-   "Byzantine"
+   "Seljuk"
   ],
   "atmosphere": [
    "unesco"
@@ -4880,7 +4881,7 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Seljuk",
   "era_tr": "Selçuklu",
   "eraTags": [
-   "Byzantine"
+   "Seljuk"
   ],
   "atmosphere": [],
   "unesco": false,
@@ -5238,7 +5239,9 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Byzantine · Seljuk · Ottoman",
   "era_tr": "Bizans · Selçuklu · Osmanlı",
   "eraTags": [
-   "Byzantine"
+   "Byzantine",
+   "Seljuk",
+   "Ottoman"
   ],
   "atmosphere": [
    "quiet"
@@ -5358,7 +5361,8 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Seljuk · Ottoman",
   "era_tr": "Selçuklu · Osmanlı",
   "eraTags": [
-   "Byzantine"
+   "Seljuk",
+   "Ottoman"
   ],
   "atmosphere": [
    "quiet"
@@ -5720,7 +5724,7 @@ window.ANATOLIA_SITES_DATA = [
   "era_tr": "Sümer · Asur · İslam",
   "eraTags": [
    "Hittite",
-   "Byzantine"
+   "Seljuk"
   ],
   "atmosphere": [],
   "unesco": false,
@@ -5958,7 +5962,8 @@ window.ANATOLIA_SITES_DATA = [
   "era_tr": "Roma · Bizans · Selçuklu",
   "eraTags": [
    "Roman",
-   "Byzantine"
+   "Byzantine",
+   "Seljuk"
   ],
   "atmosphere": [
    "unesco"
@@ -6078,7 +6083,8 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Seljuk · Artuqid · Ottoman",
   "era_tr": "Selçuklu · Artuklu · Osmanlı",
   "eraTags": [
-   "Byzantine"
+   "Seljuk",
+   "Ottoman"
   ],
   "atmosphere": [
    "quiet"
@@ -6559,7 +6565,8 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Armenian · Seljuk",
   "era_tr": "Ermeni · Selçuklu",
   "eraTags": [
-   "Byzantine"
+   "Byzantine",
+   "Seljuk"
   ],
   "atmosphere": [
    "unesco"
@@ -6920,7 +6927,7 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Ottoman",
   "era_tr": "Osmanlı",
   "eraTags": [
-   "Byzantine"
+   "Ottoman"
   ],
   "atmosphere": [],
   "unesco": false,
@@ -7040,7 +7047,7 @@ window.ANATOLIA_SITES_DATA = [
   "eraTags": [
    "Phrygian",
    "Ionian",
-   "Byzantine"
+   "Ottoman"
   ],
   "atmosphere": [
    "coastal",
@@ -7161,7 +7168,7 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Seljuk · Shah-Armens",
   "era_tr": "Selçuklu · Ahlatşahlar",
   "eraTags": [
-   "Byzantine"
+   "Seljuk"
   ],
   "atmosphere": [
    "coastal",
@@ -7282,7 +7289,8 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Seljuk · Ottoman",
   "era_tr": "Selçuklu · Osmanlı",
   "eraTags": [
-   "Byzantine"
+   "Seljuk",
+   "Ottoman"
   ],
   "atmosphere": [
    "quiet"
@@ -7643,7 +7651,7 @@ window.ANATOLIA_SITES_DATA = [
   "eraTags": [
    "Ionian",
    "Roman",
-   "Byzantine"
+   "Ottoman"
   ],
   "atmosphere": [
    "coastal",
@@ -7764,7 +7772,7 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Ottoman",
   "era_tr": "Osmanlı",
   "eraTags": [
-   "Byzantine"
+   "Ottoman"
   ],
   "atmosphere": [
    "unesco"
@@ -7886,7 +7894,7 @@ window.ANATOLIA_SITES_DATA = [
   "eraTags": [
    "Hellenistic",
    "Roman",
-   "Byzantine"
+   "Ottoman"
   ],
   "atmosphere": [
    "quiet"
@@ -8129,7 +8137,9 @@ window.ANATOLIA_SITES_DATA = [
   "era_en": "Byzantine · Seljuk · Ottoman",
   "era_tr": "Bizans · Selçuklu · Osmanlı",
   "eraTags": [
-   "Byzantine"
+   "Byzantine",
+   "Seljuk",
+   "Ottoman"
   ],
   "atmosphere": [
    "quiet"
@@ -10206,7 +10216,7 @@ window.ANATOLIA_SITES_DATA = [
   "eraTags": [
    "Ionian",
    "Roman",
-   "Byzantine"
+   "Ottoman"
   ],
   "atmosphere": [
    "theatres",
