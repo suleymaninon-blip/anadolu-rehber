@@ -45,6 +45,10 @@ Magnesia (magnesia.com.tr) tasarımında, her ören yeri için TR/EN statik sayf
 
 `/rehber-ol/index.html`: sitenin tasarımında tek dosya başvuru formu (TR/EN, `ag_lang` ortak; DE/RU/JA'da EN), `kilit.js` + noindex. Ana sayfadaki ve yer sayfalarındaki "Rehber olarak başvur" bağlantıları buraya gider (artık `uygulama.html?basvuru=1` değil; uygulamanın kendi formu uygulama içinde duruyor). Gönderilen alanlar uygulamadaki `rehberBasvuruGonder()` ile aynı; ören yeri listesi `sites-data.js`'ten. Sitemap satırı `derle.py`'de hazır. Yayına açarken `kilit.js` satırını ve noindex'i kaldır.
 
+## Gezi planı (`walk`, 10 Aralık 2026)
+
+İçerik JSON'larında isteğe bağlı `walk` alanı (tr/en `icerik/`, de/ru/ja `ceviri/.../content`): başlangıç, süre, mesafe, zorluk, 5–9 sıralı durak (`monument` → `#m-<id>` bağlantısı), 2–4 uyarı (sun/water/shoes/access/time/ticket). Şablonda `#walk` bölümü (yapıların altında, koyu zemin), menüde yalnızca walk varsa görünür. Ajan talimatı `yerler/GEZI.md`, denetim `python3 yerler/gezi_kontrol.py <slug>`. Durum: 10 yer (efes, hierapolis-pamukkale, afrodisyas, bergama, truva, priene, milet, perge, sagalassos, hattusa); süreler/mesafeler yaklaşık, sahada doğrulanmadı.
+
 ## Çevrimdışı kullanım (10 Aralık 2026)
 
 `/sw.js` (service worker, kök kapsam) + `/assets/cevrimdisi.js` (her sayfada yüklü) + `/kayitli/` + `/manifest.webmanifest` (ikonlar `assets/ikon-*.png`). Yer sayfalarının hero'sunda "Çevrimdışı kaydet" (`#offline-btn`, şablonda): sayfa + CSS/JS + sayfadaki bütün fotoğraflar `ag-kayit-v1` önbelleğine, liste localStorage `ag_kayitli`'ye. sw.js: sayfalar ve sitenin dosyaları ağ-önce (7 sn zaman aşımı, sonra önbellek; güncellemeler hemen görünür), yazı tipleri/Leaflet önbellek-önce, fotoğraflar yalnızca kayıtlıysa önbellekten; ağ yokken önbellekte olmayan sayfa `/kayitli/` gösterir. `uygulama.html`, `admin-panel.html` ve filmler hariç. Önbellek yapısı değişirse sürüm eklerini (`-v1`) artır. Harita karoları kaydedilmez.
