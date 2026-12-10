@@ -177,3 +177,7 @@ The owner wants to talk about the "Stoa yönetim merkezi" built in the Stoikos p
 ## Nasıl kullanılır bölümü (10 Aralık 2026)
 
 Ana sayfada mevsim/araç kartlarından sonra `#nasil`: dört araç sekmesi (müze kartı, rota, gezi planı+konum, çevrimdışı), her birine kısa film `assets/film/nasil/0N-*.mp4` (+ .jpg poster; 1280p, ~550 KB, sessiz otomatik oynar, "Ses" düğmesi, bitince sıradakine geçer). Mantık `assets/nasil.js`, metinler `anasayfa.js` i18n `hw_*` (5 dil; anasayfa.js dil değişince `ag-lang` olayı yayar, `window.agT`). Filmlerin kaynağı /home/claude/ag-nasil-kullanilir (Animation Studio; score.js/song.js/film.js, 76 sn tam film). Film yazıları yalnızca Türkçe; diğer dillerde `hw_note` uyarısı çıkar. Tasarım tuvali: https://claude.ai/artifact/CXr63DhakMfYH4mt59Eeg7
+
+## Kapadokya filmi (bekliyor, 10 Aralık 2026)
+
+Görüntü + müzik hazır: /home/claude/kapadokya (`video_kartli.mp4` 59,85 sn; klip 6'nın ilk 2,6 sn'si film çerçevesi yüzünden kesildi, klip 2 hafif büyütüldü; müzik `muzik-a.mp3`, sahibinin seçimi; ön izleme `kapadokya-onizleme-muzikli.mp4`). Seslendirme sahibinin isteğiyle sonraya kaldı: 5 dilde metin `seslendirme.md`, cümle başlangıçları orada. Ses ElevenLabs'te (sahibinin hesabı, Chrome üzerinden) üretilecek, sonra /home/claude/diller/mix.py mantığıyla (müzik sidechain ile kısılır) birleştirilip `assets/film/kapadokya-<dil>.mp4` olarak ana sayfa filmler bölümüne eklenecek.
