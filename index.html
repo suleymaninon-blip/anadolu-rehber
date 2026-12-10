@@ -162,36 +162,45 @@
   <section id="timeline" class="border-y border-olive/10 bg-sand/45 py-16 sm:py-20">
     <div class="max-w-7xl mx-auto px-5 sm:px-8">
       <p class="text-[11px] tracking-[0.22em] uppercase text-bronze mb-2" data-i18n="tl_kicker">12,000 YEARS OF CONTINUITY</p>
-      <h2 class="font-serif-display text-3xl sm:text-5xl text-olive mb-8" data-i18n="tl_title">Civilizations Timeline</h2>
-      <div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
-        <button onclick="filterByEra('Neolithic')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+      <div class="flex items-end justify-between gap-4 mb-8">
+        <h2 class="font-serif-display text-3xl sm:text-5xl text-olive" data-i18n="tl_title">Civilizations Timeline</h2>
+        <div class="flex gap-2 shrink-0">
+          <button type="button" id="tl-prev" aria-label="←" class="w-11 h-11 rounded-full border border-olive/25 bg-travertine text-olive flex items-center justify-center hover:border-terracotta hover:text-terracotta transition disabled:opacity-30 disabled:pointer-events-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+          <button type="button" id="tl-next" aria-label="→" class="w-11 h-11 rounded-full border border-olive/25 bg-travertine text-olive flex items-center justify-center hover:border-terracotta hover:text-terracotta transition disabled:opacity-30 disabled:pointer-events-none"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="relative">
+      <div id="tl-track" class="tl-scroll flex gap-3 overflow-x-auto pb-4 snap-x scroll-smooth">
+        <button onclick="filterByEra('Neolithic')" class="shrink-0 snap-start px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
           <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d1">9600 – 5500 BCE</div>
           <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l1">Neolithic & Taş Tepeler</div>
         </button>
-        <button onclick="filterByEra('Hittite')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+        <button onclick="filterByEra('Hittite')" class="shrink-0 snap-start px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
           <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d2">1650 – 1180 BCE</div>
           <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l2">Hittite Empire</div>
         </button>
-        <button onclick="filterByEra('Phrygian')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+        <button onclick="filterByEra('Phrygian')" class="shrink-0 snap-start px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
           <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d3">1200 – 546 BCE</div>
           <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l3">Phrygian & Lydian</div>
         </button>
-        <button onclick="filterByEra('Ionian')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+        <button onclick="filterByEra('Ionian')" class="shrink-0 snap-start px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
           <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d4">1000 – 334 BCE</div>
           <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l4">Ionian, Carian & Lycian</div>
         </button>
-        <button onclick="filterByEra('Hellenistic')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+        <button onclick="filterByEra('Hellenistic')" class="shrink-0 snap-start px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
           <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d5">334 – 133 BCE</div>
           <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l5">Hellenistic Kingdoms</div>
         </button>
-        <button onclick="filterByEra('Roman')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+        <button onclick="filterByEra('Roman')" class="shrink-0 snap-start px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
           <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d6">133 BCE – 395 CE</div>
           <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l6">Roman Asia</div>
         </button>
-        <button onclick="filterByEra('Byzantine')" class="shrink-0 px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
+        <button onclick="filterByEra('Byzantine')" class="shrink-0 snap-start px-5 py-3.5 rounded-xl bg-travertine border border-olive/12 hover:border-terracotta text-left transition">
           <div class="text-[10px] tracking-widest text-terracotta uppercase" data-i18n="tl_d7">395 – 1453 CE</div>
           <div class="font-serif-display text-xl mt-0.5" data-i18n="tl_l7">Byzantine & Medieval</div>
         </button>
+      </div>
+      <div id="tl-fade" class="pointer-events-none absolute top-0 right-0 bottom-4 w-16 bg-gradient-to-l from-sand to-transparent transition-opacity"></div>
       </div>
     </div>
   </section>

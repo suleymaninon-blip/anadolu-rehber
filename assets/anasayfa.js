@@ -432,6 +432,27 @@
     renderSites();
   }
   function filterByAtmosphere(atm) { activeAtmosphere = atm; activeEra = null; switchView('full'); scrollToIndex(); }
+  (function () {
+    const tr = document.getElementById('tl-track'); if (!tr) return;
+    const prev = document.getElementById('tl-prev'), next = document.getElementById('tl-next'), fade = document.getElementById('tl-fade');
+    const step = () => Math.max(220, tr.clientWidth * 0.8);
+    const upd = () => {
+      const max = tr.scrollWidth - tr.clientWidth - 2;
+      prev.disabled = tr.scrollLeft <= 2; next.disabled = tr.scrollLeft >= max;
+      const none = max <= 0; prev.parentElement.style.display = none ? 'none' : '';
+      if (fade) fade.style.opacity = tr.scrollLeft >= max ? '0' : '1';
+    };
+    prev.addEventListener('click', () => tr.scrollBy({ left: -step(), behavior: 'smooth' }));
+    next.addEventListener('click', () => tr.scrollBy({ left: step(), behavior: 'smooth' }));
+    tr.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd);
+    // fareyle sürükleyerek kaydırma (masaüstü)
+    let down = false, sx = 0, sl = 0, moved = false;
+    tr.addEventListener('mousedown', e => { down = true; moved = false; sx = e.pageX; sl = tr.scrollLeft; tr.style.scrollBehavior = 'auto'; });
+    window.addEventListener('mouseup', () => { down = false; tr.style.scrollBehavior = ''; });
+    tr.addEventListener('mousemove', e => { if (!down) return; const dx = e.pageX - sx; if (Math.abs(dx) > 5) moved = true; tr.scrollLeft = sl - dx; });
+    tr.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+    upd(); setTimeout(upd, 500);
+  })();
   function filterByEra(era) { activeEra = era; activeAtmosphere = null; switchView('full'); scrollToIndex(); }
   function resetFilters() {
     activeAtmosphere = null; activeEra = null;
