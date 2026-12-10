@@ -35,7 +35,8 @@ Görev: verilen ören yerleri için sayfaya "Gezi planı" bölümü eklemek. Gez
   ]
 }
 ```
-- `stops`: 5–9 durak, yürüyüş sırasıyla. Son durak çıkışı/en uygun bitişi göstersin.
+- `stops`: 5–9 durak, yürüyüş sırasıyla (küçük yerlerde en az 3). Son durak çıkışı/en uygun bitişi göstersin.
+- Yer bir yürüyüş planına uygun değilse (ör. tek bir yapı, kapalı alan) `walk` ekleme ve raporunda nedenini yaz.
 - `warnings`: 2–4 adet. `type` yalnızca şunlardan biri: `sun` (güneş/gölge/sıcak), `water` (su, kafe yokluğu),
   `shoes` (zemin, ayakkabı), `access` (engelli/bebek arabası erişimi), `time` (saat, kalabalık, en iyi zaman),
   `ticket` (ayrı bilet gereken bölüm). Erişim bilgisi bulabiliyorsan bir `access` uyarısı mutlaka olsun.

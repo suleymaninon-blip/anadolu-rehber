@@ -19,7 +19,7 @@ def check(slug):
         for k in KEYS:
             if not isinstance(w.get(k), str) or not w[k].strip(): err.append(f"{l}: {k} boş")
         st, wa = w.get("stops") or [], w.get("warnings") or []
-        if not 5 <= len(st) <= 9: err.append(f"{l}: durak sayısı {len(st)} (5–9)")
+        if not 3 <= len(st) <= 9: err.append(f"{l}: durak sayısı {len(st)} (3–9)")
         if not 2 <= len(wa) <= 4: err.append(f"{l}: uyarı sayısı {len(wa)} (2–4)")
         if len(st) != len(ref.get("stops", [])): err.append(f"{l}: durak sayısı tr ile farklı")
         if len(wa) != len(ref.get("warnings", [])): err.append(f"{l}: uyarı sayısı tr ile farklı")
