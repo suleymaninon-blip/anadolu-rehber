@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/assets/kilit.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Museum Pass Calculator — Anatolia Guides</title>
+<meta name="description" content="Is a Museum Pass worth it for your route in Türkiye? Tick the sites you plan to visit and compare single tickets with every Museum Pass. Türkçe, English, Deutsch, Русский, 日本語.">
+<link rel="canonical" href="https://anatoliaguides.com/muzekart/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anatolia Guides">
+<meta property="og:title" content="Museum Pass Calculator — Anatolia Guides">
+<meta property="og:url" content="https://anatoliaguides.com/muzekart/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Müze kartı hesaplayıcı — sitenin renkleri (yerler/anasayfa.tailwind.config.js) ve yazı tipleri.
+   Fiyatlar aşağıdaki SITES ve PASSES listelerinde; tarife değişince yalnızca orayı güncelleyin. */
+:root{--bg:#FAF8F4;--sand:#F1ECE2;--ink:#1C1E1B;--terra:#A85A3A;--bronze:#8A6B42;--stone:#6B6860;--line:rgba(28,30,27,.12);color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+html[lang=ja] body{font-family:"Noto Sans JP","Plus Jakarta Sans",sans-serif}html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] h3,html[lang=ja] .big{font-family:"Noto Serif JP",serif}
+button,input,select{font:inherit;color:inherit}a{color:inherit}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.nav{border-bottom:1px solid var(--line);background:rgba(250,248,244,.94)}
+.nav .in{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600}.mark i{font-weight:400}
+.mark small{font-size:9px;letter-spacing:.26em;color:var(--stone);margin-top:3px}
+.navr{display:flex;align-items:center;gap:14px;font-size:14px}
+.navr a{text-decoration:none;color:var(--stone)}.navr a:hover{color:var(--ink)}
+.navr select{min-height:40px;border:1px solid var(--line);border-radius:20px;background:#fff;padding:0 10px;font-size:14px}
+.top{max-width:1240px;margin:0 auto;padding:clamp(28px,4vw,52px) max(5vw,16px) 22px}
+.kick{font-size:12px;color:var(--bronze);font-weight:600;margin:0 0 10px}
+.top h1{font-size:clamp(36px,5.4vw,56px)}
+.lede{max-width:62ch;color:var(--stone);margin:12px 0 0;font-size:17px}
+.seg{display:inline-flex;margin-top:20px;border:1px solid var(--line);border-radius:24px;padding:3px;background:#fff}
+.seg button{min-height:42px;padding:0 18px;border:0;border-radius:20px;background:none;cursor:pointer;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:520px){.navr .back{display:none}}
+</style>
+<header class="nav">
+  <div class="in">
+    <a class="mark" href="/"><b>Anatolia<i>Guides</i></b><small>ANATOLIAGUIDES.COM</small></a>
+    <div class="navr">
+      <a class="back" href="/" id="t-home">← Home</a>
+      <select id="lang" aria-label="Language">
+        <option value="tr">TR</option><option value="en">EN</option><option value="de">DE</option><option value="ru">RU</option><option value="ja">日本語</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<section class="top">
+  <p class="kick" id="t-kick">Plan your tickets</p>
+  <h1 id="t-title">Museum Pass calculator</h1>
+  <p class="lede" id="t-lede">Tick the sites you plan to visit and see at once whether single tickets or a Museum Pass costs less.</p>
+  <div class="seg" role="group" id="who" aria-label="Visitor type">
+    <button type="button" data-who="f" aria-pressed="true" id="t-foreign">Foreign visitor</button>
+    <button type="button" data-who="c" aria-pressed="false" id="t-citizen">Turkish citizen</button>
+  </div>
+</section>
+
+<style>
+.main{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.tools label{font-size:14px;color:var(--stone);width:100%}
+.search{flex:1 1 220px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:16px}
+.ghost{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:none;cursor:pointer;font-size:14px}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.chip{min-height:40px;padding:0 14px;border:1px solid var(--line);background:#fff;border-radius:20px;cursor:pointer;font-size:14px}
+.chip:hover{border-color:var(--terra);color:var(--terra)}
+.region{border:1px solid var(--line);border-radius:16px;background:rgba(241,236,226,.55);margin:0 0 14px;overflow:hidden}
+.rhead{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.rhead h2{font-size:24px}
+.rhead button{min-height:36px;font-size:13px;padding:0 12px}
+.site{display:flex;align-items:center;border-top:1px solid var(--line)}
+.site:first-of-type{border-top:0}
+.site label{flex:1;display:flex;align-items:center;gap:12px;padding:0 8px 0 16px;min-height:46px;cursor:pointer}
+.site input{width:20px;height:20px;accent-color:var(--terra);flex:none}
+.site .n{flex:1}
+.site .p{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--stone)}
+.site.on .p{color:var(--ink);font-weight:600}
+.site .g{flex:none;width:44px;height:46px;display:flex;align-items:center;justify-content:center;color:var(--bronze);text-decoration:none}
+.site .g:hover{color:var(--terra)}
+.site .g.x{visibility:hidden}
+.site[hidden],.region[hidden]{display:none}
+</style>
+<main class="main">
+  <section id="ledger" aria-label="Sites">
+    <div class="tools">
+      <label for="q" id="t-search">Search sites</label>
+      <input id="q" class="search" type="search" autocomplete="off">
+      <button type="button" class="ghost" id="clear">Clear</button>
+    </div>
+    <div class="presets" id="presets" role="group"></div>
+    <div id="list"></div>
+  </section>
+
+<style>
+.stub{position:sticky;top:16px;background:var(--ink);color:var(--bg);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px}
+.stub .k{font-size:14px;opacity:.75}
+.big{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(48px,7vw,72px);line-height:1;font-weight:600;font-variant-numeric:tabular-nums}
+.big small{font-size:.42em;opacity:.8;margin-left:6px}
+.save{display:inline-block;background:var(--terra);color:#fff;font-weight:600;border-radius:8px;padding:5px 11px;font-size:15px}
+.plan,.cmp{border-top:1px dashed rgba(250,248,244,.28);padding-top:14px;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.plan b{font-weight:600}.plan .v{font-size:13px;opacity:.7}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:14px}
+.row .tr{grid-column:1/-1;height:8px;border-radius:4px;background:rgba(250,248,244,.12);overflow:hidden}
+.row .fill{height:100%;border-radius:4px;background:rgba(250,248,244,.45);transition:width .35s ease}
+.row.best .fill{background:#C98A5E}
+.row .eur{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cta{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;text-align:center;padding:0 16px}
+.notes{font-size:13px;color:var(--stone);margin-top:16px;display:flex;flex-direction:column;gap:6px}
+.notes p{margin:0}
+@media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}.stub{position:static}#result{order:-1}}
+</style>
+  <aside id="result" aria-live="polite">
+    <div class="stub" id="stub"></div>
+    <div class="notes">
+      <p id="t-kids"></p>
+      <p id="t-excl"></p>
+      <p id="t-date"></p>
+    </div>
+  </aside>
+</main>
+
+<script src="/sites-data.js"></script>
+<script>
+{
+const PASSES={
+  t:{name:'Museum Pass Türkiye',price:165,days:15},
+  e:{name:'Museum Pass Ege / Aegean',price:95,days:7},
+  m:{name:'Museum Pass Akdeniz / Mediterranean',price:90,days:7},
+  c:{name:'Museum Pass Kapadokya / Cappadocia',price:65,days:3},
+  i:{name:'Museum Pass İstanbul',price:105,days:5}
+};
+// [id, bölge, ücret €, kapsayan kartlar, TR adı, EN adı, sitedeki rehber sayfası]
+// Kaynak: Kültür ve Turizm Bakanlığı yabancı ziyaretçi tarifesi, Ekim–Aralık 2026 itibarıyla.
+const SITES=[
+ ['efes','e',40,'te','Efes Ören Yeri','Ephesus','efes'],
+ ['hierapolis','e',30,'tem','Hierapolis (Pamukkale)','Hierapolis (Pamukkale)','hierapolis-pamukkale'],
+ ['bodrum','e',20,'te','Bodrum Sualtı Arkeoloji Müzesi','Bodrum Museum of Underwater Archaeology',''],
+ ['bergama','e',15,'te','Bergama Akropolü','Pergamon Acropolis','bergama'],
+ ['asklepion','e',13,'te','Bergama Asklepion','Pergamon Asklepion','pergamon-asklepion'],
+ ['afrodisias','e',12,'te','Afrodisias Ören Yeri ve Müzesi','Aphrodisias','afrodisyas'],
+ ['laodikya','e',12,'tem','Laodikya','Laodicea','laodikeia'],
+ ['efesmuze','e',10,'te','Efes Müzesi (Selçuk)','Ephesus Museum, Selçuk',''],
+ ['stjean','e',6,'te','St. Jean Bazilikası','Basilica of St John',''],
+ ['agora','e',6,'te','İzmir Agorası','Agora of Smyrna','smyrna'],
+ ['milet','e',6,'te','Milet','Miletus','milet'],
+ ['didim','e',6,'te','Didyma (Didim)','Didyma','didim'],
+ ['priene','e',4,'te','Priene','Priene','priene'],
+ ['izmirmuze','e',4,'te','İzmir Arkeoloji Müzesi','İzmir Archaeology Museum',''],
+ ['bergamamuze','e',3,'te','Bergama Müzesi','Bergama Museum',''],
+ ['nikolaos','m',17,'tm','Demre Aziz Nikolaos Anıt Müzesi','St Nicholas Museum, Demre',''],
+ ['aspendos','m',15,'tm','Aspendos','Aspendos','aspendos'],
+ ['patara','m',15,'tm','Patara','Patara','patara'],
+ ['myra','m',13,'tm','Myra','Myra','myra-demre'],
+ ['alanya','m',12,'tm','Alanya Kalesi','Alanya Castle',''],
+ ['perge','m',11,'tm','Perge','Perge','perge'],
+ ['olimpos','m',10,'tm','Olimpos','Olympos','olympos'],
+ ['faselis','m',10,'tm','Faselis','Phaselis','phaselis'],
+ ['side','m',10,'tm','Side Antik Kenti ve Müzesi','Side site and museum','side'],
+ ['termessos','m',3,'tm','Termessos','Termessos','termessos'],
+ ['ksanthos','m',3,'tm','Ksanthos','Xanthos','xanthos'],
+ ['goreme','c',20,'tc','Göreme Açık Hava Müzesi','Göreme Open-Air Museum','kapadokya'],
+ ['ihlara','c',15,'tc','Ihlara Vadisi','Ihlara Valley',''],
+ ['kaymakli','c',13,'tc','Kaymaklı Yeraltı Şehri','Kaymaklı Underground City',''],
+ ['derinkuyu','c',13,'tc','Derinkuyu Yeraltı Şehri','Derinkuyu Underground City','derinkuyu-yeralti-sehri'],
+ ['zelve','c',12,'tc','Zelve ve Paşabağ','Zelve and Paşabağ',''],
+ ['manastir','c',4,'tc','Manastır Vadisi','Manastır Valley',''],
+ ['galata','i',30,'ti','Galata Kulesi','Galata Tower',''],
+ ['kizkulesi','i',27,'ti','Kız Kulesi','Maiden’s Tower',''],
+ ['tiem','i',17,'ti','Türk ve İslam Eserleri Müzesi','Museum of Turkish and Islamic Arts',''],
+ ['arkeoloji','i',15,'ti','İstanbul Arkeoloji Müzeleri','Istanbul Archaeology Museums','istanbul-tarihi-yarimadasi'],
+ ['bilim','i',10,'ti','İslam Bilim ve Teknoloji Tarihi Müzesi','Museum of the History of Science and Technology in Islam',''],
+ ['mevlevi','i',7,'ti','Galata Mevlevihanesi','Galata Mevlevi Lodge',''],
+ ['rumeli','i',6,'ti','Rumeli Hisarı','Rumeli Fortress',''],
+ ['troya','o',27,'t','Troya Ören Yeri ve Müzesi','Troy and Troy Museum','truva'],
+ ['gobekli','o',20,'t','Göbeklitepe','Göbekli Tepe','gobeklitepe'],
+ ['sumela','o',20,'t','Sümela Manastırı','Sümela Monastery','sumela-manastiri'],
+ ['zeugma','o',12,'t','Zeugma Mozaik Müzesi','Zeugma Mosaic Museum','zeugma-mozaik-muzesi'],
+ ['amm','o',12,'t','Anadolu Medeniyetleri Müzesi','Museum of Anatolian Civilizations',''],
+ ['nemrut','o',10,'t','Nemrut','Mount Nemrut','nemrut-dagi'],
+ ['catal','o',5,'t','Çatalhöyük','Çatalhöyük','catalhoyuk']
+].map(([id,r,p,c,tr,en,slug])=>({id,r,p,c,tr,en,slug}));
+const PRESETS={
+ e:['efes','efesmuze','stjean','bergama','asklepion','afrodisias','hierapolis','milet','didim','priene'],
+ m:['perge','aspendos','side','termessos','myra','nikolaos','olimpos','faselis','patara','ksanthos'],
+ c:['goreme','zelve','kaymakli','derinkuyu','ihlara'],
+ i:['galata','kizkulesi','arkeoloji','tiem','bilim','mevlevi','rumeli'],
+ g:['efes','hierapolis','afrodisias','bergama','troya','goreme','derinkuyu','gobekli','nemrut','zeugma','amm','perge','aspendos']
+};
+const L={
+tr:{kick:'Biletini planla',home:'← Ana sayfa',title:'Müze kartı hesaplayıcı',lede:'Gideceğin yerleri işaretle; tek tek bilet mi, hangi Museum Pass mı daha ucuz, hemen görürsün.',who:'Ziyaretçi türü',foreign:'Yabancı ziyaretçi',citizen:'T.C. vatandaşı',search:'Yer ara',clear:'Temizle',all:'Tümünü seç',presets:'Hazır rotalar',grand:'Büyük Anadolu turu',guideOf:'{x} rehberini oku',picked:'{n} yer seçildi',best:'En ucuz seçenek',save:'Tek tek bilete göre {x} tasarruf',nosave:'Pass almana gerek yok: tek tek bilet daha ucuz.',singles:'Tek tek bilet',plan:'Plan',buysep:'Ayrı bilet: {list}',valid:'{d} gün geçerli, ilk girişten itibaren',compare:'Seçeneklerin karşılaştırması',empty:'Hesaplamak için en az bir yer seç ya da hazır bir rota dene.',cit_h:'Müzekart al: 300 TL',cit_p:'T.C. vatandaşları için Müzekart bir yıl boyunca 350’den fazla müze ve ören yerinde geçerli, her yere iki giriş hakkı var. 18 yaş altı ve 65 yaş üstü vatandaşlar için ücretsiz. Tek bir ören yeri bileti bile çoğu zaman kartın fiyatını geçer.',kids:'8 yaş ve altı yabancı çocuklar kimlikle ücretsiz girer.',excl:'Hiçbir pass kapsamaz: Ayasofya, Yerebatan Sarnıcı, Pamukkale Antik Havuz ve özel müzeler. Gece müzeciliği de dahil değil.',date:'Fiyatlar: Kültür ve Turizm Bakanlığı yabancı ziyaretçi tarifesi (€, KDV dahil), Ekim–Aralık 2026. 2027’de değişmesi bekleniyor; gişede doğrulayın.',cta:'118 yerin dizinine göz at →',regions:{e:'Ege',m:'Akdeniz',c:'Kapadokya',i:'İstanbul',o:'Diğer bölgeler'}},
+en:{kick:'Plan your tickets',home:'← Home',title:'Museum pass calculator',lede:'Tick the sites you plan to visit and see at once whether single tickets or a Museum Pass costs less.',who:'Visitor type',foreign:'Foreign visitor',citizen:'Turkish citizen',search:'Search sites',clear:'Clear',all:'Select all',presets:'Ready-made routes',grand:'Grand Anatolia tour',guideOf:'Read the {x} guide',picked:'{n} sites selected',best:'Cheapest option',save:'Saves {x} over single tickets',nosave:'No pass needed: single tickets cost less.',singles:'Single tickets',plan:'Plan',buysep:'Buy separately: {list}',valid:'Valid {d} days from first entry',compare:'Options compared',empty:'Pick at least one site, or try a ready-made route.',cit_h:'Get a Müzekart: 300 TL',cit_p:'For Turkish citizens the Müzekart is valid for a year at more than 350 museums and sites, with two entries at each. It is free for citizens under 18 and over 65. A single site ticket usually costs more than the card.',kids:'Foreign children aged 8 and under enter free with ID.',excl:'No pass covers Hagia Sophia, the Basilica Cistern, the Antique Pool at Pamukkale or private museums. Night openings are excluded too.',date:'Prices: Ministry of Culture and Tourism foreign-visitor tariff (€, VAT included), October–December 2026. Changes are expected for 2027; confirm at the ticket desk.',cta:'Browse all 118 sites →',regions:{e:'Aegean',m:'Mediterranean',c:'Cappadocia',i:'Istanbul',o:'Elsewhere'}},
+de:{kick:'Tickets planen',home:'← Startseite',title:'Museumspass-Rechner',lede:'Markieren Sie die Orte, die Sie besuchen möchten, und sehen Sie sofort, ob Einzeltickets oder ein Museum Pass günstiger sind.',who:'Besuchertyp',foreign:'Ausländische Besucher',citizen:'Türkische Staatsbürger',search:'Ort suchen',clear:'Zurücksetzen',all:'Alle wählen',presets:'Fertige Routen',grand:'Große Anatolien-Reise',guideOf:'Guide zu {x} lesen',picked:'{n} Orte ausgewählt',best:'Günstigste Option',save:'{x} gespart gegenüber Einzeltickets',nosave:'Kein Pass nötig: Einzeltickets sind günstiger.',singles:'Einzeltickets',plan:'Plan',buysep:'Einzeln kaufen: {list}',valid:'{d} Tage gültig ab dem ersten Eintritt',compare:'Optionen im Vergleich',empty:'Wählen Sie mindestens einen Ort oder eine fertige Route.',cit_h:'Müzekart: 300 TL',cit_p:'Für türkische Staatsbürger gilt die Müzekart ein Jahr lang in über 350 Museen und Grabungsstätten, mit zwei Eintritten pro Ort. Unter 18 und ab 65 Jahren ist sie kostenlos. Schon ein einzelnes Ticket kostet meist mehr als die Karte.',kids:'Ausländische Kinder bis einschließlich 8 Jahre haben mit Ausweis freien Eintritt.',excl:'Kein Pass deckt die Hagia Sophia, die Basilika-Zisterne, das antike Becken in Pamukkale oder private Museen ab. Abendöffnungen sind ebenfalls ausgenommen.',date:'Preise: Tarif des Ministeriums für Kultur und Tourismus für ausländische Besucher (€, inkl. MwSt.), Oktober–Dezember 2026. Für 2027 werden Änderungen erwartet; bitte an der Kasse prüfen.',cta:'Alle 118 Orte ansehen →',regions:{e:'Ägäis',m:'Mittelmeer',c:'Kappadokien',i:'Istanbul',o:'Weitere Regionen'}},
+ru:{kick:'Планируйте билеты',home:'← Главная',title:'Калькулятор музейной карты',lede:'Отметьте места, которые хотите посетить, и сразу увидите, что выгоднее: отдельные билеты или Museum Pass.',who:'Тип посетителя',foreign:'Иностранный турист',citizen:'Гражданин Турции',search:'Поиск места',clear:'Очистить',all:'Выбрать все',presets:'Готовые маршруты',grand:'Большой тур по Анатолии',guideOf:'Путеводитель: {x}',picked:'Выбрано мест: {n}',best:'Самый выгодный вариант',save:'Экономия {x} по сравнению с отдельными билетами',nosave:'Карта не нужна: отдельные билеты дешевле.',singles:'Отдельные билеты',plan:'План',buysep:'Отдельно: {list}',valid:'Действует {d} дн. с первого входа',compare:'Сравнение вариантов',empty:'Выберите хотя бы одно место или готовый маршрут.',cit_h:'Müzekart: 300 TL',cit_p:'Для граждан Турции Müzekart действует год в более чем 350 музеях и археологических объектах, по два входа в каждый. Для граждан младше 18 и старше 65 лет карта бесплатна. Даже один билет обычно стоит дороже карты.',kids:'Иностранные дети до 8 лет включительно проходят бесплатно при наличии документа.',excl:'Ни одна карта не действует в Айя-Софии, цистерне Базилика, античном бассейне Памуккале и частных музеях. Ночные посещения тоже не включены.',date:'Цены: тариф Министерства культуры и туризма для иностранцев (€, с НДС), октябрь–декабрь 2026. В 2027 году ожидаются изменения — уточняйте в кассе.',cta:'Все 118 мест →',regions:{e:'Эгейское побережье',m:'Средиземноморье',c:'Каппадокия',i:'Стамбул',o:'Другие регионы'}},
+ja:{kick:'チケットを計画',home:'← ホーム',title:'ミュージアムパス計算ツール',lede:'訪れる場所を選ぶと、個別チケットとミュージアムパスのどちらがお得かがすぐに分かります。',who:'訪問者の種類',foreign:'外国人旅行者',citizen:'トルコ国民',search:'場所を検索',clear:'クリア',all:'すべて選択',presets:'おすすめルート',grand:'アナトリア大周遊',guideOf:'{x}のガイドを読む',picked:'{n}か所を選択中',best:'最安の選択肢',save:'個別チケットより{x}お得',nosave:'パスは不要です。個別チケットの方が安くなります。',singles:'個別チケット',plan:'プラン',buysep:'個別に購入：{list}',valid:'初回入場から{d}日間有効',compare:'選択肢の比較',empty:'1か所以上選ぶか、おすすめルートをお試しください。',cit_h:'Müzekart：300 TL',cit_p:'トルコ国民向けのMüzekartは1年間、350以上の博物館・遺跡で使え、各施設に2回入場できます。18歳未満と65歳以上は無料です。遺跡1か所のチケットだけでも、たいていカード代を上回ります。',kids:'8歳以下の外国人の子どもは、身分証明書があれば無料で入場できます。',excl:'どのパスでも入れない施設：アヤソフィア、地下宮殿（バシリカ・シスタン）、パムッカレの古代プール、私立博物館。夜間開館も対象外です。',date:'料金：文化観光省の外国人向け料金（ユーロ・税込）、2026年10〜12月時点。2027年に改定予定のため、窓口でご確認ください。',cta:'118か所すべてを見る →',regions:{e:'エーゲ海',m:'地中海',c:'カッパドキア',i:'イスタンブール',o:'その他の地域'}}
+};
+const DATA=window.ANATOLIA_SITES_DATA||[];
+const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const LANGS=['tr','en','de','ru','ja'];
+const qs=new URLSearchParams(location.search);
+const navLang=(navigator.language||'').toLowerCase().slice(0,2);
+let lang=LANGS.includes(qs.get('lang'))?qs.get('lang'):(LANGS.includes(store.get('ag_lang',null))?store.get('ag_lang',null):(LANGS.includes(navLang)?navLang:'en'));
+let who=store.get('ag_mp_who','f');
+let picked=new Set(store.get('ag_mp_picked',PRESETS.e));
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>'€'+n.toLocaleString(lang==='ja'?'ja-JP':lang);
+const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+const rec=s=>s.slug?DATA.find(d=>d.slug===s.slug):null;
+const nm=s=>{if(lang==='tr')return s.tr;if(lang==='en')return s.en;const d=rec(s);return(d&&d['name_'+lang])||s.en};
+const pageUrl=s=>{const d=rec(s);if(!d||!d.ready)return null;if(lang==='tr')return`/${d.slug}/`;return(d.langs||[]).includes(lang)?`/${lang}/${d.slug}/`:`/en/${d.slug}/`};
+
+function best(sel){
+  const reg=['e','m','c','i'];let out=null;
+  for(let mask=0;mask<16;mask++){
+    const ps=reg.filter((_,i)=>mask&(1<<i));
+    const sep=sel.filter(s=>!ps.some(p=>s.c.includes(p)));
+    const cost=ps.reduce((a,p)=>a+PASSES[p].price,0)+sep.reduce((a,s)=>a+s.p,0);
+    if(!out||cost<out.cost)out={ps,sep,cost};
+  }
+  const t={ps:['t'],sep:[],cost:PASSES.t.price};
+  return t.cost<out.cost?t:out;
+}
+const regionOnly=(sel,p)=>PASSES[p].price+sel.filter(s=>!s.c.includes(p)).reduce((a,s)=>a+s.p,0);
+
+function fontJa(){
+  if(lang!=='ja'||document.getElementById('font-ja'))return;
+  const l=document.createElement('link');l.id='font-ja';l.rel='stylesheet';
+  l.href='https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap';
+  document.head.appendChild(l);
+}
+function renderStatic(){
+  const T=L[lang];document.documentElement.lang=lang;fontJa();
+  document.title=T.title+' — Anatolia Guides';
+  $('#lang').value=lang;
+  $('#t-home').textContent=T.home;$('#t-kick').textContent=T.kick;
+  $('#t-title').textContent=T.title;$('#t-lede').textContent=T.lede;
+  $('#t-foreign').textContent=T.foreign;$('#t-citizen').textContent=T.citizen;$('#who').setAttribute('aria-label',T.who);
+  $('#t-search').textContent=T.search;$('#clear').textContent=T.clear;
+  $('#t-kids').textContent=T.kids;$('#t-excl').textContent=T.excl;$('#t-date').textContent=T.date;
+  $('#presets').setAttribute('aria-label',T.presets);
+  $('#presets').innerHTML=['e','m','c','i','g'].map(k=>`<button type="button" class="chip" data-preset="${k}">${esc(k==='g'?T.grand:T.regions[k])}</button>`).join('');
+  document.querySelectorAll('#who button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.who===who));
+  $('#ledger').hidden=who==='c';$('#t-kids').hidden=who==='c';$('#t-excl').hidden=who==='c';
+  renderList();
+}
+const BOOK='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" stroke-linejoin="round"/></svg>';
+function renderList(){
+  const T=L[lang];
+  $('#list').innerHTML=['e','m','c','i','o'].map(r=>`<div class="region" role="group" aria-label="${esc(T.regions[r])}"><div class="rhead"><h2>${esc(T.regions[r])}</h2><button type="button" class="ghost" data-all="${r}">${esc(T.all)}</button></div>`+
+    SITES.filter(s=>s.r===r).map(s=>{const u=pageUrl(s),n=nm(s);return `<div class="site${picked.has(s.id)?' on':''}" data-name="${esc((s.tr+' '+s.en+' '+n).toLocaleLowerCase('tr'))}"><label><input type="checkbox" value="${s.id}"${picked.has(s.id)?' checked':''}><span class="n">${esc(n)}</span><span class="p">${eur(s.p)}</span></label>`+
+      (u?`<a class="g" href="${u}" title="${esc(fmt(T.guideOf,{x:n}))}" aria-label="${esc(fmt(T.guideOf,{x:n}))}">${BOOK}</a>`:`<span class="g x" aria-hidden="true"></span>`)+`</div>`}).join('')+`</div>`).join('');
+  filter();renderResult();
+}
+function filter(){
+  const q=$('#q').value.trim().toLocaleLowerCase('tr');
+  document.querySelectorAll('.site').forEach(el=>{el.hidden=!!q&&!el.dataset.name.includes(q)});
+  document.querySelectorAll('.region').forEach(f=>{f.hidden=![...f.querySelectorAll('.site')].some(x=>!x.hidden)});
+}
+function renderResult(){
+  const T=L[lang],stub=$('#stub');
+  const cta=`<a class="cta" href="/#index-118">${esc(T.cta)}</a>`;
+  if(who==='c'){stub.innerHTML=`<div class="k">${esc(T.best)}</div><div class="big">300<small>TL</small></div><h2 style="font-size:28px">${esc(T.cit_h)}</h2><p style="margin:0;opacity:.85">${esc(T.cit_p)}</p>${cta}`;return}
+  const sel=SITES.filter(s=>picked.has(s.id));
+  if(!sel.length){stub.innerHTML=`<div class="k">${esc(T.best)}</div><p style="margin:0">${esc(T.empty)}</p>`;return}
+  const single=sel.reduce((a,s)=>a+s.p,0),b=best(sel),saved=single-b.cost,noPass=!b.ps.length;
+  const planLines=b.ps.map(p=>`<div><b>${esc(PASSES[p].name)}</b> · ${eur(PASSES[p].price)}<div class="v">${esc(fmt(T.valid,{d:PASSES[p].days}))}</div></div>`).join('')+
+    (b.sep.length&&!noPass?`<div>${esc(fmt(T.buysep,{list:b.sep.map(s=>nm(s)+' '+eur(s.p)).join(', ')}))}</div>`:'');
+  const rel=['e','m','c','i'].filter(p=>sel.some(s=>s.r===p));
+  const opts=[{n:T.singles,v:single}].concat(rel.map(p=>({n:PASSES[p].name,v:regionOnly(sel,p)})),[{n:PASSES.t.name,v:PASSES.t.price}]);
+  if(b.ps.length>1)opts.push({n:b.ps.map(p=>PASSES[p].name.replace('Museum Pass ','')).join(' + '),v:b.cost});
+  const max=Math.max(...opts.map(o=>o.v));
+  stub.innerHTML=`<div class="k">${esc(fmt(T.picked,{n:sel.length}))} · ${esc(T.best)}</div>
+   <div class="big">${eur(b.cost)}</div>
+   ${saved>0?`<div><span class="save">${esc(fmt(T.save,{x:eur(saved)}))}</span></div>`:`<p style="margin:0">${esc(T.nosave)}</p>`}
+   ${noPass?'':`<div class="plan"><div class="k">${esc(T.plan)}</div>${planLines}</div>`}
+   <div class="cmp"><div class="k">${esc(T.compare)}</div>${opts.map(o=>`<div class="row${o.v===b.cost?' best':''}"><span>${esc(o.n)}</span><span class="eur">${eur(o.v)}</span><div class="tr"><div class="fill" style="width:${Math.max(4,o.v/max*100).toFixed(1)}%"></div></div></div>`).join('')}</div>
+   ${cta}`;
+}
+const save=()=>store.set('ag_mp_picked',[...picked]);
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.who){who=t.dataset.who;store.set('ag_mp_who',who);renderStatic()}
+  else if(t.dataset.preset){picked=new Set(PRESETS[t.dataset.preset]);save();renderList()}
+  else if(t.dataset.all){const ids=SITES.filter(s=>s.r===t.dataset.all).map(s=>s.id);const allOn=ids.every(i=>picked.has(i));ids.forEach(i=>allOn?picked.delete(i):picked.add(i));save();renderList()}
+  else if(t.id==='clear'){picked.clear();$('#q').value='';save();renderList()}
+});
+document.addEventListener('change',e=>{
+  const c=e.target;
+  if(c.id==='lang'){lang=c.value;store.set('ag_lang',lang);renderStatic();return}
+  if(c.type!=='checkbox')return;
+  c.checked?picked.add(c.value):picked.delete(c.value);c.closest('.site').classList.toggle('on',c.checked);save();renderResult();
+});
+$('#q').addEventListener('input',filter);
+renderStatic();
+}
+</script>
+</body>
+</html>
