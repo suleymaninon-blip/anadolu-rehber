@@ -23,6 +23,9 @@
   <meta property="og:locale" content="tr_TR" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b5653a'/%3E%3Cpath d='M12 22 32 10l20 12zM14 24h36v4H14zM18 30h4v20h-4zM30 30h4v20h-4zM42 30h4v20h-4zM12 52h40v4H12z' fill='%23f6efe4'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#1C1E1B" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -87,7 +90,9 @@
       <div class="flex flex-wrap gap-3 mt-7">
         <a href="#story" class="px-6 py-3 rounded-full bg-terracotta hover:bg-terracotta/90 text-white text-sm font-semibold transition-colors">Keşfet</a>
         <a href="#visit" class="px-6 py-3 rounded-full border border-white/30 hover:bg-white/10 text-white text-sm font-semibold transition-colors">Ziyaret Bilgileri</a>
+        <button type="button" id="offline-btn" hidden class="px-6 py-3 rounded-full border border-white/30 hover:bg-white/10 text-white text-sm font-semibold transition-colors" aria-pressed="false"></button>
       </div>
+      <p id="offline-durum" hidden class="text-sm text-stone-300 mt-4 max-w-2xl leading-relaxed" aria-live="polite"></p>
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
         <div class="rounded-2xl border border-white/15 bg-obsidian/50 backdrop-blur p-5">
           <div class="font-display text-2xl sm:text-3xl font-bold text-gold">1396–1399</div>
@@ -503,6 +508,7 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="/assets/cevrimdisi.js" defer></script>
   <script>
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));

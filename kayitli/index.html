@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<script src="/assets/kilit.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/ikon-192.png" type="image/png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1C1E1B">
+<title>Kayıtlı yerlerim — Anatolia Guides</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Çevrimdışı kaydedilen ören yeri sayfalarının listesi. Ağ yokken açılan bir sayfa önbellekte değilse sw.js bu sayfayı gösterir. */
+:root{--bg:#FAF8F4;--sand:#F1ECE2;--ink:#1C1E1B;--terra:#A85A3A;--bronze:#8A6B42;--stone:#6B6860;--line:rgba(28,30,27,.12);color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.nav{border-bottom:1px solid var(--line)}
+.nav .in,.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}
+.nav .in{height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600}.mark i{font-weight:400}
+.mark small{font-size:9px;letter-spacing:.26em;color:var(--stone);margin-top:3px}
+.nav a.back{font-size:14px;color:var(--stone);text-decoration:none}
+.top{padding:clamp(28px,4vw,52px) 0 24px}
+.kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);font-weight:600;margin:0 0 10px}
+.top h1{font-size:clamp(38px,5.4vw,58px)}
+.lede{max-width:62ch;color:var(--stone);margin:12px 0 0;font-size:17px}
+.off{display:none;margin-top:18px;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 16px;font-size:14px}
+.off.on{display:flex;gap:10px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;padding-bottom:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card a.img{display:block;aspect-ratio:16/10;background:var(--sand) center/cover no-repeat}
+.card .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h2{font-size:26px}.card h2 a{text-decoration:none}
+.card .m{font-size:13px;color:var(--stone)}
+.card .r{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.open{display:inline-block;padding:9px 16px;border-radius:20px;background:var(--terra);color:#fff;text-decoration:none;font-size:13px;font-weight:600}
+.del{border:0;background:none;color:var(--stone);font-size:13px;text-decoration:underline;cursor:pointer;padding:6px}
+.empty{background:#fff;border:1px dashed rgba(28,30,27,.25);border-radius:18px;padding:32px;color:var(--stone);text-align:center}
+.empty a{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:24px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:14px}
+.how{background:var(--sand);border-radius:18px;padding:22px 24px;margin:8px 0 60px}
+.how h2{font-size:26px;margin-bottom:10px}
+.how ol{margin:0;padding-left:20px;color:#4a4740;font-size:15px;display:grid;gap:6px}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <a class="mark" href="/"><b>Anatolia<i>Guides</i></b><small>ANATOLIAGUIDES.COM</small></a>
+  <a class="back" href="/" data-t="home">← Ana sayfa</a>
+</div></header>
+<main class="wrap">
+  <section class="top">
+    <p class="kick" data-t="kick">İnternetsiz kullanım</p>
+    <h1 data-t="title">Kayıtlı yerlerim</h1>
+    <p class="lede" data-t="lede">Kaydettiğin ören yeri sayfaları bu cihazda duruyor; sahada telefon çekmese de fotoğraflarıyla açılır.</p>
+    <div class="off" id="off"><span>📵</span><span data-t="offline">Şu an internet bağlantın yok. Yalnızca aşağıdaki kayıtlı sayfalar açılır.</span></div>
+  </section>
+  <div class="grid" id="grid"></div>
+  <section class="how">
+    <h2 data-t="how_t">Nasıl kaydedilir?</h2>
+    <ol>
+      <li data-t="how1">Gitmeden önce, internet varken ören yerinin sayfasını aç.</li>
+      <li data-t="how2">Sayfanın en üstündeki "Çevrimdışı kaydet" düğmesine dokun ve yüzde 100 olmasını bekle.</li>
+      <li data-t="how3">Siteyi telefonunun ana ekranına ekle (Safari'de Paylaş → Ana Ekrana Ekle; Chrome'da ⋮ → Ana ekrana ekle). Böylece iPhone kayıtları silmez ve tek dokunuşla açılır.</li>
+    </ol>
+  </section>
+</main>
+<script>
+(function(){
+var L={
+tr:{},
+en:{home:'← Home',kick:'Offline use',title:'My saved sites',lede:'The site pages you saved live on this device and open with their photos even when there is no signal at the site.',offline:'You are offline right now. Only the saved pages below will open.',how_t:'How to save',how1:'Before you go, open the site page while you have a connection.',how2:'Tap "Save offline" at the top of the page and wait until it reaches 100%.',how3:'Add the site to your home screen (Safari: Share → Add to Home Screen; Chrome: ⋮ → Add to Home screen). iPhone then keeps your saved pages and they open with one tap.',open:'Open',del:'Remove',empty:'You have not saved any sites yet.',browse:'Browse the 118 sites',saved:'Saved {d}',photos:'{n} files'},
+de:{home:'← Startseite',kick:'Offline nutzen',title:'Meine gespeicherten Orte',lede:'Die gespeicherten Seiten liegen auf diesem Gerät und öffnen sich samt Fotos auch ohne Netz vor Ort.',offline:'Sie sind gerade offline. Nur die gespeicherten Seiten unten lassen sich öffnen.',how_t:'So speichern Sie',how1:'Öffnen Sie die Seite des Ortes vor der Reise, solange Sie Internet haben.',how2:'Tippen Sie oben auf „Offline speichern" und warten Sie, bis 100 % erreicht sind.',how3:'Fügen Sie die Website zum Home-Bildschirm hinzu (Safari: Teilen → Zum Home-Bildschirm; Chrome: ⋮ → Zum Startbildschirm). So behält das iPhone die Seiten.',open:'Öffnen',del:'Entfernen',empty:'Sie haben noch keine Orte gespeichert.',browse:'Alle 118 Orte ansehen',saved:'Gespeichert am {d}',photos:'{n} Dateien'},
+ru:{home:'← Главная',kick:'Без интернета',title:'Сохранённые места',lede:'Сохранённые страницы хранятся на этом устройстве и открываются с фотографиями даже без связи на месте.',offline:'Сейчас нет подключения. Откроются только сохранённые страницы ниже.',how_t:'Как сохранить',how1:'Перед поездкой откройте страницу места, пока есть интернет.',how2:'Нажмите «Сохранить офлайн» вверху страницы и дождитесь 100%.',how3:'Добавьте сайт на главный экран (Safari: Поделиться → На экран «Домой»; Chrome: ⋮ → Добавить на главный экран). Так iPhone сохранит страницы.',open:'Открыть',del:'Удалить',empty:'Вы ещё ничего не сохранили.',browse:'Все 118 мест',saved:'Сохранено {d}',photos:'Файлов: {n}'},
+ja:{home:'← ホーム',kick:'オフラインで使う',title:'保存した遺跡',lede:'保存したページはこの端末に残り、現地で電波がなくても写真付きで開けます。',offline:'現在オフラインです。下の保存済みページのみ開けます。',how_t:'保存のしかた',how1:'出発前、接続があるうちに遺跡のページを開きます。',how2:'ページ上部の「オフライン保存」をタップし、100%になるまで待ちます。',how3:'サイトをホーム画面に追加してください（Safari：共有 → ホーム画面に追加／Chrome：⋮ → ホーム画面に追加）。iPhoneでも保存が消えにくくなります。',open:'開く',del:'削除',empty:'まだ保存した遺跡はありません。',browse:'118か所を見る',saved:'{d} に保存',photos:'{n} ファイル'}
+};
+document.querySelectorAll('[data-t]').forEach(function(e){L.tr[e.dataset.t]=e.textContent});
+Object.assign(L.tr,{open:'Aç',del:'Sil',empty:'Henüz kaydettiğin bir yer yok.',browse:"118 ören yerine göz at",saved:'{d} tarihinde kaydedildi',photos:'{n} dosya'});
+var lang='tr';try{var g=JSON.parse(localStorage.getItem('ag_lang'));if(L[g])lang=g;else if(g)lang='en'}catch(e){}
+if(!localStorage.getItem('ag_lang')&&!/^tr/i.test(navigator.language||''))lang='en';
+var T=L[lang];document.documentElement.lang=lang;
+document.querySelectorAll('[data-t]').forEach(function(e){if(T[e.dataset.t])e.textContent=T[e.dataset.t]});
+document.title=T.title+' — Anatolia Guides';
+function liste(){try{return JSON.parse(localStorage.getItem('ag_kayitli'))||[]}catch(e){return[]}}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function ciz(){
+  var l=liste(),g=document.getElementById('grid');
+  if(!l.length){g.innerHTML='<div class="empty" style="grid-column:1/-1">'+esc(T.empty)+'<br><a href="/#atlas">'+esc(T.browse)+'</a></div>';return}
+  g.innerHTML=l.map(function(x,i){
+    var d=new Date(x.t).toLocaleDateString(lang==='ja'?'ja-JP':lang);
+    return '<article class="card"><a class="img" href="'+esc(x.path)+'" style="background-image:url(&quot;'+esc(x.img||'')+'&quot;)" aria-hidden="true" tabindex="-1"></a><div class="b"><h2><a href="'+esc(x.path)+'">'+esc(x.name)+'</a></h2><div class="m">'+esc(T.saved.replace('{d}',d))+' · '+esc((x.lang||'').toUpperCase())+'</div><div class="r"><a class="open" href="'+esc(x.path)+'">'+esc(T.open)+'</a><button class="del" data-i="'+i+'">'+esc(T.del)+'</button></div></div></article>';
+  }).join('');
+}
+document.addEventListener('click',function(e){
+  var b=e.target.closest('button.del');if(!b)return;
+  var l=liste(),x=l[+b.dataset.i];if(!x)return;
+  l.splice(+b.dataset.i,1);try{localStorage.setItem('ag_kayitli',JSON.stringify(l))}catch(er){}
+  if(window.caches){if(!l.length)caches.delete('ag-kayit-v1');else caches.open('ag-kayit-v1').then(function(c){c.delete(location.origin+x.path)})}
+  ciz();
+});
+function ag(){document.getElementById('off').classList.toggle('on',!navigator.onLine)}
+window.addEventListener('online',ag);window.addEventListener('offline',ag);ag();
+ciz();
+})();
+</script>
+<script src="/assets/cevrimdisi.js" defer></script>
+</body>
+</html>
