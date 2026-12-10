@@ -354,9 +354,9 @@
     ja: { Neolithic: '新石器時代とタシュ・テペレル', Hittite: 'ヒッタイト帝国', Phrygian: 'フリュギアとリュディア', Ionian: 'イオニア、カリア、リュキア', Hellenistic: 'ヘレニズム諸王国', Roman: 'ローマ属州アシア', Byzantine: 'ビザンツと中世', Seljuk: 'セルジューク朝と君侯国', Ottoman: 'オスマン帝国' },
   };
   const t = k => i18n[currentLang][k];
-  const L = (s, f) => (s[f + '_' + currentLang] != null ? s[f + '_' + currentLang] : (currentLang === 'tr' ? s[f + '_tr'] : s[f + '_en']));
+  const yerelAlan = (s, f) => (s[f + '_' + currentLang] != null ? s[f + '_' + currentLang] : (currentLang === 'tr' ? s[f + '_tr'] : s[f + '_en']));
   const siteUrl = s => { if (!s.ready) return null; if (currentLang === 'tr') return `/${s.slug}/`; return (s.langs || []).includes(currentLang) ? `/${currentLang}/${s.slug}/` : `/en/${s.slug}/`; };
-  const nameOf = s => L(s, 'name') || s.name_en;
+  const nameOf = s => yerelAlan(s, 'name') || s.name_en;
   const regionOf = s => currentLang === 'tr' ? s.region_tr : (currentLang === 'en' ? s.region : (s['region_' + currentLang] || s.region));
   const photo = (slug, w) => { const s = SITES.find(x => x.slug === slug); return s && s.image ? s.image.replace(/([?&](?:width|w_)=?)\d+/, (m, a) => a + w).replace(/w_\d+/, 'w_' + w) : ''; };
   const norm = v => String(v || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i');
@@ -425,8 +425,8 @@
     if (!FEAT) return;
     const tr = currentLang === 'tr';
     document.getElementById('feat-title').textContent = nameOf(FEAT);
-    document.getElementById('feat-desc').textContent = L(FEAT, 'intro') || L(FEAT, 'summary') || FEAT.intro_en;
-    document.getElementById('feat-stats').innerHTML = (L(FEAT, 'stats') || FEAT.stats_en || []).map(x =>
+    document.getElementById('feat-desc').textContent = yerelAlan(FEAT, 'intro') || yerelAlan(FEAT, 'summary') || FEAT.intro_en;
+    document.getElementById('feat-stats').innerHTML = (yerelAlan(FEAT, 'stats') || FEAT.stats_en || []).map(x =>
       `<div><div class="font-serif-display text-2xl text-olive">${esc(x.value)}</div><div class="text-[10px] uppercase tracking-wider text-stone">${esc(x.label)}</div></div>`).join('');
     const img = document.getElementById('feat-img'); const u = photo(FEAT.slug, 1200);
     if (u && img.src !== u) img.src = u; img.alt = nameOf(FEAT);
@@ -484,7 +484,7 @@
       if (reg !== 'all' && s.region !== reg) return false;
       if (activeAtmosphere && !s.atmosphere.includes(activeAtmosphere)) return false;
       if (activeEra && !s.eraTags.includes(activeEra)) return false;
-      if (q && !norm([s.name_en, s.name_tr, s.name_de, s.name_ru, s.name_ja, s.city, s.era_en, s.era_tr, L(s, 'era'), s.region, s.region_tr, regionOf(s)].join(' ')).includes(q)) return false;
+      if (q && !norm([s.name_en, s.name_tr, s.name_de, s.name_ru, s.name_ja, s.city, s.era_en, s.era_tr, yerelAlan(s, 'era'), s.region, s.region_tr, regionOf(s)].join(' ')).includes(q)) return false;
       return true;
     }).sort((a, b) => (b.ready - a.ready));
   }
@@ -516,9 +516,9 @@
             <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-olive/80 text-travertine text-[10px] tracking-wider uppercase">${esc(regionOf(s))}${s.unesco ? ' · UNESCO' : ''}</span>
           </div>
           <div class="p-6 flex-1 flex flex-col">
-            <div class="text-[10px] tracking-[0.18em] uppercase text-bronze mb-1">${esc(L(s, 'era') || s.era_en)}</div>
+            <div class="text-[10px] tracking-[0.18em] uppercase text-bronze mb-1">${esc(yerelAlan(s, 'era') || s.era_en)}</div>
             <a href="${url}" class="font-serif-display text-2xl text-olive group-hover:text-terracotta transition">${esc(name)}</a>
-            <p class="text-xs text-stone leading-relaxed mt-2 mb-5 flex-1">${esc(L(s, 'summary') || s.summary_en)}</p>
+            <p class="text-xs text-stone leading-relaxed mt-2 mb-5 flex-1">${esc(yerelAlan(s, 'summary') || s.summary_en)}</p>
             <div class="pt-3 border-t border-olive/10 flex items-center justify-between text-[11px] text-stone">
               <span>${esc(s.city)}</span>
               <a href="${url}" class="text-olive font-medium hover:text-terracotta">${t('read')}</a>
