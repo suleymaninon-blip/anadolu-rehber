@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<script src="/assets/kilit.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rehber olarak başvur — Anatolia Guides</title>
+<meta name="description" content="Ruhsatlı turist rehberleri için Anatolia Guides başvuru formu: kültür gezginlerine ören yerlerinde rehberlik edin.">
+<link rel="canonical" href="https://anatoliaguides.com/rehber-ol/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Rehber başvuru sayfası — sitenin renkleri ve yazı tipleri (muzekart/ ve rota/ ile aynı dil).
+   Gönderilen alanlar uygulama.html'deki rehberBasvuruGonder() ile aynıdır (Supabase rehberler tablosu,
+   rehber-fotolar ve rehber-belgeler kovaları; SQL: supabase/rehber_dogrulama.sql). */
+:root{--bg:#FAF8F4;--sand:#F1ECE2;--ink:#1C1E1B;--terra:#A85A3A;--bronze:#8A6B42;--stone:#6B6860;--line:rgba(28,30,27,.12);--err:#A33A2A;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}a{color:inherit}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.nav{border-bottom:1px solid var(--line);background:rgba(250,248,244,.94)}
+.nav .in{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600}.mark i{font-weight:400}
+.mark small{font-size:9px;letter-spacing:.26em;color:var(--stone);margin-top:3px}
+.navr{display:flex;align-items:center;gap:14px;font-size:14px}
+.navr a{text-decoration:none;color:var(--stone)}.navr a:hover{color:var(--ink)}
+.navr select{min-height:40px;border:1px solid var(--line);border-radius:20px;background:#fff;padding:0 10px;font-size:14px}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.top{padding:clamp(28px,4vw,56px) 0 clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);font-weight:600;margin:0 0 12px}
+.top h1{font-size:clamp(40px,5.6vw,64px)}
+.lede{max-width:58ch;color:var(--stone);margin:14px 0 0;font-size:17px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;font-size:14px;color:var(--stone)}
+.steps b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.steps .n{width:36px;height:36px;border-radius:50%;border:1px solid var(--terra);color:var(--terra);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:20px;font-weight:600}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(24px,3vw,48px);padding-bottom:80px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);margin-bottom:18px}
+.card h2{font-size:30px;display:flex;align-items:baseline;gap:12px}
+.card h2 .no{font-size:15px;font-family:"Plus Jakarta Sans",sans-serif;color:var(--terra);font-weight:600;letter-spacing:.1em}
+.card .sub{color:var(--stone);font-size:14px;margin:6px 0 20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+.f label,.lbl{font-size:13px;font-weight:600}
+.req{color:var(--terra)}
+.hint{font-size:12.5px;color:var(--stone);font-weight:400}
+input[type=text],input[type=email],input[type=tel],input[type=number],select.in,textarea{width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:10px 14px;font-size:15px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select.in:focus,textarea:focus{outline:none;border-color:var(--terra);background:#fff;box-shadow:0 0 0 3px rgba(168,90,58,.14)}
+.bad input,.bad textarea,.bad .drop,.bad .chips{border-color:var(--err)!important}
+.msg{font-size:12.5px;color:var(--err);display:none}.bad .msg{display:block}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;border:1px solid transparent;border-radius:14px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.chip span{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:var(--bg);font-size:14px;cursor:pointer;user-select:none}
+.chip input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip input:focus-visible+span{outline:3px solid var(--terra);outline-offset:2px}
+
+.sites{border:1px solid var(--line);border-radius:14px;background:var(--bg);max-height:340px;overflow:auto;padding:6px 14px 12px}
+.sites .g{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--bronze);font-weight:600;margin:12px 0 4px;display:flex;justify-content:space-between;align-items:center}
+.sites .g button{border:0;background:none;color:var(--terra);font-size:12px;cursor:pointer;letter-spacing:0;text-transform:none;padding:4px}
+.sites label{display:flex;gap:10px;align-items:center;padding:6px 0;font-size:14px;cursor:pointer;border-bottom:1px solid rgba(28,30,27,.05)}
+.sites label small{color:var(--stone)}
+.sites input{accent-color:var(--terra);width:17px;height:17px}
+.sites .empty{color:var(--stone);font-size:14px;padding:12px 0}
+.count{font-size:13px;color:var(--stone)}
+
+.drop{position:relative;border:1.5px dashed rgba(28,30,27,.22);border-radius:14px;background:var(--bg);padding:16px;display:flex;gap:14px;align-items:center;cursor:pointer;min-height:84px}
+.drop:hover{border-color:var(--terra)}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.drop .ic{width:52px;height:52px;border-radius:12px;background:var(--sand);display:grid;place-items:center;flex:none;overflow:hidden;font-size:22px;color:var(--bronze)}
+.drop .ic img{width:100%;height:100%;object-fit:cover}
+.drop .t{font-size:14px;font-weight:600}.drop .s{font-size:12.5px;color:var(--stone);word-break:break-all}
+.drop.ok{border-style:solid;border-color:rgba(28,30,27,.22);background:#fff}
+.drop.round .ic{border-radius:50%}
+.note{display:flex;gap:10px;background:var(--sand);border-radius:12px;padding:12px 14px;font-size:13.5px;color:#4a4740;margin-top:16px}
+
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:14px;cursor:pointer}
+.consent input{accent-color:var(--terra);width:20px;height:20px;margin-top:2px;flex:none}
+.send{width:100%;min-height:54px;border:0;border-radius:28px;background:var(--terra);color:#fff;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;cursor:pointer;margin-top:20px}
+.send:hover{background:#97502f}.send[disabled]{opacity:.6;cursor:wait}
+.errbox{display:none;margin-top:14px;background:#F8E9E5;color:var(--err);border-radius:12px;padding:12px 14px;font-size:14px}
+
+aside .card{position:sticky;top:20px}
+aside h3{font-size:24px;margin-bottom:12px}
+aside ul{margin:0;padding:0 0 0 18px;font-size:14px;color:var(--stone);display:grid;gap:8px}
+aside .prog{margin-top:18px;border-top:1px solid var(--line);padding-top:16px;display:grid;gap:8px;font-size:13.5px}
+aside .prog div{display:flex;gap:8px;align-items:center;color:var(--stone)}
+aside .prog div::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid rgba(28,30,27,.25);flex:none}
+aside .prog div.done{color:var(--ink)}
+aside .prog div.done::before{background:var(--terra);border-color:var(--terra);box-shadow:inset 0 0 0 3px #fff}
+
+.thanks{display:none;text-align:center;padding:clamp(40px,8vw,90px) 20px}
+.thanks .seal{width:84px;height:84px;margin:0 auto 22px;border-radius:50%;border:1.5px solid var(--terra);display:grid;place-items:center;color:var(--terra);font-size:36px}
+.thanks h2{font-size:clamp(34px,4.6vw,48px)}
+.thanks p{color:var(--stone);max-width:52ch;margin:14px auto 0}
+.thanks a{display:inline-block;margin-top:26px;padding:14px 26px;border-radius:26px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--stone)}
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{order:-1}aside .card{position:static}aside .prog{display:none}.top{grid-template-columns:1fr}}
+@media(max-width:620px){.grid2{grid-template-columns:1fr}.navr .back{display:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="in">
+    <a class="mark" href="/"><b>Anatolia<i>Guides</i></b><small>ANATOLIAGUIDES.COM</small></a>
+    <div class="navr">
+      <a class="back" href="/" data-t="home">← Ana sayfa</a>
+      <select id="lang" aria-label="Dil / Language">
+        <option value="tr">TR</option><option value="en">EN</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="top" id="intro">
+    <div>
+      <p class="kick" data-t="kick">Rehberlerimiz için</p>
+      <h1 data-t="title">Kültür gezginlerine Anadolu'yu siz anlatın</h1>
+      <p class="lede" data-t="lede">Anatolia Guides, yolculuğunu ören yerleri etrafında kuran gezginleri ruhsatlı rehberlerle buluşturur. Başvurunuzu bir kez doldurun; ruhsatınızı ve oda kaydınızı doğruladıktan sonra profiliniz, uzman olduğunuz yerlerin sayfalarında görünür.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="n">1</span><div><b data-t="s1t">Başvurun</b><span data-t="s1d">Yaklaşık 5 dakika. Kimlik ve oda belgenizi hazır tutun.</span></div></li>
+      <li><span class="n">2</span><div><b data-t="s2t">Doğrulama</b><span data-t="s2d">Ruhsat ve oda üyelik numaranızı kontrol ederiz, size e-postayla döneriz.</span></div></li>
+      <li><span class="n">3</span><div><b data-t="s3t">Profiliniz yayında</b><span data-t="s3d">Seçtiğiniz ören yerlerinde "Bu yerin uzmanı" olarak öne çıkarsınız.</span></div></li>
+    </ol>
+  </section>
+
+  <div class="layout" id="formArea">
+    <form id="form" novalidate>
+      <!-- 1 -->
+      <section class="card" id="sec1">
+        <h2><span class="no">01</span><span data-t="c1">Kişisel bilgiler</span></h2>
+        <p class="sub" data-t="c1s">E-posta ve telefonunuz yalnızca bizde kalır; gezginler sizinle rezervasyon üzerinden iletişim kurar.</p>
+        <div class="grid2">
+          <div class="f" data-req="ad"><label for="ad"><span data-t="ad">Ad soyad</span> <span class="req">*</span></label><input type="text" id="ad" autocomplete="name"><span class="msg" data-t="m_req">Bu alan zorunlu.</span></div>
+          <div class="f" data-req="email"><label for="email"><span data-t="email">E-posta</span> <span class="req">*</span></label><input type="email" id="email" autocomplete="email"><span class="msg" data-t="m_email">Geçerli bir e-posta adresi yazın.</span></div>
+          <div class="f"><label for="tel" data-t="tel">Telefon</label><input type="tel" id="tel" autocomplete="tel" placeholder="+90 5__ ___ __ __"></div>
+          <div class="f" data-req="sehir"><label for="sehir"><span data-t="sehir">Yaşadığınız şehir</span> <span class="req">*</span></label><input type="text" id="sehir" autocomplete="address-level2"><span class="msg" data-t="m_req">Bu alan zorunlu.</span></div>
+          <div class="f full" data-req="foto">
+            <span class="lbl"><span data-t="foto">Profil fotoğrafı</span> <span class="req">*</span> <span class="hint" data-t="foto_h">Onaylanınca profilinizde görünür. Yüzünüzün net göründüğü bir fotoğraf seçin.</span></span>
+            <label class="drop round" id="d-foto"><input type="file" id="foto" accept="image/jpeg,image/png,image/webp"><span class="ic">◐</span><span><span class="t" data-t="pick_photo">Fotoğraf seçin</span><br><span class="s" data-t="pick_photo_s">JPG, PNG veya WEBP</span></span></label>
+            <span class="msg" data-t="m_foto">Profil fotoğrafı zorunlu.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 -->
+      <section class="card" id="sec2">
+        <h2><span class="no">02</span><span data-t="c2">Diller ve bölgeler</span></h2>
+        <p class="sub" data-t="c2s">Tur verebildiğiniz dilleri ve gezdirebildiğiniz ören yerlerini seçin.</p>
+        <div class="f" data-req="diller" style="margin-bottom:22px">
+          <span class="lbl"><span data-t="diller">Rehberlik yaptığınız diller</span> <span class="req">*</span></span>
+          <div class="chips" id="diller"></div>
+          <input type="text" id="dilDiger" data-ph="dil_diger" placeholder="Listede olmayan diller (virgülle ayırın)" style="margin-top:6px">
+          <span class="msg" data-t="m_dil">En az bir dil seçin.</span>
+        </div>
+        <div class="f" data-req="bolgeler" style="margin-bottom:22px">
+          <span class="lbl"><span data-t="bolgeler">Çalıştığınız bölgeler</span> <span class="req">*</span></span>
+          <div class="chips" id="bolgeler"></div>
+          <span class="msg" data-t="m_bolge">En az bir bölge seçin.</span>
+        </div>
+        <div class="f" data-req="yerler">
+          <span class="lbl" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span><span data-t="yerler">Gezdirebildiğiniz ören yerleri</span> <span class="req">*</span></span><span class="count" id="yerSayi"></span></span>
+          <input type="text" id="yerAra" data-ph="yer_ara" placeholder="Ören yeri ya da şehir ara…">
+          <div class="sites" id="yerListe"></div>
+          <span class="msg" data-t="m_yer">En az bir ören yeri seçin.</span>
+        </div>
+      </section>
+
+      <!-- 3 -->
+      <section class="card" id="sec3">
+        <h2><span class="no">03</span><span data-t="c3">Ruhsat ve belgeler</span></h2>
+        <p class="sub" data-t="c3s">Yalnızca ruhsatlı turist rehberlerini kabul ediyoruz. Bilgileriniz oda kayıtlarıyla karşılaştırılır.</p>
+        <div class="grid2">
+          <div class="f" data-req="ruhsat"><label for="ruhsat"><span data-t="ruhsat">Rehberlik ruhsat no (kokart no)</span> <span class="req">*</span></label><input type="text" id="ruhsat" inputmode="numeric"><span class="msg" data-t="m_req">Bu alan zorunlu.</span></div>
+          <div class="f" data-req="odaNo"><label for="odaNo"><span data-t="oda">Oda üyelik no</span> <span class="req">*</span></label><input type="text" id="odaNo" data-ph="oda_ph" placeholder="Oda kayıt belgenizdeki numara"><span class="msg" data-t="m_req">Bu alan zorunlu.</span></div>
+          <div class="f" data-req="kimlik">
+            <span class="lbl"><span data-t="kimlik">Kimlik (ön yüz)</span> <span class="req">*</span></span>
+            <label class="drop" id="d-kimlik"><input type="file" id="kimlik" accept="image/jpeg,image/png,image/webp,application/pdf"><span class="ic">▭</span><span><span class="t" data-t="pick_doc">Dosya seçin</span><br><span class="s" data-t="pick_doc_s">JPG, PNG veya PDF · en fazla 8 MB</span></span></label>
+            <span class="msg" data-t="m_dosya">Bu belge zorunlu (PDF en fazla 8 MB).</span>
+          </div>
+          <div class="f" data-req="odaBelge">
+            <span class="lbl"><span data-t="odabelge">Oda kayıt belgesi</span> <span class="req">*</span></span>
+            <label class="drop" id="d-odaBelge"><input type="file" id="odaBelge" accept="image/jpeg,image/png,image/webp,application/pdf"><span class="ic">▤</span><span><span class="t" data-t="pick_doc">Dosya seçin</span><br><span class="s" data-t="pick_doc_s">JPG, PNG veya PDF · en fazla 8 MB</span></span></label>
+            <span class="msg" data-t="m_dosya">Bu belge zorunlu (PDF en fazla 8 MB).</span>
+          </div>
+        </div>
+        <div class="note"><span>🔒</span><span data-t="gizli">Kimlik ve oda belgeniz yalnızca doğrulama için kullanılır, gizli bir alanda saklanır ve sitede hiçbir zaman gösterilmez. Başvurunuz sonuçlandığında silinebilir.</span></div>
+      </section>
+
+      <!-- 4 -->
+      <section class="card" id="sec4">
+        <h2><span class="no">04</span><span data-t="c4">Hizmetler ve deneyim</span></h2>
+        <p class="sub" data-t="c4s">Gezginler rehber seçerken bunlara bakıyor. İsteğe bağlı, ama doldurmanızı öneririz.</p>
+        <div class="f" style="margin-bottom:22px">
+          <span class="lbl" data-t="hizmetler">Ek hizmetler ve özellikler</span>
+          <div class="chips" id="hizmetler"></div>
+          <input type="text" id="hizmetDiger" data-ph="hizmet_diger" placeholder="Diğer hizmetleriniz (virgülle ayırın)" style="margin-top:6px">
+        </div>
+        <div class="grid2">
+          <div class="f"><label for="deneyim" data-t="deneyim">Rehberlik deneyimi</label>
+            <select class="in" id="deneyim"><option value="0" data-t="dy0">Yeni başlıyorum</option><option value="1" data-t="dy1">1–2 yıl</option><option value="3" data-t="dy3">3–5 yıl</option><option value="6" data-t="dy6">6–10 yıl</option><option value="11" data-t="dy11">10 yıldan fazla</option></select></div>
+          <div class="f"><label for="ucret"><span data-t="ucret">Günlük ücret (₺)</span> <span class="hint" data-t="ucret_h">Tam gün, tek grup</span></label><input type="number" id="ucret" min="0" step="100" placeholder="Ör. 4000"></div>
+          <div class="f full"><label for="hakkinda" data-t="hakkinda">Kendinizi tanıtın</label><textarea id="hakkinda" maxlength="800" data-ph="hakkinda_ph" placeholder="Uzmanlık alanınız, sevdiğiniz ören yerleri, tur anlayışınız…"></textarea></div>
+        </div>
+      </section>
+
+      <!-- 5 -->
+      <section class="card" id="sec5">
+        <h2><span class="no">05</span><span data-t="c5">Onay</span></h2>
+        <div class="f" data-req="kvkk" style="margin-top:14px">
+          <label class="consent"><input type="checkbox" id="kvkk"><span data-t="kvkk">Kişisel verilerimin (kimlik ve oda belgesi dahil) rehberlik başvurumun değerlendirilmesi ve doğrulanması amacıyla işlenmesine açık rıza veriyorum.</span></label>
+          <span class="msg" data-t="m_kvkk">Devam etmek için onay vermeniz gerekiyor.</span>
+        </div>
+        <button type="submit" class="send" id="send" data-t="send">Başvuruyu gönder</button>
+        <div class="errbox" id="errbox"></div>
+      </section>
+    </form>
+
+    <aside>
+      <div class="card">
+        <h3 data-t="a_t">Kimleri arıyoruz?</h3>
+        <ul>
+          <li data-t="a1">Kültür ve Turizm Bakanlığı ruhsatlı, odaya kayıtlı turist rehberleri</li>
+          <li data-t="a2">Ören yerlerini derinlemesine anlatabilen, tarihe ve arkeolojiye meraklı rehberler</li>
+          <li data-t="a3">Yabancı dilde tur verebilenler öncelikli</li>
+        </ul>
+        <div class="prog" id="prog">
+          <div data-s="1" data-t="c1">Kişisel bilgiler</div>
+          <div data-s="2" data-t="c2">Diller ve bölgeler</div>
+          <div data-s="3" data-t="c3">Ruhsat ve belgeler</div>
+          <div data-s="5" data-t="c5">Onay</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <section class="thanks" id="thanks">
+    <div class="seal">✓</div>
+    <h2 data-t="ok_t">Başvurunuz bize ulaştı</h2>
+    <p data-t="ok_p">Teşekkür ederiz. Ruhsat ve oda kaydınızı kontrol edip birkaç iş günü içinde e-postayla size döneceğiz. Onaylandığınızda profiliniz seçtiğiniz ören yerlerinin sayfalarında görünür.</p>
+    <a href="/" data-t="ok_btn">Ana sayfaya dön</a>
+  </section>
+</main>
+
+<footer><div class="wrap">© Anatolia Guides · anatoliaguides.com</div></footer>
+
+<script src="/sites-data.js"></script>
+<script>
+(function(){
+const SUPABASE_URL='https://vdtfjxyktzbuyyvwbufl.supabase.co';
+const SUPABASE_KEY='sb_publishable_i-I5FvMSIONTUDuiROoCqA_ilt-aBpG'; // herkese açık (anon) anahtar
+const SAPI=SUPABASE_URL+'/rest/v1';
+const DATA=window.ANATOLIA_SITES_DATA||[];
+
+// Veritabanına Türkçe değer gider (uygulama ve admin paneli bu değerleri bekliyor), ekranda dil etiketi görünür.
+const DILLER=[['Türkçe','Turkish'],['İngilizce','English'],['Almanca','German'],['Rusça','Russian'],['Fransızca','French'],['İspanyolca','Spanish'],['İtalyanca','Italian'],['Japonca','Japanese'],['Çince','Chinese'],['Korece','Korean'],['Arapça','Arabic'],['Felemenkçe','Dutch'],['Portekizce','Portuguese'],['Farsça','Persian']];
+const BOLGELER=[['ege','Aegean','Ege','Aegean'],['marmara','Marmara','Marmara','Marmara'],['akdeniz','Mediterranean','Akdeniz','Mediterranean'],['ic','Central Anatolia','İç Anadolu','Central Anatolia'],['karadeniz','Black Sea','Karadeniz','Black Sea'],['dogu','Eastern Anatolia','Doğu Anadolu','Eastern Anatolia'],['guneydogu','Southeastern Anatolia','Güneydoğu','Southeast']];
+const HIZMETLER=[['Kendi aracıyla tur','Tours in own vehicle'],['Otel / havalimanı karşılama','Hotel / airport pick-up'],['Kişiye özel rota planlama','Tailor-made itineraries'],['Çok günlü turlar','Multi-day tours'],['Arkeolojik / akademik anlatım','Archaeological / academic depth'],['Fotoğraf turu','Photography tours'],['Çocuklu aileye uygun','Family-friendly'],['Engelli erişimine uygun','Accessible tours'],['Yürüyüş / trekking (Likya Yolu vb.)','Hiking / trekking (Lycian Way etc.)'],['İnanç turizmi (7 Kilise vb.)','Faith tourism (Seven Churches etc.)'],['Yöresel yemek / gastronomi','Local food / gastronomy'],['Müze bileti ve kart organizasyonu','Museum tickets and pass planning']];
+
+const T={
+tr:{},
+en:{home:'← Home',kick:'For guides',title:'Show cultural travellers your Anatolia',lede:'Anatolia Guides connects travellers who plan their journey around ancient sites with licensed guides. Fill in this application once; after we verify your licence and chamber registration, your profile appears on the pages of the sites you specialise in.',
+s1t:'Apply',s1d:'About 5 minutes. Keep your ID and chamber document at hand.',s2t:'Verification',s2d:'We check your licence and chamber membership numbers and reply by email.',s3t:'Your profile goes live',s3d:'You are featured as "Expert for this site" on the sites you chose.',
+c1:'Personal details',c1s:'Your email and phone stay with us; travellers reach you through bookings.',ad:'Full name',email:'Email',tel:'Phone',sehir:'City you live in',foto:'Profile photo',foto_h:'Shown on your profile once approved. Choose a photo where your face is clearly visible.',pick_photo:'Choose a photo',pick_photo_s:'JPG, PNG or WEBP',
+c2:'Languages and regions',c2s:'Select the languages you guide in and the sites you can show.',diller:'Languages you guide in',dil_diger:'Other languages (comma separated)',bolgeler:'Regions you work in',yerler:'Sites you can guide at',yer_ara:'Search a site or city…',
+c3:'Licence and documents',c3s:'We only accept licensed tourist guides. Your details are checked against chamber records.',ruhsat:'Guide licence no (badge no)',oda:'Chamber membership no',oda_ph:'Number on your chamber document',kimlik:'ID card (front)',odabelge:'Chamber registration document',pick_doc:'Choose a file',pick_doc_s:'JPG, PNG or PDF · max 8 MB',gizli:'Your ID and chamber document are used only for verification, kept in a private store and never shown on the site. They can be deleted once your application is decided.',
+c4:'Services and experience',c4s:'Travellers look at these when choosing a guide. Optional, but recommended.',hizmetler:'Extra services and features',hizmet_diger:'Other services (comma separated)',deneyim:'Guiding experience',dy0:'Just starting',dy1:'1–2 years',dy3:'3–5 years',dy6:'6–10 years',dy11:'More than 10 years',ucret:'Daily fee (₺)',ucret_h:'Full day, one group',hakkinda:'About you',hakkinda_ph:'Your specialism, favourite sites, how you like to guide…',
+c5:'Consent',kvkk:'I give my explicit consent to the processing of my personal data (including my ID and chamber document) for the review and verification of my guide application.',send:'Send application',
+a_t:'Who are we looking for?',a1:'Tourist guides licensed by the Ministry of Culture and Tourism and registered with a chamber',a2:'Guides who can explain ancient sites in depth and love history and archaeology',a3:'Guides who work in foreign languages are preferred',
+m_req:'This field is required.',m_email:'Enter a valid email address.',m_foto:'A profile photo is required.',m_dil:'Select at least one language.',m_bolge:'Select at least one region.',m_yer:'Select at least one site.',m_dosya:'This document is required (PDF max 8 MB).',m_kvkk:'Please give your consent to continue.',
+pick_region:'Select a region above, or search.',none:'No results.',all:'Select all',selected:'{n} selected',uploading:'Uploading documents…',sending:'Sending…',fix:'Please check the highlighted fields.',fail:'The application could not be sent. Please try again; if it keeps failing, make sure your files are JPG, PNG or PDF.',
+ok_t:'Your application has reached us',ok_p:'Thank you. We will check your licence and chamber registration and reply by email within a few working days. Once approved, your profile appears on the pages of the sites you selected.',ok_btn:'Back to home'}
+};
+// TR metinleri sayfadaki HTML'den okunur (tek kaynak).
+document.querySelectorAll('[data-t]').forEach(el=>{T.tr[el.dataset.t]=T.tr[el.dataset.t]||el.textContent});
+document.querySelectorAll('[data-ph]').forEach(el=>{T.tr[el.dataset.ph]=el.placeholder});
+Object.assign(T.tr,{pick_region:'Önce yukarıdan bölge seçin ya da arayın.',none:'Sonuç yok.',all:'Tümünü seç',selected:'{n} seçili',uploading:'Belgeler yükleniyor…',sending:'Gönderiliyor…',fix:'Lütfen işaretli alanları kontrol edin.',fail:'Başvuru gönderilemedi. Lütfen tekrar deneyin; sorun sürerse dosyalarınızın JPG, PNG veya PDF olduğundan emin olun.'});
+
+const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const qs=new URLSearchParams(location.search);
+const pick=l=>l==='tr'?'tr':(l?'en':null);
+let lang=pick(qs.get('lang'))||pick(store.get('ag_lang',null))||((navigator.language||'').toLowerCase().startsWith('tr')?'tr':'en');
+const t=k=>(T[lang]&&T[lang][k])||T.tr[k]||k;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const secili=new Set();
+
+function chips(id,items,cls,checkedFirst){
+  $('#'+id).innerHTML=items.map((it,i)=>`<label class="chip"><input type="checkbox" class="${cls}" value="${esc(it[0])}" ${checkedFirst&&i===0?'checked':''}><span data-tr="${esc(it[2]||it[0])}" data-en="${esc(it[3]||it[1])}">${esc(lang==='tr'?(it[2]||it[0]):(it[3]||it[1]))}</span></label>`).join('');
+}
+chips('diller',DILLER,'c-dil',true);
+chips('bolgeler',BOLGELER,'c-bolge');
+chips('hizmetler',HIZMETLER,'c-hizmet');
+
+const regionCode={};BOLGELER.forEach(b=>regionCode[b[1]]=b[0]);
+const SITES=DATA.map(d=>({id:+d.id,tr:d.name_tr,en:d.name_en||d.name_tr,city:d.city||'',r:regionCode[d.region]||'diger'}));
+const nm=s=>lang==='tr'?s.tr:s.en;
+
+function renderSites(){
+  const bol=[...document.querySelectorAll('.c-bolge:checked')].map(c=>c.value);
+  const q=($('#yerAra').value||'').trim().toLocaleLowerCase('tr');
+  const box=$('#yerListe');
+  if(!bol.length&&!q){box.innerHTML=`<div class="empty">${esc(t('pick_region'))}</div>`;count();return}
+  const list=SITES.filter(s=>q?(s.tr+' '+s.en+' '+s.city).toLocaleLowerCase('tr').includes(q):bol.includes(s.r));
+  if(!list.length){box.innerHTML=`<div class="empty">${esc(t('none'))}</div>`;count();return}
+  const order=BOLGELER.map(b=>b[0]);
+  const groups={};list.forEach(s=>(groups[s.r]=groups[s.r]||[]).push(s));
+  box.innerHTML=Object.keys(groups).sort((a,b)=>order.indexOf(a)-order.indexOf(b)).map(r=>{
+    const b=BOLGELER.find(x=>x[0]===r);
+    const items=groups[r].sort((a,c)=>nm(a).localeCompare(nm(c),lang));
+    return `<div class="g"><span>${esc(b?(lang==='tr'?b[2]:b[3]):r)}</span><button type="button" data-all="${r}">${esc(t('all'))}</button></div>`+
+      items.map(s=>`<label><input type="checkbox" class="c-yer" value="${s.id}" ${secili.has(s.id)?'checked':''}><span>${esc(nm(s))} <small>${esc(s.city)}</small></span></label>`).join('');
+  }).join('');
+  count();
+}
+function count(){$('#yerSayi').textContent=t('selected').replace('{n}',secili.size);progress()}
+
+function renderStatic(){
+  document.documentElement.lang=lang;$('#lang').value=lang;
+  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.dataset.t)});
+  document.querySelectorAll('[data-ph]').forEach(el=>{el.placeholder=t(el.dataset.ph)});
+  document.querySelectorAll('.chip span').forEach(el=>{el.textContent=el.dataset[lang]});
+  document.title=(lang==='tr'?'Rehber olarak başvur':'Apply as a guide')+' — Anatolia Guides';
+  ['foto','kimlik','odaBelge'].forEach(showFile);
+  renderSites();
+}
+
+const MAX=8*1024*1024;
+function showFile(id){
+  const f=$('#'+id).files[0],d=$('#d-'+id);if(!f){d.classList.remove('ok');return}
+  d.classList.add('ok');
+  d.querySelector('.t').textContent=f.name;
+  d.querySelector('.s').textContent=(f.size/1048576).toFixed(1)+' MB';
+  const ic=d.querySelector('.ic');
+  if(f.type.startsWith('image/')){const u=URL.createObjectURL(f);ic.innerHTML=`<img alt="" src="${u}">`}else{ic.textContent='PDF'}
+}
+
+function vals(){
+  const diller=[...document.querySelectorAll('.c-dil:checked')].map(c=>c.value).concat($('#dilDiger').value.split(',').map(s=>s.trim()).filter(Boolean));
+  const bolgeler=[...document.querySelectorAll('.c-bolge:checked')].map(c=>c.value);
+  const hizmetler=[...document.querySelectorAll('.c-hizmet:checked')].map(c=>c.value).concat($('#hizmetDiger').value.split(',').map(s=>s.trim()).filter(Boolean));
+  return {diller,bolgeler,hizmetler};
+}
+const fileOk=f=>f&&!(f.type==='application/pdf'&&f.size>MAX);
+function checks(){
+  const v=vals();
+  return {
+    ad:!!$('#ad').value.trim(),
+    email:/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('#email').value.trim()),
+    sehir:!!$('#sehir').value.trim(),
+    foto:!!$('#foto').files[0],
+    diller:v.diller.length>0,
+    bolgeler:v.bolgeler.length>0,
+    yerler:secili.size>0,
+    ruhsat:!!$('#ruhsat').value.trim(),
+    odaNo:!!$('#odaNo').value.trim(),
+    kimlik:fileOk($('#kimlik').files[0]),
+    odaBelge:fileOk($('#odaBelge').files[0]),
+    kvkk:$('#kvkk').checked
+  };
+}
+const SECS={1:['ad','email','sehir','foto'],2:['diller','bolgeler','yerler'],3:['ruhsat','odaNo','kimlik','odaBelge'],5:['kvkk']};
+function progress(){const c=checks();document.querySelectorAll('#prog [data-s]').forEach(el=>el.classList.toggle('done',SECS[el.dataset.s].every(k=>c[k])))}
+let tried=false;
+function mark(){const c=checks();document.querySelectorAll('[data-req]').forEach(el=>el.classList.toggle('bad',tried&&!c[el.dataset.req]));if(!document.querySelector('[data-req].bad'))$('#errbox').style.display='none';return c}
+
+async function prep(file,maxPx){
+  if(!file||!file.type.startsWith('image/'))return file;
+  try{const bmp=await createImageBitmap(file);const k=Math.min(1,maxPx/Math.max(bmp.width,bmp.height));
+    const c=document.createElement('canvas');c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);
+    c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);
+    return await new Promise(r=>c.toBlob(b=>r(b||file),'image/jpeg',.85));}catch(e){return file}
+}
+async function upload(bucket,file,maxPx){
+  const blob=await prep(file,maxPx);
+  const ext=blob.type==='application/pdf'?'pdf':'jpg';
+  const path=`basvuru/${crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2)}.${ext}`;
+  const r=await fetch(`${SUPABASE_URL}/storage/v1/object/${bucket}/${path}`,{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY,'Content-Type':blob.type||'application/octet-stream','x-upsert':'false'},body:blob});
+  if(!r.ok)throw new Error('upload '+r.status);
+  return path;
+}
+
+$('#form').addEventListener('submit',async e=>{
+  e.preventDefault();tried=true;
+  const c=mark(),err=$('#errbox');
+  const firstBad=document.querySelector('[data-req].bad');
+  if(firstBad){err.style.display='block';err.textContent=t('fix');firstBad.scrollIntoView({behavior:'smooth',block:'center'});return}
+  err.style.display='none';
+  const btn=$('#send');btn.disabled=true;btn.textContent=t('uploading');
+  try{
+    const v=vals();
+    const fotoYol=await upload('rehber-fotolar',$('#foto').files[0],800);
+    const kimlikYol=await upload('rehber-belgeler',$('#kimlik').files[0],1800);
+    const odaYol=await upload('rehber-belgeler',$('#odaBelge').files[0],1800);
+    btn.textContent=t('sending');
+    const ruhsat=$('#ruhsat').value.trim();
+    const r=await fetch(SAPI+'/rehberler',{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({
+      ad_soyad:$('#ad').value.trim(),email:$('#email').value.trim(),telefon:$('#tel').value.trim()||null,sehir:$('#sehir').value.trim(),
+      diller:v.diller,bolgeler:v.bolgeler,sertifika:ruhsat,ruhsat_no:ruhsat,oda_uyelik_no:$('#odaNo').value.trim(),
+      oren_yerleri:[...secili],ek_hizmetler:v.hizmetler,
+      foto_url:`${SUPABASE_URL}/storage/v1/object/public/rehber-fotolar/${fotoYol}`,kimlik_dosya:kimlikYol,oda_belge_dosya:odaYol,
+      kvkk_onay:true,kvkk_onay_tarihi:new Date().toISOString(),
+      deneyim_yil:parseInt($('#deneyim').value)||0,gunluk_ucret:parseInt($('#ucret').value)||null,hakkinda:$('#hakkinda').value.trim()||null,onaylandi:false
+    })});
+    if(!r.ok)throw new Error('insert '+r.status);
+    $('#formArea').style.display='none';$('#intro').style.display='none';$('#thanks').style.display='block';window.scrollTo({top:0});
+  }catch(ex){console.warn(ex);err.style.display='block';err.textContent=t('fail')}
+  btn.disabled=false;btn.textContent=t('send');
+});
+
+document.addEventListener('change',e=>{
+  const el=e.target;
+  if(el.id==='lang'){lang=el.value;store.set('ag_lang',lang);renderStatic();return}
+  if(el.classList.contains('c-bolge'))renderSites();
+  if(el.classList.contains('c-yer')){el.checked?secili.add(+el.value):secili.delete(+el.value);count()}
+  if(el.type==='file')showFile(el.id);
+  progress();if(tried)mark();
+});
+document.addEventListener('input',e=>{if(e.target.id==='yerAra')renderSites();progress();if(tried)mark()});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-all]');if(!b)return;
+  const ids=[...document.querySelectorAll('#yerListe .c-yer')].filter(c=>SITES.find(s=>s.id===+c.value).r===b.dataset.all);
+  const allOn=ids.every(c=>c.checked);ids.forEach(c=>{c.checked=!allOn;allOn?secili.delete(+c.value):secili.add(+c.value)});count();
+});
+renderStatic();
+})();
+</script>
+</body>
+</html>

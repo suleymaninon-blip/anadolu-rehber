@@ -231,7 +231,7 @@
           <p class="text-sm text-stone-300 mt-1 leading-relaxed">{{ ui.guideText if rehber_var else ui.guideSoonText }}</p>
           <div class="flex flex-wrap gap-2 mt-4">
             {% if rehber_var %}<a href="/uygulama.html?rehber={{ site_id }}" class="px-4 py-2 rounded-full bg-terracotta hover:bg-terracotta/90 text-white text-xs font-semibold">{{ ui.guideBtn }}</a>
-            {% else %}<a href="/uygulama.html?basvuru=1" class="px-4 py-2 rounded-full bg-terracotta hover:bg-terracotta/90 text-white text-xs font-semibold">{{ ui.guideApplyBtn }}</a>{% endif %}
+            {% else %}<a href="/rehber-ol/{% if lang != 'tr' %}?lang={{ lang }}{% endif %}" class="px-4 py-2 rounded-full bg-terracotta hover:bg-terracotta/90 text-white text-xs font-semibold">{{ ui.guideApplyBtn }}</a>{% endif %}
             <a href="/uygulama.html?yer={{ site_id }}" class="px-4 py-2 rounded-full border border-white/30 hover:bg-white/10 text-xs font-semibold">{{ ui.appBtn }}</a>
           </div>
         </div>
