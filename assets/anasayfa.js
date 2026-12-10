@@ -48,6 +48,9 @@
       film_troy_title: 'Anatolia: A Story Twelve Thousand Years Long',
       film_troy_desc: 'From Göbekli Tepe to Ani — ten sites, one journey across the civilizations of Anatolia.',
       film_2_title: 'Hermogenes & The Marble of Magnesia', film_2_desc: 'The architectural revolution of the pseudodipteral temple in the Meander Valley.',
+      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESUS · SELÇUK', film_label_next: 'COMING NEXT · 03',
+      film_efes_title: 'Ephesus: The Light That Never Faded',
+      film_efes_desc: 'From the last column of the Artemision to the Library of Celsus at sunset — one minute in the great city of Ionia.',
       film_3_title: 'Taş Tepeler: Before Agriculture', film_3_desc: 'Göbeklitepe and Karahantepe under the first light of Upper Mesopotamia.',
       idx_kicker: 'THE COMPLETE DIRECTORY', idx_title: '118 Archaeological Sites',
       tab_visual: 'Visual Selection (24)', tab_full: 'Full Index (118)', all_regions: 'All 7 Regions',
@@ -104,6 +107,9 @@
       film_troy_title: 'Anadolu: On İki Bin Yılın Hikâyesi',
       film_troy_desc: 'Göbeklitepe’den Ani’ye — on ören yeri, Anadolu medeniyetlerinde tek bir yolculuk.',
       film_2_title: 'Hermogenes & Magnesia’nın Mermeri', film_2_desc: 'Menderes Vadisi’nde psödodipteros tapınağın getirdiği mimari devrim.',
+      film_label_efes: '02 · 01:00 DK', film_efes_place: 'EFES · SELÇUK', film_label_next: 'SIRADAKİ · 03',
+      film_efes_title: 'Efes: Sönmeyen Işık',
+      film_efes_desc: 'Artemision’un son sütunundan gün batımındaki Celsus Kütüphanesi’ne — İonia’nın büyük kentinde bir dakika.',
       film_3_title: 'Taş Tepeler: Tarımdan Önce', film_3_desc: 'Yukarı Mezopotamya’nın ilk ışığında Göbeklitepe ve Karahantepe.',
       idx_kicker: 'TAM DİZİN', idx_title: '118 Ören Yeri',
       tab_visual: 'Görsel Seçki (24)', tab_full: 'Tam Dizin (118)', all_regions: 'Tüm 7 Bölge',
@@ -160,6 +166,9 @@
       film_troy_title: 'Anatolien: Eine Geschichte von zwölftausend Jahren',
       film_troy_desc: 'Von Göbekli Tepe bis Ani — zehn Stätten, eine Reise durch die Kulturen Anatoliens. (Film mit englischer Erzählstimme)',
       film_2_title: 'Hermogenes & der Marmor von Magnesia', film_2_desc: 'Die architektonische Revolution des pseudodipteralen Tempels im Mäandertal.',
+      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESOS · SELÇUK', film_label_next: 'DEMNÄCHST · 03',
+      film_efes_title: 'Ephesos: Das Licht, das nie erlosch',
+      film_efes_desc: 'Von der letzten Säule des Artemisions bis zur Celsus-Bibliothek im Abendlicht — eine Minute in der großen Stadt Ioniens. (Film mit englischer Erzählstimme)',
       film_3_title: 'Taş Tepeler: Vor dem Ackerbau', film_3_desc: 'Göbekli Tepe und Karahan Tepe im ersten Licht Obermesopotamiens.',
       idx_kicker: 'DAS VOLLSTÄNDIGE VERZEICHNIS', idx_title: '118 archäologische Stätten',
       tab_visual: 'Bildauswahl (24)', tab_full: 'Gesamtindex (118)', all_regions: 'Alle 7 Regionen',
@@ -216,6 +225,9 @@
       film_troy_title: 'Анатолия: история длиной в двенадцать тысяч лет',
       film_troy_desc: 'От Гёбекли-Тепе до Ани — десять памятников, одно путешествие по цивилизациям Анатолии. (Фильм с английским дикторским текстом)',
       film_2_title: 'Гермоген и мрамор Магнесии', film_2_desc: 'Архитектурная революция псевдодиптерального храма в долине Меандра.',
+      film_label_efes: '02 · 01:00 МИН', film_efes_place: 'ЭФЕС · СЕЛЬЧУК', film_label_next: 'СКОРО · 03',
+      film_efes_title: 'Эфес: свет, который не погас',
+      film_efes_desc: 'От последней колонны Артемисиона до библиотеки Цельса на закате — одна минута в великом городе Ионии. (Фильм с английским дикторским текстом)',
       film_3_title: 'Таш-Тепелер: до земледелия', film_3_desc: 'Гёбекли-Тепе и Карахан-Тепе в первом свете Верхней Месопотамии.',
       idx_kicker: 'ПОЛНЫЙ УКАЗАТЕЛЬ', idx_title: '118 археологических памятников',
       tab_visual: 'Избранное (24)', tab_full: 'Полный указатель (118)', all_regions: 'Все 7 регионов',
@@ -272,6 +284,9 @@
       film_troy_title: 'アナトリア：1万2千年の物語',
       film_troy_desc: 'ギョベクリ・テペからアニまで。10の遺跡を巡る、アナトリア文明の旅。（英語ナレーション）',
       film_2_title: 'ヘルモゲネスとマグネシアの大理石', film_2_desc: 'メアンドロス渓谷に生まれた擬二重周柱式神殿という建築革命。',
+      film_label_efes: '02 · 1分00秒', film_efes_place: 'エフェソス · セルチュク', film_label_next: '次回作 · 03',
+      film_efes_title: 'エフェソス：消えることのない光',
+      film_efes_desc: 'アルテミス神殿に残る最後の柱から、夕日に染まるケルスス図書館まで。イオニアの大都市を巡る1分間。（英語ナレーション）',
       film_3_title: 'タシュ・テペレル：農耕以前', film_3_desc: '上部メソポタミアの最初の光に照らされたギョベクリ・テペとカラハン・テペ。',
       idx_kicker: '完全版一覧', idx_title: '118の考古遺跡',
       tab_visual: 'ビジュアル選集（24）', tab_full: '全遺跡一覧（118）', all_regions: '全7地方',
@@ -341,15 +356,34 @@
   }
 
   // Kısa film: dile göre seslendirme (TR/EN); tıklayınca oynar
+  const FILMS = {
+    anadolu: { file: 'anadolu', poster: '/assets/film/anadolu-poster.jpg', label: 'film_label_1', place: 'film_1_place', title: 'film_troy_title', desc: 'film_troy_desc' },
+    efes: { file: 'efes', poster: '/assets/film/efes-poster.jpg', label: 'film_label_efes', place: 'film_efes_place', title: 'film_efes_title', desc: 'film_efes_desc' },
+  };
+  let activeFilm = 'anadolu';
   function setFilmLang() {
     const v = document.getElementById('film-1-video'); if (!v) return;
-    const src = '/assets/film/anadolu-' + (currentLang === 'tr' ? 'tr' : 'en') + '.mp4';
+    const src = '/assets/film/' + FILMS[activeFilm].file + '-' + (currentLang === 'tr' ? 'tr' : 'en') + '.mp4';
     if (v.getAttribute('src') !== src) { const playing = !v.paused; v.setAttribute('src', src); if (playing) v.play(); }
+  }
+  function showFilm(key) {
+    activeFilm = key; const f = FILMS[key], other = FILMS[key === 'anadolu' ? 'efes' : 'anadolu'];
+    const set = (id, k) => { const el = document.getElementById(id); if (el) { el.setAttribute('data-i18n', k); el.textContent = t(k); } };
+    set('film-main-label', f.label); set('film-main-place', f.place); set('film-main-title', f.title); set('film-main-desc', f.desc);
+    set('film-alt-label', other.label); set('film-alt-title', other.title);
+    const p = document.getElementById('film-alt-poster'); if (p) p.src = other.poster;
+    const v = document.getElementById('film-1-video'); v.pause(); v.poster = f.poster; v.removeAttribute('src'); setFilmLang();
   }
   (function () {
     const v = document.getElementById('film-1-video'), b = document.getElementById('film-1-play'); if (!v || !b) return;
     b.addEventListener('click', () => { b.classList.add('hidden'); v.controls = true; v.play(); });
     v.addEventListener('ended', () => { v.controls = false; v.load(); b.classList.remove('hidden'); });
+    const alt = document.getElementById('film-alt');
+    if (alt) alt.addEventListener('click', () => {
+      showFilm(activeFilm === 'anadolu' ? 'efes' : 'anadolu');
+      b.classList.add('hidden'); v.controls = true; v.play();
+      document.getElementById('film-1').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
   })();
 
   // Haftanın rehberi: fotoğrafı bol, hazır rehberler arasından her hafta (pazartesi) sıradaki
