@@ -119,6 +119,9 @@ const out = YERLER.map(y => {
         ['stats_' + l, t ? t.stats.slice(0, 3) : null],
       ];
     })),
+    // arama için: içerikteki ek anahtar kelimeler + 5 dilde yapı başlıkları (ör. "Serapis", "Celsus")
+    keywords: c ? [...new Set([...(c.keywords || []), ...['tr', 'en'].flatMap(l => ((c[l].monuments || {}).items || []).map(m => m.title)),
+      ...XL.flatMap(l => { const t = trans(slug, l); return t ? ((t.monuments || {}).items || []).map(m => m.title) : []; })])].join(' · ') : '',
     langs: c ? ['tr', 'en', ...XL.filter(l => fs.existsSync(path.join(__dirname, 'ceviri', l, slug + '.json')))] : [],
     photos: c && c.photos ? 1 + (c.photos.gallery || []).length + Object.keys(c.photos.monuments || {}).length : 0,
     rank: FAMOUS.includes(slug) ? FAMOUS.indexOf(slug) : 999,

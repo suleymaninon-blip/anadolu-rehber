@@ -114,6 +114,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "オーストリア隊の発掘開始"
    }
   ],
+  "keywords": "Celsus Kütüphanesi · Büyük Tiyatro · Kuretler Caddesi ve Hadrian Tapınağı · Yamaç Evler · Artemis Tapınağı (Artemision) · Ayasuluk Tepesi ve Aziz Yuhanna Bazilikası · Library of Celsus · Great Theatre · Curetes Street & Temple of Hadrian · Terrace Houses · Temple of Artemis (Artemision) · Ayasuluk Hill & Basilica of St John · Celsus-Bibliothek · Großes Theater · Kuretenstraße und Hadrianstempel · Hanghäuser · Artemistempel (Artemision) · Ayasuluk-Hügel und Johannesbasilika · Библиотека Цельса · Большой театр · Улица Куретов и храм Адриана · Дома на склоне · Храм Артемиды (Артемисион) · Холм Аясулук и базилика Святого Иоанна · セルシウス図書館 · 大劇場 · クレテス通りとハドリアヌス神殿 · テラスハウス · アルテミス神殿（アルテミシオン） · アヤスルク丘と聖ヨハネ聖堂",
   "langs": [
    "tr",
    "en",
@@ -236,6 +237,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "組織的な発掘の開始"
    }
   ],
+  "keywords": "Tetrapylon · Afrodit Tapınağı · Sebasteion · Stadyum · Tiyatro ve Arşiv Duvarı · Bouleuterion (Odeon) · The Tetrapylon · Temple of Aphrodite · The Sebasteion · The Stadium · Theatre and Archive Wall · The Bouleuterion (Odeon) · Das Tetrapylon · Tempel der Aphrodite · Das Sebasteion · Das Stadion · Theater und Archivwand · Das Buleuterion (Odeion) · Тетрапилон · Храм Афродиты · Себастейон · Стадион · Театр и стена архива · Булевтерий (одеон) · テトラピュロン · アフロディテ神殿 · セバステイオン · 競技場 · 劇場と公文書の壁 · ブーレウテリオン（オデイオン）",
   "langs": [
    "tr",
    "en",
@@ -358,6 +360,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "アクロポリス劇場の収容人数"
    }
   ],
+  "keywords": "Serapis · Serapeion · Kızıl Avlu · Kızıl Salon · Red Basilica · Red Hall · Rote Halle · Isis · İsis · Akropol Tiyatrosu · Zeus Sunağı (Bergama Sunağı) · Trajan Tapınağı (Trajaneum) · Athena Kutsal Alanı ve Kütüphane · Kızıl Avlu (Serapis Tapınağı) · The Acropolis Theatre · The Altar of Zeus (Pergamon Altar) · The Temple of Trajan (Trajaneum) · The Sanctuary of Athena and the Library · The Red Basilica (Temple of Serapis) · Das Theater der Akropolis · Der Zeus-Altar (Pergamonaltar) · Der Trajanstempel (Trajaneum) · Das Heiligtum der Athena und die Bibliothek · Die Rote Halle (Serapis-Tempel) · Театр на акрополе · Алтарь Зевса (Пергамский алтарь) · Храм Траяна (Траянеум) · Святилище Афины и библиотека · Красная базилика (храм Сераписа) · アクロポリスの劇場 · ゼウスの大祭壇（ペルガモンの大祭壇） · トラヤヌス神殿（トライアネウム） · アテナの聖域と図書館 · 赤い大広間（セラピス神殿）",
   "langs": [
    "tr",
    "en",
@@ -481,6 +484,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "イタリア隊の発掘開始"
    }
   ],
+  "keywords": "Pamukkale Travertenleri · Antik Tiyatro · Frontinus Kapısı ve Caddesi · Ploutonion (Cehennem Kapısı) · Aziz Philippus Martyrionu · Kuzey Nekropolü · The Travertines of Pamukkale · The Roman Theatre · Frontinus Gate and Street · The Ploutonion (Pluto's Gate) · Martyrium of St Philip · The Northern Necropolis · Die Travertine von Pamukkale · Das Römische Theater · Frontinustor und Frontinusstraße · Das Plutonion (Tor des Pluton) · Martyrion des Hl. Philippus · Die Nordnekropole · Травертины Памуккале · Римский театр · Ворота и улица Фронтина · Плутонион (Врата Плутона) · Мартирий святого Филиппа · Северный некрополь · パムッカレの石灰棚 · ローマ劇場 · フロンティヌス門と大通り · プルトニオン（プルトンの門） · 聖フィリポの殉教記念堂 · 北のネクロポリス",
   "langs": [
    "tr",
    "en",
@@ -602,6 +606,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ドイツ隊による本格発掘の開始"
    }
   ],
+  "keywords": "Milet Tiyatrosu · Bouleuterion · İon Stoası ve Tören Yolu · Delphinion · Faustina Hamamları · İlyas Bey Camii ve Külliyesi · Theatre of Miletus · Ionic Stoa & Processional Way · Baths of Faustina · İlyas Bey Mosque & Complex · Theater von Milet · Buleuterion · Ionische Stoa & Prozessionsstraße · Faustina-Thermen · İlyas-Bey-Moschee & Komplex · Театр Милета · Булевтерий · Ионийская стоя и Священная дорога · Дельфиний · Бани Фаустины · Мечеть и комплекс Ильяс-бея · ミレトスの劇場 · ブレウテリオン · イオニア式ストア（列柱廊）と行列道路 · デルフィニオン · ファウスティナの浴場 · イルヤス・ベイ・モスクと複合施設",
   "langs": [
    "tr",
    "en",
@@ -721,6 +726,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ミレトスへの聖なる道"
    }
   ],
+  "keywords": "Pronaos ve dev sütunlar · Adyton (kutsal iç avlu) · Medusa başı · Süslü sütun kaideleri · Bitmemiş tapınağın izleri · Pronaos & giant columns · Adyton (sacred inner court) · Medusa head · Decorated column bases · Traces of an unfinished temple · Pronaos und Riesensäulen · Adyton (heiliger Innenhof) · Medusenhaupt · Verzierte Säulenbasen · Spuren eines unvollendeten Tempels · Пронаос и гигантские колонны · Адитон (священный внутренний двор) · Голова Медузы · Украшенные базы колонн · Следы недостроенного храма · プロナオスと巨大な円柱 · アディトン（聖なる内庭） · メドゥーサの頭 · 装飾のある柱礎 · 未完成の神殿の痕跡",
   "langs": [
    "tr",
    "en",
@@ -843,6 +849,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "古代最大級のイオニア式神殿の中でのアルテミス神殿の順位"
    }
   ],
+  "keywords": "Artemis Tapınağı · Hamam-Gymnasium Kompleksi ve Mermer Avlu · Sardes Sinagogu · Bizans Dükkânları · Lidya Surları ve Altın Arıtma Atölyeleri · Bin Tepe Tümülüsleri · Temple of Artemis · Bath-Gymnasium Complex and Marble Court · Sardis Synagogue · Byzantine Shops · Lydian Walls and Gold Refineries · Tumuli of Bin Tepe · Artemistempel · Bad-Gymnasium-Komplex und Marmorhof · Synagoge von Sardes · Byzantinische Läden · Lydische Mauern und Goldscheideanlagen · Tumuli von Bin Tepe · Храм Артемиды · Банно-гимнасиальный комплекс и Мраморный двор · Синагога Сард · Византийские лавки · Лидийские стены и золотоочистительные мастерские · Курганы Бинтепе · アルテミス神殿 · 浴場付き体育場の複合施設とマーブル・コート · サルデスのシナゴーグ · ビザンツ時代の店舗 · リディアの城壁と金の精錬所 · ビン・テペの古墳群",
   "langs": [
    "tr",
    "en",
@@ -964,6 +971,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "評議会場の席数"
    }
   ],
+  "keywords": "Athena Polias Tapınağı · Tiyatro · Bouleuterion (Meclis Binası) · Agora ve Kutsal Stoa · Demeter ve Kore Kutsal Alanı · Temple of Athena Polias · Theatre · Bouleuterion (Council House) · Agora and Sacred Stoa · Sanctuary of Demeter and Kore · Tempel der Athena Polias · Theater · Bouleuterion (Ratshaus) · Agora und Heilige Halle · Heiligtum der Demeter und Kore · Храм Афины Полиады · Театр · Булевтерий (здание совета) · Агора и Священная стоя · Святилище Деметры и Коры · アテナ・ポリアス神殿 · 劇場 · ブーレウテリオン（評議会場） · アゴラと聖なる列柱廊 · デメテルとコレの聖域",
   "langs": [
    "tr",
    "en",
@@ -1086,6 +1094,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ヘレニズム時代の劇場の収容人数"
    }
   ],
+  "keywords": "Athena Tapınağı · Athena Tapınağı frizi ve metopları · Helenistik Tiyatro · Agora ve stoalar · Gymnasion · Kent surları ve mezar caddesi · Temple of Athena · Frieze and metopes of the Temple of Athena · The Hellenistic Theatre · The agora and its stoas · The Gymnasium · City walls and the street of tombs · Athenatempel · Fries und Metopen des Athenatempels · Das hellenistische Theater · Die Agora und ihre Stoen · Das Gymnasion · Stadtmauern und Gräberstraße · Храм Афины · Фриз и метопы храма Афины · Эллинистический театр · Агора и её стои · Гимнасий · Городские стены и улица гробниц · アテナ神殿 · アテナ神殿のフリーズとメトープ · ヘレニズム時代の劇場 · アゴラと柱廊 · 体育場（ギュムナシオン） · 城壁と墓の通り",
   "langs": [
    "tr",
    "en",
@@ -1208,6 +1217,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ゼウス神殿のイオニア式の柱（正面8本×側面15本）"
    }
   ],
+  "keywords": "Zeus Tapınağı · Tiyatro-Stadyum Kompleksi · Macellum · Roma Hamamları · Penkalas Köprüleri · Nekropoller · Temple of Zeus · Theatre-Stadium Complex · Roman Baths · Penkalas Bridges · Necropoleis · Zeustempel · Theater-Stadion-Komplex · Römische Bäder · Die Brücken über den Penkalas · Nekropolen · Храм Зевса · Комплекс театра-стадиона · Макеллум · Римские бани · Мосты через Пенкалас · Некрополи · ゼウス神殿 · 劇場競技場の複合施設 · マケルム · ローマ浴場 · ペンカラス川の橋 · ネクロポリス",
   "langs": [
    "tr",
    "en",
@@ -1331,6 +1341,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "黙示録の七つの教会の一つ"
    }
   ],
+  "keywords": "Suriye Caddesi · Laodikeia Stadyumu · Kuzey ve Batı Tiyatroları · Hamamlar · A Tapınağı · Laodikeia Kilisesi · Syria Street · Laodikeia Stadium · North and West Theatres · The Baths · Temple A · Laodikeia Church · Syrische Straße · Stadion von Laodikeia · Nord- und Westtheater · Die Bäder · Tempel A · Kirche von Laodikeia · Улица Сирии · Стадион Лаодикеи · Северный и Западный театры · Бани · Храм A · Церковь Лаодикеи · シリア通り · ラオディキアの競技場 · 北劇場と西劇場 · 浴場 · 神殿A · ラオディキアの教会",
   "langs": [
    "tr",
    "en",
@@ -1453,6 +1464,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "科学的発掘の開始"
    }
   ],
+  "keywords": "Gymnasion · Bouleuterion · Tiyatro · Kuzey Kent Kapısı ve Kutsal Yol · Batı Cadde ve Bizans Kilisesi · Eskihisar Köyü: cami, hamam ve evler · Gymnasium · Theatre · North City Gate and the Sacred Way · West Street and the Byzantine Church · Eskihisar Village: Mosque, Bath and Houses · Buleuterion · Theater · Nordtor und Heilige Straße · Weststraße und byzantinische Kirche · Dorf Eskihisar: Moschee, Bad und Häuser · Гимнасий · Булевтерий · Театр · Северные городские ворота и Священная дорога · Западная улица и византийская церковь · Деревня Эскихисар: мечеть, баня и дома · 体育場 · ブレウテリオン · 劇場 · 北の市門と聖なる道 · 西通りとビザンツ時代の教会 · エスキヒサル村:モスク、浴場、家々",
   "langs": [
    "tr",
    "en",
@@ -1577,6 +1589,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ビザンツの教会"
    }
   ],
+  "keywords": "Afrodit Tapınağı · Tiyatrolar · İki Liman · Demeter Kutsal Alanı · Kent Surları ve Izgara Plan · Bizans Kiliseleri ve Nekropol · Temple of Aphrodite · Theatres · The Two Harbours · Sanctuary of Demeter · City Walls and Grid Plan · Byzantine Churches and Necropolis · Aphroditetempel · Theater · Die zwei Häfen · Heiligtum der Demeter · Stadtmauern und Rasterplan · Byzantinische Kirchen und Nekropole · Храм Афродиты · Театры · Две гавани · Святилище Деметры · Городские стены и регулярная планировка · Византийские церкви и некрополь · アフロディテ神殿 · 劇場 · 二つの港 · デメテルの聖域 · 城壁と碁盤目の街路 · ビザンツの教会と墓地",
   "langs": [
    "tr",
    "en",
@@ -1700,6 +1713,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ヘレニズム期の市壁"
    }
   ],
+  "keywords": "Dionysos Tapınağı · Antik Tiyatro · Bouleuterion · Agora ve Agora Tapınağı · Hellenistik Kent Surları · Güney Liman · Temple of Dionysus · Ancient Theatre · Agora and Agora Temple · Hellenistic City Wall · South Harbour · Dionysostempel · Antikes Theater · Agora und Agora-Tempel · Hellenistische Stadtmauer · Südhafen · Храм Диониса · Античный театр · Булевтерий · Агора и храм на агоре · Эллинистическая городская стена · Южная гавань · ディオニュソス神殿 · 古代劇場 · ブーレウテリオン · アゴラとアゴラ神殿 · ヘレニズム期の市壁 · 南の港",
   "langs": [
    "tr",
    "en",
@@ -1820,6 +1834,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "クラロス聖域までの距離（直線）"
    }
   ],
+  "keywords": "Hellenistik Kent Surları · Akropolis Terasları ve Konutlar · Miken Tholos Mezarı ve Nekropoller · Klaros Apollon Kutsal Alanı · Notion (Yeni Kolophon) · Hellenistic City Wall · Acropolis Terraces and Houses · Mycenaean Tholos Tomb and Cemeteries · Sanctuary of Apollo at Klaros · Notion (New Colophon) · Hellenistische Stadtmauer · Akropolis-Terrassen und Häuser · Mykenisches Kuppelgrab und Gräberfelder · Heiligtum des Apollon in Klaros · Notion (Neu-Kolophon) · Эллинистическая городская стена · Террасы акрополя и дома · Микенская толосная гробница и некрополи · Святилище Аполлона в Кларосе · Нотион (Новый Колофон) · ヘレニズム期の城壁 · アクロポリスのテラスと住居 · ミケーネ時代のトロス墓と墓地 · クラロスのアポロン聖域 · ノティオン（新コロフォン）",
   "langs": [
    "tr",
    "en",
@@ -1942,6 +1957,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "シュリーマンの最初の発掘"
    }
   ],
+  "keywords": "Troya VI Surları ve Doğu Kapısı · Troya II Rampası ve Megaronlar · Schliemann Yarması · Kutsal Alan ve Athena Tapınağı · Odeion ve Bouleuterion · Troya Müzesi · Troy VI Walls and East Gate · Troy II Ramp and Megarons · Schliemann's Trench · Sanctuary and Temple of Athena · Odeion and Bouleuterion · Troy Museum · Mauern von Troja VI und Osttor · Rampe und Megara von Troja II · Schliemanns Graben · Heiligtum und Athenatempel · Odeion und Buleuterion · Troja-Museum · Стены Трои VI и Восточные ворота · Пандус и мегароны Трои II · Траншея Шлимана · Святилище и храм Афины · Одеон и булевтерий · Музей Трои · トロイVIの城壁と東門 · トロイIIの斜路とメガロン · シュリーマンの切り通し · 聖域とアテナ神殿 · オデイオンと評議会場 · トロイ博物館",
   "langs": [
    "tr",
    "en",
@@ -2066,6 +2082,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "オスマン帝国による征服"
    }
   ],
+  "keywords": "Ayasofya · Sultanahmet Camii · Topkapı Sarayı · Yerebatan Sarnıcı · Süleymaniye Camii ve Külliyesi · Theodosius Kara Surları · Hagia Sophia · Sultan Ahmed Mosque · Topkapı Palace · Basilica Cistern · Süleymaniye Mosque and Complex · Theodosian Land Walls · Sultan-Ahmed-Moschee · Topkapı-Palast · Zisterne Yerebatan (Basilica-Zisterne) · Süleymaniye-Moschee und -Komplex · Theodosianische Landmauern · Айя-София · Мечеть Султанахмет · Дворец Топкапы · Цистерна Базилика · Мечеть и комплекс Сулеймание · Феодосиевы сухопутные стены · アヤソフィア · スルタンアフメト・モスク · トプカプ宮殿 · 地下宮殿（バシリカ・シスタン） · スュレイマニエ・モスクと複合施設 · テオドシウスの城壁",
   "langs": [
    "tr",
    "en",
@@ -2186,6 +2203,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "建物の規模"
    }
   ],
+  "keywords": "Kuzey Portalı · Şadırvan · Hat Levhaları · Kündekâri Minber · Mihrap · Kâbe Örtüsü · The Northern Portal · The Şadırvan · Calligraphic Panels · The Joinery Minbar · The Mihrab · The Kaaba Curtain · Das Nordportal · Der Şadırvan · Kalligrafische Tafeln · Der Kündekâri-Minbar · Der Mihrab · Der Kaaba-Vorhang · Северный портал · Шадырван · Каллиграфические панели · Минбар в технике кюндекяри · Михраб · Покров Каабы · 北門 · シャドゥルワン（泉亭） · 書の額 · 組木のミンバル · ミフラーブ · カーバ神殿の覆い",
   "langs": [
    "tr",
    "en",
@@ -2309,6 +2327,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ハドリアヌス神殿の円柱の高さ"
    }
   ],
+  "keywords": "Hadrian Tapınağı · Amfiteatr · Tiyatro · Agoralar ve Bouleuterion · Sur ve Limanlar · Nekropol · The Temple of Hadrian · The Amphitheatre · The Theatre · Agoras and Bouleuterion · Walls and Harbours · The Necropolis · Der Hadrianstempel · Das Amphitheater · Das Theater · Agorai und Buleuterion · Mauern und Häfen · Die Nekropole · Храм Адриана · Амфитеатр · Театр · Агоры и булевтерий · Стены и гавани · Некрополь · ハドリアヌス神殿 · 円形闘技場 · 劇場 · アゴラとブレウテリオン · 城壁と港 · ネクロポリス",
   "langs": [
    "tr",
    "en",
@@ -2429,6 +2448,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "遺跡の比定"
    }
   ],
+  "keywords": "Hisartepe · Lidya ve Pers dönemi surları · Satraplık dönemi yapı katmanları · Tümülüsler ve mezarlar · Pers-Yunan savaşı kabartmaları · Bandırma Müzesi Daskyleion vitrini · Lydian and Persian-era walls · Satrapal-period building layers · Tumuli and tombs · Greco-Persian war reliefs · Bandırma Museum's Daskyleion display · Lydische und perserzeitliche Mauern · Bauschichten der Satrapenzeit · Tumuli und Gräber · Reliefs der Perserkriege · Die Daskyleion-Ausstellung im Museum von Bandırma · Хисартепе · Стены лидийского и персидского времени · Строительные слои времени сатрапии · Курганы и гробницы · Рельефы греко-персидских войн · Экспозиция Даскилия в Музее Бандырмы · ヒサルテペ · リュディア時代とペルシア時代の城壁 · 総督時代の建物の層 · 墳丘墓と墓 · ギリシア・ペルシア戦争のレリーフ · バンドゥルマ博物館のダスキュレイオン展示",
   "langs": [
    "tr",
    "en",
@@ -2550,6 +2570,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "最初のオペラ・バレエ音楽祭"
    }
   ],
+  "keywords": "Aspendos Tiyatrosu · Dış Cephe ve Selçuklu Sarayı · Su Kemerleri ve Sifon Kuleleri · Akropol: Agora, Bazilika ve Anıtsal Çeşme · Tiyatro Caddesi · The Theatre of Aspendos · Outer Façade and Seljuk Palace · Aqueduct and Siphon Towers · Acropolis: Agora, Basilica and Fountain · Theatre Street · Das Theater von Aspendos · Außenfassade und seldschukischer Palast · Aquädukt und Druckürme · Akropolis: Agora, Basilika und Brunnen · Theaterstraße · Театр Аспендоса · Внешний фасад и сельджукский дворец · Акведук и сифонные башни · Акрополь: агора, базилика и фонтан · Театральная улица · アスペンドスの劇場 · 外側のファサードとセルジューク朝の宮殿 · 水道橋とサイフォン塔 · アクロポリス：アゴラ、バシリカ、噴水 · 劇場通り",
   "langs": [
    "tr",
    "en",
@@ -2672,6 +2693,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "同盟におけるパタラの票数"
    }
   ],
+  "keywords": "Bouleuterion (Likya Birliği Meclisi) · Tiyatro · Mettius Modestus Zafer Takı · Neron Feneri · Nero-Vespasianus Hamamı · Hadrianus Tahıl Ambarı (Horrea) · Bouleuterion (Assembly of the Lycian League) · Theatre · Arch of Mettius Modestus · Nero's Lighthouse · Nero-Vespasian Bath · Hadrian's Granary (Horrea) · Buleuterion (Versammlung des Lykischen Bundes) · Theater · Bogen des Mettius Modestus · Leuchtturm des Nero · Nero-Vespasian-Thermen · Hadrians Getreidespeicher (Horrea) · Булевтерий (собрание Ликийского союза) · Театр · Арка Меттия Модеста · Маяк Нерона · Бани Нерона–Веспасиана · Амбар Адриана (Horrea) · ブレウテリオン（リキア同盟の議事堂） · 劇場 · メッティウス・モデストゥスの門 · ネロの灯台 · ネロ・ウェスパシアヌス浴場 · ハドリアヌスの穀倉（ホレア）",
   "langs": [
    "tr",
    "en",
@@ -2794,6 +2816,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ブルートゥスによる包囲"
    }
   ],
+  "keywords": "Harpy Anıtı · Nereid Anıtı · Yazıtlı Sütun (Xanthos Dikilitaşı) · Sütun üstü lahit ve kaya mezarlar · Roma Tiyatrosu · Sütunlu cadde, bazilikalar ve surlar · Harpy Tomb · Nereid Monument · Inscribed Pillar (Xanthian Obelisk) · Pillar sarcophagus and rock tombs · Roman Theatre · Colonnaded street, basilicas and walls · Harpyiengrab · Nereidenmonument · Inschriftenpfeiler (Xanthos-Stele) · Pfeilersarkophag und Felsgräber · Römisches Theater · Säulenstraße, Basiliken und Mauern · Гробница гарпий · Нереидный памятник · Надписанный столб (Ксанфский обелиск) · Саркофаг на столбе и скальные гробницы · Римский театр · Колоннадная улица, базилики и стены · ハルピュイアの墓 · ネレイデスの記念碑 · 碑文柱（クサントスのオベリスク） · 柱上の石棺と岩窟墓 · ローマ劇場 · 列柱道路、バシリカ、城壁",
   "langs": [
    "tr",
    "en",
@@ -2917,6 +2940,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "発掘の開始"
    }
   ],
+  "keywords": "Anıtsal Çeşme (Nymphaeum) · Kara Surları ve Ana Kapı · Sütunlu Cadde ve Ticaret Agorası · Side Tiyatrosu · Side Müzesi (Agora Hamamı) · Apollon ve Athena Tapınakları · Monumental Fountain (Nymphaeum) · Land Walls and Main Gate · Colonnaded Street and Commercial Agora · The Theatre of Side · Side Museum (Agora Baths) · Temples of Apollo and Athena · Monumentalbrunnen (Nymphäum) · Landmauern und Haupttor · Säulenstraße und Handelsagora · Das Theater von Side · Museum von Side (Agorathermen) · Tempel des Apollon und der Athena · Монументальный фонтан (нимфей) · Сухопутные стены и главные ворота · Улица с колоннадами и торговая агора · Театр Сиде · Музей Сиде (Агорные бани) · Храмы Аполлона и Афины · 記念噴水（ニンファイオン） · 陸側の城壁と主門 · 列柱の通りと商業アゴラ · シデの劇場 · シデ博物館（アゴラ浴場） · アポロンとアテナの神殿",
   "langs": [
    "tr",
    "en",
@@ -3037,6 +3061,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ギュリュク山の山頂"
    }
   ],
+  "keywords": "Tiyatro · Odeon (Bouleuterion) · Hadrianus Kapısı ve Artemis Tapınağı · Zeus Solymeus Tapınağı · Nekropol ve Lahitler · Alketas Mezarı · Theatre · Hadrian's Gate and the Temple of Artemis · Temple of Zeus Solymeus · Necropolis and Sarcophagi · Tomb of Alcetas · Theater · Odeion (Bouleuterion) · Hadrianstor und Artemistempel · Tempel des Zeus Solymeus · Nekropole und Sarkophage · Grab des Alketas · Театр · Одеон (булевтерий) · Ворота Адриана и храм Артемиды · Храм Зевса Солимея · Некрополь и саркофаги · Гробница Алкеты · 劇場 · オデオン（ブレウテリオン） · ハドリアヌスの門とアルテミス神殿 · ゼウス・ソリュメウス神殿 · 墓地と石棺 · アルケタスの墓",
   "langs": [
    "tr",
    "en",
@@ -3159,6 +3184,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ユネスコ世界遺産暫定リスト記載"
    }
   ],
+  "keywords": "Hellenistik Kapı ve Plancia Magna Avlusu · Sütunlu Cadde ve Kestros Çeşmesi · Agora · Stadyum · Tiyatro · Bazilikalar · Hellenistic Gate and Plancia Magna's Courtyard · Colonnaded Street and Kestros Fountain · Stadium · Theatre · Basilicas · Hellenistisches Tor und Hof der Plancia Magna · Säulenstraße und Kestros-Brunnen · Stadion · Theater · Basiliken · Эллинистические ворота и двор Планции Магны · Колоннадная улица и фонтан Кестроса · Агора · Стадион · Театр · Базилики · ヘレニズム時代の城門とプランキア・マグナの中庭 · 列柱道路とケストロスの噴水 · アゴラ · 競技場 · 劇場 · バシリカ",
   "langs": [
    "tr",
    "en",
@@ -3282,6 +3308,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "聖人の遺骨がバーリへ運ばれた年"
    }
   ],
+  "keywords": "Myra Tiyatrosu · Deniz Nekropolü · Nehir Nekropolü · Aziz Nikolaos Kilisesi (Anıt Müzesi) · Andriake ve Likya Uygarlıkları Müzesi · Theatre of Myra · Sea Necropolis · River Necropolis · Church of St Nicholas (Memorial Museum) · Andriake and the Museum of Lycian Civilizations · Theater von Myra · Meeres-Nekropole · Fluss-Nekropole · Nikolauskirche (Gedenkmuseum) · Andriake und das Museum der Lykischen Zivilisationen · Театр Миры · Морской некрополь · Речной некрополь · Церковь Святого Николая (Мемориальный музей) · Андриаке и Музей ликийских цивилизаций · ミラの劇場 · 海の墓地 · 川の墓地 · 聖ニコラオス教会（記念博物館） · アンドリアケとリュキア文明博物館",
   "langs": [
    "tr",
    "en",
@@ -3403,6 +3430,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "時代ごとの人口"
    }
   ],
+  "keywords": "Antoninler Çeşmesi · Üst Agora · Sagalassos Tiyatrosu · Kuzeybatı Heroon · Roma Hamamları · Burdur Müzesi · The Antonine Fountain · The Upper Agora · The Theatre of Sagalassos · The Northwestern Heroon · The Roman Baths · The Burdur Museum · Der Antoninenbrunnen · Die Obere Agora · Das Theater von Sagalassos · Das Nordwest-Heroon · Die römischen Thermen · Das Museum von Burdur · Фонтан Антонинов · Верхняя агора · Театр Сагалассоса · Северо-западный героон · Римские бани · Музей Бурдура · アントニヌス泉 · 上アゴラ · サガラッソスの劇場 · 北西の英雄廟 · ローマ浴場 · ブルドゥル博物館",
   "langs": [
    "tr",
    "en",
@@ -3525,6 +3553,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "浴場建築の数"
    }
   ],
+  "keywords": "Büyük Hamam ve Gymnasium · Tiyatro · Stadion · Odeon ve Aşağı Agora · Peristil Ev ve Mozaikler · The Great Bath and Gymnasium · The Theatre · The Stadium · The Odeon and Lower Agora · The Peristyle House and Mosaics · Die Große Therme und das Gymnasion · Das Theater · Das Stadion · Das Odeion und die Untere Agora · Das Peristylhaus und die Mosaiken · Большие бани и гимнасий · Театр · Стадион · Одеон и Нижняя агора · Дом с перистилем и мозаики · 大浴場とギュムナシオン · 劇場 · 競技場 · オデイオンと下のアゴラ · ペリスタイルの家とモザイク",
   "langs": [
    "tr",
    "en",
@@ -3647,6 +3676,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "劇場の客席(30段+15段)"
    }
   ],
+  "keywords": "Tiyatro · Stadion ve Hamam · Tepedeki Tapınaklar · Akropol, Agora ve Sarnıçlar · Oluk Köprüsü · The Theatre · The Stadium and Bath · The Hilltop Temples · The Acropolis, Agora and Cisterns · The Oluk Bridge · Das Theater · Das Stadion und das Bad · Die Gipfeltempel · Die Akropolis, die Agora und die Zisternen · Die Oluk-Brücke · Театр · Стадион и баня · Храмы на вершине холма · Акрополь, агора и цистерны · Мост Олук · 劇場 · 競技場と浴場 · 丘上の神殿 · アクロポリス、アゴラ、貯水槽 · オルク橋",
   "langs": [
    "tr",
    "en",
@@ -3770,6 +3800,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "劇場の座席数"
    }
   ],
+  "keywords": "Hadrianus Kapısı ve Ana Cadde · Tiyatro · Roma Su Kemeri · Tetragon Agora · Domitianus Agorası · Üç Liman · Hadrian's Gate & the Main Street · Theatre · Roman Aqueduct · Tetragonal Agora · Domitian's Agora · The Three Harbours · Hadrianstor & Hauptstraße · Theater · Römisches Aquädukt · Viereckige Agora · Agora des Domitian · Die drei Häfen · Ворота Адриана и главная улица · Театр · Римский акведук · Четырёхугольная агора · Агора Домициана · Три гавани · ハドリアヌスの門と大通り · 劇場 · ローマ時代の水道橋 · 四角形のアゴラ · ドミティアヌスのアゴラ · 三つの港",
   "langs": [
    "tr",
    "en",
@@ -3893,6 +3924,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "劇場の直径"
    }
   ],
+  "keywords": "Odeon · Tiyatro · Büyük Hamam ve Palaestra · Nekropol · Akropolis ve Anamur Burnu · Theatre · Large Bath & Palaestra · Necropolis · Acropolis & Cape Anamur · Theater · Große Therme & Palästra · Nekropole · Akropolis & Kap Anamur · Одеон · Театр · Большие бани и палестра · Некрополь · Акрополь и мыс Анамур · オデイオン · 劇場 · 大浴場とパライストラ · 墓地 · アクロポリスとアナムル岬",
   "langs": [
    "tr",
    "en",
@@ -4015,6 +4047,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ローマ都市の面積"
    }
   ],
+  "keywords": "Zafer Takı · Sütunlu Cadde · Anavarza Kalesi · Kent Surları ve Batı Kapısı · Tiyatro, Stadyum ve Arena · The Triumphal Arch · The Colonnaded Street · Anavarza Castle · City Walls and the West Gate · Theatre, Stadium and Arena · Der Triumphbogen · Die Säulenstraße · Burg von Anavarza · Stadtmauern und Westtor · Theater, Stadion und Arena · Триумфальная арка · Колоннадная улица · Замок Анаварза · Городские стены и Западные ворота · Театр, стадион и арена · 凱旋門 · 列柱道路 · アナヴァルザ城 · 城壁と西門 · 劇場、競技場、闘技場",
   "langs": [
    "tr",
    "en",
@@ -4136,6 +4169,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "平原からの丘の高さ"
    }
   ],
+  "keywords": "Doğu Höyüğü ve Kuzey Koruma Çatısı · Güney Alanı · Konya Arkeoloji Müzesi · Anadolu Medeniyetleri Müzesi · East Mound and the North Shelter · South Area · Konya Archaeological Museum · Museum of Anatolian Civilizations · Osthügel und Nordschutzdach · Südbereich · Archäologisches Museum Konya · Museum für Anatolische Zivilisationen · Восточный курган и Северный навес · Южный участок · Археологический музей Коньи · Музей анатолийских цивилизаций · 東の丘と北の保護屋根 · 南地区 · コンヤ考古学博物館 · アナトリア文明博物館",
   "langs": [
    "tr",
    "en",
@@ -4256,6 +4290,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "楔形文字の粘土板と断片"
    }
   ],
+  "keywords": "Aslanlı Kapı · Yerkapı ve Sfenksli Kapı · Kral Kapısı · Büyük Tapınak · Hiyeroglif Odası (Güney Kale) · Yazılıkaya · Lion Gate · Yerkapı and the Sphinx Gate · King's Gate · Great Temple · Hieroglyph Chamber (Südburg) · Löwentor · Yerkapı und das Sphingentor · Königstor · Großer Tempel · Hieroglyphenkammer (Südburg) · Львиные ворота · Йеркапы и Сфинксовы ворота · Царские ворота · Великий храм · Иероглифическая камера (Зюдбург) · Язылыкая · 獅子門 · イェルカプとスフィンクス門 · 王の門 · 大神殿 · ヒエログリフの間（ズュートブルク） · ヤズルカヤ",
   "langs": [
    "tr",
    "en",
@@ -4378,6 +4413,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ギョレメの修道生活"
    }
   ],
+  "keywords": "Göreme Açık Hava Müzesi · Karanlık Kilise · Paşabağları (Rahipler Vadisi) · Zelve Ören Yeri · Uçhisar Kalesi · Kızılçukur, Güllüdere ve Diğer Vadiler · Göreme Open-Air Museum · The Dark Church (Karanlık Kilise) · Paşabağ (Monks Valley) · Zelve · Uçhisar Castle · Red, Rose and Other Valleys · Freilichtmuseum Göreme · Die Dunkle Kirche (Karanlık Kilise) · Paşabağ (Mönchstal) · Burg von Uçhisar · Rotes Tal, Rosental und weitere Täler · Музей под открытым небом в Гёреме · Тёмная церковь (Каранлык Килисе) · Пашабаг (Долина монахов) · Зельве · Замок Учхисар · Красная, Розовая и другие долины · ギョレメ野外博物館 · 暗闇教会（カランルク教会） · パシャバー（修道士の谷） · ゼルヴェ · ウチヒサル城 · 赤の谷、バラの谷ほか",
   "langs": [
    "tr",
    "en",
@@ -4497,6 +4533,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "推定の収容人数"
    }
   ],
+  "keywords": "Sürgü Taşları · Havalandırma Bacaları ve Kuyular · Haç Planlı Kilise · Okul Olarak Anılan Oda · Mutfaklar, Ahırlar ve Şırahane · Aziz Theodoros Kilisesi (Üzümlü Kilise) · Rolling Stone Doors · Ventilation Shafts and Wells · The Cross-Shaped Church · The So-Called School · Kitchens, Stables and Wine Press · Church of St Theodore (Üzümlü Church) · Rollsteintüren · Lüftungsschächte und Brunnen · Die kreuzförmige Kirche · Die sogenannte Schule · Küchen, Ställe und Kelter · Kirche des Heiligen Theodor (Üzümlü-Kirche) · Катящиеся каменные двери · Вентиляционные шахты и колодцы · Церковь с планом в форме креста · Так называемая школа · Кухни, стойла и давильня · Церковь Святого Феодора (церковь Юзюмлю) · 転がし石の扉 · 通気孔と井戸 · 十字形の教会 · いわゆる学校 · 台所、家畜小屋、ワイン搾り場 · 聖テオドロス教会（ユズュムリュ教会）",
   "langs": [
    "tr",
    "en",
@@ -4617,6 +4654,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "アレクサンドロスがゴルディオンに到着"
    }
   ],
+  "keywords": "Midas Tümülüsü (Tümülüs MM) · Ahşap Mezar Odası · Kale Höyüğü ve Erken Frig Kapısı · Megaron Çakıl Mozaiği · Büyük Tümülüs Buluntuları · The Midas Mound (Tumulus MM) · The Wooden Tomb Chamber · The Citadel Mound and the Early Phrygian Gate · The Megaron Pebble Mosaic · Finds from the Great Tumulus · Der Midas-Hügel (Tumulus MM) · Die hölzerne Grabkammer · Der Zitadellenhügel und das frühphrygische Tor · Das Kieselmosaik des Megarons · Funde aus dem Großen Tumulus · Курган Мидаса (курган MM) · Деревянная погребальная камера · Холм цитадели и раннефригийские ворота · Галечная мозаика мегарона · Находки из Большого кургана · ミダスの墳丘（墳丘墓MM） · 木造の墓室 · 城塞の丘と初期フリュギアの門 · メガロンの小石モザイク · 大墳丘の出土品",
   "langs": [
    "tr",
    "en",
@@ -4739,6 +4777,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "スフィンクス門"
    }
   ],
+  "keywords": "Sfenksli Kapı · Çift Başlı Kartal Kabartması · Ortostat Kabartmaları · Hatti Kral Mezarları · Alacahöyük Müzesi · The Sphinx Gate · The Double-Headed Eagle Relief · The Orthostat Reliefs · The Hattian Royal Tombs · The Alacahöyük Museum · Das Sphinxtor · Das Relief des doppelköpfigen Adlers · Die Orthostatenreliefs · Die hattischen Königsgräber · Das Museum von Alacahöyük · Ворота со сфинксами · Рельеф с двуглавым орлом · Рельефы-ортостаты · Царские гробницы хаттов · Музей Аладжахёюка · スフィンクス門 · 双頭の鷲のレリーフ · オルソスタット・レリーフ · ハッティ人の王墓 · アラジャホユック博物館",
   "langs": [
    "tr",
    "en",
@@ -4859,6 +4898,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "門（モスク3、病院1）"
    }
   ],
+  "keywords": "Kuzey Taçkapısı · Darüşşifa Taçkapısı · Cami ve Darüşşifa Kütlesi · Divriği Kalesi · North Portal · Hospital Portal · The Mosque and Hospital Block · Divriği Citadel · Nordportal · Hospitalportal · Der Block aus Moschee und Hospital · Die Burg von Divriği · Северный портал · Портал больницы · Блок мечети и больницы · Цитадель Дивриги · 北門 · 病院の門 · モスクと病院の一体の建物 · ディヴリイ城塞",
   "langs": [
    "tr",
    "en",
@@ -4977,6 +5017,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "博物館になった年"
    }
   ],
+  "keywords": "Yeşil Kubbe (Kubbe-i Hadrâ) · Huzur-ı Pîr ve Sandukalar · Avlu, Şadırvan ve Derviş Hücreleri · Mevlana Kültür Merkezi · The Green Dome (Kubbe-i Hadra) · The Huzur-i Pir and the Cenotaphs · The Courtyard, Fountain and Dervish Cells · Mevlana Cultural Centre · Die Grüne Kuppel (Kubbe-i Hadra) · Huzur-i Pir und die Kenotaphe · Hof, Brunnen und Derwischzellen · Mevlana-Kulturzentrum · Зелёный купол (Кубба-и Хадра) · Хузур-и Пир и кенотафы · Двор, фонтан и кельи дервишей · Культурный центр Мевляны · 緑のドーム（クッベ・イ・ハドラー） · フズル・ピールと棺 · 中庭、泉水、修行僧の個室 · メヴラーナ文化センター",
   "langs": [
    "tr",
    "en",
@@ -5097,6 +5138,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "AD建造物の内径"
    }
   ],
+  "keywords": "AB Yapısı · T Sütunlu Yapılar · Leopar Heykeli · Structure AB · Buildings with T-Pillars · Leopard Statue · Bau AB · Bauten mit T-Pfeilern · Leopardenstatue · Постройка AB · Постройки с Т-образными столбами · Статуя леопарда · AB建造物 · T字柱をもつ建物 · ヒョウの像",
   "langs": [
    "tr",
    "en",
@@ -5217,6 +5259,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "体系的な発掘の開始"
    }
   ],
+  "keywords": "Eski Saray ve Warşama Sarayı · Erken Tunç Çağı sarayı · Karum: tüccar mahallesi · Evlerin altındaki mezarlar · Çivi yazılı tabletler · Kayseri Arkeoloji Müzesi ve Anadolu Medeniyetleri Müzesi · The Old Palace and the Warshama Palace · The Early Bronze Age palace · The karum: the merchants' quarter · Graves beneath the houses · The cuneiform tablets · Kayseri Archaeology Museum and the Museum of Anatolian Civilizations · Der Alte Palast und der Warschama-Palast · Der frühbronzezeitliche Palast · Das Karum: das Kaufmannsviertel · Gräber unter den Häusern · Die Keilschrifttafeln · Archäologisches Museum Kayseri und Museum für Anatolische Zivilisationen · Старый дворец и дворец Уаршама · Дворец раннего бронзового века · Карум: квартал купцов · Погребения под домами · Клинописные таблички · Археологический музей Кайсери и Музей анатолийских цивилизаций · 旧宮殿とワルシャマ宮殿 · 前期青銅器時代の宮殿 · カルム：商人たちの居住区 · 住居の下の墓 · 楔形文字の粘土板 · カイセリ考古学博物館とアナトリア文明博物館",
   "langs": [
    "tr",
    "en",
@@ -5339,6 +5382,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "内城壁で囲まれた範囲"
    }
   ],
+  "keywords": "İç ve dış sur hattı · Hisar Kapısı, Dış Kapı ve Parmak Kapısı · Akkale ve Şark Kulesi · Zindan Kule burçları · Alaeddin Camii · Kale içi sokaklar ve Ankara evleri · The inner and outer wall circuits · The Hisar Gate, the Outer Gate and the Parmak Gate · Akkale and the Şark Tower · The Dungeon Tower bastions · The Alaeddin Mosque · The lanes and old Ankara houses · Der innere und der äußere Mauerring · Das Hisar-Tor, das Äußere Tor und das Parmak-Tor · Akkale und der Şark-Turm · Die Bastionen des Kerkerturms · Die Alaeddin-Moschee · Die Gassen und alten Ankaraner Häuser · Внутреннее и внешнее кольца стен · Ворота Хисар, Внешние ворота и ворота Пармак · Аккале и башня Шарк · Бастионы Башни темницы · Мечеть Алаэддина · Улочки и старые анкарские дома · 内城壁と外城壁 · ヒサル門、外門、パルマク門 · アッカレとシャルク塔 · 地下牢の塔の稜堡 · アラエッディン・モスク · 路地と古いアンカラの家々",
   "langs": [
    "tr",
    "en",
@@ -5460,6 +5504,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "博物館として開館"
    }
   ],
+  "keywords": "Hacı Bektaş Veli Türbesi ve Pir Evi · Kırklar Meydanı · Balım Sultan Türbesi ve Dut Ağacı · Aslanlı Çeşme · Meydan Evi ve Aşevi · Üçler Çeşmesi · Haji Bektash Veli Tomb and the Pir Evi · Balım Sultan Tomb and the Mulberry · Lion Fountain (Aslanlı Çeşme) · Meydan Evi and the Kitchen · Üçler Fountain · Grabmal Hacı Bektaş Velis und das Pir Evi · Balım-Sultan-Grab und Maulbeerbaum · Löwenbrunnen (Aslanlı Çeşme) · Meydan Evi und Küche · Üçler-Brunnen · Гробница Хаджи Бекташа Вели и Пир Эви · Кыркляр Мейданы · Гробница Балым Султана и шелковица · Львиный фонтан (Аслану чешме) · Мейдан Эви и кухня · Фонтан Юджлер · ハジュ・ベクタシュ・ヴェリ廟とピル・エヴィ · クルクラル広場（四十人の広場） · バルム・スルタン廟と桑の木 · ライオンの泉（アスランル・チェシュメ） · メイダン・エヴィと炊事場 · ユチレル（三人）の泉",
   "langs": [
    "tr",
    "en",
@@ -5581,6 +5626,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "丘の面積"
    }
   ],
+  "keywords": "Yapı A: Yılanlı Dikilitaşlar · Yapı B: Tilkiler Çemberi · Yapı C: İç İçe Halkalar · Yapı D: İnsan Biçimli Dikilitaşlar · Evler ve Yağmur Suyu Çukurları · Kireçtaşı Platosu ve Taş Ocakları · Enclosure A: The Snake Pillars · Enclosure B: The Circle of Foxes · Enclosure C: Rings within Rings · Enclosure D: The Human-like Pillars · Houses and Rainwater Cisterns · The Limestone Plateau and Quarries · Anlage A: Die Schlangenpfeiler · Anlage B: Der Kreis der Füchse · Anlage C: Ringe in Ringen · Anlage D: Die menschenähnlichen Pfeiler · Häuser und Regenwasserzisternen · Das Kalksteinplateau und die Steinbrüche · Постройка A: столбы со змеями · Постройка B: круг лис · Постройка C: кольца в кольцах · Постройка D: человекоподобные столбы · Дома и цистерны для дождевой воды · Известняковое плато и каменоломни · 囲いA：蛇の石柱 · 囲いB：キツネの円環 · 囲いC：輪のなかの輪 · 囲いD：人の姿に似た石柱 · 住居と雨水の貯水槽 · 石灰岩の台地と採石場",
   "langs": [
    "tr",
    "en",
@@ -5701,6 +5747,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "墳丘の高さ"
    }
   ],
+  "keywords": "Tümülüs ve Doğu Terası · Batı Terası ve Aslan Horoskopu · Arsameia (Eski Kâhta) · Karakuş Tümülüsü · Cendere (Severus) Köprüsü · The Tumulus and East Terrace · The West Terrace and Lion Horoscope · Karakuş Tumulus · Cendere (Severan) Bridge · Der Hügel und die Ostterrasse · Die Westterrasse und das Löwenhoroskop · Grabhügel Karakuş · Cendere-Brücke (Severerbrücke) · Курган и Восточная терраса · Западная терраса и «Гороскоп льва» · Арсамея (Эски-Кяхта) · Курган Каракуш · Мост Чендере (Септимия Севера) · 墳丘と東のテラス · 西のテラスと獅子の星位図 · アルサメイア（エスキ・キャフタ） · カラクシュ墳丘墓 · ジェンデレ橋（セウェルス橋）",
   "langs": [
    "tr",
    "en",
@@ -5820,6 +5867,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "蜂の巣型住居が保護地区に指定"
    }
   ],
+  "keywords": "Harran Ulu Camii · Harran Okulu (\"İlk İslam Üniversitesi\") · Harran Kalesi · Şehir Surları · Kümbet Evleri · Harran Great Mosque · The Harran School (\"First Islamic University\") · Harran Castle · The City Walls · The Beehive Houses · Große Moschee von Harran · Die Schule von Harran („Erste islamische Universität“) · Burg von Harran · Die Stadtmauern · Die Bienenkorbhäuser · Большая мечеть Харрана · Школа Харрана («первый исламский университет») · Крепость Харрана · Городские стены · Дома-ульи · ハッラン大モスク · ハッランの学院（「最初のイスラーム大学」） · ハッラン城 · 城壁 · 蜂の巣型住居",
   "langs": [
    "tr",
    "en",
@@ -5939,6 +5987,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "モザイクの面積"
    }
   ],
+  "keywords": "Çingene Kızı Mozaiği · Okeanos ve Tethys Mozaiği · Poseidon Villası ve Dionysos'un Zaferi · Daidalos, İkaros ve Pasiphae · Mars Heykeli · The Gypsy Girl Mosaic · The Oceanus and Tethys Mosaic · The House of Poseidon and the Triumph of Dionysus · Daedalus, Icarus and Pasiphae · The Statue of Mars · Das Mosaik des Zeugma-Mädchens · Das Mosaik von Okeanos und Tethys · Das Haus des Poseidon und der Triumph des Dionysos · Daidalos, Ikaros und Pasiphae · Die Statue des Mars · Мозаика «Цыганка» · Мозаика «Океан и Тетис» · Дом Посейдона и «Триумф Диониса» · Дедал, Икар и Пасифая · Статуя Марса · ジプシーの少女のモザイク · オーケアノスとテーテュースのモザイク · ポセイドンの家とディオニュソスの凱旋 · ダイダロス、イカロス、パシパエ · マルス像",
   "langs": [
    "tr",
    "en",
@@ -6061,6 +6110,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "主要な城門：ダー、ウルファ、マルディン、イェニ"
    }
   ],
+  "keywords": "Dağ Kapı (Harput Kapısı) · Yedi Kardeş Burcu · Nur Burcu · Keçi Burcu · Hevsel Bahçeleri · On Gözlü Köprü · İçkale ve Amida Höyük · Dağ Kapı (Harput Gate) · Yedi Kardeş Bastion (Seven Brothers) · Nur Bastion · Keçi Bastion (Goat Tower) · Hevsel Gardens · Ten-Eyed Bridge · Inner Fortress and Amida Mound · Dağ Kapı (Harput-Tor) · Yedi-Kardeş-Bastion (Sieben Brüder) · Nur-Bastion · Keçi-Bastion (Ziegenturm) · Hevsel-Gärten · Zehnbogenbrücke · Innere Festung und Amida-Hügel · Даг Капы (ворота Харпут) · Бастион Йеди Кардеш (Семь братьев) · Бастион Нур · Бастион Кечи (Козья башня) · Сады Хевсель · Мост о десяти арках · Внутренняя крепость и холм Амида · ダー門（ハルプト門） · イェディ・カルデシュ稜堡（七兄弟） · ヌール稜堡 · ケチ稜堡（山羊の塔） · ヘヴセル庭園 · 十眼橋 · 内城とアミダ丘",
   "langs": [
    "tr",
    "en",
@@ -6182,6 +6232,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "都市保存地区"
    }
   ],
+  "keywords": "Mardin Ulu Camii · Zinciriye (Sultan İsa) Medresesi · Kasımiye Medresesi · Deyrulzafaran (Mor Hananyo) Manastırı · Taş evler ve çarşı sokakları · Mardin Great Mosque · Zinciriye (Sultan Isa) Madrasa · Kasımiye Madrasa · Deyrulzafaran (Mor Hananyo) Monastery · Stone houses and bazaar lanes · Große Moschee von Mardin · Zinciriye-Medrese (Sultan Isa) · Kasımiye-Medrese · Kloster Deyrulzafaran (Mor Hananyo) · Steinhäuser und Basargassen · Великая мечеть Мардина · Медресе Зинджирийе (Султан Иса) · Медресе Касымийе · Монастырь Дейрулзафаран (Мор Хананьо) · Каменные дома и базарные улочки · マルディン大モスク · ジンジリエ（スルタン・イサ）・メドレセ · カスムィエ・メドレセ · デイルルザファラン（モル・ハナニョ）修道院 · 石造りの家とバザールの路地",
   "langs": [
    "tr",
    "en",
@@ -6302,6 +6353,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ダラの戦い"
    }
   ],
+  "keywords": "Dara Surları ve Kapıları · Kayaya Oyulmuş Sarnıçlar · Nekropol ve Büyük Galeri Mezarı · Agora ve Sütunlu Cadde · Büyük Kilise ve Vaftiz Havuzu · The Walls and Gates of Dara · Rock-cut Cisterns · The Necropolis and the Great Gallery Grave · The Agora and Colonnaded Street · The Great Church and Baptismal Basin · Die Mauern und Tore von Dara · Felszisternen · Die Nekropole und das Große Galeriegrab · Die Agora und die Säulenstraße · Die Große Kirche und das Taufbecken · Стены и ворота Дары · Скальные цистерны · Некрополь и Большая галерейная гробница · Агора и колоннадная улица · Большая церковь и купель · ダラの城壁と城門 · 岩を掘った貯水槽 · ネクロポリスと大回廊墓 · アゴラと列柱道路 · 大聖堂と洗礼盤",
   "langs": [
    "tr",
    "en",
@@ -6423,6 +6475,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "救済発掘"
    }
   ],
+  "keywords": "Akropol ve Kommagene Sarayı · Roma Kenti, Surlar ve Su Kemeri · Atatürk Baraj Gölü · Yeni Samsat · Adıyaman Müzesi · The Acropolis and Commagene Palace · The Roman City, Walls and Aqueduct · Atatürk Reservoir · New Samsat · Adıyaman Museum · Die Akropolis und der Palast von Kommagene · Die römische Stadt, Mauern und Aquädukt · Atatürk-Stausee · Neu-Samsat · Museum von Adıyaman · Акрополь и дворец Коммагены · Римский город, стены и акведук · Водохранилище Ататюрка · Новый Самсат · Музей Адыямана · アクロポリスとコマゲネの宮殿 · ローマ都市、城壁と水道橋 · アタテュルク・ダム湖 · 新サムサット · アドゥヤマン博物館",
   "langs": [
    "tr",
    "en",
@@ -6543,6 +6596,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "円柱の高さ"
    }
   ],
+  "keywords": "Tümülüs · Kartal Sütunu · Boğa ve Aslan Sütunları · Tokalaşma Steli (Dexiosis) · Cendere (Septimius Severus) Köprüsü · Arsameia · The Tumulus · The Eagle Column · The Bull and Lion Columns · The Handshake Stele (Dexiosis) · The Cendere (Septimius Severus) Bridge · Der Tumulus · Die Adlersäule · Die Stier- und Löwensäulen · Die Handschlag-Stele (Dexiosis) · Die Cendere-Brücke (Septimius-Severus-Brücke) · Курган · Колонна с орлом · Колонны с быком и львом · Стела с рукопожатием (дексиосис) · Мост Джендере (Септимия Севера) · Арсамея · 古墳（墳丘） · 鷲の円柱 · 雄牛とライオンの円柱 · 握手の石碑（デクシオシス） · ジェンデレ橋（セプティミウス・セウェルス橋） · アルサメイア",
   "langs": [
    "tr",
    "en",
@@ -6664,6 +6718,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "世界遺産の範囲"
    }
   ],
+  "keywords": "Ani Katedrali (Fethiye Camii) · Tigran Honents Kilisesi · Kurtarıcı (Amenaprgiç) Kilisesi · Ebu'l-Menuçehr Camii · Surlar ve Aslanlı Kapı · Gagik Kilisesi (Aziz Gregorios) · Ani Cathedral (Fethiye Mosque) · Church of St Gregory of Tigran Honents · Church of the Redeemer · Mosque of Manuchihr · City Walls and the Lion Gate · Church of St Gregory of King Gagik · Kathedrale von Ani (Fethiye-Moschee) · Gregorskirche des Tigran Honenz · Erlöserkirche · Manuchihr-Moschee · Stadtmauern und Löwentor · Gregorskirche des Königs Gagik · Собор Ани (мечеть Фетхие) · Церковь Святого Григория Тиграна Хоненца · Церковь Спасителя · Мечеть Манучихра · Городские стены и Львиные ворота · Церковь Святого Григория царя Гагика · アニ大聖堂（フェティイェ・モスク） · ティグラン・ホネンツの聖グリゴール教会 · 救世主教会 · マヌチフル・モスク · 城壁と獅子門 · ガギク王の聖グリゴール教会",
   "langs": [
    "tr",
    "en",
@@ -6785,6 +6840,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "内部の大きさ"
    }
   ],
+  "keywords": "Kutsal Haç Kilisesi · Dış Cephe Kabartmaları · Davut ile Golyat · Kral Gagik ve Kilise Modeli · İç Mekân ve Freskler · The Church of the Holy Cross · The Façade Reliefs · David and Goliath · King Gagik and the Church Model · The Interior and Frescoes · Die Heiligkreuzkirche · Die Fassadenreliefs · David und Goliath · König Gagik und das Kirchenmodell · Der Innenraum und die Fresken · Церковь Святого Креста · Рельефы фасадов · Давид и Голиаф · Царь Гагик и модель церкви · Интерьер и фрески · 聖十字架教会 · ファサードの浮き彫り · ダビデとゴリアテ · ガギク王と教会の模型 · 内部とフレスコ画",
   "langs": [
    "tr",
    "en",
@@ -6905,6 +6961,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "発掘開始"
    }
   ],
+  "keywords": "Haldi Tapınağı · İrmuşini Tapınağı · Saray · Depo Yapısı ve Küpler · Uçkale ve Surlar · Gugunaini Su Kanalı · The Temple of Haldi · The Temple of Irmuşini · The Palace · The Storage Building and Jars · The Uçkale and the Walls · The Gugunaini Canal · Der Haldi-Tempel · Der Irmuşini-Tempel · Der Palast · Das Magazingebäude und die Vorratsgefäße · Der Uçkale und die Mauern · Der Gugunaini-Kanal · Храм Хальди · Храм Ирмушини · Дворец · Складское здание и пифосы · Учкале и стены · Канал Гугунаини · ハルディ神殿 · イルムシニ神殿 · 宮殿 · 貯蔵施設と大甕 · ウチカレと城壁 · ググナイニ水路",
   "langs": [
    "tr",
    "en",
@@ -7023,6 +7080,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "敷地面積"
    }
   ],
+  "keywords": "Ana Kapı ve Birinci Avlu · Selamlık ve Divanhane · Harem ve Taçkapısı · Saray Mutfağı ve Hamam · Saray Camisi · Türbe · Main Gate and First Courtyard · Selamlık and Council Hall · The Harem and its Portal · Palace Kitchen and Bath · Palace Mosque · The Tomb · Haupttor und erster Hof · Selamlık und Ratssaal · Der Harem und sein Portal · Palastküche und Bad · Palastmoschee · Der Grabbau · Главные ворота и первый двор · Селямлык и зал совета · Гарем и его портал · Дворцовая кухня и баня · Дворцовая мечеть · Мавзолей (тюрбе) · 正門と第一中庭 · セラームルクと評議の間 · ハレムとその門 · 宮殿の厨房と浴場 · 宮殿のモスク · 墓廟",
   "langs": [
    "tr",
    "en",
@@ -7146,6 +7204,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "岩窟墓（うち王墓4基）"
    }
   ],
+  "keywords": "Sardur Burcu ve Asurca yazıtlar · Urartu kral mezarları · İç Kale: saray ve tapınak · Analı Kız (Hazine Kapısı) · Kserkses'in üç dilli yazıtı · Horhor Çeşmesi · Sardur Bastion and the Assyrian inscriptions · The Urartian royal tombs · The Inner Castle: palace and temple · Analı Kız (Treasury Gate) · Xerxes's trilingual inscription · The Horhor Fountain · Sardur-Bastion und die assyrischen Inschriften · Die urartäischen Königsgräber · Die Innere Burg: Palast und Tempel · Analı Kız (Schatztor) · Die dreisprachige Inschrift des Xerxes · Der Horhor-Brunnen · Бастион Сардура и ассирийские надписи · Урартские царские гробницы · Внутренний замок: дворец и храм · Аналы Кыз (Ворота сокровищницы) · Трёхъязычная надпись Ксеркса · Фонтан Хорхор · サルドゥル堡塁とアッシリア語碑文 · ウラルトゥの王墓 · 内城：宮殿と神殿 · アナリ・クズ（宝物庫の門） · クセルクセスの三言語碑文 · ホルホル泉",
   "langs": [
    "tr",
    "en",
@@ -7267,6 +7326,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "文化観光省の図面に記録された墓"
    }
   ],
+  "keywords": "Şahideli ve sandukalı mezar taşları · Akıt mezarlar · Ulu Kümbet (Usta Şâgird Kümbeti) · Hasan Padişah Kümbeti · Emir Bayındır Kümbeti ve Mescidi · Çifte Kümbetler · Shaft-and-sarcophagus tombstones · Akıt graves · Ulu Kümbet (Usta Şâgird Tomb) · Hasan Padişah Tomb · Emir Bayındır Tomb and Mosque · The Twin Tombs · Grabsteine mit Schaft und Sarkophag · Akıt-Gräber · Ulu Kümbet (Grabmal von Usta und Şâgird) · Grabmal des Hasan Padişah · Grabmal und Moschee des Emir Bayındır · Die Zwillingsgräber · Надгробия типа «столб и саркофаг» · Могилы акыт · Улу-Кюмбет (гробница Уста Шагирда) · Гробница Хасан-падишаха · Гробница и мечеть эмира Баиндыра · Двойные гробницы · 柱状碑付きの石棺の墓石 · アクトの墓 · ウル・キュンベト（ウスタ・シャーギルド廟） · ハサン・パディシャー廟 · エミール・バユンドゥル廟とモスク · 双子廟",
   "langs": [
    "tr",
    "en",
@@ -7388,6 +7448,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "旧市街の標高"
    }
   ],
+  "keywords": "Bayezid Kalesi · Eski Bayezid Camii · Ahmed-i Hani Türbesi · Saray Mezarlığı ve Mezarlık Mescidi · Ahmed-i Hani Kent Müzesi · Bayezid Castle · Old Bayezid Mosque · Tomb of Ahmed-i Hani · Palace Graveyard and Graveyard Masjid · Ahmed-i Hani City Museum · Burg Bayezid · Alte Bayezid-Moschee · Grab des Ahmed-i Hani · Palastfriedhof und Friedhofsmescit · Stadtmuseum Ahmed-i Hani · Крепость Баязид · Мечеть Старого Баязида · Мавзолей Ахмеда-и Хани · Дворцовое кладбище и кладбищенская мечеть · Городской музей Ахмеда-и Хани · バヤズット城 · 旧バヤズット・モスク · アフメド・ハニの墓 · 宮殿墓地と墓地のマスジド · アフメド・ハニ市立博物館",
   "langs": [
    "tr",
    "en",
@@ -7506,6 +7567,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "谷底からの高さ"
    }
   ],
+  "keywords": "Kaya Kilisesi · Şapeller ve Gizli Şapel · Balkonlu Keşiş Hücreleri · Mutfak, Kütüphane ve Avlu · Su Kemeri ve Ayazma · The Rock Church · The Chapels and the Hidden Chapel · The Balconied Monks' Cells · Kitchen, Library and Courtyard · Aqueduct and Holy Spring · Die Felsenkirche · Die Kapellen und die Verborgene Kapelle · Die Mönchszellen mit Balkonen · Küche, Bibliothek und Hof · Aquädukt und heilige Quelle · Скальная церковь · Часовни и Скрытая часовня · Кельи монахов с балконами · Кухня, библиотека и двор · Акведук и святой источник · 岩窟聖堂 · 礼拝堂と隠された礼拝堂 · バルコニーつきの修道士の庵室 · 台所、図書室、中庭 · 水道橋と聖なる泉",
   "langs": [
    "tr",
    "en",
@@ -7627,6 +7689,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "博物館として公開"
    }
   ],
+  "keywords": "Kapalı Haç Planlı Naos · Narteks Freskleri · Güney Giriş ve Kabartmalar · Çan Kulesi · Zemin Mozaiği · The Cross-in-Square Naos · The Narthex Frescoes · The South Entrance and Its Reliefs · The Bell Tower · The Mosaic Floor · Der Kreuzkuppel-Naos · Die Narthex-Fresken · Der Südeingang und seine Reliefs · Der Glockenturm · Der Mosaikboden · Наос «вписанного креста» · Фрески нартекса · Южный вход и его рельефы · Колокольня · Мозаичный пол · 十字式プランの身廊 · 玄関廊のフレスコ画 · 南の入口とレリーフ · 鐘楼 · 床のモザイク",
   "langs": [
    "tr",
    "en",
@@ -7750,6 +7813,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "城内の刑務所が使われた期間"
    }
   ],
+  "keywords": "İç kale ve kent surları · Tarihi Sinop Cezaevi Müzesi · Sabahattin Ali koğuşu · Sinop Müzesi · Inner citadel and city walls · Sinop Historical Prison Museum · The Sabahattin Ali cell · Sinop Museum · Innenzitadelle und Stadtmauern · Museum des Historischen Gefängnisses von Sinop · Die Zelle von Sabahattin Ali · Museum von Sinop · Внутренняя цитадель и городские стены · Музей исторической тюрьмы Синопа · Камера Сабахаттина Али · Музей Синопа · 内城と市壁 · シノップ歴史的刑務所博物館 · サバハッティン・アリの監房 · シノップ博物館",
   "langs": [
    "tr",
    "en",
@@ -7870,6 +7934,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "歴史地区：チャルシュ、クラン・キョイ、バーラル"
    }
   ],
+  "keywords": "Safranbolu evleri ve konakları · Eski Çarşı · Cinci Han · İzzet Mehmet Paşa Camii · Safranbolu Saat Kulesi · Safranbolu houses and mansions · The Old Bazaar · İzzet Mehmet Pasha Mosque · Safranbolu Clock Tower · Häuser und Herrenhäuser von Safranbolu · Der Alte Basar · İzzet-Mehmet-Pascha-Moschee · Uhrturm von Safranbolu · Дома и особняки Сафранболу · Старый базар · Джинджи-хан · Мечеть Иззет Мехмед-паши · Часовая башня Сафранболу · サフランボルの家屋と邸宅 · 旧バザール · ジンジ・ハン · イゼット・メフメト・パシャ・モスク · サフランボルの時計塔",
   "langs": [
    "tr",
    "en",
@@ -7992,6 +8057,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "岩のトンネルの階段の数"
    }
   ],
+  "keywords": "Harşena Kalesi (Yukarı Kale) · Kızlar Sarayı · 150 Basamaklı Kaya Tüneli · Pontus Kral Kaya Mezarları · Aynalı Mağara · Harşena Castle (Upper Castle) · The Maidens' Palace (Kızlar Sarayı) · The 150-Step Rock Tunnel · The Rock Tombs of the Pontic Kings · The Mirror Cave (Aynalı Mağara) · Harşena-Burg (Oberburg) · Der Mädchenpalast (Kızlar Sarayı) · Der Felstunnel mit 150 Stufen · Die Felsgräber der pontischen Könige · Die Spiegelhöhle (Aynalı Mağara) · Крепость Харшена (Верхняя крепость) · Дворец девушек (Кызлар-сарай) · Туннель в скале со 150 ступенями · Скальные гробницы понтийских царей · Пещера-зеркало (Айналы-Магара) · ハルシェナ城（上の城） · 乙女の宮殿（クズラル・サライ） · 150段の岩のトンネル · ポントス王の岩窟墓 · 鏡の洞窟（アイナル洞窟）",
   "langs": [
    "tr",
    "en",
@@ -8115,6 +8181,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "アミソスの財宝の発見"
    }
   ],
+  "keywords": "Amisos Tepesi ve Tümülüsler · Amisos Hazinesi · Amisos Mozaiği · Amisos Nekropolü · Amisos Hill and its Tumuli · The Amisos Treasure · The Amisos Mosaic · The Amisos Necropolis · Amisos-Hügel und seine Hügelgräber · Der Amisos-Schatz · Das Amisos-Mosaik · Die Nekropole von Amisos · Холм Амисос и его курганы · Клад Амисоса · Мозаика Амисоса · Некрополь Амисоса · アミソスの丘と墳丘墓 · アミソスの財宝 · アミソスのモザイク · アミソスの墓地",
   "langs": [
    "tr",
    "en",
@@ -8237,6 +8304,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "稜堡(ウィキペディアによる)"
    }
   ],
+  "keywords": "İç Kale ve Burçlar · Sarnıçlar, Zindan ve Kaçış Tünelleri · Bayraklı Sultan Türbesi · Kırk Kızlar Türbesi · Kale Seyir Terasları · Inner Castle and Bastions · Cisterns, Dungeon and Escape Tunnels · Bayraklı Sultan Tomb · Forty Girls Shrine (Kırk Kızlar) · Castle Viewing Terraces · Innenburg und Bastionen · Zisternen, Verlies und Fluchttunnel · Grab des Bayraklı Sultan · Schrein der vierzig Mädchen (Kırk Kızlar) · Aussichtsterrassen der Burg · Внутренний замок и бастионы · Цистерны, темница и потайные ходы · Гробница Байраклы Султан · Святыня Сорока девушек (Кырк Кызлар) · Обзорные террасы замка · 内城と稜堡 · 貯水槽、地下牢、脱出用トンネル · バイラクル・スルタン廟 · 四十人の娘の聖所(クルク・クズラル) · 城の展望テラス",
   "langs": [
    "tr",
    "en",
@@ -8360,6 +8428,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "隣り合う神殿：レト、アルテミス、アポロン"
    }
   ],
+  "keywords": "Leto, Artemis ve Apollon Tapınakları · Nymphaeum · Hellenistik Tiyatro · Üç Dilli Yazıt · Bizans Bazilikası · Temples of Leto, Artemis and Apollo · Hellenistic Theatre · The Trilingual Inscription · Byzantine Basilica · Tempel der Leto, der Artemis und des Apollon · Nymphäum · Hellenistisches Theater · Die dreisprachige Inschrift · Byzantinische Basilika · Храмы Лето, Артемиды и Аполлона · Нимфей · Эллинистический театр · Трёхъязычная надпись · Византийская базилика · レト、アルテミス、アポロンの神殿 · ニンフェウム · ヘレニズム期の劇場 · 三言語碑文 · ビザンツのバシリカ",
   "langs": [
    "tr",
    "en",
@@ -8484,6 +8553,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ハドリアヌス帝の訪問"
    }
   ],
+  "keywords": "Poligonal Sur ve Köprü · Roma Tiyatrosu · İyonik Tapınak · Likyarkhes Marcus Aurelius Arkhepolis Anıt Mezarı · Kaptan Eudemos Lahdi · Bizans Kiliseleri ve Piskoposluk Sarayı · Polygonal Wall and Bridge · Roman Theatre · Ionic Temple · Tomb of the Lyciarch Marcus Aurelius Archepolis · Sarcophagus of Captain Eudemos · Byzantine Churches and Bishop's Palace · Polygonalmauer und Brücke · Römisches Theater · Ionischer Tempel · Grab des Lykiarchen Marcus Aurelius Archepolis · Sarkophag des Kapitäns Eudemos · Byzantinische Kirchen und Bischofspalast · Полигональная стена и мост · Римский театр · Ионический храм · Гробница ликиарха Марка Аврелия Археполида · Саркофаг капитана Эвдема · Византийские церкви и дворец епископа · 多角形の城壁と橋 · ローマ劇場 · イオニア式神殿 · リュキア連邦長官マルクス・アウレリウス・アルケポリスの墓 · 船長エウデモスの石棺 · ビザンツの教会と司教の宮殿",
   "langs": [
    "tr",
    "en",
@@ -8607,6 +8677,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ローマ劇場の収容人数"
    }
   ],
+  "keywords": "Roma Tiyatrosu · Agora ve Bazilika · Roma Tapınağı · Kuzey Nekropolü ve Roma Yolu · Bizans Sarayı · Güney Liman yapıları · Roman Theatre · Agora and Basilica · Roman Temple · North Necropolis and Roman Road · Byzantine Palace · Southern Harbour Buildings · Römisches Theater · Agora und Basilika · Römischer Tempel · Nordnekropole und römische Straße · Byzantinischer Palast · Bauten am Südhafen · Римский театр · Агора и базилика · Римский храм · Северный некрополь и римская дорога · Византийский дворец · Здания южной гавани · ローマ劇場 · アゴラとバシリカ · ローマ神殿 · 北のネクロポリスとローマ街道 · ビザンツ宮殿 · 南の港の建物群",
   "langs": [
    "tr",
    "en",
@@ -8729,6 +8800,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "最初の考古学的発掘"
    }
   ],
+  "keywords": "Nysa Kütüphanesi · Tiyatro · Gerontikon (Bouleuterion) · Gymnasion · Stadyum, Tünel ve Köprüler · Agora ve Sütunlu Cadde · Library of Nysa · Theatre · Gymnasium · Stadium, Tunnel and Bridges · Agora and Colonnaded Street · Bibliothek von Nysa · Theater · Gerontikon (Buleuterion) · Stadion, Tunnel und Brücken · Agora und Säulenstraße · Библиотека Нисы · Театр · Геронтикон (булевтерий) · Гимнасий · Стадион, туннель и мосты · Агора и улица с колоннадой · ニュサの図書館 · 劇場 · ゲロンティコン（評議会場） · 体育場 · 競技場、トンネル、橋 · アゴラと列柱の通り",
   "langs": [
    "tr",
    "en",
@@ -8851,6 +8923,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "冷浴室のプール"
    }
   ],
+  "keywords": "Üç Gözler (Gymnasium) · Hamam-Gymnasium ve Soğukluk Havuzu · Mermer Cadde ve Agora · Seikilos Yazıtı · Bath-Gymnasium & Cold-Room Pool · Marble Street & Agora · The Seikilos Epitaph · Üç Gözler (Gymnasion) · Thermen-Gymnasion & Becken des Kaltbaderaums · Marmorstraße & Agora · Die Seikilos-Inschrift · Üç Gözler (гимнасий) · Банно-гимнасиальный комплекс и бассейн холодной комнаты · Мраморная улица и агора · Эпитафия Сейкила · ユチ・ギョズレル（ギュムナシオン） · 浴場とギュムナシオン、冷浴室のプール · 大理石の通りとアゴラ · セイキロスの墓碑",
   "langs": [
    "tr",
    "en",
@@ -8970,6 +9043,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "アゴラの面積"
    }
   ],
+  "keywords": "Artemis Leukophryene Tapınağı · Stadyum · Agora ve Propylon · Zeus Sosipolis Tapınağı · Temple of Artemis Leukophryene · Stadium · Agora & Propylon · Temple of Zeus Sosipolis · Tempel der Artemis Leukophryene · Stadion · Tempel des Zeus Sosipolis · Храм Артемиды Левкофрины · Стадион · Агора и пропилон · Храм Зевса Сосиполиса · アルテミス・レウコプリュエネ神殿 · 競技場 · アゴラとプロピュロン · ゼウス・ソシポリス神殿",
   "langs": [
    "tr",
    "en",
@@ -9092,6 +9166,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "城壁の全長"
    }
   ],
+  "keywords": "Apollon Isotimos Tapınağı · Dor Düzenli Tapınak (Artemis) · Helenistik Tiyatro · Bouleuterion · Doğu Hamamı · Kent Surları ve Nekropol · Temple of Apollo Isotimos · Doric Temple (Artemis) · Hellenistic Theatre · East Bath · City Walls & Necropolis · Tempel des Apollon Isotimos · Dorischer Tempel (Artemis) · Hellenistisches Theater · Ostbad · Stadtmauer & Nekropole · Храм Аполлона Изотима · Дорический храм (Артемиды) · Эллинистический театр · Булевтерий · Восточная баня · Городские стены и некрополь · アポロン・イソティモス神殿 · ドーリス式神殿（アルテミス） · ヘレニズム時代の劇場 · 評議会議場（ブーレウテリオン） · 東浴場 · 城壁と墓地",
   "langs": [
    "tr",
    "en",
@@ -9214,6 +9289,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "三層の市場建築の長さ"
    }
   ],
+  "keywords": "Üç katlı pazar yapısı · Roma su kemeri · Hellenistik tiyatro · The three-storey market building · The Roman aqueduct · The Hellenistic theatre · Die dreigeschossige Markthalle · Der römische Aquädukt · Das hellenistische Theater · Трёхэтажное здание рынка · Римский акведук · Эллинистический театр · 三層の市場建築 · ローマ時代の水道橋 · ヘレニズム時代の劇場",
   "langs": [
    "tr",
    "en",
@@ -9336,6 +9412,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "修復で調査された建築部材の数"
    }
   ],
+  "keywords": "Zeus Lepsynos Tapınağı · Kent surları ve yuvarlak kule · Tiyatro · Agora ve hamam · Temple of Zeus Lepsynos · City walls and the round tower · The theatre · The agora and bath · Tempel des Zeus Lepsynos · Stadtmauern und der runde Turm · Das Theater · Die Agora und das Bad · Храм Зевса Лепсина · Городские стены и круглая башня · Театр · Агора и баня · ゼウス・レプシュノス神殿 · 都市の城壁と円形の塔 · 劇場 · アゴラと浴場",
   "langs": [
    "tr",
    "en",
@@ -9457,6 +9534,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "発掘と研究の開始"
    }
   ],
+  "keywords": "Zeus Labraundos Tapınağı · Andron B (Mausollos) · Andron A (Idrieus) · Oikoi Yapısı · Örme Mezar · Kutsal Yol · Temple of Zeus Labraundos · Andron B (Maussollos) · Oikoi Building · Built Tomb · The Sacred Way · Tempel des Zeus Labraundos · Oikoi-Gebäude · Gebautes Grab · Die Heilige Straße · Храм Зевса Лабраундского · Андрон B (Мавсол) · Андрон A (Идрией) · Здание Ойкой · Сложенная гробница · Священная дорога · ゼウス・ラブラウンドスの神殿 · アンドロンB（マウソロス） · アンドロンA（イドリエウス） · オイコイの建物 · 石造りの墓 · 聖なる道",
   "langs": [
    "tr",
    "en",
@@ -9579,6 +9657,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ラトモス山（ベシュパルマク）"
    }
   ],
+  "keywords": "Athena Tapınağı · Endymion Kutsal Alanı · Hellenistik Kent Surları · Agora ve Bouleuterion · Göl Kalesi ve Kaya Mezarlar · Temple of Athena · Endymion Sanctuary · Hellenistic City Walls · Agora and Bouleuterion · Lake Castle and Rock-cut Tombs · Athenatempel · Endymion-Heiligtum · Hellenistische Stadtmauern · Agora und Buleuterion · Seeburg und Felsgräber · Храм Афины · Святилище Эндимиона · Эллинистические городские стены · Агора и булевтерий · Озёрная крепость и скальные гробницы · アテナ神殿 · エンデュミオン聖域 · ヘレニズム時代の城壁 · アゴラと評議会場 · 湖の城と岩窟墓",
   "langs": [
    "tr",
    "en",
@@ -9703,6 +9782,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "アクロポリスの中世の城"
    }
   ],
+  "keywords": "Bouleuterion · Artemis Astias Kutsal Alanı · Kayaya oyulmuş tiyatro · Akropol: bazilika ve ortaçağ kalesi · Bakdakhin Anıt Mezarı · Sanctuary of Artemis Astias · Rock-cut theatre · Acropolis: basilica and medieval castle · Bakdakhin Monumental Tomb · Buleuterion · Heiligtum der Artemis Astias · In den Fels gehauenes Theater · Akropolis: Basilika und mittelalterliche Burg · Monumentalgrab Bakdakhin · Булевтерий · Святилище Артемиды Астийской · Театр, вырубленный в скале · Акрополь: базилика и средневековая крепость · Монументальная гробница Бакдахин · 評議会場（ブーレウテリオン） · アルテミス・アスティアスの聖域 · 岩を刻んだ劇場 · アクロポリス：バシリカと中世の城 · バクダヒン記念墓",
   "langs": [
    "tr",
    "en",
@@ -9825,6 +9905,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ローマのアシア属州に編入"
    }
   ],
+  "keywords": "Kent surları · Bakıcak: Zeus Chrysaoreus Tapınağı · Roma köprüsü ve viyadüğü · Sunaklar ve yazıtlar · City walls · Bakıcak: Temple of Zeus Chrysaoreus · Roman bridge and viaduct · Altars and inscriptions · Stadtmauern · Bakıcak: Tempel des Zeus Chrysaoreus · Römische Brücke und Viadukt · Altäre und Inschriften · Городские стены · Бакыджак: храм Зевса Хрисаорея · Римский мост и виадук · Алтари и надписи · 城壁 · バクジャク:ゼウス・クリュサオレウスの神殿 · ローマ時代の橋と水道橋 · 祭壇と碑文",
   "langs": [
    "tr",
    "en",
@@ -9948,6 +10029,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "発掘の開始"
    }
   ],
+  "keywords": "Kaya Mezarları (Kral Mezarları) · Tiyatro · Liman Agorası ve Gümrük Yasası · Ölçüm Platformu · Kubbeli Kilise · Roma Hamamı · Rock Tombs (King's Tombs) · Theatre · Harbour Agora & Customs Law · Measuring Platform · Domed Church · Roman Baths · Felsgräber (Königsgräber) · Theater · Hafenagora & Zollgesetz · Messplattform · Kuppelkirche · Römische Bäder · Скальные гробницы (царские гробницы) · Театр · Гаванская агора и таможенный закон · Измерительная площадка · Купольная церковь · Римские бани · 岩窟墓(王の墓) · 劇場 · 港のアゴラと関税法 · 測定用の円形台 · ドーム教会 · ローマ浴場",
   "langs": [
    "tr",
    "en",
@@ -10070,6 +10152,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "知られている碑文"
    }
   ],
+  "keywords": "Tiyatro · Agora ve çevresi · Geniş Cadde (eski 'Stadyum') · Nekropol ve Hanedan Mezarları · Kent Surları · Theatre · Agora and surroundings · The Broad Avenue (the old 'Stadium') · Necropolis and Dynastic Tombs · City Walls · Theater · Agora und Umgebung · Die breite Straße (das frühere „Stadion“) · Nekropole und Dynastengräber · Stadtmauern · Театр · Агора и её окрестности · Широкая аллея (бывший «Стадион») · Некрополь и династические гробницы · Городские стены · 劇場 · アゴラとその周辺 · 広い大通り（かつての「競技場」） · ネクロポリスと王朝の墓 · 城壁",
   "langs": [
    "tr",
    "en",
@@ -10192,6 +10275,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "都市のテラスの標高"
    }
   ],
+  "keywords": "Likya Cepheli Kaya Mezarları · Şehir Kabartmalı Mezar · Alt Teras Mezar Grupları · Pınara Tiyatrosu · Lycian-Façade Rock Tombs · The Tomb with the City Relief · Tomb Groups on the Lower Terrace · The Theatre of Pinara · Felsgräber mit lykischer Fassade · Das Grab mit dem Stadtrelief · Grabgruppen auf der unteren Terrasse · Das Theater von Pinara · Скальные гробницы с ликийским фасадом · Гробница с изображением города · Группы гробниц на нижней террасе · Театр Пинары · リュキア式ファサードの岩窟墓 · 都市のレリーフがある墓 · 下のテラスの墓群 · ピナラの劇場",
   "langs": [
    "tr",
    "en",
@@ -10315,6 +10399,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "競技場の長さ"
    }
   ],
+  "keywords": "Bellerophon Mezarı · Kronos Tapınağı · Tiyatro ve Stadyum · Akropol, Mezarlar ve Ağa Kalesi · Hamamlar, Agora ve Çarşı · The Tomb of Bellerophon · The Temple of Kronos · The Theatre and the Stadium · The Acropolis, Tombs and the Ağa's Fort · Baths, Agora and Market · Das Bellerophon-Grab · Der Kronos-Tempel · Das Theater und das Stadion · Die Akropolis, die Gräber und die Festung des Ağa · Thermen, Agora und Markt · Гробница Беллерофонта · Храм Кроноса · Театр и стадион · Акрополь, гробницы и форт аги · Бани, агора и рынок · ベレロフォンの墓 · クロノス神殿 · 劇場と競技場 · アクロポリス、墓、アーの砦 · 浴場、アゴラ、市場",
   "langs": [
    "tr",
    "en",
@@ -10437,6 +10522,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "歩兵と騎兵(ストラボン)"
    }
   ],
+  "keywords": "Odeon (Bouleuterion) ve Medusa Mozaiği · Agora, Sütunlu Cadde ve Anıtsal Çeşme · Roma Hamamları · Stadyum · Tiyatro · Nekropol Yolu ve Gladyatör Kabartmaları · The Odeon (Bouleuterion) and the Medusa Mosaic · The Agora, Colonnaded Street and Monumental Fountain · The Roman Baths · The Stadium · The Theatre · The Necropolis Road and Gladiator Reliefs · Das Odeion (Buleuterion) und das Medusa-Mosaik · Die Agora, die Säulenstraße und der monumentale Brunnen · Die römischen Bäder · Das Stadion · Das Theater · Die Nekropolenstraße und die Gladiatorenreliefs · Одеон (булевтерий) и мозаика с Медузой · Агора, колоннада и монументальный фонтан · Римские бани · Стадион · Театр · Дорога некрополя и гладиаторские рельефы · オデオン(ブーレウテリオン)とメドゥーサのモザイク · アゴラ、列柱道路、記念噴水 · ローマ浴場 · スタディオン · 劇場 · 墓地の道と剣闘士のレリーフ",
   "langs": [
    "tr",
    "en",
@@ -10493,6 +10579,7 @@ window.ANATOLIA_SITES_DATA = [
   "summary_ja": null,
   "intro_ja": null,
   "stats_ja": null,
+  "keywords": "",
   "langs": [],
   "photos": 0,
   "featured": false
@@ -10543,6 +10630,7 @@ window.ANATOLIA_SITES_DATA = [
   "summary_ja": null,
   "intro_ja": null,
   "stats_ja": null,
+  "keywords": "",
   "langs": [],
   "photos": 0,
   "featured": false
@@ -10660,6 +10748,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "大バシリカ"
    }
   ],
+  "keywords": "Augustus Tapınağı · Büyük Bazilika (Aziz Pavlus Kilisesi) · Nymphaeum · Antik Tiyatro · Batı Kapısı ve Decumanus Maximus · Temple of Augustus · Great Basilica (St Paul's Church) · The Ancient Theatre · West Gate and Decumanus Maximus · Augustustempel · Große Basilika (Paulskirche) · Nymphäum · Das antike Theater · Westtor und Decumanus Maximus · Храм Августа · Большая базилика (церковь апостола Павла) · Нимфей · Античный театр · Западные ворота и Decumanus Maximus · アウグストゥス神殿 · 大バシリカ（聖パウロ教会） · ニンフェウム · 古代劇場 · 西門とデクマヌス・マクシムス",
   "langs": [
    "tr",
    "en",
@@ -10782,6 +10871,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "水道橋の長さ"
    }
   ],
+  "keywords": "Olba Su Kemeri · Olba Tiyatrosu · Nymphaeum · Akropol, surlar ve manastır · Şeytan Deresi Nekropolü · Olba Aqueduct · Olba Theatre · Acropolis, Walls & Monastery · Şeytan Deresi Necropolis · Aquädukt von Olba · Theater von Olba · Nymphäum · Akropolis, Mauern & Kloster · Nekropole des Şeytan Deresi · Акведук Ольбы · Театр Ольбы · Нимфей · Акрополь, стены и монастырь · Некрополь Шейтан-Дереси · オルバの水道橋 · オルバの劇場 · ニンフェウム · アクロポリス、城壁、修道院 · シェイタン・デレシのネクロポリス",
   "langs": [
    "tr",
    "en",
@@ -10904,6 +10994,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "列柱道路の長さ"
    }
   ],
+  "keywords": "Zeus Olbios Tapınağı · Tyche Tapınağı · Sütunlu cadde ve tören kapısı · Helenistik kule (Uzun Burç) · Roma tiyatrosu · Vadi nekropolü · Temple of Zeus Olbios · Temple of Tyche · Colonnaded street & ceremonial gate · Hellenistic tower (Uzun Burç) · Roman theatre · Valley necropolis · Tempel des Zeus Olbios · Tychetempel · Säulenstraße & Zeremonialtor · Hellenistischer Turm (Uzun Burç) · Römisches Theater · Talnekropole · Храм Зевса Ольбийского · Храм Тюхе · Колоннадная улица и парадные ворота · Эллинистическая башня (Узун-Бурч) · Римский театр · Некрополь в долине · ゼウス・オルビオス神殿 · テュケ神殿 · 列柱道路と儀礼の門 · ヘレニズム期の塔（ウズン・ブルチ） · ローマ時代の劇場 · 谷の墓地",
   "langs": [
    "tr",
    "en",
@@ -11027,6 +11118,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "街路にあった元の円柱の推定数"
    }
   ],
+  "keywords": "Sütunlu (Liman) Caddesi · Antik Liman ve Dalgakıranlar · Soli Höyük · Tiyatro ve Diğer Yapılar · Nekropol ve Aratos'un Mezarı · The Colonnaded (Harbour) Street · The Ancient Harbour and Breakwaters · Soli Mound · The Theatre and Other Buildings · The Necropolis and Aratus's Tomb · Die Säulenstraße (Hafenstraße) · Der antike Hafen und die Wellenbrecher · Hügel von Soli · Das Theater und andere Gebäude · Die Nekropole und das Grab des Aratos · Улица с колоннадой (портовая улица) · Древняя гавань и волноломы · Холм Соли · Театр и другие здания · Некрополь и гробница Арата · 列柱(港)街路 · 古代の港と防波堤 · ソリの丘 · 劇場とその他の建物 · ネクロポリスとアラトスの墓",
   "langs": [
    "tr",
    "en",
@@ -11150,6 +11242,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "2026年の発掘対象の墓地の面積"
    }
   ],
+  "keywords": "Ayas Kalesi (Kara Kalesi) · Deniz Kalesi · Asklepieion · Yumurtalık Mozaikleri · Helenistik–Roma Nekropolü · Ayas Castle (Land Castle) · The Sea Castle · The Asklepieion · The Yumurtalık Mosaics · The Hellenistic–Roman Necropolis · Burg Ayas (Landburg) · Die Seeburg · Das Asklepieion · Die Mosaiken von Yumurtalık · Die hellenistisch-römische Nekropole · Крепость Аяс (сухопутная) · Морской замок · Асклепион · Мозаики Юмурталыка · Эллинистическо-римский некрополь · アヤス城（陸の城） · 海の城 · アスクレピオン · ユムルタルクのモザイク · ヘレニズム・ローマ時代の墓地",
   "langs": [
    "tr",
    "en",
@@ -11272,6 +11365,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ゲント大学による発掘の開始"
    }
   ],
+  "keywords": "Tiberius Dönemi Tapınağı · Tapınak Önündeki Tiyatro Alanı · Büyük Tiyatro · Sütunlu Cadde ve Sütunlu Meydan · Gallos Kanal Sistemi · Temple of the Tiberian Period · The Theatre Area in Front of the Temple · The Great Theatre · Colonnaded Street and Colonnaded Square · The Gallos Canal System · Tempel aus tiberischer Zeit · Der Theaterbereich vor dem Tempel · Das Große Theater · Säulenstraße und Säulenplatz · Das Gallos-Kanalsystem · Храм эпохи Тиберия · Театральная площадка перед храмом · Большой театр · Колоннадная улица и колоннадная площадь · Система каналов Галла · ティベリウス時代の神殿 · 神殿前の劇場空間 · 大劇場 · 列柱の大通りと列柱広場 · ガッロス水路網",
   "langs": [
    "tr",
    "en",
@@ -11394,6 +11488,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "組織的な発掘の開始"
    }
   ],
+  "keywords": "Antik Tiyatro · Bouleuterion Terası ve Stoa · Akropolis, Surlar ve Ares Tapınağı · Aşağı Hamam–Palaestra Kompleksi · Tiyatro Yanındaki Konut ve Mozaikleri · The Ancient Theatre · Bouleuterion Terrace and Stoa · Acropolis, Walls and Temple of Ares · Lower Bath–Palaestra Complex · The House Beside the Theatre and Its Mosaics · Das antike Theater · Buleuterion-Terrasse und Stoa · Akropolis, Mauern und Aresheiligtum · Untere Thermen-Palästra-Anlage · Das Haus neben dem Theater und seine Mosaiken · Античный театр · Терраса булевтерия и стоя · Акрополь, стены и храм Ареса · Нижний банно-палестровый комплекс · Дом рядом с театром и его мозаики · 古代劇場 · 評議会場のテラスとストア · アクロポリス、城壁、アレス神殿 · 下の浴場・パライストラ複合施設 · 劇場脇の家とそのモザイク",
   "langs": [
    "tr",
    "en",
@@ -11516,6 +11611,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "崇拝像の高さ"
    }
   ],
+  "keywords": "Apollon Tapınağı · Adyton: Yer altı kehanet odaları · Propylon · Büyük Apollon Sunağı ve hekatomb · Kutsal Yol ve onur anıtları · Artemis Tapınağı ve kutsal mağara · Temple of Apollo · The Adyton: underground oracle chambers · Great Altar of Apollo and the hecatomb · The Sacred Way and honorary monuments · Temple of Artemis and the sacred cave · Apollontempel · Das Adyton: unterirdische Orakelkammern · Der große Altar des Apollon und die Hekatombe · Die Heilige Straße und die Ehrenmonumente · Artemistempel und heilige Grotte · Храм Аполлона · Адитон: подземные камеры оракула · Пропилей · Большой алтарь Аполлона и гекатомба · Священная дорога и почётные памятники · Храм Артемиды и священная пещера · アポロン神殿 · アデュトン:地下の神託室 · プロピュロン · アポロンの大祭壇とヘカトンベ · 聖なる道と顕彰碑 · アルテミス神殿と聖なる洞窟",
   "langs": [
    "tr",
    "en",
@@ -11573,6 +11669,7 @@ window.ANATOLIA_SITES_DATA = [
   "summary_ja": null,
   "intro_ja": null,
   "stats_ja": null,
+  "keywords": "",
   "langs": [],
   "photos": 0,
   "featured": false
@@ -11690,6 +11787,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "城壁"
    }
   ],
+  "keywords": "Athena Polias Tapınağı · Tiyatro · Kent surları · Bizans kalıntıları · Ildırı körfezi ve Hippoi adaları · Temple of Athena Polias · Theatre · City walls · Byzantine remains · The bay of Ildırı and the Hippoi islands · Tempel der Athena Polias · Theater · Stadtmauern · Byzantinische Überreste · Die Bucht von Ildırı und die Hippoi-Inseln · Храм Афины Полиады · Театр · Городские стены · Византийские остатки · Бухта Ылдыры и острова Гиппои · アテナ・ポリアス神殿 · 劇場 · 都市の城壁 · ビザンツ時代の遺構 · ウルドゥルの入り江とヒッポイ島",
   "langs": [
    "tr",
    "en",
@@ -11813,6 +11911,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ペルシアの包囲と市民の脱出"
    }
   ],
+  "keywords": "Athena Tapınağı · Kybele Açık Hava Tapınağı · Antik tiyatro · Arkaik sur duvarları · Taş Kule (Taş Ev) · Temple of Athena · Kybele Open-Air Sanctuary · Ancient theatre · Archaic city walls · Athenatempel · Kybele-Freiluftheiligtum · Antikes Theater · Archaische Stadtmauern · Храм Афины · Святилище Кибелы под открытым небом · Античный театр · Архаические городские стены · Таш-Куле (Таш-Эв) · アテナ神殿 · キュベレの野外聖域 · 古代の劇場 · アルカイック期の城壁 · タシュ・クレ(タシュ・エヴ)",
   "langs": [
    "tr",
    "en",
@@ -11935,6 +12034,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "オリーブ油工房の槽の数"
    }
   ],
+  "keywords": "Limantepe · Zeytinyağı işliği · Karantina Adası · Khyton · Klasik dönem nekropolisi ve lahitler · Olive oil workshop · Karantina Island · Classical necropolis and sarcophagi · Olivenölwerkstatt · Karantina-Insel · Klassische Nekropole und Sarkophage · Лимантепе · Мастерская оливкового масла · Остров Карантина · Хитон · Классический некрополь и саркофаги · リマンテペ · オリーブ油工房 · カランティナ島 · ヒュトン · 古典期の墓地と石棺",
   "langs": [
    "tr",
    "en",
@@ -12058,6 +12158,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "アゴラ発掘の開始"
    }
   ],
+  "keywords": "Kuzey Bazilika ve alt yapı galerileri · Faustina Kapısı · Batı Stoa · Kadifekale (Pagos) · Eski Smyrna (Bayraklı) · North Basilica and substructure galleries · Faustina Gate · West Stoa · Old Smyrna (Bayraklı) · Nordbasilika und Galerien des Unterbaus · Faustina-Tor · Weststoa · Alt-Smyrna (Bayraklı) · Северная базилика и галереи подструктур · Ворота Фаустины · Западная стоя · Кадифекале (Пагос) · Старая Смирна (Байраклы) · 北のバシリカと地下構造の回廊 · ファウスティナ門 · 西のストア · カドゥフェカレ(パゴス) · 古いスミュルナ(バイラクル)",
   "langs": [
    "tr",
    "en",
@@ -12180,6 +12281,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "現在の発掘の開始"
    }
   ],
+  "keywords": "Bouleuterion (Halk Meclisi Binası) · Agora ve Üç Katlı Pazar Yapısı · Athena Caddesi ve Antik Yollar · Demeter-Kore Tapınağı · Apollon Khresterios Tapınağı · Bouleuterion (Council House) · Agora & Three-Storey Market Building · Athena Street & the Ancient Roads · Temple of Demeter and Kore · Temple of Apollo Chresterios · Buleuterion (Ratshaus) · Agora & dreigeschossiges Marktgebäude · Athena-Straße & die antiken Straßen · Tempel der Demeter und Kore · Tempel des Apollon Chresterios · Булевтерий (здание совета) · Агора и трёхэтажное здание рынка · Улица Афины и античные дороги · Храм Деметры и Коры · Храм Аполлона Хрестерия · ブーレウテリオン（評議会議事堂） · アゴラと三層の市場建築 · アテナ通りと古代の道 · デメテルとコレの神殿 · アポロン・クレステリオス神殿",
   "langs": [
    "tr",
    "en",
@@ -12302,6 +12404,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "現在の発掘の開始"
    }
   ],
+  "keywords": "Tepe Mezarlığı Örenyeri · Apsisli Bazilika · Sütunlu Cadde · Hastane Höyüğü ve Tapınak · Tepe Mezarlığı (Hill Tombs) Site · The Apsidal Basilica · The Colonnaded Street · Hastane Mound and Its Temple · Stätte Tepe Mezarlığı (Hügelgräber) · Die Apsisbasilika · Die Säulenstraße · Der Hastane-Hügel und sein Tempel · Участок Тепе-Мезарлыгы (Холм могил) · Базилика с апсидой · Колоннадная улица · Холм Хастане и его храм · テペ・メザルル（丘の墓地）遺跡 · アプスをもつバシリカ · 列柱道路 · ハスタネ丘とその神殿",
   "langs": [
    "tr",
    "en",
@@ -12425,6 +12528,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "残る聖ヨハネ教会の柱脚"
    }
   ],
+  "keywords": "St. Jean Kilisesi · Toptepe: tiyatro, tapınak, stadyum · Doğu Kapısı ve Bizans surları · Açık hava müzesi ve Karamanlıca mezar taşları · Church of St John · Toptepe: theatre, temple, stadium · East Gate and the Byzantine walls · Open-air museum and Karamanlidika tombstones · Johanneskirche · Toptepe: Theater, Tempel, Stadion · Osttor und byzantinische Mauern · Freilichtmuseum und Grabsteine in Karamanlidika · Церковь св. Иоанна · Топтепе: театр, храм, стадион · Восточные ворота и византийские стены · Музей под открытым небом и надгробия на караманлидика · 聖ヨハネ教会 · トプテペ：劇場、神殿、競技場 · 東門とビザンツの城壁 · 野外博物館とカラマンル語の墓碑",
   "langs": [
    "tr",
    "en",
@@ -12548,6 +12652,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "発掘で確認された墓"
    }
   ],
+  "keywords": "Kuzey tepedeki tapınak · Agora ve sütunlu yapı · Liman, sur ve tiyatro izi · Kyme sikkeleri · Temple on the northern hill · Agora and columned building · Harbour, walls and theatre site · The coins of Kyme · Tempel auf dem Nordhügel · Agora und Säulengebäude · Hafen, Mauern und Theaterstandort · Die Münzen von Kyme · Храм на северном холме · Агора и здание с колоннами · Гавань, стены и место театра · Монеты Кимы · 北の丘の神殿 · アゴラと列柱のある建物 · 港、城壁、劇場跡 · キュメの貨幣",
   "langs": [
    "tr",
    "en",
@@ -12671,6 +12776,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "丘の数：ベリキとオテキ"
    }
   ],
+  "keywords": "Myrina Nekropolü · Eros figürinleri · Tanrılar ve günlük yaşam · Beriki Tepe, Öteki Tepe ve liman · The Myrina necropolis · Eros figurines · Gods and daily life · Beriki Hill, Öteki Hill and the harbour · Die Nekropole von Myrina · Eros-Figuren · Götter und Alltagsleben · Beriki-Hügel, Öteki-Hügel und Hafen · Некрополь Мирины · Статуэтки Эрота · Боги и повседневная жизнь · Холм Берики, холм Отеки и гавань · ミュリナのネクロポリス · エロスの像 · 神々と日常生活 · ベリキ丘、オテキ丘と港",
   "langs": [
    "tr",
    "en",
@@ -12793,6 +12899,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ペルガモンでのガレノスの誕生"
    }
   ],
+  "keywords": "Via Tecta · Kutsal avlu ve kutsal pınar · Kuzey Stoa · Zeus Asklepios Tapınağı · Tedavi merkezi ve yeraltı geçidi · Telesphoros Tapınağı · Asklepion Tiyatrosu · The Via Tecta · Sacred courtyard and spring · The North Stoa · Temple of Zeus Asklepios · Treatment centre and underground passage · Temple of Telesphoros · The Asklepion Theatre · Die Via Tecta · Heiliger Hof und Quelle · Die Nordstoa · Tempel des Zeus Asklepios · Behandlungszentrum und unterirdischer Gang · Tempel des Telesphoros · Das Theater des Asklepieions · Via Tecta (Крытая дорога) · Священный двор и источник · Северная стоя · Храм Зевса Асклепия · Лечебный центр и подземный ход · Храм Телесфора · Театр Асклепиона · ウィア・テクタ · 聖なる中庭と泉 · 北のストア · ゼウス・アスクレピオス神殿 · 治療センターと地下通路 · テレスフォロス神殿 · アスクレピオンの劇場",
   "langs": [
    "tr",
    "en",
@@ -12914,6 +13021,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "現在の発掘の開始"
    }
   ],
+  "keywords": "Mozaikli Roma Villası · Roma Hamamı · Antik Liman ve Depo Yapıları · Bizans Kiliseleri · Ören Meydanı ve Mimari Parçalar · Mosaic-floored Roman Villa · Roman Bath · Ancient Harbour and Storehouses · Byzantine Churches · Ören Square and Architectural Fragments · Römische Villa mit Mosaikböden · Römisches Bad · Antiker Hafen und Lagerhäuser · Byzantinische Kirchen · Platz von Ören und Architekturfragmente · Римская вилла с мозаичными полами · Римская баня · Древняя гавань и склады · Византийские церкви · Площадь Орена и архитектурные фрагменты · モザイクの床をもつローマ別荘 · ローマ浴場 · 古代の港と倉庫群 · ビザンツ時代の教会 · オレン広場と建築部材",
   "langs": [
    "tr",
    "en",
@@ -13037,6 +13145,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "都市の面積"
    }
   ],
+  "keywords": "Herodes Atticus Hamamı ve Gymnasium · Odeion · Antik Tiyatro · Neandria Kapısı ve Surlar · Antik Liman · Baths and Gymnasium of Herodes Atticus · Odeon · The Ancient Theatre · Neandria Gate and the Walls · The Ancient Harbour · Thermen und Gymnasium des Herodes Atticus · Das antike Theater · Neandria-Tor und Stadtmauer · Der antike Hafen · Бани и гимнасий Герода Аттика · Одеон · Античный театр · Неандрийские ворота и стены · Античная гавань · ヘロデス・アッティコスの浴場と体育場 · オデオン · 古代劇場 · ネアンドリア門と城壁 · 古代の港",
   "langs": [
    "tr",
    "en",
@@ -13160,6 +13269,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "325年と787年に開催"
    }
   ],
+  "keywords": "Lefke Kapısı · Kent Surları · Roma Tiyatrosu · Ayasofya (Orhan Camii) · Göldeki Bazilika (Sualtı Bazilikası) · Lefke Gate · The City Walls · The Roman Theatre · Hagia Sophia (Orhan Mosque) · The Basilica in the Lake · Lefke-Tor · Die Stadtmauern · Das römische Theater · Hagia Sophia (Orhan-Moschee) · Die Basilika im See · Ворота Лефке · Городские стены · Римский театр · Айя-София (мечеть Орхана) · Базилика в озере · レフケ門 · 町の城壁 · ローマ劇場 · アヤソフィア（オルハン・モスク） · 湖の中のバシリカ",
   "langs": [
    "tr",
    "en",
@@ -13282,6 +13392,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "コヌル・アルプ・ベイによる征服"
    }
   ],
+  "keywords": "Tiyatro (Kırk Basamaklar) · Surlar ve Atlı Kapı · Roma Köprüsü · Kemerkasım Su Kemeri · Konuralp Müzesi · Roma Nekropolü · Theatre ('Forty Steps') · City Walls and the Horse Gate · Roman Bridge · Kemerkasım Aqueduct · Konuralp Museum · Roman Necropolis · Theater („Vierzig Stufen“) · Stadtmauern und Pferdetor · Römische Brücke · Aquädukt von Kemerkasım · Museum von Konuralp · Römische Nekropole · Театр («Сорок ступеней») · Городские стены и Конские ворота · Римский мост · Акведук Кемеркасым · Музей Конуральпа · Римский некрополь · 劇場(「四十段」) · 城壁と馬の門 · ローマ橋 · ケメルカスム水道橋 · コヌラルプ博物館 · ローマ時代の墓地",
   "langs": [
    "tr",
    "en",
@@ -13405,6 +13516,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "半島の天然の港"
    }
   ],
+  "keywords": "Kuşkayası Yol Anıtı · Kemere Köprüsü · Bedesten (Roma Hamamı) ve Sütunlu Yapı · Amasra Kalesi (Zindan ve İç Kale) · Küçük ve Büyük Liman · Amasra Müzesi · Kuşkayası Road Monument · Kemere Bridge · Bedesten (Roman Bath) and Colonnaded Building · Amasra Castle (Dungeon and Inner Castle) · Small and Great Harbours · Amasra Museum · Wegdenkmal Kuşkayası · Kemere-Brücke · Bedesten (römische Therme) und Säulengebäude · Burg von Amasra (Kerker und Innenburg) · Kleiner und Großer Hafen · Amasra-Museum · Дорожный памятник Кушкаясы · Мост Кемере · Бедестен (римская баня) и здание с колоннадой · Крепость Амасры (Темница и Внутренняя крепость) · Малая и Большая гавани · Музей Амасры · クシュカヤス街道記念碑 · ケメレ橋 · ベデステン（ローマ浴場）と列柱建築 · アマスラ城（牢獄と内城） · 小港と大港 · アマスラ博物館",
   "langs": [
    "tr",
    "en",
@@ -13460,6 +13572,7 @@ window.ANATOLIA_SITES_DATA = [
   "summary_ja": null,
   "intro_ja": null,
   "stats_ja": null,
+  "keywords": "",
   "langs": [],
   "photos": 0,
   "featured": false
@@ -13575,6 +13688,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "城壁の長さ"
    }
   ],
+  "keywords": "Niksar Kalesi (Kaberia) · Yağıbasan Medresesi · Niksar Ulu Camii · Melikgazi Türbesi ve Mezarlığı · Niksar Castle (Kabeira) · Yağıbasan Madrasa · Niksar Great Mosque · Melikgazi Tomb and Cemetery · Burg von Niksar (Kabeira) · Yağıbasan-Medrese · Große Moschee von Niksar · Melikgazi-Grabmal und Friedhof · Крепость Никсар (Кабейра) · Медресе Ягыбасан · Большая мечеть Никсара · Гробница Мелик-гази и кладбище · ニクサル城（カベイラ） · ヤウバサン神学校 · ニクサル大モスク · メリクガーズィ廟と墓地",
   "langs": [
    "tr",
    "en",
@@ -13695,6 +13809,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "ローマによる併合"
    }
   ],
+  "keywords": "Herakles ile El Sıkışma Kabartması · Kült Yazıtı ve Tünel · Apollon-Mithras-Helios-Hermes Steli · Saray Kalıntıları ve Tören Yolu · The Handshake Relief with Herakles · The Cult Inscription and the Tunnel · The Apollo-Mithras-Helios-Hermes Stele · Palace Ruins and the Processional Way · Das Handschlagrelief mit Herakles · Die Kultinschrift und der Tunnel · Die Stele des Apollon-Mithras-Helios-Hermes · Palastruinen und Prozessionsstraße · Рельеф рукопожатия с Гераклом · Культовая надпись и тоннель · Стела Аполлона-Митры-Гелиоса-Гермеса · Руины дворца и процессионная дорога · ヘラクレスとの握手のレリーフ · 祭祀の碑文とトンネル · アポロン＝ミトラ＝ヘリオス＝ヘルメスの石碑 · 宮殿の遺構と参道",
   "langs": [
    "tr",
    "en",
@@ -13751,6 +13866,7 @@ window.ANATOLIA_SITES_DATA = [
   "summary_ja": null,
   "intro_ja": null,
   "stats_ja": null,
+  "keywords": "",
   "langs": [],
   "photos": 0,
   "featured": false
@@ -13803,6 +13919,7 @@ window.ANATOLIA_SITES_DATA = [
   "summary_ja": null,
   "intro_ja": null,
   "stats_ja": null,
+  "keywords": "",
   "langs": [],
   "photos": 0,
   "featured": false
@@ -13919,6 +14036,7 @@ window.ANATOLIA_SITES_DATA = [
     "label": "現在も残るローマ劇場の割合"
    }
   ],
+  "keywords": "Roma Tiyatrosu · Sütunlu Cadde · Bodrum Kale · Bazilika Planlı Kilise · Arkaik Tapınak ve Kaya Kült Alanı · Kent Surları ve Su Yolu · The Roman Theatre · The Colonnaded Street · Bodrum Castle · The Basilica-Plan Church · The Archaic Temple and Rock Sanctuary · City Walls and Water Supply · Das römische Theater · Die Säulenstraße · Burg Bodrum · Die Kirche mit Basilikagrundriss · Der archaische Tempel und das Felsheiligtum · Stadtmauer und Wasserversorgung · Римский театр · Колоннада · Замок Бодрум · Церковь базиликального плана · Архаический храм и скальное святилище · Городские стены и водоснабжение · ローマ劇場 · 列柱道路 · ボドルム城 · バシリカ式教会 · アルカイック期の神殿と岩の聖域 · 城壁と給水",
   "langs": [
    "tr",
    "en",

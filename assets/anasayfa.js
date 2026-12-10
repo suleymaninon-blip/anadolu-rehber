@@ -485,7 +485,7 @@
       if (reg !== 'all' && s.region !== reg) return false;
       if (activeAtmosphere && !s.atmosphere.includes(activeAtmosphere)) return false;
       if (activeEra && !s.eraTags.includes(activeEra)) return false;
-      if (q && !norm([s.name_en, s.name_tr, s.name_de, s.name_ru, s.name_ja, s.city, s.era_en, s.era_tr, yerelAlan(s, 'era'), s.region, s.region_tr, regionOf(s)].join(' ')).includes(q)) return false;
+      if (q && !norm([s.name_en, s.name_tr, s.name_de, s.name_ru, s.name_ja, s.city, s.era_en, s.era_tr, yerelAlan(s, 'era'), s.region, s.region_tr, regionOf(s), s.keywords || ''].join(' ')).includes(q)) return false;
       return true;
     }).sort((a, b) => (b.ready - a.ready));
   }
