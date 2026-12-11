@@ -5046,8 +5046,8 @@ window.ANATOLIA_SITES_DATA = [
    "neolithic"
   ],
   "unesco": false,
-  "lat": 37.26,
-  "lng": 38.74,
+  "lat": 37.0925,
+  "lng": 39.3036,
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karahantepe2.jpg?width=800",
   "summary_tr": "Şanlıurfa'daki 11 bin yıllık Karahantepe: T biçimli sütunlar, insan başı oymaları, AB yapısı ve Taş Tepeler Projesi. Tarihi, kazılar ve ziyaret rehberi.",
   "summary_en": "Karahantepe, an 11,000-year-old site near Şanlıurfa: T-shaped pillars, carved human heads, Structure AB and the Taş Tepeler project. History, digs and visitor guide.",

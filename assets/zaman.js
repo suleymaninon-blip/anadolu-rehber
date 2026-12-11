@@ -151,7 +151,9 @@
       kart.innerHTML = `<div style="font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:${renk(ev.renk)};margin-bottom:4px">${esc(u.legend[ev.renk])} · ${i + 1}/${N}</div>
         <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.1;margin-bottom:6px">${esc(baslik)}</div>
         <div style="font-size:13px;line-height:1.5;color:rgba(243,239,230,.88)">${esc(yazi)}</div>
-        ${url ? `<a href="${url}" style="display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:${renk(ev.renk)}">${esc(u.read)}</a>` : ''}`;
+        <div style="display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px">
+        ${url ? `<a href="${url}" style="font-size:12px;font-weight:600;color:${renk(ev.renk)}">${ev.ekler ? esc(({ tr: 'Göbeklitepe', en: 'Göbeklitepe', de: 'Göbekli Tepe', ru: 'Гёбекли-Тепе', ja: 'ギョベクリ・テペ' })[dil()]) + ' →' : esc(u.read)}</a>` : ''}
+        ${(ev.ekler || []).map(ek => { const u2 = yerUrl(ek.slug); return u2 ? `<a href="${u2}" style="font-size:12px;font-weight:600;color:${renk(ev.renk)}">${esc(ek.ad[dil()] || ek.ad.en)} →</a>` : ''; }).join('')}</div>`;
       const gorulen = [...new Set(E.slice(0, i + 1).map(x => x.renk))];
       lejant.innerHTML = gorulen.map(r => `<span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${renk(r)};box-shadow:0 0 6px ${renk(r)};margin-right:5px;vertical-align:middle"></span>${esc(u.legend[r])}</span>`).join('');
     }
@@ -235,7 +237,15 @@
         if (simdi) parlak(p.x, p.y, 40 * g * (1 + 0.08 * Math.sin(t * 3)), c, 0.5 * g);
         nokta(p.x, p.y, cc, a * g, simdi ? 4.2 : 3.2);
         (ev.etkiler || []).forEach(to => { const ff = simdi ? Math.max(0, (f - 0.3) / 0.7) : 1; if (ff > 0) { akis(ev.at, to, c, a * (simdi ? 1 : 0.45), t, simdi ? ff : 1); if (!simdi || ff > 0.4) { const q = P(to); nokta(q.x, q.y, c, a * 0.8, 2.4); } } });
-        etiket(p.x, p.y, ad, '#ffffff', etiketA);
+        (ev.ekler || []).forEach((ek, ei) => {
+          const gg = simdi ? Math.max(0, Math.min(1, (f - 0.15 - ei * 0.1) / 0.35)) : 1; if (gg <= 0) return;
+          const q = P(ek.at);
+          if (simdi && gg < 1) { ctx.strokeStyle = hexA(c, 0.6 * (1 - gg)); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(q.x, q.y, 6 + gg * 50, 0, Math.PI * 2); ctx.stroke(); }
+          if (simdi) parlak(q.x, q.y, 34 * gg, c, 0.45 * gg);
+          nokta(q.x, q.y, cc, a * gg, simdi ? 4 : 3);
+          etiket(q.x, q.y + 22, ek.ad[dil()] || ek.ad.en, '#ffffff', etiketA * gg);
+        });
+        etiket(p.x, p.y, ev.ekler ? (ev.ekAd || ({ tr: 'Göbeklitepe', en: 'Göbeklitepe', de: 'Göbekli Tepe', ru: 'Гёбекли-Тепе', ja: 'ギョベクリ・テペ' })[dil()]) : ad, '#ffffff', etiketA);
       } else if (ev.tip === 'goc') {
         const m = Math.min(1, f / 0.68);
         ev.yollar.forEach((yol, yi) => {
