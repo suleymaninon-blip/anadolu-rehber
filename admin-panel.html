@@ -1214,12 +1214,14 @@ async function fotograflariYukle() {
 
   const fotoHTML = (list, goster_onayla) => list.length ? list.map(f => `
     <div class="foto-card">
-      <img src="${f.foto_url}" alt="${f.kullanici_adi}" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22/>'">
+      <a href="${encodeURI(f.foto_url)}" target="_blank" rel="noopener"><img src="${encodeURI(f.foto_url)}" alt="${htmlKac(f.kullanici_adi)}" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22/>'"></a>
       <div class="foto-card-info">
-        <div class="foto-card-name">📸 ${f.kullanici_adi}</div>
-        <div class="foto-card-meta">${orenIsim(f.oren_yeri_id)} · ${tarihFormat(f.olusturma_tarihi)}</div>
+        <div class="foto-card-name">📸 ${htmlKac(f.kullanici_adi)}${f.sehir ? ` · ${htmlKac(f.sehir)}` : ''}${f.one_cikan ? ' · ⭐' : ''}</div>
+        <div class="foto-card-meta">${orenIsim(f.oren_yeri_id)} · ${tarihFormat(f.olusturma_tarihi)}${f.begeni ? ` · ♥ ${f.begeni}` : ''}${f.izin_onay ? '' : ' · <span style="color:#B23">izin kutusu yok</span>'}</div>
+        ${f.aciklama ? `<div class="foto-card-meta" style="font-style:italic">“${htmlKac(f.aciklama)}”</div>` : ''}
+        ${goster_onayla ? '<div class="foto-card-meta" style="color:#8A6B42">Onaylamadan önce: ören yerini gösteriyor mu, tanınabilir başka yüz var mı, başkasına ait olabilir mi?</div>' : ''}
         <div class="foto-card-actions">
-          ${goster_onayla ? `<button class="action-btn btn-onayla" onclick="fotoOnayla('${f.id}', this)" style="font-size:11px;padding:4px 10px">✓</button>` : ''}
+          ${goster_onayla ? `<button class="action-btn btn-onayla" onclick="fotoOnayla('${f.id}', this)" style="font-size:11px;padding:4px 10px">✓</button>` : `<button class="action-btn" onclick="fotoOneCikar('${f.id}', ${!f.one_cikan}, this)" style="font-size:11px;padding:4px 10px" title="Ören yeri sayfasında ilk sırada gösterir">${f.one_cikan ? 'Öne çıkarmayı kaldır' : '⭐ Öne çıkar'}</button>`}
           <button class="action-btn btn-red" onclick="fotoSil('${f.id}', this)" style="font-size:11px;padding:4px 10px">✗</button>
         </div>
       </div>
@@ -1234,6 +1236,13 @@ async function fotoOnayla(id, btn) {
   const res = await sbPatch('kullanici_fotograflar', id, { onaylandi: true });
   if (res.ok) { bildirim('Fotoğraf onaylandı! ✓'); fotograflariYukle(); verileriYukle(); }
   else { bildirim('Hata oluştu', 'hata'); btn.disabled = false; btn.textContent = '✓'; }
+}
+
+async function fotoOneCikar(id, deger, btn) {
+  btn.disabled = true;
+  const res = await sbPatch('kullanici_fotograflar', id, { one_cikan: deger });
+  if (res.ok) { bildirim(deger ? 'Fotoğraf öne çıkarıldı ⭐' : 'Öne çıkarma kaldırıldı'); fotograflariYukle(); }
+  else { bildirim('Hata: önce supabase/ziyaretci_fotolari.sql çalıştırılmalı', 'hata'); btn.disabled = false; }
 }
 
 async function fotoSil(id, btn) {

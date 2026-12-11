@@ -1563,6 +1563,7 @@
           </div>
           <img id="fotoOnizleme" class="foto-onizleme" alt="Önizleme">
           <input type="text" class="yorum-form" style="padding:10px 12px;margin-bottom:10px;border-radius:10px;border:0.5px solid #E8E6E0;font-size:14px;width:100%;background:#fff" id="fotoIsim" placeholder="Adınız (örn: Ayşe)">
+          <label style="display:flex;gap:8px;align-items:flex-start;font-size:12px;color:#6B6B67;margin:0 0 10px;line-height:1.45"><input type="checkbox" id="fotoIzin" style="margin-top:2px;flex:none"><span>Bu fotoğrafı ben çektim; adımla Anatolia Guides'ta yayımlanmasına izin veriyorum. Tanınabilir başka kişilerin yüzü yok.</span></label>
           <button class="foto-yukle-btn" id="fotoGonderBtn" onclick="fotoGonder()">📤  Fotoğrafı Paylaş</button>
         </div>
       </div>
@@ -5227,6 +5228,7 @@ async function fotoGonder() {
   if (!seciliFotoDosya) { alert('Lütfen bir fotoğraf seçin.'); return; }
   const isim = document.getElementById('fotoIsim').value.trim();
   if (!isim) { alert('Lütfen adınızı girin.'); return; }
+  if (!document.getElementById('fotoIzin').checked) { alert('Lütfen fotoğrafın size ait olduğunu ve yayımlanmasına izin verdiğinizi onaylayın.'); return; }
   const btn = document.getElementById('fotoGonderBtn');
   btn.disabled = true; btn.textContent = '⏳ Yükleniyor...';
 
@@ -5254,6 +5256,7 @@ async function fotoGonder() {
         oren_yeri_id: aktifOrenYeriId,
         kullanici_adi: isim,
         foto_url: clData.secure_url,
+        izin_onay: true,
         onaylandi: false
       })
     });
@@ -5277,6 +5280,7 @@ async function fotoGonder() {
   }
 }
 
+const htmlKac = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 async function kullFotolariYukle(orenYeriId) {
   const grid = document.getElementById('kullFotoGrid');
   grid.innerHTML = '';
@@ -5287,9 +5291,9 @@ async function kullFotolariYukle(orenYeriId) {
     const fotolar = await res.json();
     if (!fotolar.length) { grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:12px;font-size:13px;color:#9B9B97;font-style:italic">Henüz ziyaretçi fotoğrafı yok. İlk sen paylaş!</div>'; return; }
     grid.innerHTML = fotolar.map(f => `
-      <div class="kullanici-foto-item" onclick="kullFotoAc('${f.foto_url}')">
-        <img src="${f.foto_url}" alt="${f.kullanici_adi}" loading="lazy">
-        <div class="kullanici-foto-isim">📸 ${f.kullanici_adi}</div>
+      <div class="kullanici-foto-item" onclick="kullFotoAc('${encodeURI(f.foto_url)}')">
+        <img src="${encodeURI(f.foto_url)}" alt="${htmlKac(f.kullanici_adi)}" loading="lazy">
+        <div class="kullanici-foto-isim">📸 ${htmlKac(f.kullanici_adi)}</div>
       </div>`).join('');
   } catch(e) { grid.innerHTML = ''; }
 }

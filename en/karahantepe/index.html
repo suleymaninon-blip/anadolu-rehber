@@ -327,6 +327,38 @@
     </div>
   </section>
 
+  <section id="visitors" data-site="42" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <script type="application/json" id="zf-ui">{"locale": "en-GB", "zfNav": "From visitors", "zfEyebrow": "FROM OUR VISITORS", "zfTitle": "Through your lens", "zfLead": "Photos taken by people who have walked this site. Every photo is checked by our team before it appears; leave a heart on the ones you like.", "zfShare": "Share your photo", "zfEmpty": "No visitor photos yet. Be the first to share one.", "zfOpen": "Enlarge photo", "zfLike": "Like", "zfBy": "Photo:", "zfName": "Your name", "zfCity": "City / country (optional)", "zfCap": "Short note (optional)", "zfFile": "Choose a photo", "zfConsent": "I took this photo and allow Anatolia Guides to publish it with my name. No other recognisable people's faces are in it.", "zfSend": "Send for review", "zfSending": "Sending…", "zfThanks": "Thank you! Your photo will appear here once it has been reviewed.", "zfErrName": "Please enter your name.", "zfErrFile": "Please choose a photo.", "zfErrType": "Only image files can be uploaded.", "zfErrSize": "The file is too large (25 MB max).", "zfErrConsent": "Please tick the permission box.", "zfErrSend": "Could not send. Check your connection and try again.", "zfNote": "Your photo stays hidden until approved. Your name appears under it; you can ask for removal at any time via info@anatoliaguides.com."}</script>
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5 mb-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FROM OUR VISITORS</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Through your lens</h2>
+        <p class="text-slateink mt-3 leading-relaxed">Photos taken by people who have walked this site. Every photo is checked by our team before it appears; leave a heart on the ones you like.</p>
+      </div>
+      <button type="button" id="zf-share" class="self-start sm:self-auto shrink-0 inline-flex items-center gap-2 rounded-full bg-terracotta text-white px-5 py-3 text-sm font-semibold hover:opacity-90">📷 Share your photo</button>
+    </div>
+    <form id="zf-form" class="hidden mb-10 rounded-2xl border border-stone-200 bg-travertine/60 p-5 sm:p-6 grid sm:grid-cols-2 gap-4" novalidate>
+      <label class="text-sm text-obsidian font-semibold">Your name<input id="zf-name" maxlength="60" autocomplete="name" class="mt-1 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal" required></label>
+      <label class="text-sm text-obsidian font-semibold">City / country (optional)<input id="zf-city" maxlength="60" class="mt-1 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal"></label>
+      <label class="text-sm text-obsidian font-semibold sm:col-span-2">Short note (optional)<input id="zf-cap" maxlength="160" class="mt-1 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal"></label>
+      <label class="text-sm text-obsidian font-semibold sm:col-span-2">Choose a photo<input id="zf-file" type="file" accept="image/*" class="mt-1 block w-full text-sm font-normal file:mr-3 file:rounded-full file:border-0 file:bg-obsidian file:text-white file:px-4 file:py-2"></label>
+      <img id="zf-preview" alt="" class="hidden sm:col-span-2 max-h-64 rounded-xl object-contain bg-white">
+      <label class="sm:col-span-2 flex gap-3 items-start text-sm text-slateink leading-relaxed"><input id="zf-consent" type="checkbox" class="mt-1 h-4 w-4 shrink-0 accent-terracotta"><span>I took this photo and allow Anatolia Guides to publish it with my name. No other recognisable people&#39;s faces are in it.</span></label>
+      <div class="sm:col-span-2">
+        <button id="zf-send" type="submit" class="rounded-full bg-obsidian text-white px-6 py-3 text-sm font-semibold hover:opacity-90 disabled:opacity-50">Send for review</button>
+        <p id="zf-msg" class="text-sm mt-3" role="status" aria-live="polite"></p>
+        <p class="text-xs text-slateink/80 mt-2">Your photo stays hidden until approved. Your name appears under it; you can ask for removal at any time via info@anatoliaguides.com.</p>
+      </div>
+    </form>
+    <div id="zf-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"></div>
+    <div id="zf-box" class="hidden fixed inset-0 z-[400] bg-black/90 items-center justify-center p-4" role="dialog" aria-modal="true">
+      <button type="button" data-close class="absolute top-4 right-4 text-white text-3xl leading-none px-3" aria-label="×">×</button>
+      <button type="button" id="zf-prev" class="absolute left-2 sm:left-6 text-white text-4xl px-3" aria-label="‹">‹</button>
+      <figure class="max-w-5xl w-full text-center"><img id="zf-box-img" alt="" class="mx-auto max-h-[80vh] object-contain rounded-lg"><figcaption id="zf-box-cap" class="text-white/85 text-sm mt-3"></figcaption></figure>
+      <button type="button" id="zf-next" class="absolute right-2 sm:right-6 text-white text-4xl px-3" aria-label="›">›</button>
+    </div>
+  </section>
+
   <section id="visit" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">VISITOR GUIDE</span>
     <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">How to visit Karahantepe</h2>
@@ -449,6 +481,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
   <script src="/assets/cevrimdisi.js" defer></script>
+  <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));

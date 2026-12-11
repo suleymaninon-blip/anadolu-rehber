@@ -442,6 +442,38 @@
     </div>
   </section>
 
+  <section id="visitors" data-site="99" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <script type="application/json" id="zf-ui">{"locale": "ja-JP", "zfNav": "訪問者の写真", "zfEyebrow": "訪問者から", "zfTitle": "あなたのレンズから", "zfLead": "この遺跡を訪れた人たちが撮った写真です。掲載前にすべてチームが確認しています。気に入った写真にハートを。", "zfShare": "写真を投稿", "zfEmpty": "まだ訪問者の写真はありません。最初の一枚を投稿してください。", "zfOpen": "写真を拡大", "zfLike": "いいね", "zfBy": "撮影：", "zfName": "お名前", "zfCity": "都市・国（任意）", "zfCap": "ひとこと（任意）", "zfFile": "写真を選択", "zfConsent": "この写真は私が撮影したもので、Anatolia Guides が私の名前とともに掲載することを許可します。ほかの人の顔がはっきり写っていません。", "zfSend": "確認に送る", "zfSending": "送信中…", "zfThanks": "ありがとうございます！確認後、ここに掲載されます。", "zfErrName": "お名前を入力してください。", "zfErrFile": "写真を選択してください。", "zfErrType": "画像ファイルのみ投稿できます。", "zfErrSize": "ファイルが大きすぎます（最大25MB）。", "zfErrConsent": "許可のチェックを入れてください。", "zfErrSend": "送信できませんでした。接続を確認してもう一度お試しください。", "zfNote": "写真は承認されるまで表示されません。写真の下にお名前が表示されます。削除のご希望は info@anatoliaguides.com までいつでもどうぞ。"}</script>
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5 mb-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">訪問者から</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">あなたのレンズから</h2>
+        <p class="text-slateink mt-3 leading-relaxed">この遺跡を訪れた人たちが撮った写真です。掲載前にすべてチームが確認しています。気に入った写真にハートを。</p>
+      </div>
+      <button type="button" id="zf-share" class="self-start sm:self-auto shrink-0 inline-flex items-center gap-2 rounded-full bg-terracotta text-white px-5 py-3 text-sm font-semibold hover:opacity-90">📷 写真を投稿</button>
+    </div>
+    <form id="zf-form" class="hidden mb-10 rounded-2xl border border-stone-200 bg-travertine/60 p-5 sm:p-6 grid sm:grid-cols-2 gap-4" novalidate>
+      <label class="text-sm text-obsidian font-semibold">お名前<input id="zf-name" maxlength="60" autocomplete="name" class="mt-1 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal" required></label>
+      <label class="text-sm text-obsidian font-semibold">都市・国（任意）<input id="zf-city" maxlength="60" class="mt-1 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal"></label>
+      <label class="text-sm text-obsidian font-semibold sm:col-span-2">ひとこと（任意）<input id="zf-cap" maxlength="160" class="mt-1 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal"></label>
+      <label class="text-sm text-obsidian font-semibold sm:col-span-2">写真を選択<input id="zf-file" type="file" accept="image/*" class="mt-1 block w-full text-sm font-normal file:mr-3 file:rounded-full file:border-0 file:bg-obsidian file:text-white file:px-4 file:py-2"></label>
+      <img id="zf-preview" alt="" class="hidden sm:col-span-2 max-h-64 rounded-xl object-contain bg-white">
+      <label class="sm:col-span-2 flex gap-3 items-start text-sm text-slateink leading-relaxed"><input id="zf-consent" type="checkbox" class="mt-1 h-4 w-4 shrink-0 accent-terracotta"><span>この写真は私が撮影したもので、Anatolia Guides が私の名前とともに掲載することを許可します。ほかの人の顔がはっきり写っていません。</span></label>
+      <div class="sm:col-span-2">
+        <button id="zf-send" type="submit" class="rounded-full bg-obsidian text-white px-6 py-3 text-sm font-semibold hover:opacity-90 disabled:opacity-50">確認に送る</button>
+        <p id="zf-msg" class="text-sm mt-3" role="status" aria-live="polite"></p>
+        <p class="text-xs text-slateink/80 mt-2">写真は承認されるまで表示されません。写真の下にお名前が表示されます。削除のご希望は info@anatoliaguides.com までいつでもどうぞ。</p>
+      </div>
+    </form>
+    <div id="zf-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"></div>
+    <div id="zf-box" class="hidden fixed inset-0 z-[400] bg-black/90 items-center justify-center p-4" role="dialog" aria-modal="true">
+      <button type="button" data-close class="absolute top-4 right-4 text-white text-3xl leading-none px-3" aria-label="×">×</button>
+      <button type="button" id="zf-prev" class="absolute left-2 sm:left-6 text-white text-4xl px-3" aria-label="‹">‹</button>
+      <figure class="max-w-5xl w-full text-center"><img id="zf-box-img" alt="" class="mx-auto max-h-[80vh] object-contain rounded-lg"><figcaption id="zf-box-cap" class="text-white/85 text-sm mt-3"></figcaption></figure>
+      <button type="button" id="zf-next" class="absolute right-2 sm:right-6 text-white text-4xl px-3" aria-label="›">›</button>
+    </div>
+  </section>
+
   <section id="visit" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">訪問ガイド</span>
     <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">フォカイアへの行き方</h2>
@@ -564,6 +596,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
   <script src="/assets/cevrimdisi.js" defer></script>
+  <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
