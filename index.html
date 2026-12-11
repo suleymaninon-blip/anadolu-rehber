@@ -6,6 +6,8 @@
   <script>
     // Eski değerlendirme linkleri (?degerlendirme=…) uygulamada açılmaya devam etsin
     if (/[?&]degerlendirme=/.test(location.search)) location.replace('uygulama.html' + location.search);
+    // Supabase şifre sıfırlama/davet bağlantıları Site URL'ye (ana sayfa) dönerse yönetim paneline aktar
+    if (/[#&](type=(recovery|invite|magiclink)|error_code=)/.test(location.hash)) location.replace('/admin-panel.html' + location.hash);
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
