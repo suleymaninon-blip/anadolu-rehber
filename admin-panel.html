@@ -38,6 +38,8 @@
   .alan { width: 100%; border: 1px solid var(--cizgi); background: var(--yuzey2); border-radius: 10px; padding: 12px 14px; outline: none; transition: border-color .15s, box-shadow .15s; }
   .alan:focus { border-color: var(--vurgu); box-shadow: 0 0 0 3px var(--vurgu-acik); }
   .giris-kutu .alan { margin-bottom: 10px; }
+  .giris-link { display: block; margin: 14px auto 0; border: 0; background: none; color: var(--metin3); font-size: 13px; text-decoration: underline; }
+  .giris-link:hover { color: var(--vurgu); }
   .giris-hata { color: var(--kirmizi); font-size: 13px; margin-top: 10px; text-align: center; min-height: 18px; }
 
   /* DÜĞMELER */
@@ -236,6 +238,15 @@
     <input type="password" class="alan" id="girisSifre" placeholder="Şifre" autocomplete="current-password" required>
     <button class="btn btn-ana btn-tam" type="submit" id="girisBtn">Giriş yap</button>
     <div class="giris-hata" id="girisHata"></div>
+    <button type="button" class="giris-link" onclick="sifreUnuttum()">Şifremi unuttum</button>
+  </form>
+  <form class="giris-kutu gizli" id="yeniSifreKutu" onsubmit="event.preventDefault(); yeniSifreKaydet()">
+    <div class="marka">ANATOLIA GUIDES</div>
+    <div class="giris-alt">Yeni şifre belirleyin</div>
+    <input type="password" class="alan" id="yeniSifre1" placeholder="Yeni şifre (en az 8 karakter)" autocomplete="new-password" minlength="8" required>
+    <input type="password" class="alan" id="yeniSifre2" placeholder="Yeni şifre (tekrar)" autocomplete="new-password" minlength="8" required>
+    <button class="btn btn-ana btn-tam" type="submit" id="yeniSifreBtn">Şifreyi kaydet ve gir</button>
+    <div class="giris-hata" id="yeniSifreHata"></div>
   </form>
 </div>
 
@@ -483,6 +494,34 @@ async function girisYap() {
   btn.disabled = false; $('girisSifre').value = '';
   if (ok) paneliAc(); else $('girisHata').textContent = 'E-posta ya da şifre hatalı.';
 }
+// Şifre sıfırlama: e-postadaki bağlantı bu sayfaya #access_token=…&type=recovery ile döner
+async function sifreUnuttum() {
+  const email = $('girisEposta').value.trim();
+  if (!email) { $('girisHata').textContent = 'Önce e-posta adresinizi yazın.'; $('girisEposta').focus(); return; }
+  const r = await fetch(`${SUPABASE_URL}/auth/v1/recover?redirect_to=${encodeURIComponent(location.origin + location.pathname)}`, { method: 'POST', headers: { apikey: SUPABASE_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ email }) }).catch(() => null);
+  $('girisHata').style.color = r && r.ok ? 'var(--yesil)' : '';
+  $('girisHata').textContent = r && r.ok ? 'Sıfırlama bağlantısı e-postanıza gönderildi (gelmezse istenmeyen klasörüne bakın).' : 'Gönderilemedi; biraz sonra yeniden deneyin.';
+}
+async function yeniSifreKaydet() {
+  const a = $('yeniSifre1').value, b = $('yeniSifre2').value;
+  if (a !== b) { $('yeniSifreHata').textContent = 'İki şifre aynı değil.'; return; }
+  $('yeniSifreBtn').disabled = true;
+  const r = await fetch(`${SUPABASE_URL}/auth/v1/user`, { method: 'PUT', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' }, body: JSON.stringify({ password: a }) }).catch(() => null);
+  $('yeniSifreBtn').disabled = false;
+  if (r && r.ok) { $('yeniSifreKutu').classList.add('gizli'); bildirim('Yeni şifre kaydedildi ✓'); paneliAc(); }
+  else $('yeniSifreHata').textContent = 'Kaydedilemedi. Bağlantının süresi dolmuş olabilir; "Şifremi unuttum" ile yeniden isteyin.';
+}
+function sifreBaglantisiniOku() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('error_description')) { history.replaceState(null, '', location.pathname); $('girisHata').textContent = 'Bağlantı geçersiz ya da süresi dolmuş. Yeniden "Şifremi unuttum" deyin.'; return false; }
+  if (h.get('type') !== 'recovery' || !h.get('access_token')) return false;
+  oturumKaydet({ access_token: h.get('access_token'), refresh_token: h.get('refresh_token'), expires_in: +h.get('expires_in') || 3600 });
+  history.replaceState(null, '', location.pathname);
+  document.querySelector('#giris form').classList.add('gizli');
+  $('yeniSifreKutu').classList.remove('gizli'); $('yeniSifre1').focus();
+  return true;
+}
+
 function cikisYap() { oturum = null; try { sessionStorage.removeItem('adminOturum'); } catch (_) {} location.reload(); }
 
 // ───────── API ─────────
@@ -969,7 +1008,7 @@ $('kaynakSecici').addEventListener('click', ev => {
 });
 setInterval(() => { if (oturum && !document.hidden) verileriYukle(); }, 5 * 60 * 1000);
 
-if (oturum) paneliAc(); else $('girisEposta').focus();
+if (sifreBaglantisiniOku()) {} else if (oturum) paneliAc(); else $('girisEposta').focus();
 </script>
 </body>
 </html>
