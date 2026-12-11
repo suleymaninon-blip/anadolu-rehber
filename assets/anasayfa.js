@@ -21,7 +21,7 @@
 
   const i18n = {
     en: {
-      nav_films: 'Films', nav_timeline: 'Timeline', nav_atlas: 'Atlas', nav_index: 'Index 118', nav_guides: 'Guides',
+      nav_films: 'Films', nav_timeline: 'Timeline', nav_atlas: 'Atlas', nav_index: 'Index 128', nav_guides: 'Guides',
       gd_kicker: 'GUIDE NETWORK · MOBILE APP', gd_title: 'Our Guide Network Is Opening',
       gd_desc: 'Booking certified local guides through Anatolia Guides is coming soon. We are now inviting our first licensed guides — if you guide in Anatolia, apply today. Meanwhile, carry all 128 sites in your pocket with the app: map, legends, famous people and nearby sites.',
       gd_btn_guide: 'Apply as a Guide', gd_btn_app: 'Open the App',
@@ -54,7 +54,7 @@
       film_troy_title: 'Anatolia: A Story Twelve Thousand Years Long',
       film_troy_desc: 'From Göbekli Tepe to Ani — ten sites, one journey across the civilizations of Anatolia.',
       film_2_title: 'Hermogenes & The Marble of Magnesia', film_2_desc: 'The architectural revolution of the pseudodipteral temple in the Meander Valley.',
-      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESUS · SELÇUK', film_label_next: 'COMING NEXT · 04', film_label_kap: "03 · 01:00 MIN", film_kap_place: "CAPPADOCIA · NEVŞEHİR", film_kap_title: "Cappadocia: The Story Inside the Stone", film_kap_desc: "From volcanic ash to fairy chimneys, rock-cut churches, underground cities and balloons at dawn — one minute in Cappadocia.",
+      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESUS · SELÇUK', film_label_next: 'COMING NEXT · 05', film_label_kap: "03 · 01:00 MIN", film_kap_place: "CAPPADOCIA · NEVŞEHİR", film_kap_title: "Cappadocia: The Story Inside the Stone", film_kap_desc: "From volcanic ash to fairy chimneys, rock-cut churches, underground cities and balloons at dawn — one minute in Cappadocia.", film_label_ist: "04 · 01:00 MIN", film_ist_place: "ISTANBUL · HISTORIC PENINSULA", film_ist_title: "Istanbul: Where Two Continents Meet", film_ist_desc: "Hagia Sophia, the Hippodrome, the Basilica Cistern, Topkapı and Süleymaniye — the historic peninsula in one minute.",
       film_efes_title: 'Ephesus: The Light That Never Faded',
       film_efes_desc: 'From the last column of the Artemision to the Library of Celsus at sunset — one minute in the great city of Ionia.',
       film_3_title: 'Taş Tepeler: Before Agriculture', film_3_desc: 'Göbeklitepe and Karahantepe under the first light of Upper Mesopotamia.',
@@ -86,7 +86,7 @@
       ready_note: n => `${n} of 128 guides published — more are added every week.`,
     },
     tr: {
-      nav_films: 'Filmler', nav_timeline: 'Zaman Çizelgesi', nav_atlas: 'Atlas', nav_index: 'Dizin 118', nav_guides: 'Rehberler',
+      nav_films: 'Filmler', nav_timeline: 'Zaman Çizelgesi', nav_atlas: 'Atlas', nav_index: 'Dizin 128', nav_guides: 'Rehberler',
       gd_kicker: 'REHBER AĞI · MOBİL UYGULAMA', gd_title: 'Rehber Ağımız Kuruluyor',
       gd_desc: 'Sertifikalı yerel rehberleri Anatolia Guides üzerinden ayırtmak çok yakında mümkün olacak. İlk lisanslı rehberlerimizi arıyoruz — Anadolu’da rehberlik yapıyorsanız hemen başvurun. Bu arada 128 ören yerini uygulamayla cebinizde taşıyabilirsiniz: harita, efsaneler, ünlü kişiler ve yakındaki yerler.',
       gd_btn_guide: 'Rehber Olarak Başvur', gd_btn_app: 'Uygulamayı Aç',
@@ -119,7 +119,7 @@
       film_troy_title: 'Anadolu: On İki Bin Yılın Hikâyesi',
       film_troy_desc: 'Göbeklitepe’den Ani’ye — on ören yeri, Anadolu medeniyetlerinde tek bir yolculuk.',
       film_2_title: 'Hermogenes & Magnesia’nın Mermeri', film_2_desc: 'Menderes Vadisi’nde psödodipteros tapınağın getirdiği mimari devrim.',
-      film_label_efes: '02 · 01:00 DK', film_efes_place: 'EFES · SELÇUK', film_label_next: 'SIRADAKİ · 04', film_label_kap: "03 · 01:00 DK", film_kap_place: "KAPADOKYA · NEVŞEHİR", film_kap_title: "Kapadokya: Taşın İçindeki Hikâye", film_kap_desc: "Volkan külünden peri bacalarına, kaya kiliselerinden yeraltı şehirlerine ve şafakta balonlara — Kapadokya’da bir dakika.",
+      film_label_efes: '02 · 01:00 DK', film_efes_place: 'EFES · SELÇUK', film_label_next: 'SIRADAKİ · 05', film_label_kap: "03 · 01:00 DK", film_kap_place: "KAPADOKYA · NEVŞEHİR", film_kap_title: "Kapadokya: Taşın İçindeki Hikâye", film_kap_desc: "Volkan külünden peri bacalarına, kaya kiliselerinden yeraltı şehirlerine ve şafakta balonlara — Kapadokya’da bir dakika.", film_label_ist: "04 · 01:00 DK", film_ist_place: "İSTANBUL · TARİHİ YARIMADA", film_ist_title: "İstanbul: İki Kıtanın Buluştuğu Yer", film_ist_desc: "Ayasofya, Hipodrom, Yerebatan, Topkapı ve Süleymaniye — Tarihi Yarımada’da bir dakika.",
       film_efes_title: 'Efes: Sönmeyen Işık',
       film_efes_desc: 'Artemision’un son sütunundan gün batımındaki Celsus Kütüphanesi’ne — İonia’nın büyük kentinde bir dakika.',
       film_3_title: 'Taş Tepeler: Tarımdan Önce', film_3_desc: 'Yukarı Mezopotamya’nın ilk ışığında Göbeklitepe ve Karahantepe.',
@@ -151,7 +151,7 @@
       ready_note: n => `128 rehberden ${n} tanesi yayında — her hafta yenileri ekleniyor.`,
     },
     de: {
-      nav_films: 'Filme', nav_timeline: 'Zeitleiste', nav_atlas: 'Atlas', nav_index: 'Index 118', nav_guides: 'Guides',
+      nav_films: 'Filme', nav_timeline: 'Zeitleiste', nav_atlas: 'Atlas', nav_index: 'Index 128', nav_guides: 'Guides',
       gd_kicker: 'GUIDE-NETZWERK · MOBILE APP', gd_title: 'Unser Guide-Netzwerk entsteht',
       gd_desc: 'Bald können Sie zertifizierte lokale Guides direkt über Anatolia Guides buchen. Wir suchen jetzt unsere ersten lizenzierten Guides — wenn Sie in Anatolien führen, bewerben Sie sich noch heute. Bis dahin haben Sie mit der App alle 128 Stätten in der Tasche: Karte, Legenden, berühmte Persönlichkeiten und Orte in der Nähe.',
       gd_btn_guide: 'Als Guide bewerben', gd_btn_app: 'App öffnen',
@@ -184,7 +184,7 @@
       film_troy_title: 'Anatolien: Eine Geschichte von zwölftausend Jahren',
       film_troy_desc: 'Von Göbekli Tepe bis Ani — zehn Stätten, eine Reise durch die Kulturen Anatoliens.',
       film_2_title: 'Hermogenes & der Marmor von Magnesia', film_2_desc: 'Die architektonische Revolution des pseudodipteralen Tempels im Mäandertal.',
-      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESOS · SELÇUK', film_label_next: 'DEMNÄCHST · 04', film_label_kap: "03 · 01:00 MIN", film_kap_place: "KAPPADOKIEN · NEVŞEHİR", film_kap_title: "Kappadokien: Die Geschichte im Stein", film_kap_desc: "Von Vulkanasche zu Feenkaminen, Felsenkirchen, unterirdischen Städten und Ballons im Morgenlicht — eine Minute in Kappadokien.",
+      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESOS · SELÇUK', film_label_next: 'DEMNÄCHST · 05', film_label_kap: "03 · 01:00 MIN", film_kap_place: "KAPPADOKIEN · NEVŞEHİR", film_kap_title: "Kappadokien: Die Geschichte im Stein", film_kap_desc: "Von Vulkanasche zu Feenkaminen, Felsenkirchen, unterirdischen Städten und Ballons im Morgenlicht — eine Minute in Kappadokien.", film_label_ist: "04 · 01:00 MIN", film_ist_place: "ISTANBUL · HISTORISCHE HALBINSEL", film_ist_title: "Istanbul: Wo zwei Kontinente sich begegnen", film_ist_desc: "Hagia Sophia, Hippodrom, Yerebatan-Zisterne, Topkapı und Süleymaniye — die historische Halbinsel in einer Minute.",
       film_efes_title: 'Ephesos: Das Licht, das nie erlosch',
       film_efes_desc: 'Von der letzten Säule des Artemisions bis zur Celsus-Bibliothek im Abendlicht — eine Minute in der großen Stadt Ioniens.',
       film_3_title: 'Taş Tepeler: Vor dem Ackerbau', film_3_desc: 'Göbekli Tepe und Karahan Tepe im ersten Licht Obermesopotamiens.',
@@ -216,7 +216,7 @@
       ready_note: n => `${n} von 128 Guides veröffentlicht — jede Woche kommen neue hinzu.`,
     },
     ru: {
-      nav_films: 'Фильмы', nav_timeline: 'Хронология', nav_atlas: 'Атлас', nav_index: 'Указатель 118', nav_guides: 'Гиды',
+      nav_films: 'Фильмы', nav_timeline: 'Хронология', nav_atlas: 'Атлас', nav_index: 'Указатель 128', nav_guides: 'Гиды',
       gd_kicker: 'СЕТЬ ГИДОВ · МОБИЛЬНОЕ ПРИЛОЖЕНИЕ', gd_title: 'Наша сеть гидов скоро откроется',
       gd_desc: 'Скоро сертифицированных местных гидов можно будет заказать прямо через Anatolia Guides. Сейчас мы приглашаем первых лицензированных гидов — если вы проводите экскурсии в Анатолии, подайте заявку уже сегодня. А пока все 128 памятников всегда с вами в приложении: карта, легенды, известные люди и места поблизости.',
       gd_btn_guide: 'Стать гидом', gd_btn_app: 'Открыть приложение',
@@ -249,7 +249,7 @@
       film_troy_title: 'Анатолия: история длиной в двенадцать тысяч лет',
       film_troy_desc: 'От Гёбекли-Тепе до Ани — десять памятников, одно путешествие по цивилизациям Анатолии.',
       film_2_title: 'Гермоген и мрамор Магнесии', film_2_desc: 'Архитектурная революция псевдодиптерального храма в долине Меандра.',
-      film_label_efes: '02 · 01:00 МИН', film_efes_place: 'ЭФЕС · СЕЛЬЧУК', film_label_next: 'СКОРО · 04', film_label_kap: "03 · 01:00 МИН", film_kap_place: "КАППАДОКИЯ · НЕВШЕХИР", film_kap_title: "Каппадокия: история, скрытая в камне", film_kap_desc: "От вулканического пепла к «дымоходам фей», скальным церквям, подземным городам и воздушным шарам на рассвете — одна минута в Каппадокии.",
+      film_label_efes: '02 · 01:00 МИН', film_efes_place: 'ЭФЕС · СЕЛЬЧУК', film_label_next: 'СКОРО · 05', film_label_kap: "03 · 01:00 МИН", film_kap_place: "КАППАДОКИЯ · НЕВШЕХИР", film_kap_title: "Каппадокия: история, скрытая в камне", film_kap_desc: "От вулканического пепла к «дымоходам фей», скальным церквям, подземным городам и воздушным шарам на рассвете — одна минута в Каппадокии.", film_label_ist: "04 · 01:00 МИН", film_ist_place: "СТАМБУЛ · ИСТОРИЧЕСКИЙ ПОЛУОСТРОВ", film_ist_title: "Стамбул: там, где встречаются два континента", film_ist_desc: "Святая София, Ипподром, цистерна Еребатан, Топкапы и Сулеймание — исторический полуостров за одну минуту.",
       film_efes_title: 'Эфес: свет, который не погас',
       film_efes_desc: 'От последней колонны Артемисиона до библиотеки Цельса на закате — одна минута в великом городе Ионии.',
       film_3_title: 'Таш-Тепелер: до земледелия', film_3_desc: 'Гёбекли-Тепе и Карахан-Тепе в первом свете Верхней Месопотамии.',
@@ -314,7 +314,7 @@
       film_troy_title: 'アナトリア：1万2千年の物語',
       film_troy_desc: 'ギョベクリ・テペからアニまで。10の遺跡を巡る、アナトリア文明の旅。',
       film_2_title: 'ヘルモゲネスとマグネシアの大理石', film_2_desc: 'メアンドロス渓谷に生まれた擬二重周柱式神殿という建築革命。',
-      film_label_efes: '02 · 1分00秒', film_efes_place: 'エフェソス · セルチュク', film_label_next: '次回作 · 04', film_label_kap: "03 · 1分00秒", film_kap_place: "カッパドキア · ネヴシェヒル", film_kap_title: "カッパドキア：岩に秘められた物語", film_kap_desc: "火山灰から妖精の煙突、岩窟教会、地下都市、そして夜明けの気球まで。カッパドキアの1分間。",
+      film_label_efes: '02 · 1分00秒', film_efes_place: 'エフェソス · セルチュク', film_label_next: '次回作 · 05', film_label_kap: "03 · 1分00秒", film_kap_place: "カッパドキア · ネヴシェヒル", film_kap_title: "カッパドキア：岩に秘められた物語", film_kap_desc: "火山灰から妖精の煙突、岩窟教会、地下都市、そして夜明けの気球まで。カッパドキアの1分間。", film_label_ist: "04 · 1分00秒", film_ist_place: "イスタンブール · 歴史地区", film_ist_title: "イスタンブール：二つの大陸が出会う場所", film_ist_desc: "アヤソフィア、ヒッポドローム、地下宮殿、トプカプ宮殿、スレイマニエ。歴史地区を1分で。",
       film_efes_title: 'エフェソス：消えることのない光',
       film_efes_desc: 'アルテミス神殿に残る最後の柱から、夕日に染まるケルスス図書館まで。イオニアの大都市を巡る1分間。',
       film_3_title: 'タシュ・テペレル：農耕以前', film_3_desc: '上部メソポタミアの最初の光に照らされたギョベクリ・テペとカラハン・テペ。',
@@ -391,6 +391,7 @@
     anadolu: { file: 'anadolu', poster: '/assets/film/anadolu-poster.jpg', label: 'film_label_1', place: 'film_1_place', title: 'film_troy_title', desc: 'film_troy_desc' },
     efes: { file: 'efes', poster: '/assets/film/efes-poster.jpg', label: 'film_label_efes', place: 'film_efes_place', title: 'film_efes_title', desc: 'film_efes_desc' },
     kapadokya: { file: 'kapadokya', poster: '/assets/film/kapadokya-poster.jpg', label: 'film_label_kap', place: 'film_kap_place', title: 'film_kap_title', desc: 'film_kap_desc' },
+    istanbul: { file: 'istanbul', poster: '/assets/film/istanbul-poster.jpg', label: 'film_label_ist', place: 'film_ist_place', title: 'film_ist_title', desc: 'film_ist_desc' },
   };
   const FILM_LANGS = ['tr', 'en', 'de', 'ru', 'ja']; // seslendirmesi olan diller; diğerlerinde EN oynar
   let activeFilm = 'anadolu';
