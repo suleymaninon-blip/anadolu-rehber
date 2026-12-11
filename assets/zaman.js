@@ -2,10 +2,12 @@
 // Veri assets/zaman-veri.js (window.AG_ZAMAN). Harita anasayfa.js'ten window.agAtlas() ile alınır.
 // Çizim Leaflet haritasının üstündeki bir <canvas>'ta; her karede enlem/boylam piksele çevrildiği için kaydırma/yakınlaştırma bozulmaz.
 (function () {
-  const D = window.AG_ZAMAN;
-  if (!D) return;
-  const E = D.olaylar, N = E.length;
-  const SURE = { nokta: 4.6, goc: 6.6, etki: 5.6, son: 4.6 }; // saniye (1× hızda)
+  // İki veri seti aynı motoru paylaşır: 'zaman' (medeniyetler, zaman-veri.js) ve 'miras' (buluşlar ve eserler, miras-veri.js)
+  const KUMELER = { zaman: window.AG_ZAMAN, miras: window.AG_MIRAS };
+  if (!KUMELER.zaman && !KUMELER.miras) return;
+  let aktif = 'zaman', D = KUMELER.zaman || KUMELER.miras, E = D.olaylar, N = E.length;
+  const SURE0 = { nokta: 4.6, goc: 6.6, etki: 5.6, son: 4.6 }; // saniye (1× hızda)
+  const sure = tip => (D.sure && D.sure[tip]) || SURE0[tip];
   const dil = () => { const l = window.agLang || (document.documentElement.lang || 'tr').slice(0, 2); return D.ui[l] ? l : 'en'; };
   const U = () => D.ui[dil()];
   const metin = ev => ev[dil()] || ev.en;
@@ -77,23 +79,25 @@
   }
 
   // ───────── AÇ / KAPAT ─────────
-  function ac() {
+  function ac(ad) {
     const a = window.agAtlas && window.agAtlas();
     if (!a || !a.map) return;
+    ad = KUMELER[ad] ? ad : (KUMELER.zaman ? 'zaman' : 'miras');
+    aktif = ad; D = KUMELER[ad]; E = D.olaylar; N = E.length;
     if (!tuval) kur();
+    kaydirici.max = N; kaydirici.value = 0;
     harita = a.map; katmanlar = a.markersLayer;
-    acik = true;
+    const zatenAcik = acik; acik = true;
     document.getElementById('atlas-map').classList.add('zaman-acik');
     document.getElementById('zaman-katman').style.display = 'block'; kart.style.display = 'block';
     cubuk.classList.remove('hidden');
     if (katmanlar && harita.hasLayer(katmanlar)) harita.removeLayer(katmanlar);
     harita.closePopup();
-    eskiSnap = harita.options.zoomSnap; harita.options.zoomSnap = 0.25;
-    if (harita.zoomControl) harita.zoomControl.remove();
+    if (!zatenAcik) { eskiSnap = harita.options.zoomSnap; harita.options.zoomSnap = 0.25; if (harita.zoomControl) harita.zoomControl.remove(); }
     const dar = harita.getSize().x < 640;
     harita.fitBounds(dar ? [[35.2, 24.5], [42.4, 45.5]] : [[32.4, 21.5], [43.2, 46.5]], { animate: true, padding: [6, 6] });
-    harita.on('move zoom', yenidenCiz);
-    document.querySelectorAll('[data-atlas-btn]').forEach(b => b.classList.toggle('!border-terracotta', b.dataset.atlasBtn === 'zaman'));
+    if (!zatenAcik) harita.on('move zoom', yenidenCiz);
+    document.querySelectorAll('[data-atlas-btn]').forEach(b => b.classList.toggle('!border-terracotta', b.dataset.atlasBtn === aktif));
     pos = 0; sonIdx = -1; oynuyor = !matchMedia('(prefers-reduced-motion: reduce)').matches;
     yaziGuncelle(true); dongu(); ciz();
   }
@@ -115,10 +119,10 @@
     cancelAnimationFrame(raf); sonZaman = performance.now();
     const adim = now => {
       if (!acik) return;
-      const dt = Math.min(0.1, (now - sonZaman) / 1000); sonZaman = now;
+      const dt = Math.max(0, Math.min(0.1, (now - sonZaman) / 1000)); sonZaman = now;
       if (oynuyor) {
         const i = Math.min(N - 1, Math.floor(pos));
-        pos += dt * hiz / SURE[E[i].tip];
+        pos += dt * hiz / sure(E[i].tip);
         if (pos >= N) { pos = N - 0.0001; oynuyor = false; yaziGuncelle(true); }
         kaydirici.value = pos;
         yaziGuncelle();
@@ -274,5 +278,5 @@
     }
   }
 
-  window.agZaman = { ac, kapat, get acik() { return acik; } };
+  window.agZaman = { ac, kapat, get acik() { return acik; }, get aktif() { return aktif; } };
 })();
