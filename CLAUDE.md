@@ -113,11 +113,14 @@ Rehber doğrulama (10 Aralık 2026): başvuru formu profil fotoğrafı (açık `
 
 Row Level Security is defined in `supabase/guvenlik_1_hazirlik.sql` and `supabase/guvenlik_2_kilitleme.sql`. The public site (anon key) can only read approved rows and non-personal columns; `rehberler.email/telefon/sertifika`, `rezervasyonlar` and `komisyonlar` are admin-only. The public site therefore must request explicit columns from `rehberler` and uses the RPCs `rezervasyon_dogrula` and `degerlendirme_bul` instead of reading `rezervasyonlar`.
 
-### Admin panel
+### Admin panel (yeniden tasarım 11 Aralık 2026)
 
-- Login uses Supabase Auth (`/auth/v1/token`); the session lives in `sessionStorage` and every REST call sends the admin's access token via `authHeaders()`. Only emails listed in the `admin_kullanicilar` table count as admin (`is_admin()`).
-- E-mail is sent through the `mail-gonder` Edge Function (`supabase/functions/mail-gonder`); the Resend key is the `RESEND_API_KEY` Supabase secret. Never put secrets in the HTML files — the repo is public.
-- Pages: Dashboard, Rehber Başvuruları, Kullanıcı Fotoğrafları, Rezervasyonlar, Komisyon Yönetimi, Yorum Yönetimi.
+- `admin-panel.html`: site + uygulama için TEK ortak panel, açık tema (Inter + Cinzel marka), mobil uyumlu (≤860 px yan menü çekmece). Menü: Genel bakış · İçerik (ziyaretçi fotoğrafları, ören yeri yorumları) · Rehberler (rehberler ve başvurular, rehber yorumları) · Ziyaretçiler (iletişim talepleri) · Raporlar (istatistik) · Ayarlar (ekip ve roller). Sayfa `#hash` ile açılır (`#fotolar`, `#talepler`…).
+- Bütün tablolar bir kez `V`'ye yüklenir, sayfalar oradan çizilir (`ciz()`); 5 dakikada bir yenilenir. Ören yeri adları `/sites-data.js`'ten (118 yer). Kullanıcı metni her yerde `e()` ile kaçırılır.
+- Üst çubukta kaynak süzgeci (Tümü / Web / Uygulama): kayıtlardaki `kaynak` sütununa göre. Siteden ve uygulamadan eklenen kayıtlara `kaynak` değerini `assets/kaynak.js` koyar (`<script src="/assets/kaynak.js" data-kaynak="web|uygulama">`; uygulama.html, şablon, rehber-ol). Sütun/izin yoksa kayıt kaynaksız yeniden gönderilir.
+- Roller: `admin_kullanicilar.rol` = `yonetici` | `moderator`. Moderatör yalnız fotoğraf, ören yeri yorumu ve rehber yorumu yönetir; rehberler, talepler (kişisel veri) ve ekip sayfası ona gizli ve RLS'te kapalı (`is_yonetici()`). RPC'ler: `panel_ben`, `panel_ekip`, `panel_ekip_kaydet`, `panel_ekip_sil`, `rehber_puan_guncelle`. Gerekli SQL: `supabase/panel_roller.sql` (sahibi çalıştırmadıysa panel herkesi yönetici sayar ve Ekip sayfasında uyarı gösterir). Yeni kişinin giriş yapması için ayrıca Supabase Authentication'da hesap açılmalı.
+- Login uses Supabase Auth (`/auth/v1/token`); oturum `sessionStorage`'da. E-posta `mail-gonder` Edge Function üzerinden (Resend anahtarı `RESEND_API_KEY` sırrı). Never put secrets in the HTML files — the repo is public.
+- Komisyon sayfası yeni panelde yok (komisyonsuz model); `komisyonlar` tablosu duruyor, eski kod git geçmişinde.
 
 ### Multilingual system
 
