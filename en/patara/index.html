@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Patara", "description": "Patara in Kaş, Antalya: capital of the Lycian League. Assembly hall, lighthouse, triumphal arch, St Nicholas tradition, tickets, hours and how to get there.", "url": "https://anatoliaguides.com/en/patara/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Patara_Ruins_%287023429755%29.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.26, "longitude": 29.32}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is there to see at Patara?", "acceptedAnswer": {"@type": "Answer", "text": "The League's bouleuterion, the theatre, the Arch of Mettius Modestus, Nero's lighthouse, Hadrian's granary, baths, sarcophagi and the Tepecik acropolis are the main highlights."}}, {"@type": "Question", "name": "What is the entrance fee, and is MuseumCard valid?", "acceptedAnswer": {"@type": "Answer", "text": "Adult Turkish citizens pay 200 TL and MuseumCard is valid. Foreign visitors pay €15, rising to €16 from 1 April 2027. The beach may have a separate charge."}}, {"@type": "Question", "name": "Was Santa Claus really born at Patara?", "acceptedAnswer": {"@type": "Answer", "text": "St Nicholas is said to have been born at Patara, but he was bishop of Myra (Demre), where the church dedicated to him stands."}}, {"@type": "Question", "name": "Why is Patara called the cradle of democracy?", "acceptedAnswer": {"@type": "Answer", "text": "The Lycian League's assembly met here, with delegates from 23 cities voting by weight. Montesquieu praised this system."}}, {"@type": "Question", "name": "Can the site be visited at night?", "acceptedAnswer": {"@type": "Answer", "text": "Under the Ministry of Culture and Tourism's night museum programme the city has recently been lit up and opened in the evenings during summer. Check the official site for current hours."}}, {"@type": "Question", "name": "When is the best time to visit?", "acceptedAnswer": {"@type": "Answer", "text": "May–June and September–October are ideal. The ruins get very hot in summer, so go early in the morning or in the evening."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Harbour, oracle and League</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Patara lies at the south-western end of the Xanthos Valley, where the Xanthos (Eşen) River reaches the sea. Its name appears in Hittite texts of the thirteenth century BC, and in Lycian it is Pttara. As the valley&#39;s only port on the sea, the city served Xanthos and later became famous for the oracle of Apollo. Excavations also illuminate its early days: defensive structures going back to the sixth century BC have been found at Tepecik, north of the city.</p>
-        <p class="text-slateink leading-relaxed ">In the Lycian League, Patara was one of the six large cities with three votes each. The League was governed by an assembly in which its 23 cities were represented according to size; Montesquieu praised the structure as the most perfect republic. The League&#39;s assembly met in Patara&#39;s bouleuterion. When Claudius made Lycia a Roman province in AD 43, Patara became the provincial capital.</p>
-        <p class="text-slateink leading-relaxed ">Under Rome the city grew rich: the lighthouse under Nero, the baths bearing Vespasian&#39;s name, Hadrian&#39;s great granary and the triumphal arch adorned its harbour street. Over time the harbour silted up with alluvium from the Eşen River and turned into a lake and marsh ringed by dunes, and the city was buried in sand. Regular excavation has continued since 1988.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Patara lies at the south-western end of the Xanthos Valley, where the Xanthos (Eşen) River reaches the sea. Its name appears in Hittite texts of the thirteenth century BC, and in Lycian it is Pttara. As the valley&#39;s only port on the sea, the city served Xanthos and later became famous for the oracle of Apollo. Excavations also illuminate its early days: defensive structures going back to the sixth century BC have been found at Tepecik, north of the city.</p>
+        <p class="text-slateink leading-relaxed  ">In the Lycian League, Patara was one of the six large cities with three votes each. The League was governed by an assembly in which its 23 cities were represented according to size; Montesquieu praised the structure as the most perfect republic. The League&#39;s assembly met in Patara&#39;s bouleuterion. When Claudius made Lycia a Roman province in AD 43, Patara became the provincial capital.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Under Rome the city grew rich: the lighthouse under Nero, the baths bearing Vespasian&#39;s name, Hadrian&#39;s great granary and the triumphal arch adorned its harbour street. Over time the harbour silted up with alluvium from the Eşen River and turned into a lake and marsh ringed by dunes, and the city was buried in sand. Regular excavation has continued since 1988.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Early Period</button><button type="button" data-val="lycian" class="filter-btn">Lycian League</button><button type="button" data-val="roman" class="filter-btn">Rome and After</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">13th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Patara in Hittite texts</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="civic" class="filter-btn">Public Buildings</button><button type="button" data-val="harbour" class="filter-btn">Harbour and Roads</button><button type="button" data-val="baths" class="filter-btn">Baths and Granary</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bouleuterion" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The Monument of the Roads and early democracy</h2>
         <p class="text-stone-300 leading-relaxed">One of Patara&#39;s most remarkable finds is the Monument of the Roads (Stadiasmus Patarensis), set up around AD 45–46 under Claudius. Found in 1993, it lists the roads of the new province of Lycia with distances and is a key source for Lycian historical geography; it is now in the Antalya Museum.</p><p class="text-stone-300 leading-relaxed">The League&#39;s assembly puts Patara at the centre of debates about the cradle of democracy. Delegates voted according to the size of their cities, a system said to be the model praised in Montesquieu&#39;s The Spirit of the Laws.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Weighted representation</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The six largest cities cast three votes each, medium-sized cities two, small ones one.</p>
@@ -423,11 +443,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Home of Santa Claus</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The most famous resident of Patara in tradition is Bishop Nicholas, said to have come from a wealthy family and to have given his money to the poor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The story goes that there were three sisters too poor to marry. At night Nicholas threw bags of gold through their windows. This secret kindness became the seed of the Santa Claus legend.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Patara was also one of Lycia&#39;s important oracle centres. Two fames in one city: prophecy and kindness.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The most famous resident of Patara in tradition is Bishop Nicholas, said to have come from a wealthy family and to have given his money to the poor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The story goes that there were three sisters too poor to marry. At night Nicholas threw bags of gold through their windows. This secret kindness became the seed of the Santa Claus legend.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Patara was also one of Lycia&#39;s important oracle centres. Two fames in one city: prophecy and kindness.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_nikolaos_etspex" alt="St Nicholas" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">St Nicholas</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of academic publications and official records on Patara; summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.academia.edu/433399/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Monument of the Roads</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Stadiasmus Patarensis: Itinera Romana Provinciae Lyciae</h3>
@@ -549,10 +570,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kalkan</td><td class="px-5 py-2.5 text-slateink">~16 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kaş</td><td class="px-5 py-2.5 text-slateink">~43 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 h 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Airport</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~1 h 45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Xanthos and Letoon</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Patara + the beach</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Explore the ruins and the assembly hall in the cool of the morning, then cool off on the long beach in the afternoon. Watch the sunset from the dunes.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Patara + Xanthos–Letoon</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See three complementary Lycian sites in a day: Patara&#39;s harbour, Xanthos&#39;s monumental tombs and Letoon&#39;s sanctuary.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibuses run from Kalkan and Fethiye to Gelemiş, more often in season. If you drive, you can park right at the entrance.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The ruins are open and shadeless; bring a hat, water and comfortable shoes. The beach is a nesting ground of the loggerhead turtle Caretta caretta, so follow the rules on summer evenings.</p></div>
         </div>
@@ -637,6 +658,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -644,7 +669,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

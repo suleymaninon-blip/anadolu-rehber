@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ニカイア（イズニク）", "description": "ニカイア（イズニク）ガイド。325年の公会議、レフケ門、ローマ劇場、アヤソフィア、湖の中のバシリカ、イズニク博物館の料金と開館時間、アクセス。", "url": "https://anatoliaguides.com/ja/nikaia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Iznik_Wall_at_Lefke_Gate_8275.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Bursa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.4272, "longitude": 29.722}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ニカイアとイズニクは同じ場所ですか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。ニカイアは古代の名で、イズニクは、その名が少しずつ変わってできたトルコ語の形です。"}}, {"@type": "Question", "name": "ニカイア公会議はいつ開かれましたか。", "acceptedAnswer": {"@type": "Answer", "text": "第1回公会議は、コンスタンティヌス1世の召集により紀元後325年に、第7回公会議は787年にこの都市のアヤソフィアで開かれました。"}}, {"@type": "Question", "name": "入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "イズニク博物館は有料です（トルコ人の成人は200 TL、外国人は3ユーロ、一部の区分は無料）。城壁、城門、アヤソフィアは入場無料です。"}}, {"@type": "Question", "name": "ローマ劇場は見学できますか。", "acceptedAnswer": {"@type": "Answer", "text": "劇場は発掘と修復の最中です。見学の条件は変わることがあるため、イズニク博物館にご確認ください。"}}, {"@type": "Question", "name": "湖の中のバシリカとは何ですか。", "acceptedAnswer": {"@type": "Answer", "text": "2014年に、岸から約20 m沖の浅い水中で見つかったバシリカの遺構です。聖ネオフィトスのものか、聖なる教父たちの教会のものかは、今も議論されています。"}}, {"@type": "Question", "name": "公会議はどの教会で開かれましたか。", "acceptedAnswer": {"@type": "Answer", "text": "正確な場所は分かっていません。伝承は皇帝の宮殿を指しており、特定の教会は記録されていません。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">四つの帝国の首都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">この都市は、紀元前316年頃にアレクサンドロスの将軍の一人アンティゴノスによって、アンティゴネイアの名で創建されました。数年後、リュシマコスが自分の妻ニカイアにちなんで改名します。やがてビテュニア王国に編入されて初期の首都の一つとなり、のちにニコメディアの陰に隠れましたが、ローマ時代にもビテュニアで最も重要な都市の一つでした。小プリニウスは総督在任中、トラヤヌス帝への書簡で、この都市の劇場の建設について記しています。</p>
-        <p class="text-slateink leading-relaxed ">紀元後325年、コンスタンティヌス1世は帝国各地の司教をニカイアに集めました。会議の主な論点は、アレクサンドリアのアリウスの教えでした。子は父と同一の実体なのか、それとも造られた存在なのか、という問いです。参加者はアリウスの見解を退け、子は父と「同一の実体」であると述べる信条を採択しました。今日ニカイア信条として知られるこの文書は、キリスト教の信仰告白として最も広く共有されているものの一つです。787年には、この都市のアヤソフィアで第7回公会議も開かれました。</p>
-        <p class="text-slateink leading-relaxed ">1204年に十字軍がコンスタンティノープルを占領すると、ビザンツの政権はここに逃れ、イズニクは1261年までラスカリス朝のニカイア帝国の首都でした。1331年にオルハン・ガーズィーがこの都市を征服します。イズニクは初期のオスマン朝の中心地の一つとなり、15〜16世紀にはタイルで世界的な名声を得ました。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">この都市は、紀元前316年頃にアレクサンドロスの将軍の一人アンティゴノスによって、アンティゴネイアの名で創建されました。数年後、リュシマコスが自分の妻ニカイアにちなんで改名します。やがてビテュニア王国に編入されて初期の首都の一つとなり、のちにニコメディアの陰に隠れましたが、ローマ時代にもビテュニアで最も重要な都市の一つでした。小プリニウスは総督在任中、トラヤヌス帝への書簡で、この都市の劇場の建設について記しています。</p>
+        <p class="text-slateink leading-relaxed  ">紀元後325年、コンスタンティヌス1世は帝国各地の司教をニカイアに集めました。会議の主な論点は、アレクサンドリアのアリウスの教えでした。子は父と同一の実体なのか、それとも造られた存在なのか、という問いです。参加者はアリウスの見解を退け、子は父と「同一の実体」であると述べる信条を採択しました。今日ニカイア信条として知られるこの文書は、キリスト教の信仰告白として最も広く共有されているものの一つです。787年には、この都市のアヤソフィアで第7回公会議も開かれました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">1204年に十字軍がコンスタンティノープルを占領すると、ビザンツの政権はここに逃れ、イズニクは1261年までラスカリス朝のニカイア帝国の首都でした。1331年にオルハン・ガーズィーがこの都市を征服します。イズニクは初期のオスマン朝の中心地の一つとなり、15〜16世紀にはタイルで世界的な名声を得ました。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="ottoman" class="filter-btn">オスマン時代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前316年頃</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アンティゴネイアの創建</h3>
@@ -224,7 +242,7 @@
         <button type="button" data-val="walls" class="filter-btn">城壁と城門</button><button type="button" data-val="civic" class="filter-btn">ローマ時代の建物</button><button type="button" data-val="church" class="filter-btn">教会</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-lefke-kapisi" data-group="walls" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Iznik_Wall_at_Lefke_Gate_8275.jpg?width=1920" data-cap="レフケ門" aria-label="写真を拡大: レフケ門"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iznik_Wall_at_Lefke_Gate_8275.jpg?width=800" alt="レフケ門" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -323,7 +341,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -380,6 +398,8 @@
           <a href="#m-sualti-bazilikasi" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -391,7 +411,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">「ニカイア」の名を広めた二つの会議</h2>
         <p class="text-stone-300 leading-relaxed">ニカイアは、キリスト教史で二つの公会議を開いた唯一の都市です。紀元後325年の第1回と、787年の第7回です。最初の会議ではアリウスの教えが議論されてニカイア信条の最初の形が採択され、二度目の会議では聖像の崇敬が認められました。</p><p class="text-stone-300 leading-relaxed">この二つの会議によって、都市は今日、キリスト教世界の巡礼地となっています。2025年には第1回公会議の1700周年が記念され、教皇レオ14世の訪問によって、湖の中のバシリカが再び注目を集めました。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">ニカイア信条</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">325年に採択された文書は、子が父と同一の実体であると述べています。のちの数世紀に拡充された形は、今日のほとんどのキリスト教共同体に共通する文書です。</p>
@@ -411,11 +431,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">信仰の都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">紀元後325年、皇帝コンスタンティヌス1世は、帝国各地の司教をニカイアに呼び集めました。伝承は参加者を318人としていますが、現代の研究者は300人ほどと見ています。議論されたのは、子が父と同一の実体なのか、造られた存在なのか、という問いでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">数日間の議論の末、アリウスの教えは退けられ、子は父と「同一の実体」であると述べる信条が採択されました。この文書は、キリスト教の信仰告白として最も広く共有されているものの一つの核となりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">公会議が正確にどこで開かれたのかは分かっていません。伝承は皇帝の宮殿を指しており、湖の中のバシリカの発掘は、のちに岸辺に記念教会が建てられたことを示唆しています。確かなのは、この会議の遺産が今も生き続け、この都市の名が今日でも何百万もの人々に語られていることです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">紀元後325年、皇帝コンスタンティヌス1世は、帝国各地の司教をニカイアに呼び集めました。伝承は参加者を318人としていますが、現代の研究者は300人ほどと見ています。議論されたのは、子が父と同一の実体なのか、造られた存在なのか、という問いでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">数日間の議論の末、アリウスの教えは退けられ、子は父と「同一の実体」であると述べる信条が採択されました。この文書は、キリスト教の信仰告白として最も広く共有されているものの一つの核となりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">公会議が正確にどこで開かれたのかは分かっていません。伝承は皇帝の宮殿を指しており、湖の中のバシリカの発掘は、のちに岸辺に記念教会が建てられたことを示唆しています。確かなのは、この会議の遺産が今も生き続け、この都市の名が今日でも何百万もの人々に語られていることです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_konstantinos_hyxykm" alt="コンスタンティヌス1世" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">コンスタンティヌス1世</h3>
@@ -432,7 +453,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">イズニクとニカイアに関する公式ページ、学術論文、報道から選んだ資料です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/22340-bursa-iznik-museum/22340/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Bursa İznik Museum</h3>
@@ -543,10 +564,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">オルハンガーズィ</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イェニシェヒル空港</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ヤロワ</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ブルサ中心部</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イスタンブル</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">約3時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">城壁＋博物館＋アヤソフィア</h3><p class="text-sm text-slateink mt-2 leading-relaxed">レフケ門から始めて、イズニク博物館とアヤソフィアを見学し、午後は湖岸へ向かいます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">公会議のルート</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アヤソフィアから湖岸まで歩きます。湖の中のバシリカの遺構とその周辺の発掘区域を見て、夕方にはタイル工房に立ち寄ります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ブルサとヤロワからイズニクへは、バスとミニバスが定期的に運行しています。車の場合は、ブルサ〜オルハンガーズィ〜イズニク、またはヤロワ〜オルハンガーズィ〜イズニクの道を通ります。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏の午後は暑くなります。モスクに入る際は、服装の決まりを守ってください。湖のバシリカの見え方は、水位によって変わります。</p></div>
         </div>
@@ -631,6 +652,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -638,7 +663,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

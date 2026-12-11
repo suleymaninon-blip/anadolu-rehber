@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Magnesia am Mäander", "description": "Magnesia am Mäander in Germencik, Aydın: Hermogenes' Artemistempel, eines der großen Stadien der Antike, Agora, mit aktuellen Preisen, Zeiten und Anreise.", "url": "https://anatoliaguides.com/de/magnesia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnesia_Stadium.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.86, "longitude": 27.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt die antike Stadt Magnesia?", "acceptedAnswer": {"@type": "Answer", "text": "Im Landkreis Germencik der Provinz Aydın, in Tekin Mahallesi, etwa 4 km von Ortaklar entfernt, direkt an der Straße Ortaklar–Söke."}}, {"@type": "Question", "name": "Wird Eintritt erhoben, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Ein Vollticket kostet für türkische Staatsbürger 200 TL, die MüzeKart gilt, und türkische Staatsbürger unter 18 und über 65 Jahren haben freien Eintritt. Ausländische Besucher zahlen 3 €, ab 1. April 2027 5 €."}}, {"@type": "Question", "name": "Ist es derselbe Ort wie Magnesia in Manisa?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Diese Seite behandelt Magnesia am Mäander in Aydın (Magnesia ad Maeandrum). Magnesia am Sipylos (Magnesia ad Sipylum), der antike Name von Manisa, ist eine andere Stadt und Schauplatz der berühmten Schlacht bei Magnesia im Jahr 190 v. Chr."}}, {"@type": "Question", "name": "Wie viele Menschen fasste das Stadion?", "acceptedAnswer": {"@type": "Answer", "text": "Die Quellen nennen unterschiedliche Zahlen zwischen 25.000 und 40.000; die meisten wissenschaftlichen Einschätzungen gehen von etwa 30.000 aus. Es ist eines der am besten erhaltenen Stadien Anatoliens."}}, {"@type": "Question", "name": "Wo befindet sich der Fries des Artemistempels heute?", "acceptedAnswer": {"@type": "Answer", "text": "Platten des Amazonomachie-Frieses und Fragmente des Tempels des Zeus Sosipolis sind im Louvre (Paris), in den Archäologischen Museen Istanbul, im Pergamonmuseum (Berlin) und im Archäologischen Museum Aydın ausgestellt."}}, {"@type": "Question", "name": "Wird noch gegraben?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Nach den Arbeiten von Charles Texier in den 1840er Jahren und von Carl Humann in den 1890er Jahren graben Teams der Universität Ankara seit 1984 an der Stätte."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine heilige Stadt am Mäander</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">In der Antike lag Magnesia mitten im Dreieck aus Ephesos, Priene und Tralleis, an einem Kreuzungspunkt der Straßen, die diese Städte verbanden. Der Legende nach gründeten die Magneten die Stadt; sie waren auf Rat des Apollon-Orakels von Thessalien nach Kreta und weiter an die Küste Anatoliens gezogen. Wo das erste Magnesia lag, ist unbekannt; die Stadt, durch die Besucher heute gehen, ist die zweite Siedlung, die um 400 v. Chr. in das Tal des Gümüşçay am Fuß des Thorax (Gümüşdağ) verlegt wurde, neben das Heiligtum der Artemis Leukophrys.</p>
-        <p class="text-slateink leading-relaxed ">Die Stadt wurde auf einem Rastergrundriss angelegt, der Heiligtum, Agora und Sportstätten zu einem einzigen Plan verband. Artemis wurde hier als Leukophryene verehrt, die „Weißbrauige“. Um 221/220 v. Chr. glaubten die Magnesier, die Göttin sei ihnen erschienen, und verkündeten es anderen Städten; das zu ihren Ehren gefeierte Fest der Leukophryena fand in der gesamten griechischen Welt Anerkennung, und die Stadt samt Heiligtum wurde als unverletzlich (asylos) anerkannt. Das Stadion, in dem die Wettkämpfe des Festes stattfanden, trug Magnesia den Beinamen „Stadt der Wettläufe“ ein.</p>
-        <p class="text-slateink leading-relaxed ">Magnesia bestand in der römischen Provinz Asia weiter und wurde in byzantinischer Zeit Bischofssitz. Der vom Gümüşçay mitgeführte Schlick begrub die Stadt nach und nach, und sie lag jahrhundertelang unter der Erde. Bei den deutschen Grabungen der 1890er Jahre wurden die wertvollsten Architekturstücke der Tempel des Zeus und der Artemis nach Berlin und Paris gebracht; vor Ort legen Teams der Universität Ankara die Stadt seit 1984 Schritt für Schritt frei.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">In der Antike lag Magnesia mitten im Dreieck aus Ephesos, Priene und Tralleis, an einem Kreuzungspunkt der Straßen, die diese Städte verbanden. Der Legende nach gründeten die Magneten die Stadt; sie waren auf Rat des Apollon-Orakels von Thessalien nach Kreta und weiter an die Küste Anatoliens gezogen. Wo das erste Magnesia lag, ist unbekannt; die Stadt, durch die Besucher heute gehen, ist die zweite Siedlung, die um 400 v. Chr. in das Tal des Gümüşçay am Fuß des Thorax (Gümüşdağ) verlegt wurde, neben das Heiligtum der Artemis Leukophrys.</p>
+        <p class="text-slateink leading-relaxed  ">Die Stadt wurde auf einem Rastergrundriss angelegt, der Heiligtum, Agora und Sportstätten zu einem einzigen Plan verband. Artemis wurde hier als Leukophryene verehrt, die „Weißbrauige“. Um 221/220 v. Chr. glaubten die Magnesier, die Göttin sei ihnen erschienen, und verkündeten es anderen Städten; das zu ihren Ehren gefeierte Fest der Leukophryena fand in der gesamten griechischen Welt Anerkennung, und die Stadt samt Heiligtum wurde als unverletzlich (asylos) anerkannt. Das Stadion, in dem die Wettkämpfe des Festes stattfanden, trug Magnesia den Beinamen „Stadt der Wettläufe“ ein.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Magnesia bestand in der römischen Provinz Asia weiter und wurde in byzantinischer Zeit Bischofssitz. Der vom Gümüşçay mitgeführte Schlick begrub die Stadt nach und nach, und sie lag jahrhundertelang unter der Erde. Bei den deutschen Grabungen der 1890er Jahre wurden die wertvollsten Architekturstücke der Tempel des Zeus und der Artemis nach Berlin und Paris gebracht; vor Ort legen Teams der Universität Ankara die Stadt seit 1984 Schritt für Schritt frei.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Frühzeit</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenismus</button><button type="button" data-val="roman" class="filter-btn">Römisch &amp; Byzantinisch</button><button type="button" data-val="modern" class="filter-btn">Ausgrabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Archaik</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die Stadt der Magneten</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Heiligtum</button><button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button><button type="button" data-val="spectacle" class="filter-btn">Schauspiel</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-artemis" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_Magnesia_ad_Meandrum_32_Louvre.jpg?width=1920" data-cap="Tempel der Artemis Leukophryene" aria-label="Foto vergrößern: Tempel der Artemis Leukophryene"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_Magnesia_ad_Meandrum_32_Louvre.jpg?width=800" alt="Tempel der Artemis Leukophryene" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -304,7 +322,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -361,6 +379,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -372,7 +392,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Hermogenes und der pseudodipterale Grundriss: eine Theorie in Säulen</h2>
         <p class="text-stone-300 leading-relaxed">Große ionische Tempel waren traditionell von zwei Säulenreihen umgeben (dipteral). In Magnesia ließ Hermogenes die innere Reihe weg und stellte die äußere Säulenhalle zwei Säulenabstände von der Cellawand entfernt auf, sodass den Tempel ein breiter, ringsum begehbarer Umgang umgab. Diese Anordnung heißt pseudodipteral, „falsch dipteral“. Vitruv nennt Hermogenes als ihren Erfinder.</p><p class="text-stone-300 leading-relaxed">Hermogenes schrieb auch ein Buch über den Tempel von Magnesia; es ist nicht erhalten, doch Vitruvs Bericht zeigt, wie seine Proportionslehre (Eustylos) in die römische Architektur einging. In Magnesia ist die unmittelbarste Spur dieser Lehre der Grundriss der Säulenplattform sowie die Fries- und Kapitellfragmente im Louvre und in Berlin.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Pseudodipteraler Grundriss</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Durch den Wegfall der inneren Säulenreihe entstand rund um die Cella ein breiter Umgang; den Tempel umgeben 8 × 15 Säulen.</p>
@@ -392,11 +412,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Reise der Magneten und die Erscheinung der Artemis</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Der Legende nach wurde Magnesia von den Magneten aus Thessalien gegründet. Sie befragten Apollon in Delphi und folgten dem Rat des Orakels zuerst nach Kreta und von dort an die Küste Anatoliens; der Gründerheros Leukippos gilt als Anführer der Reise. Wo die erste Stadt der Magneten am Mäander lag, ist heute unbekannt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Jahrhunderte später, um 221/220 v. Chr., glaubten die Magnesier, Artemis sei in ihrer Stadt erschienen. Das Orakel war wiederum das von Delphi; es riet ihnen, der Göttin einen Tempel zu bauen und die Stadt für heilig erklären zu lassen. Hermogenes erhielt den Auftrag, diesen Tempel zu entwerfen, und die Stadt erlangte in der griechischen Welt Ruhm als Heiligtum der weißbrauigen Artemis.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Der Legende nach wurde Magnesia von den Magneten aus Thessalien gegründet. Sie befragten Apollon in Delphi und folgten dem Rat des Orakels zuerst nach Kreta und von dort an die Küste Anatoliens; der Gründerheros Leukippos gilt als Anführer der Reise. Wo die erste Stadt der Magneten am Mäander lag, ist heute unbekannt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Jahrhunderte später, um 221/220 v. Chr., glaubten die Magnesier, Artemis sei in ihrer Stadt erschienen. Das Orakel war wiederum das von Delphi; es riet ihnen, der Göttin einen Tempel zu bauen und die Stadt für heilig erklären zu lassen. Hermogenes erhielt den Auftrag, diesen Tempel zu entwerfen, und die Stadt erlangte in der griechischen Welt Ruhm als Heiligtum der weißbrauigen Artemis.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Hermogenes</h3>
@@ -418,7 +439,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Amtliche Tourismusseiten, Aufsätze des Grabungsteams der Universität Ankara und eine antike Quelle, dazu die ausführliche Führerseite zur Stadt.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/779038" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Grabungsgeschichte</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Magnesia ad Maeandrum: 300 Yıllık Araştırma Tarihçesi (1715–2015)</h3>
@@ -535,10 +556,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ortaklar</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~5 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Söke</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Aydın</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Priene</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kuşadası</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~55 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen İzmir Adnan Menderes</td><td class="px-5 py-2.5 text-slateink">~115 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 20 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Magnesia + Priene + Milet</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbringen Sie den Vormittag in Magnesia und fahren Sie nachmittags über Söke weiter nach Priene und Milet. Am selben Tag können Sie am Athenatempel von Priene noch einmal den Spuren des Hermogenes folgen.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Archäologisches Museum Aydın + Magnesia</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Beginnen Sie im Archäologischen Museum Aydın, um Funde aus Magnesia zu sehen, und fahren Sie dann zur Stätte. Die Stücke im Museum und die Plattform und das Stadion vor Ort ergänzen einander.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Öffentliche Verkehrsmittel zur Stätte sind begrenzt; von Aydın oder Söke fahren Minibusse Richtung Ortaklar, von dort bringt Sie ein Taxi ans Ziel. Am bequemsten ist das eigene Auto oder ein Mietwagen.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Im Sommer gibt es kaum Schatten; kommen Sie früh am Morgen oder am späten Nachmittag und nehmen Sie Wasser und einen Hut mit. Achten Sie auf Ihren Tritt auf dem abgenutzten Stein der Stadionsitze.</p></div>
         </div>
@@ -623,6 +644,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -630,7 +655,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

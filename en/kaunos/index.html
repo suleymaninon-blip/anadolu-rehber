@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Kaunos", "description": "Your guide to Kaunos: the Dalyan rock tombs, theatre, harbour and Byzantine church, plus history, ticket prices, opening hours and getting there by boat.", "url": "https://anatoliaguides.com/en/kaunos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lycian_Kings_Tombs-Dalyan.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.84, "longitude": 28.58}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Kaunos?", "acceptedAnswer": {"@type": "Answer", "text": "In the Çandır neighbourhood of Köyceğiz district in Muğla, on the west bank of the Dalyan River, directly opposite Dalyan. It is about 10 minutes by boat from Dalyan and roughly 35 minutes from Dalaman Airport."}}, {"@type": "Question", "name": "How do you get to Kaunos?", "acceptedAnswer": {"@type": "Answer", "text": "The most common way is by river boat from Dalyan: about a 10-minute ride followed by a 15-minute walk along a tree-lined path. You can also cross by car ferry or drive via Çandır village and park in front of the site."}}, {"@type": "Question", "name": "How much is the entrance fee, and is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "A ticket for foreign visitors costs €3 (€5 from 1 April 2027); children under 8 are free. Turkish ID holders enter with the MüzeKart, and Turkish citizens under 18 and over 65 enter free."}}, {"@type": "Question", "name": "Can you go inside the King's Tombs?", "acceptedAnswer": {"@type": "Answer", "text": "The tombs are high on the cliff on the far side of the river and are best seen from a boat. Access to them may be limited for conservation reasons; ask the boat operators or the Fethiye Museum for the current situation."}}, {"@type": "Question", "name": "Is Kaunos a UNESCO World Heritage Site?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Kaunos has been on UNESCO's World Heritage Tentative List since 2014, and work towards its inscription on the permanent list is continuing."}}, {"@type": "Question", "name": "Are excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The excavations that Baki Öğün began in 1966 have continued without a break, led by Cengiz Işık from 2000 to 2021 and by Ufuk Çörtük since 2021; 2026 marked their 60th year."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A border city between sea and river</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kaunos stands on the west bank of the Dalyan River (ancient Calbis), directly opposite today&#39;s Dalyan. In antiquity it was the centre of the frontier region between Caria and Lycia; the Kaunians spoke a language related to Carian but distinct from it. According to myth the city was founded by Kaunos, son of Miletus. Herodotus treats the Kaunians as native to Caria while noting that they themselves claimed Cretan origins.</p>
-        <p class="text-slateink leading-relaxed ">In the 4th century BC the city grew and took on a Greek character under the Carian ruler Mausolus, and in later centuries it passed under Macedonian, Rhodian and Roman control. Under Rome it gained baths, a palaestra and an enlarged theatre. But around 200 BC the silt carried by the Dalyan River had already begun to push the sea back; today the city lies some 8 km from the coast.</p>
-        <p class="text-slateink leading-relaxed ">The stagnant waters also gave Kaunos a reputation for malaria. After a severe malaria epidemic in the 15th century and the arrival of Turkmen tribes in the region, the city was abandoned completely. Its location, forgotten for centuries, was identified by the British archaeologist Hoskyn in 1842, and excavations begun in 1966 have continued without a break.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kaunos stands on the west bank of the Dalyan River (ancient Calbis), directly opposite today&#39;s Dalyan. In antiquity it was the centre of the frontier region between Caria and Lycia; the Kaunians spoke a language related to Carian but distinct from it. According to myth the city was founded by Kaunos, son of Miletus. Herodotus treats the Kaunians as native to Caria while noting that they themselves claimed Cretan origins.</p>
+        <p class="text-slateink leading-relaxed  ">In the 4th century BC the city grew and took on a Greek character under the Carian ruler Mausolus, and in later centuries it passed under Macedonian, Rhodian and Roman control. Under Rome it gained baths, a palaestra and an enlarged theatre. But around 200 BC the silt carried by the Dalyan River had already begun to push the sea back; today the city lies some 8 km from the coast.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The stagnant waters also gave Kaunos a reputation for malaria. After a severe malaria epidemic in the 15th century and the arrival of Turkmen tribes in the region, the city was abandoned completely. Its location, forgotten for centuries, was identified by the British archaeologist Hoskyn in 1842, and excavations begun in 1966 have continued without a break.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Archaic &amp; Classical</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">9th century BC or earlier</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first traces</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="necro" class="filter-btn">Tombs</button><button type="button" data-val="life" class="filter-btn">Spectacle &amp; Daily Life</button><button type="button" data-val="civic" class="filter-btn">Civic &amp; Science</button><button type="button" data-val="sacred" class="filter-btn">Church</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kayamezarlari" data-group="necro" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Kaunos_Kral_Mezarlar%C4%B1_Dalyan_Ortaca_Mu%C4%9Fla.jpg?width=1920" data-cap="Rock Tombs (King&#39;s Tombs)" aria-label="Enlarge photo: Rock Tombs (King&#39;s Tombs)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaunos_Kral_Mezarlar%C4%B1_Dalyan_Ortaca_Mu%C4%9Fla.jpg?width=800" alt="Rock Tombs (King&#39;s Tombs)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           <a href="#m-kayamezarlari" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The harbour that silt erased</h2>
         <p class="text-stone-300 leading-relaxed">The story of Kaunos is written in river mud. Silt carried by the Dalyan River filled the ancient bay; the process, which began around 200 BC, left the city about 8 km inland from today&#39;s coast. The city had two harbours: a southern harbour and an inner harbour, known today as Sülüklü Göl. In their place you now see a reed-covered delta.</p><p class="text-stone-300 leading-relaxed">The change affected both trade and health. The stagnant waters around the harbour brought malaria, and Kaunos became known for it in the ancient world. Even so, with its salt, its trade and its customs regime, the city survived as one of the best-documented small economies of antiquity.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Two harbours</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">A southern harbour and an inner harbour, corresponding to today&#39;s Sülüklü Göl, tied the city to the sea; the retreating water has left a landscape of reeds and lagoon.</p>
@@ -423,11 +443,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City at the River&#39;s Mouth</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kaunos had earned a bad reputation because of its closeness to the marshes. In antiquity people asked, &#39;Why are the Kaunians so pale?&#39; The answer was obvious: malaria.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">But the Kaunians made beautiful things in spite of this hardship. The temple-fronted tombs carved into the rock still enchant everyone who passes by boat along the Dalyan Canal.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to legend, those buried in these tombs swim in the river every night. Boatmen sometimes say they have seen shadows in the water.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Kaunos had earned a bad reputation because of its closeness to the marshes. In antiquity people asked, &#39;Why are the Kaunians so pale?&#39; The answer was obvious: malaria.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">But the Kaunians made beautiful things in spite of this hardship. The temple-fronted tombs carved into the rock still enchant everyone who passes by boat along the Dalyan Canal.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to legend, those buried in these tombs swim in the river every night. Boatmen sometimes say they have seen shadows in the water.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Protogenes</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of the official nomination text, research history, visitor information and news coverage on Kaunos; some of the publications are in Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5906/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient City of Kaunos</h3>
@@ -549,10 +570,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalyan centre (by boat)</td><td class="px-5 py-2.5 text-slateink">~2–3 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ortaca</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İztuzu Beach</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Köyceğiz</td><td class="px-5 py-2.5 text-slateink">~28 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Airport</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Dalyan river tour</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Take a boat from Dalyan across to Kaunos, explore the site, and on the way back view the King&#39;s Tombs from the river. The tour is often combined with stops at Sülüklü Göl and İztuzu.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kaunos + İztuzu</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Explore the city in the cool of the morning, then end the day on İztuzu beach, about 12 km away. The beach is a loggerhead turtle nesting ground, so follow the rules in summer.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dalyan is reached from Dalaman Airport and by buses from the Fethiye and Muğla directions. From Dalyan&#39;s pier there are river boats and a car ferry to the site; those driving can go via Çandır village and park in front of the site.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is little shade in the city at midday in summer, so go early or in the late afternoon and bring water, a hat and sturdy shoes. Viewing the King&#39;s Tombs from the river when the light softens gives the best view.</p></div>
         </div>
@@ -637,6 +658,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -644,7 +669,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

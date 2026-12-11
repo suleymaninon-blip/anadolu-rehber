@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Çatalhöyük", "description": "Çatalhöyük bei Çumra, Konya: über 9.000 Jahre alte jungsteinzeitliche Siedlung, Häuser mit Dacheinstieg, Wandmalereien, Grabungen, Eintritt, Zeiten und Anfahrt.", "url": "https://anatoliaguides.com/de/catalhoyuk/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_12.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Konya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.6676, "longitude": 32.8267}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Çatalhöyük?", "acceptedAnswer": {"@type": "Answer", "text": "Beim Dorf Küçükköy im Landkreis Çumra in Konya, etwa 10 km östlich von Çumra und rund 48 km südöstlich des Zentrums von Konya."}}, {"@type": "Question", "name": "Gibt es Eintritt, und gilt der Museumspass?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Ausländische Besucher zahlen 5 €, ab 1. April 2027 6 €. Der Museumspass gilt, und türkische Staatsbürger unter 18 und über 65 Jahren haben freien Eintritt."}}, {"@type": "Question", "name": "Wie alt ist Çatalhöyük?", "acceptedAnswer": {"@type": "Answer", "text": "Die UNESCO datiert die jungsteinzeitlichen Schichten des Osthügels auf 7400–6200 v. Chr. und den Westhügel auf 6200–5200 v. Chr. Neuere Radiokarbonarbeiten legen für den Osthügel etwa 7100–5950 v. Chr. nahe."}}, {"@type": "Question", "name": "War Çatalhöyük die erste Stadt der Welt?", "acceptedAnswer": {"@type": "Answer", "text": "Oft wird es so bezeichnet, doch die Siedlung hat keine öffentlichen Gebäude, Tempel oder Straßen. Deshalb sprechen Forschende lieber von einem sehr großen Dorf oder einer „Proto-Stadt“."}}, {"@type": "Question", "name": "Wo sind die Funde ausgestellt?", "acceptedAnswer": {"@type": "Answer", "text": "Funde aus Mellaarts Grabungen wie die Wandmalereien, die Stierköpfe und die Figur der Sitzenden Frau befinden sich im Museum für Anatolische Zivilisationen in Ankara; einige Funde aus den neueren Arbeiten sind im Archäologischen Museum Konya."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Die Grabungsbereiche und die Ausstellung lassen sich in 1–1,5 Stunden besichtigen. Mit der Hin- und Rückfahrt von Konya reicht ein halber Tag."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE SIEDLUNG</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Zwei Hügel mitten in der Ebene</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Çatalhöyük liegt beim Dorf Küçükköy im Landkreis Çumra in Konya, wo sich zu beiden Seiten eines alten Bachbetts zwei Hügel erheben; der Name bedeutet „Gabelhügel“. Der höhere Osthügel enthält 18 jungsteinzeitliche Siedlungsschichten aus der Zeit von etwa 7400 bis 6200 v. Chr., während der niedrigere Westhügel in die folgende Kupfersteinzeit hineinreicht. Zusammen bedecken die beiden Hügel 37 Hektar.</p>
-        <p class="text-slateink leading-relaxed ">Das Auffälligste an der Siedlung ist ihre Anlage: Die Häuser wurden Rücken an Rücken gebaut, ohne Straßen oder Plätze. Man ging über die Dächer und stieg über eine Holzleiter durch eine Dachöffnung in sein Haus hinab. Weil jedes Haus irgendwann abgerissen und an derselben Stelle neu gebaut wurde, wuchs der Hügel Schicht für Schicht bis zu seiner heutigen Höhe.</p>
-        <p class="text-slateink leading-relaxed ">Die Bewohner bauten Weizen und Gerste an und hielten Schafe und Ziegen, jagten aber weiterhin Wildrinder und Hirsche. Aus Obsidian, der aus Kappadokien herbeigeschafft wurde, fertigten sie Werkzeuge, Spiegel und Perlen. Die Schätzungen der Einwohnerzahl reichen von einigen Tausend bis zu 8.000; diese Größenordnung macht Çatalhöyük zu einem Schlüsselort, um den Übergang vom Dorf zur Stadt zu verstehen.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Çatalhöyük liegt beim Dorf Küçükköy im Landkreis Çumra in Konya, wo sich zu beiden Seiten eines alten Bachbetts zwei Hügel erheben; der Name bedeutet „Gabelhügel“. Der höhere Osthügel enthält 18 jungsteinzeitliche Siedlungsschichten aus der Zeit von etwa 7400 bis 6200 v. Chr., während der niedrigere Westhügel in die folgende Kupfersteinzeit hineinreicht. Zusammen bedecken die beiden Hügel 37 Hektar.</p>
+        <p class="text-slateink leading-relaxed  ">Das Auffälligste an der Siedlung ist ihre Anlage: Die Häuser wurden Rücken an Rücken gebaut, ohne Straßen oder Plätze. Man ging über die Dächer und stieg über eine Holzleiter durch eine Dachöffnung in sein Haus hinab. Weil jedes Haus irgendwann abgerissen und an derselben Stelle neu gebaut wurde, wuchs der Hügel Schicht für Schicht bis zu seiner heutigen Höhe.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Die Bewohner bauten Weizen und Gerste an und hielten Schafe und Ziegen, jagten aber weiterhin Wildrinder und Hirsche. Aus Obsidian, der aus Kappadokien herbeigeschafft wurde, fertigten sie Werkzeuge, Spiegel und Perlen. Die Schätzungen der Einwohnerzahl reichen von einigen Tausend bis zu 8.000; diese Größenordnung macht Çatalhöyük zu einem Schlüsselort, um den Übergang vom Dorf zur Stadt zu verstehen.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="prehistory" class="filter-btn">Jungsteinzeit &amp; Kupfersteinzeit</button><button type="button" data-val="research" class="filter-btn">Entdeckung &amp; Ausgrabung</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="prehistory" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ca. 7400 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die ersten Häuser</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="site" class="filter-btn">Grabungsbereiche</button><button type="button" data-val="museum" class="filter-btn">Funde in Museen</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dogu-hoyuk" data-group="site" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87atalh%C3%B6y%C3%BCk_kaz%C4%B1_alan%C4%B1.JPG?width=1920" data-cap="Osthügel und Nordschutzdach" aria-label="Foto vergrößern: Osthügel und Nordschutzdach"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87atalh%C3%B6y%C3%BCk_kaz%C4%B1_alan%C4%B1.JPG?width=800" alt="Osthügel und Nordschutzdach" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -300,7 +318,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative ">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -339,6 +357,8 @@
           <a href="#m-guney-alan" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      
+      </div>
     </div>
   </section>
 
@@ -350,7 +370,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Eine Welt im Haus: Malereien, Hörner und Ahnen</h2>
         <p class="text-stone-300 leading-relaxed">In Çatalhöyük war ein Haus mehr als ein Obdach. Seine weiß verputzten Wände waren mit Jagdszenen, geometrischen Mustern und Handabdrücken bemalt, und die Hörner von Wildrindern waren in Lehmbänke und Wände eingesetzt. Am dichtesten finden sich diese Merkmale in den sogenannten „Geschichtshäusern“, die die Ausgräber so nennen, weil sie über viele Generationen an derselben Stelle neu gebaut wurden.</p><p class="text-stone-300 leading-relaxed">Auch die Toten blieben im Haus: Die meisten Menschen wurden unter den Schlafplattformen und Böden bestattet, und manche Schädel wurden später entnommen, verputzt und wiederverwendet. Dieser Brauch deutet darauf hin, dass die Bindung an die Ahnen zum Alltag gehörte.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Wandmalereien</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Szenen von Wildrinderjagden, Geier und geometrische Muster haben sich Schicht um Schicht auf immer wieder neu verputzten Wänden erhalten. Ein Gemälde wird als doppelgipfliger Vulkan gedeutet, eine Interpretation, die weiter umstritten ist.</p>
@@ -370,11 +390,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Eine der ersten Städte der Menschheit</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Um 7400 v. Chr. begann eine Gemeinschaft in der Konya-Ebene, Häuser aus Lehmziegeln zu bauen. Diese Häuser hatten keine Türen zur Straße; man ging über eine Leiter durch eine Öffnung im Dach ein und aus. Auch ihre Toten bestatteten sie im Haus, unter den Plattformen, auf denen sie saßen und schliefen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Auf ihrem Höhepunkt lebten in Çatalhöyük mehrere Tausend Menschen, nach manchen Schätzungen fast 8.000. Weibliche Figuren, mit Stierhörnern geschmückte Wände, Jagdszenen … je tiefer die Archäologen gruben, desto mehr staunten sie.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Das Faszinierende daran: In Çatalhöyük wurde keine klare Trennung zwischen Arm und Reich gefunden. Die Häuser glichen einander, und die Forschung zeigt, dass Männer und Frauen sich ähnlich ernährten. Eine der ersten großen Siedlungen der Menschheit war vielleicht auch eine der egalitärsten.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Um 7400 v. Chr. begann eine Gemeinschaft in der Konya-Ebene, Häuser aus Lehmziegeln zu bauen. Diese Häuser hatten keine Türen zur Straße; man ging über eine Leiter durch eine Öffnung im Dach ein und aus. Auch ihre Toten bestatteten sie im Haus, unter den Plattformen, auf denen sie saßen und schliefen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Auf ihrem Höhepunkt lebten in Çatalhöyük mehrere Tausend Menschen, nach manchen Schätzungen fast 8.000. Weibliche Figuren, mit Stierhörnern geschmückte Wände, Jagdszenen … je tiefer die Archäologen gruben, desto mehr staunten sie.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Das Faszinierende daran: In Çatalhöyük wurde keine klare Trennung zwischen Arm und Reich gefunden. Die Häuser glichen einander, und die Forschung zeigt, dass Männer und Frauen sich ähnlich ernährten. Eine der ersten großen Siedlungen der Menschheit war vielleicht auch eine der egalitärsten.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_mellaart_qj55gs" alt="James Mellaart" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">James Mellaart</h3>
@@ -391,7 +412,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl von Veröffentlichungen internationaler Einrichtungen und des Grabungsteams zu Çatalhöyük; die Zusammenfassungen dienen nur der Orientierung.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1405/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Welterbe</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Neolithic Site of Çatalhöyük</h3>
@@ -502,10 +523,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çumra</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Konya</td><td class="px-5 py-2.5 text-slateink">~48 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Konya</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karaman</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~310 km</td><td class="px-5 py-2.5 text-slateink">~3 Std. 30 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Çatalhöyük + Archäologisches Museum Konya</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie die Stätte am Vormittag und fahren Sie am Nachmittag zurück nach Konya, um die Funde aus Çatalhöyük im Archäologischen Museum zu sehen. Runden Sie den Tag rund um das Mevlana-Museum und den Alaeddin-Hügel ab.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Die Konya-Ebene von der Jungsteinzeit bis zu den Seldschuken</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Fahren Sie nach Çatalhöyük über Çumra weiter in Richtung Karaman, für einen Tag, der die vorgeschichtliche und die mittelalterliche Vergangenheit der Ebene verbindet. Zurück in Konya beschließen Sie ihn bei den seldschukischen Bauten der Stadt.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Von Konya fahren regelmäßig Busse und Minibusse nach Çumra; von dort nehmen Sie ein Taxi zur Stätte. Am einfachsten ist die Anreise mit dem Auto auf der Straße nach Karaman, mit Abzweig in Çumra und den Schildern nach Çatalhöyük folgend.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Die Ebene ist im Sommer sehr heiß und im Winter kalt und windig; Frühling und Herbst sind die angenehmsten Jahreszeiten. Verbinden Sie Ihren Besuch mit dem Archäologischen Museum Konya, um die Stätte besser zu verstehen.</p></div>
         </div>
@@ -590,6 +611,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -597,7 +622,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

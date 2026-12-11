@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Sumela Monastery", "description": "Sumela Monastery near Trabzon: its rock-cut church, layered frescoes and long history, plus current entrance fees, opening hours and how to get there.", "url": "https://anatoliaguides.com/en/sumela-manastiri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumela_From_Across_Valley.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Trabzon", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.6921, "longitude": 39.6583}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Sumela Monastery open to visitors right now?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. After the first phase of maintenance and safety work against rockfall was completed, the monastery reopened on 25 June 2026. Because wider restoration continues on schedule, some sections may close from time to time, so check official announcements before you go."}}, {"@type": "Question", "name": "How much is the entrance fee, and is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Foreign visitors pay €20, rising to €22 from 1 April 2027. The MüzeKart is valid for Turkish citizens, and Turkish citizens under 18 and over 65 enter free. National park, parking and shuttle charges are not included in the ticket."}}, {"@type": "Question", "name": "Is the climb to the monastery difficult?", "acceptedAnswer": {"@type": "Answer", "text": "From the car park you walk roughly 300–400 m along a path that is steep in places, followed by narrow steps. It is a moderate walk and not suitable for wheelchairs or pushchairs."}}, {"@type": "Question", "name": "How old are the frescoes?", "acceptedAnswer": {"@type": "Answer", "text": "Most of the paintings you see date from the 18th and 19th centuries and were applied over older layers. The fresco in the Hidden Chapel, uncovered during restoration, dates from the 14th century and is the oldest known painting at the monastery."}}, {"@type": "Question", "name": "Where is the icon of the Virgin today?", "acceptedAnswer": {"@type": "Answer", "text": "Buried by the monks in 1923, the icon was recovered in the early 1930s and taken to Greece. Since August 1952 it has been kept at the new Panagia Soumela Monastery on Mount Vermio in northern Greece."}}, {"@type": "Question", "name": "When is the best time to visit?", "acceptedAnswer": {"@type": "Answer", "text": "The monastery is open all year. Summer and weekends get very crowded, while early mornings are calmer. In winter the snow-covered valley is magical, but the path can be icy."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE MONASTERY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The Virgin of the Black Mountain</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Known locally simply as &#34;Meryem Ana&#34; (Mother Mary), the monastery takes its name from &#34;Sou Mela&#34;, a reference to Mount Mela, from the Greek word for &#34;black&#34; – today&#39;s Karadağ. Some scholars think the name may also echo the dark-toned icon of the Virgin once venerated here. It stands in the Maçka district of Trabzon, inside Altındere Valley, declared a national park in 1987, about 17 km from Maçka and 47 km from Trabzon.</p>
-        <p class="text-slateink leading-relaxed ">Tradition places the founding around AD 386, under Emperor Theodosius I, and credits two monks from Athens, Barnabas and his nephew Sophronios. No documents confirm such an early date, however; reliable records only multiply from the 13th century onwards. The monastery&#39;s true golden age came under Alexios III Komnenos, Emperor of Trebizond (1349–1390), whose chrysobull of 1365 secured its revenues and privileges.</p>
-        <p class="text-slateink leading-relaxed ">After taking Trebizond in 1461, Mehmed II placed the monastery under his protection, and later sultans renewed its privileges and sent gifts. Much of what you see today is the result of repairs and additions in the 18th and 19th centuries. Emptied during the population exchange of 1923, Sumela fell silent for decades; today it is a museum run by Turkey&#39;s Ministry of Culture and Tourism.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Known locally simply as &#34;Meryem Ana&#34; (Mother Mary), the monastery takes its name from &#34;Sou Mela&#34;, a reference to Mount Mela, from the Greek word for &#34;black&#34; – today&#39;s Karadağ. Some scholars think the name may also echo the dark-toned icon of the Virgin once venerated here. It stands in the Maçka district of Trabzon, inside Altındere Valley, declared a national park in 1987, about 17 km from Maçka and 47 km from Trabzon.</p>
+        <p class="text-slateink leading-relaxed  ">Tradition places the founding around AD 386, under Emperor Theodosius I, and credits two monks from Athens, Barnabas and his nephew Sophronios. No documents confirm such an early date, however; reliable records only multiply from the 13th century onwards. The monastery&#39;s true golden age came under Alexios III Komnenos, Emperor of Trebizond (1349–1390), whose chrysobull of 1365 secured its revenues and privileges.</p>
+        <p class="text-slateink leading-relaxed  m-ek">After taking Trebizond in 1461, Mehmed II placed the monastery under his protection, and later sultans renewed its privileges and sent gifts. Much of what you see today is the result of repairs and additions in the 18th and 19th centuries. Emptied during the population exchange of 1923, Sumela fell silent for decades; today it is a museum run by Turkey&#39;s Ministry of Culture and Tourism.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="byzantine" class="filter-btn">Byzantium &amp; Trebizond</button><button type="button" data-val="ottoman" class="filter-btn">Ottoman Period</button><button type="button" data-val="modern" class="filter-btn">Republic &amp; Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="byzantine" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">AD 386 (tradition)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">A cave and an icon</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sacred Spaces</button><button type="button" data-val="life" class="filter-btn">Monastic Life</button><button type="button" data-val="water" class="filter-btn">Water Works</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kaya-kilisesi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Church%2C_Sumela.JPG?width=1920" data-cap="The Rock Church" aria-label="Enlarge photo: The Rock Church"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Church%2C_Sumela.JPG?width=800" alt="The Rock Church" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -379,6 +397,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -390,7 +410,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A picture book painted on the rock</h2>
         <p class="text-stone-300 leading-relaxed">Sumela&#39;s real treasure is the wall paintings that fill the rock church and chapels. They were not created in one campaign but layered over generations: when Semavi Eyice studied them in the 1960s, he read the dates 1710 and 1732 in the inscriptions and could make out three distinct layers on some walls. The lower layers are thought to be older and of finer quality.</p><p class="text-stone-300 leading-relaxed">During the long years of abandonment, the frescoes suffered from damp and frost as well as from scratching and graffiti. Work since 2015 has cleaned and consolidated the surfaces, and along the way brought previously unknown paintings to light.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Layer upon layer</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The 18th- and 19th-century frescoes were painted over earlier work, and lower layers show through where the plaster has fallen away.</p>
@@ -410,11 +430,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Faith Hung on the Rocks</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The story goes that in the late 4th century two monks living in Athens, Barnabas and his nephew Sophronios, saw the Virgin Mary in a dream. She told them that her miraculous icon, believed to have been painted by St Luke, had been carried to Mount Mela beyond the Black Sea, and that they should seek it there.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">After a long and arduous journey, the monks reached a cave in the sheer cliffs above the Altındere Valley – and there was the icon. They turned the cave into the first church and cut the first cells into the rock. Over the centuries the walls were covered with paintings, the cells multiplied and the monastery spread along the cliff face.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Everyone who climbs up to Sumela today ends up asking the same question: how could anyone build something so large on the face of such a steep rock?</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The story goes that in the late 4th century two monks living in Athens, Barnabas and his nephew Sophronios, saw the Virgin Mary in a dream. She told them that her miraculous icon, believed to have been painted by St Luke, had been carried to Mount Mela beyond the Black Sea, and that they should seek it there.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">After a long and arduous journey, the monks reached a cave in the sheer cliffs above the Altındere Valley – and there was the icon. They turned the cave into the first church and cut the first cells into the rock. Over the centuries the walls were covered with paintings, the cells multiplied and the monastery spread along the cliff face.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Everyone who climbs up to Sumela today ends up asking the same question: how could anyone build something so large on the face of such a steep rock?</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Sophronios</h3>
@@ -431,7 +452,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of scholarly studies and official records on Sumela; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.belleten.gov.tr/tam-metin/3260/tur" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Key Study</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Trabzon Yakınında Meryem Ana (Sumela) Manastırı – Arkeolojik ve Tarihî Değer ile Bugünkü Durumu Hakkında Bir Araştırma</h3>
@@ -542,10 +563,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Maçka</td><td class="px-5 py-2.5 text-slateink">~17 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Trabzon (centre)</td><td class="px-5 py-2.5 text-slateink">~47 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Trabzon Airport</td><td class="px-5 py-2.5 text-slateink">~52 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Hamsiköy</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Uzungöl</td><td class="px-5 py-2.5 text-slateink">~145 km</td><td class="px-5 py-2.5 text-slateink">~2.5 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sumela + around Maçka</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit Sumela early in the morning, then take in the whole monastery from the viewpoint on the opposite slope. In the afternoon, head to Hamsiköy for its famous rice pudding and stop in Maçka on the way back.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sumela + Trabzon city</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at Sumela and return to Trabzon after lunch. Round off the day with the 13th-century Hagia Sophia, the Atatürk Pavilion and the views from Boztepe.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dolmuş minibuses run regularly from central Trabzon to Maçka, and in season tour minibuses go up to the monastery from Trabzon&#39;s Meydan square and from Maçka. Timetables change with the seasons, so check the last return before you set off.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The 300–400 m path from the car park and the final flight of steps are steep and turn slippery in the rain, so wear sturdy shoes. The valley is often wrapped in mist; go in the morning for the best views and check the Ministry&#39;s latest announcements before your visit.</p></div>
         </div>
@@ -630,6 +651,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -637,7 +662,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

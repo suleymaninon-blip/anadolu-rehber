@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Derinkuyu Underground City", "description": "Derinkuyu Underground City in Nevşehir: about 85 m deep, with rolling stone doors and ventilation shafts; current fees, hours and travel tips.", "url": "https://anatoliaguides.com/en/derinkuyu-yeralti-sehri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derinkuyu_Underground_City_T%C3%BCrkiye.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Nevşehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3742, "longitude": 34.735}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How old is Derinkuyu Underground City?", "acceptedAnswer": {"@type": "Answer", "text": "There is no firm date. Tradition links the earliest parts to the Phrygian period; the city's present multi-level form is generally thought to date from Roman and Byzantine times, especially during the Arab raids."}}, {"@type": "Question", "name": "How many levels and how deep is Derinkuyu?", "acceptedAnswer": {"@type": "Answer", "text": "The city is thought to reach about 85 metres and 18–20 levels. The part where archaeological work is complete and which is open to visitors is about eight levels."}}, {"@type": "Question", "name": "How much does Derinkuyu cost to enter?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Turkish Museums page, foreign visitors pay €13 and Turkish citizen adults pay 200 TL. Some groups enter free; check current prices on the official site."}}, {"@type": "Question", "name": "When was Derinkuyu discovered?", "acceptedAnswer": {"@type": "Answer", "text": "The city was noticed again in 1963 when a resident renovating his house found a room behind a wall. It opened to visitors in 1969."}}, {"@type": "Question", "name": "What is the difference between Derinkuyu and Kaymaklı?", "acceptedAnswer": {"@type": "Answer", "text": "Both are large underground cities in Nevşehir; Derinkuyu is known as the deeper, and the two are about 9 km apart. You can visit both in a single day."}}, {"@type": "Question", "name": "Is Derinkuyu a UNESCO World Heritage Site?", "acceptedAnswer": {"@type": "Answer", "text": "Derinkuyu is part of the Göreme National Park and the Rock Sites of Cappadocia, which was inscribed on the World Heritage List in 1985."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">UNDERGROUND CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A City Carved into the Rock</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Derinkuyu lies about 30 kilometres south of Nevşehir on the road to Niğde. In Cappadocia the soft tuff can be worked with simple hand tools and hardens on contact with air, which for centuries allowed people to dig settlements of rooms and tunnels underground. Derinkuyu is the deepest and best known of them.</p>
-        <p class="text-slateink leading-relaxed ">Exactly when the underground city was first dug is unknown. Tradition attributes the earliest parts to the Phrygian period of the 8th–7th centuries BC, but this date is disputed; the multi-level city is generally thought to have reached its full form in Roman and Byzantine times, especially during the Arab raids. The local people, whose Greek name for the place was &#34;Malakopi&#34;, took refuge here with their families, animals and provisions when danger came.</p>
-        <p class="text-slateink leading-relaxed ">Derinkuyu was noticed again in 1963, when a resident knocking down a wall in his house found a room that proved to open onto a huge network of tunnels. The city opened to visitors in 1969 and in 1985 it entered the World Heritage List as part of the Göreme National Park and the Rock Sites of Cappadocia.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Derinkuyu lies about 30 kilometres south of Nevşehir on the road to Niğde. In Cappadocia the soft tuff can be worked with simple hand tools and hardens on contact with air, which for centuries allowed people to dig settlements of rooms and tunnels underground. Derinkuyu is the deepest and best known of them.</p>
+        <p class="text-slateink leading-relaxed  ">Exactly when the underground city was first dug is unknown. Tradition attributes the earliest parts to the Phrygian period of the 8th–7th centuries BC, but this date is disputed; the multi-level city is generally thought to have reached its full form in Roman and Byzantine times, especially during the Arab raids. The local people, whose Greek name for the place was &#34;Malakopi&#34;, took refuge here with their families, animals and provisions when danger came.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Derinkuyu was noticed again in 1963, when a resident knocking down a wall in his house found a room that proved to open onto a huge network of tunnels. The city opened to visitors in 1969 and in 1985 it entered the World Heritage List as part of the Göreme National Park and the Rock Sites of Cappadocia.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="erken" class="filter-btn">Early Period</button><button type="button" data-val="bizans" class="filter-btn">Byzantine Age</button><button type="button" data-val="yakin" class="filter-btn">Afterwards and Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="erken" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">8th–7th century BC (tradition)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first rooms</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="savunma" class="filter-btn">Defence and Infrastructure</button><button type="button" data-val="yasam" class="filter-btn">Life and Worship</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surgu-tasi" data-group="savunma" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Rolling_stone_door_Derinkuyu.jpg?width=1920" data-cap="Rolling Stone Doors" aria-label="Enlarge photo: Rolling Stone Doors"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rolling_stone_door_Derinkuyu.jpg?width=800" alt="Rolling Stone Doors" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A System That Kept Thousands Alive Underground</h2>
         <p class="text-stone-300 leading-relaxed">What is most astonishing about Derinkuyu is not only its depth but the design that made communal life possible. Ventilation shafts carry air to the levels, wells supply water and round stone doors separate the sections.</p><p class="text-stone-300 leading-relaxed">Thanks to this layout a community could stay underground for months while danger lasted, keeping its animals and provisions with it. Derinkuyu is the most developed of the many similar settlements in Cappadocia.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Air and water</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Vertical shafts serve as both ventilation and a water source, making long confinement possible.</p>
@@ -423,7 +443,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City Underground</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Nobody knows who dug the first tunnel at Derinkuyu. One legend says a giant octopus rose out of the earth, taught people how to dig tunnels and then vanished.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The city is so well planned that it still seems clever thousands of years later: each level has its own ventilation, the wells are independent and sections can be sealed with stone doors.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">It is told that during the Arab raids 20,000 people sheltered here and lived underground for months, and that when they came out the sky looked like a miracle to them. This is folk tradition; the figure and the event do not rest on historical records.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Nobody knows who dug the first tunnel at Derinkuyu. One legend says a giant octopus rose out of the earth, taught people how to dig tunnels and then vanished.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The city is so well planned that it still seems clever thousands of years later: each level has its own ventilation, the wells are independent and sections can be sealed with stone doors.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">It is told that during the Arab raids 20,000 people sheltered here and lived underground for months, and that when they came out the sky looked like a miracle to them. This is folk tradition; the figure and the event do not rest on historical records.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -434,7 +455,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">The information on this page is based on the following official and academic sources.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2203-nevsehir-derinkuyu-underground-city/2203/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Visiting</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Nevşehir Derinkuyu Underground City</h3>
@@ -539,10 +560,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nevşehir (centre)</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kaymaklı Underground City</td><td class="px-5 py-2.5 text-slateink">~9 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Göreme</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Niğde</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nevşehir Cappadocia Airport</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Derinkuyu and Kaymaklı</h3><p class="text-sm text-slateink mt-2 leading-relaxed">You can see both underground cities in one day; visit Kaymaklı first, then Derinkuyu, and compare how they are laid out.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Derinkuyu and southern Cappadocia</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Explore the underground city in the morning, then continue in the afternoon to other stops in the region such as the Ihlara Valley or Güzelyurt.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regular buses and minibuses run to Derinkuyu from Nevşehir and Niğde. Most tour programmes from Göreme and Ürgüp include the underground city; if you come by car there is parking near the entrance.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Passages are narrow, low and damp; wear comfortable shoes and take care if you dislike confined spaces. Arrive early in the morning in high season to avoid queues; the underground temperature stays cool all year.</p></div>
         </div>
@@ -627,6 +648,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -634,7 +659,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Selimiye Camii ve Külliyesi", "description": "Mimar Sinan'ın Edirne'deki Selimiye Camii ve Külliyesi: tek kubbe, dört minare, UNESCO mirası; 2026'da biten restorasyon, ziyaret kuralları ve ulaşım.", "url": "https://anatoliaguides.com/selimiye-camii-ve-kulliyesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Selimiye_Mosque.JPG?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Edirne", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.6781, "longitude": 26.5594}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Selimiye Camii restorasyon nedeniyle kapalı mı?", "acceptedAnswer": {"@type": "Answer", "text": "Kasım 2021'de başlayan restorasyonun ardından cami, Ramazan başında 18 Şubat 2026'da tam kapasiteyle yeniden ibadete açıldı; resmî açılış töreni Haziran 2026'da yapıldı. Kapalı bölüm duyurusu bulunamadı, ancak güncel durumu gitmeden resmî kaynaklardan doğrulamanız önerilir."}}, {"@type": "Question", "name": "Selimiye Camii'ne giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır, cami çalışan bir camidir ve giriş ücretsizdir. Külliyedeki Türk ve İslam Eserleri Müzesi ise ücretlidir; MüzeKart geçerlidir."}}, {"@type": "Question", "name": "Camiye girerken nasıl giyinmeliyim?", "acceptedAnswer": {"@type": "Answer", "text": "Omuz ve dizlerin örtülü olması, kadınların baş örtmesi beklenir; ayakkabılar çıkarılır. Namaz vakitlerinde ibadet edenlere öncelik verilir, bu saatlerin dışında ziyaret etmek daha rahattır."}}, {"@type": "Question", "name": "Selimiye'nin kubbesi gerçekten Ayasofya'dan büyük mü?", "acceptedAnswer": {"@type": "Answer", "text": "Sinan'ın kendi anlatımı böyledir; ancak iki kubbenin çapı birbirine çok yakındır (Selimiye için yaklaşık 31,3 m) ve ölçüm yöntemine göre değişir. Bu söz, Sinan'ın iddiası ve çağdaşlarının övgüsü olarak okunmalıdır."}}, {"@type": "Question", "name": "Selimiye neden UNESCO Dünya Mirası Listesi'nde?", "acceptedAnswer": {"@type": "Answer", "text": "UNESCO, 2011'de yapıyı birinci ve dördüncü ölçütlerle listeye aldı ve külliyeyi Osmanlı külliyesinin ulaştığı en uyumlu ifade olarak değerlendirdi. Cami, medreseler, arasta ve avlu birlikte korunan alanı oluşturur."}}, {"@type": "Question", "name": "Külliyedeki müzeler nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Türk ve İslam Eserleri Müzesi güneydoğuda Dar'ül Hadis medresesindedir; Selimiye Vakıf Müzesi ise güneybatıdaki Dar'ül Kurra medresesinde yer alır ve Vakıflar Genel Müdürlüğü tarafından işletilir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">CAMİ VE KÜLLİYE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Ayasofya ile yarışan bir kubbe</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Selimiye, Sultan II. Selim&#39;in emriyle Mimar Sinan tarafından Edirne&#39;de yapıldı. Temel 1568 ya da 1569&#39;da atıldı, cami kaynaklara göre 1574 ya da 1575&#39;te tamamlandı; sultan 1574 Aralık&#39;ında, yapının bittiğini göremeden öldü. İnşaatın bir bölümü, 1571&#39;deki Kıbrıs fethinden gelen gelirle karşılandı.</p>
-        <p class="text-slateink leading-relaxed ">Sinan&#39;ın biyografisini yazan Sâî Mustafa Çelebi&#39;nin aktardığına göre usta, bu kubbenin Ayasofya&#39;nınkini aştığını söylemiş ve Selimiye&#39;yi &#34;ustalık eseri&#34; saymıştır; bu, Sinan&#39;ın kendi iddiasıdır. Yaklaşık 31 metre çaplı tek kubbe, dörtgen bir gövde içinde sekiz büyük ayağa oturur; payandalar yükün büyük kısmını dışarıdan taşıdığı için iç mekân neredeyse kesintisiz tek bir hacim olarak algılanır.</p>
-        <p class="text-slateink leading-relaxed ">Cami yalnız değildir: çevresinde iki medrese (Dar&#39;ül Kurra ve Dar&#39;ül Hadis), sıbyan mektebi, muvakkithane ve güneyde 124 dükkânlık arasta yer alır. UNESCO, bu yapılar topluluğunu Osmanlı külliyesinin ulaştığı en uyumlu ifade olarak değerlendirir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Selimiye, Sultan II. Selim&#39;in emriyle Mimar Sinan tarafından Edirne&#39;de yapıldı. Temel 1568 ya da 1569&#39;da atıldı, cami kaynaklara göre 1574 ya da 1575&#39;te tamamlandı; sultan 1574 Aralık&#39;ında, yapının bittiğini göremeden öldü. İnşaatın bir bölümü, 1571&#39;deki Kıbrıs fethinden gelen gelirle karşılandı.</p>
+        <p class="text-slateink leading-relaxed  ">Sinan&#39;ın biyografisini yazan Sâî Mustafa Çelebi&#39;nin aktardığına göre usta, bu kubbenin Ayasofya&#39;nınkini aştığını söylemiş ve Selimiye&#39;yi &#34;ustalık eseri&#34; saymıştır; bu, Sinan&#39;ın kendi iddiasıdır. Yaklaşık 31 metre çaplı tek kubbe, dörtgen bir gövde içinde sekiz büyük ayağa oturur; payandalar yükün büyük kısmını dışarıdan taşıdığı için iç mekân neredeyse kesintisiz tek bir hacim olarak algılanır.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Cami yalnız değildir: çevresinde iki medrese (Dar&#39;ül Kurra ve Dar&#39;ül Hadis), sıbyan mektebi, muvakkithane ve güneyde 124 dükkânlık arasta yer alır. UNESCO, bu yapılar topluluğunu Osmanlı külliyesinin ulaştığı en uyumlu ifade olarak değerlendirir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="founding" class="filter-btn">Kuruluş</button><button type="button" data-val="ottoman" class="filter-btn">Osmanlı Dönemi</button><button type="button" data-val="modern" class="filter-btn">Yakın Dönem</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="founding" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1568–1569</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Sultan ve mimarın Edirne projesi</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="mosque" class="filter-btn">Cami</button><button type="button" data-val="complex" class="filter-btn">Külliye</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kubbe" data-group="mosque" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Edirne_Selimiye_mosque_Central_dome_in_2017_3296.jpg?width=1920" data-cap="Kubbe ve Taşıyıcı Sistem" aria-label="Fotoğrafı büyüt: Kubbe ve Taşıyıcı Sistem"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edirne_Selimiye_mosque_Central_dome_in_2017_3296.jpg?width=800" alt="Kubbe ve Taşıyıcı Sistem" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           <a href="#m-medreseler-muzeler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Sinan&#39;ın Ayasofya ile yarışı</h2>
         <p class="text-stone-300 leading-relaxed">Ayasofya, Osmanlı mimarlarının yüzyıllardır ölçü aldığı yapıydı. Sinan Süleymaniye&#39;de onu yarım kubbelerle bir kez yorumlamıştı; Selimiye&#39;de ise kubbeyi doğrudan ayaklara ve payandalara bağlayan, iç mekânı tek hacim olarak kuran bir çözüm denedi. Sâî Mustafa Çelebi&#39;nin aktardığına göre Sinan, kubbesinin Ayasofya&#39;nınkini geçtiğini söylemiştir.</p><p class="text-stone-300 leading-relaxed">Bu iddiayı sınamanın en iyi yolu kubbenin altında durup mahfile ve mihraba bakmaktır. Yine de iki kubbenin çapı birbirine çok yakındır ve ölçüler ölçüm yöntemine göre değişir; bu yüzden &#34;geçti&#34; sözünü Sinan&#39;ın kendi hesabı ve çağdaşlarının övgüsü olarak okumak daha doğrudur.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Sekiz ayaklı sekizgen</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Kubbe, sekizgen bir düzende sıralanan sekiz ayağa oturur; payandalar yükün büyük kısmını dışarıdan taşır.</p>
@@ -425,7 +445,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Selimiye üzerine UNESCO belgelerinden, restorasyon duyurularından ve müze sayfalarından bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1366" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Selimiye Mosque and its Social Complex</h3>
@@ -536,10 +556,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eski Cami</td><td class="px-5 py-2.5 text-slateink">~0,6 km</td><td class="px-5 py-2.5 text-slateink">~8 dk yürüyüş</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Üç Şerefeli Cami</td><td class="px-5 py-2.5 text-slateink">~0,7 km</td><td class="px-5 py-2.5 text-slateink">~10 dk yürüyüş</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">II. Bayezid Külliyesi</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~10 dk araçla</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kapıkule Sınır Kapısı</td><td class="px-5 py-2.5 text-slateink">~18 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İstanbul</td><td class="px-5 py-2.5 text-slateink">~240 km</td><td class="px-5 py-2.5 text-slateink">~2,5–3 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Selimiye + Edirne merkezi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Selimiye&#39;yi ve müzeleri gezin, ardından arastadan Eski Cami ve Üç Şerefeli Cami&#39;ye yürüyün. Akşamüstünü Meriç ve Tunca köprüleri çevresinde tamamlayabilirsiniz.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Edirne&#39;nin Osmanlı başkenti izleri</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Selimiye&#39;den sonra Edirne Sarayı alanına ve II. Bayezid Külliyesi&#39;ne geçin. Bu rota Edirne&#39;nin 15.–16. yüzyıl Osmanlı başkenti olarak bıraktığı yapıları bir güne sığdırır.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Külliye, kent merkezindeki çarşıdan yürüyerek ulaşılabilir; Edirne&#39;ye İstanbul&#39;dan otoyol ve şehirlerarası otobüsle gelinir. Kent içinde yürümek genellikle en kolay yoldur.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Omuzlar ve dizler örtülü olmalı, kadın ziyaretçilerin başlarını örtmesi beklenir ve ayakkabılar çıkarılır; giriş kuralları için görevlilerin yönlendirmelerine uyun. Cuma öğle namazında, bayramlarda ve Ramazan&#39;da yoğunluk artar. Restorasyon sonrası güncel durum (kapalı bölümler, özel günler) için gitmeden Edirne İl Müftülüğü ya da Edirne İl Kültür ve Turizm Müdürlüğü gibi resmî kaynaklara bakın.</p></div>
         </div>
@@ -624,6 +644,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -631,7 +655,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

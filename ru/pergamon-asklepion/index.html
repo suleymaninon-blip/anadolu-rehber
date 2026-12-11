@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Асклепион Пергама", "description": "Путеводитель по Асклепиону Пергама: святилище исцеления Галена, Крытая дорога (Via Tecta), круглый храм, лечебный центр и театр; история, билеты, часы работы и транспорт.", "url": "https://anatoliaguides.com/ru/pergamon-asklepion/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanctuary_of_Asclepius%2C_Pergamon.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.1317, "longitude": 27.184}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Асклепион?", "acceptedAnswer": {"@type": "Answer", "text": "В Бергаме, провинция Измир, в долине к юго-западу от древнего Пергама. До центра города около 2 км, до Измира около 110 км."}}, {"@type": "Question", "name": "Что такое Асклепион и для чего он служил?", "acceptedAnswer": {"@type": "Answer", "text": "Это было святилище и центр исцеления, посвящённые Асклепию, богу врачевания. Больных лечили снами, диетой, прогулками, ваннами и священной водой."}}, {"@type": "Question", "name": "Сколько времени занимает посещение?", "acceptedAnswer": {"@type": "Answer", "text": "Около 1,5–2 часов. Если вы планируете совместить его с акрополем, отведите целый день."}}, {"@type": "Question", "name": "Билет такой же, как на акрополь?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Асклепион, акрополь и Красная базилика оплачиваются отдельными билетами; Эгейский музейный пропуск охватывает их все."}}, {"@type": "Question", "name": "Работал ли здесь Гален?", "acceptedAnswer": {"@type": "Answer", "text": "Гален родился в Пергаме, и считается, что он начал свою медицинскую жизнь в этой обстановке. Позднее он переехал в Рим и стал врачом императоров."}}, {"@type": "Question", "name": "Когда лучше всего приезжать?", "acceptedAnswer": {"@type": "Answer", "text": "Самое комфортное время — весна и осень. Летом приходите рано утром."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">СВЯТИЛИЩЕ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Центр исцеления, родившийся у источника</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Павсаний пишет, что человек из Пергама по имени Архий основал здесь культ Асклепия; это событие обычно датируют примерно IV веком до н. э. Сначала место представляло собой лишь несколько небольших построек и священный источник в долине. Больные приходили к богу, проводили ночь в святилище и ожидали его совета во сне.</p>
-        <p class="text-slateink leading-relaxed ">В начале II века до н. э. цари Атталиды превратили это место в огороженное, упорядоченное святилище и соединили его с Пергамом дорогой. Однако великое преображение произошло в римскую эпоху: строительная программа, начатая при Адриане и расширенная при Антонине Пии, превратила Асклепион в город исцеления с огромным двором с колоннадами, круглым храмом, лечебным зданием, библиотекой и театром.</p>
-        <p class="text-slateink leading-relaxed ">Лечение здесь было не столько больничной рутиной, сколько образом жизни. Диета, покой, прогулки, купания и целебные воды — всё это было его частью, а служители святилища помогали толковать сны. Оратор Элий Аристид, годами приезжавший сюда и уезжавший, записал свой опыт в «Священных речах», и именно по его словам мы во многом знаем это место сегодня.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Павсаний пишет, что человек из Пергама по имени Архий основал здесь культ Асклепия; это событие обычно датируют примерно IV веком до н. э. Сначала место представляло собой лишь несколько небольших построек и священный источник в долине. Больные приходили к богу, проводили ночь в святилище и ожидали его совета во сне.</p>
+        <p class="text-slateink leading-relaxed  ">В начале II века до н. э. цари Атталиды превратили это место в огороженное, упорядоченное святилище и соединили его с Пергамом дорогой. Однако великое преображение произошло в римскую эпоху: строительная программа, начатая при Адриане и расширенная при Антонине Пии, превратила Асклепион в город исцеления с огромным двором с колоннадами, круглым храмом, лечебным зданием, библиотекой и театром.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Лечение здесь было не столько больничной рутиной, сколько образом жизни. Диета, покой, прогулки, купания и целебные воды — всё это было его частью, а служители святилища помогали толковать сны. Оратор Элий Аристид, годами приезжавший сюда и уезжавший, записал свой опыт в «Священных речах», и именно по его словам мы во многом знаем это место сегодня.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">Основание</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Рим</button><button type="button" data-val="modern" class="filter-btn">Повторное открытие</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">IV век до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Основание культа Асклепия</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Священные здания</button><button type="button" data-val="healing" class="filter-btn">Исцеление и повседневная жизнь</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-via-tecta" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Via_Tecta_acropolis_Pergamum_487_detail.jpg?width=1920" data-cap="Via Tecta (Крытая дорога)" aria-label="Увеличить фото: Via Tecta (Крытая дорога)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Via_Tecta_acropolis_Pergamum_487_detail.jpg?width=800" alt="Via Tecta (Крытая дорога)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -340,7 +358,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -406,6 +424,8 @@
           <a href="#m-tiyatro" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -417,7 +437,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Исцеление через сны: Асклепион глазами Аристида</h2>
         <p class="text-stone-300 leading-relaxed">В основе лечения в Асклепионе лежала инкубация: больной спал в святилище, веря, что Асклепий явится ему во сне, чтобы исцелить болезнь или указать путь. Служители помогали толковать сон. Предписанием могла быть диета, холодная ванна или долгие прогулки.</p><p class="text-stone-300 leading-relaxed">Оратор Элий Аристид годами жил в святилище из-за болезни и записывал приказания, которые давал ему бог. По его собственному рассказу, бог даже велел ему годами не мыться. Его тексты — одни из ценнейших античных источников для понимания повседневной жизни в Асклепионе.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Терапия снами</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Больные проводили ночь в святилище, ожидали совета бога во сне и толковали его.</p>
@@ -437,11 +457,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Дом бога-целителя</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Рассказывают, что Асклепий был таким хорошим врачом, что даже воскрешал мёртвых. Это разгневало Зевса, который, опасаясь за порядок мира, поразил Асклепия молнией.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Но вера в Асклепия не угасла. В Асклепионе Пергама больные приходили в храм, омывались в священной воде и проводили ночь в святилище. Они верили, что бог говорит им во сне, что делать.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Врач Гален также вырос в этой обстановке. После ранних лет в Пергаме, где он был врачом гладиаторов, он уехал в Рим; его сочинения на века остались справочником по медицине.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Рассказывают, что Асклепий был таким хорошим врачом, что даже воскрешал мёртвых. Это разгневало Зевса, который, опасаясь за порядок мира, поразил Асклепия молнией.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Но вера в Асклепия не угасла. В Асклепионе Пергама больные приходили в храм, омывались в священной воде и проводили ночь в святилище. Они верили, что бог говорит им во сне, что делать.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Врач Гален также вырос в этой обстановке. После ранних лет в Пергаме, где он был врачом гладиаторов, он уехал в Рим; его сочинения на века остались справочником по медицине.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_galenos_hs6p5q" alt="Гален" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Гален</h3>
@@ -458,7 +479,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка использованных официальных и научных источников, все доступны онлайн.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1457" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Всемирное наследие</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Pergamon and its Multi-Layered Cultural Landscape</h3>
@@ -569,10 +590,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Бергамы</td><td class="px-5 py-2.5 text-slateink">~2 км</td><td class="px-5 py-2.5 text-slateink">~5 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Акрополь Пергама</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Дикили</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Айвалык</td><td class="px-5 py-2.5 text-slateink">~60 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира (Конак)</td><td class="px-5 py-2.5 text-slateink">~110 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~125 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 40 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Асклепион + акрополь</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Посетите Асклепион в утренней прохладе, а во второй половине дня поднимитесь на акрополь. Расстояние между ними небольшое, но на каждый нужен свой билет.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Асклепион + музей Бергамы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Некоторые находки из Асклепиона выставлены в музее Бергамы; затем можно пообедать на старом базаре.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из автовокзала Измира в Бергаму регулярно ходят автобусы, дорога занимает около 2 часов. От автовокзала Бергамы до Асклепиона можно доехать на такси или маршрутке.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Тени мало, а летом жара сильная; приходите рано и берите воду и шляпу. Земля вдоль священной дороги и во дворе неровная, поэтому надевайте удобную обувь.</p></div>
         </div>
@@ -657,6 +678,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -664,7 +689,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

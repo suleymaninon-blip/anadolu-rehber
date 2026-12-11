@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Эфес", "description": "Путеводитель по Эфесу: библиотека Цельса, Большой театр, дома на склоне, история города Артемиды, а также актуальные цены, часы работы и дорога.", "url": "https://anatoliaguides.com/ru/efes/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.9395, "longitude": 27.3416}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний город Эфес?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Сельчук провинции Измир, примерно в 3 км от центра города. До Кушадасы около 25 минут, до аэропорта Измира имени Аднана Мендереса около 50 минут."}}, {"@type": "Question", "name": "Сколько стоит вход?", "acceptedAnswer": {"@type": "Answer", "text": "Билеты для иностранных посетителей стоят 40 € (с 1 апреля 2027 года 45 €), включая музей «Ephesus Experience». Обладатели турецких удостоверений могут пройти по MüzeKart с доплатой за музей «Ephesus Experience». Для домов на склоне нужен отдельный билет."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Эфеса?", "acceptedAnswer": {"@type": "Answer", "text": "Отведите на основной комплекс не менее 2,5–3 часов. Если вы хотите увидеть ещё дома на склоне, Музей Эфеса и Артемисион, планируйте целый день."}}, {"@type": "Question", "name": "Находится ли храм Артемиды на территории археологического комплекса?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Артемисион расположен за пределами платной зоны, на дороге между Сельчуком и Эфесом. Сохранились только его фундамент и одна восстановленная колонна, вход бесплатный."}}, {"@type": "Question", "name": "Можно ли посетить Эфес ночью?", "acceptedAnswer": {"@type": "Answer", "text": "Да. В рамках программы ночных музеев Министерства Эфес с особой подсветкой открыт летом по вечерам со среды по субботу. В 2026 году программа шла с 1 июня по 1 октября; даты следующего сезона уточняйте на muze.gov.tr."}}, {"@type": "Question", "name": "Раскопки продолжаются?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Раскопки под руководством Австрийского археологического института ведутся с 1895 года. В рамках проекта Министерства «Вечный Эфес» новые зоны, например портовый квартал, постепенно открываются для посетителей."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город, который следовал за береговой линией</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Эфес никогда не стоял на месте. Из века в век Малый Меандр, известный в древности как Кайстр, наносил ил всё дальше на запад, и поселение уходило вслед за отступающим морем. От доисторической деревни на холме Чукурычи к архаическому городу вокруг храма Артемиды, затем к эллинистическому и римскому городу между горами Панайыр и Бюльбюль и, наконец, к холму Аясулук: этот долгий путь и есть причина, по которой ЮНЕСКО внесла Эфес в список не как отдельные руины, а как целый ландшафт поселений.</p>
-        <p class="text-slateink leading-relaxed ">Город, по которому вы идёте сегодня, заложил Лисимах, один из полководцев Александра Македонского. Страбон рассказывает, что, когда жители отказались покидать старые дома, Лисимах во время ливня перекрыл стоки и позволил затопить старые кварталы. Новый город он назвал Арсиноей в честь своей жены, но имя Эфес вскоре вернулось. Перейдя к Риму в 133 году до н. э., город стал центром провинции Азия и одним из богатейших торговых портов Эгейского моря.</p>
-        <p class="text-slateink leading-relaxed ">Римский мир наполнил Эфес мраморными улицами, банями, фонтанами и храмами в честь императоров. Город был также важным пунктом раннего христианства: здесь проповедовал Павел, по преданию, здесь провёл последние годы жизни Иоанн, а в 431 году в церкви Марии собрался Эфесский собор. Когда гавань заилилась и распространилась малярия, жители ушли на холм Аясулук; современный Сельчук и сегодня стоит на этой последней главе истории Эфеса.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Эфес никогда не стоял на месте. Из века в век Малый Меандр, известный в древности как Кайстр, наносил ил всё дальше на запад, и поселение уходило вслед за отступающим морем. От доисторической деревни на холме Чукурычи к архаическому городу вокруг храма Артемиды, затем к эллинистическому и римскому городу между горами Панайыр и Бюльбюль и, наконец, к холму Аясулук: этот долгий путь и есть причина, по которой ЮНЕСКО внесла Эфес в список не как отдельные руины, а как целый ландшафт поселений.</p>
+        <p class="text-slateink leading-relaxed  ">Город, по которому вы идёте сегодня, заложил Лисимах, один из полководцев Александра Македонского. Страбон рассказывает, что, когда жители отказались покидать старые дома, Лисимах во время ливня перекрыл стоки и позволил затопить старые кварталы. Новый город он назвал Арсиноей в честь своей жены, но имя Эфес вскоре вернулось. Перейдя к Риму в 133 году до н. э., город стал центром провинции Азия и одним из богатейших торговых портов Эгейского моря.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Римский мир наполнил Эфес мраморными улицами, банями, фонтанами и храмами в честь императоров. Город был также важным пунктом раннего христианства: здесь проповедовал Павел, по преданию, здесь провёл последние годы жизни Иоанн, а в 431 году в церкви Марии собрался Эфесский собор. Когда гавань заилилась и распространилась малярия, жители ушли на холм Аясулук; современный Сельчук и сегодня стоит на этой последней главе истории Эфеса.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">Доисторический и архаический период</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Римский период</button><button type="button" data-val="byzantine" class="filter-btn">Византийский период</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7-е тысячелетие до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Первая деревня в Чукурычи</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="life" class="filter-btn">Зрелища и повседневная жизнь</button><button type="button" data-val="sacred" class="filter-btn">Святилища</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-celsus" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus-Celsus_Bibliothek.jpg?width=1920" data-cap="Библиотека Цельса" aria-label="Увеличить фото: Библиотека Цельса"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ephesus-Celsus_Bibliothek.jpg?width=800" alt="Библиотека Цельса" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -338,7 +356,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -404,6 +422,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -415,7 +435,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Наследие Кайстра: город, потерявший гавань</h2>
         <p class="text-stone-300 leading-relaxed">Вся история Эфеса записана в речном иле. Наносы Малого Меандра постепенно заполнили древнюю бухту; гавань, обогатившая римский Эфес, мелела и превращалась в болото, хотя её снова и снова углубляли. Ровная равнина, которую вы видите сегодня с театра, когда-то была открытой водой, где становились на якорь корабли, а берег теперь проходит в нескольких километрах к западу.</p><p class="text-stone-300 leading-relaxed">Это медленное изменение определило судьбу города. Поколение за поколением приходилось отстраиваться ближе к воде или уходить вслед за ушедшим морем. Смотреть не только на памятники, но и на тихий природный процесс, который постоянно смещал их, — значит понять, почему Эфес сегодня представляет собой такой разбросанный ландшафт.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Поселение в движении</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Холм Чукурычи, окрестности Артемисиона, город Лисимаха и холм Аясулук: по мере отступления берега Эфес стоял как минимум на четырёх разных местах.</p>
@@ -435,11 +455,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Пророчество Андрокла</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Андрокл, сын афинского царя Кодра, прежде чем отплыть со спутниками на поиски новой родины, вопросил дельфийский оракул Аполлона. Ответ был краток и загадочен: город надлежало основать там, где ему укажут путь рыба и дикий кабан.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Когда Андрокл и его спутники высадились на берегу реки Кайстр, они разожгли огонь и стали жарить рыбу. Искра выскочила из пламени в заросли, и испуганный кабан выбежал из чащи, схватил рыбу и бросился прочь. Андрокл погнался за зверем и на месте, где настиг его, понял, что пророчество исполнилось. Там он основал город, так и родился Эфес.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Есть и другое предание: первые основания города заложили амазонки, женщины-воительницы, и посвятили его богине-матери Артемиде. Храм, воздвигнутый в честь богини, со временем стал столь велик, что его причислили к семи чудесам света.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Андрокл, сын афинского царя Кодра, прежде чем отплыть со спутниками на поиски новой родины, вопросил дельфийский оракул Аполлона. Ответ был краток и загадочен: город надлежало основать там, где ему укажут путь рыба и дикий кабан.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Когда Андрокл и его спутники высадились на берегу реки Кайстр, они разожгли огонь и стали жарить рыбу. Искра выскочила из пламени в заросли, и испуганный кабан выбежал из чащи, схватил рыбу и бросился прочь. Андрокл погнался за зверем и на месте, где настиг его, понял, что пророчество исполнилось. Там он основал город, так и родился Эфес.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Есть и другое предание: первые основания города заложили амазонки, женщины-воительницы, и посвятили его богине-матери Артемиде. Храм, воздвигнутый в честь богини, со временем стал столь велик, что его причислили к семи чудесам света.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_herakleitos_qqffgx" alt="Гераклит" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Гераклит</h3>
@@ -461,7 +482,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных документов, публикаций о раскопках и античных текстов об Эфесе; большинство на английском или немецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1018" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Всемирное наследие</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ephesus</h3>
@@ -572,10 +593,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Сельчука</td><td class="px-5 py-2.5 text-slateink">~3 км</td><td class="px-5 py-2.5 text-slateink">~5 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Дом Девы Марии</td><td class="px-5 py-2.5 text-slateink">~7 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Шириндже</td><td class="px-5 py-2.5 text-slateink">~11 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кушадасы</td><td class="px-5 py-2.5 text-slateink">~19 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира (Конак)</td><td class="px-5 py-2.5 text-slateink">~80 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 10 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Эфес + Сельчук</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Войдите пораньше через Верхние ворота и спускайтесь к Нижним, заглянув по пути в дома на склоне. После обеда посетите в Сельчуке Музей Эфеса, Артемисион, базилику Святого Иоанна и мечеть Иса-бея.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Эфес + Дом Девы Марии + Шириндже</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Начните день с Дома Девы Марии на горе Бюльбюль, затем войдите в Эфес через Верхние ворота. Ближе к вечеру поднимитесь в селение Шириндже на склоне холма ради каменных домов, виноградников и местной кухни.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из Измира и аэропорта имени Аднана Мендереса доезжайте на пригородном поезде İZBAN (с пересадкой в Тепекёе) или на региональном поезде от Басмане до Сельчука. Из Сельчука можно дойти пешком, взять такси или сесть на долмуш до Кушадасы, который проходит рядом с Нижними воротами.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом тени очень мало, поэтому приходите к открытию или на ночное посещение и возьмите воду, головной убор и обувь с хорошим сцеплением. Под дождём мраморные плиты скользят; при входе через Верхние ворота весь путь идёт под гору.</p></div>
         </div>
@@ -660,6 +681,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   <script src="/assets/gezi-harita.js" defer></script>
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -667,7 +692,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

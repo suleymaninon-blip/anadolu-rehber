@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Metropolis", "description": "Metropolis rehberi: Torbalı'da Pergamon dönemi tiyatrosu, bouleuterion, Roma hamamı ve mozaikli konut. Ücretsiz giriş, ziyaret saatleri ve İzmir'den ulaşım.", "url": "https://anatoliaguides.com/metropolis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.125, "longitude": 27.3225}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Metropolis antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "İzmir'in Torbalı ilçesinde, Yeniköy ile Özbey köyleri arasındaki bir tepededir. İzmir merkezden yaklaşık 45 km, Torbalı merkezinden yaklaşık 5 km uzaklıktadır."}}, {"@type": "Question", "name": "Metropolis'e giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın müzeler portalına göre bütün ziyaretçi kategorileri için giriş ücretsizdir. Yine de gitmeden önce turkishmuseums.com sayfasındaki güncel bilgiyi kontrol edin."}}, {"@type": "Question", "name": "Metropolis'te neler görülür?", "acceptedAnswer": {"@type": "Answer", "text": "Mermer antik tiyatro, bouleuterion terası ve stoa, akropolis surları, büyük Aşağı Hamam–Palaestra kompleksi ve tiyatronun yanında mozaikli bir konut görülür."}}, {"@type": "Question", "name": "Metropolis adı ne anlama geliyor?", "acceptedAnswer": {"@type": "Answer", "text": "Ad, 'Ana Tanrıça'nın Kenti' anlamına gelir. Kent, Ana Tanrıça Meter Gallesia'nın adıyla anılır; Torbalı adı da Metropolis'ten türemiştir."}}, {"@type": "Question", "name": "Metropolis'i gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Ana alanları görmek için 1,5–2 saat yeterlidir. Efes ya da İzmir Arkeoloji Müzesi ile birleştirirseniz yarım ya da tam günlük bir program çıkar."}}, {"@type": "Question", "name": "Metropolis'te kazılar sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Sistematik kazılar 1989'da başladı ve 2007'den beri Serdar Aybek yürütüyor; Kültür ve Turizm Bakanlığı izniyle ve Sabancı Vakfı desteğiyle çalışmalar yıl boyunca sürüyor."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Tepeden vadiye inen bir İyonya kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Metropolis&#39;in tarihi, kentten önce başlar: kentin akropolisinin bulunduğu Bademgediği Tepe&#39;de Neolitik çağdan beri yerleşim izleri vardır. Tepe, Geç Tunç Çağı&#39;nda Hitit metinlerinde geçen Puranda ile özdeşleştirilir; burada ayrıca MÖ 14.–12. yüzyıllara ait Miken çanak çömleği bulunmuştur. Akropolis&#39;te MÖ 7. yüzyılın ortasından beri yaşam izleri vardır, MÖ 3. yüzyılda ise tepe güçlü bir surla çevrilerek planlı bir kente dönüşmüştür.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 2. yüzyılda kent, Pergamon Krallığı&#39;nın desteğiyle zenginleşti ve tiyatro, stoa ile bouleuterion gibi resmî yapılarını kazandı. Roma döneminde de Pergamon ve Roma&#39;nın yanında yer alan kent, Augustus ve Tiberius zamanında büyümeye devam etti; MS 17 depremi sonrasında onarılıp yeni kamu yapılarıyla donatıldı. Antik coğrafyacılar Metropolis&#39;i Efes–Smyrna yolu üzerinde, Efes&#39;ten 120 stadion uzakta bir kent olarak anar.</p>
-        <p class="text-slateink leading-relaxed ">MS 3. yüzyıl depremleri ve akınlarından sonra yapılaşma küçüldü, ancak kent 6. yüzyılda bir piskoposluk merkeziydi ve Bizans kilisesi bu işlevi görmüş olabilir. Kent savaşlar ve ekonomik sıkıntılarla geriledi; 14. yüzyıldan itibaren Aydınoğulları Beyliği döneminde eski önemini kazanamadı ve yerleşim Torbalı&#39;ya kaydı. Torbalı adı, Metropolis adının evrilmiş biçimidir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Metropolis&#39;in tarihi, kentten önce başlar: kentin akropolisinin bulunduğu Bademgediği Tepe&#39;de Neolitik çağdan beri yerleşim izleri vardır. Tepe, Geç Tunç Çağı&#39;nda Hitit metinlerinde geçen Puranda ile özdeşleştirilir; burada ayrıca MÖ 14.–12. yüzyıllara ait Miken çanak çömleği bulunmuştur. Akropolis&#39;te MÖ 7. yüzyılın ortasından beri yaşam izleri vardır, MÖ 3. yüzyılda ise tepe güçlü bir surla çevrilerek planlı bir kente dönüşmüştür.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 2. yüzyılda kent, Pergamon Krallığı&#39;nın desteğiyle zenginleşti ve tiyatro, stoa ile bouleuterion gibi resmî yapılarını kazandı. Roma döneminde de Pergamon ve Roma&#39;nın yanında yer alan kent, Augustus ve Tiberius zamanında büyümeye devam etti; MS 17 depremi sonrasında onarılıp yeni kamu yapılarıyla donatıldı. Antik coğrafyacılar Metropolis&#39;i Efes–Smyrna yolu üzerinde, Efes&#39;ten 120 stadion uzakta bir kent olarak anar.</p>
+        <p class="text-slateink leading-relaxed  m-ek">MS 3. yüzyıl depremleri ve akınlarından sonra yapılaşma küçüldü, ancak kent 6. yüzyılda bir piskoposluk merkeziydi ve Bizans kilisesi bu işlevi görmüş olabilir. Kent savaşlar ve ekonomik sıkıntılarla geriledi; 14. yüzyıldan itibaren Aydınoğulları Beyliği döneminde eski önemini kazanamadı ve yerleşim Torbalı&#39;ya kaydı. Torbalı adı, Metropolis adının evrilmiş biçimidir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Erken Dönem</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="late" class="filter-btn">Geç Antik &amp; Bizans</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Neolitik – MÖ 7. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Bademgediği Tepe&#39;den akropolis&#39;e</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="life" class="filter-btn">Gösteri &amp; Yaşam</button><button type="button" data-val="defence" class="filter-btn">Savunma &amp; Kutsal Alan</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=1920" data-cap="Antik Tiyatro" aria-label="Fotoğrafı büyüt: Antik Tiyatro"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=800" alt="Antik Tiyatro" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           <a href="#m-akropolis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Katapultlu akropolis: dik duran bir İyonya kenti</h2>
         <p class="text-stone-300 leading-relaxed">Küçük bir İyon kenti olan Metropolis, kendi savunmasını da düşünmüştü. Aybek ve Dreyer&#39;in 2011 tarihli makalesi, kentin geç Hellenistik–Roma döneminde katapult cephaneliklerine ve taş gülle depolarına sahip, &#39;savunmaya hazır bir kent&#39; olduğunu gösterir. Bu özellik Metropolis&#39;i, tiyatro ve hamamlarıyla bilinen barışçıl İyon kentlerinden ayırır.</p><p class="text-stone-300 leading-relaxed">Savunma geleneği kutsal alana da yansır: Hellenistik akropolisteki Ares Tapınağı, Ares&#39;e adanmış bilinen iki tapınaktan biri olarak anılır. Yeni çalışmalar akropolisi ziyaretçiler için yeniden düzenlemeyi, doğu kapısını restore etmeyi ve gezi güzergâhına bir bakış noktası eklemeyi amaçlıyor.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Katapult cephanelikleri</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Akropolis&#39;te bulunan taş gülleler, kentin geç Hellenistik–Roma dönemindeki savunma hazırlığını belgeler.</p>
@@ -401,7 +421,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Saklı Antik Kent</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Metropolis&#39;e gidenler çoğunlukla şaşırır: Bu kadar büyük bir kentin neden bu kadar az bilindiği anlaşılmaz. İzmir&#39;e yalnızca kırk kilometre kadar uzaktır, ama sanki başka bir zaman dilimine aittir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Yöre anlatılarına göre kentin dükkânlarından birinin tabelasında &#39;Burada en iyi şarap satılır&#39; yazardı; iki bin yıllık bir reklam panosu. Kent gerçekten de şarabıyla ünlü bir bölgede yer alıyordu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Halk anlatısına göre kentin altında bir tünel sistemi vardır. Deprem olduğunda tüneller sesi yutar ve kenti korurmuş.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Metropolis&#39;e gidenler çoğunlukla şaşırır: Bu kadar büyük bir kentin neden bu kadar az bilindiği anlaşılmaz. İzmir&#39;e yalnızca kırk kilometre kadar uzaktır, ama sanki başka bir zaman dilimine aittir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Yöre anlatılarına göre kentin dükkânlarından birinin tabelasında &#39;Burada en iyi şarap satılır&#39; yazardı; iki bin yıllık bir reklam panosu. Kent gerçekten de şarabıyla ünlü bir bölgede yer alıyordu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Halk anlatısına göre kentin altında bir tünel sistemi vardır. Deprem olduğunda tüneller sesi yutar ve kenti korurmuş.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -412,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Kazı ekibinden iki makale, bir antik kaynak ve Bakanlığın ziyaretçi bilgileri; yayınların çoğu Türkçe ya da Almancadır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/1297123" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kentin Tarihi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Metropolis&#39;te Bulunan Mezarlar ve Kentin Nekropolis Lokalizasyonu Üzerine Düşünceler</h3>
@@ -523,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Torbalı merkezi</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Havalimanı</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir merkez (Konak)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Selçuk / Efes</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Metropolis + İzmir Arkeoloji Müzesi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce ören yerinde tiyatroyu ve hamamı görün, ardından İzmir Arkeoloji Müzesi&#39;nde grifonlu onur koltuğunun aslına bakın. Bu sırayla kentin buluntularını yerinde ve müzede birlikte görürsünüz.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Metropolis + Efes</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Metropolis, antik çağda Smyrna ile Efes&#39;i bağlayan yolun üzerindedir. Sabah Metropolis&#39;i, öğleden sonra Selçuk&#39;taki Efes&#39;i gezerek bu eski yolu tersten izleyebilirsiniz.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">İzmir&#39;den Torbalı&#39;ya otobüs, dolmuş ya da banliyö hattıyla gidilebilir; Torbalı&#39;dan Yeniköy yönüne ise taksi ya da kendi aracınız gerekir. Güncel hat bilgisi için ulaşım işletmelerine danışın. En rahat seçenek kendi araçla gelmektir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında gölge azdır; sabah erken gelin, su ve şapka alın. Antik yüzeyler kaygan olabileceğinden kaymayan ayakkabı giyin.</p></div>
         </div>
@@ -611,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -618,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

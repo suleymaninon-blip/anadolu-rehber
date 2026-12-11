@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "キュメ", "description": "アリアー県の古代都市キュメのガイド。アイオリス十二都市で最大の都市で、エフォロスの故郷、初期の貨幣、発掘史、見学情報を紹介します。", "url": "https://anatoliaguides.com/ja/kyme/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_City_Cyme-4.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.759, "longitude": 26.936}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市キュメはどこにありますか？", "acceptedAnswer": {"@type": "Answer", "text": "イズミル県アリアー郡のチャクマクル地区、ネムルート港の隣にあります。アリアー中心部から約8 km、イズミル中心部から約55 kmです。"}}, {"@type": "Question", "name": "入場料や開館時間はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "公式の資料には入場料も開館時間も記載されていません。キュメは整備された遺跡ではありません。訪問前にイズミル博物館局へ問い合わせるのが賢明です。"}}, {"@type": "Question", "name": "キュメはなぜ重要なのですか？", "acceptedAnswer": {"@type": "Answer", "text": "アイオリス十二都市の中で最大の都市で、西アナトリア最古級の貨幣がここで鋳造されました。歴史家エフォロスの故郷であり、ヘシオドスの父もここから移住したといわれます。"}}, {"@type": "Question", "name": "実際には何が見られますか？", "acceptedAnswer": {"@type": "Answer", "text": "大半は地下にあります。最もよく知られているのは、北の丘の神殿の基礎、南の丘のアゴラと列柱のある建物、そして墓地です。劇場と城壁は、痕跡から読み取るしかありません。"}}, {"@type": "Question", "name": "発掘は今も行われていますか？", "acceptedAnswer": {"@type": "Answer", "text": "30年にわたって発掘を続けたイタリア隊は2016年に作業を中断し、その後に大きなシーズンが行われたという報告はありません。最新の状況は、イズミル博物館局にお問い合わせください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">アイオリスの首都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">伝承によれば、キュメはトロイア戦争の後にギリシアからの入植者が築いたとも、アマゾンのキュメにちなんで名づけられたともいわれ、創建は紀元前11世紀半ばとされています。ヘルモス湾の北側、二つの丘にはさまれた小さな平野に位置し、肥沃な地域の中心にある交易港として発展し、アイオリスの約30の集落を築いたとされています。</p>
-        <p class="text-slateink leading-relaxed ">キュメは、ワイン、オリーブ、小麦、陶器で富を築きました。紀元前600〜550年ごろに鋳造された馬の貨幣は経済力を物語っており、この銀貨を日常の交易に使われた最古級の貨幣に数える研究者もいます。ペルシアがリュディアを倒すとキュメはペルシアの支配下に入り、紀元前480年にはサラミスから撤退したペルシア艦隊がここで冬を越しました。</p>
-        <p class="text-slateink leading-relaxed ">ヘレニズム期にはペルガモン王国と密接な関係を保ち、ローマ時代にはアジア属州の一部でした。紀元17年の大地震で被害を受けましたが、再建されました。古代末期には司教座が置かれましたが、キュメは港や新しい建物のために何世紀にもわたって石材を持ち去られ、現在、建築物はほとんど残っていません。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">伝承によれば、キュメはトロイア戦争の後にギリシアからの入植者が築いたとも、アマゾンのキュメにちなんで名づけられたともいわれ、創建は紀元前11世紀半ばとされています。ヘルモス湾の北側、二つの丘にはさまれた小さな平野に位置し、肥沃な地域の中心にある交易港として発展し、アイオリスの約30の集落を築いたとされています。</p>
+        <p class="text-slateink leading-relaxed  ">キュメは、ワイン、オリーブ、小麦、陶器で富を築きました。紀元前600〜550年ごろに鋳造された馬の貨幣は経済力を物語っており、この銀貨を日常の交易に使われた最古級の貨幣に数える研究者もいます。ペルシアがリュディアを倒すとキュメはペルシアの支配下に入り、紀元前480年にはサラミスから撤退したペルシア艦隊がここで冬を越しました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ヘレニズム期にはペルガモン王国と密接な関係を保ち、ローマ時代にはアジア属州の一部でした。紀元17年の大地震で被害を受けましたが、再建されました。古代末期には司教座が置かれましたが、キュメは港や新しい建物のために何世紀にもわたって石材を持ち去られ、現在、建築物はほとんど残っていません。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="archaic" class="filter-btn">アルカイック期</button><button type="button" data-val="persian" class="filter-btn">ペルシア期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム〜ローマ期</button><button type="button" data-val="late" class="filter-btn">古代末期</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前11世紀半ば（伝承）</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アイオリスの植民市</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="civic" class="filter-btn">公共施設</button><button type="button" data-val="trade" class="filter-btn">交易</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinak" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -280,7 +298,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">工業地帯のそばで待つ古代都市</h2>
         <p class="text-stone-300 leading-relaxed">キュメの北と南の二つの墓地と都市そのものは、現在、ネムルート港周辺の工場と農地の間にあります。研究報告によれば、建物の基礎工事の際に、遺構の一部が損傷を受けました。</p><p class="text-stone-300 leading-relaxed">2019年には、新しい港の計画の対象となる都市の一部の地位が、第1級から第3級の考古学的保護区に引き下げられ、考古学者や環境団体から批判を受けました。そのため、キュメの見学は考古学公園を歩くというより、今も保護を求めて闘っている場所を目にすることに近いといえます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">長い調査の歴史</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">調査は1870年代のバルタッツィに始まり、1880〜81年のレナック、1925年のチェコスロバキア隊の発掘、1980年代のトルコによる発掘と続き、2016年に中断したイタリア隊に至ります。</p>
@@ -300,11 +318,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">ヘシオドスのルーツ</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">キュメの最もよく知られた結びつきは、ある詩人の父との関係です。ヘシオドスの父は、この都市からボイオティアのアスクラへ移住しました。ヘシオドスの『神統記』と『仕事と日』は、ギリシア神話と日常生活を知るための最も重要な資料に数えられます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">キュメについて最も奇妙な話は、古代の著述家がこの都市をどうからかったかということです。ストラボンによれば、キュメ人は都市の創建からわずか300年後に港の税収を売りに出したため、海辺に住んでいることに気づくのが遅かった、といわれました。別の話では、公的な債務の担保として柱廊を差し出し、返済できなかったため、その下を歩くことを禁じられたといいます。雨が降ると、柱廊の下に入ってよいと触れ役が叫ばなければならなかったそうです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">気づくのが遅かったかどうかはともかく、キュメは世界に、詩人の父と、最初の普遍史家の一人エフォロスを送り出しました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">キュメの最もよく知られた結びつきは、ある詩人の父との関係です。ヘシオドスの父は、この都市からボイオティアのアスクラへ移住しました。ヘシオドスの『神統記』と『仕事と日』は、ギリシア神話と日常生活を知るための最も重要な資料に数えられます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">キュメについて最も奇妙な話は、古代の著述家がこの都市をどうからかったかということです。ストラボンによれば、キュメ人は都市の創建からわずか300年後に港の税収を売りに出したため、海辺に住んでいることに気づくのが遅かった、といわれました。別の話では、公的な債務の担保として柱廊を差し出し、返済できなかったため、その下を歩くことを禁じられたといいます。雨が降ると、柱廊の下に入ってよいと触れ役が叫ばなければならなかったそうです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">気づくのが遅かったかどうかはともかく、キュメは世界に、詩人の父と、最初の普遍史家の一人エフォロスを送り出しました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">エフォロス</h3>
@@ -321,7 +340,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">キュメに関する古代の文献、発掘報告、学術論文の一部を紹介します。多くはトルコ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=3:section=6" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">古代の文献</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Geography XIII.3</h3>
@@ -432,10 +451,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アリアー中心部</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">フォチャ</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ベルガマ</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル中心部</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">キュメ＋ミュリナ＋グリュネイオン</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アリアー周辺のアイオリスの三つの都市を1日で巡ります。まずキュメの丘、次にテラコッタの墓地で知られる海辺のミュリナ、そしてグリュネイオンです。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">キュメ＋フォチャ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">キュメの後は、海岸沿いの道をフォチャへ向かい、漁港で昼食をとって、エスキ・フォチャの石造りの家並みを散策します。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アリアーへは、イズミルからIZBAN（近郊電車）やバスで行けますが、キュメへは車かタクシーが必要で、直通の公共交通機関はありません。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡は野外のため、夏は早めの時間に訪れ、水、帽子、丈夫な靴をお持ちください。工業地帯の中にあるため、案内標識が少ないことがあります。地図アプリを使い、地元の人に尋ねるのも助けになります。</p></div>
         </div>
@@ -517,6 +536,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -524,7 +547,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

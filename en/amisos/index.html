@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Amisos (Samsun)", "description": "Amisos in Samsun: a Black Sea port founded by Milesian colonists, Pontic-era tumuli, the Amisos Treasure and a visitor guide to the Samsun Museum.", "url": "https://anatoliaguides.com/en/amisos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amisos_Tepesi_kuzey_t%C3%BCm%C3%BCl%C3%BCs%C3%BC_giri%C5%9Fi.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Samsun", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.28, "longitude": 36.33}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Amisos?", "acceptedAnswer": {"@type": "Answer", "text": "Amisos is the ancient name of today's Samsun. The city's settlement area lies largely beneath the modern town; the most important site you can visit is Amisos Hill in the north-west of the city."}}, {"@type": "Question", "name": "Where is the Amisos Treasure displayed?", "acceptedAnswer": {"@type": "Answer", "text": "The Amisos Treasure is displayed in the Samsun Museum, which opened to visitors on 13 March 2024. The museum is in Liman Mahallesi, İlkadım district of Samsun."}}, {"@type": "Question", "name": "Who founded Amisos?", "acceptedAnswer": {"@type": "Answer", "text": "Amisos was founded by Greek colonists of Milesian origin. Archaeological evidence reaches back to the middle of the 6th century BC; the exact founding date varies between sources."}}, {"@type": "Question", "name": "How do I get up to Amisos Hill?", "acceptedAnswer": {"@type": "Answer", "text": "The hill can be reached by car or by cable car from Batıpark. At the top there is an open-air area with the tumuli and a wide view of the sea."}}, {"@type": "Question", "name": "What are the opening hours of the Samsun Museum?", "acceptedAnswer": {"@type": "Answer", "text": "The museum is open every day: 08:30–21:00 from 1 April to 1 October, and 08:30–17:00 from 2 October to the end of April. It opens at 13:00 on the first day of religious holidays; check the official site for current information."}}, {"@type": "Question", "name": "What is the link between Amisos and the Kingdom of Pontus?", "acceptedAnswer": {"@type": "Answer", "text": "In the Hellenistic period Amisos was an important Black Sea port and trading city of the Kingdom of Pontus. The tumuli on the hill and the Amisos Treasure reflect the wealth of that age."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The ancient name of Samsun</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Amisos was one of the ports founded on the southern shore of the Black Sea through Milesian colonisation. Archaeological traces at the Çakalca-Karadoğan Mound in Samsun&#39;s Atakum district go back to the middle of the 6th century BC, while ancient writers report a still older tradition, with an earlier name, Enete. Drawing strength from maritime trade, the city grew into one of the important ports of the Black Sea.</p>
-        <p class="text-slateink leading-relaxed ">In the Hellenistic period Amisos came under the Pontic kings and became one of the notable cities of the kingdom of Pontus. Rome took the city in 71 BC during the Third Mithridatic War; in Roman times it lived on as one of the important centres of the Pontic region and was for a time also called Pompeiopolis. In the Byzantine period it continued as a Christian centre.</p>
-        <p class="text-slateink leading-relaxed ">Because the city&#39;s settlement area now lies largely beneath the modern town, its ancient traces are best seen in two places: the Hellenistic tumuli on Amisos Hill near the city, and the Amisos finds in the Samsun Museum. The name Samsun itself is regarded as a descendant of Amisos.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Amisos was one of the ports founded on the southern shore of the Black Sea through Milesian colonisation. Archaeological traces at the Çakalca-Karadoğan Mound in Samsun&#39;s Atakum district go back to the middle of the 6th century BC, while ancient writers report a still older tradition, with an earlier name, Enete. Drawing strength from maritime trade, the city grew into one of the important ports of the Black Sea.</p>
+        <p class="text-slateink leading-relaxed  ">In the Hellenistic period Amisos came under the Pontic kings and became one of the notable cities of the kingdom of Pontus. Rome took the city in 71 BC during the Third Mithridatic War; in Roman times it lived on as one of the important centres of the Pontic region and was for a time also called Pompeiopolis. In the Byzantine period it continued as a Christian centre.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Because the city&#39;s settlement area now lies largely beneath the modern town, its ancient traces are best seen in two places: the Hellenistic tumuli on Amisos Hill near the city, and the Amisos finds in the Samsun Museum. The name Samsun itself is regarded as a descendant of Amisos.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="antik" class="filter-btn">Colonisation &amp; Pontus</button><button type="button" data-val="roma" class="filter-btn">Rome &amp; Byzantium</button><button type="button" data-val="bugun" class="filter-btn">Research &amp; Museum</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Mid-6th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Port of the Milesian colonists</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="alan" class="filter-btn">Archaeological Area</button><button type="button" data-val="muze" class="filter-btn">Museum Objects</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-amisos-tepesi" data-group="alan" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -279,7 +297,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A royal fortune found during roadworks</h2>
         <p class="text-stone-300 leading-relaxed">On 28 November 1995, during roadworks in a dead-end street off Ebusuud Efendi Street in Samsun&#39;s Cedit district, an underground rock-cut chamber tomb came to light. The finds from the tomb were gathered in a rescue excavation and are known today as the Amisos Treasure.</p><p class="text-stone-300 leading-relaxed">Earlier publications had mostly focused on the gold jewellery; Serdar Ünan&#39;s 2016 article is the first to treat the tomb&#39;s original state, the position of the grave goods and their dating as a whole. These studies also shed light on the trade and social ties among the Greek colonies of the Black Sea coast.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Six categories</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Gold, silver, glass, metal, terracotta and marble objects make up the Amisos Treasure.</p>
@@ -299,11 +317,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Iron-Hearted King</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The story goes that Mithridates VI, King of Pontus, took a small amount of poison every day to build up immunity against it. When his enemies tried to poison him, it had no effect.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">When he was finally defeated, he wanted to take his own life. But the poison did not work. He had to have a soldier kill him with a sword.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The tale entered the medical literature as &#34;mithridatism&#34;. The logic of vaccines rests on a similar idea: accustoming the body, little by little, to a danger it has learned to recognise.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The story goes that Mithridates VI, King of Pontus, took a small amount of poison every day to build up immunity against it. When his enemies tried to poison him, it had no effect.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">When he was finally defeated, he wanted to take his own life. But the poison did not work. He had to have a soldier kill him with a sword.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The tale entered the medical literature as &#34;mithridatism&#34;. The logic of vaccines rests on a similar idea: accustoming the body, little by little, to a danger it has learned to recognise.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_mithridates6_eemkfy" alt="Mithridates VI" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Mithridates VI</h3>
@@ -320,7 +339,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of academic articles, official museum publications and ancient sources on Amisos; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/tubaar/article/925522" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Treasure Study</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Amisos&#39;da Sıradışı Bir Yeraltı Oygu Oda Mezar</h3>
@@ -431,10 +450,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Samsun (town centre)</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Samsun Museum</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Samsun-Çarşamba Airport</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bafra</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Amasya</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Museum + Amisos Hill</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start at the Samsun Museum to see the Amisos Treasure and the mosaic, then go up to the hill to explore the tumuli area and the view of the sea.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Amisos + Amasya</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After seeing the traces of Amisos in Samsun, continue to Amasya, capital of the Pontic kings. The Rock Tombs and the Amisos tumuli make a complementary Pontic route.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Amisos Hill can be reached from central Samsun by car and public transport; cable-car services also run from Batıpark. Check local transport notices for current routes and timetables.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The hill has wooden paths and open ground, so wear comfortable shoes. Because most of the ancient city lies beneath the town, add the museum to your plans to see the finds.</p></div>
         </div>
@@ -519,6 +538,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -526,7 +549,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

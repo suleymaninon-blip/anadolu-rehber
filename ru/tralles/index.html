@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Траллы (Траллес)", "description": "Путеводитель по Траллам, древнему городу под современным Айдыном: гимнасий Üç Gözler, огромный банно-гимнасиальный комплекс, скульпторы, эпитафия Сейкила и сведения для посетителей.", "url": "https://anatoliaguides.com/ru/tralles/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tralleis%2C_AYDIN_-_panoramio.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.85, "longitude": 27.84}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний город Траллы?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Эфелер города Айдын, чуть севернее центра у подножия хребта Месогис. Окраинные районы современного Айдына тянутся до южного края древнего города."}}, {"@type": "Question", "name": "Что такое Üç Gözler?", "acceptedAnswer": {"@type": "Answer", "text": "Это арочная высокая стена, оставшаяся от гимнасиально-банного комплекса II в. н. э. Это крупнейшее стоящее сооружение древних Тралл, а местные называют его «Три глаза» по трём аркам."}}, {"@type": "Question", "name": "Открыты ли Траллы для посетителей и есть ли плата за вход?", "acceptedAnswer": {"@type": "Answer", "text": "Открытие памятника для посетителей планировалось на 2025 г., но подтвердить актуальные часы и цены не удалось. Перед поездкой проверьте muze.gov.tr или Управление культуры и туризма провинции Айдын."}}, {"@type": "Question", "name": "Что такое эпитафия Сейкила?", "acceptedAnswer": {"@type": "Answer", "text": "Короткая песня с нотной записью на надгробии Сейкила из Тралл, считающаяся одним из древнейших известных законченных музыкальных произведений. Подлинный камень находится в Национальном музее Дании."}}, {"@type": "Question", "name": "Раскопки ещё продолжаются?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Раскопки Университета Айдын Аднан Мендерес под руководством проф. д-ра Мурата Чекилмеза продолжаются в рамках проекта «Наследие для будущего»; особенно активно открывают банно-гимнасиальный комплекс."}}, {"@type": "Question", "name": "Кто были знаменитые люди Тралл?", "acceptedAnswer": {"@type": "Answer", "text": "Анфимий, один из архитекторов Айя-Софии, и его брат, врач Александр из Тралл, были самыми известными сыновьями города. Говорят, что здесь выросли и скульпторы Аполлоний и Таврискос."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Утраченный предок Айдына</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Древние Траллы были основаны на плодородном плато южных склонов хребта Месогис, чуть севернее современного Айдына. По преданию, их заселили совместно колонисты из Аргоса и местный народ траллов; предполагают и карийское происхождение. Точная дата основания неизвестна, но мы знаем, что Александр Македонский взял город без боя в 334 г. до н. э.</p>
-        <p class="text-slateink leading-relaxed ">Переходя от одного эллинистического царства к другому, в 133 г. до н. э. город присоединился к Риму и стал одним из богатых городов провинции Азия. Он славился кожевенным ремеслом, красной керамикой и прежде всего скульптурой; говорят, что здесь выросли Аполлоний и Таврискос, связанные с Фарнезским быком. В римское время в городе появились огромный банно-гимнасиальный комплекс, театр, агора и стадион.</p>
-        <p class="text-slateink leading-relaxed ">В византийский период это была крупная епископская кафедра; при сельджуках и османах Траллы постепенно сокращались, а их камни веками использовали в новых постройках. Самое крупное сохранившееся сооружение сегодня — руины гимнасия, о котором упоминает Страбон. Остальное по-прежнему лежит под землёй и по частям появляется по мере продолжения раскопок.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Древние Траллы были основаны на плодородном плато южных склонов хребта Месогис, чуть севернее современного Айдына. По преданию, их заселили совместно колонисты из Аргоса и местный народ траллов; предполагают и карийское происхождение. Точная дата основания неизвестна, но мы знаем, что Александр Македонский взял город без боя в 334 г. до н. э.</p>
+        <p class="text-slateink leading-relaxed  ">Переходя от одного эллинистического царства к другому, в 133 г. до н. э. город присоединился к Риму и стал одним из богатых городов провинции Азия. Он славился кожевенным ремеслом, красной керамикой и прежде всего скульптурой; говорят, что здесь выросли Аполлоний и Таврискос, связанные с Фарнезским быком. В римское время в городе появились огромный банно-гимнасиальный комплекс, театр, агора и стадион.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В византийский период это была крупная епископская кафедра; при сельджуках и османах Траллы постепенно сокращались, а их камни веками использовали в новых постройках. Самое крупное сохранившееся сооружение сегодня — руины гимнасия, о котором упоминает Страбон. Остальное по-прежнему лежит под землёй и по частям появляется по мере продолжения раскопок.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="early" class="filter-btn">Ранний период</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Рим</button><button type="button" data-val="late" class="filter-btn">Византия и позднее время</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Легенда об основании</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Аргосцы и траллы</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="life" class="filter-btn">Спорт и повседневная жизнь</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="art" class="filter-btn">Искусство и надпись</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-gymnasium" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/TrallesB%C3%B6gen.jpg?width=1920" data-cap="Üç Gözler (гимнасий)" aria-label="Увеличить фото: Üç Gözler (гимнасий)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/TrallesB%C3%B6gen.jpg?width=800" alt="Üç Gözler (гимнасий)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -280,7 +298,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Город скульпторов</h2>
         <p class="text-stone-300 leading-relaxed">Траллы славились мрамором и скульптурой. Имена Аполлония и Таврискоса, выросших в мастерских города в пергамский период, связывают с Фарнезским быком, ныне находящимся в Неаполе. Традиция продолжилась и в римское время в портретах и статуях, найденных в городе.</p><p class="text-stone-300 leading-relaxed">Находки из Тралл сегодня разбросаны по нескольким музеям: Археологические музеи Стамбула, Неаполь, Лондон и Археологический музей Айдына. Поэтому лучший способ понять город — посетить и сам памятник, и Археологический музей Айдына.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Фарнезский бык</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Считается, что Аполлоний и Таврискос обучались здесь; знаменитая скульптурная группа находится сейчас в Неаполе.</p>
@@ -300,11 +318,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Гений Тралл</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Самым знаменитым сыном Тралл был математик Анфимий. Он был одним из двух архитекторов, наряду с Исидором Милетским, спроектировавших Айя-Софию. Ум, рассчитавший этот громадный купол, сформировался в Траллах.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Купол раздвигал пределы своего времени. После землетрясения он действительно обрушился, и Исидор Младший, племянник Исидора, отстроил его выше и прочнее. Этот купол стоит над Стамбулом уже более 1400 лет.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Римские арки Üç Gözler стоят и поныне. Остальной город спит под землёй, но эти арки продолжают нести гордость Тралл.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Самым знаменитым сыном Тралл был математик Анфимий. Он был одним из двух архитекторов, наряду с Исидором Милетским, спроектировавших Айя-Софию. Ум, рассчитавший этот громадный купол, сформировался в Траллах.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Купол раздвигал пределы своего времени. После землетрясения он действительно обрушился, и Исидор Младший, племянник Исидора, отстроил его выше и прочнее. Этот купол стоит над Стамбулом уже более 1400 лет.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Римские арки Üç Gözler стоят и поныне. Остальной город спит под землёй, но эти арки продолжают нести гордость Тралл.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Анфимий</h3>
@@ -326,7 +345,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка страниц министерства, публикаций прессы и музейных изданий о Траллах; сведения могут меняться по мере продолжения раскопок.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.ktb.gov.tr/EN-114112/tralleis.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Официальный источник</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Tralleis</h3>
@@ -437,10 +456,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Айдына</td><td class="px-5 py-2.5 text-slateink">~3 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Археологический музей Айдына</td><td class="px-5 py-2.5 text-slateink">~3 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Нисса (Султанхисар)</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~35 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Эфес (Сельчук)</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~110 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Траллы + Археологический музей Айдына</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Начните на памятнике с Üç Gözler и банного комплекса, а затем посмотрите в музее скульптуры из города и экспозицию Сейкила.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Траллы + Нисса</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утро проведите в Траллах, а день — в Ниссе в Султанхисаре. Вместе они показывают римское богатство долины Меандра с двух сторон.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">До памятника можно добраться из центра Айдына на маршрутке или такси; это короткая поездка на север от города. Из Измира в Айдын ходят поезда и автобусы.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом в Айдыне очень жарко, поэтому приезжайте рано или поздно днём и возьмите шляпу и воду. Некоторые части могут быть закрыты, пока продолжаются раскопки.</p></div>
         </div>
@@ -525,6 +544,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -532,7 +555,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

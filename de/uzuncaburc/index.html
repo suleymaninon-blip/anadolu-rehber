@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Uzuncaburç", "description": "Reiseführer zu Uzuncaburç (Diokaisareia): Tempel des Zeus Olbios, Tychetempel, hellenistischer Turm, Theater, Nekropole, Ticketinformationen und Anfahrt von Silifke.", "url": "https://anatoliaguides.com/de/uzuncaburc/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diocaesarea_%28Isauria%29_Zeus_temple_exterior_from_southwest_3455.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.5, "longitude": 33.54}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Uzuncaburç?", "acceptedAnswer": {"@type": "Answer", "text": "Im Landkreis Silifke der Provinz Mersin, etwa 30 km nördlich der Stadt Silifke, in einem Dorf auf 1.200 Metern Höhe. Von Silifke aus sind es rund 45 Minuten Fahrt."}}, {"@type": "Question", "name": "Wie hieß Uzuncaburç in der Antike?", "acceptedAnswer": {"@type": "Answer", "text": "In römischer Zeit hieß die Stadt Diokaisareia (Diocaesarea). Die Turkmenen benannten die Siedlung später nach dem Wahrzeichen der Stadt, dem hellenistischen Turm: uzun burç, „hohe Bastion“."}}, {"@type": "Question", "name": "Wie hoch ist der Eintritt, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "turkishmuseums.com nennt 200 TL für türkische Erwachsene und 3 € für Ausländer; die Liste des Ministeriums für 2027 nennt 5 € ab 1. April 2027 und vermerkt, dass die MüzeKart akzeptiert wird. Den aktuellen Tarif prüfen Sie auf der offiziellen Seite."}}, {"@type": "Question", "name": "Was gibt es in Uzuncaburç zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Die wichtigsten Bauten sind der Tempel des Zeus Olbios, der Tychetempel, die Säulenstraße und das Zeremonialtor, das Nymphäum, der hellenistische Turm, das Nordwesttor und die Talnekropole im Norden. Das Theater kann wegen Restaurierung vorübergehend geschlossen sein."}}, {"@type": "Question", "name": "Ist es derselbe Ort wie Olba?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Olba (Ura) liegt im Dorf Ören, etwa 4 km weiter östlich. Der Zeustempel steht in Uzuncaburç, während die Hauptsiedlung des Tempelstaates in Olba lag. Die meisten Quellen nennen beide zusammen „Olba-Diokaisareia“."}}, {"@type": "Question", "name": "Wird in Uzuncaburç noch gegraben?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Seit 2020 führt ein Team der Universität Mersin mit Genehmigung des Ministeriums für Kultur und Tourismus Grabungs-, Konservierungs- und Restaurierungsarbeiten durch."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Stadt, die um einen Tempel wuchs</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Die Geschichte von Uzuncaburç beginnt mit einem einzelnen Tempel mitten in den Bergen. Das Heiligtum des Zeus Olbios war das Zentrum der Priesterkönige von Olba, die über das Raue Kilikien herrschten, während ihre Hauptsiedlung etwa 4 km weiter östlich in Olba lag. Der Tempel gilt traditionell als um 300 v. Chr. unter Seleukos I. Nikator, einem Feldherrn Alexanders des Großen, neu gegründet, und der Stadtplan, ähnlich anderen seleukidischen Gründungen, stützt diese Ansicht.</p>
-        <p class="text-slateink leading-relaxed ">Nach 72 n. Chr. wurde unter Kaiser Vespasian um das Heiligtum Diokaisareia gegründet, und die Stadt erhielt das Recht, eigene Münzen zu prägen. In römischer Zeit erhielt sie ein monumentales Gepräge mit zwei Säulenstraßen, einem Zeremonialtor, einem Nymphäum, dem Tychetempel und einem Theater. Als sich das Christentum ausbreitete, wurden die meisten Tempel in Kirchen umgewandelt; die Umwandlung des Zeustempels gilt als einer der Gründe für seine gute Erhaltung.</p>
-        <p class="text-slateink leading-relaxed ">Als die Stadt im Mittelalter schrumpfte, blieben Turm und Tempel stehen. Die Turkmenen, die sich in der Gegend niederließen, benannten ihr Dorf nach dem hellenistischen Turm: uzun burç, „hohe Bastion“, Uzuncaburç. Grabungen eines Teams der Universität Mersin seit 2020 enthüllen neue Seiten der Stadt, mit einer römischen Straße, Gräbern und Funden aus dem Turm.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Die Geschichte von Uzuncaburç beginnt mit einem einzelnen Tempel mitten in den Bergen. Das Heiligtum des Zeus Olbios war das Zentrum der Priesterkönige von Olba, die über das Raue Kilikien herrschten, während ihre Hauptsiedlung etwa 4 km weiter östlich in Olba lag. Der Tempel gilt traditionell als um 300 v. Chr. unter Seleukos I. Nikator, einem Feldherrn Alexanders des Großen, neu gegründet, und der Stadtplan, ähnlich anderen seleukidischen Gründungen, stützt diese Ansicht.</p>
+        <p class="text-slateink leading-relaxed  ">Nach 72 n. Chr. wurde unter Kaiser Vespasian um das Heiligtum Diokaisareia gegründet, und die Stadt erhielt das Recht, eigene Münzen zu prägen. In römischer Zeit erhielt sie ein monumentales Gepräge mit zwei Säulenstraßen, einem Zeremonialtor, einem Nymphäum, dem Tychetempel und einem Theater. Als sich das Christentum ausbreitete, wurden die meisten Tempel in Kirchen umgewandelt; die Umwandlung des Zeustempels gilt als einer der Gründe für seine gute Erhaltung.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Als die Stadt im Mittelalter schrumpfte, blieben Turm und Tempel stehen. Die Turkmenen, die sich in der Gegend niederließen, benannten ihr Dorf nach dem hellenistischen Turm: uzun burç, „hohe Bastion“, Uzuncaburç. Grabungen eines Teams der Universität Mersin seit 2020 enthüllen neue Seiten der Stadt, mit einer römischen Straße, Gräbern und Funden aus dem Turm.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistisch</button><button type="button" data-val="roman" class="filter-btn">Römisch</button><button type="button" data-val="late" class="filter-btn">Spätantik</button><button type="button" data-val="modern" class="filter-btn">Grabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ca. 300 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Tempel des Zeus Olbios</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sakralbauten</button><button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button><button type="button" data-val="outside" class="filter-btn">Rund um die Stadt</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-zeus" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/ZEUS_OLBIOS_TEMPLE-DIOCAESAREA-UZUNCA_BUR%C3%87_-_panoramio.jpg?width=1920" data-cap="Tempel des Zeus Olbios" aria-label="Foto vergrößern: Tempel des Zeus Olbios"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/ZEUS_OLBIOS_TEMPLE-DIOCAESAREA-UZUNCA_BUR%C3%87_-_panoramio.jpg?width=800" alt="Tempel des Zeus Olbios" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -405,6 +423,8 @@
           <a href="#m-necropolis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (8)</button>
+      </div>
     </div>
   </section>
 
@@ -416,7 +436,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Der hohe Turm und das Heiligtum der Priesterkönige</h2>
         <p class="text-stone-300 leading-relaxed">Der hellenistische Turm am Dorfeingang ist mehr als ein Verteidigungsbau; er ist das Wahrzeichen der Stadt. Die Turkmenen, die den Ort „hohe Bastion“ nannten, waren offenbar von diesem Bauwerk beeindruckt, das seit Jahrhunderten mitten in der Siedlung stand.</p><p class="text-stone-300 leading-relaxed">Heute kann man auf derselben Achse den hellenistischen Turm, das römische Zeremonialtor, die Tempel des Zeus und der Tyche und eine spätantike Kirche zusammen sehen, sodass sich die Schichten der Stadt in einem einzigen Spaziergang ablesen lassen.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Eine Stadt in Schichten</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Der hellenistische Turm und Tempel, das römische Theater und der Tychetempel sowie das spätantike Tor und die Kirche liegen alle an einer einzigen Spazierlinie.</p>
@@ -436,7 +456,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Stadt des hohen Turms</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Uzuncaburç trägt seinen Namen nach dem hohen hellenistischen Turm, dem Wahrzeichen der Stadt. Seit Jahrhunderten steht der Turm als Ausguck über dem Dorf.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Säulen des Tempels des Zeus Olbios stehen noch; solche Steinblöcke hinauf in die Berge zu schaffen, war an sich schon ein Wunder. Die Säulen des benachbarten Tychetempels zeugen von dem Glück, an das die Gründer der Stadt glaubten.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Es heißt, auf der Spitze des Turms sei ein Schatz versteckt worden. Aus jeder Generation ist jemand hinaufgestiegen, um nachzusehen, und keiner hat ihn gefunden; doch der Blick vom Turm lässt jeden den Schatz vergessen.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Uzuncaburç trägt seinen Namen nach dem hohen hellenistischen Turm, dem Wahrzeichen der Stadt. Seit Jahrhunderten steht der Turm als Ausguck über dem Dorf.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Die Säulen des Tempels des Zeus Olbios stehen noch; solche Steinblöcke hinauf in die Berge zu schaffen, war an sich schon ein Wunder. Die Säulen des benachbarten Tychetempels zeugen von dem Glück, an das die Gründer der Stadt glaubten.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Es heißt, auf der Spitze des Turms sei ein Schatz versteckt worden. Aus jeder Generation ist jemand hinaufgestiegen, um nachzusehen, und keiner hat ihn gefunden; doch der Blick vom Turm lässt jeden den Schatz vergessen.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       
     </div>
@@ -447,7 +468,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl wissenschaftlicher Aufsätze, antiker Texte und offizieller Besucherseiten zu Uzuncaburç; die meisten Quellen sind auf Türkisch oder Englisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/olba/article/1269054" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">City Plan</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Diocaesarea&#39;nın Antik Dönem Kent Planına İlişkin Değerlendirme</h3>
@@ -558,10 +579,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Olba (Ören)</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Silifke</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kızkalesi</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Mersin</td><td class="px-5 py-2.5 text-slateink">~104 km</td><td class="px-5 py-2.5 text-slateink">~2 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Adana Şakirpaşa</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2,5–3 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Uzuncaburç + Olba</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbringen Sie den Vormittag in Uzuncaburç mit Turm, Zeremonialtor und den Tempeln des Zeus und der Tyche; am Nachmittag fahren Sie hinunter nach Ören, um den Aquädukt und die Nekropole von Olba zu sehen.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Silifke und Uzuncaburç</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie die Burg und das Museum von Silifke und fahren Sie dann hinauf nach Uzuncaburç, mit einem Halt unterwegs bei den römischen Monumentalgräbern von Demircili.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Von Silifke fahren täglich einige Busse oder Dolmuş in das Dorf Uzuncaburç. Mit dem Auto ist es eine gute Straße von etwa 30 km nördlich von Silifke. Von Mersin nehmen Sie die D400 nach Westen und biegen bei Susanoğlu nach Norden ab.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Das Dorf liegt auf 1.200 m Höhe, daher ist es im Sommer kühl und im Winter kalt und nass. Gehen Sie früh am Morgen oder am Nachmittag und bringen Sie Wasser und festes Schuhwerk mit. Das Theater kann geschlossen sein; planen Sie für Olba zusätzliche Zeit ein.</p></div>
         </div>
@@ -646,6 +667,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -653,7 +678,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

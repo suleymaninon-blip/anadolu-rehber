@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Смирна", "description": "Путеводитель по Смирне: агора Измира, ворота Фаустины, базилика и Кадифекале; сон Александра, восстановление при Марке Аврелии, цена билета, часы работы и как добраться.", "url": "https://anatoliaguides.com/ru/smyrna/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Agora_of_Smyrna%2C_built_during_the_Hellenistic_era_at_the_base_of_Pagos_Hill_and_totally_rebuilt_under_Marcus_Aurelius_after_the_destructive_178_AD_earthquake%2C_Izmir%2C_Turkey_%2818702047681%29.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.4192, "longitude": 27.1287}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится агора Смирны?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Конак в Измире, в квартале Намазгях, недалеко от базара Кемералты."}}, {"@type": "Question", "name": "Сколько стоит вход?", "acceptedAnswer": {"@type": "Answer", "text": "6 € для иностранных посетителей; граждане Турции могут входить по MüzeKart. Актуальный тариф уточняйте на портале Turkish Museums."}}, {"@type": "Question", "name": "Каковы часы работы?", "acceptedAnswer": {"@type": "Answer", "text": "Летом (1 апреля – 1 октября) агора открыта с 08:30 до 19:00, зимой (1 октября – 1 апреля) — с 08:30 до 17:30."}}, {"@type": "Question", "name": "Когда была построена агора?", "acceptedAnswer": {"@type": "Answer", "text": "Раскопки показывают, что агора была спланирована в конце IV века до н. э., вскоре после Александра. Нынешние остатки в основном относятся к римской агоре, восстановленной после землетрясения 178 года н. э."}}, {"@type": "Question", "name": "Старая Смирна и агора — одно и то же место?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Старая Смирна — это холм Тепекуле в Байраклы, относящийся к XI–IV векам до н. э.; агора — центр нового города, переместившегося к подножию Пагоса."}}, {"@type": "Question", "name": "Продолжаются ли раскопки?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Раскопки агоры начались в 1933 году; с июля 2007 года работы под руководством доцента Акына Эрсоя продолжаются на объектах, включая агору, Кадифекале и театр Смирны."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Две Смирны на двух берегах залива</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">История Смирны начинается на небольшом полуострове в нынешнем Байраклы. Поселение, основанное эолийцами около XI века до н. э., заняли ионийцы из Колофона; в VII веке до н. э. Смирна стала одним из сильных торговых городов региона, с регулярной планировкой улиц и большим храмом Афины. Около 600 г. до н. э. лидийцы разрушили город, и, по Страбону, в последующие четыре века люди жили в деревнях.</p>
-        <p class="text-slateink leading-relaxed ">Вторая жизнь города началась на склонах горы Пагос, нынешнего Кадифекале. Павсаний рассказывает, что Александру, спавшему здесь, во сне явились Немесиды и велели ему основать город и переселить в него смирнян; затем Антигон и Лисимах построили город, расширили его и обнесли стенами. Агору спланировали вскоре после Александра как торговый и административный центр нового города.</p>
-        <p class="text-slateink leading-relaxed ">Когда великое землетрясение 178 года н. э. разрушило агору, город был восстановлен при поддержке Марка Аврелия и его жены Фаустины; большая часть того, что мы видим сегодня, относится к этой римской реконструкции. Использование места как кладбища в византийский и османский периоды помогло сохранить остатки под более поздней застройкой.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">История Смирны начинается на небольшом полуострове в нынешнем Байраклы. Поселение, основанное эолийцами около XI века до н. э., заняли ионийцы из Колофона; в VII веке до н. э. Смирна стала одним из сильных торговых городов региона, с регулярной планировкой улиц и большим храмом Афины. Около 600 г. до н. э. лидийцы разрушили город, и, по Страбону, в последующие четыре века люди жили в деревнях.</p>
+        <p class="text-slateink leading-relaxed  ">Вторая жизнь города началась на склонах горы Пагос, нынешнего Кадифекале. Павсаний рассказывает, что Александру, спавшему здесь, во сне явились Немесиды и велели ему основать город и переселить в него смирнян; затем Антигон и Лисимах построили город, расширили его и обнесли стенами. Агору спланировали вскоре после Александра как торговый и административный центр нового города.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Когда великое землетрясение 178 года н. э. разрушило агору, город был восстановлен при поддержке Марка Аврелия и его жены Фаустины; большая часть того, что мы видим сегодня, относится к этой римской реконструкции. Использование места как кладбища в византийский и османский периоды помогло сохранить остатки под более поздней застройкой.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">Старая Смирна</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинистический период</button><button type="button" data-val="roman" class="filter-btn">Римский период</button><button type="button" data-val="later" class="filter-btn">Позднее время и раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ок. XI века до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Эолийское поселение, затем ионийцы</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="agora" class="filter-btn">Агора</button><button type="button" data-val="city" class="filter-btn">Город и окрестности</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bazilika" data-group="agora" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Izmir_agora_substructure_6258.jpg?width=1920" data-cap="Северная базилика и галереи подструктур" aria-label="Увеличить фото: Северная базилика и галереи подструктур"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Izmir_agora_substructure_6258.jpg?width=800" alt="Северная базилика и галереи подструктур" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -366,6 +384,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (5)</button>
+      </div>
     </div>
   </section>
 
@@ -377,7 +397,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Возрождённая агора: Марк Аврелий и Фаустина</h2>
         <p class="text-stone-300 leading-relaxed">Агора была впервые спланирована в конце IV века до н. э. как административный, судебный и торговый центр города. Наклонную местность выровняли, построив галереи подструктур, над которыми создали террасу с колоннадами.</p><p class="text-stone-300 leading-relaxed">Когда землетрясение 178 года н. э. разрушило эти здания, их отстроили заново при поддержке Рима. Архитектура, которую мы видим сегодня, принадлежит этому периоду: прочные арочные цокольные галереи и колоннады коринфского ордера над ними.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Ворота Фаустины</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Портрет Фаустины на замковом камне говорит о благодарности смирнян императору. В 2004 году ворота вернули к первоначальным размерам.</p>
@@ -397,11 +417,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город тысячи лет</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Измир, древняя Смирна, был одним из городов, претендовавших на звание родины Гомера. Говорят, что Гомера называли «человеком, рождённым на берегах реки Мелес»; Мелес течёт и сегодня.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Около 600 г. до н. э. лидийцы разрушили город, и на протяжении веков его жители жили в деревнях.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Затем в сне Александра явились две богини и попросили его заново основать Смирну у подножия горы Пагос. Александр велел отстроить город, и он родился заново. Он научился умирать и воскресать.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Измир, древняя Смирна, был одним из городов, претендовавших на звание родины Гомера. Говорят, что Гомера называли «человеком, рождённым на берегах реки Мелес»; Мелес течёт и сегодня.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Около 600 г. до н. э. лидийцы разрушили город, и на протяжении веков его жители жили в деревнях.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Затем в сне Александра явились две богини и попросили его заново основать Смирну у подножия горы Пагос. Александр велел отстроить город, и он родился заново. Он научился умирать и воскресать.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_homeros_szjoed" alt="Гомер" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Гомер</h3>
@@ -428,7 +449,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка документов министерства, кратких отчётов о раскопках и античных текстов об агоре Смирны, Старой Смирне и легенде об основании города.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://izmir.ktb.gov.tr/EN-240781/izmir-agora.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Документ министерства</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">İzmir Agora (Agora of Smyrna)</h3>
@@ -539,10 +560,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Базар Кемералты</td><td class="px-5 py-2.5 text-slateink">~0,5 км</td><td class="px-5 py-2.5 text-slateink">~7 мин пешком</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Площадь Конак</td><td class="px-5 py-2.5 text-slateink">~1,5 км</td><td class="px-5 py-2.5 text-slateink">~20 мин пешком</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кадифекале</td><td class="px-5 py-2.5 text-slateink">~1,5 км</td><td class="px-5 py-2.5 text-slateink">~5 мин на машине</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Старая Смирна (Байраклы)</td><td class="px-5 py-2.5 text-slateink">~8 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~20 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Эфес (Сельчук)</td><td class="px-5 py-2.5 text-slateink">~75 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Агора + Кемералты + Кадифекале</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром посетите агору, затем в полдень пообедайте и погуляйте по базару Кемералты. К закату поднимитесь на Кадифекале, чтобы увидеть залив сверху.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Агора + Археологический музей Измира</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Посетите агору, затем осмотрите находки города в Археологическом музее Измира. Завершите день в Старой Смирне в Байраклы, чтобы сравнить две эпохи Смирны за один день.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Можно дойти пешком от Конака или Басмане либо взять такси; прогулка через Кемералты занимает около 15–20 минут. Если вы приедете на машине, парковок поблизости мало.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом тени мало, поэтому приходите пораньше и берите воду. В цокольных галереях прохладно; наденьте удобную обувь, так как пол может быть скользким.</p></div>
         </div>
@@ -627,6 +648,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -634,7 +659,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

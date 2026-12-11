@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Магнесия на Меандре", "description": "Магнесия на Меандре в Герменджике (Айдын): храм Артемиды Гермогена, один из великих стадионов античности, агора, а также цены, часы работы и дорога.", "url": "https://anatoliaguides.com/ru/magnesia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnesia_Stadium.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.86, "longitude": 27.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний город Магнесия?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Герменджик провинции Айдын, в квартале Текин, примерно в 4 км от Ортаклара, прямо у дороги Ортаклар — Сёке."}}, {"@type": "Question", "name": "Нужно ли платить за вход, и действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Полный билет для граждан Турции стоит 200 TL, MüzeKart действует, граждане Турции младше 18 и старше 65 лет проходят бесплатно. Иностранные посетители платят 3 €, с 1 апреля 2027 года 5 €."}}, {"@type": "Question", "name": "Это то же место, что и Магнесия в Манисе?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Эта страница посвящена Магнесии на Меандре в Айдыне (Magnesia ad Maeandrum). Магнесия у Сипила (Magnesia ad Sipylum), древнее название Манисы, — другой город, рядом с которым состоялась знаменитая Магнесийская битва 190 года до н. э."}}, {"@type": "Question", "name": "Сколько зрителей вмещал стадион?", "acceptedAnswer": {"@type": "Answer", "text": "Источники называют разные цифры, от 25 000 до 40 000; большинство исследователей принимают около 30 000. Это один из лучше всего сохранившихся стадионов Анатолии."}}, {"@type": "Question", "name": "Где сегодня находится фриз храма Артемиды?", "acceptedAnswer": {"@type": "Answer", "text": "Плиты амазономахического фриза и фрагменты храма Зевса Сосиполиса выставлены в Лувре (Париж), Стамбульских археологических музеях, Пергамском музее (Берлин) и Археологическом музее Айдына."}}, {"@type": "Question", "name": "Раскопки продолжаются?", "acceptedAnswer": {"@type": "Answer", "text": "Да. После работ Шарля Тексье в 1840-х годах и Карла Гумана в 1890-х годах команды Университета Анкары ведут раскопки на месте с 1984 года."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Священный город на Меандре</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">В древности Магнесия стояла посреди треугольника, образованного Эфесом, Приеной и Траллами, на перекрёстке дорог, соединявших эти города. По преданию, её основали магнеты, которые по совету дельфийского оракула Аполлона переправились из Фессалии на Крит, а оттуда к берегам Анатолии. Где находилась первая Магнесия, неизвестно; город, по которому ходят сегодня посетители, — это второе поселение, перенесённое около 400 года до н. э. в долину Гюмюшчая у подножия горы Торакс (Гюмюшдаг), рядом со святилищем Артемиды Левкофрис.</p>
-        <p class="text-slateink leading-relaxed ">Город был распланирован по сетке, и святилище, агора и спортивные сооружения вошли в единый замысел. Здесь Артемиду почитали как Левкофрину, то есть белобровую. Около 221/220 года до н. э. магнесийцы поверили, что богиня явилась им, и разослали об этом весть другим городам; праздник Левкофринии, учреждённый в её честь, получил широкое признание в греческом мире, а город и его святилище были объявлены неприкосновенными (асилия). Стадион, принимавший состязания этого праздника, принёс Магнесии прозвище «город ристалищ».</p>
-        <p class="text-slateink leading-relaxed ">Магнесия продолжала жить в составе римской провинции Азия, а в византийское время стала центром епископии. Ил, приносимый Гюмюшчаем, мало-помалу похоронил её, и на века она осталась под землёй. В ходе немецких раскопок 1890-х годов наиболее ценные архитектурные детали храмов Зевса и Артемиды вывезли в Берлин и Париж; на месте с 1984 года город шаг за шагом открывают команды Университета Анкары.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">В древности Магнесия стояла посреди треугольника, образованного Эфесом, Приеной и Траллами, на перекрёстке дорог, соединявших эти города. По преданию, её основали магнеты, которые по совету дельфийского оракула Аполлона переправились из Фессалии на Крит, а оттуда к берегам Анатолии. Где находилась первая Магнесия, неизвестно; город, по которому ходят сегодня посетители, — это второе поселение, перенесённое около 400 года до н. э. в долину Гюмюшчая у подножия горы Торакс (Гюмюшдаг), рядом со святилищем Артемиды Левкофрис.</p>
+        <p class="text-slateink leading-relaxed  ">Город был распланирован по сетке, и святилище, агора и спортивные сооружения вошли в единый замысел. Здесь Артемиду почитали как Левкофрину, то есть белобровую. Около 221/220 года до н. э. магнесийцы поверили, что богиня явилась им, и разослали об этом весть другим городам; праздник Левкофринии, учреждённый в её честь, получил широкое признание в греческом мире, а город и его святилище были объявлены неприкосновенными (асилия). Стадион, принимавший состязания этого праздника, принёс Магнесии прозвище «город ристалищ».</p>
+        <p class="text-slateink leading-relaxed  m-ek">Магнесия продолжала жить в составе римской провинции Азия, а в византийское время стала центром епископии. Ил, приносимый Гюмюшчаем, мало-помалу похоронил её, и на века она осталась под землёй. В ходе немецких раскопок 1890-х годов наиболее ценные архитектурные детали храмов Зевса и Артемиды вывезли в Берлин и Париж; на месте с 1984 года город шаг за шагом открывают команды Университета Анкары.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">Ранний период</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Римский и византийский периоды</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Архаический период</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Город магнетов</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилище</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="spectacle" class="filter-btn">Зрелища</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-artemis" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_Magnesia_ad_Meandrum_32_Louvre.jpg?width=1920" data-cap="Храм Артемиды Левкофрины" aria-label="Увеличить фото: Храм Артемиды Левкофрины"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_Magnesia_ad_Meandrum_32_Louvre.jpg?width=800" alt="Храм Артемиды Левкофрины" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -362,6 +380,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -373,7 +393,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Гермоген и псевдодиптер: теория, записанная в колоннах</h2>
         <p class="text-stone-300 leading-relaxed">Большие ионические храмы традиционно окружали двумя рядами колонн (диптер). В Магнесии Гермоген убрал внутренний ряд и отодвинул внешнюю колоннаду от стены целлы на два колонных промежутка, так что вокруг храма образовалась широкая галерея, по которой можно обойти его целиком. Такая схема называется псевдодиптером, то есть ложным диптером. Витрувий называет изобретателем этой схемы Гермогена.</p><p class="text-stone-300 leading-relaxed">Гермоген написал и книгу о магнесийском храме; она не сохранилась, но рассказ Витрувия показывает, как его теория пропорций (эвстиль) вошла в римскую архитектуру. В Магнесии самый прямой след этой теории — контуры платформы колонн, а также фрагменты фриза и капителей в Лувре и Берлине.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Псевдодиптерный план</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Из-за отказа от внутреннего ряда колонн вокруг целлы образовалась широкая галерея; храм окружён колоннами 8 × 15.</p>
@@ -393,11 +413,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Путь магнетов и явление Артемиды</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">По преданию, Магнесию основали магнеты из Фессалии. Вопросив Аполлона в Дельфах, они последовали указаниям оракула сначала на Крит, а оттуда к берегу Анатолии; предводителем пути помнят героя-основателя Левкиппа. Где находится первый город, основанный магнетами на Меандре, сегодня неизвестно.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Спустя века, около 221/220 года до н. э., магнесийцы уверовали, что Артемида явилась в их городе. Оракул снова был дельфийским и посоветовал построить для богини храм и добиться, чтобы город объявили священным. Проектировать храм поручили Гермогену, и город прославился в греческом мире как святилище белобровой Артемиды.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">По преданию, Магнесию основали магнеты из Фессалии. Вопросив Аполлона в Дельфах, они последовали указаниям оракула сначала на Крит, а оттуда к берегу Анатолии; предводителем пути помнят героя-основателя Левкиппа. Где находится первый город, основанный магнетами на Меандре, сегодня неизвестно.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Спустя века, около 221/220 года до н. э., магнесийцы уверовали, что Артемида явилась в их городе. Оракул снова был дельфийским и посоветовал построить для богини храм и добиться, чтобы город объявили священным. Проектировать храм поручили Гермогену, и город прославился в греческом мире как святилище белобровой Артемиды.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Гермоген</h3>
@@ -419,7 +440,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Официальные туристические страницы, статьи команды раскопок Университета Анкары и один античный источник, а также подробный сайт-путеводитель по городу.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/779038" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">История раскопок</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Magnesia ad Maeandrum: 300 Yıllık Araştırma Tarihçesi (1715–2015)</h3>
@@ -536,10 +557,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ортаклар</td><td class="px-5 py-2.5 text-slateink">~4 км</td><td class="px-5 py-2.5 text-slateink">~5 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Сёке</td><td class="px-5 py-2.5 text-slateink">~20 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Айдына</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~35 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Приена</td><td class="px-5 py-2.5 text-slateink">~40 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кушадасы</td><td class="px-5 py-2.5 text-slateink">~55 км</td><td class="px-5 py-2.5 text-slateink">~55 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~115 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 20 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Магнесия + Приена + Милет</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утро проведите в Магнесии, затем через Сёке поезжайте после обеда в Приену и Милет. В тот же день можно ещё раз пройти по следам Гермогена у храма Афины в Приене.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Археологический музей Айдына + Магнесия</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Начните с Археологического музея Айдына, где выставлены находки из Магнесии, а затем отправляйтесь на место раскопок. Экспонаты музея и подиум со стадионом на месте дополняют друг друга.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Общественным транспортом до комплекса добраться непросто: маршрутки идут из Айдына или Сёке в сторону Ортаклара, а оттуда остаток пути можно проехать на такси. Удобнее всего приехать на своей или арендованной машине.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом тени очень мало, поэтому приходите рано утром или ближе к вечеру и возьмите воду и головной убор. Смотрите под ноги на стёртом камне сидений стадиона.</p></div>
         </div>
@@ -624,6 +645,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -631,7 +656,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

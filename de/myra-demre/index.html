@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Myra und die Nikolauskirche", "description": "Myras lykische Felsgräber, römisches Theater und die Nikolauskirche des echten Weihnachtsmanns in Demre: Geschichte, getrennte Tickets, Preise, Zeiten und Anreise.", "url": "https://anatoliaguides.com/de/myra-demre/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra_theatre.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.25, "longitude": 29.98}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Liegen Myra und die Nikolauskirche am selben Ort?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Stätte Myra (Felsgräber und Theater) liegt nördlich von Demre, die Kirche im Stadtzentrum. Sie sind etwa 2 km voneinander entfernt und haben getrennte Tickets."}}, {"@type": "Question", "name": "Wie viel kosten die Tickets? Gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Für ausländische Besucher kostet Myra 13 € und die Nikolauskirche 17 € (ab 1. April 2027 15 € und 19 €). Türkische Staatsbürger können mit der MüzeKart in beide Stätten eintreten, und der Museum Pass The Mediterranean gilt."}}, {"@type": "Question", "name": "Hat der Weihnachtsmann wirklich in Demre gelebt?", "acceptedAnswer": {"@type": "Answer", "text": "Der heilige Nikolaus, der die Tradition des Weihnachtsmanns inspirierte, war im 4. Jahrhundert Bischof von Myra und starb hier. Die meisten Geschichten über ihn sind Legende, doch seine Verbindung zu Myra gilt als historisch."}}, {"@type": "Question", "name": "Befindet sich das Grab des Heiligen noch in der Kirche?", "acceptedAnswer": {"@type": "Answer", "text": "Man sieht den Sarkophag, der als sein Grab gilt, doch seine Gebeine wurden 1087 von Seeleuten aus Bari nach Italien gebracht und befinden sich heute in Bari."}}, {"@type": "Question", "name": "Wie lange braucht man für Demre?", "acceptedAnswer": {"@type": "Answer", "text": "Für Myra und die Kirche genügt ein halber Tag. Mit Andriake und dem Museum der Lykischen Zivilisationen sollten Sie einen ganzen Tag einplanen."}}, {"@type": "Question", "name": "Kann man zu den Felsgräbern hinaufklettern?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Gräber stehen unter Schutz, und das Besteigen ist verboten. Die beste Aussicht hat man von den oberen Reihen des Theaters und vom Besucherpfad."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Die Stadt eines Bischofs im Herzen Lykiens</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Myra entstand am Rand der fruchtbaren Ebene des Demre-Flusses, einige Kilometer im Landesinneren. Die meisten der in die Felswände gehauenen Gräber stammen aus dem 5.–4. Jahrhundert v. Chr. und zeigen, dass die Stadt in klassischer Zeit unter einheimischen Dynasten ein wohlhabendes Zentrum war. Im unter römischem Schutz gebildeten Lykischen Bund gehörte Myra zu den sechs großen Städten mit je drei Stimmen.</p>
-        <p class="text-slateink leading-relaxed ">Unter Rom machte der Hafen Andriake Myra zu einer wichtigen Station der Handelsrouten im Mittelmeer. Kaiser Hadrian ließ dort einen gewaltigen Getreidespeicher errichten, und nach der Apostelgeschichte wechselte Paulus in Myra auf dem Weg nach Rom das Schiff. Das nach dem großen Erdbeben von 141 n. Chr. wiederaufgebaute Theater ist das größte der Region. Im 5. Jahrhundert machte Theodosius II. Myra zur Hauptstadt Lykiens.</p>
-        <p class="text-slateink leading-relaxed ">Weltberühmt machte Myra jedoch Nikolaus, der Bischof der Stadt im 4. Jahrhundert. Die Geschichten von seinen heimlichen Gaben an Arme und Kinder wuchsen im Lauf der Jahrhunderte zur europäischen Tradition des Weihnachtsmanns heran. Die Kirche über seinem Grab wurde zum Wallfahrtsort, bis italienische Seeleute 1087 seine Gebeine nach Bari entführten. Weil der Schlick des Demre-Flusses große Teile der Stadt unter meterhoher Erde begraben hat, nennt der Grabungsleiter Myra „das Pompeji Anatoliens“.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Myra entstand am Rand der fruchtbaren Ebene des Demre-Flusses, einige Kilometer im Landesinneren. Die meisten der in die Felswände gehauenen Gräber stammen aus dem 5.–4. Jahrhundert v. Chr. und zeigen, dass die Stadt in klassischer Zeit unter einheimischen Dynasten ein wohlhabendes Zentrum war. Im unter römischem Schutz gebildeten Lykischen Bund gehörte Myra zu den sechs großen Städten mit je drei Stimmen.</p>
+        <p class="text-slateink leading-relaxed  ">Unter Rom machte der Hafen Andriake Myra zu einer wichtigen Station der Handelsrouten im Mittelmeer. Kaiser Hadrian ließ dort einen gewaltigen Getreidespeicher errichten, und nach der Apostelgeschichte wechselte Paulus in Myra auf dem Weg nach Rom das Schiff. Das nach dem großen Erdbeben von 141 n. Chr. wiederaufgebaute Theater ist das größte der Region. Im 5. Jahrhundert machte Theodosius II. Myra zur Hauptstadt Lykiens.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Weltberühmt machte Myra jedoch Nikolaus, der Bischof der Stadt im 4. Jahrhundert. Die Geschichten von seinen heimlichen Gaben an Arme und Kinder wuchsen im Lauf der Jahrhunderte zur europäischen Tradition des Weihnachtsmanns heran. Die Kirche über seinem Grab wurde zum Wallfahrtsort, bis italienische Seeleute 1087 seine Gebeine nach Bari entführten. Weil der Schlick des Demre-Flusses große Teile der Stadt unter meterhoher Erde begraben hat, nennt der Grabungsleiter Myra „das Pompeji Anatoliens“.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="lycian" class="filter-btn">Lykisch</button><button type="button" data-val="roman" class="filter-btn">Römisch</button><button type="button" data-val="byzantine" class="filter-btn">Byzantinisch</button><button type="button" data-val="modern" class="filter-btn">Neuzeit</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lycian" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">5.–4. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die Felsgräber</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="city" class="filter-btn">Stätte Myra</button><button type="button" data-val="church" class="filter-btn">Hl. Nikolaus</button><button type="button" data-val="harbour" class="filter-btn">Andriake</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="city" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Demre_Myra_06.JPG?width=1920" data-cap="Theater von Myra" aria-label="Foto vergrößern: Theater von Myra"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Demre_Myra_06.JPG?width=800" alt="Theater von Myra" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           <a href="#m-andriake" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Vom Bischof von Myra zum Weihnachtsmann</h2>
         <p class="text-stone-300 leading-relaxed">Historiker räumen ein, dass gesicherte Tatsachen über Nikolaus rar sind, doch man ist sich weitgehend einig, dass er im 4. Jahrhundert Bischof von Myra war und hier starb. Nach seinem Tod zog sein Grab Seeleute und Pilger an, und die über ihn erzählten Wunder verbreiteten sich von Byzanz bis nach Russland und weiter nach Westeuropa.</p><p class="text-stone-300 leading-relaxed">In der bekanntesten Geschichte legte Nikolaus nachts heimlich Beutel mit Gold im Haus von drei jungen Frauen ab, die keine Mitgift hatten. Die gütige Gestalt, die heimlich Geschenke bringt, wurde in den Niederlanden zu Sinterklaas und von dort in Amerika zu Santa Claus. Die Kirche in Demre empfängt noch heute Besucher, die jedes Jahr am 6. Dezember kommen, um den Heiligen zu ehren.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Gebeine auf dem Weg nach Bari</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">1087 öffneten Seeleute aus Bari das Grab und brachten die Gebeine nach Italien; sie werden heute in der Basilika San Nicola in Bari aufbewahrt.</p>
@@ -405,11 +425,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Das Wunder des Weihnachtsmanns</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Das berühmteste Wunder des Nikolaus geschah auf See. Seeleute auf einem Schiff, das im Sturm unterzugehen drohte, riefen: „Ruft Nikolaus an!“ In genau diesem Augenblick kam Nikolaus ans Ufer gelaufen; das Meer beruhigte sich, und alle wurden gerettet.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Während einer großen Hungersnot lief ein mit Weizen beladenes Schiff in den Hafen ein. Nikolaus bat den Kapitän um Getreide für die Menschen und sagte ihm: „Wenn du in Alexandria ankommst, wirst du deine Ladung vollständig vorfinden.“ Der Kapitän gab den Weizen, und tatsächlich fand er seine Ladung unvermindert vor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Nach seinem Tod wurde Nikolaus zum Heiligen erklärt. Die Menschen von Myra glaubten, sein Geist habe ihre Stadt nie verlassen; die Geschichte des alten Mannes, der Geschenke bringt und den wir als Weihnachtsmann kennen, beginnt hier.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Das berühmteste Wunder des Nikolaus geschah auf See. Seeleute auf einem Schiff, das im Sturm unterzugehen drohte, riefen: „Ruft Nikolaus an!“ In genau diesem Augenblick kam Nikolaus ans Ufer gelaufen; das Meer beruhigte sich, und alle wurden gerettet.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Während einer großen Hungersnot lief ein mit Weizen beladenes Schiff in den Hafen ein. Nikolaus bat den Kapitän um Getreide für die Menschen und sagte ihm: „Wenn du in Alexandria ankommst, wirst du deine Ladung vollständig vorfinden.“ Der Kapitän gab den Weizen, und tatsächlich fand er seine Ladung unvermindert vor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Nach seinem Tod wurde Nikolaus zum Heiligen erklärt. Die Menschen von Myra glaubten, sein Geist habe ihre Stadt nie verlassen; die Geschichte des alten Mannes, der Geschenke bringt und den wir als Weihnachtsmann kennen, beginnt hier.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_nikolaos_etspex" alt="Hl. Nikolaus" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Hl. Nikolaus</h3>
@@ -426,7 +447,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl amtlicher Unterlagen, Grabungspublikationen und antiker Texte zu Myra, Andriake und zur Nikolauskirche.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5408" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Welterbe</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient Cities of Lycian Civilization</h3>
@@ -537,10 +558,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Demre (Kirche nach Myra)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Andriake / Çayağzı</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Üçağız (Kekova)</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kaş</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Antalya</td><td class="px-5 py-2.5 text-slateink">~145 km</td><td class="px-5 py-2.5 text-slateink">~2 Std. 30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Antalya</td><td class="px-5 py-2.5 text-slateink">~155 km</td><td class="px-5 py-2.5 text-slateink">~2 Std. 40 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ein Tag in Demre: Myra + Kirche + Andriake</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie zur Öffnungszeit das Theater und die Felsgräber von Myra und fahren Sie dann weiter zur Nikolauskirche in der Stadt. Besichtigen Sie am Nachmittag das Museum der Lykischen Zivilisationen in Andriake und entspannen Sie am Strand von Çayağzı.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Myra + Kekova</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sehen Sie Myra und die Kirche am Vormittag und fahren Sie dann nach Üçağız. Beenden Sie den Tag an der lykischen Küste mit einer Bootsfahrt vorbei an der Versunkenen Stadt und Simena (Kaleköy).</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Busse vom Hauptbusbahnhof Antalya in Richtung Kaş oder Fethiye halten in Demre; die Fahrt dauert etwa 3 Stunden. Vom Zentrum Demres aus erreichen Sie die Kirche zu Fuß, Myra zu Fuß oder mit dem Taxi, und nach Andriake fährt ein Minibus.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In Myra gibt es im Sommer kaum Schatten; kommen Sie früh am Morgen oder am späten Nachmittag. Mittags, wenn Reisebusse eintreffen, ist die Kirche sehr voll; besuchen Sie sie zur Öffnungszeit und denken Sie daran, dass sie ein Ort des Gebets ist.</p></div>
         </div>
@@ -625,6 +646,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -632,7 +657,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

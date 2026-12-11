@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Euromos", "description": "Euromos antik kenti rehberi: Zeus Lepsynos Tapınağı, tiyatro, surlar ve agora; Milas yakınındaki ören yerinin tarihi, giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/euromos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Temple_of_Zeus_Lepsinos_at_Euromus.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.41, "longitude": 27.72}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Euromos nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Muğla'nın Milas ilçesinde, Milas şehir merkezinden yaklaşık 12 km uzakta, Milas–Söke karayolunun kenarındadır."}}, {"@type": "Question", "name": "Euromos'un giriş ücreti ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "turkishmuseums.com'a göre T.C. vatandaşı yetişkin 200 TL, yabancı yetişkin 3 €. Ege Müze Kartı geçerlidir; güncel ücret için resmî sayfaya bakın."}}, {"@type": "Question", "name": "Zeus Lepsynos Tapınağı ne zaman yapıldı?", "acceptedAnswer": {"@type": "Answer", "text": "Resmî kaynaklara göre MS 2. yüzyılda, büyük olasılıkla İmparator Hadrian döneminde yapılmıştır."}}, {"@type": "Question", "name": "Tapınak restore edildi mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Yaklaşık 900 mimari blok incelenip büyük bölümü yerine konan restorasyonun 2026'da tamamlandığı duyuruldu."}}, {"@type": "Question", "name": "Euromos'ta başka neler görülür?", "acceptedAnswer": {"@type": "Answer", "text": "Tapınağın yanı sıra kent surları, yuvarlak kule, tiyatro, agora kalıntıları, hamam ve mezar odaları vardır."}}, {"@type": "Question", "name": "Ne kadar sürede gezilir?", "acceptedAnswer": {"@type": "Answer", "text": "Tapınak için yarım saat, tepedeki yapılarla birlikte yaklaşık 1,5 saat yeterlidir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Hyromos&#39;tan Euromos&#39;a</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Euromos, antik Karya&#39;nın kuzeybatısında, Kızılbayır Tepesi&#39;nin eteğinde kurulmuş bir kenttir. MÖ 5. yüzyılda Atina önderliğindeki Delos Deniz Birliği&#39;nin haraç listelerinde Hyromos adıyla geçer. İki yazıt, kentin komşusu Mylasa (Milas) ile yurttaşlığı paylaştığını gösterir.</p>
-        <p class="text-slateink leading-relaxed ">Hellenistik dönemde kent güçlü güçlere göre taraf değiştirdi: 202–195 arasında Makedon garnizonu barındırdı, sonra Seleukos Kralı III. Antiokhos&#39;un yanında yer aldı. MÖ 188&#39;de Rodos egemenliğine girdi, MÖ 167&#39;de Roma tarafından özgürlüğüne kavuştu ve MÖ 129&#39;da Asia eyaletinin parçası oldu.</p>
-        <p class="text-slateink leading-relaxed ">Kentin bugün en bilinen yapısı, yerleşimin dışında yükselen Zeus Lepsynos Tapınağı&#39;dır. Önceki iki tapınağın yerine, İmparator Hadrian zamanında (MS 2. yüzyıl) inşa edildiği düşünülür. Zeus&#39;un &#39;Lepsynos&#39; sıfatı yerel bir Karya tanrısından miras kalmış olabilir; adın anlamı bilinmiyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Euromos, antik Karya&#39;nın kuzeybatısında, Kızılbayır Tepesi&#39;nin eteğinde kurulmuş bir kenttir. MÖ 5. yüzyılda Atina önderliğindeki Delos Deniz Birliği&#39;nin haraç listelerinde Hyromos adıyla geçer. İki yazıt, kentin komşusu Mylasa (Milas) ile yurttaşlığı paylaştığını gösterir.</p>
+        <p class="text-slateink leading-relaxed  ">Hellenistik dönemde kent güçlü güçlere göre taraf değiştirdi: 202–195 arasında Makedon garnizonu barındırdı, sonra Seleukos Kralı III. Antiokhos&#39;un yanında yer aldı. MÖ 188&#39;de Rodos egemenliğine girdi, MÖ 167&#39;de Roma tarafından özgürlüğüne kavuştu ve MÖ 129&#39;da Asia eyaletinin parçası oldu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Kentin bugün en bilinen yapısı, yerleşimin dışında yükselen Zeus Lepsynos Tapınağı&#39;dır. Önceki iki tapınağın yerine, İmparator Hadrian zamanında (MS 2. yüzyıl) inşa edildiği düşünülür. Zeus&#39;un &#39;Lepsynos&#39; sıfatı yerel bir Karya tanrısından miras kalmış olabilir; adın anlamı bilinmiyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="classical" class="filter-btn">Klasik Dönem</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="modern" class="filter-btn">Kazı &amp; Restorasyon</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="classical" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 425</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Hyromos haraç listesinde</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="defence" class="filter-btn">Savunma</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-zeus-tapinagi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Zeus_in_Euromos_view_from_hill_3446.jpg?width=1920" data-cap="Zeus Lepsynos Tapınağı" aria-label="Fotoğrafı büyüt: Zeus Lepsynos Tapınağı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Zeus_in_Euromos_view_from_hill_3446.jpg?width=800" alt="Zeus Lepsynos Tapınağı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -300,7 +318,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -357,6 +375,8 @@
           <a href="#m-agora" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -368,7 +388,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Zeus&#39;un bağışçılarla yazılmış sütunları</h2>
         <p class="text-stone-300 leading-relaxed">Euromos&#39;u benzersiz kılan şey, tapınağın sütunlarında hâlâ okunabilen bağışçı yazıtlarıdır. Kent halkı ve zengin yurttaşlar, sütunların her birinin adını taşıyarak kutsal yapının yükselmesine katkı verdi.</p><p class="text-stone-300 leading-relaxed">Restorasyon çalışmalarında yaklaşık 900 mimari blok ölçülüp kataloglandı ve büyük bölümü yerine yerleştirildi. Kuzeye eğilen sütunlar indirilerek sağlamlaştırıldı.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Zeus Lepsynos</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Tapınak, yerel bir Karya tanrısının Zeus ile özdeşleştiği &#39;Lepsynos&#39; sıfatını taşır; adın anlamı bilinmez.</p>
@@ -388,7 +408,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Hâlâ Ayakta Duran Tapınak</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Euromos&#39;taki Zeus tapınağı için şöyle bir anlatı dolaşır: İmparator Hadrian burayı ziyaret ettiğinde tapınağı o kadar beğenmiş ki &#34;Bu tapınak sonsuza kadar ayakta kalsın&#34; diye dua etmiş.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">İki bin yıl geçti. Depremler oldu, savaşlar oldu; tapınak yıkılmadı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">En ilginç ayrıntı, sütunların üzerindeki bağışçı adlarıdır; iki bin yıl sonra bile okunabiliyorlar. Belki de en kalıcı reklam panosu budur. (Bu anlatı yerel bir hikâyedir; antik kaynaklarda doğrulanmamıştır.)</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Euromos&#39;taki Zeus tapınağı için şöyle bir anlatı dolaşır: İmparator Hadrian burayı ziyaret ettiğinde tapınağı o kadar beğenmiş ki &#34;Bu tapınak sonsuza kadar ayakta kalsın&#34; diye dua etmiş.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">İki bin yıl geçti. Depremler oldu, savaşlar oldu; tapınak yıkılmadı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">En ilginç ayrıntı, sütunların üzerindeki bağışçı adlarıdır; iki bin yıl sonra bile okunabiliyorlar. Belki de en kalıcı reklam panosu budur. (Bu anlatı yerel bir hikâyedir; antik kaynaklarda doğrulanmamıştır.)</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -399,7 +420,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Sayfadaki bilgiler aşağıdaki resmî ve akademik kaynaklara dayanır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.livius.org/place/euromos/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Genel Bilgi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Euromos</h3>
@@ -504,10 +525,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas merkezi</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bafa Gölü / Çamiçi</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bodrum</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Didim</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Söke</td><td class="px-5 py-2.5 text-slateink">~67 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bodrum-Milas Havalimanı</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Euromos + Labraunda</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Euromos&#39;u gezin, ardından Milas&#39;ın üstündeki Labraunda&#39;daki Zeus Labraundos Kutsal Alanı&#39;na geçin. İki Zeus tapınağını aynı günde karşılaştırın.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Euromos + Bafa Gölü</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Tapınaktan sonra Bafa Gölü kıyısında Herakleia Latmos kalıntılarına uğrayın. Günü gölde balık yiyerek tamamlayın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Milas ile Çamiçi/Söke arasında çalışan dolmuş veya otobüsle gelinebilir; şoföre &#39;Euromos&#39; deyip yol ayrımında inin, ören yeri yoldan yaklaşık 200 metre içeridedir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Tiyatroya tırmanış kısa ama dik olduğundan rahat ayakkabı giyin. Öğleden sonra ışık tapınağın sütunlarında en güzel halini alır.</p></div>
         </div>
@@ -592,6 +613,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -599,7 +624,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

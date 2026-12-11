@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Olba", "description": "Olba (Ura) antik kenti rehberi: Teukros rahip hanedanı, Şeytan Deresi su kemeri, tiyatro, akropol ve Silifke'den Uzuncaburç yoluyla ulaşım bilgileri.", "url": "https://anatoliaguides.com/olba/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_double_tier_aqueduct_of_Olba%2C_commissioned_by_Septimius_Severus_in_199_AD%2C_it_underwent_repairs_during_the_reign_of_Byzantine_Emperor_Justinian_I_in_566_AD%2C_Cilicia_%2836021080505%29.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.47, "longitude": 33.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Olba antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Mersin'in Silifke ilçesinde, Ören köyü (eski Ura) çevresinde, Uzuncaburç'un yaklaşık 4 km doğusundadır. Silifke'den yaklaşık 32 km, arabayla 45 dakikalık yoldur."}}, {"@type": "Question", "name": "Olba ile Uzuncaburç aynı yer mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Zeus Olbios'un kutsal alanı Uzuncaburç'ta (Diokaisareia), Olba tapınak devletinin ana yerleşimi ise yaklaşık 4 km doğudaki Ören köyündedir. Birçok kaynak ikisini birlikte 'Olba-Diokaisareia' diye anar."}}, {"@type": "Question", "name": "Giriş ücreti var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Resmî bir tarife bulunamadı. Alan kazı sürdüğü için kapısı ve gişesi olmayan açık bir alan olarak tarif edilir. Kesin bilgi için Silifke Müzesi'ne danışın."}}, {"@type": "Question", "name": "Olba'da neler görülür?", "acceptedAnswer": {"@type": "Answer", "text": "En ünlü yapı, Şeytan Deresi vadisini aşan çift katlı Roma su kemeridir. Ayrıca tiyatro, nymphaeum, akropol surları ve kuleleri, kilise ve manastır kalıntıları ile vadi boyunca kaya mezarları ve lahitler görülür."}}, {"@type": "Question", "name": "Olba'ya toplu taşımayla gidilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Silifke'den Uzuncaburç'a otobüs ya da dolmuş vardır; ancak Olba'ya (Ören) toplu taşıma yoktur. Kalan yol yürüyerek, taksiyle ya da kendi aracınızla alınır."}}, {"@type": "Question", "name": "Kızkalesi'nden Olba'ya yürünür mü?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, Şeytan Deresi vadisi boyunca yaklaşık 25 km'lik, yaklaşık bin metre yükselen zorlu bir rota vardır. Deneyimli yürüyüşçüler içindir; yanınıza yeterli su ve harita alın."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Tanrının rahiplerinin yönettiği bir devlet</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Strabon, Olba&#39;yı dağlık bir bölgedeki, Zeus tapınağıyla ünlü kent olarak anar. Ona göre tapınağın rahibi zamanla Dağlık Kilikya&#39;nın hükümdarı olmuş, rahiplerin çoğu Teukros ya da Aias adını taşımıştır. Bilimsel çalışmalar bu Teukros hanedanının egemenliğini kabaca MÖ 3. yüzyılın sonu ile MÖ 1. yüzyılın sonu arasına yerleştirir; tapınak, Kalykadnos ile Lamos vadileri arasındaki geniş araziyi yöneten bir tapınak devletine dönüşmüştür.</p>
-        <p class="text-slateink leading-relaxed ">Olba ile yakınındaki Uzuncaburç&#39;un işlevlerini ayırmak kolay değildir. Uzuncaburç&#39;ta Zeus Olbios&#39;un kutsal alanı bulunur; Olba ise bu devletin ana yerleşimi, yani akropolü, surları ve evleriyle günlük yaşamın sürdüğü kenttir. Roma döneminde Uzuncaburç çevresinde Diokaisareia adıyla yeni bir kent kuruldu ve Olba&#39;nın siyasi ağırlığı azaldı; ama su kemeri ve diğer anıtlarla gelişmesi sürdü.</p>
-        <p class="text-slateink leading-relaxed ">Erken Hristiyanlık döneminde Olba bir piskoposluk merkeziydi. Akropolde ve çevresinde kiliseler ile bir manastır kalıntısı bulunur; kazılar manastırın kuzey kilisesinde opus sectile döşeme ve mozaikler ortaya çıkarmıştır. Kent, ortaçağdan sonra küçük bir köye dönüştü; 19. yüzyılın sonunda Dağlık Kilikya&#39;yı gezen Theodore Bent&#39;in tanımlamasıyla yeniden bilimsel gündeme geldi.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Strabon, Olba&#39;yı dağlık bir bölgedeki, Zeus tapınağıyla ünlü kent olarak anar. Ona göre tapınağın rahibi zamanla Dağlık Kilikya&#39;nın hükümdarı olmuş, rahiplerin çoğu Teukros ya da Aias adını taşımıştır. Bilimsel çalışmalar bu Teukros hanedanının egemenliğini kabaca MÖ 3. yüzyılın sonu ile MÖ 1. yüzyılın sonu arasına yerleştirir; tapınak, Kalykadnos ile Lamos vadileri arasındaki geniş araziyi yöneten bir tapınak devletine dönüşmüştür.</p>
+        <p class="text-slateink leading-relaxed  ">Olba ile yakınındaki Uzuncaburç&#39;un işlevlerini ayırmak kolay değildir. Uzuncaburç&#39;ta Zeus Olbios&#39;un kutsal alanı bulunur; Olba ise bu devletin ana yerleşimi, yani akropolü, surları ve evleriyle günlük yaşamın sürdüğü kenttir. Roma döneminde Uzuncaburç çevresinde Diokaisareia adıyla yeni bir kent kuruldu ve Olba&#39;nın siyasi ağırlığı azaldı; ama su kemeri ve diğer anıtlarla gelişmesi sürdü.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Erken Hristiyanlık döneminde Olba bir piskoposluk merkeziydi. Akropolde ve çevresinde kiliseler ile bir manastır kalıntısı bulunur; kazılar manastırın kuzey kilisesinde opus sectile döşeme ve mozaikler ortaya çıkarmıştır. Kent, ortaçağdan sonra küçük bir köye dönüştü; 19. yüzyılın sonunda Dağlık Kilikya&#39;yı gezen Theodore Bent&#39;in tanımlamasıyla yeniden bilimsel gündeme geldi.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Erken Dönem</button><button type="button" data-val="hellenistic" class="filter-btn">Helenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button><button type="button" data-val="modern" class="filter-btn">Araştırma Tarihi</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 6. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Pirindu&#39;nun başkenti</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="sacred" class="filter-btn">Akropol ve Kiliseler</button><button type="button" data-val="funerary" class="filter-btn">Mezarlıklar</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-aqueduct" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_double_tier_aqueduct_of_Olba%2C_commissioned_by_Septimius_Severus_in_199_AD%2C_it_underwent_repairs_during_the_reign_of_Byzantine_Emperor_Justinian_I_in_566_AD%2C_Cilicia_%2836021080505%29.jpg?width=1920" data-cap="Olba Su Kemeri" aria-label="Fotoğrafı büyüt: Olba Su Kemeri"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_double_tier_aqueduct_of_Olba%2C_commissioned_by_Septimius_Severus_in_199_AD%2C_it_underwent_repairs_during_the_reign_of_Byzantine_Emperor_Justinian_I_in_566_AD%2C_Cilicia_%2836021080505%29.jpg?width=800" alt="Olba Su Kemeri" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Kutsal alan ve ana yerleşim: Olba ile Uzuncaburç</h2>
         <p class="text-stone-300 leading-relaxed">Antik dünyada tapınak devletleri nadirdi. Olba&#39;da yönetim, tanrının kendisine bağlı bir rahip hanedanının elindeydi; siyasi ve dinî otorite tek soyda birleşiyordu. Tapınak Uzuncaburç&#39;taydı, ama devletin günlük işleyişi, surlar, evler ve su kemeri Olba&#39;daydı.</p><p class="text-stone-300 leading-relaxed">Bu ikili yapı, Anadolu&#39;daki benzer çiftleri (Didyma ile Miletos gibi) akla getirir. Gezerken ikisini birlikte okumak gerekir: tapınağı Uzuncaburç&#39;ta görüp Olba&#39;da onu çevreleyen yaşamı hayal etmek, bölgeyi anlamanın en iyi yoludur.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">İki kutsal yer, tek devlet</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Zeus Olbios&#39;un kutsal alanı Uzuncaburç&#39;ta, ana yerleşim ise ~4 km doğudaki Olba&#39;dadır.</p>
@@ -405,7 +425,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Rahip-Kralların Şehri</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Olba&#39;da kral yoktu, rahip vardı. Şehri yüzyıllarca din adamları yönetti; tapınak hem devlet binası hem ibadet yeri hem de hazineydi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bu rahip-kral geleneği, Teukros hanedanı denen alışılmadık bir soy yarattı. Kuşaktan kuşağa hem dinî otorite hem de siyasi güç aktarıldı; rahiplerin çoğunun adı Teukros ya da Aias&#39;tı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Tanrının tapınağı bugün Uzuncaburç&#39;ta, Olba&#39;ya yaklaşık 4 km uzaklıkta hâlâ etkileyici duruyor. Rahiplerin bu dağ manzarasına bakarak tanrıyla konuştuğunu düşünmek insanı büyülüyor.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Olba&#39;da kral yoktu, rahip vardı. Şehri yüzyıllarca din adamları yönetti; tapınak hem devlet binası hem ibadet yeri hem de hazineydi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bu rahip-kral geleneği, Teukros hanedanı denen alışılmadık bir soy yarattı. Kuşaktan kuşağa hem dinî otorite hem de siyasi güç aktarıldı; rahiplerin çoğunun adı Teukros ya da Aias&#39;tı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Tanrının tapınağı bugün Uzuncaburç&#39;ta, Olba&#39;ya yaklaşık 4 km uzaklıkta hâlâ etkileyici duruyor. Rahiplerin bu dağ manzarasına bakarak tanrıyla konuştuğunu düşünmek insanı büyülüyor.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -416,7 +437,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Olba hakkında akademik makaleler, antik metinler ve kazı haberlerinden bir seçki; kaynakların çoğu Türkçe ve İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/pub/seleucia/article/751463" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Tarih</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Olba: Tapınak Devletinden Şehir Devletine</h3>
@@ -527,10 +548,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Uzuncaburç</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Silifke</td><td class="px-5 py-2.5 text-slateink">~32 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kızkalesi</td><td class="px-5 py-2.5 text-slateink">~25 km (yürüyüş rotası)</td><td class="px-5 py-2.5 text-slateink">1 gün</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mersin merkez</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adana Şakirpaşa Havalimanı</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2,5–3 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Uzuncaburç + Olba</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Uzuncaburç&#39;ta Zeus Tapınağı ve Tyche Tapınağı&#39;nı gezin, öğleden sonra Ören köyüne inerek su kemerini ve nekropolü görün. İki yer arasındaki yol kısadır.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Silifke turu</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Silifke Kalesi ve Müzesi&#39;nden başlayıp Uzuncaburç ve Olba&#39;ya çıkın; dönüşte Demircili&#39;deki Roma anıt mezarlarına uğrayın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Silifke&#39;den Uzuncaburç köyüne günde birkaç otobüs/dolmuş gider; ancak Olba&#39;ya (Ören) toplu taşıma yoktur, son bölüm yürüyerek ya da taksiyle yapılır. Arabayla Silifke&#39;den yaklaşık 32 km&#39;lik iyi bir yol vardır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz sıcağında gölge azdır; sabah gidin, sağlam ayakkabı, su ve şapka alın. Akropoldeki açık sarnıçlara dikkat edin ve vadiye inen patikaları çocuklarla kullanmayın. Alan yüksekte olduğundan kışın serin ve yağışlıdır.</p></div>
         </div>
@@ -615,6 +636,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -622,7 +647,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

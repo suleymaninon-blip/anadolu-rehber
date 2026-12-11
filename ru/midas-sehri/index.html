@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Город Мидаса", "description": "Город Мидаса у Хана, Эскишехир: памятник Мидасу, Малая Язылыкая, алтари, цистерны, скальные гробницы, бесплатный вход, часы работы и Фригийский путь.", "url": "https://anatoliaguides.com/ru/midas-sehri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Midas_Monument%2C_Yaz%C4%B1l%C4%B1kaya.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Eskişehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.2003, "longitude": 30.7138}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Вход в город Мидаса платный?", "acceptedAnswer": {"@type": "Answer", "text": "turkishmuseums.com указывает вход бесплатным для всех категорий посетителей. Тем не менее перед поездкой уточните на официальном сайте."}}, {"@type": "Question", "name": "Памятник Мидасу действительно гробница Мидаса?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. За фасадом нет погребальной камеры; ниша в форме двери — культовая ниша для статуи Матери-богини Матар (Кибелы). Слово «Midai» в надписи чаще всего читают как царя Мидаса, но датировка и чтение спорны."}}, {"@type": "Question", "name": "Сколько лет памятнику?", "acceptedAnswer": {"@type": "Answer", "text": "Современные публикации датируют его первой половиной или второй четвертью VI века до н. э.; в старой литературе предлагались VIII–VII века до н. э. Поэтому дату следует понимать как приблизительную."}}, {"@type": "Question", "name": "Сколько времени заложить на осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "На памятник, алтари, цистерны и гробницы отведите не менее двух часов; прогулка по плато составляет около 2,5 км."}}, {"@type": "Question", "name": "Как памятник связан с Фригийским путём?", "acceptedAnswer": {"@type": "Answer", "text": "Фригийский путь — размеченный пешеходный и велосипедный маршрут длиной 506 км. Его ветви от Сейдилера (Афьонкарахисар), Ениджи-Чифтлиги (Кютахья) и Гордиона (Анкара) сходятся в Язылыкае."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Священное плато фригийцев</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Город Мидаса расположен на плато из вулканического туфа длиной около 650 и шириной 320 метров; оно поднимается на 60–70 метров над дном долины и окружено естественными скальными стенами. На холмах к северу и востоку крепости Акпара, Пишмиш, Гёкгёз и Коджабаш следили за подходами.</p>
-        <p class="text-slateink leading-relaxed ">Политической столицей Фригийского царства был Гордион, а город Мидаса считается одним из важнейших религиозных центров с самого начала. Есть следы раннего заселения, уходящие примерно в III тысячелетие до н. э., но без преемственности; самое раннее фригийское поселение возникает в последней четверти VIII века до н. э. Раскопанные здания относятся к поселению персидского периода, VI–IV веков до н. э.</p>
-        <p class="text-slateink leading-relaxed ">Высеченные в скале фасады, ниши, ступенчатые алтари, идолы и гробницы показывают, как много здесь религиозных памятников. После политического падения Фригийского царства город не был оставлен: им пользовались в персидский, эллинистический, римский и византийский периоды.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Город Мидаса расположен на плато из вулканического туфа длиной около 650 и шириной 320 метров; оно поднимается на 60–70 метров над дном долины и окружено естественными скальными стенами. На холмах к северу и востоку крепости Акпара, Пишмиш, Гёкгёз и Коджабаш следили за подходами.</p>
+        <p class="text-slateink leading-relaxed  ">Политической столицей Фригийского царства был Гордион, а город Мидаса считается одним из важнейших религиозных центров с самого начала. Есть следы раннего заселения, уходящие примерно в III тысячелетие до н. э., но без преемственности; самое раннее фригийское поселение возникает в последней четверти VIII века до н. э. Раскопанные здания относятся к поселению персидского периода, VI–IV веков до н. э.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Высеченные в скале фасады, ниши, ступенчатые алтари, идолы и гробницы показывают, как много здесь религиозных памятников. После политического падения Фригийского царства город не был оставлен: им пользовались в персидский, эллинистический, римский и византийский периоды.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="phrygia" class="filter-btn">Фригийский период</button><button type="button" data-val="later" class="filter-btn">Более поздние эпохи</button><button type="button" data-val="research" class="filter-btn">Исследования</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="phrygia" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Последняя четверть VIII в. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Первое фригийское поселение</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="facade" class="filter-btn">Фасады и священные памятники</button><button type="button" data-val="city" class="filter-btn">Город и быт</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-midas-aniti" data-group="facade" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-sarnic-tunel" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Не гробница, а дверь в дом Матери-богини</h2>
         <p class="text-stone-300 leading-relaxed">Называть памятник Мидасу «гробницей Мидаса» — заблуждение XIX века: за фасадом нет погребальной камеры. Центральная ниша в форме двери предназначалась для статуи фригийской Матери-богини Матар (Кибелы); в более поздних граффити на стенах ниши читается слово MATAR («Мать»). Брошюра министерства также представляет город Мидаса как «дверь в дом Матери-богини».</p><p class="text-stone-300 leading-relaxed">Древнефригийскую надпись над фасадом обычно читают как «Атес [сделал это] для Мидаса, предводителя и царя»; то есть «Midai» — это имя царя в надписи. Датировка сооружения спорна, некоторые исследователи относят его ко времени после смерти исторического Мидаса. Поэтому памятник трактуют скорее как культовое сооружение, посвящённое царю, чем как гробницу.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Мегарон из камня</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Фасад имитирует фригийский мегарон; геометрический орнамент напоминает деревянную и терракотовую облицовку.</p>
@@ -417,7 +437,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных описаний, музейных публикаций и онлайн-источников, посвящённых фригийским скальным памятникам; краткие описания носят ознакомительный характер.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/2044-eskisehir-midas-yazilikaya/2044/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Официальная информация</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Eskişehir Midas Yazılıkaya Archaeological Site</h3>
@@ -528,10 +548,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Сейитгази</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~35 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Афьонкарахисар</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Эскишехира</td><td class="px-5 py-2.5 text-slateink">~75 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 5 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Эскишехир Хасан Полаткан</td><td class="px-5 py-2.5 text-slateink">~85 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Анкара</td><td class="px-5 py-2.5 text-slateink">~250 км</td><td class="px-5 py-2.5 text-slateink">~3 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">День во Фригийской долине</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Осмотрите город Мидаса утром, затем отправляйтесь к другим скальным памятникам долины; по пути к Афьонкарахисару можно добавить фригийские памятники, например Аслан-Кая у Дёгера. Общественный транспорт здесь ограничен, поэтому выручат машина или местный гид.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Прогулка по Фригийскому пути</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Три ветви Фригийского пути сходятся в Язылыкае, а тропа длиной около 2,5 км вокруг плато — небольшая проба этого маршрута. Любители дальних переходов могут присоединиться к ветви от Сейдилера, Ениджи-Чифтлиги или Гордиона.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">К памятнику общественный транспорт не ходит; из ближайшего центра, Сейитгази, можно взять такси, либо приехать на своей машине. Из Эскишехира по трассе D665 на юг, около Сейитгази свернуть на второстепенную дорогу.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">На большей части плато нет тени; самое приятное время — весна и осень. Лестницы и цистерны могут быть крутыми и скользкими; обувайте прочную обувь и не повреждайте скалы.</p></div>
         </div>
@@ -613,6 +633,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -620,7 +644,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

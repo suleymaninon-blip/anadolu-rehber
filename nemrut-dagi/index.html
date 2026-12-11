@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Nemrut Dağı", "description": "Kral I. Antiokhos'un 2.150 metredeki tümülüsü ve dev tanrı heykelleriyle Nemrut Dağı: tarihi, terasları, gün doğumu, güncel ücret, saatler ve ulaşım.", "url": "https://anatoliaguides.com/nemrut-dagi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_da%C4%9F%C4%B1_1.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Adıyaman", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.981, "longitude": 38.7411}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Gün doğumu mu, gün batımı mı?", "acceptedAnswer": {"@type": "Answer", "text": "Gün doğumu doğu terasında, gün batımı batı terasında izlenir. Gün doğumu daha soğuk ve sessizdir; gün batımı ise ulaşım açısından daha kolaydır ve dönüşte Kommagene rotasıyla birleştirilebilir."}}, {"@type": "Question", "name": "Nemrut kışın açık mı?", "acceptedAnswer": {"@type": "Answer", "text": "Zirve yolu Aralık–Mart arasında kar nedeniyle genellikle kapalıdır ve ören yeri bu aylarda geçici olarak ziyarete kapatılır. Mart sonu ve Kasım gibi geçiş aylarında gitmeden önce Adıyaman Müze Müdürlüğü'ne danışın."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Yabancı ziyaretçiler için ücret 10 €; 1 Nisan 2027'den itibaren sesli rehber dahil 11 € olacak. T.C. vatandaşları MüzeKart ile girer; 18 yaş altı ve 65 yaş üstü T.C. vatandaşları ücretsizdir."}}, {"@type": "Question", "name": "Antiokhos'un mezarı bulundu mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Theresa Goell'ün kazıları da dahil yapılan tüm araştırmalara rağmen tümülüsün altındaki mezar odasına ulaşılamadı. Mezarın gerçekten tümülüsün altında olup olmadığı bile tartışmalıdır."}}, {"@type": "Question", "name": "Zirveye çıkmak zor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Otoparktan teraslara yaklaşık 600–800 metrelik eğimli bir patika vardır; yavaş yürüyen biri için 20–30 dakika sürer. Yükseklik ve rüzgâr nedeniyle nefes nefese kalabilirsiniz; acele etmeyin."}}, {"@type": "Question", "name": "Nemrut'ta kaç gün kalmalıyım?", "acceptedAnswer": {"@type": "Answer", "text": "Zirve ve milli parktaki anıtlar için bir tam gün yeterlidir. Gün doğumunu izlemek istiyorsanız bir gece Karadut ya da Kâhta'da konaklamak işinizi kolaylaştırır."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KUTSAL ALAN</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Göğe en yakın mezar</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kommagene, Toroslar ile Fırat arasında, başkenti Samosata (bugün Atatürk Barajı&#39;nın suları altında) olan küçük ama zengin bir krallıktı. MÖ 2. yüzyılda Seleukos İmparatorluğu&#39;ndan ayrılan krallık, Roma ile Part İmparatorluğu arasında dengeyi gözeterek varlığını sürdürdü. En parlak dönemini, yaklaşık MÖ 69–36 arasında hüküm süren I. Antiokhos yaşattı.</p>
-        <p class="text-slateink leading-relaxed ">Antiokhos baba tarafından Pers kralı I. Dareios&#39;a, anne tarafından Büyük İskender&#39;in komutanlarından gelen Seleukos hanedanına bağlandığını ilan ediyordu. Bu çifte mirası, kendini tanrılar arasında gösteren yeni bir kral kültüne dönüştürdü ve krallığın en yüksek dağının tepesine kendi kutsal mezar alanını, Yunanca hierothesion&#39;u yaptırdı. Yazıtlarında, bedeninin burada sonsuza dek dinleneceğini ve halkının doğum ve taç giyme günlerinde burada toplanıp kurban sunacağını buyurdu.</p>
-        <p class="text-slateink leading-relaxed ">Zirvedeki tümülüs, yumruk büyüklüğündeki kırma taşların yığılmasıyla oluşturuldu; bugün yaklaşık 50 metre yüksekliğinde ve 145 metre çapındadır. Doğu, batı ve kuzeydeki teraslar törenler için düzenlendi. Antiokhos&#39;un mezar odası bugüne kadar bulunamadı; tümülüsün altında ne olduğu Nemrut&#39;un en büyük sırrı olmaya devam ediyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kommagene, Toroslar ile Fırat arasında, başkenti Samosata (bugün Atatürk Barajı&#39;nın suları altında) olan küçük ama zengin bir krallıktı. MÖ 2. yüzyılda Seleukos İmparatorluğu&#39;ndan ayrılan krallık, Roma ile Part İmparatorluğu arasında dengeyi gözeterek varlığını sürdürdü. En parlak dönemini, yaklaşık MÖ 69–36 arasında hüküm süren I. Antiokhos yaşattı.</p>
+        <p class="text-slateink leading-relaxed  ">Antiokhos baba tarafından Pers kralı I. Dareios&#39;a, anne tarafından Büyük İskender&#39;in komutanlarından gelen Seleukos hanedanına bağlandığını ilan ediyordu. Bu çifte mirası, kendini tanrılar arasında gösteren yeni bir kral kültüne dönüştürdü ve krallığın en yüksek dağının tepesine kendi kutsal mezar alanını, Yunanca hierothesion&#39;u yaptırdı. Yazıtlarında, bedeninin burada sonsuza dek dinleneceğini ve halkının doğum ve taç giyme günlerinde burada toplanıp kurban sunacağını buyurdu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Zirvedeki tümülüs, yumruk büyüklüğündeki kırma taşların yığılmasıyla oluşturuldu; bugün yaklaşık 50 metre yüksekliğinde ve 145 metre çapındadır. Doğu, batı ve kuzeydeki teraslar törenler için düzenlendi. Antiokhos&#39;un mezar odası bugüne kadar bulunamadı; tümülüsün altında ne olduğu Nemrut&#39;un en büyük sırrı olmaya devam ediyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="kommagene" class="filter-btn">Kommagene Krallığı</button><button type="button" data-val="roma" class="filter-btn">Roma Dönemi</button><button type="button" data-val="kesif" class="filter-btn">Keşif &amp; Bugün</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kommagene" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 2. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Bağımsız bir krallık</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="summit" class="filter-btn">Zirve</button><button type="button" data-val="park" class="filter-btn">Milli Park</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dogu-terasi" data-group="summit" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_Dagi_1.JPG?width=1920" data-cap="Tümülüs ve Doğu Terası" aria-label="Fotoğrafı büyüt: Tümülüs ve Doğu Terası"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_Dagi_1.JPG?width=800" alt="Tümülüs ve Doğu Terası" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -388,6 +406,8 @@
           <a href="#m-cendere" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (8)</button>
+      </div>
     </div>
   </section>
 
@@ -399,7 +419,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Doğu ile Batı&#39;nın buluştuğu tanrılar</h2>
         <p class="text-stone-300 leading-relaxed">Nemrut&#39;u eşsiz kılan, Antiokhos&#39;un kurduğu karma panteondur. Her tanrı hem Yunan hem Pers adıyla anılır: Zeus, Pers tanrısı Ahura Mazda&#39;nın karşılığı olan Oromasdes ile; Apollon, güneş tanrısı Mithras, Helios ve Hermes ile; Herakles ise Artagnes ve Ares ile birleştirilmiştir. Heykellerin yüz hatları Yunan heykel geleneğini, başlıkları ve giysileri ise Pers sarayını hatırlatır.</p><p class="text-stone-300 leading-relaxed">Kral kendini bu tanrıların arasına, onlarla aynı boyutta yerleştirmiştir. Tokalaşma kabartmaları, tanrıların kralı eşitleri gibi kabul ettiğini anlatır; atalar galerisindeki steller de bu iddiayı soy ağacıyla destekler. Bu, Helenistik dönemin kral kültlerinin en cüretkâr örneklerinden biridir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Çift isimli tanrılar</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Yazıtlar her tanrıyı Yunan ve Pers adlarıyla birlikte anar; iki dünyanın inançları tek bir panteonda birleşir.</p>
@@ -419,11 +439,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Tanrıların Tahtı</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">I. Antiokhos hem Yunan hem Pers kanı taşıyan bir kraldı. Kendini tanrıların torunu sayıyor, ölümünden sonra da tapılmak istiyordu. Bu yüzden 2.150 metre yüksekliğindeki Nemrut Dağı&#39;nın tepesine dev bir tümülüs yaptırdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Tümülüsün çevresine Zeus, Apollon, Herakles ve kendisinin devasa taş heykellerini diktirdi. Anlatılır ki güneş her doğduğunda ve battığında bu heykellerin siluetleri kızıla boyanırdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bugün heykellerin başları yerinden düşmüş, yüzleri binlerce yıllık rüzgâra karşı zeminde duruyor. Ama her gün yüzlerce insan o gün doğumunu görmek için dağa tırmanıyor; Antiokhos&#39;un hayali bir bakıma gerçek oldu.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">I. Antiokhos hem Yunan hem Pers kanı taşıyan bir kraldı. Kendini tanrıların torunu sayıyor, ölümünden sonra da tapılmak istiyordu. Bu yüzden 2.150 metre yüksekliğindeki Nemrut Dağı&#39;nın tepesine dev bir tümülüs yaptırdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Tümülüsün çevresine Zeus, Apollon, Herakles ve kendisinin devasa taş heykellerini diktirdi. Anlatılır ki güneş her doğduğunda ve battığında bu heykellerin siluetleri kızıla boyanırdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bugün heykellerin başları yerinden düşmüş, yüzleri binlerce yıllık rüzgâra karşı zeminde duruyor. Ama her gün yüzlerce insan o gün doğumunu görmek için dağa tırmanıyor; Antiokhos&#39;un hayali bir bakıma gerçek oldu.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">I. Antiokhos Theos</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Nemrut Dağı ve Kommagene üzerine temel yayınlardan ve resmî kaynaklardan bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/448/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Nemrut Dağ</h3>
@@ -545,10 +566,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karadut</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kâhta</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman (merkez)</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman Havalimanı (ADF)</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Malatya (kuzey girişi)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 45 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kommagene rotası</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kâhta&#39;dan çıkıp Karakuş Tümülüsü, Cendere Köprüsü ve Arsameia&#39;yı gezdikten sonra gün batımı için Nemrut&#39;a çıkın. Geceyi Karadut ya da Kâhta&#39;da geçirebilirsiniz.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Gün doğumu ve Şanlıurfa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Gece yarısından sonra yola çıkıp gün doğumunu doğu terasında izleyin, dönüşte Arsameia&#39;ya uğrayın. Öğleden sonra Atatürk Barajı&#39;nı geçip Şanlıurfa ve Göbeklitepe&#39;ye devam edebilirsiniz.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Zirveye toplu taşıma yoktur. Kâhta ve Karadut&#39;tan gün doğumu ve gün batımı için düzenlenen minibüs turları en pratik yoldur; Malatya&#39;dan da kuzey yamacına turlar vardır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yazın bile kalın bir mont, rüzgârlık ve fener götürün; gün doğumu için karanlıkta yürümeniz gerekir. Heykellere ve tümülüsün taşlarına çıkmak yasaktır ve anıtı kalıcı olarak zedeler.</p></div>
         </div>
@@ -633,6 +654,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -640,7 +665,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

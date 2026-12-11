@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Göbekli Tepe", "description": "Göbekli Tepe bei Şanlıurfa: über 11.000 Jahre alte T-Pfeiler, Anlagen A–D, Grabungsgeschichte, aktuelle Eintrittspreise, Öffnungszeiten und Anreise.", "url": "https://anatoliaguides.com/de/gobeklitepe/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6bekli_Tepe%2C_Urfa.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Şanlıurfa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.2231, "longitude": 38.9225}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Göbekli Tepe?", "acceptedAnswer": {"@type": "Answer", "text": "Im Landkreis Haliliye von Şanlıurfa, bei Örencik etwa 18–20 km nordöstlich des Stadtzentrums, auf einem Hügelgipfel im Germuş-Gebirge."}}, {"@type": "Question", "name": "Muss man Eintritt zahlen, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Ausländische Besucher zahlen 20 €; ab 1. April 2027 kostet ein Ticket für Göbekli Tepe und Karahan Tepe 22 €. Die MüzeKart gilt, und türkische Staatsbürger unter 18 und über 65 Jahren haben freien Eintritt."}}, {"@type": "Question", "name": "Ist Göbekli Tepe wirklich der erste Tempel der Welt?", "acceptedAnswer": {"@type": "Answer", "text": "Klaus Schmidt stellte die Stätte als „die ersten Tempel“ vor. Da neuere Grabungen auch Häuser und Einrichtungen zum Wassersammeln freigelegt haben, sehen die Forscher Göbekli Tepe heute als Siedlung mit monumentalen Bauten zeremonieller Funktion."}}, {"@type": "Question", "name": "Wie alt ist die Stätte?", "acceptedAnswer": {"@type": "Answer", "text": "Die ältesten Monumentalbauten stammen aus der Zeit um 9600 v. Chr., also von vor rund 11.500 Jahren. Die UNESCO setzt die Nutzung der Stätte zwischen 9600 und 8200 v. Chr. an."}}, {"@type": "Question", "name": "Wo sind die Funde aus Göbekli Tepe ausgestellt?", "acceptedAnswer": {"@type": "Answer", "text": "Viele wichtige Funde, darunter Skulpturen, gemeißelte Steine und der „Totempfahl“, sind im Archäologischen Museum Şanlıurfa zu sehen. Die Pfeiler selbst bleiben unter dem Schutzdach an Ort und Stelle."}}, {"@type": "Question", "name": "Wie hängt die Stätte mit Karahan Tepe zusammen?", "acceptedAnswer": {"@type": "Answer", "text": "Karahan Tepe ist eine zeitgleiche Siedlung mit ähnlichen T-förmigen Pfeilern. Zusammen bilden beide Stätten den Kern des Projekts Taş Tepeler, das die neolithischen Stätten der Region Şanlıurfa untersucht."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STÄTTE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Baumeister vor den ersten Bauern</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Göbekli Tepe liegt rund 15–18 km nordöstlich des Zentrums von Şanlıurfa auf einem Kalksteinrücken des Germuş-Gebirges in etwa 770 Metern Höhe. Der „Bauchhügel“, wie die Einheimischen ihn nennen, ist keineswegs ein natürliches Gebilde: Es ist ein künstlicher Hügel von rund 15 Metern Höhe und neun Hektar Fläche, aufgeschichtet aus Jahrtausenden von Bauwerken und Verfüllungen.</p>
-        <p class="text-slateink leading-relaxed ">Die Menschen, die hier lebten, kannten noch keine Töpferei und begannen gerade erst, mit dem Ackerbau zu experimentieren. Dennoch brachen sie mehrere Meter lange Kalksteinblöcke aus dem umliegenden Fels, bearbeiteten sie und stellten sie innerhalb kreisförmiger Mauern um Paare aufragender Mittelpfeiler auf. Arbeiten in diesem Maßstab erforderten, dass viele Menschen planvoll zusammenwirkten.</p>
-        <p class="text-slateink leading-relaxed ">In den ersten Grabungsjahren deutete man die Stätte als ein abgelegenes Bergheiligtum, getrennt von den Dörfern des Alltags. Neuere Arbeiten haben rund um die Monumentalbauten jedoch Häuser, Feuerstellen, Mahlsteine und in den Fels gehauene Becken zum Sammeln von Regenwasser freigelegt. Heute gilt Göbekli Tepe als großes Zentrum, in dem gemeinsame Zeremonien und Alltagsleben Hand in Hand gingen und das eng mit ähnlichen Stätten der Region verbunden war.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Göbekli Tepe liegt rund 15–18 km nordöstlich des Zentrums von Şanlıurfa auf einem Kalksteinrücken des Germuş-Gebirges in etwa 770 Metern Höhe. Der „Bauchhügel“, wie die Einheimischen ihn nennen, ist keineswegs ein natürliches Gebilde: Es ist ein künstlicher Hügel von rund 15 Metern Höhe und neun Hektar Fläche, aufgeschichtet aus Jahrtausenden von Bauwerken und Verfüllungen.</p>
+        <p class="text-slateink leading-relaxed  ">Die Menschen, die hier lebten, kannten noch keine Töpferei und begannen gerade erst, mit dem Ackerbau zu experimentieren. Dennoch brachen sie mehrere Meter lange Kalksteinblöcke aus dem umliegenden Fels, bearbeiteten sie und stellten sie innerhalb kreisförmiger Mauern um Paare aufragender Mittelpfeiler auf. Arbeiten in diesem Maßstab erforderten, dass viele Menschen planvoll zusammenwirkten.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In den ersten Grabungsjahren deutete man die Stätte als ein abgelegenes Bergheiligtum, getrennt von den Dörfern des Alltags. Neuere Arbeiten haben rund um die Monumentalbauten jedoch Häuser, Feuerstellen, Mahlsteine und in den Fels gehauene Becken zum Sammeln von Regenwasser freigelegt. Heute gilt Göbekli Tepe als großes Zentrum, in dem gemeinsame Zeremonien und Alltagsleben Hand in Hand gingen und das eng mit ähnlichen Stätten der Region verbunden war.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="neolithic" class="filter-btn">Neolithikum</button><button type="button" data-val="research" class="filter-btn">Entdeckung &amp; Ausgrabung</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="neolithic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ca. 9600 – 8700 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Das Zeitalter der großen Kreise</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="enclosure" class="filter-btn">Monumentale Anlagen</button><button type="button" data-val="daily" class="filter-btn">Alltag &amp; Landschaft</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yapi-a" data-group="enclosure" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Urfa_G%C3%B6beklitepe_Building_A_5345.jpg?width=1920" data-cap="Anlage A: Die Schlangenpfeiler" aria-label="Foto vergrößern: Anlage A: Die Schlangenpfeiler"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Urfa_G%C3%B6beklitepe_Building_A_5345.jpg?width=800" alt="Anlage A: Die Schlangenpfeiler" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">T-Pfeiler: Körper aus Stein, Tiere im Fels</h2>
         <p class="text-stone-300 leading-relaxed">Die T-förmigen Pfeiler, die Göbekli Tepe prägen, sind weit mehr als Dachstützen. An den besterhaltenen Exemplaren verlaufen Arme an den Seiten, die Hände treffen sich vorn, und darunter sind Gürtel und Lendenschurz eingemeißelt, sodass das Oberteil des T zum Kopf und der Schaft zum Körper wird. Deshalb deuten Forscher die großen Mittelsteine als stilisierte menschliche oder ahnenhafte Gestalten.</p><p class="text-stone-300 leading-relaxed">Die Oberflächen wimmeln von Tieren, meist gefährlichen oder fleischfressenden: Schlangen, Füchse, Wildschweine, Geier, Skorpione und Großkatzen. Klaus Schmidt nannte die Stätte einmal einen „Steinzeit-Zoo“. Dass jede Anlage ein anderes Tier bevorzugt, deutet auf eine Symbolsprache hin, die für Gruppen, Clans oder Geschichten gestanden haben könnte.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Menschenähnliche Pfeiler</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Pfeiler 18 und 31 in Anlage D mit ihren Armen, Händen und Gürteln sind die eindrucksvollsten abstrakten Darstellungen des menschlichen Körpers auf der Stätte.</p>
@@ -423,11 +443,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Der Hügel, auf dem die Zeit begann</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Als Klaus Schmidt im Herbst 1994 diesen kahlen Hügel bestieg, ahnte er nicht, dass die Geschichte neu geschrieben werden würde. Die Grabungen im folgenden Jahr legten riesige T-förmige Steine aus dem 10. Jahrtausend v. Chr. frei, die Schmidt der Welt als die ältesten bekannten Tempel der Menschheit vorstellte.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bis dahin lautete die anerkannte Geschichte: erst der Ackerbau, dann Dörfer und Städte und erst später monumentale Kultstätten. Göbekli Tepe stellte diese Abfolge auf den Kopf. Jäger und Sammler, die noch keinen Ackerbau kannten, hatten mehrere Tonnen schwere Steine gebrochen, bewegt und kunstvoll bearbeitet. In Schmidts Worten kam zuerst der Tempel und dann die Landwirtschaft.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Hinzu kommt, dass die Bauten später unter der Erde verschwanden, und lange hielt man das für eine absichtliche Verschüttung, als gälte es, ein heiliges Geheimnis zu bewahren. Manche Forscher meinen heute, die Füllung sei von den Hängen abgerutschter Schutt. Wer hat sie begraben und warum – oder hat der Hügel sie einfach von selbst bedeckt? Die Frage ist weiterhin offen.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Als Klaus Schmidt im Herbst 1994 diesen kahlen Hügel bestieg, ahnte er nicht, dass die Geschichte neu geschrieben werden würde. Die Grabungen im folgenden Jahr legten riesige T-förmige Steine aus dem 10. Jahrtausend v. Chr. frei, die Schmidt der Welt als die ältesten bekannten Tempel der Menschheit vorstellte.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bis dahin lautete die anerkannte Geschichte: erst der Ackerbau, dann Dörfer und Städte und erst später monumentale Kultstätten. Göbekli Tepe stellte diese Abfolge auf den Kopf. Jäger und Sammler, die noch keinen Ackerbau kannten, hatten mehrere Tonnen schwere Steine gebrochen, bewegt und kunstvoll bearbeitet. In Schmidts Worten kam zuerst der Tempel und dann die Landwirtschaft.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Hinzu kommt, dass die Bauten später unter der Erde verschwanden, und lange hielt man das für eine absichtliche Verschüttung, als gälte es, ein heiliges Geheimnis zu bewahren. Manche Forscher meinen heute, die Füllung sei von den Hängen abgerutschter Schutt. Wer hat sie begraben und warum – oder hat der Hügel sie einfach von selbst bedeckt? Die Frage ist weiterhin offen.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_schmidt_my7to5" alt="Klaus Schmidt" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Klaus Schmidt</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl von Publikationen der Grabungsteams und internationaler Institutionen; die Zusammenfassungen sind als Einstieg gedacht.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1572/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Welterbe</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Göbekli Tepe</h3>
@@ -555,10 +576,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Şanlıurfa (Balıklıgöl)</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Şanlıurfa GAP</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karahan Tepe</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Harran</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Halfeti</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gaziantep</td><td class="px-5 py-2.5 text-slateink">~160 km</td><td class="px-5 py-2.5 text-slateink">~2 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Göbekli Tepe + Museum Şanlıurfa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie Göbekli Tepe in der Kühle des Vormittags und fahren Sie dann zurück in die Stadt zum Archäologischen Museum Şanlıurfa, wo Funde der Stätte ausgestellt sind, und zum Mosaikmuseum Haleplibahçe. Beschließen Sie den Tag mit einem Abendspaziergang um Balıklıgöl und durch die Basare.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Route der Taş Tepeler</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Fahren Sie nach Göbekli Tepe nach Osten zum Karahan Tepe, bekannt für den aus einer Wand hervortretenden Menschenkopf und seine in den Fels gehauenen Bauten. Wenn die Zeit reicht, halten Sie im Süden bei den Bienenkorbhäusern von Harran, für einen Tag, der vom Neolithikum bis ins Mittelalter reicht.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Stadtbusse und Taxis fahren vom Zentrum Şanlıurfas zur Stätte, doch die Fahrpläne ändern sich, prüfen Sie sie also vorab. Tagestouren ab dem Stadtzentrum sind eine praktische Option, besonders für Gruppen.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In Şanlıurfa wird es im Sommer sehr heiß, kommen Sie also früh und nehmen Sie Hut und Wasser mit. Die Grabung ist nur von den Stegen aus zu sehen, und das Berühren der Steine ist verboten; Frühling und Herbst sind die angenehmsten Reisezeiten.</p></div>
         </div>
@@ -643,6 +664,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -650,7 +675,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

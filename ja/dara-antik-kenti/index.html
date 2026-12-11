@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ダラ古代都市", "description": "マルディン県のダラ古代都市。ペルシア国境にあったビザンツの駐屯都市の城壁、岩窟のネクロポリス、貯水槽と、最新の見学情報を紹介します。", "url": "https://anatoliaguides.com/ja/dara-antik-kenti/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.21, "longitude": 40.92}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ダラ古代都市に入場料はありますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。Turkish Museums のページではすべての券種が無料と表示され、マルディン県文化観光局も入場無料と述べています。"}}, {"@type": "Question", "name": "ダラは何曜日が休みですか。", "acceptedAnswer": {"@type": "Answer", "text": "月曜日が休みです。ほかの曜日は、冬季は8:00〜17:00、夏季は Turkish Museums のページによると8:00〜17:30に開いています。"}}, {"@type": "Question", "name": "ダラの見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "遺構は村とその周辺の広い範囲に広がっているため、半日を見込んでください。車で回れば時間を短縮できます。"}}, {"@type": "Question", "name": "ダラへ公共交通機関で行けますか。", "acceptedAnswer": {"@type": "Answer", "text": "マルディン県文化観光局によると、この地域への公共交通機関はありません。タクシー、レンタカー、ガイド付きツアーが最も現実的な方法です。"}}, {"@type": "Question", "name": "ダラでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "主な見どころは、ネクロポリスと大回廊墓、岩を掘った貯水槽、城壁と城門、アゴラと列柱道路、そして大聖堂の洗礼盤です。"}}, {"@type": "Question", "name": "ダラの名はペルシア王ダレイオスに由来するのですか。", "acceptedAnswer": {"@type": "Answer", "text": "よく語られる話ですが、マルディン県文化観光局は、考古学的には確認されていないとしています。今日見られる建造物は、6世紀のビザンツ時代のものです。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">国境にそびえる石の見張り番</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ダラは、東ローマ皇帝アナスタシウス1世のもとで、ササン朝との国境近くの駐屯都市として築かれました。建設は503年から507年にかけて行われたとされます。都市は創建者にちなんでアナスタシオポリスと呼ばれました。トゥル・アブディン (Tur Abdin) の南斜面に位置し、メソポタミア平原を見渡せるこの場所は、防衛にも監視にも理想的でした。</p>
-        <p class="text-slateink leading-relaxed ">ユスティニアヌス帝の時代に城壁は強化されました。530年には、ベリサリウス率いるビザンツ軍がダラの郊外でササン朝軍を破りました。歴史家プロコピオスは、その著作で戦いと都市の建物の両方を描いています。都市は573年にササン朝の手に落ち、7世紀半ばからはアラブの支配下に入りました。</p>
-        <p class="text-slateink leading-relaxed ">中世に入ると都市は次第に重要性を失い、1251年から1259年にかけてイルハン朝によって大きな被害を受け、14世紀には小さな農村にまで縮小しました。現在のオウズ村は18世紀後半にこの廃墟の中に築かれ、多くの家には古代の建材が再利用されています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ダラは、東ローマ皇帝アナスタシウス1世のもとで、ササン朝との国境近くの駐屯都市として築かれました。建設は503年から507年にかけて行われたとされます。都市は創建者にちなんでアナスタシオポリスと呼ばれました。トゥル・アブディン (Tur Abdin) の南斜面に位置し、メソポタミア平原を見渡せるこの場所は、防衛にも監視にも理想的でした。</p>
+        <p class="text-slateink leading-relaxed  ">ユスティニアヌス帝の時代に城壁は強化されました。530年には、ベリサリウス率いるビザンツ軍がダラの郊外でササン朝軍を破りました。歴史家プロコピオスは、その著作で戦いと都市の建物の両方を描いています。都市は573年にササン朝の手に落ち、7世紀半ばからはアラブの支配下に入りました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">中世に入ると都市は次第に重要性を失い、1251年から1259年にかけてイルハン朝によって大きな被害を受け、14世紀には小さな農村にまで縮小しました。現在のオウズ村は18世紀後半にこの廃墟の中に築かれ、多くの家には古代の建材が再利用されています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="byz" class="filter-btn">ビザンツ時代</button><button type="button" data-val="after" class="filter-btn">衰退</button><button type="button" data-val="dig" class="filter-btn">発掘の時代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="byz" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">503〜507年</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アナスタシウスの駐屯都市</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="defense" class="filter-btn">防衛と水</button><button type="button" data-val="funeral" class="filter-btn">ネクロポリス</button><button type="button" data-val="city" class="filter-btn">都市の建物</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="defense" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=1920" data-cap="ダラの城壁と城門" aria-label="写真を拡大: ダラの城壁と城門"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=800" alt="ダラの城壁と城門" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           <a href="#m-sarnic" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">戦火の陰の水利技術</h2>
         <p class="text-stone-300 leading-relaxed">ダラが他の国境都市と一線を画すのは、水を防衛と暮らしの両方に活用した点です。コルデス川は城壁を貫いて流れ、二つの水門から入って出ていきます。岩を掘った貯水槽は、この仕組みに組み込まれた水の貯蔵所です。資料には、攻囲のさいにササン朝軍が川の流れを断とうとしたことが記されています。</p><p class="text-stone-300 leading-relaxed">そのためダラを訪れるときは、城壁と貯水槽を一体のものとして考えるのがよいでしょう。一方は敵を食い止めるため、もう一方は都市を渇きから守るためのものでした。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">二重の鉄の落とし格子をもつ水門</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">北の水門の二重の鉄の落とし格子は今も健全で、小川はこのアーチ状の開口部から都市に入ります。</p>
@@ -402,11 +422,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">ビザンツの物見台</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ダラの都市は、ペルシア領との国境のすぐそばにありました。毎年のように戦争が起こり、毎年のように条約が結ばれました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">この都市の巨大な貯水槽は、大きな謎として語り継がれています。地下を数キロメートルにわたって延びる水の坑道があるというのです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">民間伝承によれば、これらの坑道はペルシア側まで通じていました。ビザンツの兵士が夜に坑道を抜け、ペルシア軍の陣営の知らせを持ち帰ったといいます。そのような坑道は考古学的には確認されていませんが、貯水槽は実在します。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ダラの都市は、ペルシア領との国境のすぐそばにありました。毎年のように戦争が起こり、毎年のように条約が結ばれました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">この都市の巨大な貯水槽は、大きな謎として語り継がれています。地下を数キロメートルにわたって延びる水の坑道があるというのです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">民間伝承によれば、これらの坑道はペルシア側まで通じていました。ビザンツの兵士が夜に坑道を抜け、ペルシア軍の陣営の知らせを持ち帰ったといいます。そのような坑道は考古学的には確認されていませんが、貯水槽は実在します。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">アナスタシウス1世</h3>
@@ -438,7 +459,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ダラの歴史、建造物、発掘に関する公的ページ、学術データベース、報道資料です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/22330-mardin-dara-archaeological-site/22330/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mardin Dara Archaeological Site (Turkish Museums)</h3>
@@ -537,10 +558,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マルディン市中心部</td><td class="px-5 py-2.5 text-slateink">約30 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ヌサイビン (Nusaybin)</td><td class="px-5 py-2.5 text-slateink">約18 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デイルルザファラン修道院</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マルディン空港</td><td class="px-5 py-2.5 text-slateink">約40 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ディヤルバクル</td><td class="px-5 py-2.5 text-slateink">約125 km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">半日：ダラ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">入口のネクロポリスから始め、貯水槽と城壁を見学します。アゴラの列柱道路に立ち寄り、村で一息つきましょう。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">一日：ダラとマルディン</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にダラを見学し、午後はマルディンに戻って、デイルルザファランと旧市街を加えます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">マルディン県文化観光局によると、この地域への公共交通機関はありません。タクシー、レンタカー、ガイド付きツアーが最も現実的です。オウズ行きのミニバスが少数あると記す資料もありますが、事前にご確認ください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は気温がとても高くなるため、早めに到着し、水と帽子をお持ちください。遺構は村の中にあるため、私有の住宅や耕作地には立ち入らず、貯水槽や墓の入口では足元にお気をつけください。</p></div>
         </div>
@@ -625,6 +646,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -632,7 +657,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Miletus", "description": "Your guide to Miletus: home of Thales, a vast Roman theatre, the Bouleuterion and İlyas Bey Mosque, plus ticket prices, opening hours and travel near Didim.", "url": "https://anatoliaguides.com/en/milet/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_01.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.53, "longitude": 27.27}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is ancient Miletus?", "acceptedAnswer": {"@type": "Answer", "text": "In the Balat neighbourhood of Didim district, Aydın, about 20 km from central Didim and about 35 km from Söke."}}, {"@type": "Question", "name": "How much is the entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "Tickets for foreign visitors cost €6 (€7 from 1 April 2027). Turkish citizens pay 200 TL, and the MüzeKart is valid. The ticket also covers the Miletus Museum."}}, {"@type": "Question", "name": "How long does it take to visit Miletus?", "acceptedAnswer": {"@type": "Answer", "text": "Two to two and a half hours is enough for the theatre, the city centre, the Baths of Faustina and the İlyas Bey Mosque. Plan half a day if you also want to see the museum."}}, {"@type": "Question", "name": "Was Thales really from Miletus?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Almost all ancient sources describe Thales, his pupil Anaximander and Anaximenes as Milesians; together the three are known as the Milesian School."}}, {"@type": "Question", "name": "Why is Miletus no longer on the coast?", "acceptedAnswer": {"@type": "Answer", "text": "Silt carried by the Great Maeander over the centuries filled the Latmian Gulf on which the city stood. That is why this former harbour city now lies kilometres inland, in the middle of a plain."}}, {"@type": "Question", "name": "Can Miletus, Priene and Didyma be visited in one day?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All three are less than half an hour apart and can comfortably be seen in a single day by car or on a day tour."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The capital of Ionia</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">The story of Miletus reaches back to the Bronze Age: a settlement bearing Minoan and Mycenaean traces, it is identified with the Milawanda of Hittite texts. In the Archaic period, with four harbours and a strong fleet, it became the richest Ionian city in the Aegean. Milesian settlers built a network stretching from the Black Sea coast to Naucratis in Egypt; Sinope and Amisos (Samsun) were among its colonies.</p>
-        <p class="text-slateink leading-relaxed ">That wealth and openness set the stage for one of the great steps in the history of thought. In the 6th century BC Thales, Anaximander and Anaximenes looked for the origin of all things in nature rather than in myth, and Western philosophy and science began with their questions. The Ionian Revolt that followed spelled the city&#39;s end: after the naval battle of Lade in 494 BC, the Persians razed Miletus.</p>
-        <p class="text-slateink leading-relaxed ">When the city was rebuilt, it spread over a grid of right-angled streets, a plan linked with the name of Hippodamus of Miletus. Hellenistic kings and Roman emperors endowed it with a council house, baths and a huge theatre. But silt carried by the Great Maeander filled its harbours one by one; known as Palatia under Byzantium and as Balat under the Menteşe emirate, the settlement was eventually left kilometres from the sea.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">The story of Miletus reaches back to the Bronze Age: a settlement bearing Minoan and Mycenaean traces, it is identified with the Milawanda of Hittite texts. In the Archaic period, with four harbours and a strong fleet, it became the richest Ionian city in the Aegean. Milesian settlers built a network stretching from the Black Sea coast to Naucratis in Egypt; Sinope and Amisos (Samsun) were among its colonies.</p>
+        <p class="text-slateink leading-relaxed  ">That wealth and openness set the stage for one of the great steps in the history of thought. In the 6th century BC Thales, Anaximander and Anaximenes looked for the origin of all things in nature rather than in myth, and Western philosophy and science began with their questions. The Ionian Revolt that followed spelled the city&#39;s end: after the naval battle of Lade in 494 BC, the Persians razed Miletus.</p>
+        <p class="text-slateink leading-relaxed  m-ek">When the city was rebuilt, it spread over a grid of right-angled streets, a plan linked with the name of Hippodamus of Miletus. Hellenistic kings and Roman emperors endowed it with a council house, baths and a huge theatre. But silt carried by the Great Maeander filled its harbours one by one; known as Palatia under Byzantium and as Balat under the Menteşe emirate, the settlement was eventually left kilometres from the sea.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Bronze Age &amp; Archaic</button><button type="button" data-val="classical" class="filter-btn">Classical &amp; Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman &amp; Byzantine</button><button type="button" data-val="turkish" class="filter-btn">Beyliks</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">2nd millennium BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Milawanda</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="civic" class="filter-btn">Civic</button><button type="button" data-val="sacred" class="filter-btn">Sanctuary</button><button type="button" data-val="life" class="filter-btn">Spectacle &amp; Daily Life</button><button type="button" data-val="islamic" class="filter-btn">Beylik Period</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-theatre" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_04.jpg?width=1920" data-cap="Theatre of Miletus" aria-label="Enlarge photo: Theatre of Miletus"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_04.jpg?width=800" alt="Theatre of Miletus" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -405,6 +423,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (8)</button>
+      </div>
     </div>
   </section>
 
@@ -416,7 +436,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">In search of the first principle</h2>
         <p class="text-stone-300 leading-relaxed">In 6th-century BC Miletus, three thinkers began to see the world not as a stage for the whims of the gods but as a whole governed by its own laws. Thales proposed that everything comes from water; his pupil Anaximander imagined a boundless, indefinite first substance (apeiron); Anaximenes made air the basis of all things. Their answers differed, but the question was the same, and it is considered the starting point of Western philosophy and science.</p><p class="text-stone-300 leading-relaxed">It was no accident that these ideas arose in a harbour city. Trade routes reaching from Egypt to Babylon brought Miletus not only goods but knowledge of astronomy and geometry. Hippodamus&#39; orderly town plan and Hecataeus&#39; geographical writings sprang from the same curiosity.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Thales and the eclipse</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">According to Herodotus, Thales foretold the year of the solar eclipse that halted a battle between the Lydians and the Medes. The eclipse is usually dated to 585 BC.</p>
@@ -436,11 +456,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Shore Where Philosophy Was Born</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In 6th-century BC Miletus there lived a man who spent his days watching the sky and calculating the movements of the stars: Thales. The story goes that one night, lost in the stars as he walked, he fell into a pit; a serving girl who saw him laughed that he was so eager to know what was in the heavens that he could not see what lay at his feet.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Yet his stargazing was not in vain. Herodotus tells how, in the middle of a battle between the Lydians and the Medes, day suddenly turned to night; the two armies took it as a sign from the gods, laid down their arms and made peace. Thales had foretold the year of that eclipse.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The question that Thales and the Milesian thinkers after him asked became the first question of Western philosophy: what is the substance that underlies all things? It was born here, on this shore.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">In 6th-century BC Miletus there lived a man who spent his days watching the sky and calculating the movements of the stars: Thales. The story goes that one night, lost in the stars as he walked, he fell into a pit; a serving girl who saw him laughed that he was so eager to know what was in the heavens that he could not see what lay at his feet.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Yet his stargazing was not in vain. Herodotus tells how, in the middle of a battle between the Lydians and the Medes, day suddenly turned to night; the two armies took it as a sign from the gods, laid down their arms and made peace. Thales had foretold the year of that eclipse.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The question that Thales and the Milesian thinkers after him asked became the first question of Western philosophy: what is the substance that underlies all things? It was born here, on this shore.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_thales_bperop" alt="Thales" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Thales</h3>
@@ -467,7 +488,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of excavation publications, Ministry resources and ancient texts on Miletus; some are in English or German.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.miletgrabung.uni-hamburg.de/en/milet/forschungsgeschichte.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation History</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Overview of the history of research on Miletus</h3>
@@ -578,10 +599,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Didim</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Temple of Apollo, Didyma</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Priene (Güllübahçe)</td><td class="px-5 py-2.5 text-slateink">~22 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Söke</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kuşadası</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas-Bodrum Airport</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 20 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Priene – Miletus – Didyma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The classic &#39;Ionian trio&#39;: Priene&#39;s hilltop Temple of Athena in the morning, the theatre and museum at Miletus at midday, and the Temple of Apollo at Didyma in the late afternoon. Summer evening openings at Didyma round the day off nicely.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Miletus + Lake Bafa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Explore Miletus in the cool of the morning, then head east to Herakleia (Kapıkırı) on the shore of Lake Bafa. Watch the sunset by the lake among the granite crags of the Latmos mountains.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Public transport is limited: minibuses between Söke and Didim stop at Akköy, from where a taxi can take you to Balat. The easiest options are driving or joining a Priene–Miletus–Didyma day tour.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The site is flat and shadeless; go early in summer and bring water and a hat. In winter and spring the low-lying parts of the city centre can be flooded, and frogs and turtles around the Bouleuterion are no surprise.</p></div>
         </div>
@@ -666,6 +687,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -673,7 +698,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

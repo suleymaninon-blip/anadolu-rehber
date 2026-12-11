@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Festung von Van", "description": "Festung von Van: die Felsenzitadelle der urartäischen Hauptstadt Tuschpa mit Inschriften von Sarduri und Xerxes sowie Königsgräbern. Aktuelle Eintrittspreise, Öffnungszeiten und Anreise.", "url": "https://anatoliaguides.com/de/van-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Fortress_From_Northwest.JPG?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.5, "longitude": 43.37}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie hoch ist der Eintritt zur Festung von Van?", "acceptedAnswer": {"@type": "Answer", "text": "Laut der Seite des Ministeriums für Kultur und Tourismus sind es 3 € für ausländische Besucher und 200 TL für erwachsene türkische Staatsbürger. Türkische Staatsbürger von 0–18 und über 65 Jahren haben freien Eintritt. Die Preise können sich ändern; prüfen Sie daher vor dem Besuch die offizielle Seite."}}, {"@type": "Question", "name": "Wann ist die Festung geöffnet?", "acceptedAnswer": {"@type": "Answer", "text": "Angegeben sind 08:00–19:00 vom 1. April bis 1. Oktober und 08:00–18:00 vom 2. Oktober bis 2. April; die Kasse schließt eine halbe Stunde vorher. Die offizielle Seite nennt montags als Ruhetag; bestätigen Sie dies vor dem Besuch."}}, {"@type": "Question", "name": "Wo befindet sich die Xerxes-Inschrift?", "acceptedAnswer": {"@type": "Answer", "text": "Sie befindet sich an der Südwand der Festung auf einer ebenen Felsfläche und misst mehrere Meter in der Breite. Sie ist in Altpersisch, Elamisch und Babylonisch verfasst."}}, {"@type": "Question", "name": "Kann man die Königsgräber betreten?", "acceptedAnswer": {"@type": "Answer", "text": "Die Felsgräber liegen an der Südwand der Festung, doch der aktuelle Besucherzugang konnte nicht bestätigt werden. Fragen Sie an der Kasse oder beim Aufseher am Eingang nach."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Etwa 1,5–2 Stunden genügen für Inschriften, Gräber und Aussicht. Wenn Sie das Museum von Van hinzunehmen möchten, planen Sie einen halben Tag ein."}}, {"@type": "Question", "name": "Wann ist die beste Reisezeit?", "acceptedAnswer": {"@type": "Answer", "text": "Von Mai bis Oktober ist das Wetter angenehm, und das Licht des Sonnenuntergangs ist herrlich. Die Winter in Van sind sehr kalt und schneereich, und die Felsen können vereisen."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FESTUNG</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Tuschpa: Eine in den Fels geschriebene Hauptstadt</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Etwa 850 Meter landeinwärts vom Ostufer des Van-Sees trägt ein etwa von Ost nach West verlaufender Kalksteinrücken die Zitadelle der urartäischen Hauptstadt Tuschpa. Der Hügel der Festung von Van liegt nördlich davon und die Altstadt von Van südlich; zusammen bilden sie das vom Ministerium angegebene Gebiet von etwa 97 Hektar. Der Hügel weist Schichten von der Frühen Bronzezeit bis zur urartäischen Zeit auf, während die Altstadt vor allem für ihre türkisch-islamischen Bauten bekannt ist.</p>
-        <p class="text-slateink leading-relaxed ">Sarduri I., der Gründer des Königreichs, verkündete seine Hauptstadt und sein Reich in sechs wiederholten Inschriften in assyrischer Sprache am Sardur-Bastion am Westende der Festung. Spätere Könige statteten den Fels mit Gräbern, Palästen und Tempeln aus und die Ebene darunter mit Wasserbauten. Die Festung war nicht nur eine Verteidigungsanlage, sondern das politische und religiöse Zentrum des Königreichs.</p>
-        <p class="text-slateink leading-relaxed ">Nach Urartu lebte der Fels unter achämenidischer Herrschaft weiter, im Mittelalter wieder als Mittelpunkt eines Königreichs und in osmanischer Zeit als ummauerte Stadt. Heute sind die Moscheeruinen von Alt-Van am Fuß der Festung stille Zeugen einer 1915 zerstörten Stadt.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Etwa 850 Meter landeinwärts vom Ostufer des Van-Sees trägt ein etwa von Ost nach West verlaufender Kalksteinrücken die Zitadelle der urartäischen Hauptstadt Tuschpa. Der Hügel der Festung von Van liegt nördlich davon und die Altstadt von Van südlich; zusammen bilden sie das vom Ministerium angegebene Gebiet von etwa 97 Hektar. Der Hügel weist Schichten von der Frühen Bronzezeit bis zur urartäischen Zeit auf, während die Altstadt vor allem für ihre türkisch-islamischen Bauten bekannt ist.</p>
+        <p class="text-slateink leading-relaxed  ">Sarduri I., der Gründer des Königreichs, verkündete seine Hauptstadt und sein Reich in sechs wiederholten Inschriften in assyrischer Sprache am Sardur-Bastion am Westende der Festung. Spätere Könige statteten den Fels mit Gräbern, Palästen und Tempeln aus und die Ebene darunter mit Wasserbauten. Die Festung war nicht nur eine Verteidigungsanlage, sondern das politische und religiöse Zentrum des Königreichs.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Nach Urartu lebte der Fels unter achämenidischer Herrschaft weiter, im Mittelalter wieder als Mittelpunkt eines Königreichs und in osmanischer Zeit als ummauerte Stadt. Heute sind die Moscheeruinen von Alt-Van am Fuß der Festung stille Zeugen einer 1915 zerstörten Stadt.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="urartu" class="filter-btn">Urartu</button><button type="button" data-val="sonrasi" class="filter-btn">Spätere Zeiten</button><button type="button" data-val="bugun" class="filter-btn">Heute</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="urartu" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Ab der Frühen Bronzezeit</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die ersten Siedlungen auf dem Hügel</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="yazit" class="filter-btn">Inschriften</button><button type="button" data-val="kaya" class="filter-btn">Felsbauten</button><button type="button" data-val="su" class="filter-btn">Wasserarchitektur</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sardur-burcu" data-group="yazit" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Inscriptions_of_Sarduri%2C_son_of_Lutibri.jpg?width=1920" data-cap="Sardur-Bastion und die assyrischen Inschriften" aria-label="Foto vergrößern: Sardur-Bastion und die assyrischen Inschriften"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inscriptions_of_Sarduri%2C_son_of_Lutibri.jpg?width=800" alt="Sardur-Bastion und die assyrischen Inschriften" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -396,6 +414,8 @@
           <a href="#m-analikiz" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (7)</button>
+      </div>
     </div>
   </section>
 
@@ -407,7 +427,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Zwei Weltreiche, auf einen Fels geschrieben</h2>
         <p class="text-stone-300 leading-relaxed">Das Seltenste an der Festung von Van ist, dass sie amtliche Schriften verschiedener Epochen auf demselben Fels trägt. Am Westende erklärte Sarduri I., der Gründer von Urartu, sein Königreich in assyrischen Inschriften, während an der Südwand der persische König Xerxes eine dreisprachige Inschrift hinterließ. Zwischen beiden liegen etwa drei Jahrhunderte, und doch sind beide in dieselbe Felswand geschrieben.</p><p class="text-stone-300 leading-relaxed">Der Text des Xerxes besagt, dass sein Vater den Fels bearbeiten ließ, ohne etwas darauf schreiben zu lassen; der persische König fügte die Inschrift also bewusst als neues Monument hinzu. Zusammen zeigen die beiden Texte, welch wichtiges Zentrum Tuschpa unter urartäischer wie persischer Herrschaft war.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Sechs assyrische Inschriften</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Inschriften am Sardur-Bastion wiederholen sechsmal denselben Text, der Hauptstadt und Königreich von Urartu verkündet.</p>
@@ -427,11 +447,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Festung am Seeufer</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Der Erzählung nach liegt tief im Inneren der Festung ein urartäischer Schatz. Es heißt, dass jedes Jahr einige Schatzsucher in den Fels hinabsteigen und nachts graben, doch keiner hat je etwas gefunden.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Farbe des Van-Sees wechselt zudem mit den Jahreszeiten: türkis im Frühling, blau im Sommer, grün im Herbst und bleigrau im Winter. Die Festung steht wie ein stummer Wächter da und beobachtet jede Stimmung des Sees.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Der Erzählung nach liegt tief im Inneren der Festung ein urartäischer Schatz. Es heißt, dass jedes Jahr einige Schatzsucher in den Fels hinabsteigen und nachts graben, doch keiner hat je etwas gefunden.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Die Farbe des Van-Sees wechselt zudem mit den Jahreszeiten: türkis im Frühling, blau im Sommer, grün im Herbst und bleigrau im Winter. Die Festung steht wie ein stummer Wächter da und beobachtet jede Stimmung des Sees.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_sarduri1_c8yxge" alt="Sarduri I." loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Sarduri I.</h3>
@@ -448,7 +469,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl amtlicher Verzeichnisse und Grabungspublikationen zur Festung; die Zusammenfassungen dienen der ersten Orientierung.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/2254-van-castle/2254/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Information</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Van Castle</h3>
@@ -559,10 +580,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Stadtzentrum von Van</td><td class="px-5 py-2.5 text-slateink">~4–5 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Museum von Van</td><td class="px-5 py-2.5 text-slateink">am Fuß der Festung</td><td class="px-5 py-2.5 text-slateink">fußläufig</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Festung Çavuştepe</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30–35 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Festung Ayanis</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40–45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Insel Akdamar (Anleger Gevaş)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Van Ferit Melen</td><td class="px-5 py-2.5 text-slateink">~15 km (ca.)</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Festung + Museum von Van + Sonnenuntergang</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie am Nachmittag das Museum von Van, steigen Sie dann zur Festung hinauf und sehen Sie den Sonnenuntergang über dem See. Am selben Tag können Sie auch die Moscheeruinen von Alt-Van besichtigen.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ein Tag der urartäischen Festungen</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbinden Sie am Vormittag die Festung von Van mit Çavuştepe und Ayanis am Nachmittag und sehen Sie drei bedeutende urartäische Zentren an einem Tag. Jedes zeigt eine andere Epoche und Bauweise.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Vom Stadtzentrum von Van ist die Festung gut per Dolmuş und Taxi erreichbar; Minibuslinien können sich mit der Jahreszeit ändern, erkundigen Sie sich daher vorab nach der nächsten Haltestelle.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Das Licht des Sonnenuntergangs liefert die besten Fotos; im Winter sind Wind und Kälte hart, und die Felsen können rutschig sein. Die Stufen sind stellenweise steil; tragen Sie daher bequeme Schuhe und nehmen Sie Wasser mit.</p></div>
         </div>
@@ -647,6 +668,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -654,7 +679,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

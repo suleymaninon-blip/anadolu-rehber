@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Göbekli Tepe", "description": "Göbekli Tepe in Şanlıurfa: T-shaped pillars over 11,000 years old, Enclosures A–D, excavation history, current admission fees, opening hours and directions.", "url": "https://anatoliaguides.com/en/gobeklitepe/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6bekli_Tepe%2C_Urfa.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Şanlıurfa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.2231, "longitude": 38.9225}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Göbekli Tepe?", "acceptedAnswer": {"@type": "Answer", "text": "In the Haliliye district of Şanlıurfa, near Örencik about 18–20 km north-east of the city centre, on a hilltop in the Germuş Mountains."}}, {"@type": "Question", "name": "Is there an admission fee, and is MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Foreign visitors pay €20; from 1 April 2027 a ticket covering Göbekli Tepe and Karahan Tepe will cost €22. MüzeKart is valid, and Turkish citizens under 18 and over 65 enter free."}}, {"@type": "Question", "name": "Is Göbekli Tepe really the world's first temple?", "acceptedAnswer": {"@type": "Answer", "text": "Klaus Schmidt introduced the site as 'the first temples'. Because recent excavations have also uncovered houses and water-collection features, researchers now see Göbekli Tepe as a settlement that included monumental buildings with a ceremonial role."}}, {"@type": "Question", "name": "How old is it?", "acceptedAnswer": {"@type": "Answer", "text": "The earliest monumental buildings date to around 9600 BC, some 11,500 years ago. UNESCO places the use of the site between 9600 and 8200 BC."}}, {"@type": "Question", "name": "Where are the finds from Göbekli Tepe displayed?", "acceptedAnswer": {"@type": "Answer", "text": "Many important finds, including sculptures, carved stones and the 'totem pole', are on show at the Şanlıurfa Archaeology Museum. The pillars themselves remain in place beneath the protective roof."}}, {"@type": "Question", "name": "How is it connected to Karahan Tepe?", "acceptedAnswer": {"@type": "Answer", "text": "Karahan Tepe is a contemporary settlement with similar T-shaped pillars. Together the two sites form the core of the Taş Tepeler project, which investigates the Neolithic sites of the Şanlıurfa region."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE SITE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Master builders before the first farmers</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Göbekli Tepe lies some 15–18 km north-east of central Şanlıurfa, on a limestone ridge of the Germuş Mountains about 770 metres above sea level. The &#39;potbelly hill&#39;, as locals call it, is not a natural feature at all: it is an artificial mound around 15 metres high and nine hectares across, built up from millennia of structures and fill.</p>
-        <p class="text-slateink leading-relaxed ">The people who lived here had not yet learned to make pottery and were only beginning to experiment with farming. Even so, they quarried limestone blocks several metres long from the surrounding bedrock, shaped them, and set them within circular walls around pairs of towering central pillars. Work on this scale required many people coming together according to a plan.</p>
-        <p class="text-slateink leading-relaxed ">In the early years of excavation the site was read as a mountain sanctuary set apart from everyday villages. More recent work, however, has uncovered houses, hearths, grinding stones and rock-cut basins for collecting rainwater around the monumental buildings. Today Göbekli Tepe is seen as a large centre where shared ceremonies and daily life went hand in hand, closely linked to similar sites across the region.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Göbekli Tepe lies some 15–18 km north-east of central Şanlıurfa, on a limestone ridge of the Germuş Mountains about 770 metres above sea level. The &#39;potbelly hill&#39;, as locals call it, is not a natural feature at all: it is an artificial mound around 15 metres high and nine hectares across, built up from millennia of structures and fill.</p>
+        <p class="text-slateink leading-relaxed  ">The people who lived here had not yet learned to make pottery and were only beginning to experiment with farming. Even so, they quarried limestone blocks several metres long from the surrounding bedrock, shaped them, and set them within circular walls around pairs of towering central pillars. Work on this scale required many people coming together according to a plan.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In the early years of excavation the site was read as a mountain sanctuary set apart from everyday villages. More recent work, however, has uncovered houses, hearths, grinding stones and rock-cut basins for collecting rainwater around the monumental buildings. Today Göbekli Tepe is seen as a large centre where shared ceremonies and daily life went hand in hand, closely linked to similar sites across the region.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="neolithic" class="filter-btn">Neolithic</button><button type="button" data-val="research" class="filter-btn">Discovery &amp; Excavation</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="neolithic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">c. 9600 – 8700 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The age of the great circles</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="enclosure" class="filter-btn">Monumental Enclosures</button><button type="button" data-val="daily" class="filter-btn">Daily Life &amp; Landscape</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yapi-a" data-group="enclosure" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Urfa_G%C3%B6beklitepe_Building_A_5345.jpg?width=1920" data-cap="Enclosure A: The Snake Pillars" aria-label="Enlarge photo: Enclosure A: The Snake Pillars"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Urfa_G%C3%B6beklitepe_Building_A_5345.jpg?width=800" alt="Enclosure A: The Snake Pillars" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">T-shaped pillars: bodies of stone, animals carved in rock</h2>
         <p class="text-stone-300 leading-relaxed">The T-shaped pillars that define Göbekli Tepe are far more than roof supports. On the best-preserved examples, arms run down the sides, hands meet across the front, and a belt and loincloth are carved below, turning the top of the T into a head and the shaft into a body. For this reason researchers read the great central stones as stylised human or ancestral figures.</p><p class="text-stone-300 leading-relaxed">The surfaces teem with animals, most of them dangerous or carnivorous: snakes, foxes, wild boars, vultures, scorpions and big cats. Klaus Schmidt once called the site a &#39;Stone Age zoo&#39;. The way each enclosure favours a different creature hints at a symbolic language that may have stood for groups, clans or stories.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Human-like pillars</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Pillars 18 and 31 in Enclosure D, with their arms, hands and belts, are the most striking abstract portrayals of the human body at the site.</p>
@@ -423,11 +443,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Hill Where Time Began</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">When Klaus Schmidt climbed this bare hill in the autumn of 1994, he had no idea that history was about to be rewritten. Excavations the following year revealed giant T-shaped stones from the 10th millennium BC, which Schmidt introduced to the world as humanity&#39;s earliest known temples.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Until then the accepted story ran: first farming, then villages and towns, and only later monumental places of worship. Göbekli Tepe turned that sequence on its head. Hunter-gatherers who had not yet learned to farm had quarried, moved and skilfully carved stones weighing several tonnes. In Schmidt&#39;s words, the temple came first and agriculture followed.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">What is more, the buildings later disappeared beneath the earth, and for a long time this was thought to be a deliberate burial, as if to keep a sacred secret. Some researchers now argue that the fill is debris that slid down from the slopes. Who buried them and why, or did the hill simply cover them by itself? The question is still open.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">When Klaus Schmidt climbed this bare hill in the autumn of 1994, he had no idea that history was about to be rewritten. Excavations the following year revealed giant T-shaped stones from the 10th millennium BC, which Schmidt introduced to the world as humanity&#39;s earliest known temples.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Until then the accepted story ran: first farming, then villages and towns, and only later monumental places of worship. Göbekli Tepe turned that sequence on its head. Hunter-gatherers who had not yet learned to farm had quarried, moved and skilfully carved stones weighing several tonnes. In Schmidt&#39;s words, the temple came first and agriculture followed.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">What is more, the buildings later disappeared beneath the earth, and for a long time this was thought to be a deliberate burial, as if to keep a sacred secret. Some researchers now argue that the fill is debris that slid down from the slopes. Who buried them and why, or did the hill simply cover them by itself? The question is still open.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_schmidt_my7to5" alt="Klaus Schmidt" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Klaus Schmidt</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of publications by the excavation teams and international bodies; the summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1572/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Göbekli Tepe</h3>
@@ -555,10 +576,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa centre (Balıklıgöl)</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa GAP Airport</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karahan Tepe</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Harran</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Halfeti</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gaziantep</td><td class="px-5 py-2.5 text-slateink">~160 km</td><td class="px-5 py-2.5 text-slateink">~2 hrs</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Göbekli Tepe + Şanlıurfa Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit Göbekli Tepe in the cool of the morning, then head back to town for the Şanlıurfa Archaeology Museum, where finds from the site are displayed, and the Haleplibahçe Mosaic Museum. End the day with an evening stroll around Balıklıgöl and the bazaars.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Taş Tepeler Route</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After Göbekli Tepe, drive east to Karahan Tepe, known for the human head emerging from a wall and its rock-cut buildings. If time allows, stop at the beehive houses of Harran to the south for a day that spans the Neolithic to the Middle Ages.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Municipal buses and taxis run from central Şanlıurfa to the site, but timetables change, so check in advance. Day tours from the city centre are a practical option, especially for groups.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Şanlıurfa gets very hot in summer, so go early and bring a hat and water. The excavation can only be viewed from the walkways and touching the stones is forbidden; spring and autumn are the most comfortable seasons to visit.</p></div>
         </div>
@@ -643,6 +664,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -650,7 +675,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

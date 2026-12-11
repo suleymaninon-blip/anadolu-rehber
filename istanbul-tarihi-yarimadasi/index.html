@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "İstanbul Tarihi Yarımada", "description": "İstanbul'un Tarihi Alanları: Ayasofya, Sultanahmet Camii, Topkapı Sarayı, Yerebatan, Süleymaniye ve Kara Surları için tarih, bilet ve ziyaret rehberi.", "url": "https://anatoliaguides.com/istanbul-tarihi-yarimadasi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_Mars_2013.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.0082, "longitude": 28.9784}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Tarihi Yarımada tek bir müze mi, tek biletle gezilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. UNESCO'nun 'İstanbul'un Tarihi Alanları' adıyla koruduğu bölge, farklı kurumlarca işletilen pek çok yapıdan oluşur. Topkapı Sarayı, Ayasofya ve Yerebatan Sarnıcı'nın ayrı biletleri vardır; camiler ve surlar ücretsizdir."}}, {"@type": "Question", "name": "Ayasofya'ya giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Ayasofya cami olarak ibadete açıktır. 2024'ten beri yabancı ziyaretçiler ayrı bir girişten üst galeriye 25 € karşılığında girer. T.C. vatandaşları ibadet katına ücretsiz girebilir; galeriyi gezmek isterlerse aynı ücreti öderler."}}, {"@type": "Question", "name": "Topkapı Sarayı hangi gün kapalı?", "acceptedAnswer": {"@type": "Answer", "text": "Topkapı Sarayı Salı günleri kapalıdır; ayrıca yılbaşı ve Ramazan Bayramı'nın ilk günü de ziyarete kapanır. Gişeler 09.00–17.00 arası açıktır."}}, {"@type": "Question", "name": "MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Topkapı Sarayı'nın Harem ve Aya İrini bölümlerinde MüzeKart geçmez; ana saray için durumu gişede doğrulayın. Ayasofya'nın üst galerisi ve Yerebatan Sarnıcı Bakanlık müzesi olmadığından MüzeKart kapsamı farklıdır; gitmeden önce kontrol edin."}}, {"@type": "Question", "name": "Camileri ziyaret ederken nelere dikkat etmeliyim?", "acceptedAnswer": {"@type": "Answer", "text": "Namaz vakitlerinde turist ziyareti durdurulur; özellikle Cuma öğle saatlerinden kaçının. Omuzlar ve dizler kapalı olmalı, kadınlar başlarını örtmeli ve ayakkabılar çıkarılmalıdır."}}, {"@type": "Question", "name": "Bütün bunları görmek için kaç gün gerekir?", "acceptedAnswer": {"@type": "Answer", "text": "Topkapı, Ayasofya, Sultanahmet ve Yerebatan için bir tam gün, Süleymaniye ve kara surları için ikinci bir gün ayırmanızı öneririz. Kariye, Zeyrek ve Kapalıçarşı gibi duraklar için üçüncü bir gün de değerlidir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BÖLGE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Yedi tepe, bin altı yüz yıllık başkent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Geleneğe göre Megaralı kolonistler MÖ 7. yüzyılda Sarayburnu&#39;na Byzantion&#39;u kurdu. Kentin kaderi, Roma İmparatoru I. Konstantinos&#39;un burayı yeni başkent seçip MS 330&#39;da Konstantinopolis adıyla açmasıyla değişti. Sonraki bin yılı aşkın sürede kent, Doğu Roma&#39;nın siyasi ve dinî merkezi olarak Ayasofya&#39;dan kara surlarına uzanan anıtlarla donatıldı.</p>
-        <p class="text-slateink leading-relaxed ">1453&#39;te II. Mehmed&#39;in kenti almasıyla İstanbul, bu kez Osmanlı İmparatorluğu&#39;nun başkenti oldu. Fatih, tepenin üzerine Topkapı Sarayı&#39;nı kurdurdu; 16. yüzyılda Mimar Sinan, Süleymaniye ile kentin siluetini yeniden çizdi; 17. yüzyılın başında Sultanahmet Camii, Ayasofya&#39;nın tam karşısına yükseldi. Bizans ve Osmanlı katmanları burada bir arada, çoğu zaman da iç içe yaşar.</p>
-        <p class="text-slateink leading-relaxed ">UNESCO 1985&#39;te bölgeyi dört alan halinde Dünya Mirası Listesi&#39;ne aldı: Sultanahmet Arkeolojik Parkı, Süleymaniye ve çevresi, Zeyrek ve kara surları boyunca uzanan şerit. Bu sayfada öne çıkan altı yapıyı anlatıyoruz; ancak yarımadanın asıl büyüsü, bu anıtların arasında kalan çarşılarda, hanlarda ve mahallelerde yürürken ortaya çıkar.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Geleneğe göre Megaralı kolonistler MÖ 7. yüzyılda Sarayburnu&#39;na Byzantion&#39;u kurdu. Kentin kaderi, Roma İmparatoru I. Konstantinos&#39;un burayı yeni başkent seçip MS 330&#39;da Konstantinopolis adıyla açmasıyla değişti. Sonraki bin yılı aşkın sürede kent, Doğu Roma&#39;nın siyasi ve dinî merkezi olarak Ayasofya&#39;dan kara surlarına uzanan anıtlarla donatıldı.</p>
+        <p class="text-slateink leading-relaxed  ">1453&#39;te II. Mehmed&#39;in kenti almasıyla İstanbul, bu kez Osmanlı İmparatorluğu&#39;nun başkenti oldu. Fatih, tepenin üzerine Topkapı Sarayı&#39;nı kurdurdu; 16. yüzyılda Mimar Sinan, Süleymaniye ile kentin siluetini yeniden çizdi; 17. yüzyılın başında Sultanahmet Camii, Ayasofya&#39;nın tam karşısına yükseldi. Bizans ve Osmanlı katmanları burada bir arada, çoğu zaman da iç içe yaşar.</p>
+        <p class="text-slateink leading-relaxed  m-ek">UNESCO 1985&#39;te bölgeyi dört alan halinde Dünya Mirası Listesi&#39;ne aldı: Sultanahmet Arkeolojik Parkı, Süleymaniye ve çevresi, Zeyrek ve kara surları boyunca uzanan şerit. Bu sayfada öne çıkan altı yapıyı anlatıyoruz; ancak yarımadanın asıl büyüsü, bu anıtların arasında kalan çarşılarda, hanlarda ve mahallelerde yürürken ortaya çıkar.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="bizans" class="filter-btn">Antik Çağ &amp; Bizans</button><button type="button" data-val="osmanli" class="filter-btn">Osmanlı</button><button type="button" data-val="cumhuriyet" class="filter-btn">Cumhuriyet &amp; Bugün</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bizans" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ ~660</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Byzantion kuruluyor</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="ibadet" class="filter-btn">Cami &amp; Kubbe</button><button type="button" data-val="saray" class="filter-btn">Saray</button><button type="button" data-val="altyapi" class="filter-btn">Su &amp; Savunma</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ayasofya" data-group="ibadet" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_-_Apsis_01.jpg?width=1920" data-cap="Ayasofya" aria-label="Fotoğrafı büyüt: Ayasofya"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_-_Apsis_01.jpg?width=800" alt="Ayasofya" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           <a href="#m-sultanahmet" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Ayasofya&#39;dan Süleymaniye&#39;ye: bin yıllık bir kubbe söyleşisi</h2>
         <p class="text-stone-300 leading-relaxed">Ayasofya&#39;nın 6. yüzyılda kurduğu devasa kubbe, kendisinden sonra yarımadada yükselen her büyük yapı için bir ölçüt oldu. Osmanlı mimarları bin yıl sonra bu yapıyla bir tür söyleşiye girdi: Merkezi kubbeyi yarım kubbelerle destekleyen şema, Sinan&#39;ın Süleymaniye&#39;sinde yeniden yorumlandı, Sedefkâr Mehmed Ağa&#39;nın Sultanahmet Camii&#39;nde ise dört yarım kubbeyle simetrik bir bütüne dönüştü.</p><p class="text-stone-300 leading-relaxed">Bugün Sultanahmet Meydanı&#39;nda durup bir yanda Ayasofya&#39;ya, öbür yanda Sultanahmet Camii&#39;ne baktığınızda bu söyleşinin iki ucunu aynı anda görürsünüz. Haliç&#39;ten bakıldığında ise Süleymaniye, bu geleneğin kente bıraktığı en güçlü imzadır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Ayasofya&#39;nın kubbesi</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">537&#39;de tamamlanan ilk kubbe 558&#39;de çöktü; 562&#39;de daha yüksek bir profille yeniden yapılan kubbe, sonraki depremlerle onarılarak bugüne ulaştı.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Rüyada Kurulan Şehir</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bir anlatıya göre İmparator Konstantinos yeni başkentini ararken bir rüya gördü: Yaşlı, yorgun bir kadın gözlerinin önünde genç ve güzel bir kıza dönüştü. İmparator bu rüyayı, eski Byzantion&#39;un yeniden doğup yeni bir başkent olacağının işareti saydı ve kenti büyüterek kendi adıyla yeniden kurdu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Konstantinopolis yüzyıllar boyunca Akdeniz dünyasının en büyük ve en zengin kentlerinden biri oldu. Theodosius&#39;un kara surları bin yıl boyunca karadan gelen hiçbir kuşatmaya geçit vermedi; 1453&#39;te Fatih Sultan Mehmed ancak dev toplarla bu surlarda gedik açabildi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bir başka rivayete göre Osmanlı askerleri Ayasofya&#39;ya girdiğinde mihrapta ayin yöneten rahipler, ellerinde kutsal kaplarla duvarın içine çekilip kayboldu. Halk arasında, bir gün duvarın yeniden açılacağı ve yarım kalan ayinin tamamlanacağı anlatılır.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Bir anlatıya göre İmparator Konstantinos yeni başkentini ararken bir rüya gördü: Yaşlı, yorgun bir kadın gözlerinin önünde genç ve güzel bir kıza dönüştü. İmparator bu rüyayı, eski Byzantion&#39;un yeniden doğup yeni bir başkent olacağının işareti saydı ve kenti büyüterek kendi adıyla yeniden kurdu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Konstantinopolis yüzyıllar boyunca Akdeniz dünyasının en büyük ve en zengin kentlerinden biri oldu. Theodosius&#39;un kara surları bin yıl boyunca karadan gelen hiçbir kuşatmaya geçit vermedi; 1453&#39;te Fatih Sultan Mehmed ancak dev toplarla bu surlarda gedik açabildi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bir başka rivayete göre Osmanlı askerleri Ayasofya&#39;ya girdiğinde mihrapta ayin yöneten rahipler, ellerinde kutsal kaplarla duvarın içine çekilip kayboldu. Halk arasında, bir gün duvarın yeniden açılacağı ve yarım kalan ayinin tamamlanacağı anlatılır.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_fatih_tvekr7" alt="Fatih Sultan Mehmed" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Fatih Sultan Mehmed</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Tarihi Yarımada&#39;nın anıtları üzerine temel yayınlardan ve resmî kayıtlardan bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/356/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Historic Areas of Istanbul</h3>
@@ -549,10 +570,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eminönü / Galata Köprüsü</td><td class="px-5 py-2.5 text-slateink">~1,5 km</td><td class="px-5 py-2.5 text-slateink">~20 dk yürüyüş</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Taksim</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kadıköy (vapurla Eminönü&#39;ne)</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Edirnekapı (Kara Surları)</td><td class="px-5 py-2.5 text-slateink">~6 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İstanbul Havalimanı</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sabiha Gökçen Havalimanı</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sultanahmet günü</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah açılışta Topkapı Sarayı ve Harem&#39;i gezin, öğleden sonra Ayasofya ile Yerebatan Sarnıcı&#39;na geçin. Günü Hipodrom&#39;da dikilitaşların yanından yürüyerek, gün batımında Sultanahmet Camii&#39;nin avlusunda bitirin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Süleymaniye ve surlar</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Kapalıçarşı&#39;dan Süleymaniye&#39;ye çıkıp külliyeyi ve Sinan&#39;ın türbesini görün. Öğleden sonra Edirnekapı&#39;ya geçerek Tekfur Sarayı&#39;nı ziyaret edin ve kara surları boyunca güneye doğru yürüyün.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">T1 Kabataş–Bağcılar tramvayı Gülhane, Sultanahmet ve Beyazıt–Kapalıçarşı duraklarıyla yarımadanın içinden geçer; Marmaray ile Sirkeci&#39;ye inebilirsiniz. Kara surlarına T1&#39;in Topkapı durağından ya da Edirnekapı&#39;ya giden otobüslerle ulaşılır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Camilerde omuz ve dizler kapalı olmalı, kadın ziyaretçiler başlarını örtmelidir; girişte örtü verilir. Topkapı ve Ayasofya&#39;da kuyruklar sabah erken saatlerde ve hafta içi daha kısadır; Salı günü Topkapı&#39;nın kapalı olduğunu unutmayın.</p></div>
         </div>
@@ -637,6 +658,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -644,7 +669,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

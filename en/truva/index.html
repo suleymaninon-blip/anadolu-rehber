@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Troy", "description": "Troy near Çanakkale: the nine-layered mound, Homer's Iliad, the Troy Museum, plus current entrance fees, opening hours and how to get there.", "url": "https://anatoliaguides.com/en/truva/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Legendary_walls_of_Troy_%288708672267%29.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.9573, "longitude": 26.2388}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are Truva, Troya and Troy the same place?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Turks commonly say Truva, while scholarly and official usage prefers Troya or Troia; in Greek and Roman times the city was called Ilion. All refer to the Hisarlık mound near Çanakkale."}}, {"@type": "Question", "name": "Did the Trojan War really happen?", "acceptedAnswer": {"@type": "Answer", "text": "There is no definitive proof, but the strong walls, large lower town and destruction layers of Late Bronze Age Troy show that the epic was built around a real city and era. Archaeologists are still looking for traces of the war."}}, {"@type": "Question", "name": "Is the wooden horse real?", "acceptedAnswer": {"@type": "Answer", "text": "No. The horses at the site entrance and on the Çanakkale waterfront are modern; the waterfront one is a set piece from the 2004 film Troy. The wooden horse belongs to the epic and has no archaeological counterpart."}}, {"@type": "Question", "name": "How much is the ticket, and is the museum separate?", "acceptedAnswer": {"@type": "Answer", "text": "The site and the Troy Museum share one ticket, priced at €27 for foreign visitors. Turkish citizens can use the MüzeKart; those under 18 and over 65 enter free."}}, {"@type": "Question", "name": "Where is Schliemann's treasure?", "acceptedAnswer": {"@type": "Answer", "text": "Most of the treasure Schliemann found in 1873 and attributed to Priam was taken from Berlin to Moscow at the end of the Second World War and is now in the Pushkin Museum. It is in fact about a thousand years older than the age Homer describes."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "The trail around the site takes 1.5–2 hours at a comfortable pace. Add the Troy Museum and plan on half a day; seeing the museum first makes the ruins easier to read."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE MOUND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Where the epic meets the earth</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Troy lies on the ridge of Hisarlık beside the village of Tevfikiye, about 30 kilometres southwest of Çanakkale. In antiquity the sea came much closer; a bay that has since silted into farmland placed the city right on the shipping lane between the Aegean and the Black Sea. That position made Troy both rich and constantly coveted.</p>
-        <p class="text-slateink leading-relaxed ">Archaeologists distinguish nine main settlement layers in the mound, from the small fortress of Troy I in the early third millennium BC to Roman Ilion. Each new city rose on the ruins of the last, destroyed by earthquake, fire or war. This unbroken sequence makes Troy a reference point for the archaeology of the Aegean and Anatolia.</p>
-        <p class="text-slateink leading-relaxed ">Its real fame, though, comes from Homer&#39;s Iliad. In the Late Bronze Age, in the phases known as Troy VI and VIIa, the citadel with its lower town and defensive ditches was one of the strongest centres in the region. The name Wilusa in Hittite texts is thought to correspond to Troy (Greek Wilios/Ilios), a sign that a real historical world stands behind the epic.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Troy lies on the ridge of Hisarlık beside the village of Tevfikiye, about 30 kilometres southwest of Çanakkale. In antiquity the sea came much closer; a bay that has since silted into farmland placed the city right on the shipping lane between the Aegean and the Black Sea. That position made Troy both rich and constantly coveted.</p>
+        <p class="text-slateink leading-relaxed  ">Archaeologists distinguish nine main settlement layers in the mound, from the small fortress of Troy I in the early third millennium BC to Roman Ilion. Each new city rose on the ruins of the last, destroyed by earthquake, fire or war. This unbroken sequence makes Troy a reference point for the archaeology of the Aegean and Anatolia.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Its real fame, though, comes from Homer&#39;s Iliad. In the Late Bronze Age, in the phases known as Troy VI and VIIa, the citadel with its lower town and defensive ditches was one of the strongest centres in the region. The name Wilusa in Hittite texts is thought to correspond to Troy (Greek Wilios/Ilios), a sign that a real historical world stands behind the epic.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="tunc" class="filter-btn">Bronze Age</button><button type="button" data-val="ilion" class="filter-btn">Greek &amp; Roman Ilion</button><button type="button" data-val="kazi" class="filter-btn">Excavations &amp; Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="tunc" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">c. 2920 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Troy I: the first citadel</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="tunc" class="filter-btn">Bronze Age</button><button type="button" data-val="ilion" class="filter-btn">Greek &amp; Roman</button><button type="button" data-val="kazi" class="filter-btn">Excavation &amp; Museum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-troya6-surlari" data-group="tunc" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Troy_%281%29.jpg?width=1920" data-cap="Troy VI Walls and East Gate" aria-label="Enlarge photo: Troy VI Walls and East Gate"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Troy_%281%29.jpg?width=800" alt="Troy VI Walls and East Gate" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -405,6 +423,8 @@
           <a href="#m-odeion-bouleuterion" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (8)</button>
+      </div>
     </div>
   </section>
 
@@ -416,7 +436,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Was Homer&#39;s Troy real?</h2>
         <p class="text-stone-300 leading-relaxed">Whether the Trojan War really happened has been debated for a century and a half. Schliemann looked for the epic city in the lowest layers and got it wrong: his &#39;treasure&#39; was roughly a thousand years older than Homer&#39;s Priam. Today most scholars place the world behind the Iliad in the 13th–12th centuries BC, at the end of Troy VI and in Troy VIIa.</p><p class="text-stone-300 leading-relaxed">Excavations since 1988 have changed the picture considerably: a large lower town protected by rock-cut ditches was found beyond the citadel, showing that Troy was a far bigger regional centre than once thought. Records of Wilusa in the Hittite archives also point to close ties with the Anatolian world. Not every detail of the epic is history, but its setting is real.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The Wilusa connection</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Wilusa, named in Hittite texts, is thought to be the same place as Greek Wilios/Ilios, placing Troy on the political map of Bronze Age Anatolia.</p>
@@ -436,11 +456,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Fall of Troy</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">For ten years of siege the Achaeans could not breach the walls of Troy, and the Trojans could not drive them from the shore. In the end Odysseus, famed for his cunning, devised a plan: a giant wooden horse, its belly packed with picked soldiers.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">One morning the Trojans found that the Achaeans had sailed away, leaving a huge wooden horse on the beach. Persuaded that it was an offering to the goddess Athena, they hauled it inside their walls. That night the soldiers slipped out of the horse and opened the gates; the returning army poured in, and Troy was put to the torch.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Archaeology has shown that the city Homer described was no fantasy. Nine main city layers were found at Hisarlık, each rising from the ashes of the one before, some marked by fire and destruction. The wooden horse may never have existed, but Troy, with its walls, its gates and its fall, was real.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">For ten years of siege the Achaeans could not breach the walls of Troy, and the Trojans could not drive them from the shore. In the end Odysseus, famed for his cunning, devised a plan: a giant wooden horse, its belly packed with picked soldiers.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">One morning the Trojans found that the Achaeans had sailed away, leaving a huge wooden horse on the beach. Persuaded that it was an offering to the goddess Athena, they hauled it inside their walls. That night the soldiers slipped out of the horse and opened the gates; the returning army poured in, and Troy was put to the torch.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Archaeology has shown that the city Homer described was no fantasy. Nine main city layers were found at Hisarlık, each rising from the ashes of the one before, some marked by fire and destruction. The wooden horse may never have existed, but Troy, with its walls, its gates and its fall, was real.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_homeros_szjoed" alt="Homer" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Homer</h3>
@@ -457,7 +478,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of key publications and official records on Troy; the summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://zenon.dainst.org/Record/000158887" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Classic Study</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Troy and the Trojans</h3>
@@ -568,10 +589,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tevfikiye village</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~3 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Çanakkale</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çanakkale Airport</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Geyikli (Bozcaada ferry)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Assos (Behramkale)</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Istanbul</td><td class="px-5 py-2.5 text-slateink">~330 km</td><td class="px-5 py-2.5 text-slateink">~4 hrs</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Troy + Troy Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Walk the trail around the ruins in the cool of the morning, then let the museum tell the story behind the walls and finds you have just seen. End the day by the film horse on the Çanakkale waterfront.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Troy + Alexandria Troas + Assos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After Troy, follow the coast south to the ruins of Alexandria Troas. Finish at sunset at the Temple of Athena in Behramkale; the combined ticket includes Assos.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibuses run regularly from central Çanakkale towards Tevfikiye/Troy; timetables change with the season, so check the last return in advance. From Istanbul the drive crosses the 1915 Çanakkale Bridge.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is little shade on the mound: in summer go early or late in the day and bring a hat and water. Following the numbered information panels along the trail in order makes the tangle of layers much easier to understand.</p></div>
         </div>
@@ -656,6 +677,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -663,7 +688,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

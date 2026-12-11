@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Kyme", "description": "Führer zum antiken Kyme in Aliağa: die größte der zwölf äolischen Städte, Heimat des Ephoros, frühe Münzprägung, Grabungsgeschichte und Besuchsinformationen.", "url": "https://anatoliaguides.com/de/kyme/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_City_Cyme-4.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.759, "longitude": 26.936}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt die antike Stadt Kyme?", "acceptedAnswer": {"@type": "Answer", "text": "Im Landkreis Aliağa von İzmir, im Stadtteil Çakmaklı neben dem Hafen Nemrut. Sie ist etwa 8 km vom Zentrum von Aliağa und etwa 55 km vom Zentrum İzmirs entfernt."}}, {"@type": "Question", "name": "Gibt es Eintrittspreise oder Öffnungszeiten?", "acceptedAnswer": {"@type": "Answer", "text": "In offiziellen Quellen finden sich weder Eintrittspreis noch Öffnungszeiten; Kyme ist keine erschlossene Stätte. Es ist ratsam, vor der Fahrt bei der Museumsdirektion İzmir nachzufragen."}}, {"@type": "Question", "name": "Warum ist Kyme wichtig?", "acceptedAnswer": {"@type": "Answer", "text": "Es war die größte der zwölf äolischen Städte, und hier wurden einige der frühesten Münzen Westanatoliens geprägt. Es war die Heimatstadt des Geschichtsschreibers Ephoros, und Hesiods Vater soll von hier ausgewandert sein."}}, {"@type": "Question", "name": "Was ist tatsächlich zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Das meiste liegt unter der Erde. Die bekanntesten Bereiche sind die Fundamente des Tempels auf dem Nordhügel, die Agora mit dem Säulengebäude auf dem Südhügel und die Nekropolen; Theater und Mauern lassen sich nur an Spuren ablesen."}}, {"@type": "Question", "name": "Finden noch Ausgrabungen statt?", "acceptedAnswer": {"@type": "Answer", "text": "Die italienische Mission, die dreißig Jahre lang grub, unterbrach ihre Arbeit 2016, und eine größere neuere Kampagne wurde nicht gemeldet. Fragen Sie bei der Museumsdirektion İzmir nach dem aktuellen Stand."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Die Hauptstadt Äolis</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Der Überlieferung nach wurde Kyme nach dem Trojanischen Krieg von Siedlern aus Griechenland gegründet oder nach der Amazone Kyme benannt; seine Gründung wird in die Mitte des 11. Jahrhunderts v. Chr. datiert. Auf einer kleinen Ebene zwischen zwei Hügeln an der Nordseite des Hermos-Golfs gelegen, wuchs es zu einer Handelshafenstadt im Zentrum einer fruchtbaren Region heran, und ihm werden etwa dreißig Siedlungsgründungen in Äolis zugeschrieben.</p>
-        <p class="text-slateink leading-relaxed ">Kyme wurde reich durch Wein, Oliven, Weizen und Keramik. Um 600–550 v. Chr. geprägte Pferdemünzen spiegeln seine Wirtschaftskraft wider, und manche Forscher zählen diese Silberstücke zu den frühesten im alltäglichen Handel verwendeten Münzen. Nachdem die Perser Lydien gestürzt hatten, geriet Kyme unter persische Herrschaft, und 480 v. Chr. überwinterte hier die von Salamis zurückweichende persische Flotte.</p>
-        <p class="text-slateink leading-relaxed ">In hellenistischer Zeit pflegte es enge Beziehungen zum Königreich Pergamon, und in römischer Zeit gehörte es zur Provinz Asia. Das große Erdbeben des Jahres 17 n. Chr. traf die Stadt, doch sie wurde wieder aufgebaut. In der Spätantike Bischofssitz, wurde Kyme im Lauf der Jahrhunderte von seinem Hafen und von neueren Bauten aus als Steinbruch genutzt, sodass heute nur sehr wenig Architektur steht.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Der Überlieferung nach wurde Kyme nach dem Trojanischen Krieg von Siedlern aus Griechenland gegründet oder nach der Amazone Kyme benannt; seine Gründung wird in die Mitte des 11. Jahrhunderts v. Chr. datiert. Auf einer kleinen Ebene zwischen zwei Hügeln an der Nordseite des Hermos-Golfs gelegen, wuchs es zu einer Handelshafenstadt im Zentrum einer fruchtbaren Region heran, und ihm werden etwa dreißig Siedlungsgründungen in Äolis zugeschrieben.</p>
+        <p class="text-slateink leading-relaxed  ">Kyme wurde reich durch Wein, Oliven, Weizen und Keramik. Um 600–550 v. Chr. geprägte Pferdemünzen spiegeln seine Wirtschaftskraft wider, und manche Forscher zählen diese Silberstücke zu den frühesten im alltäglichen Handel verwendeten Münzen. Nachdem die Perser Lydien gestürzt hatten, geriet Kyme unter persische Herrschaft, und 480 v. Chr. überwinterte hier die von Salamis zurückweichende persische Flotte.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In hellenistischer Zeit pflegte es enge Beziehungen zum Königreich Pergamon, und in römischer Zeit gehörte es zur Provinz Asia. Das große Erdbeben des Jahres 17 n. Chr. traf die Stadt, doch sie wurde wieder aufgebaut. In der Spätantike Bischofssitz, wurde Kyme im Lauf der Jahrhunderte von seinem Hafen und von neueren Bauten aus als Steinbruch genutzt, sodass heute nur sehr wenig Architektur steht.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Archaik</button><button type="button" data-val="persian" class="filter-btn">Persische Zeit</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenismus–Römische Zeit</button><button type="button" data-val="late" class="filter-btn">Spätantike</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Mitte des 11. Jahrhunderts v. Chr. (Überlieferung)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Eine äolische Kolonie</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Heiligtum</button><button type="button" data-val="civic" class="filter-btn">Öffentlich</button><button type="button" data-val="trade" class="filter-btn">Handel</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinak" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -279,7 +297,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Eine antike Stadt, die neben einer Industriezone wartet</h2>
         <p class="text-stone-300 leading-relaxed">Beide Nekropolen Kymes, die nördliche und die südliche, und die Stadt selbst liegen heute zwischen den Industrieanlagen und dem Ackerland rund um den Hafen Nemrut. Forschungsveröffentlichungen berichten, dass einige Überreste beim Ausheben von Fundamenten für Gebäude beschädigt wurden.</p><p class="text-stone-300 leading-relaxed">Im Jahr 2019 wurde der Status des vom neuen Hafenprojekt betroffenen Teils der Stadt von einer archäologischen Stätte ersten Grades auf dritten Grad herabgestuft, eine Entscheidung, die von Archäologen und Umweltgruppen kritisiert wurde. Kyme zu besuchen gleicht daher weniger einem Gang durch einen archäologischen Park als dem Anblick eines Ortes, der noch um seinen Schutz kämpft.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Eine lange Forschungsgeschichte</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Forschung begann in den 1870er-Jahren mit Baltazzi und setzte sich 1880–81 mit Reinach, 1925 mit tschechoslowakischen Grabungen, in den 1980er-Jahren mit türkischen Ausgrabungen und mit einer italienischen Mission fort, die 2016 pausierte.</p>
@@ -299,11 +317,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Hesiods Wurzeln</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kymes bekannteste Verbindung betrifft den Vater eines Dichters: Hesiods Vater wanderte von dieser Stadt nach Askra in Böotien aus. Hesiods „Theogonie“ und „Werke und Tage“ gehören zu den wichtigsten Quellen für den griechischen Mythos und den Alltag.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die merkwürdigste Geschichte über Kyme ist, wie antike Autoren die Stadt neckten. Nach Strabon verkauften die Kymaier ihre Hafenzölle erst dreihundert Jahre nach der Gründung der Stadt, weshalb es hieß, sie hätten erst spät bemerkt, dass sie am Meer lebten. Eine andere Erzählung besagt, sie hätten ihre Säulenhallen als Sicherheit für eine öffentliche Schuld verpfändet und, als diese nicht beglichen wurde, nicht mehr darunter gehen dürfen; wenn es regnete, musste ein Herold ausrufen, dass sie die Säulenhallen betreten durften.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Langsam oder nicht: Kyme schenkte der Welt sowohl den Vater eines Dichters als auch einen der ersten Universalhistoriker, Ephoros.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Kymes bekannteste Verbindung betrifft den Vater eines Dichters: Hesiods Vater wanderte von dieser Stadt nach Askra in Böotien aus. Hesiods „Theogonie“ und „Werke und Tage“ gehören zu den wichtigsten Quellen für den griechischen Mythos und den Alltag.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Die merkwürdigste Geschichte über Kyme ist, wie antike Autoren die Stadt neckten. Nach Strabon verkauften die Kymaier ihre Hafenzölle erst dreihundert Jahre nach der Gründung der Stadt, weshalb es hieß, sie hätten erst spät bemerkt, dass sie am Meer lebten. Eine andere Erzählung besagt, sie hätten ihre Säulenhallen als Sicherheit für eine öffentliche Schuld verpfändet und, als diese nicht beglichen wurde, nicht mehr darunter gehen dürfen; wenn es regnete, musste ein Herold ausrufen, dass sie die Säulenhallen betreten durften.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Langsam oder nicht: Kyme schenkte der Welt sowohl den Vater eines Dichters als auch einen der ersten Universalhistoriker, Ephoros.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Ephoros</h3>
@@ -320,7 +339,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl antiker Texte, Grabungspublikationen und wissenschaftlicher Aufsätze zu Kyme; die meisten sind auf Türkisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=3:section=6" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Antike Quelle</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Geography XIII.3</h3>
@@ -431,10 +450,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Aliağa</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Foça</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bergama</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von İzmir</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen İzmir Adnan Menderes</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kyme + Myrina + Gryneion</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sehen Sie an einem Tag drei äolische Städte rund um Aliağa: zuerst die Hügel von Kyme, dann das an der Küste gelegene Myrina, berühmt für seine Terrakotta-Nekropole, und Gryneion.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kyme + Foça</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Folgen Sie nach Kyme der Küstenstraße nach Foça, essen Sie am Fischerhafen zu Mittag und schlendern Sie durch die Steinhäuser von Eski Foça.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Aliağa ist von İzmir mit der S-Bahn İZBAN und mit dem Bus erreichbar, nach Kyme gelangen Sie aber nur mit Auto oder Taxi; es gibt keinen direkten öffentlichen Verkehr.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Da die Stätte offenes Gelände ist, kommen Sie im Sommer früh und nehmen Sie Wasser, Hut und festes Schuhwerk mit. Weil sie in einer Industriezone liegt, sind Hinweisschilder rar; eine Karten-App und ein paar Fragen vor Ort helfen.</p></div>
         </div>
@@ -516,6 +535,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -523,7 +546,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

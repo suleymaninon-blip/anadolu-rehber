@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Olympos", "description": "Olympos ancient city guide: the three-vote Lycian League city, pirate Zeniketes, necropolis, Byzantine churches, the Chimaera flames, tickets, hours and access.", "url": "https://anatoliaguides.com/en/olympos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympos_Gesamtansicht.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.39, "longitude": 30.47}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Olympos?", "acceptedAnswer": {"@type": "Answer", "text": "In the Kumluca district of Antalya, beside Çıralı, within Beydağları Coastal National Park. It is about 82 km from Antalya city centre."}}, {"@type": "Question", "name": "How much is the Olympos entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "According to the ministry's museum portal, 200 TL for Turkish adults and 10 € for foreign adults. There are exemptions for children, seniors and students; check the official site for current information."}}, {"@type": "Question", "name": "How long does it take to visit Olympos?", "acceptedAnswer": {"@type": "Answer", "text": "Two to three hours is enough for the ruins. If you want to add the beach and Yanartaş, set aside the whole day."}}, {"@type": "Question", "name": "Can you swim at Olympos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The site is right beside the beach; Olympos and Çıralı beaches share the same stretch of shore. The coast is also a nesting ground for caretta caretta turtles, so please follow the rules."}}, {"@type": "Question", "name": "Is Yanartaş close to Olympos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Yanartaş is on the mountainside a few kilometres north-west of Olympos and is usually visited in the evening. Check its entry conditions before you go, as they may differ."}}, {"@type": "Question", "name": "Why was Olympos important?", "acceptedAnswer": {"@type": "Answer", "text": "It was one of the six major cities holding three votes in the Lycian League. It also stands out as the base of the pirate Zeniketes, for its Roman-period monumental tombs, and as a bishopric in the Byzantine period."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A three-vote Lycian city</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">The exact foundation date of Olympos is unknown; the remains are Hellenistic, Roman and East Roman (Byzantine). The city takes its name from Mount Olympos (today&#39;s Tahtalı Dağı). According to the ministry&#39;s records, it appears on Lycian League coins from 167–168 BC and held three votes in the League assembly. Its location is also debated: some researchers, such as Mustafa Adak, argue that the first Olympos stood on today&#39;s Musa Dağı.</p>
-        <p class="text-slateink leading-relaxed ">In the 1st century BC the city came under the control of the pirate leader Zeniketes and broke away from the Lycian League. The Roman commander Publius Servilius Isauricus besieged Zeniketes&#39; fortress (around 78 BC in the sources); according to Strabo, Zeniketes burned himself and his family rather than surrender. Cicero describes the city around this time as rich and richly decorated. When Lycia became a Roman province in AD 43 Olympos recovered, and Hadrian visited the region around 130.</p>
-        <p class="text-slateink leading-relaxed ">In the early Christian period Olympos was a bishopric under Myra, and the bishop Methodius lived around the end of the 3rd century and the early 4th. The city flourished most in the 5th and 6th centuries, when many churches and mosaic-floored basilicas were built. Settlement then weakened, and in the Middle Ages the coast was used by Venetian and Genoese merchants. Today the ruins lie in the forest of Beydağları Coastal National Park, entwined with vegetation.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">The exact foundation date of Olympos is unknown; the remains are Hellenistic, Roman and East Roman (Byzantine). The city takes its name from Mount Olympos (today&#39;s Tahtalı Dağı). According to the ministry&#39;s records, it appears on Lycian League coins from 167–168 BC and held three votes in the League assembly. Its location is also debated: some researchers, such as Mustafa Adak, argue that the first Olympos stood on today&#39;s Musa Dağı.</p>
+        <p class="text-slateink leading-relaxed  ">In the 1st century BC the city came under the control of the pirate leader Zeniketes and broke away from the Lycian League. The Roman commander Publius Servilius Isauricus besieged Zeniketes&#39; fortress (around 78 BC in the sources); according to Strabo, Zeniketes burned himself and his family rather than surrender. Cicero describes the city around this time as rich and richly decorated. When Lycia became a Roman province in AD 43 Olympos recovered, and Hadrian visited the region around 130.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In the early Christian period Olympos was a bishopric under Myra, and the bishop Methodius lived around the end of the 3rd century and the early 4th. The city flourished most in the 5th and 6th centuries, when many churches and mosaic-floored basilicas were built. Settlement then weakened, and in the Middle Ages the coast was used by Venetian and Genoese merchants. Today the ruins lie in the forest of Beydağları Coastal National Park, entwined with vegetation.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine and After</button><button type="button" data-val="excavation" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Hellenistic period</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Foundation</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="civic" class="filter-btn">City and Defence</button><button type="button" data-val="sacred" class="filter-btn">Temple and Church</button><button type="button" data-val="tomb" class="filter-btn">Necropolis</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-tapinak" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Olympos&#39;s neighbour that never goes out: Yanartaş</h2>
         <p class="text-stone-300 leading-relaxed">A few kilometres north-west of Olympos, on a mountainside, flames fed by natural gas vents are believed to have burned for thousands of years: Yanartaş. Known in ancient sources as Mount Khimaira (Chimaera), the ministry&#39;s records list it as a sacred site connected with Olympos. Directly below the flames are building foundations associated with Hephaistos and a sacred road.</p><p class="text-stone-300 leading-relaxed">The chief god of Olympos in the Roman period was Hephaistos, god of fire and the forge, and this ties the city to the mountain with the fire. Today geologists link the flames to methane seeping from underground. Walks in the evening show the flames at their most impressive.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Traces of Hephaistos</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Directly below the flames are building foundations and a sacred road associated with Hephaistos, god of fire.</p>
@@ -414,7 +434,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Fire That Never Dies</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Near Olympos, flames rise from the ground. They have burned for thousands of years and have never been put out.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to legend, this fire is the remnant of the breath of the Chimaera, the monster killed by Bellerophon. The monster drew its last breath where it fell, and that breath cannot be extinguished.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the tale, ancient sailors used to sacrifice to Zeus here. The ruins of the Hephaistos temple just below the flames also show that the fire was held sacred in this place.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Near Olympos, flames rise from the ground. They have burned for thousands of years and have never been put out.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to legend, this fire is the remnant of the breath of the Chimaera, the monster killed by Bellerophon. The monster drew its last breath where it fell, and that breath cannot be extinguished.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to the tale, ancient sailors used to sacrifice to Zeus here. The ruins of the Hephaistos temple just below the flames also show that the fire was held sacred in this place.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -425,7 +446,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">The ministry&#39;s museum portal, academic articles, a news report on the excavations and an encyclopaedia entry on Olympos; most are in English and Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/1967-antalya-olympos-archaeological-site/1967/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Antalya Olympos Archaeological Site</h3>
@@ -530,10 +551,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çıralı / Olympos beach</td><td class="px-5 py-2.5 text-slateink">~1–2 km</td><td class="px-5 py-2.5 text-slateink">On foot</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Phaselis</td><td class="px-5 py-2.5 text-slateink">~28 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya city centre</td><td class="px-5 py-2.5 text-slateink">~82 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Airport</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Olympos + Yanartaş</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the site early in the morning and rest on the beach in the afternoon; towards evening walk up to Yanartaş and watch the flames as darkness falls.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Olympos + Phaselis</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Olympos first, then head north to Phaselis. The two Lycian port cities combine easily in one day.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dolmuş minibuses from Antalya and Kemer along the Kemer–Kumluca road (D400) drop you at the Olympos junction, from where you continue to Olympos and Çıralı. Coming by your own car is easiest.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In summer, come early in the morning or in the late afternoon to avoid the heat. Do not climb on the ruins or leave litter; the site lies within a national park.</p></div>
         </div>
@@ -618,6 +639,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -625,7 +650,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

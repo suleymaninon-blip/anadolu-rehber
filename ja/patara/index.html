@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "パタラ", "description": "アンタルヤ県カシュのパタラ。リキア同盟の首都で、議事堂、灯台、凱旋門、聖ニコラオス伝承、料金・開場時間・行き方を紹介します。", "url": "https://anatoliaguides.com/ja/patara/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Patara_Ruins_%287023429755%29.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.26, "longitude": 29.32}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "パタラでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "同盟のブレウテリオン、劇場、メッティウス・モデストゥスの門、ネロの灯台、ハドリアヌスの穀倉、浴場、石棺、テペジクのアクロポリスが主な見どころです。"}}, {"@type": "Question", "name": "入場料はいくらですか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "トルコ国民の成人は200トルコリラで、ミュゼカルトが利用できます。外国人観光客は15ユーロ（2027年4月1日から16ユーロ）です。ビーチは別料金の場合があります。"}}, {"@type": "Question", "name": "サンタクロースは本当にパタラで生まれたのですか。", "acceptedAnswer": {"@type": "Answer", "text": "聖ニコラオスはパタラで生まれたといわれますが、彼はミラ（デムレ）の司教で、彼に捧げられた教会はデムレにあります。"}}, {"@type": "Question", "name": "パタラはなぜ民主政の発祥の地といわれるのですか。", "acceptedAnswer": {"@type": "Answer", "text": "リキア同盟の議会がここで開かれ、23の都市の代表が重みづけられた票で投票したからです。モンテスキューはこの仕組みを称賛しました。"}}, {"@type": "Question", "name": "夜に見学できますか。", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省の夜間博物館事業のもと、近年、夏の夜に都市がライトアップされ、開場しています。最新の時間は公式サイトでご確認ください。"}}, {"@type": "Question", "name": "訪れるのに最適な時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "5〜6月と9〜10月が最適です。夏の遺跡は非常に暑くなるため、早朝か夕方に訪れてください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">港、神託、同盟</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">パタラは、クサントス谷の南西端、クサントス川（エシェン川）が海に達する場所にあります。その名は紀元前13世紀のヒッタイトの文書に現れ、リキア語ではプッタラです。谷で唯一の海に面した港として、都市はクサントスのために機能し、のちにアポロンの神託で有名になりました。発掘は初期の姿も明らかにしており、都市の北のテペジクでは、紀元前6世紀にさかのぼる防御施設が見つかっています。</p>
-        <p class="text-slateink leading-relaxed ">リキア同盟では、パタラは各3票をもつ六つの大都市の一つでした。同盟は、23の都市が規模に応じて代表を送る議会で運営され、モンテスキューはこの仕組みを最も完全な共和政として称賛しました。同盟の議会は、パタラの議事堂で開かれました。紀元後43年にクラウディウス帝がリキアをローマの属州にすると、パタラは属州の首都となりました。</p>
-        <p class="text-slateink leading-relaxed ">ローマ支配のもとで都市は豊かになり、ネロ帝時代の灯台、ウェスパシアヌスの名を冠した浴場、ハドリアヌスの大穀倉、凱旋門が、港の通りを飾りました。やがて港はエシェン川の沖積土で埋まり、砂丘に囲まれた湖と湿地に変わり、都市は砂に埋もれました。1988年以降、定期的な発掘が続けられています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">パタラは、クサントス谷の南西端、クサントス川（エシェン川）が海に達する場所にあります。その名は紀元前13世紀のヒッタイトの文書に現れ、リキア語ではプッタラです。谷で唯一の海に面した港として、都市はクサントスのために機能し、のちにアポロンの神託で有名になりました。発掘は初期の姿も明らかにしており、都市の北のテペジクでは、紀元前6世紀にさかのぼる防御施設が見つかっています。</p>
+        <p class="text-slateink leading-relaxed  ">リキア同盟では、パタラは各3票をもつ六つの大都市の一つでした。同盟は、23の都市が規模に応じて代表を送る議会で運営され、モンテスキューはこの仕組みを最も完全な共和政として称賛しました。同盟の議会は、パタラの議事堂で開かれました。紀元後43年にクラウディウス帝がリキアをローマの属州にすると、パタラは属州の首都となりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ローマ支配のもとで都市は豊かになり、ネロ帝時代の灯台、ウェスパシアヌスの名を冠した浴場、ハドリアヌスの大穀倉、凱旋門が、港の通りを飾りました。やがて港はエシェン川の沖積土で埋まり、砂丘に囲まれた湖と湿地に変わり、都市は砂に埋もれました。1988年以降、定期的な発掘が続けられています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">初期</button><button type="button" data-val="lycian" class="filter-btn">リキア同盟</button><button type="button" data-val="roman" class="filter-btn">ローマとその後</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前13世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ヒッタイト文書のパタラ</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="civic" class="filter-btn">公共建築</button><button type="button" data-val="harbour" class="filter-btn">港と道路</button><button type="button" data-val="baths" class="filter-btn">浴場と穀倉</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bouleuterion" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -393,6 +411,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -404,7 +424,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">道の記念碑と初期の民主政</h2>
         <p class="text-stone-300 leading-relaxed">パタラの最も注目すべき発見の一つが、クラウディウス帝のもとで紀元後45〜46年頃に建てられた「道の記念碑」（スタディアスムス・パタレンシス）です。1993年に発見され、新しい属州リキアの道路を距離とともに列挙しており、リキアの歴史地理を知る重要な史料で、現在はアンタルヤ博物館にあります。</p><p class="text-stone-300 leading-relaxed">同盟の議会は、パタラを民主政の発祥をめぐる議論の中心に据えています。代表たちは都市の規模に応じて投票し、この仕組みは、モンテスキューが『法の精神』で称賛したモデルだといわれます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">重みづけられた代表制</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">最大の六都市は各3票、中規模の都市は2票、小さな都市は1票を投じました。</p>
@@ -424,11 +444,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">サンタクロースの故郷</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝承で、パタラの最も有名な住人は、裕福な家に生まれ、財産を貧しい人々に与えたといわれる司教ニコラオスです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">こんな話が伝わっています。貧しさのために嫁げない三人の姉妹がいました。夜、ニコラオスは彼女たちの窓から金貨の袋を投げ入れました。この秘められた親切が、サンタクロース伝説の種となりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">パタラはまた、リキアの重要な神託の中心地の一つでもありました。一つの都市に二つの名声、予言と親切です。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">伝承で、パタラの最も有名な住人は、裕福な家に生まれ、財産を貧しい人々に与えたといわれる司教ニコラオスです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">こんな話が伝わっています。貧しさのために嫁げない三人の姉妹がいました。夜、ニコラオスは彼女たちの窓から金貨の袋を投げ入れました。この秘められた親切が、サンタクロース伝説の種となりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">パタラはまた、リキアの重要な神託の中心地の一つでもありました。一つの都市に二つの名声、予言と親切です。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_nikolaos_etspex" alt="聖ニコラオス" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">聖ニコラオス</h3>
@@ -445,7 +466,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">パタラに関する学術的な刊行物と公式記録から選んだ資料です。要約は入門的なものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.academia.edu/433399/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">道の記念碑</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Stadiasmus Patarensis: Itinera Romana Provinciae Lyciae</h3>
@@ -550,10 +571,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カルカン (Kalkan)</td><td class="px-5 py-2.5 text-slateink">約16 km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カシュ (Kaş)</td><td class="px-5 py-2.5 text-slateink">約43 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">フェティエ (Fethiye)</td><td class="px-5 py-2.5 text-slateink">約75 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダラマン空港</td><td class="px-5 py-2.5 text-slateink">約125 km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">クサントスとレトオン</td><td class="px-5 py-2.5 text-slateink">約15 km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">パタラ＋ビーチ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">涼しい午前中に遺跡と議事堂を見学し、午後は長いビーチで涼みます。夕日は砂丘から眺めましょう。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">パタラ＋クサントス〜レトオン</h3><p class="text-sm text-slateink mt-2 leading-relaxed">互いを補い合う三つのリキア遺跡を一日で見学します。パタラの港、クサントスの記念碑的な墓、レトオンの聖域です。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">カルカンとフェティエからゲレミシュまでミニバスが走っており、シーズン中は本数が増えます。車なら入口のすぐそばに駐車できます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡は開けた場所にあり、日陰がありません。帽子、水、歩きやすい靴を持参してください。ビーチはアカウミガメ（カレッタ・カレッタ）の産卵地なので、夏の夕方にはルールに従ってください。</p></div>
         </div>
@@ -638,6 +659,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -645,7 +670,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

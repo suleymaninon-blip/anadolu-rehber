@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Karakuş Tumulus", "description": "The Karakuş Tumulus near Kâhta: the funerary monument King Mithridates II of Commagene built for his mother and sister. History, columns and visitor details.", "url": "https://anatoliaguides.com/en/karakus-tumulusu/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Turecko_Karaku%C5%9F_Tumulus_%2801%29.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Adıyaman", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.85, "longitude": 38.65}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is buried in the Karakuş Tumulus?", "acceptedAnswer": {"@type": "Answer", "text": "According to the inscription, the monument was built for Queen Isias, Princess Antiochis and Princess Aka. The burial chamber was looted or destroyed in Roman times; georadar work is probing the structures beneath it."}}, {"@type": "Question", "name": "Why is it called Karakuş?", "acceptedAnswer": {"@type": "Answer", "text": "Karakuş means 'black bird'. The name comes from the eagle statue on top of one of the surviving columns."}}, {"@type": "Question", "name": "Is there an entrance fee, and what are the hours?", "acceptedAnswer": {"@type": "Answer", "text": "Entry is free. It is an open-air monument; since summer 2026 it has also been lit in the evenings, but exact hours have not been announced. Contact the Adıyaman Museum Directorate before going."}}, {"@type": "Question", "name": "Did the 2023 earthquake damage the monument?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The column with the handshake relief fell and the stele broke. In May 2023 the column was raised, the stele repaired and the monument reopened to visitors."}}, {"@type": "Question", "name": "How is it related to Mount Nemrut?", "acceptedAnswer": {"@type": "Answer", "text": "Nemrut is the tomb sanctuary of Antiochus I; Karakuş is the funerary monument his son Mithridates II built for his mother and sister. Both are hierothesia of the same kingdom and are visited along the same road."}}, {"@type": "Question", "name": "Can it be visited at night?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Since the lighting project completed in summer 2026 it can be visited in the evening hours. According to news reports, more than 5,000 people made evening visits in the first period."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FUNERARY MONUMENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A hierothesion for the women of the kingdom</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Karakuş rises on a hilltop commanding the surroundings, about ten kilometres north of Kâhta, near the village of Çukurtaş. King Mithridates II built it for his mother, Queen Isias, around 36–20 BC, a generation after his father Antiochus I&#39;s tomb sanctuary on Nemrut; his sister Antiochis and her daughter Aka were also given a place in the monument.</p>
-        <p class="text-slateink leading-relaxed ">The mound of crushed stone was ringed by three groups of three Doric columns, each about nine metres high, topped with eagle, bull and lion statues or relief stelae. A Greek inscription on the north-eastern column declares the monument a hierothesion, a sacred burial place, for Isias, and honours Antiochis and Aka there as well.</p>
-        <p class="text-slateink leading-relaxed ">After Commagene was annexed by Rome in AD 72, the burial chamber was looted or destroyed. One surviving column, with its eagle statue, gave the monument its name: karakuş means &#39;black bird&#39;. Since 2021 ground-penetrating radar surveys have been probing the structures beneath the mound, and excavation is planned for the future.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Karakuş rises on a hilltop commanding the surroundings, about ten kilometres north of Kâhta, near the village of Çukurtaş. King Mithridates II built it for his mother, Queen Isias, around 36–20 BC, a generation after his father Antiochus I&#39;s tomb sanctuary on Nemrut; his sister Antiochis and her daughter Aka were also given a place in the monument.</p>
+        <p class="text-slateink leading-relaxed  ">The mound of crushed stone was ringed by three groups of three Doric columns, each about nine metres high, topped with eagle, bull and lion statues or relief stelae. A Greek inscription on the north-eastern column declares the monument a hierothesion, a sacred burial place, for Isias, and honours Antiochis and Aka there as well.</p>
+        <p class="text-slateink leading-relaxed  m-ek">After Commagene was annexed by Rome in AD 72, the burial chamber was looted or destroyed. One surviving column, with its eagle statue, gave the monument its name: karakuş means &#39;black bird&#39;. Since 2021 ground-penetrating radar surveys have been probing the structures beneath the mound, and excavation is planned for the future.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="krallik" class="filter-btn">Kingdom of Commagene</button><button type="button" data-val="roma" class="filter-btn">Roman Period</button><button type="button" data-val="yakin" class="filter-btn">Research and Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="krallik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Mid-1st century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Antiochus&#39;s kingdom</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="anit" class="filter-btn">The Karakuş Monument</button><button type="button" data-val="yakin" class="filter-btn">Nearby Commagene Monuments</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tumulus" data-group="anit" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (5)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Animals on the columns and a farewell handshake</h2>
         <p class="text-stone-300 leading-relaxed">Karakuş adapts Commagene&#39;s symbolic language to a women&#39;s monument. On Nemrut the sanctuary is guarded by eagles and lions; at Karakuş the same animals are placed on top of the Doric columns that ring the tomb.</p><p class="text-stone-300 leading-relaxed">The handshake relief (dexiosis) is a signature of Commagene art: at Nemrut and Arsameia the king clasps hands with gods, while at Karakuş Mithridates II does so with his sister Laodice.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The eagle column</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The eagle on top gives the monument its name and is a landmark visible from afar on the road to Nemrut.</p>
@@ -405,11 +425,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Eye of the Eagle</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">One day the king was out hunting when he saw an eagle in the sky. The eagle so enchanted him that he stopped. &#39;My lord, the enemy is coming,&#39; they said; the king went on watching the eagle.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The king fell ill. Before he died he said: &#39;That eagle parted me from life. Put an eagle on my tomb, so that it may welcome me.&#39;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Karakuş is a monument dedicated to the women of the Commagene royal family. The eagle symbolises death, but also freedom. This tale is a folk legend that arose later; according to the inscription, Mithridates II built the monument for his mother.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">One day the king was out hunting when he saw an eagle in the sky. The eagle so enchanted him that he stopped. &#39;My lord, the enemy is coming,&#39; they said; the king went on watching the eagle.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The king fell ill. Before he died he said: &#39;That eagle parted me from life. Put an eagle on my tomb, so that it may welcome me.&#39;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Karakuş is a monument dedicated to the women of the Commagene royal family. The eagle symbolises death, but also freedom. This tale is a folk legend that arose later; according to the inscription, Mithridates II built the monument for his mother.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Mithridates II</h3>
@@ -431,7 +452,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection on the Karakuş Tumulus; summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://en.wikipedia.org/wiki/Karaku%C5%9F_Tumulus" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">General Reference</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Karakuş Tumulus</h3>
@@ -542,10 +563,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kâhta</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Arsameia</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mount Nemrut (car park)</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman (centre)</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 h 10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman Airport (ADF)</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa</td><td class="px-5 py-2.5 text-slateink">~180 km</td><td class="px-5 py-2.5 text-slateink">~2 h 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Commagene route (half day)</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Leave Kâhta and visit Karakuş first, then move on to the Cendere Bridge and Arsameia. Finish the route by climbing Nemrut for sunset.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Evening visit</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Thanks to the lighting you can see Karakuş in the cool of the evening. It suits a short stop before dinner in Kâhta.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Public transport does not reach the monument; you get there by taxi from Kâhta or as a stop on Nemrut tours. If driving, head north from Kâhta on the road towards Nemrut and Sincik.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Do not climb or touch the columns and fallen stones; the 2023 earthquake had already shaken the monument. Walk all the way around the tumulus to see the handshake stele, and add Arsameia and Cendere to the same trip.</p></div>
         </div>
@@ -630,6 +651,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -637,7 +662,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

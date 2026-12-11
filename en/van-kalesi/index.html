@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Van Fortress", "description": "Van Fortress: the rock citadel of Urartian capital Tushpa, with Sarduri and Xerxes inscriptions and royal tombs. Current admission, hours and how to get there.", "url": "https://anatoliaguides.com/en/van-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Fortress_From_Northwest.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.5, "longitude": 43.37}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is admission to Van Fortress?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Ministry of Culture and Tourism page, it is €3 for foreign visitors and 200 TL for adult Turkish citizens. Turkish citizens aged 0–18 and over 65 are free. Fees can change, so check the official site before you go."}}, {"@type": "Question", "name": "When is the fortress open?", "acceptedAnswer": {"@type": "Answer", "text": "Hours listed are 08:00–19:00 from 1 April to 1 October and 08:00–18:00 from 2 October to 2 April; the ticket office closes half an hour before. The official page shows Monday as closed, so confirm before visiting."}}, {"@type": "Question", "name": "Where is the Xerxes inscription?", "acceptedAnswer": {"@type": "Answer", "text": "It is on the south face of the fortress, on a flat surface of the rock, and measures several metres across. It is written in Old Persian, Elamite and Babylonian."}}, {"@type": "Question", "name": "Can you enter the royal tombs?", "acceptedAnswer": {"@type": "Answer", "text": "The rock tombs are on the south face of the fortress, but current visitor access could not be confirmed. Ask at the ticket office or the attendant at the entrance."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "About 1.5–2 hours is enough for the inscriptions, tombs and the view. If you want to add the Van Museum, plan half a day."}}, {"@type": "Question", "name": "When is the best time to go?", "acceptedAnswer": {"@type": "Answer", "text": "May to October has pleasant weather and the sunset light is superb. Winters in Van are very cold and snowy, and the rocks can ice over."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FORTRESS</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Tushpa: A capital written into the rock</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">About 850 metres inland from the eastern shore of Lake Van, a limestone ridge running roughly east to west carries the citadel of Urartu&#39;s capital, Tushpa. The Van Fortress Mound lies to its north and the Old City of Van to its south; together they form the roughly 97-hectare area given by the Ministry. The mound has layers from the Early Bronze Age to the Urartian period, while the Old City is known mostly for its Turkish-Islamic buildings.</p>
-        <p class="text-slateink leading-relaxed ">Sarduri I, the founder of the kingdom, announced his capital and kingdom in six repeated inscriptions in Assyrian at the Sardur Bastion on the western end of the fortress. Later kings furnished the rock with tombs, palaces and temples, and the plain below with waterworks. The fortress was not only a defence but the political and religious centre of the kingdom.</p>
-        <p class="text-slateink leading-relaxed ">After Urartu, the rock lived on under Achaemenid rule, as the centre of a kingdom again in the Middle Ages, and as a walled city in the Ottoman period. Today the ruined mosques of Old Van at the foot of the fortress are quiet witnesses of a city destroyed in 1915.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">About 850 metres inland from the eastern shore of Lake Van, a limestone ridge running roughly east to west carries the citadel of Urartu&#39;s capital, Tushpa. The Van Fortress Mound lies to its north and the Old City of Van to its south; together they form the roughly 97-hectare area given by the Ministry. The mound has layers from the Early Bronze Age to the Urartian period, while the Old City is known mostly for its Turkish-Islamic buildings.</p>
+        <p class="text-slateink leading-relaxed  ">Sarduri I, the founder of the kingdom, announced his capital and kingdom in six repeated inscriptions in Assyrian at the Sardur Bastion on the western end of the fortress. Later kings furnished the rock with tombs, palaces and temples, and the plain below with waterworks. The fortress was not only a defence but the political and religious centre of the kingdom.</p>
+        <p class="text-slateink leading-relaxed  m-ek">After Urartu, the rock lived on under Achaemenid rule, as the centre of a kingdom again in the Middle Ages, and as a walled city in the Ottoman period. Today the ruined mosques of Old Van at the foot of the fortress are quiet witnesses of a city destroyed in 1915.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="urartu" class="filter-btn">Urartu</button><button type="button" data-val="sonrasi" class="filter-btn">Later Periods</button><button type="button" data-val="bugun" class="filter-btn">Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="urartu" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">From the Early Bronze Age</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first settlements on the mound</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="yazit" class="filter-btn">Inscriptions</button><button type="button" data-val="kaya" class="filter-btn">Rock-Cut Structures</button><button type="button" data-val="su" class="filter-btn">Water Architecture</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sardur-burcu" data-group="yazit" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Inscriptions_of_Sarduri%2C_son_of_Lutibri.jpg?width=1920" data-cap="Sardur Bastion and the Assyrian inscriptions" aria-label="Enlarge photo: Sardur Bastion and the Assyrian inscriptions"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inscriptions_of_Sarduri%2C_son_of_Lutibri.jpg?width=800" alt="Sardur Bastion and the Assyrian inscriptions" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -396,6 +414,8 @@
           <a href="#m-analikiz" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -407,7 +427,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Two empires written on one rock</h2>
         <p class="text-stone-300 leading-relaxed">The rarest feature of Van Fortress is that it carries official writing of different ages on the same rock. At the western end, Sarduri I, founder of Urartu, declared his kingdom in Assyrian inscriptions, while on the south face the Persian king Xerxes left a trilingual inscription. About three centuries lie between them, yet both are written into the same cliff.</p><p class="text-stone-300 leading-relaxed">Xerxes&#39;s text says that his father had the rock worked without having anything written on it; in other words, the Persian king added the inscription deliberately as a new monument. Together the two texts show how important a centre Tushpa was under both Urartian and Persian rule.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Six Assyrian inscriptions</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The inscriptions at the Sardur Bastion repeat the same text six times, announcing the capital and kingdom of Urartu.</p>
@@ -427,11 +447,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Fortress on the Lakeshore</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the story, an Urartian treasure lies deep inside the fortress. It is said that a few treasure hunters climb down into the rock and dig at night every year, but none has ever found anything.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The colour of Lake Van also changes with the seasons: turquoise in spring, blue in summer, green in autumn and leaden grey in winter. The fortress stands like a silent guardian watching every mood of the lake.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to the story, an Urartian treasure lies deep inside the fortress. It is said that a few treasure hunters climb down into the rock and dig at night every year, but none has ever found anything.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The colour of Lake Van also changes with the seasons: turquoise in spring, blue in summer, green in autumn and leaden grey in winter. The fortress stands like a silent guardian watching every mood of the lake.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_sarduri1_c8yxge" alt="Sarduri I" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Sarduri I</h3>
@@ -448,7 +469,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official records and excavation publications on the fortress; summaries are for introductory purposes.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/2254-van-castle/2254/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Information</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Van Castle</h3>
@@ -559,10 +580,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van city centre</td><td class="px-5 py-2.5 text-slateink">~4–5 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van Museum</td><td class="px-5 py-2.5 text-slateink">at the foot of the fortress</td><td class="px-5 py-2.5 text-slateink">walking distance</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çavuştepe Fortress</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30–35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ayanis Fortress</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40–45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Akdamar Island (Gevaş pier)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van Ferit Melen Airport</td><td class="px-5 py-2.5 text-slateink">~15 km (approx.)</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Fortress + Van Museum + sunset</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Van Museum in the afternoon, then climb the fortress and watch the sunset over the lake. You can also see the ruined mosques of Old Van on the same day.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day of Urartian fortresses</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Combine Van Fortress in the morning with Çavuştepe and Ayanis in the afternoon to see three important Urartian centres in one day. Each shows a different era and approach to architecture.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">From Van city centre, the fortress is easily reached by dolmuş and taxi; minibus lines can change with the season, so ask about the nearest stop in advance.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sunset light gives the best photographs; in winter the wind and cold are harsh and rocks can be slippery. Steps are steep in places, so wear comfortable shoes and carry water.</p></div>
         </div>
@@ -647,6 +668,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -654,7 +679,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ソリ=ポンペイオポリス", "description": "メルシンのメジトリにあるソリ=ポンペイオポリス:列柱街路、古代の港、ソリの丘、「ソレシズム」の由来。歴史、発掘、見学のヒント。", "url": "https://anatoliaguides.com/ja/soli-pompeiopolis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pompeiopolis_Vue_g%C3%A9n%C3%A9rale_de_la_colonnade_-_Laborde_L%C3%A9on_Emmanuel_Simon_Joseph_-_1838.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.72, "longitude": 34.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "メルシンのどこにソリ=ポンペイオポリスはありますか", "acceptedAnswer": {"@type": "Answer", "text": "メジトリ区のヴィランシェヒル地区にあり、メルシン中心部から約10~11km、海岸の近くで、住宅地に囲まれています。"}}, {"@type": "Question", "name": "列柱街路はいつ建てられましたか", "acceptedAnswer": {"@type": "Answer", "text": "主要な段階は紀元後2世紀に形づくられ、おそらくハドリアヌスの時代で、その後の段階は3世紀まで続きました。最初期の段階は紀元前1世紀、ポンペイウスの時代にさかのぼるという説もあります。"}}, {"@type": "Question", "name": "円柱は何本残っていますか", "acceptedAnswer": {"@type": "Answer", "text": "元の配置には約200本の円柱があったと推定されています。現在立っている本数は、資料により33~42本とされ、19世紀にボーフォートは44本を数えました。"}}, {"@type": "Question", "name": "入場料はかかりますか", "acceptedAnswer": {"@type": "Answer", "text": "公式の資料には、現在の料金や開館時間は見つかりませんでした。訪れる前に、メジトリ市またはメルシン県文化観光局にお尋ねになることをおすすめします。"}}, {"@type": "Question", "name": "なぜポンペイオポリスと呼ばれるのですか", "acceptedAnswer": {"@type": "Answer", "text": "紀元前67年にキリキアの海賊を破ったローマの将軍ポンペイウスが、降伏した者の一部をソリに住まわせました。都市はその後、「ポンペイウスの都市」を意味するポンペイオポリスと呼ばれました。"}}, {"@type": "Question", "name": "「ソレシズム」は本当にソリに由来するのですか", "acceptedAnswer": {"@type": "Answer", "text": "古代の伝承ではそうされています。ソリのギリシア人がアッティカ方言を崩したというものです。現代の言語学者はこの説明を確実とはみなしていませんが、都市の名は今もこの言葉と結びつけられています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">悪い文法を表す言葉を生んだ港</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">伝承は、ソリの創建を紀元前8~7世紀とし、ロドス島のリンドスとアルゴスからの入植者によるものとしています。都市は、現在ソリの丘と呼ばれる場所から発展し、発掘では伝承の創建年代よりはるかに古い居住層が見つかっています。ソリはペルシア支配下、その後マケドニアとセレウコス朝の支配下でも存続し、紀元前5世紀には独自の名で貨幣の鋳造を始めました。</p>
-        <p class="text-slateink leading-relaxed ">紀元前1世紀には、アルメニア王ティグラネスの略奪で都市は弱体化しました。キリキアの海賊を破ったローマの将軍ポンペイウスは、降伏した者の一部をソリに住まわせ、都市は彼にちなんでポンペイオポリスと改名されました。ハドリアヌスは紀元後130年頃の訪問時に港の費用を出したと記録されており、現在見られる街路と港の配置は、主にこのローマ時代の再興を反映しています。</p>
-        <p class="text-slateink leading-relaxed ">司教座でもあった都市は、6世紀の大地震で大きな被害を受け、7世紀にはアラブの襲撃を受けました。その後、恒久的に再び人が住むことはなく、19世紀にメルシンが発展すると、ソリの石材は新しい建物に再利用されました。現在の遺跡の名前ヴィランシェヒルは、「廃墟の都市」を意味します。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">伝承は、ソリの創建を紀元前8~7世紀とし、ロドス島のリンドスとアルゴスからの入植者によるものとしています。都市は、現在ソリの丘と呼ばれる場所から発展し、発掘では伝承の創建年代よりはるかに古い居住層が見つかっています。ソリはペルシア支配下、その後マケドニアとセレウコス朝の支配下でも存続し、紀元前5世紀には独自の名で貨幣の鋳造を始めました。</p>
+        <p class="text-slateink leading-relaxed  ">紀元前1世紀には、アルメニア王ティグラネスの略奪で都市は弱体化しました。キリキアの海賊を破ったローマの将軍ポンペイウスは、降伏した者の一部をソリに住まわせ、都市は彼にちなんでポンペイオポリスと改名されました。ハドリアヌスは紀元後130年頃の訪問時に港の費用を出したと記録されており、現在見られる街路と港の配置は、主にこのローマ時代の再興を反映しています。</p>
+        <p class="text-slateink leading-relaxed  m-ek">司教座でもあった都市は、6世紀の大地震で大きな被害を受け、7世紀にはアラブの襲撃を受けました。その後、恒久的に再び人が住むことはなく、19世紀にメルシンが発展すると、ソリの石材は新しい建物に再利用されました。現在の遺跡の名前ヴィランシェヒルは、「廃墟の都市」を意味します。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="early" class="filter-btn">初期と古典期</button><button type="button" data-val="roman" class="filter-btn">ヘレニズムとローマ</button><button type="button" data-val="later" class="filter-btn">古代末期と現在</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前8~7世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">丘の上の入植者</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="civic" class="filter-btn">都市の建造物</button><button type="button" data-val="harbour" class="filter-btn">港</button><button type="button" data-val="early" class="filter-btn">初期の層と墓</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sutunlu-cadde" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -293,7 +311,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">彫像を支えた円柱</h2>
         <p class="text-stone-300 leading-relaxed">ソリの列柱を際立たせているのは、コリント式の柱頭の細部です。いくつかには神々や女神の像が付いており、柱身には、彫像が立つ、突き出た持ち送り(コンソール)が取り付けられていました。</p><p class="text-stone-300 leading-relaxed">持ち送りの碑文には、皇帝、高官、都市の富裕な市民の名が記されています。この街路は単なる通路ではなく、都市が自らを示す、屋外のギャラリーだったのです。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">像のある柱頭</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">約70の柱頭のうち、17にはアテナ、ヘラクレス、セラピス、ディオスクロイなど神々の像があります。</p>
@@ -313,11 +331,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">言葉が乱れた都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">古代の記述によれば、ソリに入植したギリシア人は故郷から遠く離れるうちに、ギリシア語が崩れてしまいました。まずい話し方は「ソリ人のように話す」と呼ばれるようになり、言葉の誤りを意味する「ソレシズム」は、この都市の名に由来するといわれました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">後にポンペイウスが都市を再建し、自分の名を与えました。ローマ時代には、港へ下る列柱街路沿いの建物が、この都市をキリキアで好まれる港の一つにしました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">皮肉は明らかです。言葉の誤りで記憶された都市から、そうした誤りを指す名前が、多くの言語へと広まったのです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">古代の記述によれば、ソリに入植したギリシア人は故郷から遠く離れるうちに、ギリシア語が崩れてしまいました。まずい話し方は「ソリ人のように話す」と呼ばれるようになり、言葉の誤りを意味する「ソレシズム」は、この都市の名に由来するといわれました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">後にポンペイウスが都市を再建し、自分の名を与えました。ローマ時代には、港へ下る列柱街路沿いの建物が、この都市をキリキアで好まれる港の一つにしました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">皮肉は明らかです。言葉の誤りで記憶された都市から、そうした誤りを指す名前が、多くの言語へと広まったのです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_aratos_nk0qbc" alt="アラトス" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">アラトス</h3>
@@ -334,7 +353,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ソリ=ポンペイオポリスについての学術論文と報道を選んで紹介します。要約は概要をつかむためのものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/316007" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">列柱と港</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Yeni Araştırmaların Işığında Soloi-Pompeiopolis Liman Caddesi</h3>
@@ -445,10 +464,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">メルシン(市中心部)</td><td class="px-5 py-2.5 text-slateink">~10~11 km</td><td class="px-5 py-2.5 text-slateink">~20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">メジトリ(中心部)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">タルスス</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">クズカレシ(コリコス)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アダナ・シャキルパシャ空港</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ソリ+メルシン市内</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中に列柱街路を見て、午後はメルシン博物館と歴史地区へ。最後に海沿いを散策します。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ソリ+キリキア海岸</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ソリの後、海岸道路をクズカレシとコリコスへ向かいます。帰りには、エライウサ・セバステなど、ほかのキリキアの都市に立ち寄れます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">メルシン中心部からヴィランシェヒル方面へ、市内バスとドルムシュ(乗り合いミニバス)が走っています。路線と時刻表はよく変わるので、最新の路線はメルシン大都市圏自治体でご確認ください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡は屋外で日陰が少ないので、夏は早朝か夕方遅くに訪れましょう。発掘シーズン中は、作業中の区域には立ち入らないでください。</p></div>
         </div>
@@ -533,6 +552,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -540,7 +563,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

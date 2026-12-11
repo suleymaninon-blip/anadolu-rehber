@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アンカラ城", "description": "アンカラ城：ローマ、ビザンツ、セルジューク、オスマンの痕跡を残す内城壁と外城壁、アッカレ、アラエッディン・モスク、城内の路地を紹介します。", "url": "https://anatoliaguides.com/ja/ankara-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Castillo_de_Ankara%2C_Ankara%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_04.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Ankara", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.9418, "longitude": 32.8639}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "アンカラ城の入場料はいくらですか。", "acceptedAnswer": {"@type": "Answer", "text": "かかりません。城の門にチケット売り場はなく、路地は一日中見学できます。塔や城壁の上については、自治体が発表する時間に従ってください。"}}, {"@type": "Question", "name": "アンカラ城の見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "城内の路地、アッカレ、アラエッディン・モスクを見るには、1〜2時間あれば十分です。"}}, {"@type": "Question", "name": "アンカラ城を築いたのは誰ですか。", "acceptedAnswer": {"@type": "Answer", "text": "特定の建設者はいません。現在見られる二本の城壁は大部分が7世紀のビザンツ時代のもので、セルジューク、イルハン朝、オスマンの修復を経て今の姿になりました。外側の城壁をコンスタンス2世と結びつける見方もありますが、確かではありません。"}}, {"@type": "Question", "name": "アッカレとは何ですか。", "acceptedAnswer": {"@type": "Answer", "text": "アッカレは、アンカラ城内で最も高い塔です。資料では、ビザンツ時代の中核に、1249年頃のセルジューク時代の増築が加わったと説明されています。"}}, {"@type": "Question", "name": "城に上る最も簡単な方法は何ですか。", "acceptedAnswer": {"@type": "Answer", "text": "地下鉄でウルスまで行き、アナファルタラル通りを約15分歩くのが最も簡単です。車で行く場合は、城の周辺の駐車場が限られていることにご注意ください。"}}, {"@type": "Question", "name": "城の近くには、ほかにどんな場所がありますか。", "acceptedAnswer": {"@type": "Answer", "text": "坂を下るとアナトリア文明博物館があり、ウルス周辺にはローマ浴場とアウグストゥス神殿、少し先にはハジュ・バイラム・モスクがあります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">城の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">石の上に石を重ねた都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">アンカラの歴史上の役割は、この都市に名を与えた丘の、天然の守りやすさから生まれました。ガラティア人のテクトサゲス族が住みついたのち、アンキュラとして知られたこの都市は、紀元前25年にローマのガラティア属州の州都となりました。ただし、現在見られる城壁がいつ築かれたかははっきりせず、研究者は、現存する二本の城壁の線を7世紀、622年頃のペルシアの攻撃以後と考えています。</p>
-        <p class="text-slateink leading-relaxed ">城壁は一つの時代の仕事ではありません。ビザンツ皇帝たちがアラブの襲来に備えて城を強化するなか、ミカエル3世の治世の碑文には、紀元後859年の城壁の修復が記されています。アンカラは1073年にセルジューク朝の手に落ち、1101年に十字軍に奪われ、1227年に再びセルジューク朝のものとなりました。その後、イルハン朝、オスマン、19世紀の修復によって、城の姿が新しくなりました。</p>
-        <p class="text-slateink leading-relaxed ">城の最も目を引く特徴は、城壁に組み込まれた再利用の石材です。碑文の刻まれたローマ時代のブロック、石棺の破片、彫刻のあるレリーフが石積みにはめ込まれています。そのためこの城は、要塞であると同時に、アンカラの前の時代を伝える野外博物館でもあります。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">アンカラの歴史上の役割は、この都市に名を与えた丘の、天然の守りやすさから生まれました。ガラティア人のテクトサゲス族が住みついたのち、アンキュラとして知られたこの都市は、紀元前25年にローマのガラティア属州の州都となりました。ただし、現在見られる城壁がいつ築かれたかははっきりせず、研究者は、現存する二本の城壁の線を7世紀、622年頃のペルシアの攻撃以後と考えています。</p>
+        <p class="text-slateink leading-relaxed  ">城壁は一つの時代の仕事ではありません。ビザンツ皇帝たちがアラブの襲来に備えて城を強化するなか、ミカエル3世の治世の碑文には、紀元後859年の城壁の修復が記されています。アンカラは1073年にセルジューク朝の手に落ち、1101年に十字軍に奪われ、1227年に再びセルジューク朝のものとなりました。その後、イルハン朝、オスマン、19世紀の修復によって、城の姿が新しくなりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">城の最も目を引く特徴は、城壁に組み込まれた再利用の石材です。碑文の刻まれたローマ時代のブロック、石棺の破片、彫刻のあるレリーフが石積みにはめ込まれています。そのためこの城は、要塞であると同時に、アンカラの前の時代を伝える野外博物館でもあります。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="antique" class="filter-btn">ガラティアとローマ</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="turkish" class="filter-btn">セルジューク、イルハン朝、オスマン</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antique" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前3世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ガラティア人がアンキュラに定住</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="defence" class="filter-btn">城壁と塔</button><button type="button" data-val="inside" class="filter-btn">城の内部</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="defence" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Ankara_Castle_walls.JPG?width=1920" data-cap="内城壁と外城壁" aria-label="写真を拡大: 内城壁と外城壁"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ankara_Castle_walls.JPG?width=800" alt="内城壁と外城壁" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">城壁に埋もれた博物館：再利用された石</h2>
         <p class="text-stone-300 leading-relaxed">アンカラ城の城壁は、何世紀にもわたって、前の時代の建物から取り出した石で積まれてきました。城壁をよく見ることは、ローマ都市の断片を読み取ることでもあります。</p><p class="text-stone-300 leading-relaxed">研究者のセルマン・オウザン・ウナルは、アンカラの城壁に再利用された石材（スポリア）についての論文で、城門のまわりのブロックを出発点に、これらの石材が実用的な意味と象徴的な意味の両方をもっていたと論じています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">ヘルメス柱のレリーフ</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">正門の脇の南側の幕壁には、ライオンの頭を持つ男を表した四本のヘルメス柱が横倒しになっています。この人物は、ネメアのライオンを持つヘラクレスではないかと研究者は指摘しています。</p>
@@ -415,7 +435,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">四つの文明の城</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">アンカラ城の石には、ローマ、ビザンツ、セルジューク、オスマンと、次々に続いた文明の痕跡が刻まれています。城は荒廃するたびに次の時代に修復され、その多くは前の時代の石が使われました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">城でいちばん高い塔には、ビザンツの財宝が隠されているという話があります。セルジュークの人々はそれを探し、オスマンの人々は杭で掘りましたが、誰も見つけられなかったといいます。これは民間伝承であり、文書の裏づけはありません。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">けれども、本当の宝は石そのものなのかもしれません。四つの文明が分かち合った一つの城なのですから。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">アンカラ城の石には、ローマ、ビザンツ、セルジューク、オスマンと、次々に続いた文明の痕跡が刻まれています。城は荒廃するたびに次の時代に修復され、その多くは前の時代の石が使われました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">城でいちばん高い塔には、ビザンツの財宝が隠されているという話があります。セルジュークの人々はそれを探し、オスマンの人々は杭で掘りましたが、誰も見つけられなかったといいます。これは民間伝承であり、文書の裏づけはありません。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">けれども、本当の宝は石そのものなのかもしれません。四つの文明が分かち合った一つの城なのですから。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -426,7 +447,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">このページの情報は、次の学術的な資料と公的な資料に基づいています。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://medievalblackseaproject.princeton.edu/?p=1750" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">再利用された石材</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Spolia at Ankara Castle</h3>
@@ -531,10 +552,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ウルス広場（ウルス地下鉄駅）</td><td class="px-5 py-2.5 text-slateink">約1 km</td><td class="px-5 py-2.5 text-slateink">徒歩約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">クズライ (Kızılay)</td><td class="px-5 py-2.5 text-slateink">約3 km</td><td class="px-5 py-2.5 text-slateink">車で約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アナトリア文明博物館</td><td class="px-5 py-2.5 text-slateink">約0.5 km</td><td class="px-5 py-2.5 text-slateink">徒歩約7分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アヌトカビル（アタテュルク廟）</td><td class="px-5 py-2.5 text-slateink">約4 km</td><td class="px-5 py-2.5 text-slateink">車で約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンカラ・エセンボア空港</td><td class="px-5 py-2.5 text-slateink">約30 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">半日：城と博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にパルマク門から入り、アッカレとアラエッディン・モスクまで歩きます。午後はアナトリア文明博物館へ下ります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">一日：ウルスから城へ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ウルス広場から出発し、ローマ浴場とアウグストゥス神殿を見たあと、城に上って城壁から夕日を眺めます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">クズライ＝バトゥケント線の地下鉄でウルス駅まで行き、アナファルタラル通りを約15分歩くと城に着きます。ほとんどのバスもウルスに停まります。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">通りは石畳で傾斜があるため、歩きやすい靴で行ってください。城壁の縁や塔の柵を越えないようにしてください。夕日を見るなら、夕方近くがおすすめです。</p></div>
         </div>
@@ -619,6 +640,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -626,7 +651,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

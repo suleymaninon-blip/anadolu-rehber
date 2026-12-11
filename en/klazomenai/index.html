@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Klazomenai", "description": "Klazomenai guide: Anaxagoras' city, Limantepe, Karantina Island, a 6th-century olive oil workshop and painted sarcophagi; free entry, hours and getting to Urla.", "url": "https://anatoliaguides.com/en/klazomenai/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Limantepe.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.45, "longitude": 26.8}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Klazomenai?", "acceptedAnswer": {"@type": "Answer", "text": "In the Urla district of İzmir, in the İskele neighbourhood. It is about 45 km from central İzmir and about 5 km from Urla town centre."}}, {"@type": "Question", "name": "Is entry free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. According to Ministry of Culture and Tourism records, entry to Klazomenai is free for both Turkish citizens and foreign visitors."}}, {"@type": "Question", "name": "What are the opening hours?", "acceptedAnswer": {"@type": "Answer", "text": "In summer (1 April – 1 October) it is open 08:30–19:00 and in winter (1 October – 1 April) 08:30–17:30. Access to some areas may be restricted because of excavation work."}}, {"@type": "Question", "name": "Why is Klazomenai famous?", "acceptedAnswer": {"@type": "Answer", "text": "It was one of the twelve Ionian cities, the birthplace of the philosopher Anaxagoras, and known for its painted terracotta sarcophagi and its 6th-century olive oil workshop."}}, {"@type": "Question", "name": "Can you visit Karantina Island?", "acceptedAnswer": {"@type": "Answer", "text": "The island is where the Urla Bone Hospital stands today and holds part of the ancient city. KÜRE Encyclopedia lists Karantina Island among the areas that can be visited; it is wise to ask the İzmir Museum for the current situation before you go."}}, {"@type": "Question", "name": "Are the excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Excavations have run regularly since the 1980s and have been led by Prof. Yaşar Ersoy since 2007."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">From shore to island, from mound to city</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Klazomenai never stayed in one place. Its story begins around 4000 BC with a Chalcolithic settlement on the mound of Limantepe, now inside Urla İskele, and with some interruptions it continues into the Classical period. In the Early Bronze Age a walled town stood here; once the Ionians settled the Aegean coast, the same site re-emerged as one of the twelve Ionian cities.</p>
-        <p class="text-slateink leading-relaxed ">The 6th century BC was Klazomenai&#39;s high point. It was among the first cities to strike silver coinage, known for its banded amphorae and painted terracotta sarcophagi, and a large rock-cut olive oil workshop shows production growing beyond local needs into export. After Persian rule and the Ionian Revolt of the early 5th century BC, the population left the mainland for Karantina Island, not far from the shore.</p>
-        <p class="text-slateink leading-relaxed ">Pausanias writes that Alexander later had a mole built between the mainland and the island, turning the city into a peninsula. A grid-planned settlement called Khyton, founded on the mainland in the early 4th century BC, was abandoned around 350 BC; under Rome Klazomenai lived on as a trading city of the province of Asia, exempt from taxation. Because the ancient city lies under and around modern Urla, the site is experienced less as a fenced ruin than as an open archaeological landscape.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Klazomenai never stayed in one place. Its story begins around 4000 BC with a Chalcolithic settlement on the mound of Limantepe, now inside Urla İskele, and with some interruptions it continues into the Classical period. In the Early Bronze Age a walled town stood here; once the Ionians settled the Aegean coast, the same site re-emerged as one of the twelve Ionian cities.</p>
+        <p class="text-slateink leading-relaxed  ">The 6th century BC was Klazomenai&#39;s high point. It was among the first cities to strike silver coinage, known for its banded amphorae and painted terracotta sarcophagi, and a large rock-cut olive oil workshop shows production growing beyond local needs into export. After Persian rule and the Ionian Revolt of the early 5th century BC, the population left the mainland for Karantina Island, not far from the shore.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Pausanias writes that Alexander later had a mole built between the mainland and the island, turning the city into a peninsula. A grid-planned settlement called Khyton, founded on the mainland in the early 4th century BC, was abandoned around 350 BC; under Rome Klazomenai lived on as a trading city of the province of Asia, exempt from taxation. Because the ancient city lies under and around modern Urla, the site is experienced less as a fenced ruin than as an open archaeological landscape.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -163,7 +181,7 @@
           <button type="button" data-val="prehistoric" class="filter-btn">Prehistoric</button><button type="button" data-val="archaic" class="filter-btn">Archaic</button><button type="button" data-val="classical" class="filter-btn">Classical &amp; Later</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="prehistoric" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">~4000 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">First settlement at Limantepe</h3>
@@ -216,7 +234,7 @@
         <button type="button" data-val="prehistoric" class="filter-btn">Prehistoric</button><button type="button" data-val="city" class="filter-btn">Archaic &amp; Classical City</button><button type="button" data-val="burial" class="filter-btn">Necropolis</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-limantepe" data-group="prehistoric" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Limantepe.jpg?width=1920" data-cap="Limantepe" aria-label="Enlarge photo: Limantepe"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Limantepe.jpg?width=800" alt="Limantepe" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -296,7 +314,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">From sarcophagi to amphorae: the workshops of Klazomenai</h2>
         <p class="text-stone-300 leading-relaxed">Klazomenai&#39;s fame in the ancient world rested not only on its history but on its workshops. The city&#39;s potters made banded amphorae, some decorated with friezes of birds and animals. Excavation director Yaşar Ersoy says the pottery found here reflects the city&#39;s trading activity from the 7th to the early 6th century BC.</p><p class="text-stone-300 leading-relaxed">The painted terracotta sarcophagi made from the middle of the 6th century BC count among the best examples of Archaic Ionian painting. Many combine black-figure and red-figure techniques, with scenes of war, hunting, chariot racing and geometric ornament.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Banded amphorae</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Klazomenai&#39;s banded amphorae are one of the clearest signs of the city&#39;s role in trade. The city also took part in founding the trading post of Naukratis in Egypt.</p>
@@ -316,11 +334,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City Where Reason Was Born</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anaxagoras was born in Klazomenai, and he said: &#39;The sun is a mass of fiery rock, not a god.&#39;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Athens put him on trial for these words. Pericles was his friend and saved his life, but he had to go into exile.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">As the story goes, when he lay dying his students asked: &#39;Don&#39;t you miss your homeland, Klazomenai?&#39; He laughed: &#39;No. The road to the heavens passes through everywhere.&#39;</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anaxagoras was born in Klazomenai, and he said: &#39;The sun is a mass of fiery rock, not a god.&#39;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Athens put him on trial for these words. Pericles was his friend and saved his life, but he had to go into exile.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">As the story goes, when he lay dying his students asked: &#39;Don&#39;t you miss your homeland, Klazomenai?&#39; He laughed: &#39;No. The road to the heavens passes through everywhere.&#39;</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_anaksagoras_xugbep" alt="Anaxagoras" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Anaxagoras</h3>
@@ -337,7 +356,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of an encyclopedia entry, ministry records, an excavation report, a doctoral thesis and ancient texts on Klazomenai; most are in Turkish or English.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://kureansiklopedi.com/tr/detay/klazomenai-orenyeri-02e3b" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Encyclopedia</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Klazomenai Örenyeri</h3>
@@ -448,10 +467,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Urla town centre</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~8 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Teos / Sığacık</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çeşme</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central İzmir (Konak)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~55 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Klazomenai + Urla town</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at Limantepe and the olive oil workshop. Have fish for lunch at İskele, then visit Urla&#39;s stone houses and wineries in the afternoon.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Klazomenai + Teos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start with one of the twelve Ionian cities at Klazomenai, then head towards Sığacık to see the Temple of Dionysos at Teos. Together they make a one-day tour of the Ionian cities.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regular buses and dolmuşes run from İzmir to Urla; from Urla town centre you can take a taxi or short local transport to İskele. By car, take the İzmir–Çeşme road to Urla and drive down to İskele.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The site is open and has very little shade in summer, so come in the morning or late afternoon and bring water, a hat and comfortable shoes. Add the İzmir Archaeological Museum to your plans for sarcophagi and other small finds.</p></div>
         </div>
@@ -536,6 +555,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -543,7 +566,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アラバンダ", "description": "アイドゥン県チネのアラバンダを紹介。アポロン・イソティモス神殿、劇場、評議会議場、ドーリス式神殿、城壁、発掘史、無料入場、アクセス情報まで。", "url": "https://anatoliaguides.com/ja/alabanda/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Doric_Temple_of_Zeus_Chrysaoreus%2C_built_in_the_3rd_century_BC%2C_Alabanda%2C_Caria%2C_Turkey_%2816871805689%29.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.63, "longitude": 28.17}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市アラバンダはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "アイドゥン県チネ郡から約7 km、ドアンユルト村のアラプヒサル地区にあります。幹線道路から茶色の観光標識をたどると着きます。"}}, {"@type": "Question", "name": "入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。文化観光省のTurkishMuseumsポータルによれば、すべての来訪者が無料で入場できます。"}}, {"@type": "Question", "name": "開場時間を教えてください。", "acceptedAnswer": {"@type": "Answer", "text": "ポータルでは毎日8:30〜17:30（チケット売り場は17:00まで）、省のパンフレットでは夏季9:00〜19:00とされています。訪問前に muze.gov.tr でご確認ください。"}}, {"@type": "Question", "name": "アラバンダでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "主な見どころは、アポロン・イソティモス神殿、ドーリス式神殿、ヘレニズム時代の劇場、評議会議場、浴場、城壁、約500基の石棺がある墓地です。"}}, {"@type": "Question", "name": "今も発掘は続いていますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。1904〜1905年のハリル・エデム・ベイの発掘のあと、さまざまな調査隊が作業を続け、2015年からはアリ・ヤルチュン・タヴクチュ率いる調査隊が発掘しています。2021年には皇帝ハドリアヌスの像の断片が見つかりました。"}}, {"@type": "Question", "name": "アラバンダという名前にはどんな意味がありますか。", "acceptedAnswer": {"@type": "Answer", "text": "建国伝説によれば、カリア語でalaは「馬」、bandaは「競走または勝利」を意味し、名前はおよそ「馬の勝利」という意味になります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">馬と建築家の都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">アラバンダの名はヒッタイトの文書にワリワンダとして初めて現れますが、現在見られる都市は紀元前4世紀から形づくられました。建国伝説によれば、名はカリア語のala（馬）とbanda（競走、勝利）に由来します。マルシュアス川（チネ川）の西の丘陵地にあり、肥沃な土地、鉱山、交易路に恵まれて、カリア内陸有数の集落となりました。</p>
-        <p class="text-slateink leading-relaxed ">ヘレニズム時代後期にはセレウコス朝の支配下に入り、一時期アンティオケイアと呼ばれました。紀元前188年のアパメイアの和約でロドス島に与えられ、紀元前167年に自由を取り戻しました。ローマのアジア属州に組み込まれると、アラバンダは巡回裁判が開かれる「コンウェントゥス」の中心地となり、古代の著述家はその富と安楽な暮らしぶりを記しています。</p>
-        <p class="text-slateink leading-relaxed ">キリスト教の時代には、アフロディシアスの管轄下にある司教座が置かれました。ヘレニズム時代の城壁、神殿、評議会議場、劇場は、現在約500ヘクタールにわたって点在し、静けさとオリーブ畑に囲まれた環境は、人混みから離れて古代都市を味わわせてくれます。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">アラバンダの名はヒッタイトの文書にワリワンダとして初めて現れますが、現在見られる都市は紀元前4世紀から形づくられました。建国伝説によれば、名はカリア語のala（馬）とbanda（競走、勝利）に由来します。マルシュアス川（チネ川）の西の丘陵地にあり、肥沃な土地、鉱山、交易路に恵まれて、カリア内陸有数の集落となりました。</p>
+        <p class="text-slateink leading-relaxed  ">ヘレニズム時代後期にはセレウコス朝の支配下に入り、一時期アンティオケイアと呼ばれました。紀元前188年のアパメイアの和約でロドス島に与えられ、紀元前167年に自由を取り戻しました。ローマのアジア属州に組み込まれると、アラバンダは巡回裁判が開かれる「コンウェントゥス」の中心地となり、古代の著述家はその富と安楽な暮らしぶりを記しています。</p>
+        <p class="text-slateink leading-relaxed  m-ek">キリスト教の時代には、アフロディシアスの管轄下にある司教座が置かれました。ヘレニズム時代の城壁、神殿、評議会議場、劇場は、現在約500ヘクタールにわたって点在し、静けさとオリーブ畑に囲まれた環境は、人混みから離れて古代都市を味わわせてくれます。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">初期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代以降</button><button type="button" data-val="modern" class="filter-btn">発掘調査</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ヒッタイト時代</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ワリワンダ</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="civic" class="filter-btn">公共施設</button><button type="button" data-val="life" class="filter-btn">娯楽と暮らし</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-apollon" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -375,6 +393,8 @@
           <a href="#m-surlar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（5）</button>
+      </div>
     </div>
   </section>
 
@@ -386,7 +406,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">カリアの建築家の都</h2>
         <p class="text-stone-300 leading-relaxed">アラバンダの建物群は、カリア内陸でドーリス式とイオニア式を並べて見られる数少ない例です。一方の斜面には紀元前4世紀のドーリス式神殿、すぐ近くには紀元前2世紀のイオニア式のアポロン神殿があります。この組み合わせから、都市が何世紀にもわたって変化していった様子が読み取れます。</p><p class="text-stone-300 leading-relaxed">ほぼ完全に残る評議会議場は、市民生活を思い起こさせます。入場無料で訪れる人も少ないアラバンダは、古代都市を自分のペースで探索したい人に最適です。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">一つの丘に二つの様式</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">アルテミスのドーリス式神殿とアポロン・イソティモスのイオニア式神殿を、同じ都市で見比べられます。</p>
@@ -406,7 +426,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">アラバンダの名の由来</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">アラバンダの名は伝説に由来します。「ala」はカリア語で馬、「banda」は競走または勝利を意味します。都市の創設者が戦いで馬上から勇敢に戦ったため、神々がこの名を与えたと伝えられています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">アラバンダはサソリでも知られていました。古代の著述家は「アラバンダの家のようにサソリだらけ」という言い回しを使いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">今日では、オリーブ畑と麦畑のなかに、神殿、劇場、評議会議場の遺構が立っています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">アラバンダの名は伝説に由来します。「ala」はカリア語で馬、「banda」は競走または勝利を意味します。都市の創設者が戦いで馬上から勇敢に戦ったため、神々がこの名を与えたと伝えられています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">アラバンダはサソリでも知られていました。古代の著述家は「アラバンダの家のようにサソリだらけ」という言い回しを使いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">今日では、オリーブ畑と麦畑のなかに、神殿、劇場、評議会議場の遺構が立っています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -417,7 +438,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">アラバンダに関する文化観光省のページとトルコ語の学術論文です。発掘の進展に伴い、情報が更新されることがあります。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/1982-aydin-alabanda-archeological-site/1982/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式情報</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aydın Alabanda Archaeological Site</h3>
@@ -522,10 +543,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チネ中心部</td><td class="px-5 py-2.5 text-slateink">約7 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アイドゥン中心部</td><td class="px-5 py-2.5 text-slateink">約65 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アフロディシアス（カラジャス）</td><td class="px-5 py-2.5 text-slateink">約60 km</td><td class="px-5 py-2.5 text-slateink">約1時間10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ミラス</td><td class="px-5 py-2.5 text-slateink">約70 km</td><td class="px-5 py-2.5 text-slateink">約1時間10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デニズリ・チャルダク空港</td><td class="px-5 py-2.5 text-slateink">約150 km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">約150 km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アラバンダ＋チネ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前に遺跡を見学し、午後はチネで郷土料理を味わいます。日帰りに適した短いコースです。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アラバンダ＋アフロディシアス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">カリア内陸の二大都市を、アラバンダからアフロディシアスへ車で移動して同じ日に訪れます。距離があるため、早めの出発をおすすめします。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アイドゥンからチネまではミニバスやバスが運行しています。チネからドアンユルトまではタクシーか自家用車で行きます。公共交通機関は限られているため、車をおすすめします。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は日陰が少ないため、早めに訪れ、帽子と水を用意してください。範囲が広く、足場の悪い場所もあるので、歩きやすい靴で行きましょう。</p></div>
         </div>
@@ -610,6 +631,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -617,7 +642,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

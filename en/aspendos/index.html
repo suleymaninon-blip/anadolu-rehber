@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Aspendos", "description": "Aspendos guide: the best-preserved Roman theatre in the world, the siphon aqueduct, the city's history, current admission fees, opening hours and transport.", "url": "https://anatoliaguides.com/en/aspendos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aspendos_Amphitheatre.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.94, "longitude": 31.17}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Aspendos?", "acceptedAnswer": {"@type": "Answer", "text": "In the Belkıs neighbourhood of Serik district, Antalya province. It is about 45 km from central Antalya and roughly 35 minutes by car from Antalya Airport."}}, {"@type": "Question", "name": "How much is the ticket, and is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Turkish citizens can enter with a MüzeKart. The ticket for foreign visitors is €15 (€16 from 1 April 2027). The Museum Pass The Mediterranean is also accepted."}}, {"@type": "Question", "name": "Are there still performances in the theatre?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The International Aspendos Opera and Ballet Festival, run by the Turkish State Opera and Ballet, has been held since 1994; its 33rd edition took place on 12–26 September 2026. Check the DOB website for the programme and tickets."}}, {"@type": "Question", "name": "How many people does the theatre seat?", "acceptedAnswer": {"@type": "Answer", "text": "Sources differ: scholarly estimates are around 7,000, while the Ministry gives about 15,000. The gap comes from different assumptions about how much bench space each spectator had."}}, {"@type": "Question", "name": "Is the aqueduct included in the ticket?", "acceptedAnswer": {"@type": "Answer", "text": "The aqueduct stands on the plain north of the acropolis and can be seen from outside free of charge. It is a few minutes by car from the theatre car park, or about 20 minutes on foot."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "An hour is enough for the theatre alone. Allow 2.5–3 hours if you also want to see the agora, basilica and monumental fountain on the acropolis and the aqueduct."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A trading city on a river</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Aspendos grew up on two hills overlooking the plain that the Köprüçay crosses on its way to the sea. Ancient writers credited its founding to settlers from Argos or to the seer Mopsus, while the city&#39;s own coins give its local name as Estvediya. Late Chalcolithic pottery found in recent excavations shows that people lived on the hill long before any of these stories.</p>
-        <p class="text-slateink leading-relaxed ">In antiquity the river was deep enough for ships to sail up to the city, linking Aspendos to Mediterranean trade in salt, olive oil, grain and its famous horses. In the mid-fifth century BC the Athenian general Kimon crushed a Persian fleet at the river mouth. When Alexander the Great arrived in 333 BC, the citizens bargained to avoid a garrison by offering silver and the horses they raised for the Persian king; when they broke the deal, Alexander marched back and imposed harsher terms.</p>
-        <p class="text-slateink leading-relaxed ">The city&#39;s golden age came in the second and third centuries AD, when the theatre, basilica, monumental fountain and aqueduct were built. Weakened by Arab raids in the seventh century, Aspendos revived under the Seljuks of Anatolia in the thirteenth century, who turned the theatre into a palace. That long afterlife is one of the main reasons the building has survived almost intact.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Aspendos grew up on two hills overlooking the plain that the Köprüçay crosses on its way to the sea. Ancient writers credited its founding to settlers from Argos or to the seer Mopsus, while the city&#39;s own coins give its local name as Estvediya. Late Chalcolithic pottery found in recent excavations shows that people lived on the hill long before any of these stories.</p>
+        <p class="text-slateink leading-relaxed  ">In antiquity the river was deep enough for ships to sail up to the city, linking Aspendos to Mediterranean trade in salt, olive oil, grain and its famous horses. In the mid-fifth century BC the Athenian general Kimon crushed a Persian fleet at the river mouth. When Alexander the Great arrived in 333 BC, the citizens bargained to avoid a garrison by offering silver and the horses they raised for the Persian king; when they broke the deal, Alexander marched back and imposed harsher terms.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The city&#39;s golden age came in the second and third centuries AD, when the theatre, basilica, monumental fountain and aqueduct were built. Weakened by Arab raids in the seventh century, Aspendos revived under the Seljuks of Anatolia in the thirteenth century, who turned the theatre into a palace. That long afterlife is one of the main reasons the building has survived almost intact.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Early Period</button><button type="button" data-val="classical" class="filter-btn">Classical &amp; Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="seljuk" class="filter-btn">Seljuk</button><button type="button" data-val="modern" class="filter-btn">Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Late Chalcolithic – Early Bronze Age</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">First traces on the hill</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="show" class="filter-btn">Performance</button><button type="button" data-val="civic" class="filter-btn">Civic</button><button type="button" data-val="water" class="filter-btn">Water Engineering</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="show" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Aspendos_Theatre_Scaenae_frons_whole_breadth_4777.jpg?width=1920" data-cap="The Theatre of Aspendos" aria-label="Enlarge photo: The Theatre of Aspendos"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aspendos_Theatre_Scaenae_frons_whole_breadth_4777.jpg?width=800" alt="The Theatre of Aspendos" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Zenon&#39;s theatre: why has it lasted so well?</h2>
         <p class="text-stone-300 leading-relaxed">Anatolia has dozens of Roman theatres, but very few still have a stage building standing almost to full height. At Aspendos that good fortune came from sound design combined with unbroken use. Zenon set the lower half of the seating on the natural slope and raised the upper half on solid vaults, joining stage building and auditorium into a single enclosed mass.</p><p class="text-stone-300 leading-relaxed">The building was never left empty for long. The Seljuks restored it as a palace, and later generations chose to keep it in use rather than strip it for stone. Twentieth-century repairs and the festival held since 1994 have given the theatre back its original purpose: audiences now listen to opera from seats laid down in the reign of Marcus Aurelius.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">A signed building</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Inscriptions on the stage building name the Curtius brothers who paid for it and the architect Zenon; knowing the designer of an ancient building this precisely is rare.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Stage That Never Falls Silent</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The acoustics of the Theatre of Aspendos are the stuff of legend: it is said that a whisper at the centre of the stage carries all the way to the top row. No one quite knows how the architect Zenon captured that sound.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to one story, Zenon came second in a competition and, unable to bear the defeat, threw himself from the stage. When the king saw his theatre he was filled with regret, for it was far more beautiful than the winning work.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Another tale told in the region has the king promise his daughter to whoever builds the most useful work for the city; one man builds the aqueduct, Zenon the theatre. Whatever the truth, the stage has stood for nearly two thousand years and still fills with opera today.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The acoustics of the Theatre of Aspendos are the stuff of legend: it is said that a whisper at the centre of the stage carries all the way to the top row. No one quite knows how the architect Zenon captured that sound.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to one story, Zenon came second in a competition and, unable to bear the defeat, threw himself from the stage. When the king saw his theatre he was filled with regret, for it was far more beautiful than the winning work.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Another tale told in the region has the king promise his daughter to whoever builds the most useful work for the city; one man builds the aqueduct, Zenon the theatre. Whatever the truth, the stage has stood for nearly two thousand years and still fills with opera today.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Zenon</h3>
@@ -422,7 +443,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of publications by the excavation team, academic journals and ancient authors on Aspendos.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://aspendoskazisi.aku.edu.tr/en/tarihce/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aspendos: History and Research History</h3>
@@ -527,10 +548,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Serik centre</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Belek</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Perge</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Airport</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Antalya</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Side</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aspendos + Perge</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the theatre and aqueduct of Aspendos in the cool of the morning. On the way back towards Antalya in the afternoon, stop at Perge for its colonnaded streets and stadium.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aspendos + Köprülü Canyon</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the theatre and acropolis, see the Seljuk bridge at Belkıs. Then follow the Köprüçay valley north and end the day in Köprülü Canyon National Park.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Buses and minibuses from Antalya bus station heading for Manavgat or Alanya can drop you at the Aspendos junction on the D400; from there it is about 4 km to the site by taxi or on foot. A car or an organised tour is the easiest option.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The inside of the theatre gets very hot at midday, so come at opening time or late in the afternoon with a hat and water. On festival evenings the theatre may close early to daytime visitors; check hours in advance on performance days.</p></div>
         </div>
@@ -615,6 +636,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -622,7 +647,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

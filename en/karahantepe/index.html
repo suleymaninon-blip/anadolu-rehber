@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Karahantepe", "description": "Karahantepe, an 11,000-year-old site near Şanlıurfa: T-shaped pillars, carved human heads, Structure AB and the Taş Tepeler project. History, digs and visitor guide.", "url": "https://anatoliaguides.com/en/karahantepe/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karahantepe2.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Şanlıurfa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.0925, "longitude": 39.3036}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Karahantepe?", "acceptedAnswer": {"@type": "Answer", "text": "It lies about 50 kilometres south-east of Şanlıurfa city, on a limestone ridge inside Tek Tek Mountains National Park."}}, {"@type": "Question", "name": "How old is Karahantepe?", "acceptedAnswer": {"@type": "Answer", "text": "According to excavation director Necmi Karul, the settlement began around 9400 BC and lasted into the 8000s BC, so its history reaches back about 11,000 years."}}, {"@type": "Question", "name": "Is Karahantepe older than Göbeklitepe?", "acceptedAnswer": {"@type": "Answer", "text": "No; both belong to the same Pre-Pottery Neolithic age. There is no evidence that Karahantepe is older than Göbeklitepe."}}, {"@type": "Question", "name": "Is there an entry fee, and what are the opening hours?", "acceptedAnswer": {"@type": "Answer", "text": "Current fee information could not be confirmed. The Taş Tepeler site gives 08:30–19:00; confirm with the Şanlıurfa Archaeology Museum or muze.gov.tr before you go."}}, {"@type": "Question", "name": "What is Structure AB?", "acceptedAnswer": {"@type": "Answer", "text": "It is a space cut into bedrock, measuring 7 × 6 metres and 3.5 metres deep, with a human head on its long wall and ten pillars opposite. It is thought to have been used for rituals."}}, {"@type": "Question", "name": "How much time should I spend at Karahantepe?", "acceptedAnswer": {"@type": "Answer", "text": "One to two hours is enough for the walking route. Allow a full day if you want to see it on the same day as Göbeklitepe."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SETTLEMENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A monumental village built before farming</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Karahantepe lies inside Tek Tek Mountains National Park, on one of the heights of a limestone plateau between the Harran and Viranşehir plains. The site was discovered in 1997; international excavations, led on behalf of Istanbul University, have been under way since 2019. According to excavation director Necmi Karul, the settlement began around 9400 BC and lasted into the 8000s BC.</p>
-        <p class="text-slateink leading-relaxed ">The buildings are studied in three phases: round plans in the first, rectangles with rounded corners in the second, and true right-angled buildings in the last. Each phase includes both public buildings used by the community and dwellings. The surrounding limestone quarries supplied both the raw material and the building stone for the T-shaped pillars.</p>
-        <p class="text-slateink leading-relaxed ">Karahantepe is one of the core sites of the Taş Tepeler Project, which the Ministry of Culture and Tourism launched in 2021. Together with Göbeklitepe, the project aims to read about a dozen Neolithic settlements around Şanlıurfa as parts of one regional story.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Karahantepe lies inside Tek Tek Mountains National Park, on one of the heights of a limestone plateau between the Harran and Viranşehir plains. The site was discovered in 1997; international excavations, led on behalf of Istanbul University, have been under way since 2019. According to excavation director Necmi Karul, the settlement began around 9400 BC and lasted into the 8000s BC.</p>
+        <p class="text-slateink leading-relaxed  ">The buildings are studied in three phases: round plans in the first, rectangles with rounded corners in the second, and true right-angled buildings in the last. Each phase includes both public buildings used by the community and dwellings. The surrounding limestone quarries supplied both the raw material and the building stone for the T-shaped pillars.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Karahantepe is one of the core sites of the Taş Tepeler Project, which the Ministry of Culture and Tourism launched in 2021. Together with Göbeklitepe, the project aims to read about a dozen Neolithic settlements around Şanlıurfa as parts of one regional story.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="neolitik" class="filter-btn">Neolithic Period</button><button type="button" data-val="arastirma" class="filter-btn">Research History</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="neolitik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">~9400 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">First settlement</h3>
@@ -207,7 +225,7 @@
         <button type="button" data-val="yapilar" class="filter-btn">Structures</button><button type="button" data-val="buluntular" class="filter-btn">Finds</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ab-yapisi" data-group="yapilar" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Structure_AB%2C_Pillars_Shrine_with_Porthole_Window_to_AD_and_Carved_Head%2C_Karahantepe_%28Karahan_Tepe%29%2C_Turkey_%282%29.jpg?width=1920" data-cap="Structure AB" aria-label="Enlarge photo: Structure AB"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Structure_AB%2C_Pillars_Shrine_with_Porthole_Window_to_AD_and_Carved_Head%2C_Karahantepe_%28Karahan_Tepe%29%2C_Turkey_%282%29.jpg?width=800" alt="Structure AB" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -261,7 +279,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The monumental world of hunter-gatherers</h2>
         <p class="text-stone-300 leading-relaxed">Karahantepe shows that, at a time when farming and animal domestication had not yet spread widely, hunter-gatherers could build large and complex structures. The official excavation site describes the settlement under the heading &#39;the last hunter-gatherers&#39;.</p><p class="text-stone-300 leading-relaxed">The excavation team has also documented lines of stacked stones around the settlement that mark out hunting grounds and resemble fish scales from above. According to Karul, these layouts point to an advanced hunting technique in which deer were cornered and killed.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Structures cut into bedrock</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Spaces such as Structure AB were shaped by cutting directly into the bedrock.</p>
@@ -281,7 +299,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Göbeklitepe&#39;s Sibling</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Karahantepe is called the sibling of Göbeklitepe. It comes from the same age and the same hill country and is known for the same T-shaped pillars, but it has a face of its own.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">At Göbeklitepe the pillars are symbolic; at Karahantepe the human face and head stand out more. A head carved from bedrock brings a gaze buried for millennia back into the daylight.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">A saying goes around that &#39;Karahantepe is still speaking&#39;: the stones seem to want to tell something, but their language has not yet been fully deciphered.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Karahantepe is called the sibling of Göbeklitepe. It comes from the same age and the same hill country and is known for the same T-shaped pillars, but it has a face of its own.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">At Göbeklitepe the pillars are symbolic; at Karahantepe the human face and head stand out more. A head carved from bedrock brings a gaze buried for millennia back into the daylight.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">A saying goes around that &#39;Karahantepe is still speaking&#39;: the stones seem to want to tell something, but their language has not yet been fully deciphered.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -292,7 +311,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection from the excavation team&#39;s official site and publications; the summaries are for introduction only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://tastepeler.org/en/settlements/karahantepe" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation Site</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Karahantepe</h3>
@@ -397,10 +416,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa city centre</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Göbeklitepe</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa Archaeology Museum</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Harran</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa GAP Airport</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1.5 h</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A Stone Mounds day</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Göbeklitepe in the morning and go on to Karahantepe in the afternoon. The two sites can comfortably be seen in the same day.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Museum and site</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start at the Şanlıurfa Archaeology Museum to see the Karahantepe and Göbeklitepe finds, then visit the site the next day. That way you can connect the structures you see in the field with the finds.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Public transport does not go directly to the site; use a rental car, a taxi or a tour from Şanlıurfa.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The region is cold and windy in winter and very hot in summer. To tour the settlement, download the Taş Tepeler app via the QR code at the entrance; it presents the finds in order with audio commentary.</p></div>
         </div>
@@ -485,6 +504,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -492,7 +515,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

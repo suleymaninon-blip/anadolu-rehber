@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Kapadokya", "description": "Göreme Açık Hava Müzesi, peribacaları, Uçhisar, Zelve ve vadileriyle Kapadokya: tarihi, öne çıkan yerleri, güncel bilet ücretleri ve ziyaret saatleri.", "url": "https://anatoliaguides.com/kapadokya/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6reme%2C_Love_Valley%2C_fairy_chimneys_%2811894167096%29.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Nevşehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.6431, "longitude": 34.8289}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kapadokya'ya tek bir bilet var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Göreme Açık Hava Müzesi, Karanlık Kilise, Zelve-Paşabağları, Uçhisar Kalesi ve yeraltı şehirleri ayrı ayrı biletlidir. Yabancı ziyaretçiler için Nevşehir ve Aksaray'daki Bakanlık müzelerini 3 gün boyunca kapsayan Museum Pass Cappadocia (65 €) vardır; T.C. vatandaşları Bakanlığa bağlı yerlere MüzeKart ile girer."}}, {"@type": "Question", "name": "Karanlık Kilise Göreme biletine dahil mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Karanlık Kilise, Göreme Açık Hava Müzesi'nin içinde olmasına rağmen ayrıca ücretlendirilir; MüzeKart sahipleri burada indirimli bilet alır. Tokalı Kilise ise ana biletle gezilir."}}, {"@type": "Question", "name": "Kapadokya için kaç gün ayırmalıyım?", "acceptedAnswer": {"@type": "Answer", "text": "Başlıca ören yerleri ve bir vadi yürüyüşü için en az iki tam gün gerekir. Balon uçuşu, yeraltı şehri ve Ihlara Vadisi gibi daha uzak yerleri eklemek istiyorsanız üç-dört gün idealdir."}}, {"@type": "Question", "name": "Balon turuna çıkmak için en iyi mevsim hangisi?", "acceptedAnswer": {"@type": "Answer", "text": "Uçuşlar yıl boyunca yapılır, ancak rüzgâr ve görüşe bağlı olarak sık iptal edilir. Bahar ve sonbahar genellikle daha istikrarlıdır; kışın karlı manzara güzel ama iptal olasılığı yüksektir."}}, {"@type": "Question", "name": "Yeraltı şehirleri bu sayfaya dahil mi?", "acceptedAnswer": {"@type": "Answer", "text": "Kaymaklı ve Derinkuyu yeraltı şehirleri UNESCO alanının parçasıdır. Derinkuyu'yu ayrıntılarıyla ayrı sayfamızda anlatıyoruz; her iki yeraltı şehrinin de ayrı bileti vardır."}}, {"@type": "Question", "name": "Vadilerde yürümek ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Kızılçukur, Güllüdere, Güvercinlik ve Bağlıdere gibi vadilerdeki yürüyüş parkurları açık arazidir ve bilet gerektirmez. Bazı parkurlar işaretsiz olduğundan su, uygun ayakkabı ve çevrimdışı harita götürün."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BÖLGE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Kayanın içindeki dünya</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kapadokya bir kent değil, Orta Anadolu&#39;da Nevşehir, Kayseri, Aksaray ve Niğde arasında uzanan tarihî bir bölgedir. Adı, Pers kral yazıtlarında geçen Katpatuka&#39;dan gelir; bunun &#34;güzel atlar ülkesi&#34; anlamına geldiği sık söylenir, ancak bu yorum dilbilimciler arasında tartışmalıdır. UNESCO listesindeki çekirdek alan Göreme, Ürgüp, Avanos ve Uçhisar arasındaki vadilerdir; Kaymaklı ve Derinkuyu yeraltı şehirleri ile Karain, Karlık, Yeşilöz ve Soğanlı kaya yerleşimleri de mirasın parçasıdır.</p>
-        <p class="text-slateink leading-relaxed ">Bölgenin bugünkü yüzünü Bizans dönemi biçimlendirdi. 4. yüzyılda Kayseri piskoposu Büyük Basileios ve arkadaşlarının öğretileri manastır yaşamına yön verdi; sonraki yüzyıllarda keşişler, köylüler ve toprak sahipleri tüf kayalarına kiliseler, yemekhaneler, şaraphaneler ve evler oydu. 726–842 arasındaki ikonoklazma döneminde kiliseler yalnızca haç gibi sembollerle süslendi; bu dönemin ardından duvarlar zengin figürlü resimlerle kaplandı.</p>
-        <p class="text-slateink leading-relaxed ">1071&#39;den sonra bölge Selçuklu, ardından Osmanlı yönetimine geçti; Müslüman ve Rum Ortodoks topluluklar yüzyıllarca aynı vadilerde yaşadı. 1924 nüfus mübadelesiyle Rum nüfus bölgeden ayrıldı, erozyon nedeniyle tehlikeli hale gelen bazı kaya köyleri de 20. yüzyılın ortasında boşaltıldı. Bugün her biri ayrı biletle gezilen ören yerleri, serbestçe yürünebilen vadiler ve kaya otelleriyle Kapadokya, Türkiye&#39;nin en çok ziyaret edilen bölgelerinden biridir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kapadokya bir kent değil, Orta Anadolu&#39;da Nevşehir, Kayseri, Aksaray ve Niğde arasında uzanan tarihî bir bölgedir. Adı, Pers kral yazıtlarında geçen Katpatuka&#39;dan gelir; bunun &#34;güzel atlar ülkesi&#34; anlamına geldiği sık söylenir, ancak bu yorum dilbilimciler arasında tartışmalıdır. UNESCO listesindeki çekirdek alan Göreme, Ürgüp, Avanos ve Uçhisar arasındaki vadilerdir; Kaymaklı ve Derinkuyu yeraltı şehirleri ile Karain, Karlık, Yeşilöz ve Soğanlı kaya yerleşimleri de mirasın parçasıdır.</p>
+        <p class="text-slateink leading-relaxed  ">Bölgenin bugünkü yüzünü Bizans dönemi biçimlendirdi. 4. yüzyılda Kayseri piskoposu Büyük Basileios ve arkadaşlarının öğretileri manastır yaşamına yön verdi; sonraki yüzyıllarda keşişler, köylüler ve toprak sahipleri tüf kayalarına kiliseler, yemekhaneler, şaraphaneler ve evler oydu. 726–842 arasındaki ikonoklazma döneminde kiliseler yalnızca haç gibi sembollerle süslendi; bu dönemin ardından duvarlar zengin figürlü resimlerle kaplandı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">1071&#39;den sonra bölge Selçuklu, ardından Osmanlı yönetimine geçti; Müslüman ve Rum Ortodoks topluluklar yüzyıllarca aynı vadilerde yaşadı. 1924 nüfus mübadelesiyle Rum nüfus bölgeden ayrıldı, erozyon nedeniyle tehlikeli hale gelen bazı kaya köyleri de 20. yüzyılın ortasında boşaltıldı. Bugün her biri ayrı biletle gezilen ören yerleri, serbestçe yürünebilen vadiler ve kaya otelleriyle Kapadokya, Türkiye&#39;nin en çok ziyaret edilen bölgelerinden biridir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="antik" class="filter-btn">Antik Çağ</button><button type="button" data-val="bizans" class="filter-btn">Bizans</button><button type="button" data-val="turk" class="filter-btn">Selçuklu &amp; Osmanlı</button><button type="button" data-val="modern" class="filter-btn">Cumhuriyet</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 2. binyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Hitit dünyasının kıyısında</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kaya Kiliseleri</button><button type="button" data-val="settlement" class="filter-btn">Kaya Yerleşimleri</button><button type="button" data-val="landscape" class="filter-btn">Doğal Manzara</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-goreme-acik-hava" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.G%C3%B6reme038.jpg?width=1920" data-cap="Göreme Açık Hava Müzesi" aria-label="Fotoğrafı büyüt: Göreme Açık Hava Müzesi"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.G%C3%B6reme038.jpg?width=800" alt="Göreme Açık Hava Müzesi" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-uchisar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Peribacaları nasıl oluştu?</h2>
         <p class="text-stone-300 leading-relaxed">Milyonlarca yıl önce Erciyes (3.916 m), Hasandağı (3.253 m) ve çevredeki volkanlar bölgeyi kalın kül ve tüf katmanlarıyla örttü. Bu yumuşak katmanların üzerinde yer yer daha sert lav ya da ignimbrit tabakaları kaldı. Yağmur, kar suyu, donma-çözülme ve rüzgâr yumuşak tüfü aşındırırken sert kapaklar altlarındaki kayayı korudu ve bugün &#34;şapkalı&#34; diye bilinen peribacaları ortaya çıktı.</p><p class="text-stone-300 leading-relaxed">Aynı yumuşaklık insanlara da fırsat verdi: tüf basit aletlerle oyulabiliyor, oyulan mekânlar yazın serin, kışın ılık kalıyordu. Ancak aşınma hiç durmaz; şapkasını kaybeden peribacaları zamanla incelir ve yıkılır. Bu yüzden bölgedeki koruma çalışmaları hem doğal hem kültürel mirası birlikte gözetmek zorundadır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Şapkalı kuleler</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Sert kaya kapağı, altındaki yumuşak tüfü yağmurdan korur; kapak düşünce kule hızla aşınır.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Peribacalarının Sırrı</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Halk arasında şöyle anlatılır: Bir zamanlar iki köy durmadan birbiriyle kavga edermiş. Sonunda Tanrı onlara öfkelenmiş ve hepsini taşa çevirmiş. Vadilerde yükselen peribacaları, işte o taşa dönmüş insanlarmış.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">İlk Hristiyanlar ise bu coğrafyaya başka bir gözle baktı. Anlatılara göre zulümden kaçan inananlar peribacalarını ve kayalıkları oyarak kiliseler, manastırlar kurdu; tehlike anında sığınmak için toprağın altına Derinkuyu gibi yeraltı şehirleri kazdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kapadokya onlar için yalnızca bir barınak değil, inançlarını yaşattıkları kutsal bir yurt oldu.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Halk arasında şöyle anlatılır: Bir zamanlar iki köy durmadan birbiriyle kavga edermiş. Sonunda Tanrı onlara öfkelenmiş ve hepsini taşa çevirmiş. Vadilerde yükselen peribacaları, işte o taşa dönmüş insanlarmış.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">İlk Hristiyanlar ise bu coğrafyaya başka bir gözle baktı. Anlatılara göre zulümden kaçan inananlar peribacalarını ve kayalıkları oyarak kiliseler, manastırlar kurdu; tehlike anında sığınmak için toprağın altına Derinkuyu gibi yeraltı şehirleri kazdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Kapadokya onlar için yalnızca bir barınak değil, inançlarını yaşattıkları kutsal bir yurt oldu.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Büyük Basileios (Aziz Basileios)</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Kapadokya üzerine bilimsel çalışmalardan ve resmî kaynaklardan bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/357/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Göreme National Park and the Rock Sites of Cappadocia</h3>
@@ -545,10 +566,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Göreme (merkez)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nevşehir (merkez)</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ürgüp</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Avanos</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kapadokya Havalimanı (NAV)</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kayseri Havalimanı (ASR)</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 10 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kuzey Kapadokya günü</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Göreme Açık Hava Müzesi ve Karanlık Kilise&#39;yi gezin, ardından Paşabağları ve Zelve&#39;ye geçin. Öğleden sonra Avanos&#39;ta çömlek atölyelerine uğrayıp günü Uçhisar Kalesi&#39;nde gün batımıyla bitirin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Vadiler ve yeraltı</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Güne Kızılçukur ya da Güvercinlik Vadisi&#39;nde serin saatlerde bir yürüyüşle başlayın. Öğleden sonra güneye inip Kaymaklı veya Derinkuyu yeraltı şehrini görün.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ankara, İstanbul ve diğer büyük şehirlerden Nevşehir ve Göreme&#39;ye düzenli otobüs seferleri vardır; iki havalimanından otellere servis bulunur. Göreme, Ürgüp, Avanos ve Nevşehir arasında belediye otobüsleri ve dolmuşlar çalışır, ancak ören yerleri arasında araç kiralamak ya da tura katılmak zamandan kazandırır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Balon uçuşları gün doğumunda yapılır ve hava koşullarına göre sık sık iptal edilir; kalış planınıza yedek bir sabah ekleyin. Göreme Açık Hava Müzesi&#39;ne açılışta ya da kapanışa yakın gidin; kiliselerin içinde fotoğraf çekmek yasaktır.</p></div>
         </div>
@@ -633,6 +654,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -640,7 +665,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

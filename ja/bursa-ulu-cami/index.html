@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ブルサのウル・ジャーミィ（大モスク）", "description": "1399年頃にバヤジット1世のために完成したブルサのウル・ジャーミィ。20のドーム、組木のミンバル、192点の書、見学マナーとアクセスを紹介します。", "url": "https://anatoliaguides.com/ja/bursa-ulu-cami/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulucami%2CBursa_-_panoramio.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Bursa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.1828, "longitude": 29.0614}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ブルサのウル・ジャーミィに入場料はありますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ウル・ジャーミィは現役のモスクで、入場は無料、チケット売り場もありません。"}}, {"@type": "Question", "name": "ウル・ジャーミィの開場時間は何時ですか。", "acceptedAnswer": {"@type": "Answer", "text": "モスクは毎日礼拝のために開かれており、礼拝時間外に見学できます。金曜正午の礼拝時は非常に混み合い、観光には向きません。"}}, {"@type": "Question", "name": "モスクに入るときの服装はどうすればよいですか。", "acceptedAnswer": {"@type": "Answer", "text": "肩と膝を覆い、女性は髪を覆ってください。適切な服がない方には、入口で衣類が貸し出されると報じられています。入口で靴を脱ぐ必要があります。"}}, {"@type": "Question", "name": "なぜウル・ジャーミィには20のドームがあるのですか。", "acceptedAnswer": {"@type": "Answer", "text": "伝承によれば、スルタンのバヤジットはニコポリスの勝利を記念して20のモスクを建てると誓い、エミール・スルタンの助言により、20のドームをもつ一つのモスクでその誓いを果たしました。これは伝説ですが、建物が4列20のドームで覆われていることは確かです。"}}, {"@type": "Question", "name": "壁の碑文はいつ作られたのですか。", "acceptedAnswer": {"@type": "Answer", "text": "資料によると、モスクの192点の碑文の多くは18〜20世紀のものです。1855年の地震ののち、任命された書家たちが修復し、新たな作品を加えました。16〜17世紀にモスクを記した詩人や旅行家も、すでに壁の碑文に触れています。"}}, {"@type": "Question", "name": "ウル・ジャーミィの建築家は誰ですか。", "acceptedAnswer": {"@type": "Answer", "text": "最もよく挙げられる名はアリ・ネッジャールですが、確かではなく、ハジュ・イヴァズ・パシャを推す研究者もいます。知られている碑文には建築家の名はなく、スルタンのバヤジットの命により1399〜1400年に完成したことだけが記されています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">モスク</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">20のモスクの代わりに、20のドームを</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ウル・ジャーミィは、1396年のニコポリスの勝利ののち、スルタンのバヤジット1世の命で建てられました。ミンバルの扉の上の碑文は、ヒジュラ暦802年、すなわち1399〜1400年に完成したことを示しています。建築家としてよく挙げられる名はアリ・ネッジャール (Ali Neccar) ですが、確かではなく、ハジュ・イヴァズ・パシャ (Hacı İvaz Paşa) を推す研究者もいます。</p>
-        <p class="text-slateink leading-relaxed ">伝承によれば、スルタンは勝利ののち20のモスクを建てると誓いましたが、エミール・スルタン (Emir Sultan) の助言に従い、20のドームをもつ一つのモスクでその誓いを果たしたといいます。長方形の建物は55×69メートルで、20のドームが4列に並び、12本の大きな柱に支えられています。中央のドームの下には、清めのための泉亭（シャドゥルワン）があります。</p>
-        <p class="text-slateink leading-relaxed ">このモスクは一つの時代の作品ではありません。1855年の地震で屋根が崩れ、修復は1889年に完了しました。壁面の書の大半は18〜20世紀のものです。それでも、ラーミー・チェレビ (Lamiî Çelebi、1532年没) やエヴリヤ・チェレビ (Evliya Çelebi、1640年) といった著述家がすでに壁の碑文に触れており、この伝統がはるかに古いことがわかります。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ウル・ジャーミィは、1396年のニコポリスの勝利ののち、スルタンのバヤジット1世の命で建てられました。ミンバルの扉の上の碑文は、ヒジュラ暦802年、すなわち1399〜1400年に完成したことを示しています。建築家としてよく挙げられる名はアリ・ネッジャール (Ali Neccar) ですが、確かではなく、ハジュ・イヴァズ・パシャ (Hacı İvaz Paşa) を推す研究者もいます。</p>
+        <p class="text-slateink leading-relaxed  ">伝承によれば、スルタンは勝利ののち20のモスクを建てると誓いましたが、エミール・スルタン (Emir Sultan) の助言に従い、20のドームをもつ一つのモスクでその誓いを果たしたといいます。長方形の建物は55×69メートルで、20のドームが4列に並び、12本の大きな柱に支えられています。中央のドームの下には、清めのための泉亭（シャドゥルワン）があります。</p>
+        <p class="text-slateink leading-relaxed  m-ek">このモスクは一つの時代の作品ではありません。1855年の地震で屋根が崩れ、修復は1889年に完了しました。壁面の書の大半は18〜20世紀のものです。それでも、ラーミー・チェレビ (Lamiî Çelebi、1532年没) やエヴリヤ・チェレビ (Evliya Çelebi、1640年) といった著述家がすでに壁の碑文に触れており、この伝統がはるかに古いことがわかります。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="founding" class="filter-btn">創建</button><button type="button" data-val="ottoman" class="filter-btn">オスマン朝時代</button><button type="button" data-val="modern" class="filter-btn">近年</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="founding" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1396年</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ニコポリスの勝利と誓い</h3>
@@ -208,7 +226,7 @@
         <button type="button" data-val="exterior" class="filter-btn">外観</button><button type="button" data-val="interior" class="filter-btn">内部</button><button type="button" data-val="art" class="filter-btn">美術と書</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kuzey-portal" data-group="exterior" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Bursa_ulu_camii_portal_DSCF1701.jpg?width=1920" data-cap="北門" aria-label="写真を拡大: 北門"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bursa_ulu_camii_portal_DSCF1701.jpg?width=800" alt="北門" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -301,7 +319,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">壁に綴られた書の博物館</h2>
         <p class="text-stone-300 leading-relaxed">ウル・ジャーミィの最大の特徴は、柱と壁が巨大な碑文で覆われていることです。ブルサとイスタンブルの名だたる書家の作品が一つの空間に並んでいるため、このモスクはしばしば書の博物館にたとえられます。</p><p class="text-stone-300 leading-relaxed">碑文は何世紀にもわたって加えられ、修復されてきました。ミフラーブのジェリー・スュルス体とクーフィー体の文字だけでも、独立した学術研究の対象になっています。見上げて額を一つずつ読み解こうとすることで、見学は通常の建築めぐりから特別な体験へと変わります。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">192点の碑文、41人の書家</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">資料によると、文字は87の構成にまとめられ、数十人の書家の手によるものです。</p>
@@ -321,11 +339,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">オスマンの夢</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">オスマン朝の建国伝説によると、オスマン・ガーズィー (Osman Gazi) はある夜、胸から一本の木が生え、その木陰が世界を覆うまで広がり、根もとから川が流れ出す夢を見ました。夢を解いた学者は、彼の血筋から偉大な国が生まれると告げました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝承によれば、オスマン・ガーズィーはブルサを手にする前に世を去りましたが、都市が征服されたあかつきにはそこに葬ってほしいと願っていました。息子のオルハン・ガーズィーが都市を征服し、父を望みの場所に葬りました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ウル・ジャーミィにも、20のドームにまつわる独自の伝説があります。スルタンのバヤジットは勝利ののち20のモスクを建てると誓いましたが、エミール・スルタンの助言により、一つのモスクに20のドームをかけたというものです。こうしてブルサは、国が生まれた都市であり、オスマン朝最初の大モスクの都市として記憶されています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">オスマン朝の建国伝説によると、オスマン・ガーズィー (Osman Gazi) はある夜、胸から一本の木が生え、その木陰が世界を覆うまで広がり、根もとから川が流れ出す夢を見ました。夢を解いた学者は、彼の血筋から偉大な国が生まれると告げました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">伝承によれば、オスマン・ガーズィーはブルサを手にする前に世を去りましたが、都市が征服されたあかつきにはそこに葬ってほしいと願っていました。息子のオルハン・ガーズィーが都市を征服し、父を望みの場所に葬りました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ウル・ジャーミィにも、20のドームにまつわる独自の伝説があります。スルタンのバヤジットは勝利ののち20のモスクを建てると誓いましたが、エミール・スルタンの助言により、一つのモスクに20のドームをかけたというものです。こうしてブルサは、国が生まれた都市であり、オスマン朝最初の大モスクの都市として記憶されています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">バヤジット1世（稲妻）</h3>
@@ -357,7 +376,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ウル・ジャーミィに関する学術論文と公的記録から選んだものです。要約は目安としてご覧ください。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/214879" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">修復の歴史</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Bursa Ulucamii&#39;nin Geçirdiği Tamirler</h3>
@@ -468,10 +487,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">コザ・ハン</td><td class="px-5 py-2.5 text-slateink">約0.4 km</td><td class="px-5 py-2.5 text-slateink">徒歩約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">オルハン・ガーズィー・モスクと複合施設</td><td class="px-5 py-2.5 text-slateink">約0.5 km</td><td class="px-5 py-2.5 text-slateink">徒歩約7分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">オスマンとオルハン・ガーズィーの廟（トファネ）</td><td class="px-5 py-2.5 text-slateink">約1 km</td><td class="px-5 py-2.5 text-slateink">徒歩約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">緑のモスクと廟</td><td class="px-5 py-2.5 text-slateink">約2 km</td><td class="px-5 py-2.5 text-slateink">車で約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ブルサ・イェニシェヒル空港</td><td class="px-5 py-2.5 text-slateink">約55 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イスタンブル</td><td class="px-5 py-2.5 text-slateink">約150 km</td><td class="px-5 py-2.5 text-slateink">約2.5時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ウル・ジャーミィ＋ハン地区</h3><p class="text-sm text-slateink mt-2 leading-relaxed">朝早くにウル・ジャーミィを見学し、コザ・ハンとエミル・ハンまで歩いてお茶で一息つきます。午後はオルハン・ガーズィー複合施設とバザールで過ごします。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">オスマン朝最初の首都めぐり</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ウル・ジャーミィのあと、トファネのオスマンとオルハン・ガーズィーの廟へ、さらに緑のモスクと廟、ユルドゥルム複合施設へ向かいます。このコースで、ブルサとジュマルクズクの世界遺産の多くをめぐれます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ウル・ジャーミィは、T1トラム線のウルジャミ (Ulucami) 停留所のすぐそばにあり、市中心部の多くのバス路線も通っています。ほかの地域からは、イスタンブルからフェリー、高速船、道路でブルサへ行けます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ブルサ県ムフティー事務所は、歴史的なモスクの見学者に控えめな服装を求めています。肩と膝を覆い、女性は髪を覆ってください。適切な服がない方には、入口で衣類が貸し出されると報じられています。金曜正午の礼拝で中で祈りたい場合は、1時間前に行ってください。その時間帯の観光は避けましょう。</p></div>
         </div>
@@ -556,6 +575,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -563,7 +586,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

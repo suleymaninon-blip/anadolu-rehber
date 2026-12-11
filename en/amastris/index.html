@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Amastris (Amasra)", "description": "Amastris in Amasra, Bartın: a two-harbour peninsula, Kemere Bridge, the Bedesten, Kuşkayası Road Monument and Amasra Museum; history, travel and visitor information.", "url": "https://anatoliaguides.com/en/amastris/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amasra%2C_Turkey%2C_Castle%2C_view_from_the_island.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Bartın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.75, "longitude": 32.38}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are Amastris and Amasra the same place?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Amasra is the altered name of ancient Amastris, and the ancient city lies under today's Amasra peninsula."}}, {"@type": "Question", "name": "Which province is Amasra in?", "acceptedAnswer": {"@type": "Answer", "text": "Amasra is a district of Bartın province. Older sources sometimes confuse it with Karabük, but Karabük is a separate province."}}, {"@type": "Question", "name": "Who founded the city?", "acceptedAnswer": {"@type": "Answer", "text": "According to Strabo, Amastris, daughter of Oxyathres and niece of Darius III, founded the city by merging the settlements of Sesamos, Kytoros, Kromna and Tieion."}}, {"@type": "Question", "name": "Is there an entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "The bridge, harbours and Kuşkayası are open-air. For the museum and castle, verify the current fee on muze.gov.tr; we could not confirm an official figure."}}, {"@type": "Question", "name": "Where is the Kuşkayası Road Monument?", "acceptedAnswer": {"@type": "Answer", "text": "About 4 km south of Amasra beside the Bartın–Amasra road, reached by car or taxi."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "Half a day is enough for the bridge, castle, Bedesten and museum. Add Kuşkayası and Boztepe and plan a full day."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city founded by a queen</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Strabo describes Amastris east of the Parthenios River, on a peninsula with a harbour on each side. Its founder Amastris was the wife of Dionysios, tyrant of Herakleia, and the daughter of Oxyathres, which makes her a niece of Darius III, the last Persian king. According to Strabo she formed the city from four settlements, Sesamos, Kytoros, Kromna and Tieion; Tieion soon broke away while the others stayed united, and Sesamos was called the citadel.</p>
-        <p class="text-slateink leading-relaxed ">Amastris married Alexander&#39;s general Krateros, then Dionysios of Herakleia, and in 302 BC Lysimachos. When Lysimachos left her she returned to Herakleia and ruled in her own right; she died around 284 BC. The city kept her name and became one of Paphlagonia&#39;s important Roman-period ports.</p>
-        <p class="text-slateink leading-relaxed ">Pliny the Younger, as governor of Bithynia, writes to Emperor Trajan that Amastris is a handsome city and suggests covering the stream that runs along its long street. A bishopric in Byzantine times, the city became a Genoese Black Sea trading base after the 13th century and passed to the Ottomans in the 15th. Its modern name comes from Amastris.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Strabo describes Amastris east of the Parthenios River, on a peninsula with a harbour on each side. Its founder Amastris was the wife of Dionysios, tyrant of Herakleia, and the daughter of Oxyathres, which makes her a niece of Darius III, the last Persian king. According to Strabo she formed the city from four settlements, Sesamos, Kytoros, Kromna and Tieion; Tieion soon broke away while the others stayed united, and Sesamos was called the citadel.</p>
+        <p class="text-slateink leading-relaxed  ">Amastris married Alexander&#39;s general Krateros, then Dionysios of Herakleia, and in 302 BC Lysimachos. When Lysimachos left her she returned to Herakleia and ruled in her own right; she died around 284 BC. The city kept her name and became one of Paphlagonia&#39;s important Roman-period ports.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Pliny the Younger, as governor of Bithynia, writes to Emperor Trajan that Amastris is a handsome city and suggests covering the stream that runs along its long street. A bishopric in Byzantine times, the city became a Genoese Black Sea trading base after the 13th century and passed to the Ottomans in the 15th. Its modern name comes from Amastris.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="genoese" class="filter-btn">Genoese &amp; Ottoman</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">c. 300 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Amastris founded</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="roman" class="filter-btn">Roman Remains</button><button type="button" data-val="fortress" class="filter-btn">Castle &amp; Harbours</button><button type="button" data-val="museum" class="filter-btn">Museum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kuskayasi" data-group="roman" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Amasra_Ku%C5%9Fkayas%C4%B1.jpg?width=1920" data-cap="Kuşkayası Road Monument" aria-label="Enlarge photo: Kuşkayası Road Monument"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amasra_Ku%C5%9Fkayas%C4%B1.jpg?width=800" alt="Kuşkayası Road Monument" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-limanlar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Amastris is coming out of the ground again</h2>
         <p class="text-stone-300 leading-relaxed">Work that began in 2022 as a rescue excavation by Amasra Museum became a scientific excavation run by Bartın University from 2024. It concentrates on the area around the Bedesten and the colonnaded building, aiming to re-read the street plan and public buildings of the Roman city.</p><p class="text-stone-300 leading-relaxed">When you walk in Amasra you can therefore picture not only the old-town lanes but also the Roman layer beneath them. Access to excavation areas may be restricted depending on the day.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Colonnaded building restoration</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Restoration begun in 2022 has re-erected the surviving parts of the Roman colonnaded building.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Boxwood of Kytoros</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Strabo writes that the best boxwood grows in Amastris&#39;s territory, in great abundance around Kytoros. Kytoros was one of the four settlements merged when Amastris was founded and had earlier been a trading post of the people of Sinope.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">This boxwood was famous in the ancient world; the Roman poet Catullus opens a poem about his old yacht by addressing &#39;Pontic Amastris and boxwood-bearing Kytoros&#39;. The lines show that the city was known in the Roman world as a sea and trading name.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Walking Amasra&#39;s coastal lanes, it is pleasant to think that this boxwood came from the Kytoros hills and to imagine the city&#39;s place in the ancient trading network.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Strabo writes that the best boxwood grows in Amastris&#39;s territory, in great abundance around Kytoros. Kytoros was one of the four settlements merged when Amastris was founded and had earlier been a trading post of the people of Sinope.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">This boxwood was famous in the ancient world; the Roman poet Catullus opens a poem about his old yacht by addressing &#39;Pontic Amastris and boxwood-bearing Kytoros&#39;. The lines show that the city was known in the Roman world as a sea and trading name.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Walking Amasra&#39;s coastal lanes, it is pleasant to think that this boxwood came from the Kytoros hills and to imagine the city&#39;s place in the ancient trading network.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Queen Amastris</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Ancient texts on Amastris, an official city guide, excavation news and a university presentation; most are in Turkish or English.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/12C*.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Ancient Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Geography XII.3.10</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Bartın</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zonguldak</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Safranbolu</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~2 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karabük</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~2 hr 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~370 km</td><td class="px-5 py-2.5 text-slateink">~4 hr 45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Istanbul</td><td class="px-5 py-2.5 text-slateink">~420 km</td><td class="px-5 py-2.5 text-slateink">~5 hr 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day in Amasra</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See the Kuşkayası Road Monument in the morning, cross the Kemere Bridge to the castle and museum before noon, wander the Bedesten and harbours in the afternoon, and end the day with sunset at Boztepe.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">The Paphlagonia route</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Follow the ancient road route that descends to Amasra via Uzunöz village and Kuşkayası; this itinerary is described in the official Paphlagonia Dream guide.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regular minibuses and buses run from Bartın bus station to Amasra, and services increase in the summer season. Drivers should use the car parks at the entrance to the peninsula.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Come early on summer weekends; the peninsula&#39;s lanes are narrow and cobbled, so wear comfortable shoes. Kuşkayası needs a car or taxi, and you should take care beside the road.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

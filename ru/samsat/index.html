@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Самсат (Самосата)", "description": "Самосата, столица Коммагены, лежит под водами водохранилища плотины Ататюрка. История города, спасательные раскопки, Лукиан и реальные способы посетить Самсат.", "url": "https://anatoliaguides.com/ru/samsat/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atat%C3%BCrk_Dam.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Adıyaman", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.75, "longitude": 38.3}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Можно ли посетить Самосату?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Большая часть древнего города и его акрополь с 1989 года лежат под водохранилищем плотины Ататюрка. Посетить можно новый Самсат на берегу озера."}}, {"@type": "Question", "name": "Почему Самсат под водой?", "acceptedAnswer": {"@type": "Answer", "text": "Водохранилище плотины Ататюрка, построенной на Евфрате в рамках Проекта развития Юго-Восточной Анатолии, затопило старый Самсат. Население эвакуировали в 1988 году, а город ушёл под воду в 1989-м."}}, {"@type": "Question", "name": "Где можно увидеть находки из старого города?", "acceptedAnswer": {"@type": "Answer", "text": "Значительная часть находок из раскопок хранится в Музее Адыямана. После землетрясений 2023 года было объявлено, что музей закрыт; перед поездкой проверьте его нынешний статус на turkishmuseums.com."}}, {"@type": "Question", "name": "Ведутся ли в Самсате раскопки сейчас?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Полевые работы закончились в 1989 году, когда наполнилось озеро. Сегодня работа продолжается в виде изучения находок и архивов; например, дворец вновь исследуется в совместном проекте университетов Мюнстера и Лейдена."}}, {"@type": "Question", "name": "Был ли Немрут столицей Коммагены?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Столицей была Самосата; гора Немрут была священным погребальным святилищем Антиоха I, а Арсамея и Каракуш — другие священные и монументальные места царства."}}, {"@type": "Question", "name": "Самсат и Самсун — одно и то же место?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Самсат — район Адыямана на Евфрате; Самсун — город на побережье Чёрного моря, на месте древней Амиса."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Столица на Евфрате</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Самосата стояла на холме на западном берегу Евфрата, в месте, где реку можно было перейти. В позднехеттскую эпоху это был один из городов страны Куммух, скорее всего её столица; в эллинистический период, до 245 г. до н. э., город был основан заново и вырос в большой центр.</p>
-        <p class="text-slateink leading-relaxed ">В I веке до н. э. он стал резиденцией царей Коммагены. Раскопки на акрополе открыли часть большого позднеэллинистического дворца: фрески, мозаики, монеты и фрагменты скульптуры. Когда в 72–73 гг. н. э. царство было присоединено к Риму, Самосата сохранила значение как база легиона.</p>
-        <p class="text-slateink leading-relaxed ">Город пережил и царей, и легионы: сатирик Лукиан и Павел Самосатский, епископ Антиохии, были уроженцами Самосаты, а в Средние века она переходила из рук в руки: византийцев, крестоносцев, сельджуков, монголов и османов. Жителей эвакуировали в 1988 году; на следующий год водохранилище плотины Ататюрка полностью скрыло старый город.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Самосата стояла на холме на западном берегу Евфрата, в месте, где реку можно было перейти. В позднехеттскую эпоху это был один из городов страны Куммух, скорее всего её столица; в эллинистический период, до 245 г. до н. э., город был основан заново и вырос в большой центр.</p>
+        <p class="text-slateink leading-relaxed  ">В I веке до н. э. он стал резиденцией царей Коммагены. Раскопки на акрополе открыли часть большого позднеэллинистического дворца: фрески, мозаики, монеты и фрагменты скульптуры. Когда в 72–73 гг. н. э. царство было присоединено к Риму, Самосата сохранила значение как база легиона.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Город пережил и царей, и легионы: сатирик Лукиан и Павел Самосатский, епископ Антиохии, были уроженцами Самосаты, а в Средние века она переходила из рук в руки: византийцев, крестоносцев, сельджуков, монголов и османов. Жителей эвакуировали в 1988 году; на следующий год водохранилище плотины Ататюрка полностью скрыло старый город.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="kommagene" class="filter-btn">Куммух и Коммагена</button><button type="button" data-val="roma" class="filter-btn">Римский период</button><button type="button" data-val="son" class="filter-btn">От Средневековья до наших дней</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kommagene" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">IX–VIII вв. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Город Куммуха</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="kent" class="filter-btn">Древний город (под водой)</button><button type="button" data-val="bugun" class="filter-btn">Что можно увидеть сегодня</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-akropol" data-group="kent" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -293,7 +311,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Как город записывали до подъёма воды</h2>
         <p class="text-stone-300 leading-relaxed">До наполнения водохранилища плотины Ататюрка Самсат стал объектом спасательных раскопок в рамках проекта «Нижний Евфрат». С 1978 года коллектив примерно из двадцати учёных под руководством Нимет Озгюч вёл раскопки холма; работы продолжались до 1989 года, когда озеро наполнилось.</p><p class="text-stone-300 leading-relaxed">Слои охватывали период от средней бронзы до Средневековья: позднехеттские остатки, расписанный фресками дворец Коммагены, римские стены в технике opus reticulatum и исламская цитадель и дворец XII века.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Слой за слоем</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">На холме выделили уровни средней бронзы, позднехеттской, эллинистической и коммагенской, римской, византийской и исламской эпох.</p>
@@ -313,11 +331,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Переправа через Евфрат</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Самосата была важнейшим местом переправы через Евфрат. Говорят, что тот, кто владел этим городом, владел и караванами, шедшими с востока на запад.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Предание гласит, что Коммагена в полной мере использовала это стратегическое положение: она, как рассказывают, брала пошлины и с римлян, и с парфян и искусно балансировала между двумя сверхдержавами.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Сегодня Самосата лежит под водохранилищем. Когда плотина Ататюрка наполнилась, город скрылся под водой. По легенде, когда вода отступает, можно услышать звуки древней переправы.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Самосата была важнейшим местом переправы через Евфрат. Говорят, что тот, кто владел этим городом, владел и караванами, шедшими с востока на запад.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Предание гласит, что Коммагена в полной мере использовала это стратегическое положение: она, как рассказывают, брала пошлины и с римлян, и с парфян и искусно балансировала между двумя сверхдержавами.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Сегодня Самосата лежит под водохранилищем. Когда плотина Ататюрка наполнилась, город скрылся под водой. По легенде, когда вода отступает, можно услышать звуки древней переправы.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Лукиан</h3>
@@ -339,7 +358,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка об истории Самосаты, спасательных раскопках и нынешнем состоянии места; краткие аннотации даны лишь для ориентира.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://belleten.gov.tr/tam-metin/1874/tur" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Раскопки</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sümeysat Definesi</h3>
@@ -444,10 +463,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Адыяман (центр)</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Адыямана (ADF)</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кяхта</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~55 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Шанлыурфа</td><td class="px-5 py-2.5 text-slateink">~110 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">День музея и озера</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Начните в Адыямане с коллекции Коммагены (если музей открыт), а во второй половине дня спуститесь к берегу в Самсате, чтобы взглянуть на озеро. Вы будете знать, что скрывает вода.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Маршрут по Коммагене</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Совместите Самсат с курганом Каракуш, мостом Чендере, Арсамеей и Немрутом на стороне Кяхты в одной поездке. История столицы дополняется погребальными памятниками царства.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Маршрутки до Самсата могут ходить из Адыямана и Кяхты, но частота рейсов меняется; проще всего ехать на машине. О действующих рейсах спросите на автовокзале.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Не ждите, что по старому городу можно будет пройтись; чтобы понять Самосату, сначала посмотрите музейные находки и пройдите маршрут по Коммагене. Уровень озера меняется в зависимости от сезона и осадков, поэтому будьте осторожны на берегу.</p></div>
         </div>
@@ -532,6 +551,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -539,7 +562,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

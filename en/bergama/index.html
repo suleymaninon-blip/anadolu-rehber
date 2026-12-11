@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Pergamon (Bergama)", "description": "Your guide to the Pergamon acropolis: the steep theatre, Altar of Zeus, Trajaneum and Red Basilica, the Attalid capital's history, tickets, hours and travel.", "url": "https://anatoliaguides.com/en/bergama/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pergamon_Acropolis.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.1317, "longitude": 27.184}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the Pergamon Acropolis?", "acceptedAnswer": {"@type": "Answer", "text": "It sits on the hill just north of central Bergama, in İzmir province. It is about 1.5 hours from İzmir and around 50 minutes from Ayvalık."}}, {"@type": "Question", "name": "How much is the ticket, and is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Tickets are €15 for foreign visitors and 200 TL for Turkish citizens, who can also enter with the MüzeKart. The cable car is charged separately and does not accept the MüzeKart."}}, {"@type": "Question", "name": "Do I have to take the cable car?", "acceptedAnswer": {"@type": "Answer", "text": "No. The cable car is an easy and scenic option, but you can also drive or take a taxi up the road to the upper car park."}}, {"@type": "Question", "name": "Where is the Pergamon Altar?", "acceptedAnswer": {"@type": "Answer", "text": "The altar's friezes and reconstructed façade are in the Pergamonmuseum in Berlin; only its foundation remains on the acropolis. The museum's altar hall reopens on 4 June 2027."}}, {"@type": "Question", "name": "Is the Asklepion at the same site as the acropolis?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Asklepion is a separately ticketed site south-west of town, a few kilometres from the acropolis. It is easy to see both in one day."}}, {"@type": "Question", "name": "How long does it take to visit Bergama?", "acceptedAnswer": {"@type": "Answer", "text": "Allow at least 2 hours for the acropolis. If you also want to see the Asklepion, the Red Basilica and the Bergama Museum, plan a full day."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A kingdom born from a treasure</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Pergamon&#39;s rise began with something left in safekeeping. Lysimachus, one of Alexander&#39;s generals, stored his war chest in the fortress on this steep hill and entrusted it to an officer named Philetaerus. When Lysimachus died in 281 BC, Philetaerus kept the treasure and founded a dynasty of his own; known as the Attalids after his nephew and successor, his line ruled the most powerful kingdom in western Anatolia for a century and a half.</p>
-        <p class="text-slateink leading-relaxed ">Attalus I took the title of king after defeating the Galatians who had been raiding Anatolia, and his son Eumenes II turned the city into a showcase. A theatre, an altar, a library, palaces and gymnasia were set on terraces that fan out across the slopes. The message was clear: Pergamon wanted to be seen as the new guardian of Athens&#39; cultural legacy.</p>
-        <p class="text-slateink leading-relaxed ">In 133 BC the last king, Attalus III, bequeathed his kingdom to Rome. Under Roman rule the city spread from the hilltop to the plain: the Temple of Trajan crowned the acropolis, the Red Basilica rose in the lower town and the Asklepion became a famous healing centre. In Byzantine times the shrinking town withdrew behind its walls; taken in the 14th century by the Karesids and then the Ottomans, Bergama still lives on at the foot of the ancient city.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Pergamon&#39;s rise began with something left in safekeeping. Lysimachus, one of Alexander&#39;s generals, stored his war chest in the fortress on this steep hill and entrusted it to an officer named Philetaerus. When Lysimachus died in 281 BC, Philetaerus kept the treasure and founded a dynasty of his own; known as the Attalids after his nephew and successor, his line ruled the most powerful kingdom in western Anatolia for a century and a half.</p>
+        <p class="text-slateink leading-relaxed  ">Attalus I took the title of king after defeating the Galatians who had been raiding Anatolia, and his son Eumenes II turned the city into a showcase. A theatre, an altar, a library, palaces and gymnasia were set on terraces that fan out across the slopes. The message was clear: Pergamon wanted to be seen as the new guardian of Athens&#39; cultural legacy.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In 133 BC the last king, Attalus III, bequeathed his kingdom to Rome. Under Roman rule the city spread from the hilltop to the plain: the Temple of Trajan crowned the acropolis, the Red Basilica rose in the lower town and the Asklepion became a famous healing centre. In Byzantine times the shrinking town withdrew behind its walls; taken in the 14th century by the Karesids and then the Ottomans, Bergama still lives on at the foot of the ancient city.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="later" class="filter-btn">Byzantine &amp; Turkish</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">281 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Philetaerus keeps the treasure</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sanctuaries</button><button type="button" data-val="civic" class="filter-btn">Public</button><button type="button" data-val="lower" class="filter-btn">Lower Town</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Theatre_of_Pergamon.jpg?width=1920" data-cap="The Acropolis Theatre" aria-label="Enlarge photo: The Acropolis Theatre"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Theatre_of_Pergamon.jpg?width=800" alt="The Acropolis Theatre" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The city of parchment: the library of Pergamon</h2>
         <p class="text-stone-300 leading-relaxed">The Attalid kings wanted to show their power not only with armies but with books. The library Eumenes II founded on the acropolis became one of the largest in the Hellenistic world after Alexandria, drawing philologists, grammarians and artists to the city. The kings invited scholars to court, made gifts to the philosophers of Athens and had copies made of famous older statues.</p><p class="text-stone-300 leading-relaxed">According to a story the Roman writer Pliny relates on the authority of Varro, when the kings of Egypt, wary of Pergamon&#39;s rivalry, banned the export of papyrus, the Pergamenes developed new ways of preparing animal skins for writing. How much of the story is true is debated, but the word &#39;parchment&#39; in European languages still carries the city&#39;s name.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Charta pergamena</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">This Latin name, meaning &#39;Pergamene paper&#39;, is the root of the English parchment and the German Pergament.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Telephus and the Rise of Pergamon</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Legend traces Pergamon&#39;s lineage back to Telephus, son of Heracles. His mother Auge was a priestess of Athena; the child of a forbidden love, he was abandoned in the mountains at birth. A doe suckled him and shepherds raised him.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">When he grew up, Telephus consulted the oracle at Delphi to learn where he came from. The oracle sent him across the sea to Mysia. There, at the court of King Teuthras, he found his mother, won the king&#39;s trust and eventually became king of the Mysians; the prophecy was fulfilled in the land of Bergama. The Attalid kings claimed descent from Telephus and had his story carved on the inner frieze of the Altar of Zeus.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In Roman times, however, Bergama&#39;s true legend was written in medicine. At the healing sanctuary of the god Asclepius, patients slept to receive sacred dreams, bathed in holy waters and rested to the sound of music. The Pergamene physician Galen grew up in this world, and his medical writings guided doctors for some fourteen hundred years.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Legend traces Pergamon&#39;s lineage back to Telephus, son of Heracles. His mother Auge was a priestess of Athena; the child of a forbidden love, he was abandoned in the mountains at birth. A doe suckled him and shepherds raised him.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">When he grew up, Telephus consulted the oracle at Delphi to learn where he came from. The oracle sent him across the sea to Mysia. There, at the court of King Teuthras, he found his mother, won the king&#39;s trust and eventually became king of the Mysians; the prophecy was fulfilled in the land of Bergama. The Attalid kings claimed descent from Telephus and had his story carved on the inner frieze of the Altar of Zeus.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">In Roman times, however, Bergama&#39;s true legend was written in medicine. At the healing sanctuary of the god Asclepius, patients slept to receive sacred dreams, bathed in holy waters and rested to the sound of music. The Pergamene physician Galen grew up in this world, and his medical writings guided doctors for some fourteen hundred years.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_galenos_hs6p5q" alt="Galen" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Galen</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official records, excavation publications and ancient texts on Pergamon; some are in German or Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1457" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Pergamon and its Multi-Layered Cultural Landscape</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Bergama (cable car station)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Asklepion</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dikili</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ayvalık</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central İzmir (Konak)</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 40 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Acropolis + Red Basilica + Bergama Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ride the cable car up in the cool of the morning, explore the theatre and the altar terrace, then walk or ride back down. In the afternoon visit the Red Basilica, the old Bergama bazaar and the Bergama Museum, which displays finds from the site.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Acropolis + Asklepion</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the acropolis, cross to the other side of town to see the Asklepion, antiquity&#39;s famous healing sanctuary. In the late afternoon you can continue to Ayvalık or Dikili and end the day by the sea.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regular buses run from İzmir&#39;s main bus station to Bergama, taking about 2 hours. Bergama&#39;s bus station is outside town; take a shuttle or dolmuş to the centre, then walk or take a taxi to the cable car station.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is little shade on the hilltop and the wind can be strong; in summer come at opening time and bring water, a hat and shoes with good grip. The theatre steps are very steep, so take care on the way down.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

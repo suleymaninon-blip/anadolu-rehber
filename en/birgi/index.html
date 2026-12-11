@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Birgi", "description": "Birgi near Ödemiş, first capital of the Aydınoğlu beylik: the 1312 Great Mosque, Çakırağa Mansion and a UNESCO Tentative List historic town.", "url": "https://anatoliaguides.com/en/birgi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Birgi_ve_tarihi_ta%C5%9F_evler_9.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.2567, "longitude": 28.0672}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Birgi a UNESCO World Heritage Site?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Historic Town of Birgi was added to the UNESCO Tentative List on 13 April 2012 (criteria ii and iv); that does not mean it is on the World Heritage List yet."}}, {"@type": "Question", "name": "Where is Birgi and how do I get there from Ödemiş?", "acceptedAnswer": {"@type": "Answer", "text": "Birgi is about 9–10 km north-east of Ödemiş, reached in around 15 minutes by dolmuş or private car; it lies about 121 km from İzmir."}}, {"@type": "Question", "name": "When is the Çakırağa Mansion open and what does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Ministry's page, 08:30–19:00 in summer and 08:30–17:30 in winter, closed on Mondays; the fee is 200 TL for Turkish citizens and €3 for foreigners. The tariff schedule lists €5 for foreigners and the page dates may be old, so verify before you go."}}, {"@type": "Question", "name": "When was the Great Mosque built?", "acceptedAnswer": {"@type": "Answer", "text": "According to inscriptions on the north and east doors, in 712 AH (1312–13), commissioned by Aydınoğlu Mehmed Bey."}}, {"@type": "Question", "name": "Who was Imam Birgivi?", "acceptedAnswer": {"@type": "Answer", "text": "A 16th-century Ottoman scholar, born in Balıkesir in 1523, who became chief teacher of the Dârülhadis in Birgi in 1564. He died of plague on the road to Istanbul in 1573 and was buried in Birgi. His main work is et-Tarîkatü'l-Muhammediyye."}}, {"@type": "Question", "name": "How much time should I allow in Birgi?", "acceptedAnswer": {"@type": "Answer", "text": "Two to three hours is enough for the Great Mosque, the tombs and the Çakırağa Mansion; plan half a day if you also stroll the historic streets and stop for a meal."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE TOWN</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">From Pyrgion to an Aydınoğlu capital</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Known in Byzantine times as Pyrgion (&#34;little tower&#34;), the settlement passed to the Turks in the early 14th century; sources give the date as 1307 or 1308. Aydınoğlu Mehmed Bey made it the first seat of his beylik and ruled from Birgi until his death around 1334, when his son Umur Bey succeeded him. Ibn Battuta visited Birgi in 1333 and described Mehmed Bey&#39;s palace and the madrasa.</p>
-        <p class="text-slateink leading-relaxed ">The date of the Ottoman takeover varies by source. The steps usually mentioned are the reign of Bayezid I (around 1390), the return to the Aydınoğulları after Timur&#39;s victory in 1402, and Murad II&#39;s final annexation in 1426. Birgi continued as a centre of learning afterwards: in 1564 Birgivi Mehmed Efendi became chief teacher of the Atâullah Efendi Dârülhadis.</p>
-        <p class="text-slateink leading-relaxed ">Most of today&#39;s village fabric consists of 18th- and 19th-century houses. Two- and three-storey mansions, timber bay windows and courtyard walls line steep, stone-paved streets. UNESCO&#39;s Tentative List file notes more than a hundred registered buildings and says the monuments were registered in 1974.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Known in Byzantine times as Pyrgion (&#34;little tower&#34;), the settlement passed to the Turks in the early 14th century; sources give the date as 1307 or 1308. Aydınoğlu Mehmed Bey made it the first seat of his beylik and ruled from Birgi until his death around 1334, when his son Umur Bey succeeded him. Ibn Battuta visited Birgi in 1333 and described Mehmed Bey&#39;s palace and the madrasa.</p>
+        <p class="text-slateink leading-relaxed  ">The date of the Ottoman takeover varies by source. The steps usually mentioned are the reign of Bayezid I (around 1390), the return to the Aydınoğulları after Timur&#39;s victory in 1402, and Murad II&#39;s final annexation in 1426. Birgi continued as a centre of learning afterwards: in 1564 Birgivi Mehmed Efendi became chief teacher of the Atâullah Efendi Dârülhadis.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Most of today&#39;s village fabric consists of 18th- and 19th-century houses. Two- and three-storey mansions, timber bay windows and courtyard walls line steep, stone-paved streets. UNESCO&#39;s Tentative List file notes more than a hundred registered buildings and says the monuments were registered in 1974.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="beylik" class="filter-btn">Beylik Period</button><button type="button" data-val="ottoman" class="filter-btn">Ottoman Period</button><button type="button" data-val="modern" class="filter-btn">Modern Era</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="beylik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Byzantine era</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Pyrgion</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="beylik" class="filter-btn">Beylik Period</button><button type="button" data-val="ottoman" class="filter-btn">Ottoman Period</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ulu-cami" data-group="beylik" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Birgi_23_05_1990_Ulu_Cami_Gebetsraum.jpg?width=1920" data-cap="Aydınoğlu Mehmed Bey (Great) Mosque" aria-label="Enlarge photo: Aydınoğlu Mehmed Bey (Great) Mosque"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Birgi_23_05_1990_Ulu_Cami_Gebetsraum.jpg?width=800" alt="Aydınoğlu Mehmed Bey (Great) Mosque" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-birgivi-turbesi" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">When a beylik capital became a village</h2>
         <p class="text-stone-300 leading-relaxed">After the Aydınoğlu centre of power moved to the coast near İzmir and the beylik was absorbed by the Ottomans, Birgi did not grow into a large city. As a result its fabric, from the 14th to the 19th century, was added to layer by layer rather than extensively demolished and rebuilt. UNESCO&#39;s Tentative List file cites this continuity as a main justification.</p><p class="text-stone-300 leading-relaxed">That is why walking is the best way to see Birgi: a mosque dated 1312, an 18th-century mansion and dozens of domestic buildings stand within a few hundred metres of each other in one small town.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">A beylik capital</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The first seat of the Aydınoğulları; the Great Mosque and the dynasty&#39;s tomb date from the early 14th century.</p>
@@ -416,7 +436,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection from the UNESCO file, the Encyclopaedia of Islam, museum and academic sources on Birgi&#39;s history and monuments.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5728" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Historic Town of Birgi</h3>
@@ -527,10 +547,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ödemiş</td><td class="px-5 py-2.5 text-slateink">~9–10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bozdağ</td><td class="px-5 py-2.5 text-slateink">~17 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tire</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Selçuk (Ephesus)</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir</td><td class="px-5 py-2.5 text-slateink">~121 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hrs</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Birgi + Tire</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning in Birgi at the Great Mosque, the tombs and the Çakırağa Mansion, then continue to Tire for its bazaar and mosques in the afternoon.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Birgi + Bozdağ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the village you can drive up Bozdağ for walks on the highland pastures; check the weather and the road conditions beforehand.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">From Ödemiş you reach Birgi by dolmuş (minibus) or private car; regular buses run from İzmir to Ödemiş. The village has narrow, sloping streets, and it is often easier to leave the car at the entrance and walk.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The museum is closed on Mondays; if you want to see Ödemiş&#39;s Monday market, plan around this. The streets are stone-paved and sloping, so wear comfortable shoes. In mosques shoulders and knees should be covered and shoes removed. Flash photography is banned inside the mansion.</p></div>
         </div>
@@ -615,6 +635,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -622,7 +646,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

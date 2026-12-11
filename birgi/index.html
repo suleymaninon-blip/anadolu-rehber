@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Birgi", "description": "Ödemiş'te Aydınoğulları'nın ilk başkenti Birgi: 1312 Ulu Cami, Çakırağa Konağı, Birgivi'nin köyü; UNESCO Geçici Listesi'ndeki tarihi kasaba rehberi.", "url": "https://anatoliaguides.com/birgi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Birgi_ve_tarihi_ta%C5%9F_evler_9.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.2567, "longitude": 28.0672}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Birgi UNESCO Dünya Mirası mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Birgi Tarihi Kenti, 13 Nisan 2012'de UNESCO Dünya Mirası Geçici Listesi'ne alınmıştır (ölçüt ii ve iv); bu henüz Dünya Mirası Listesi'nde olduğu anlamına gelmez."}}, {"@type": "Question", "name": "Birgi nerede ve Ödemiş'ten nasıl gidilir?", "acceptedAnswer": {"@type": "Answer", "text": "Birgi, Ödemiş'in yaklaşık 9–10 km kuzeydoğusundadır. Ödemiş'ten dolmuş ya da özel araçla yaklaşık 15 dakikada ulaşılır; İzmir'e uzaklığı yaklaşık 121 km'dir."}}, {"@type": "Question", "name": "Çakırağa Konağı ne zaman açık ve giriş ücreti nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın sayfasına göre yaz 08:30–19:00, kış 08:30–17:30, Pazartesi kapalı; ücret T.C. vatandaşları için 200 TL, yabancılar için 3 €. Tarife cetvelinde yabancılar için 5 € yazdığı ve sayfa tarihlerinin eski olabileceği için gitmeden doğrulayın."}}, {"@type": "Question", "name": "Ulu Cami ne zaman yapıldı?", "acceptedAnswer": {"@type": "Answer", "text": "Kuzey ve doğu kapıdaki kitabelere göre 712 (1312–13) yılında, Aydınoğlu Mehmed Bey tarafından yaptırılmıştır."}}, {"@type": "Question", "name": "İmam-ı Birgivi kimdir?", "acceptedAnswer": {"@type": "Answer", "text": "16. yüzyılda yaşamış Osmanlı âlimidir. 1523'te Balıkesir'de doğmuş, 1564'te Birgi'deki Dârülhadis'in baş müderrisi olmuştur; 1573'te İstanbul yolunda veba ile ölünce Birgi'ye gömülmüştür. Başlıca eseri et-Tarîkatü'l-Muhammediyye'dir."}}, {"@type": "Question", "name": "Birgi'de ne kadar zaman ayırmalıyım?", "acceptedAnswer": {"@type": "Answer", "text": "Ulu Cami, türbeler ve Çakırağa Konağı için 2–3 saat yeterlidir; tarihi sokakları gezip yemek molası verirseniz yarım gün planlayın."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KASABA</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Pyrgion&#39;dan Aydınoğlu başkentine</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Bizans döneminde Pyrgion (&#34;küçük kule&#34;) adıyla bilinen yerleşim, 14. yüzyılın başında Türklerin eline geçti. Tarihi 1307 ya da 1308 olarak veren kaynaklar vardır. Aydınoğlu Mehmed Bey burayı beyliğinin ilk merkezi yaptı ve yaklaşık 1334&#39;te ölene kadar Birgi&#39;den yönetti; yerine oğlu Umur Bey geçti. İbn Battuta 1333&#39;te Birgi&#39;ye gelip Mehmed Bey&#39;in sarayını ve medreseyi anlattı.</p>
-        <p class="text-slateink leading-relaxed ">Osmanlı yönetimine geçişin tarihi kaynaklara göre değişir. Yıldırım Bayezid dönemi (yaklaşık 1390), Timur&#39;un 1402&#39;deki yenilgisi sonrası Aydınoğulları&#39;na dönüş ve II. Murad&#39;ın 1426&#39;daki kesin ilhakı genellikle anılan basamaklardır. Birgi bu dönemlerden sonra bir ilim merkezi olarak sürdü: Birgivi Mehmed Efendi, 1564&#39;te Atâullah Efendi Dârülhadisi&#39;nin baş müderrisi oldu.</p>
-        <p class="text-slateink leading-relaxed ">Bugünkü köy dokusunun büyük kısmı 18. ve 19. yüzyıl evlerinden oluşur. Dik, taş döşeli sokaklarda iki üç katlı konaklar, ahşap cumbalar ve avlu duvarları sıralanır. UNESCO&#39;nun Geçici Liste dosyası, kasabada yüzün üzerinde tescilli yapı bulunduğunu ve anıtların 1974&#39;te tescil edildiğini belirtir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Bizans döneminde Pyrgion (&#34;küçük kule&#34;) adıyla bilinen yerleşim, 14. yüzyılın başında Türklerin eline geçti. Tarihi 1307 ya da 1308 olarak veren kaynaklar vardır. Aydınoğlu Mehmed Bey burayı beyliğinin ilk merkezi yaptı ve yaklaşık 1334&#39;te ölene kadar Birgi&#39;den yönetti; yerine oğlu Umur Bey geçti. İbn Battuta 1333&#39;te Birgi&#39;ye gelip Mehmed Bey&#39;in sarayını ve medreseyi anlattı.</p>
+        <p class="text-slateink leading-relaxed  ">Osmanlı yönetimine geçişin tarihi kaynaklara göre değişir. Yıldırım Bayezid dönemi (yaklaşık 1390), Timur&#39;un 1402&#39;deki yenilgisi sonrası Aydınoğulları&#39;na dönüş ve II. Murad&#39;ın 1426&#39;daki kesin ilhakı genellikle anılan basamaklardır. Birgi bu dönemlerden sonra bir ilim merkezi olarak sürdü: Birgivi Mehmed Efendi, 1564&#39;te Atâullah Efendi Dârülhadisi&#39;nin baş müderrisi oldu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Bugünkü köy dokusunun büyük kısmı 18. ve 19. yüzyıl evlerinden oluşur. Dik, taş döşeli sokaklarda iki üç katlı konaklar, ahşap cumbalar ve avlu duvarları sıralanır. UNESCO&#39;nun Geçici Liste dosyası, kasabada yüzün üzerinde tescilli yapı bulunduğunu ve anıtların 1974&#39;te tescil edildiğini belirtir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="beylik" class="filter-btn">Beylik Dönemi</button><button type="button" data-val="ottoman" class="filter-btn">Osmanlı Dönemi</button><button type="button" data-val="modern" class="filter-btn">Yakın Dönem</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="beylik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Bizans dönemi</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Pyrgion</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="beylik" class="filter-btn">Beylik Dönemi</button><button type="button" data-val="ottoman" class="filter-btn">Osmanlı Dönemi</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ulu-cami" data-group="beylik" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Birgi_23_05_1990_Ulu_Cami_Gebetsraum.jpg?width=1920" data-cap="Aydınoğlu Mehmed Bey (Ulu) Camii" aria-label="Fotoğrafı büyüt: Aydınoğlu Mehmed Bey (Ulu) Camii"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Birgi_23_05_1990_Ulu_Cami_Gebetsraum.jpg?width=800" alt="Aydınoğlu Mehmed Bey (Ulu) Camii" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-birgivi-turbesi" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Bir beyliğin başkenti köye dönüşünce</h2>
         <p class="text-stone-300 leading-relaxed">Birgi, Aydınoğulları&#39;nın siyasi merkezi İzmir kıyısına taşındıktan ve beylik Osmanlı&#39;ya katıldıktan sonra büyük kente dönüşmedi. Bu yüzden 14. yüzyıldan 19. yüzyıla kadar kasabanın dokusu üst üste eklenmiş ama kapsamlı biçimde yıkılıp yeniden yapılmamıştır. UNESCO&#39;nun Geçici Liste dosyası, bu sürekliliği başlıca gerekçe olarak gösterir.</p><p class="text-stone-300 leading-relaxed">Bu nedenle Birgi&#39;yi görmenin en iyi yolu yürümektir: tek bir kasaba içinde 1312 tarihli bir cami, 18. yüzyıl bir konak ve onlarca sivil ev birbirinden birkaç yüz metre uzaklıktadır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Beylik başkenti</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Aydınoğulları&#39;nın ilk merkezi; Ulu Cami ve hanedan türbesi 14. yüzyıl başından kalır.</p>
@@ -416,7 +436,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Birgi&#39;nin tarihi ve anıtları için UNESCO belgesinden, İslam Ansiklopedisi&#39;nden, müze ve akademik kaynaklardan bir seçki.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5728" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Historic Town of Birgi</h3>
@@ -527,10 +547,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ödemiş</td><td class="px-5 py-2.5 text-slateink">~9–10 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bozdağ</td><td class="px-5 py-2.5 text-slateink">~17 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tire</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Selçuk (Efes)</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir</td><td class="px-5 py-2.5 text-slateink">~121 km</td><td class="px-5 py-2.5 text-slateink">~1,5 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Birgi + Tire</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Birgi&#39;de Ulu Cami, türbeler ve Çakırağa Konağı&#39;nı gezin, öğleden sonra Tire&#39;ye geçip çarşıyı ve camileri görün.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Birgi + Bozdağ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Köyü gezdikten sonra Bozdağ&#39;a çıkıp yaylalarda yürüyüş yapabilirsiniz; hava durumuna ve yol durumuna önceden bakın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ödemiş&#39;ten Birgi&#39;ye dolmuş ya da özel araçla gidilir; İzmir&#39;den Ödemiş&#39;e düzenli otobüs seferleri vardır. Köy dar ve eğimli sokaklıdır; aracı girişte bırakıp yürümek çoğu zaman daha rahattır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Pazartesi müze kapalıdır; yine de pazartesi kurulan Ödemiş pazarını görmek isterseniz bu günü planlayın. Sokaklar taş döşeli ve eğimlidir, rahat ayakkabı giyin. Camilere girerken omuz ve dizler örtülü olmalı, ayakkabılar çıkarılmalıdır. Konağın içinde flaşlı fotoğraf yasaktır.</p></div>
         </div>
@@ -615,6 +635,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -622,7 +646,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

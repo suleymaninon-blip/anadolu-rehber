@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Uzuncaburç", "description": "Uzuncaburç (Diokaisareia) rehberi: Zeus Olbios Tapınağı, Tyche Tapınağı, Helenistik kule, tiyatro, nekropol, giriş bilgileri ve Silifke'den ulaşım.", "url": "https://anatoliaguides.com/uzuncaburc/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diocaesarea_%28Isauria%29_Zeus_temple_exterior_from_southwest_3455.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.5, "longitude": 33.54}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Uzuncaburç nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Mersin'in Silifke ilçesinde, Silifke merkezinin yaklaşık 30 km kuzeyinde, 1.200 metre rakımlı bir köydedir. Silifke'den arabayla yaklaşık 45 dakikadır."}}, {"@type": "Question", "name": "Uzuncaburç'un eski adı nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Roma döneminde kentin adı Diokaisareia (Diocaesarea) idi. Türkmenler yerleşime sonradan, kentin simgesi olan Helenistik kulenin adını verdiler: Uzun burç."}}, {"@type": "Question", "name": "Giriş ücreti ve MüzeKart geçerliliği nedir?", "acceptedAnswer": {"@type": "Answer", "text": "turkishmuseums.com'da T.C. vatandaşı yetişkin için 200 TL, yabancılar için 3 € görünüyor; Bakanlığın 2027 listesinde 1 Nisan 2027'den itibaren 5 € ve MüzeKart ile girilebilir notu var. Güncel tarife için resmî siteye bakın."}}, {"@type": "Question", "name": "Uzuncaburç'ta neler görülür?", "acceptedAnswer": {"@type": "Answer", "text": "Zeus Olbios Tapınağı, Tyche Tapınağı, sütunlu cadde ve tören kapısı, nymphaeum, Helenistik kule, kuzeybatı kapısı ve kuzeydeki vadi nekropolü başlıca yapılardır. Tiyatro restorasyon nedeniyle geçici olarak kapalı olabilir."}}, {"@type": "Question", "name": "Olba ile aynı yer mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır; Olba (Ura) yaklaşık 4 km doğudaki Ören köyündedir. Zeus tapınağı Uzuncaburç'ta, tapınak devletinin ana yerleşimi Olba'dadır. Çoğu kaynak ikisini birlikte 'Olba-Diokaisareia' diye anar."}}, {"@type": "Question", "name": "Uzuncaburç'ta kazılar sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. 2020'den beri Mersin Üniversitesi ekibi, Kültür ve Turizm Bakanlığı izniyle kazı, koruma ve restorasyon çalışmaları yürütüyor."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Bir tapınağın çevresinde büyüyen kent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Uzuncaburç&#39;un hikâyesi, dağın ortasındaki tek bir tapınakla başlar. Zeus Olbios&#39;un kutsal alanı, Dağlık Kilikya&#39;yı yöneten Olba rahip krallarının merkeziydi; ana yerleşim ise yaklaşık 4 km doğudaki Olba&#39;daydı. Geleneksel olarak Zeus tapınağının MÖ 300 dolayında, Büyük İskender&#39;in generali Seleukos I Nikator döneminde yeniden kurulduğu kabul edilir; kentin Seleukos kentlerine benzeyen planı da bu görüşü destekler.</p>
-        <p class="text-slateink leading-relaxed ">MS 72&#39;den sonra İmparator Vespasianus döneminde kutsal alanın çevresinde Diokaisareia kuruldu ve kent kendi adına sikke basma hakkı kazandı. Roma döneminde kent, iki sütunlu cadde, tören kapısı, nymphaeum, Tyche Tapınağı ve tiyatroyla anıtsal bir görünüm kazandı. Hristiyanlık yayılınca tapınakların çoğu kiliseye çevrildi; Zeus tapınağının bu dönüşümü onun bugüne iyi korunmuş ulaşmasının nedenlerinden biri sayılır.</p>
-        <p class="text-slateink leading-relaxed ">Ortaçağda kent küçülürken kule ve tapınaklar ayakta kaldı. Bölgeye yerleşen Türkmenler, köylerine Helenistik kulenin adını verdi: Uzun burç, yani Uzuncaburç. 2020&#39;den beri Mersin Üniversitesi ekibinin yürüttüğü kazılar, Roma yolu, mezarlar ve kuledeki buluntularla kentin yeni yüzlerini ortaya çıkarıyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Uzuncaburç&#39;un hikâyesi, dağın ortasındaki tek bir tapınakla başlar. Zeus Olbios&#39;un kutsal alanı, Dağlık Kilikya&#39;yı yöneten Olba rahip krallarının merkeziydi; ana yerleşim ise yaklaşık 4 km doğudaki Olba&#39;daydı. Geleneksel olarak Zeus tapınağının MÖ 300 dolayında, Büyük İskender&#39;in generali Seleukos I Nikator döneminde yeniden kurulduğu kabul edilir; kentin Seleukos kentlerine benzeyen planı da bu görüşü destekler.</p>
+        <p class="text-slateink leading-relaxed  ">MS 72&#39;den sonra İmparator Vespasianus döneminde kutsal alanın çevresinde Diokaisareia kuruldu ve kent kendi adına sikke basma hakkı kazandı. Roma döneminde kent, iki sütunlu cadde, tören kapısı, nymphaeum, Tyche Tapınağı ve tiyatroyla anıtsal bir görünüm kazandı. Hristiyanlık yayılınca tapınakların çoğu kiliseye çevrildi; Zeus tapınağının bu dönüşümü onun bugüne iyi korunmuş ulaşmasının nedenlerinden biri sayılır.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Ortaçağda kent küçülürken kule ve tapınaklar ayakta kaldı. Bölgeye yerleşen Türkmenler, köylerine Helenistik kulenin adını verdi: Uzun burç, yani Uzuncaburç. 2020&#39;den beri Mersin Üniversitesi ekibinin yürüttüğü kazılar, Roma yolu, mezarlar ve kuledeki buluntularla kentin yeni yüzlerini ortaya çıkarıyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Helenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="late" class="filter-btn">Geç Antik</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 300 dolayı</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Zeus Olbios Tapınağı</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Yapılar</button><button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="outside" class="filter-btn">Kent Çevresi</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-zeus" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/ZEUS_OLBIOS_TEMPLE-DIOCAESAREA-UZUNCA_BUR%C3%87_-_panoramio.jpg?width=1920" data-cap="Zeus Olbios Tapınağı" aria-label="Fotoğrafı büyüt: Zeus Olbios Tapınağı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/ZEUS_OLBIOS_TEMPLE-DIOCAESAREA-UZUNCA_BUR%C3%87_-_panoramio.jpg?width=800" alt="Zeus Olbios Tapınağı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -405,6 +423,8 @@
           <a href="#m-necropolis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (8)</button>
+      </div>
     </div>
   </section>
 
@@ -416,7 +436,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Uzun Burç ve rahip kralların kutsal alanı</h2>
         <p class="text-stone-300 leading-relaxed">Köyün girişinde yükselen Helenistik kule, yalnızca bir savunma yapısı değildir; kentin simgesidir. Bölgeyi &#39;uzun burç&#39; diye adlandıran Türkmenler, yerleşimin ortasında yüzyıllardır ayakta duran bu yapıdan etkilenmişti.</p><p class="text-stone-300 leading-relaxed">Bugün aynı eksen üzerinde Helenistik kule, Roma tören kapısı, Zeus ve Tyche tapınakları ve geç antik kilise bir arada görülür; bu, kentin katmanlarını tek bir yürüyüşte okumayı mümkün kılar.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Katmanlı bir kent</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Helenistik kule ve tapınak, Roma tiyatrosu ve Tyche Tapınağı, geç antik kapı ve kilise tek bir yürüyüş hattında yer alır.</p>
@@ -436,7 +456,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Uzun Kulenin Şehri</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Uzuncaburç adını kentin simgesi olan yüksek Helenistik kuleden alır. Bu kule yüzyıllardır köyün üzerinde bir gözetleme noktası olarak durur.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Zeus Olbios tapınağının sütunları hâlâ ayakta; taş blokları dağlara taşımak başlı başına bir mucizeydi. Yanındaki Tyche Tapınağı&#39;nın sütunları ise kenti kuranların inandığı şansa tanıklık eder.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anlatılana göre kulenin tepesinde bir hazine saklanmış. Her nesilden biri çıkıp aramış, hiçbiri bulamamış; ama kuleden görünen manzara, her defineyi unutturmuş.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Uzuncaburç adını kentin simgesi olan yüksek Helenistik kuleden alır. Bu kule yüzyıllardır köyün üzerinde bir gözetleme noktası olarak durur.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Zeus Olbios tapınağının sütunları hâlâ ayakta; taş blokları dağlara taşımak başlı başına bir mucizeydi. Yanındaki Tyche Tapınağı&#39;nın sütunları ise kenti kuranların inandığı şansa tanıklık eder.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Anlatılana göre kulenin tepesinde bir hazine saklanmış. Her nesilden biri çıkıp aramış, hiçbiri bulamamış; ama kuleden görünen manzara, her defineyi unutturmuş.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -447,7 +468,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Uzuncaburç üzerine akademik makaleler, antik metinler ve resmî ziyaret sayfalarından bir seçki; kaynakların çoğu Türkçe ve İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/olba/article/1269054" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kent Planı</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Diocaesarea&#39;nın Antik Dönem Kent Planına İlişkin Değerlendirme</h3>
@@ -558,10 +579,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Olba (Ören)</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Silifke</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kızkalesi</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mersin merkez</td><td class="px-5 py-2.5 text-slateink">~104 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adana Şakirpaşa Havalimanı</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2,5–3 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Uzuncaburç + Olba</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Uzuncaburç&#39;ta kule, tören kapısı, Zeus ve Tyche tapınaklarını gezin; öğleden sonra Ören köyüne inerek Olba su kemerini ve nekropolü görün.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Silifke ve Uzuncaburç</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Silifke Kalesi ve Müzesi&#39;ni gezip yolda Demircili&#39;deki Roma anıt mezarlarına uğrayarak Uzuncaburç&#39;a çıkın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Silifke&#39;den Uzuncaburç köyüne günde birkaç otobüs ya da dolmuş gider. Arabayla Silifke&#39;den kuzeye yaklaşık 30 km&#39;lik, iyi bir yol izlenir. Mersin&#39;den D400 ile batıya gidip Susanoğlu&#39;ndan kuzeye dönülür.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Köy 1.200 m rakımdadır; yazın serin, kışın soğuk ve yağışlıdır. Sabah erken ya da öğleden sonra gidin, su ve sağlam ayakkabı alın. Tiyatro kapalı olabilir; Olba için ayrıca zaman bırakın.</p></div>
         </div>
@@ -646,6 +667,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -653,7 +678,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Сиде", "description": "Путеводитель по древнему Сиде: храмы Аполлона и Афины, театр, Музей Сиде, история памфилийского порта, цены на вход, часы работы, транспорт.", "url": "https://anatoliaguides.com/ru/side/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Apollo_Side_Wide.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.77, "longitude": 31.39}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний Сиде?", "acceptedAnswer": {"@type": "Answer", "text": "На полуострове примерно в 7 км к югу от центра Манавгата, в провинции Анталья. От аэропорта Антальи около 50 минут на машине."}}, {"@type": "Question", "name": "Сколько стоит билет, и действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Да, граждане Турции могут пройти по MüzeKart. Иностранные посетители платят 7 € за археологический комплекс и 5 € за Музей Сиде; с 1 апреля 2027 года цены вырастут до 8 € и 6 €."}}, {"@type": "Question", "name": "Открыт ли театр Сиде?", "acceptedAnswer": {"@type": "Answer", "text": "По данным министерства, театр закрыт для посетителей на реставрацию с 29 ноября 2024 года. Дату открытия уточняйте на turkishmuseums.com."}}, {"@type": "Question", "name": "Нужен ли билет, чтобы увидеть храм Аполлона?", "acceptedAnswer": {"@type": "Answer", "text": "Храмы стоят на оконечности полуострова у набережной и хорошо видны снаружи. Поскольку границы платной зоны меняются из-за раскопок и благоустройства, уточните у входа, какие участки входят в билет."}}, {"@type": "Question", "name": "Можно ли посетить Сиде ночью?", "acceptedAnswer": {"@type": "Answer", "text": "Да. В рамках программы ночных музеев в летний сезон комплекс открыт до 21:30, а памятники подсвечены. Музей Сиде летом также работает до 21:00."}}, {"@type": "Question", "name": "Правда ли, что Антоний и Клеопатра встретились в Сиде?", "acceptedAnswer": {"@type": "Answer", "text": "Это популярный рассказ, но ни один античный источник не говорит о встрече в Сиде. Документированная история города — это пираты, морское сражение Ганнибала и процветание под властью Рима."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ПОРТОВЫЙ ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город со своим языком</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">По свидетельствам античных авторов, Сиде основали в VII веке до н. э. переселенцы из эолийской Кимы на эгейском побережье. Однако имя города не греческое: на одном из местных анатолийских языков оно означает «гранат», и потому плод стал эмблемой на монетах Сиде. Арриан передаёт любопытное предание о том, что поселенцы забыли греческий язык сразу после высадки и заговорили на своём собственном; этот язык, называемый сидетским, дошёл лишь в нескольких надписях и на монетах и до сих пор не расшифрован полностью.</p>
-        <p class="text-slateink leading-relaxed ">Сиде открыл ворота Александру Македонскому в 333 году до н. э., а в эллинистическое время переходил то к Птолемеям, то к Селевкидам. В 190 году до н. э. у города столкнулись флот Селевкидов и родосский флот; одним крылом селевкидских кораблей командовал изгнанный карфагенский полководец Ганнибал. Во II–I веках до н. э. киликийские пираты использовали гавань Сиде как базу, и, как сообщает Страбон, здесь они продавали пленников с аукциона.</p>
-        <p class="text-slateink leading-relaxed ">При Римской империи, прежде всего во II веке н. э., город достиг расцвета: сложились театр, бани, агоры и храмы на оконечности полуострова. В поздней античности Сиде сжался и отодвинул стены, а около X века был оставлен, когда его жители переселились в Анталью. В 1890-х годах мусульманские переселенцы с Крита основали среди руин деревню Селимие, а в 1947 году начались раскопки под руководством Арифа Мюфида Мансела.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">По свидетельствам античных авторов, Сиде основали в VII веке до н. э. переселенцы из эолийской Кимы на эгейском побережье. Однако имя города не греческое: на одном из местных анатолийских языков оно означает «гранат», и потому плод стал эмблемой на монетах Сиде. Арриан передаёт любопытное предание о том, что поселенцы забыли греческий язык сразу после высадки и заговорили на своём собственном; этот язык, называемый сидетским, дошёл лишь в нескольких надписях и на монетах и до сих пор не расшифрован полностью.</p>
+        <p class="text-slateink leading-relaxed  ">Сиде открыл ворота Александру Македонскому в 333 году до н. э., а в эллинистическое время переходил то к Птолемеям, то к Селевкидам. В 190 году до н. э. у города столкнулись флот Селевкидов и родосский флот; одним крылом селевкидских кораблей командовал изгнанный карфагенский полководец Ганнибал. Во II–I веках до н. э. киликийские пираты использовали гавань Сиде как базу, и, как сообщает Страбон, здесь они продавали пленников с аукциона.</p>
+        <p class="text-slateink leading-relaxed  m-ek">При Римской империи, прежде всего во II веке н. э., город достиг расцвета: сложились театр, бани, агоры и храмы на оконечности полуострова. В поздней античности Сиде сжался и отодвинул стены, а около X века был оставлен, когда его жители переселились в Анталью. В 1890-х годах мусульманские переселенцы с Крита основали среди руин деревню Селимие, а в 1947 году начались раскопки под руководством Арифа Мюфида Мансела.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">Основание</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Римский период</button><button type="button" data-val="late" class="filter-btn">Поздняя античность и запустение</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">VII в. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Переселенцы из Кимы</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="show" class="filter-btn">Представления</button><button type="button" data-val="sacred" class="filter-btn">Святилище</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-anitsal-cesme" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/An%C4%B1tsal_%C3%87e%C5%9Fme_%28Side%29.jpg?width=1920" data-cap="Монументальный фонтан (нимфей)" aria-label="Увеличить фото: Монументальный фонтан (нимфей)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/An%C4%B1tsal_%C3%87e%C5%9Fme_%28Side%29.jpg?width=800" alt="Монументальный фонтан (нимфей)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -388,6 +406,8 @@
           <a href="#m-tapinaklar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -399,7 +419,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Афина, Аполлон и гранат: самобытность Сиде</h2>
         <p class="text-stone-300 leading-relaxed">В центре религиозной жизни Сиде стояли два божества. Афина была покровительницей города: праздник в её честь знаменовал открытие навигационного сезона, и безопасность морской торговли поручалась ей. Аполлон, почитавшийся как «Аполлон Сидетский», приобрёл характер, свойственный только этому городу. Поставив их храмы рядом у входа в гавань, город воплотил это двойное покровительство в камне.</p><p class="text-stone-300 leading-relaxed">Гранат, давший городу имя, был частью той же самобытности. На монетах Сиде гранат изображён вместе с образом Афины; плод, символизирующий плодородие и изобилие, был подходящей эмблемой для города, разбогатевшего на морской торговле. Наблюдая сегодня закат перед храмами, вы видите примерно тот же вид, который открывался древним морякам, входившим в гавань.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Эмблема-гранат</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Имя Сиде на местном языке означает «гранат», и этот плод изображён символом на монетах города.</p>
@@ -419,11 +439,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Боги являются на закате</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Говорят, что храм Аполлона построили лицом к морю, точно туда, где заходит солнце. Когда солнце касалось горизонта, свет просачивался между колоннами, словно сам бог смотрел изнутри храма.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Люди приезжали из дальних стран, чтобы увидеть это зрелище; поэты, путешественники и купцы хотели собственными глазами убедиться в нём.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Сегодня сотни посетителей каждый вечер разделяют ту же картину. Некоторые виды красоты не изменились за две тысячи лет.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Говорят, что храм Аполлона построили лицом к морю, точно туда, где заходит солнце. Когда солнце касалось горизонта, свет просачивался между колоннами, словно сам бог смотрел изнутри храма.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Люди приезжали из дальних стран, чтобы увидеть это зрелище; поэты, путешественники и купцы хотели собственными глазами убедиться в нём.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Сегодня сотни посетителей каждый вечер разделяют ту же картину. Некоторые виды красоты не изменились за две тысячи лет.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Ганнибал</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка античных авторов, публикаций команды раскопок и официальных источников о Сиде.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.gutenberg.org/files/46976/46976-h/46976-h.htm" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Античный источник</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">The Anabasis of Alexander, I.26</h3>
@@ -545,10 +566,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Манавгата</td><td class="px-5 py-2.5 text-slateink">~7 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Водопад Манавгат</td><td class="px-5 py-2.5 text-slateink">~12 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аспендос</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аланья</td><td class="px-5 py-2.5 text-slateink">~60 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Антальи</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Антальи</td><td class="px-5 py-2.5 text-slateink">~75 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">День в Сиде</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Войдите утром у Монументального фонтана и осмотрите улицу с колоннадами, агору и Музей Сиде. После обеда отдохните в городе, а затем пройдите к храмам Аполлона и Афины на закат.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Сиде + Аспендос</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Рано утром осмотрите театр и акведук Аспендоса. После обеда поезжайте в Сиде и осмотрите подсвеченные руины в часы ночного посещения.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из Антальи в Манавгат регулярно ходят автобусы, а от автовокзала Манавгата в Сиде отправляются маршрутки (долмуши). От парковки у входа в древний город можно пройти пешком в старый город или воспользоваться небольшими городскими шаттлами.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом в полдень среди руин мало тени, поэтому приходите рано утром или в часы ночного посещения. К храмам приходите заранее ради заката: летними вечерами там очень многолюдно.</p></div>
         </div>
@@ -633,6 +654,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -640,7 +665,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

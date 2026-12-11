@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Claros", "description": "Your guide to Claros: Ionia's only Doric temple, the underground oracle chambers, the Sacred Way and honorary monuments, plus excavation history, hours and travel.", "url": "https://anatoliaguides.com/en/klaros/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Klaros01.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38, "longitude": 27.08}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Claros?", "acceptedAnswer": {"@type": "Answer", "text": "In Ahmetbeyli, in the Menderes district of İzmir, in the valley south of Cumaovası. It is roughly 50 km from central İzmir and about 30 km from Ephesus."}}, {"@type": "Question", "name": "Is there an entrance fee at Claros?", "acceptedAnswer": {"@type": "Answer", "text": "The ministry portal lists admission as free for every visitor category, but check turkishmuseums.com before you go. The Aegean Museum Pass is valid at more than 40 museums and sites in the region."}}, {"@type": "Question", "name": "How long does a visit to Claros take?", "acceptedAnswer": {"@type": "Answer", "text": "The site is small; allow 1–1.5 hours including the Archeopark and the underground chambers. Combine it with nearby Notion and plan half a day."}}, {"@type": "Question", "name": "Why was Claros important?", "acceptedAnswer": {"@type": "Answer", "text": "Together with Delphi and Didyma it was one of the three great oracles of Apollo in the ancient world. Because all the elements of the oracle were found in place, it is considered the centre where we can best understand how an oracle worked."}}, {"@type": "Question", "name": "Who were the seers and how was the oracle given?", "acceptedAnswer": {"@type": "Answer", "text": "Unlike Delphi, the seer at Claros was a man. In an underground chamber he drank sacred water and then delivered Apollo's answer, usually in verse."}}, {"@type": "Question", "name": "Are excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ege University has run excavations at the sanctuary since 2001; before them Louis and Jeanne Robert (1950–1961) and Juliette de La Genière (1988–1997) worked here."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE SANCTUARY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Delphi&#39;s rival in Anatolia</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Although Claros now lies about 1.6 km inland, it was founded on the edge of a bay, on marshy ground. Over time the silt carried by the Ahmetbeyli stream (ancient Ales) filled the bay, the coastline retreated and the sanctuary disappeared beneath mud. Flooding and groundwater have therefore been the excavators&#39; biggest problems. The Colophonians traced the site back to the 13th century BC; archaeology points to a circular altar of Apollo from the Late Bronze and Early Iron Age.</p>
-        <p class="text-slateink leading-relaxed ">According to ancient tradition, the oracle was founded by Manto, daughter of the Theban seer Teiresias. Following Apollo&#39;s command, Manto married the Cretan Rhakios, and their son Mopsos became the first priest and king. The sacred spring was said to have sprung from Manto&#39;s tears. The real history is more detailed: in the Archaic period the first temples of Apollo, Artemis and Leto were built; in the Hellenistic period the great Doric temple, the Propylon and honorary monuments were added; and in the Roman period the Sacred Way filled with statue bases dedicated by emperors, governors and cities.</p>
-        <p class="text-slateink leading-relaxed ">What makes Claros special is that every element of the oracle&#39;s operation can still be read on site. The seer drank sacred water in a two-vaulted underground room and then relayed the god&#39;s words, usually in verse. The names of delegations that came to consult the oracle, and of the boys&#39; choirs who sang hymns to Apollo, are carved into the stones of the Propylon and other structures, showing just how wide a geography the oracle served.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Although Claros now lies about 1.6 km inland, it was founded on the edge of a bay, on marshy ground. Over time the silt carried by the Ahmetbeyli stream (ancient Ales) filled the bay, the coastline retreated and the sanctuary disappeared beneath mud. Flooding and groundwater have therefore been the excavators&#39; biggest problems. The Colophonians traced the site back to the 13th century BC; archaeology points to a circular altar of Apollo from the Late Bronze and Early Iron Age.</p>
+        <p class="text-slateink leading-relaxed  ">According to ancient tradition, the oracle was founded by Manto, daughter of the Theban seer Teiresias. Following Apollo&#39;s command, Manto married the Cretan Rhakios, and their son Mopsos became the first priest and king. The sacred spring was said to have sprung from Manto&#39;s tears. The real history is more detailed: in the Archaic period the first temples of Apollo, Artemis and Leto were built; in the Hellenistic period the great Doric temple, the Propylon and honorary monuments were added; and in the Roman period the Sacred Way filled with statue bases dedicated by emperors, governors and cities.</p>
+        <p class="text-slateink leading-relaxed  m-ek">What makes Claros special is that every element of the oracle&#39;s operation can still be read on site. The seer drank sacred water in a two-vaulted underground room and then relayed the god&#39;s words, usually in verse. The names of delegations that came to consult the oracle, and of the boys&#39; choirs who sang hymns to Apollo, are carved into the stones of the Propylon and other structures, showing just how wide a geography the oracle served.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Founding &amp; Archaic</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="late" class="filter-btn">Abandonment</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">13th century BC (tradition)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Manto and Mopsos</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Temples</button><button type="button" data-val="ritual" class="filter-btn">Ritual &amp; Sacrifice</button><button type="button" data-val="memorial" class="filter-btn">Monuments &amp; Entrance</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-temple" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Claros_temple_2004-11-14.jpg?width=1920" data-cap="Temple of Apollo" aria-label="Enlarge photo: Temple of Apollo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claros_temple_2004-11-14.jpg?width=800" alt="Temple of Apollo" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -397,6 +415,8 @@
           <a href="#m-artemis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -408,7 +428,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Unlike Delphi: a male seer and a darkened chamber</h2>
         <p class="text-stone-300 leading-relaxed">The most striking thing about Claros is that the way the oracle operated can still be read on the ground. While Delphi had a female seer, the Pythia, the seer at Claros was a man who delivered Apollo&#39;s words in an underground chamber after drinking sacred water.</p><p class="text-stone-300 leading-relaxed">The two vaulted rooms beneath the temple&#39;s cella formed the stage for this ritual: an eastern waiting hall, a western room with a well and a narrow blue marble corridor connecting the two. The layout suggests a ritual of gradual approach and enclosure.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">A male seer</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">At Claros Apollo&#39;s voice was not a woman&#39;s but a man&#39;s; answers were usually delivered in verse.</p>
@@ -428,11 +448,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Apollo&#39;s Sacred Grove</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">At Claros, Apollo spoke: the seer descended into the underground chamber, drank the sacred water and the god&#39;s voice came from his mouth.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the legend, this sacred water came from the river Styx, the river of the underworld, so the seer who drank it set one foot in the world of the dead. Another tradition says that the spring was born from the tears of Manto, who founded the oracle.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Emperors, generals, city-states: all of them came to Claros to learn the future.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">At Claros, Apollo spoke: the seer descended into the underground chamber, drank the sacred water and the god&#39;s voice came from his mouth.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to the legend, this sacred water came from the river Styx, the river of the underworld, so the seer who drank it set one foot in the world of the dead. Another tradition says that the spring was born from the tears of Manto, who founded the oracle.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Emperors, generals, city-states: all of them came to Claros to learn the future.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_apollon_vgzdrc" alt="Apollo" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Apollo</h3>
@@ -459,7 +480,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of ministry sources, excavation reports and research articles on Claros; some are in Turkish or French.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.ktb.gov.tr/EN-114131/claros.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Claros</h3>
@@ -570,10 +591,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ancient Notion</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Colophon (Değirmendere)</td><td class="px-5 py-2.5 text-slateink">~13 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ephesus / Selçuk</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kuşadası</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central İzmir (Konak)</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Claros + Notion</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit Claros in the morning, then take the short drive to Notion for the city walls, the Temple of Athena and the theatre. Together the two places tell the story of an oracle and the harbour city attached to it in a single day.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Three Oracles</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Claros in the morning and Ephesus in the afternoon, then continue next day to Didyma at Didim to see the Apollo oracle centres of the ancient world side by side.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Public transport is limited: dolmuş or bus services (line 775) from Menderes and Özdere to Ahmetbeyli are reported, but you may have to walk or take a taxi for the last few kilometres to the site. Arriving by your own car is the easiest option.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The sanctuary lies in a marshy valley, so the ground can be muddy after rain; wear sturdy shoes. Check before you go whether the underground chambers are open to visitors.</p></div>
         </div>
@@ -658,6 +679,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -665,7 +690,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

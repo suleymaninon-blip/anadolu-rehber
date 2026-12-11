@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Kaunos", "description": "Kaunos antik kenti rehberi: Dalyan'ın kaya mezarları, tiyatro, liman ve Bizans kilisesi; tarihçe, giriş ücreti, saatler ve tekneyle ulaşım.", "url": "https://anatoliaguides.com/kaunos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lycian_Kings_Tombs-Dalyan.JPG?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.84, "longitude": 28.58}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kaunos antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Muğla'nın Köyceğiz ilçesine bağlı Çandır Mahallesi'nde, Dalyan Çayı'nın batı yakasında, Dalyan'ın tam karşısındadır. Dalyan'dan tekneyle yaklaşık 10 dakika, Dalaman Havalimanı'ndan yaklaşık 35 dakikalık yoldadır."}}, {"@type": "Question", "name": "Kaunos'a nasıl gidilir?", "acceptedAnswer": {"@type": "Answer", "text": "En yaygın yol Dalyan'dan kalkan nehir tekneleridir; yaklaşık 10 dakikalık yolculuktan sonra ağaçlı bir yolda 15 dakika yürünür. Arabalı feribotla karşıya geçmek ya da Çandır Köyü üzerinden karayoluyla ören yerinin önüne gelmek de mümkündür."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Yabancı ziyaretçiler için bilet 3 €'dur (1 Nisan 2027'den itibaren 5 €); 8 yaş altı ücretsizdir. T.C. vatandaşları MüzeKart ile girer; 18 yaş altı ve 65 yaş üstü ücretsizdir."}}, {"@type": "Question", "name": "Kral Mezarları'na girilebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Mezarlar kayalığın yüksek kesiminde, nehrin karşı tarafındadır ve en iyi tekneden izlenir. İçlerine giriş koruma önlemleri nedeniyle sınırlı olabilir; güncel durumu tekne turu satan işletmelerden ya da Fethiye Müzesi'nden sorun."}}, {"@type": "Question", "name": "Kaunos UNESCO Dünya Mirası mı?", "acceptedAnswer": {"@type": "Answer", "text": "Henüz değil. Kaunos 2014'ten beri UNESCO Dünya Mirası Geçici Listesi'nde yer alır; kalıcı listeye girmesi için çalışmalar sürüyor."}}, {"@type": "Question", "name": "Kazılar hâlâ sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. 1966'da Baki Öğün'ün başlattığı kazılar 2000'den 2021'e dek Cengiz Işık, 2021'den beri Ufuk Çörtük başkanlığında kesintisiz sürüyor; 2026 kazıların 60. yılı."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Deniz ile nehir arasında bir sınır kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kaunos, Dalyan Çayı&#39;nın (antik adıyla Kalbis) batı yakasında, bugünkü Dalyan&#39;ın tam karşısında yer alır. Antik çağda Karya ile Likya arasındaki sınır bölgesinin merkeziydi; Kaunoslular Karyalılarla akraba ama ayrı bir dil konuşuyordu. Efsaneye göre kenti Miletos&#39;un oğlu Kaunos kurdu; Herodotos ise Kaunoslular&#39;ı Karya&#39;nın yerlisi sayar, kendilerinin Girit kökenli olduklarını söylediğini de aktarır.</p>
-        <p class="text-slateink leading-relaxed ">Kent MÖ 4. yüzyılda Karya yöneticisi Mausolos döneminde büyüyüp Yunan görünümü kazandı; sonraki yüzyıllarda sırasıyla Makedon, Rodos ve Roma egemenliği altına girdi. Roma çağında hamamlar, palaestra ve genişletilmiş tiyatroyla zenginleşti. Ama limanı besleyen Dalyan Çayı&#39;nın taşıdığı alüvyon MÖ 200 dolayında denizi geri çekmeye başlamıştı; kent bugün kıyıdan yaklaşık 8 km içeridedir.</p>
-        <p class="text-slateink leading-relaxed ">Durgunlaşan sular Kaunos&#39;a sıtmayla anılan bir ün de getirdi. 15. yüzyıldaki ağır bir sıtma salgınının ve Türkmen boylarının bölgeye gelişinin ardından kent tümüyle terk edildi. Unutulan kentin yerini 1842&#39;de İngiliz arkeolog Hoskyn belirledi; 1966&#39;da başlayan kazılar aralıksız sürüyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kaunos, Dalyan Çayı&#39;nın (antik adıyla Kalbis) batı yakasında, bugünkü Dalyan&#39;ın tam karşısında yer alır. Antik çağda Karya ile Likya arasındaki sınır bölgesinin merkeziydi; Kaunoslular Karyalılarla akraba ama ayrı bir dil konuşuyordu. Efsaneye göre kenti Miletos&#39;un oğlu Kaunos kurdu; Herodotos ise Kaunoslular&#39;ı Karya&#39;nın yerlisi sayar, kendilerinin Girit kökenli olduklarını söylediğini de aktarır.</p>
+        <p class="text-slateink leading-relaxed  ">Kent MÖ 4. yüzyılda Karya yöneticisi Mausolos döneminde büyüyüp Yunan görünümü kazandı; sonraki yüzyıllarda sırasıyla Makedon, Rodos ve Roma egemenliği altına girdi. Roma çağında hamamlar, palaestra ve genişletilmiş tiyatroyla zenginleşti. Ama limanı besleyen Dalyan Çayı&#39;nın taşıdığı alüvyon MÖ 200 dolayında denizi geri çekmeye başlamıştı; kent bugün kıyıdan yaklaşık 8 km içeridedir.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Durgunlaşan sular Kaunos&#39;a sıtmayla anılan bir ün de getirdi. 15. yüzyıldaki ağır bir sıtma salgınının ve Türkmen boylarının bölgeye gelişinin ardından kent tümüyle terk edildi. Unutulan kentin yerini 1842&#39;de İngiliz arkeolog Hoskyn belirledi; 1966&#39;da başlayan kazılar aralıksız sürüyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Arkaik &amp; Klasik</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 9. yüzyıl ve öncesi</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">İlk izler</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="necro" class="filter-btn">Mezarlar</button><button type="button" data-val="life" class="filter-btn">Gösteri &amp; Yaşam</button><button type="button" data-val="civic" class="filter-btn">Kamusal &amp; Bilim</button><button type="button" data-val="sacred" class="filter-btn">Kilise</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kayamezarlari" data-group="necro" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Kaunos_Kral_Mezarlar%C4%B1_Dalyan_Ortaca_Mu%C4%9Fla.jpg?width=1920" data-cap="Kaya Mezarları (Kral Mezarları)" aria-label="Fotoğrafı büyüt: Kaya Mezarları (Kral Mezarları)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaunos_Kral_Mezarlar%C4%B1_Dalyan_Ortaca_Mu%C4%9Fla.jpg?width=800" alt="Kaya Mezarları (Kral Mezarları)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           <a href="#m-kayamezarlari" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Alüvyonun sildiği liman</h2>
         <p class="text-stone-300 leading-relaxed">Kaunos&#39;un hikâyesi, nehrin taşıdığı çamurla yazılmıştır. Dalyan Çayı&#39;nın taşıdığı alüvyon antik koyu doldurdu; MÖ 200 dolayında başlayan bu süreç kenti bugünkü kıyıdan yaklaşık 8 km içeride bıraktı. Kentin iki limanı vardı: güneydeki liman ve bugün Sülüklü Göl olarak bilinen iç liman. Şimdi onların yerinde sazlıklarla kaplı bir delta görülüyor.</p><p class="text-stone-300 leading-relaxed">Bu değişim hem ticareti hem sağlığı etkiledi. Limanın çevresindeki durgun sular sıtmayı getirdi; Kaunos antik dünyada bu yüzden de anıldı. Yine de kent tuzuyla, ticareti ve gümrük düzeniyle antik ekonominin en iyi belgelenmiş küçük örneklerinden biri olarak ayakta kaldı.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">İki liman</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Güneydeki liman ile bugünkü Sülüklü Göl&#39;e denk gelen iç liman kenti denizle bağlıyordu; çekilen deniz bugün sazlık ve lagün manzarası bıraktı.</p>
@@ -423,11 +443,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Nehrin Ağzındaki Şehir</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kaunos, bataklıklara yakınlığı yüzünden kötü bir ün kazanmıştı. Antik çağda &#39;Kaunoslular neden bu kadar solgun?&#39; diye sorulurdu. Cevap belliydi: sıtma.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Ama Kaunoslular bu zorluğa rağmen güzel şeyler yaptı. Kayaya oyulan tapınak cepheli mezarlar bugün Dalyan Kanalı&#39;ndan tekneyle geçenleri büyülüyor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Efsaneye göre bu mezarlarda gömülenler her gece nehirde yüzüyor. Gemiciler bazen sularda gölgeler gördüklerini anlatır.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Kaunos, bataklıklara yakınlığı yüzünden kötü bir ün kazanmıştı. Antik çağda &#39;Kaunoslular neden bu kadar solgun?&#39; diye sorulurdu. Cevap belliydi: sıtma.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Ama Kaunoslular bu zorluğa rağmen güzel şeyler yaptı. Kayaya oyulan tapınak cepheli mezarlar bugün Dalyan Kanalı&#39;ndan tekneyle geçenleri büyülüyor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Efsaneye göre bu mezarlarda gömülenler her gece nehirde yüzüyor. Gemiciler bazen sularda gölgeler gördüklerini anlatır.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Protogenes</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Kaunos üzerine resmî başvuru metni, araştırma tarihçesi, ziyaretçi bilgileri ve haber kaynaklarından bir seçki; yayınların bir kısmı İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5906/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient City of Kaunos</h3>
@@ -549,10 +570,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalyan merkezi (tekneyle)</td><td class="px-5 py-2.5 text-slateink">~2–3 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ortaca</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İztuzu Plajı</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Köyceğiz</td><td class="px-5 py-2.5 text-slateink">~28 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Havalimanı</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Dalyan nehir turu</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dalyan&#39;dan tekneyle Kaunos&#39;a geçin, ören yerini gezin ve dönüşte Kral Mezarları&#39;nı nehirden izleyin. Tur çoğu zaman Sülüklü Göl ve İztuzu duraklarıyla birleştirilir.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kaunos + İztuzu</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabahın serinliğinde kenti gezin, öğleden sonra yaklaşık 12 km ötedeki İztuzu kumsalında günü bitirin. Kumsal caretta yuvalama alanıdır; yaz aylarında kurallara uyun.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dalyan&#39;a Dalaman Havalimanı&#39;ndan ve Fethiye, Muğla yönünden gelen otobüslerle ulaşılır. Dalyan iskelesinden ören yerine nehir tekneleri ve arabalı feribot vardır; karayoluyla gidecekler Çandır Köyü üzerinden ören yerinin önünde park edebilir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz öğleninde kentte gölge azdır; sabah erken ya da öğleden sonra gidin, su, şapka ve sağlam ayakkabı alın. Kral Mezarları&#39;nı ışığın yumuşadığı saatlerde nehirden izlemek en iyi görüntüyü verir.</p></div>
         </div>
@@ -637,6 +658,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -644,7 +669,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

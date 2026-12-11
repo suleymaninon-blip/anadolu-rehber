@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Эгеи", "description": "Эгеи в Юмурталыке, Адана: культ Асклепия, некрополь македонского времени, крепость Аяс и средневековое Лаяццо; история, раскопки и советы посетителям.", "url": "https://anatoliaguides.com/ru/aigeai/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_1840.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Adana", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.05, "longitude": 35.98}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где сегодня находятся Эгеи?", "acceptedAnswer": {"@type": "Answer", "text": "Древний город лежит под центром района Юмурталык в Адане, примерно в 82 км от Аданы и около 35 км от Джейхана."}}, {"@type": "Question", "name": "Что можно увидеть в Эгеях?", "acceptedAnswer": {"@type": "Answer", "text": "Большая часть видимого относится к Средним векам: крепость Аяс у гавани и Морской замок в море. Античные храмы и другие здания либо лежат под городком, либо не обнаружены."}}, {"@type": "Question", "name": "Есть ли плата за вход?", "acceptedAnswer": {"@type": "Answer", "text": "Актуальной платы и часов работы в официальных источниках мы не нашли. Перед посещением рекомендуем спросить в Управлении культуры и туризма провинции Адана."}}, {"@type": "Question", "name": "Где находится храм Асклепия?", "acceptedAnswer": {"@type": "Answer", "text": "Монеты и письменные источники подтверждают существование храма, но его местоположение пока не установлено."}}, {"@type": "Question", "name": "Что нашли при раскопках 2026 года?", "acceptedAnswer": {"@type": "Answer", "text": "В ходе спасательных раскопок под руководством Управления музея Аданы в некрополе площадью около 33 декаров выявлено 30 могил, а 10 эллинистических могил вскрыты полностью. Научный консультант предполагает, что некоторые из них могут принадлежать македонским воинам; пока это лишь гипотеза."}}, {"@type": "Question", "name": "Откуда название Аяс?", "acceptedAnswer": {"@type": "Answer", "text": "В Средние века город назывался Лаяццо. Когда в 1337 году его взяли мамлюки, он стал Аясом; название Юмурталык появилось позднее."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">От города коз до Аяса</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Название Эгеи, как считают, происходит от греческого слова «коза». Город был основан в эллинистическую эпоху, скорее всего при Селевкидах, как военно-морская база для контроля над Исским заливом. Одно предание гласит, что его основали македонские воины Александра Великого в память о нём, а монеты города связывают его с Александром и Македонией.</p>
-        <p class="text-slateink leading-relaxed ">Чеканя собственную монету со II века до н. э., Эгеи получили от Цезаря в 47 году до н. э. статус свободного города и использовали на монетах «эру Цезаря». С середины II века н. э. город выделялся как военно-морская база, торговый порт и центр врачевания. В III веке культ Асклепия стал лицом города; его укрепили визиты Септимия Севера и Каракаллы, а также титул неокора при Александре Севере.</p>
-        <p class="text-slateink leading-relaxed ">В Средние века под именем Лаяццо город стал одним из главных портов генуэзских и венецианских купцов. Когда в 1337 году его взяли мамлюки, он получил имя Аяс, а после прихода османов в 1517 году его торговая роль угасла. К XIX веку это был небольшой городок; сегодня он — центр района Юмурталык.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Название Эгеи, как считают, происходит от греческого слова «коза». Город был основан в эллинистическую эпоху, скорее всего при Селевкидах, как военно-морская база для контроля над Исским заливом. Одно предание гласит, что его основали македонские воины Александра Великого в память о нём, а монеты города связывают его с Александром и Македонией.</p>
+        <p class="text-slateink leading-relaxed  ">Чеканя собственную монету со II века до н. э., Эгеи получили от Цезаря в 47 году до н. э. статус свободного города и использовали на монетах «эру Цезаря». С середины II века н. э. город выделялся как военно-морская база, торговый порт и центр врачевания. В III веке культ Асклепия стал лицом города; его укрепили визиты Септимия Севера и Каракаллы, а также титул неокора при Александре Севере.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В Средние века под именем Лаяццо город стал одним из главных портов генуэзских и венецианских купцов. Когда в 1337 году его взяли мамлюки, он получил имя Аяс, а после прихода османов в 1517 году его торговая роль угасла. К XIX веку это был небольшой городок; сегодня он — центр района Юмурталык.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="ancient" class="filter-btn">Эллинизм и Рим</button><button type="button" data-val="late" class="filter-btn">Поздняя античность</button><button type="button" data-val="medieval" class="filter-btn">Средние века и позднее время</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Эллинистический период</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Основан как военно-морская база</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="medieval" class="filter-btn">Средневековые сооружения</button><button type="button" data-val="ancient" class="filter-btn">Античные остатки</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ayas-kalesi" data-group="medieval" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_2444.jpg?width=1920" data-cap="Крепость Аяс (сухопутная)" aria-label="Увеличить фото: Крепость Аяс (сухопутная)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_2444.jpg?width=800" alt="Крепость Аяс (сухопутная)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -293,7 +311,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Бог врачевания и императоры</h2>
         <p class="text-stone-300 leading-relaxed">Культ Асклепия в Эгеях был не только медицинским центром. В III веке н. э. императоры заявляли на монетах о своей преданности городу и богу; выздоровление Каракаллы от болезни в 215 году и признание Александра Севера верховным жрецом храма — примеры этой связи.</p><p class="text-stone-300 leading-relaxed">Даже с подъёмом христианства культ угасал нелегко: источники говорят, что Константин велел разрушить храм, а Юлиан приказал его восстановить.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Храм на монетах</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">На монетах времён Коммода Асклепий изображён внутри четырёхколонного храма.</p>
@@ -313,11 +331,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Тайна киликийской гавани</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Эгеи были воротами Киликийской равнины к морю. Зерно и оливковое масло с равнины грузили здесь на корабли и развозили по другим портам.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно местному преданию, каждое слово, произнесённое в святилище города, сбывалось спустя годы. Поэтому поэты и ищущие исцеления тщательно выбирали слова.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Сегодня следы античной гавани смотрят на Средиземное море. Кораблей уже нет, но горизонт остался прежним.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Эгеи были воротами Киликийской равнины к морю. Зерно и оливковое масло с равнины грузили здесь на корабли и развозили по другим портам.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Согласно местному преданию, каждое слово, произнесённое в святилище города, сбывалось спустя годы. Поэтому поэты и ищущие исцеления тщательно выбирали слова.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Сегодня следы античной гавани смотрят на Средиземное море. Кораблей уже нет, но горизонт остался прежним.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Аполлоний Тианский</h3>
@@ -334,7 +353,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка научных работ и газетных материалов об Эгеях; резюме приведены лишь для ориентировки.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://arastirmax.com/en/system/files/dergiler/260436/makaleler/2/2/arastirmax-kilikyadaki-aigeai-kenti-tarihi.pdf" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">История города</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kilikya&#39;daki Aigeai Kenti ve Tarihi</h3>
@@ -439,10 +458,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Джейхан</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Адана (центр)</td><td class="px-5 py-2.5 text-slateink">~82 km</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Аданы Шакирпаша</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 ч 20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Национальный парк лагуны Юмурталык</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Эгеи + набережная Юмурталыка</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром осмотрите крепость Аяс и гавань, затем прогуляйтесь по берегу. Пообедайте в ресторане у моря.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Эгеи + Музей Аданы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Увидьте находки региона в Археологическом музее Аданы, затем отправляйтесь в Юмурталык, чтобы узнать город на месте.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из Аданы в Юмурталык через Джейхан ходят маршрутные микроавтобусы-долмуши; расписание меняется по сезонам, поэтому уточняйте заранее.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Крепость частично разрушена, а земля неровная, поэтому надевайте прочную обувь. Летом приходите утром, чтобы избежать полуденной жары.</p></div>
         </div>
@@ -527,6 +546,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -534,7 +557,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

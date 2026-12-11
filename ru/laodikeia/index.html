@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Лаодикея", "description": "Путеводитель по Лаодикее: одна из семи церквей близ Денизли; крупнейший стадион Анатолии, улица Сирии, два театра и церковь; цены, часы работы, транспорт.", "url": "https://anatoliaguides.com/ru/laodikeia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laodikeia%2C_Tempel.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Denizli", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.8394, "longitude": 29.1072}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Лаодикея?", "acceptedAnswer": {"@type": "Answer", "text": "Примерно в 6 км к северу от Денизли, в квартале Гонджалы, у дороги на Памуккале. От центра Денизли — около 10 минут на машине."}}, {"@type": "Question", "name": "Сколько стоит вход и действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Да, MüzeKart принимается. Взрослый билет стоит 200 TL для граждан Турции и 12 € для иностранцев; с 1 апреля 2027 года билет для иностранцев будет стоить 13 €. Граждане Турции младше 18 и старше 65 лет входят бесплатно."}}, {"@type": "Question", "name": "Когда открыто?", "acceptedAnswer": {"@type": "Answer", "text": "Ежедневно. Летом (1 мая–1 октября) 08:00–21:00, зимой (1 октября–30 апреля) 08:00–17:00; касса закрывается в час закрытия."}}, {"@type": "Question", "name": "Лаодикея и Иераполь — одно и то же место?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Это соседние, но отдельные древние города; Иераполь стоит над травертинами Памуккале, а Лаодикея лежит примерно в 10 км к югу, близ Денизли. Оба можно осмотреть за один день."}}, {"@type": "Question", "name": "Почему Лаодикея — одна из семи церквей?", "acceptedAnswer": {"@type": "Answer", "text": "Книга Откровения (1:11 и 3:14–22) обращается к семи церквам Малой Азии, и Лаодикея — одна из них. Большая базилика, найденная в 2010 году, — самое впечатляющее свидетельство этого христианского прошлого."}}, {"@type": "Question", "name": "Входит ли Лаодикея в Список Всемирного наследия ЮНЕСКО?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Город включён в Предварительный список Всемирного наследия ЮНЕСКО в 2013 году; это предварительный шаг к внесению в Список."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Богатая метрополия Ликосской долины</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Лаодикея лежит примерно в 6 км к северу от Денизли на плато, ограниченном ручьями Ликос (Чюрюксу), Капрос (Башлыча) и Асопос (Гюмюшчай). Город занимает около пяти квадратных километров и окружён некрополями со всех четырёх сторон. Раскопки показывают, что поселение существовало непрерывно от халколита (около 5500 года до н. э.) до VII века н. э.</p>
-        <p class="text-slateink leading-relaxed ">Первое название — Роас, затем Диополь, город Зевса. В середине III века до н. э. царь Антиох II заново основал город и назвал его в честь своей жены Лаодики. Римское владычество началось около 130–129 годов до н. э. Положение на перекрёстке сделало город торговым центром; важнейшим товаром были ткани, и лаодикейское сукно упоминается даже в Эдикте Диоклетиана о ценах 301 года н. э.</p>
-        <p class="text-slateink leading-relaxed ">Ярче всего Лаодикея расцвела в I–III веках, а второе возрождение пережила в IV–VI веках. Одна из семи церквей Откровения и важный центр раннего христианства, она была оставлена после великого землетрясения при Фоке в начале VII века. Жители перебрались в район крепости Денизли и в Хисаркёй; средневековое название города Ладик со временем превратилось в Денизли.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Лаодикея лежит примерно в 6 км к северу от Денизли на плато, ограниченном ручьями Ликос (Чюрюксу), Капрос (Башлыча) и Асопос (Гюмюшчай). Город занимает около пяти квадратных километров и окружён некрополями со всех четырёх сторон. Раскопки показывают, что поселение существовало непрерывно от халколита (около 5500 года до н. э.) до VII века н. э.</p>
+        <p class="text-slateink leading-relaxed  ">Первое название — Роас, затем Диополь, город Зевса. В середине III века до н. э. царь Антиох II заново основал город и назвал его в честь своей жены Лаодики. Римское владычество началось около 130–129 годов до н. э. Положение на перекрёстке сделало город торговым центром; важнейшим товаром были ткани, и лаодикейское сукно упоминается даже в Эдикте Диоклетиана о ценах 301 года н. э.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Ярче всего Лаодикея расцвела в I–III веках, а второе возрождение пережила в IV–VI веках. Одна из семи церквей Откровения и важный центр раннего христианства, она была оставлена после великого землетрясения при Фоке в начале VII века. Жители перебрались в район крепости Денизли и в Хисаркёй; средневековое название города Ладик со временем превратилось в Денизли.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">Первое поселение</button><button type="button" data-val="hellen" class="filter-btn">Эллинизм и Рим</button><button type="button" data-val="christian" class="filter-btn">Христианская эпоха</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ок. 5500 до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Первое поселение на холме Асопос</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="public" class="filter-btn">Общественные здания</button><button type="button" data-val="sacred" class="filter-btn">Священный район и церкви</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-syria" data-group="public" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -397,6 +415,8 @@
           <a href="#m-stadium" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -408,7 +428,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">«Тёплая» церковь Откровения</h2>
         <p class="text-stone-300 leading-relaxed">Лаодикея дала имя одному из посланий в Книге Откровения (1:11 и 3:14–22), обращённых к семи церквам Малой Азии. В Послании к Колоссянам (4:16) Павел также упоминает Лаодикию вместе с Иераполем и Колоссами. Считается, что христианство пришло в долину во второй половине I века.</p><p class="text-stone-300 leading-relaxed">Раскопки обнаружили в городе несколько церквей и домовых церквей. Большая базилика, найденная в 2010 году, — самое впечатляющее свидетельство христианского прошлого Лаодикеи.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Откровение 3:14–22</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Послание лаодикийской общине упрекает её в том, что она «тепла»; этот текст истолковывают веками.</p>
@@ -428,11 +448,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Одна из семи церквей</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">В Книге Откровения есть резкое послание церкви в Лаодикее: «Ты ни холоден, ни горяч, а тёпл; Я изрыгну тебя из уст Моих». Толкователи порой связывали эти слова с богатством и гордостью города.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Античный историк Тацит сообщает, что после великого землетрясения, поразившего город около 60 года н. э., Лаодикея отстроилась собственными силами, не прося помощи у Рима. Для богатого торгового города это был знак уверенности в себе, выходящей за пределы гордости.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Сегодня раскопки показывают, почему город был так уверен в себе: монументальные улицы, огромный стадион, два театра и великолепная церковь.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">В Книге Откровения есть резкое послание церкви в Лаодикее: «Ты ни холоден, ни горяч, а тёпл; Я изрыгну тебя из уст Моих». Толкователи порой связывали эти слова с богатством и гордостью города.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Античный историк Тацит сообщает, что после великого землетрясения, поразившего город около 60 года н. э., Лаодикея отстроилась собственными силами, не прося помощи у Рима. Для богатого торгового города это был знак уверенности в себе, выходящей за пределы гордости.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Сегодня раскопки показывают, почему город был так уверен в себе: монументальные улицы, огромный стадион, два театра и великолепная церковь.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Антоний Полемон</h3>
@@ -449,7 +470,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка документов ЮНЕСКО, публикаций руководителя раскопок и источников Министерства; часть на турецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5823/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Всемирное наследие</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Archaeological Site of Laodikeia</h3>
@@ -554,10 +575,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Денизли</td><td class="px-5 py-2.5 text-slateink">~6 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Памуккале (Иераполь)</td><td class="px-5 py-2.5 text-slateink">~10 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Хоназ (близ Колосс)</td><td class="px-5 py-2.5 text-slateink">~25 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Денизли Чардак</td><td class="px-5 py-2.5 text-slateink">~70 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Сельчук (Эфес)</td><td class="px-5 py-2.5 text-slateink">~200 км</td><td class="px-5 py-2.5 text-slateink">~2 ч 30 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Лаодикея + Иераполь</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Осмотрите Лаодикею в утренней прохладе, а во второй половине дня отправляйтесь в Иераполь и к травертинам Памуккале. Расстояние между двумя памятниками около 10 км.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Летний вечерний визит</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом памятник открыт до 21:00; избежать полуденной жары и пройтись в вечернем свете — хороший выбор.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Маршрутки от автовокзала Денизли в сторону Памуккале или Коруджук довезут вас до памятника; заранее уточните маршруты и остановки.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">На территории мало тени; летом возьмите головной убор, воду и удобную обувь. Поскольку раскопки продолжаются, некоторые участки могут быть временно закрыты.</p></div>
         </div>
@@ -642,6 +663,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -649,7 +674,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

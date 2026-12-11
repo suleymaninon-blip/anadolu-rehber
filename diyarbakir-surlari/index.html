@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Diyarbakır Surları ve Hevsel Bahçeleri", "description": "Diyarbakır Kalesi ve Hevsel Bahçeleri Kültürel Peyzajı: bazalt surlar, kapılar, burçlar, İçkale, On Gözlü Köprü, ziyaret bilgileri ve ulaşım rehberi.", "url": "https://anatoliaguides.com/diyarbakir-surlari/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diyarbakir_walls.JPG?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Diyarbakır", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.91, "longitude": 40.23}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Diyarbakır Surları UNESCO listesinde mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Diyarbakır Kalesi ve Hevsel Bahçeleri Kültürel Peyzajı olarak 2015'te Dünya Mirası Listesi'ne alındı; UNESCO yalnızca (iv) numaralı ölçütü kabul eder."}}, {"@type": "Question", "name": "Surlar ne kadar uzun?", "acceptedAnswer": {"@type": "Answer", "text": "UNESCO'ya göre toplam uzunluk 5,8 kilometredir. Dış Kale'de yaklaşık 82, İçkale'de 19 burç bulunur."}}, {"@type": "Question", "name": "Surlar için giriş ücreti var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Surların dolaşımı için bilet yoktur. Ücretli olan, İçkale'deki Diyarbakır Müzesi'dir; güncel tarifeyi Bakanlığın Türkiye Müzeleri sayfasından kontrol edin."}}, {"@type": "Question", "name": "Dört ana kapı hangileri?", "acceptedAnswer": {"@type": "Answer", "text": "Dağ Kapı (kuzey), Urfa Kapı (batı), Mardin Kapı (güney) ve Yeni Kapı (doğu, Dicle'ye bakan)."}}, {"@type": "Question", "name": "Hevsel Bahçeleri nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Surlarla Dicle Nehri arasında uzanan, kentin kuruluşundan beri var olduğu düşünülen ve uzun süre kenti besleyen tarım ve bahçe alanıdır; sur alanıyla birlikte UNESCO'ya dahildir."}}, {"@type": "Question", "name": "On Gözlü Köprü nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Kentin güneyinde, Hevsel Bahçeleri'nin sonunda, Dicle üzerindedir. Kitabelere göre ilk yapımı 1060'lı yıllara uzanır."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KALE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Siyah taşın kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Diyarbakır&#39;ın surları, Dicle Vadisi&#39;ne bakan bir bazalt platonun kenarına oturur. Duvarları örten koyu volkanik taş, kente “siyah kent” imgesini verir. Surlar iki ayrı bölümden oluşur: kuzeydoğu köşede, yerleşimin ilk çekirdeği olan Amida Höyük&#39;ü kapsayan İçkale ve kentin geri kalanını çeviren Dış Kale. UNESCO, toplam sur uzunluğunu 5,8 kilometre olarak verir ve duvarlar üzerinde 63 yazıt sayar.</p>
-        <p class="text-slateink leading-relaxed ">Bugünkü yapı tek seferde kurulmadı. Geç Roma döneminde, 4. yüzyılda kente yaklaşık bugünkü sınırlarını veren duvarlar 6. yüzyılda Justinianus zamanında güçlendirildi; sonra Müslüman Arap, Mervani, Selçuklu, Artuklu, Eyyubi ve Osmanlı yöneticileri tamir ettikleri burçlara kendi yazıtlarını ve kabartmalarını eklediler. Bu yüzden surlar adeta açık hava bir kitabe müzesidir: Yunanca ve Latince yazıtların yanında çoğu Arapça olan Kûfi yazıları da görülür.</p>
-        <p class="text-slateink leading-relaxed ">Surların hemen dışında, duvarlarla Dicle arasında Hevsel Bahçeleri uzanır. Kentin kuruluşundan beri var olduğu düşünülen bu yeşil kuşak, Osmanlı döneminde dut ağaçlarıyla kaplıydı ve kenti 1960&#39;lara kadar beslemişti. ICOMOS, surların Hevsel ve Dicle ile süregelen bağını UNESCO&#39;nun (iv) numaralı ölçütü için temel gerekçe olarak gösterdi.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Diyarbakır&#39;ın surları, Dicle Vadisi&#39;ne bakan bir bazalt platonun kenarına oturur. Duvarları örten koyu volkanik taş, kente “siyah kent” imgesini verir. Surlar iki ayrı bölümden oluşur: kuzeydoğu köşede, yerleşimin ilk çekirdeği olan Amida Höyük&#39;ü kapsayan İçkale ve kentin geri kalanını çeviren Dış Kale. UNESCO, toplam sur uzunluğunu 5,8 kilometre olarak verir ve duvarlar üzerinde 63 yazıt sayar.</p>
+        <p class="text-slateink leading-relaxed  ">Bugünkü yapı tek seferde kurulmadı. Geç Roma döneminde, 4. yüzyılda kente yaklaşık bugünkü sınırlarını veren duvarlar 6. yüzyılda Justinianus zamanında güçlendirildi; sonra Müslüman Arap, Mervani, Selçuklu, Artuklu, Eyyubi ve Osmanlı yöneticileri tamir ettikleri burçlara kendi yazıtlarını ve kabartmalarını eklediler. Bu yüzden surlar adeta açık hava bir kitabe müzesidir: Yunanca ve Latince yazıtların yanında çoğu Arapça olan Kûfi yazıları da görülür.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Surların hemen dışında, duvarlarla Dicle arasında Hevsel Bahçeleri uzanır. Kentin kuruluşundan beri var olduğu düşünülen bu yeşil kuşak, Osmanlı döneminde dut ağaçlarıyla kaplıydı ve kenti 1960&#39;lara kadar beslemişti. ICOMOS, surların Hevsel ve Dicle ile süregelen bağını UNESCO&#39;nun (iv) numaralı ölçütü için temel gerekçe olarak gösterdi.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">İlk Yerleşim ve Roma-Bizans</button><button type="button" data-val="islamic" class="filter-btn">İslam Dönemi</button><button type="button" data-val="modern" class="filter-btn">Osmanlı ve Bugün</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 7. binyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Amida Höyük</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="walls" class="filter-btn">Sur ve Burçlar</button><button type="button" data-val="landscape" class="filter-btn">Peyzaj ve Köprü</button><button type="button" data-val="citadel" class="filter-btn">İçkale</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dag-kapi" data-group="walls" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Dag_Kapi_Diyarbakir_DSCF7976.jpg?width=1920" data-cap="Dağ Kapı (Harput Kapısı)" aria-label="Fotoğrafı büyüt: Dağ Kapı (Harput Kapısı)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dag_Kapi_Diyarbakir_DSCF7976.jpg?width=800" alt="Dağ Kapı (Harput Kapısı)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -344,7 +362,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -410,6 +428,8 @@
           <a href="#m-on-gozlu-kopru" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -421,7 +441,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Yazıtlar ve kabartmalarla bir açık hava kitabı</h2>
         <p class="text-stone-300 leading-relaxed">Diyarbakır surlarının sıradan bir savunma duvarından farkı, üzerindeki yazıt ve kabartma zenginliğidir. UNESCO surlarda 63 yazıt sayar; bunların altısı Bizans dönemine aittir (dördü Yunanca, biri Latince), geri kalanı ise çoğunlukla Arapça ve Kûfi yazıyla İslam dönemi onarımlarını kayda geçirir.</p><p class="text-stone-300 leading-relaxed">Burçlarda ayrıca hayvan kabartmaları ve semboller görülür: Yedi Kardeş Burcu&#39;nda çift başlı kartal ve kanatlı aslanlar, Nur Burcu&#39;nda at figürleri, Akrep Burcu&#39;nda ise akrep tutan figürlü bir Eyyubi kabartması. Her biri, burcu kimin hangi yılda yaptırdığını ve hangi gücün kenti elinde tuttuğunu gösteren birer imzadır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">63 yazıt</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">UNESCO&#39;ya göre duvarlarda Bizans&#39;tan Osmanlı&#39;ya uzanan 63 yazıt vardır.</p>
@@ -441,11 +461,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Siyah Surların Efsanesi</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Diyarbakır&#39;ın siyah bazalt surları için halk arasında şöyle denir: “Bu taşlar Nemrut&#39;un cehenneminden getirildi.” Gerçekte ise bu koyu volkanik taşlar, çok eski çağlarda yanardağdan akan lavlardan oluşan bazalttır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Rivayete göre, bazı taşların o dönemin imkânlarıyla taşınması zor görünecek kadar büyük olması, surları cin ve devlerin yaptığı fikrini doğurmuştur. Bu söz Evliya Çelebi&#39;ye atfedilir, ancak sözün kaynağı kesin olarak doğrulanamamıştır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Surlar boyunca yürürken bazı burçlarda aslan, kartal ve yılan gibi hayvan kabartmaları görürsünüz. Halk inanışına göre bu kabartmalar kötü gözü uzak tutmak için konulmuştur.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Diyarbakır&#39;ın siyah bazalt surları için halk arasında şöyle denir: “Bu taşlar Nemrut&#39;un cehenneminden getirildi.” Gerçekte ise bu koyu volkanik taşlar, çok eski çağlarda yanardağdan akan lavlardan oluşan bazalttır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Rivayete göre, bazı taşların o dönemin imkânlarıyla taşınması zor görünecek kadar büyük olması, surları cin ve devlerin yaptığı fikrini doğurmuştur. Bu söz Evliya Çelebi&#39;ye atfedilir, ancak sözün kaynağı kesin olarak doğrulanamamıştır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Surlar boyunca yürürken bazı burçlarda aslan, kartal ve yılan gibi hayvan kabartmaları görürsünüz. Halk inanışına göre bu kabartmalar kötü gözü uzak tutmak için konulmuştur.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_evliya_yxcbpx" alt="Evliya Çelebi" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Evliya Çelebi</h3>
@@ -462,7 +483,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Diyarbakır surları ve Hevsel Bahçeleri üzerine resmî ve akademik kaynaklardan bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1488" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Diyarbakır Fortress and Hevsel Gardens Cultural Landscape</h3>
@@ -567,10 +588,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır Havalimanı</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">On Gözlü Köprü</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mardin</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Silvan (Malabadi Köprüsü)</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Batman</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 30 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sur Yürüyüşü</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dağ Kapı&#39;dan başlayıp burçları ve kapıları sırayla izleyin; Keçi Burcu&#39;ndan Hevsel Bahçeleri&#39;ne bakın. Günü İçkale&#39;de bitirerek surların ilk yerleşim noktasını da görün.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Hevsel ve Dicle</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Öğleden sonra Mardin Kapı yönünden Hevsel Bahçeleri&#39;ne inin ve Dicle boyunca On Gözlü Köprü&#39;ye uzanın. Gün batımında köprü ve nehir çevresi en güzel ışığını verir.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kent merkezinden Sur&#39;a belediye otobüsleri ve taksiyle ulaşılır; surlar Sur ilçesinin içinde olduğu için büyük kısmı yürüyerek gezilebilir. Havalimanından merkeze havalimanı servisi ve taksi vardır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz sıcağı çok yüksektir; surları sabah erken ya da akşam saatlerinde gezin. Sur ilçesinde restorasyon çalışmaları sürebildiği için bazı kesimler kapalı olabilir; gitmeden güncel durumu sorun.</p></div>
         </div>
@@ -655,6 +676,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -662,7 +687,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

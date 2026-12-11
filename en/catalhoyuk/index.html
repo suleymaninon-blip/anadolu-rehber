@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Çatalhöyük", "description": "Çatalhöyük near Çumra, Konya: a Neolithic settlement over 9,000 years old, roof-entry houses, wall paintings, excavations, admission, hours and directions.", "url": "https://anatoliaguides.com/en/catalhoyuk/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_12.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Konya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.6676, "longitude": 32.8267}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Çatalhöyük?", "acceptedAnswer": {"@type": "Answer", "text": "Near the village of Küçükköy in Konya's Çumra district, about 10 km east of Çumra and roughly 48 km south-east of central Konya."}}, {"@type": "Question", "name": "Is there an entrance fee, and is the Museum Pass valid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Foreign visitors pay €5, rising to €6 from 1 April 2027. The Museum Pass is valid, and Turkish citizens under 18 and over 65 enter free."}}, {"@type": "Question", "name": "How old is Çatalhöyük?", "acceptedAnswer": {"@type": "Answer", "text": "UNESCO dates the Neolithic levels of the East Mound to 7400–6200 BC and the West Mound to 6200–5200 BC. Newer radiocarbon work suggests roughly 7100–5950 BC for the East Mound."}}, {"@type": "Question", "name": "Was Çatalhöyük the world's first city?", "acceptedAnswer": {"@type": "Answer", "text": "It is often described that way, but the settlement has no public buildings, temples or streets. For that reason researchers prefer to call it a very large village or a 'proto-city'."}}, {"@type": "Question", "name": "Where are the finds displayed?", "acceptedAnswer": {"@type": "Answer", "text": "Finds from Mellaart's excavations, such as the wall paintings, bulls' heads and the Seated Woman figurine, are in the Museum of Anatolian Civilizations in Ankara; some finds from recent work are in the Konya Archaeological Museum."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "You can see the excavation areas and displays in 1–1.5 hours. Including the round trip from Konya, half a day is enough."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE SETTLEMENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Two mounds in the middle of the plain</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Çatalhöyük lies near the village of Küçükköy in Konya&#39;s Çumra district, where two mounds rise on either side of an old stream bed; the name means &#39;fork mound&#39;. The taller East Mound holds 18 Neolithic occupation levels dating from about 7400 to 6200 BC, while the lower West Mound carries on into the Chalcolithic that followed. Together the two mounds cover 37 hectares.</p>
-        <p class="text-slateink leading-relaxed ">The most striking thing about the settlement is its layout: houses were built back to back, leaving no streets or squares. People walked across the rooftops and climbed down into their homes by a wooden ladder through an opening in the roof. As each house was eventually pulled down and rebuilt on the same spot, the mound rose layer by layer to its present height.</p>
-        <p class="text-slateink leading-relaxed ">The inhabitants grew wheat and barley and kept sheep and goats, but they still hunted wild cattle and deer. From obsidian brought in from Cappadocia they made tools, mirrors and beads. Population estimates range from a few thousand to as many as 8,000, a scale that makes Çatalhöyük a key site for understanding the shift from village to town.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Çatalhöyük lies near the village of Küçükköy in Konya&#39;s Çumra district, where two mounds rise on either side of an old stream bed; the name means &#39;fork mound&#39;. The taller East Mound holds 18 Neolithic occupation levels dating from about 7400 to 6200 BC, while the lower West Mound carries on into the Chalcolithic that followed. Together the two mounds cover 37 hectares.</p>
+        <p class="text-slateink leading-relaxed  ">The most striking thing about the settlement is its layout: houses were built back to back, leaving no streets or squares. People walked across the rooftops and climbed down into their homes by a wooden ladder through an opening in the roof. As each house was eventually pulled down and rebuilt on the same spot, the mound rose layer by layer to its present height.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The inhabitants grew wheat and barley and kept sheep and goats, but they still hunted wild cattle and deer. From obsidian brought in from Cappadocia they made tools, mirrors and beads. Population estimates range from a few thousand to as many as 8,000, a scale that makes Çatalhöyük a key site for understanding the shift from village to town.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="prehistory" class="filter-btn">Neolithic &amp; Chalcolithic</button><button type="button" data-val="research" class="filter-btn">Discovery &amp; Excavation</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="prehistory" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">c. 7400 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first houses</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="site" class="filter-btn">Excavation Areas</button><button type="button" data-val="museum" class="filter-btn">Finds in Museums</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dogu-hoyuk" data-group="site" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87atalh%C3%B6y%C3%BCk_kaz%C4%B1_alan%C4%B1.JPG?width=1920" data-cap="East Mound and the North Shelter" aria-label="Enlarge photo: East Mound and the North Shelter"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87atalh%C3%B6y%C3%BCk_kaz%C4%B1_alan%C4%B1.JPG?width=800" alt="East Mound and the North Shelter" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -300,7 +318,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative ">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -339,6 +357,8 @@
           <a href="#m-guney-alan" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      
+      </div>
     </div>
   </section>
 
@@ -350,7 +370,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A world inside the house: paintings, horns and ancestors</h2>
         <p class="text-stone-300 leading-relaxed">At Çatalhöyük a house was more than a shelter. Its white-plastered walls were painted with hunting scenes, geometric patterns and handprints, and the horns of wild cattle were set into clay benches and walls. These features are densest in what excavators call &#39;history houses&#39;, buildings rebuilt on the same spot over many generations.</p><p class="text-stone-300 leading-relaxed">The dead stayed in the house too: most people were buried beneath the sleeping platforms and floors, and some skulls were later removed, plastered and reused. The practice suggests that bonds with the ancestors were part of everyday life.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Wall paintings</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Scenes of wild-cattle hunts, vultures and geometric designs survive layer upon layer on repeatedly replastered walls. One painting is read as a twin-peaked volcano, an interpretation that is still debated.</p>
@@ -370,11 +390,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">One of Humanity&#39;s First Towns</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Around 7400 BC a community on the Konya Plain began building houses of mud brick. These houses had no doors onto a street; people came and went by ladder through an opening in the roof. They buried their dead inside the home too, beneath the platforms where they sat and slept.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">At its busiest, Çatalhöyük was home to several thousand people, by some estimates close to 8,000. Female figurines, walls decorated with bulls&#39; horns, hunting scenes... the deeper archaeologists dug, the more astonished they became.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Here is the intriguing part: no clear divide between rich and poor has been found at Çatalhöyük. The houses resembled one another, and research shows that men and women ate similar diets. One of humanity&#39;s first large settlements may also have been one of its most egalitarian.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Around 7400 BC a community on the Konya Plain began building houses of mud brick. These houses had no doors onto a street; people came and went by ladder through an opening in the roof. They buried their dead inside the home too, beneath the platforms where they sat and slept.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">At its busiest, Çatalhöyük was home to several thousand people, by some estimates close to 8,000. Female figurines, walls decorated with bulls&#39; horns, hunting scenes... the deeper archaeologists dug, the more astonished they became.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Here is the intriguing part: no clear divide between rich and poor has been found at Çatalhöyük. The houses resembled one another, and research shows that men and women ate similar diets. One of humanity&#39;s first large settlements may also have been one of its most egalitarian.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_mellaart_qj55gs" alt="James Mellaart" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">James Mellaart</h3>
@@ -391,7 +412,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of publications on Çatalhöyük by international bodies and the excavation team; summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1405/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Neolithic Site of Çatalhöyük</h3>
@@ -502,10 +523,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çumra</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Konya</td><td class="px-5 py-2.5 text-slateink">~48 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Konya Airport</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karaman</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~310 km</td><td class="px-5 py-2.5 text-slateink">~3 hr 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Çatalhöyük + Konya Archaeological Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the site in the morning, then head back to Konya in the afternoon to see the Çatalhöyük finds at the Archaeological Museum. Round off the day around the Mevlana Museum and Alaeddin Hill.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">The Konya Plain from Neolithic to Seljuk</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After Çatalhöyük, continue through Çumra towards Karaman for a day that links the plain&#39;s prehistoric and medieval past. Back in Konya, finish with the city&#39;s Seljuk monuments.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regular buses and minibuses run from Konya to Çumra; from there take a taxi to the site. The easiest way is by car along the Karaman road, turning off at Çumra and following the Çatalhöyük signs.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The plain is very hot in summer and cold and windy in winter; spring and autumn are the most comfortable seasons. Pair your visit with the Konya Archaeological Museum to make sense of the site.</p></div>
         </div>
@@ -590,6 +611,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -597,7 +622,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

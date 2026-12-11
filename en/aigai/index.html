@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Aigai", "description": "Your guide to Aigai in Manisa: the Aeolian mountain city on Mount Yunt, its Bouleuterion and agora, Demeter and Apollo sanctuaries, plus getting there and visiting.", "url": "https://anatoliaguides.com/en/aigai/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aigai_Antik_Kenti_01.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Manisa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.83, "longitude": 27.19}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Aigai?", "acceptedAnswer": {"@type": "Answer", "text": "On Gün Dağı in the Yunt mountains, near the Yuntdağı Köseler neighbourhood of Yunusemre district in Manisa. It is about 50 km from central Manisa."}}, {"@type": "Question", "name": "Is there an entrance fee at Aigai?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Ministry's page lists entry as free, and the excavation director says there is no official ticketing at the site."}}, {"@type": "Question", "name": "When was Aigai founded?", "acceptedAnswer": {"@type": "Answer", "text": "Excavation finds currently take the city back to the first half of the 7th century BC. Ministry and press sources date its founding to the 8th century BC, while ancient tradition ties the Aeolian migration to about 1100 BC."}}, {"@type": "Question", "name": "What can you see at Aigai?", "acceptedAnswer": {"@type": "Answer", "text": "You can see the three-storey agora and market building, the Bouleuterion, ancient roads, a stadium, a theatre and the excavation of the Temple of Demeter and Kore. The Temple of Apollo Chresterios lies in a valley outside the city and is reached on foot."}}, {"@type": "Question", "name": "Can you get to Aigai by public transport?", "acceptedAnswer": {"@type": "Answer", "text": "No, there is no regular public transport. You will need your own car or a taxi, and from Köseler village the city is reached by a footpath."}}, {"@type": "Question", "name": "Are excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Excavations begun in 2004 are now led by Prof. Yusuf Sezgin; in 2025 the first major excavation took place at the Temple of Demeter and Kore, and work was planned to continue there in 2026."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">An Aeolian city far from the sea</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Most of the twelve cities the Aeolians founded on the western coast of Anatolia opened onto the sea, but Aigai did the opposite. It chose a hilltop between two streams on the volcanic slopes of Mount Yunt, known in antiquity as Aspordene, where cliffs and ravines protected it like a natural fortress. Its name is linked to the Greek word for goat, a fitting choice for such a mountain landscape.</p>
-        <p class="text-slateink leading-relaxed ">Ancient tradition ties the Aeolian arrival in the region to around 1100 BC, but excavation finds at Aigai take the settlement back only to the first half of the 7th century BC for now. After Lydian and Persian rule the city came within the sphere of the kingdom of Pergamon; under the Attalids, especially in the Hellenistic age, Aigai prospered through trade and weaving. The agora, market building and assembly hall visitors see today date from this period.</p>
-        <p class="text-slateink leading-relaxed ">Under Rome, Aigai was one of the Anatolian cities flattened by the great earthquake of AD 17 and rebuilt with the help of the emperor Tiberius. The city was abandoned toward the end of the 3rd century AD, resettled from the late 12th century, and emptied for good after the Saruhanids took Manisa. Ruins known for centuries only to shepherds came back into view with the excavations begun in 2004.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Most of the twelve cities the Aeolians founded on the western coast of Anatolia opened onto the sea, but Aigai did the opposite. It chose a hilltop between two streams on the volcanic slopes of Mount Yunt, known in antiquity as Aspordene, where cliffs and ravines protected it like a natural fortress. Its name is linked to the Greek word for goat, a fitting choice for such a mountain landscape.</p>
+        <p class="text-slateink leading-relaxed  ">Ancient tradition ties the Aeolian arrival in the region to around 1100 BC, but excavation finds at Aigai take the settlement back only to the first half of the 7th century BC for now. After Lydian and Persian rule the city came within the sphere of the kingdom of Pergamon; under the Attalids, especially in the Hellenistic age, Aigai prospered through trade and weaving. The agora, market building and assembly hall visitors see today date from this period.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Under Rome, Aigai was one of the Anatolian cities flattened by the great earthquake of AD 17 and rebuilt with the help of the emperor Tiberius. The city was abandoned toward the end of the 3rd century AD, resettled from the late 12th century, and emptied for good after the Saruhanids took Manisa. Ruins known for centuries only to shepherds came back into view with the excavations begun in 2004.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Archaic &amp; Classical</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman &amp; After</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">First settlement on the hilltop</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="civic" class="filter-btn">Civic Buildings</button><button type="button" data-val="sacred" class="filter-btn">Sanctuaries</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bouleuterion" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/AigaiBouleuterion1.jpg?width=1920" data-cap="Bouleuterion (Council House)" aria-label="Enlarge photo: Bouleuterion (Council House)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/AigaiBouleuterion1.jpg?width=800" alt="Bouleuterion (Council House)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Trade, wool and goatskins on a mountaintop</h2>
         <p class="text-stone-300 leading-relaxed">Although far from the coast, Aigai was not a poor mountain village. Known for weaving and wool production, it may also have supplied parchment to Pergamon. A marble inscription found in the Bouleuterion in 2005 and deciphered in 2022 records complaints about Roman tax officials and shows how important goats and goatskins were to the city&#39;s economy.</p><p class="text-stone-300 leading-relaxed">Aigai is a reminder that ancient Anatolia was not made only of coastal harbours: even among the mountains there was a city that traded, convened assemblies and raised temples.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The Aeolian Dodecapolis</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Herodotus counts Aigai among the twelve cities the Aeolians founded in western Anatolia. It is almost the only one of them that has been excavated.</p>
@@ -415,7 +435,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Forgotten City of Aeolis</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In AD 17 a great earthquake struck western Anatolia. Tacitus records that twelve cities were destroyed, among them Aigai; the emperor Tiberius sent aid for their repair, and the cities honoured him with a statue in gratitude.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">At one of Aigai&#39;s gates, an inscription recording the rebuilding was found, dating to about AD 34–35, roughly ten years after the quake. It documents that the city was repaired after the disaster.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Then the city slowly fell silent, forgotten behind the mountain for centuries. Today Aigai&#39;s roads, council house and agora are back in the light; the mountain city we thought forgotten is beginning to speak again through excavation.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">In AD 17 a great earthquake struck western Anatolia. Tacitus records that twelve cities were destroyed, among them Aigai; the emperor Tiberius sent aid for their repair, and the cities honoured him with a statue in gratitude.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">At one of Aigai&#39;s gates, an inscription recording the rebuilding was found, dating to about AD 34–35, roughly ten years after the quake. It documents that the city was repaired after the disaster.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Then the city slowly fell silent, forgotten behind the mountain for centuries. Today Aigai&#39;s roads, council house and agora are back in the light; the mountain city we thought forgotten is beginning to speak again through excavation.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -426,7 +447,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of academic, official and excavation reports on Aigai; most of them are in Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/594661" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Academic Article</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aiolis&#39;de Bir Dağ Kenti: Aigai</h3>
@@ -537,10 +558,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Manisa</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aliağa (İzmir)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bergama (İzmir)</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central İzmir (Konak)</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 20 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aigai city walk</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Take the path up from the reception centre and follow the ancient road, agora and Bouleuterion; view the dig areas at the Temple of Demeter and Kore and the Athena district from outside. On the way back, take in the views from the hilltop.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aigai + Apollo Chresterios</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the city, walk down to the Temple of Apollo Chresterios in the Kocaçay Valley. Walkers&#39; route logs show a round trip of about 13–14 km with roughly 400 m of climbing, so plan a full day.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aigai + Bergama</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Aigai&#39;s golden age coincided with the kingdom of Pergamon. Link the two by visiting the Acropolis and Asklepion at Bergama on the same trip or the next day.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is no regular public transport to the area, so you will need your own car, a taxi or an organised tour. From central Manisa the drive to Yuntdağı Köseler takes about an hour.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The city sits on a mountaintop, often shadeless and windy; go early in summer and dress in layers against the cold in winter. Paths get slippery in wet weather, and do not step into roped-off areas around the dig.</p></div>
         </div>
@@ -625,6 +646,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -632,7 +657,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Xanthos", "description": "Xanthos rehberi: Likya'nın başkentinin tarihi, Harpy ve Nereid anıtları, yazıtlı sütun, güncel giriş ücreti, ziyaret saatleri ve Letoon'la birleşik rota.", "url": "https://anatoliaguides.com/xanthos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lycian_monumental_tombs%2C_the_Harpy_tomb_and_the_pillared_sarcophagus%2C_Xanthos%2C_Lycia%2C_Turkey_%288825052666%29.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.35, "longitude": 29.32}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Xanthos antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Antalya'nın Kaş ilçesine bağlı Kınık köyünde, Fethiye–Kaş karayolunun hemen kenarındadır. Fethiye'den yaklaşık 60 km, Kalkan'dan yaklaşık 20 km uzaktadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlık portalına göre T.C. yetişkin bileti 200 TL, yabancı ziyaretçi bileti 3 €'dur. Ücretler değişebilir; gitmeden önce muze.gov.tr'den kontrol edin."}}, {"@type": "Question", "name": "Xanthos ile Letoon aynı yer mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Xanthos Likya'nın başkenti, Letoon ise yaklaşık 4 km güneydeki kutsal alanıdır. İkisi UNESCO'da tek alan olarak listelenir ancak ayrı örenyerleridir ve ayrı ziyaret edilir."}}, {"@type": "Question", "name": "Nereid Anıtı nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Özgün parçalar British Museum'dadır (Oda 17). Xanthos'ta anıtın yerini ve kaidesini görebilirsiniz, ancak heykeller ve kabartmalar Londra'dadır."}}, {"@type": "Question", "name": "Xanthos'u gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Önemli anıt mezarları ve tiyatroyu görmek için 1,5–2 saat yeterlidir. Letoon ile birlikte planlıyorsanız yarım gün ayırın."}}, {"@type": "Question", "name": "Kenti Letoon'dan önce mi sonra mı görmeliyim?", "acceptedAnswer": {"@type": "Answer", "text": "Kronolojik bir sıra isterseniz önce Xanthos'ta Likya mezarlarını ve kent tarihini, sonra Letoon'da kutsal alanı görün. Yazın sıcağı düşünüyorsanız Letoon'u öğleden sonraya bırakmak da mantıklıdır."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Likyalıların başkenti, Xanthoslular&#39;ın direnişi</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Likçe&#39;de Arñna denen kent, Eşen Çayı&#39;na bakan iki tepe üzerinde büyüdü: biri sarp bir kayalıkla yükselen, surlarla çevrili Likya akropolü, öteki kuzeydeki daha geniş ve yüksek Roma akropolü. Yakınındaki Kınık köyünün adıyla anılan alan, kentin yüzyıllar boyunca hem yönetim hem ticaret merkezi olduğunu gösteren yapılarla doludur. Likya kentleri arasında en saygın olan Xanthos, Likya Birliği&#39;nin başı sayılırdı; kutsal merkezi ise nehrin öte yakasındaki Letoon&#39;du.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 540 dolayında Pers komutanı Harpagos ovaya girdiğinde Xanthoslular kente çekildi, aileleri ve değerli eşyalarıyla birlikte akropolü yaktı ve son bir savaşa çıktı; Herodotos&#39;a göre kente yabancı kökenli yeni halk yerleşene kadar yalnızca seksen kadar aile sağ kaldı. Pers çağında yerel hanedanlar kenti yönetti ve ünlü anıt mezarlar bu dönemde yapıldı. Aynı hikâye yaklaşık beş yüzyıl sonra, MÖ 42&#39;de, Brutus&#39;un kuşatması sırasında yinelendi; Plutarkhos&#39;a göre direnen halk kenti ateşe verdi ve çok azı kurtulabildi.</p>
-        <p class="text-slateink leading-relaxed ">Marcus Antonius kenti yeniden kurdurdu ve Roma ile erken Bizans dönemlerinde Xanthos yeniden zenginleşti. Tiyatro, sütunlu cadde, agora, bazilikalar ve akropolde lüks konutlar bu çağın izleridir. 6. yüzyıl depremleri ve Arap tehdidi karşısında surlar yenilendi; ancak kent sonunda terk edildi ve 19. yüzyıl gezginleri onu yeniden keşfedene kadar bir tarlalar ve mezarlar manzarası olarak kaldı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Likçe&#39;de Arñna denen kent, Eşen Çayı&#39;na bakan iki tepe üzerinde büyüdü: biri sarp bir kayalıkla yükselen, surlarla çevrili Likya akropolü, öteki kuzeydeki daha geniş ve yüksek Roma akropolü. Yakınındaki Kınık köyünün adıyla anılan alan, kentin yüzyıllar boyunca hem yönetim hem ticaret merkezi olduğunu gösteren yapılarla doludur. Likya kentleri arasında en saygın olan Xanthos, Likya Birliği&#39;nin başı sayılırdı; kutsal merkezi ise nehrin öte yakasındaki Letoon&#39;du.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 540 dolayında Pers komutanı Harpagos ovaya girdiğinde Xanthoslular kente çekildi, aileleri ve değerli eşyalarıyla birlikte akropolü yaktı ve son bir savaşa çıktı; Herodotos&#39;a göre kente yabancı kökenli yeni halk yerleşene kadar yalnızca seksen kadar aile sağ kaldı. Pers çağında yerel hanedanlar kenti yönetti ve ünlü anıt mezarlar bu dönemde yapıldı. Aynı hikâye yaklaşık beş yüzyıl sonra, MÖ 42&#39;de, Brutus&#39;un kuşatması sırasında yinelendi; Plutarkhos&#39;a göre direnen halk kenti ateşe verdi ve çok azı kurtulabildi.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Marcus Antonius kenti yeniden kurdurdu ve Roma ile erken Bizans dönemlerinde Xanthos yeniden zenginleşti. Tiyatro, sütunlu cadde, agora, bazilikalar ve akropolde lüks konutlar bu çağın izleridir. 6. yüzyıl depremleri ve Arap tehdidi karşısında surlar yenilendi; ancak kent sonunda terk edildi ve 19. yüzyıl gezginleri onu yeniden keşfedene kadar bir tarlalar ve mezarlar manzarası olarak kaldı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Likya</button><button type="button" data-val="persian" class="filter-btn">Pers Çağı</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik &amp; Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button><button type="button" data-val="modern" class="filter-btn">Keşif &amp; Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 8. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">İlk yerleşim izleri</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="tombs" class="filter-btn">Anıt Mezarlar</button><button type="button" data-val="city" class="filter-btn">Kent Yapıları</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-harpy" data-group="tombs" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Xanthos_replicas_of_reliefs_on_Harpies_Tomb_west_side_5197.jpg?width=1920" data-cap="Harpy Anıtı" aria-label="Fotoğrafı büyüt: Harpy Anıtı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Xanthos_replicas_of_reliefs_on_Harpies_Tomb_west_side_5197.jpg?width=800" alt="Harpy Anıtı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -396,6 +414,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -407,7 +427,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Xanthos&#39;un yarısı Londra&#39;da</h2>
         <p class="text-stone-300 leading-relaxed">19. yüzyılda Likya&#39;ya gelen İngiliz gezgin Charles Fellows, Xanthos&#39;un anıt mezarlarını sökerek İngiltere&#39;ye gönderdi. Nereid Anıtı, Payava Lahdi ve Harpy Anıtı&#39;nın özgün kabartmaları bugün British Museum&#39;dadır; UNESCO da bu taşımanın Xanthos&#39;un dünya çapında tanınmasını sağladığını kaydeder.</p><p class="text-stone-300 leading-relaxed">Bu nedenle Xanthos&#39;u gezerken ikili bir deneyim yaşarsınız: yerinde kopya kabartmalar, yazıtlı sütun, sütun üstü lahit ve kaya mezarlar; Londra&#39;da ise yeniden kurulmuş Nereid Anıtı. İkisini birlikte düşünmek, kentin neden Likya sanatının başvuru noktası sayıldığını anlamanın en iyi yoludur.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Nereid Anıtı</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Londra&#39;da British Museum&#39;un 17. odasında yeniden kurulmuştur; Halikarnassos Mausoleionu&#39;na ilham verdiği söylenir.</p>
@@ -427,11 +447,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">İki Kez Yanan Kent</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Persler Xanthos&#39;un kapısına dayandığında Likyalılar teslim olmayı reddetti. Kadınlarını, çocuklarını ve değerli eşyalarını akropole topladılar, akropolü ateşe verdiler ve sonra büyük yeminler ederek son savaşa çıktılar. Erkeklerin hiçbiri sağ kalmadı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Yüzyıllar sonra Xanthos yeniden kuruldu. MÖ 42&#39;de Roma iç savaşı sırasında Brutus&#39;un ordusu kenti kuşattığında Xanthoslular yine aynı yolu seçti: kenti yakıp son savaşa çıktılar. Plutarkhos, Brutus&#39;un kenti kurtarmaya çalıştığını anlatır; yine de çok azı sağ kalabildi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">İki kez toplu direniş, iki kez külden diriliş: Xanthos bugün hâlâ Anadolu&#39;nun direniş hikâyelerinin başında anılır.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Persler Xanthos&#39;un kapısına dayandığında Likyalılar teslim olmayı reddetti. Kadınlarını, çocuklarını ve değerli eşyalarını akropole topladılar, akropolü ateşe verdiler ve sonra büyük yeminler ederek son savaşa çıktılar. Erkeklerin hiçbiri sağ kalmadı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Yüzyıllar sonra Xanthos yeniden kuruldu. MÖ 42&#39;de Roma iç savaşı sırasında Brutus&#39;un ordusu kenti kuşattığında Xanthoslular yine aynı yolu seçti: kenti yakıp son savaşa çıktılar. Plutarkhos, Brutus&#39;un kenti kurtarmaya çalıştığını anlatır; yine de çok azı sağ kalabildi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">İki kez toplu direniş, iki kez külden diriliş: Xanthos bugün hâlâ Anadolu&#39;nun direniş hikâyelerinin başında anılır.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Erbbina (Arbinas)</h3>
@@ -448,7 +469,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Xanthos üzerine UNESCO kayıtları, antik yazarlar, anıt mezarlar hakkındaki akademik yayınlar ve resmî ziyaret bilgileri; çoğu Fransızca ya da İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/484" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Xanthos-Letoon</h3>
@@ -559,10 +580,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kınık köyü</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~15 dk yürüyüş</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Letoon</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kalkan</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kaş</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Havalimanı</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 30 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Xanthos + Letoon</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Xanthos&#39;un anıt mezarlarını ve tiyatrosunu gezin. Öğleden sonra 4 km güneydeki Letoon&#39;a geçip tapınakları ve nymphaeum&#39;u görün; iki ören yeri yarım günde birleşir.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Xanthos + Patara</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Xanthos&#39;ta Likya mezarlarını gördükten sonra güneye inip Patara&#39;nın antik kentini ve uzun kumsalını ziyaret edin. Günü Kalkan ya da Kaş&#39;ta bitirmek kolaydır.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">En kolay ulaşım araçladır. Toplu taşımayla Fethiye ya da Kaş&#39;tan Kalkan–Kaş hattındaki minibüslere binip Kınık&#39;ta inin; ören yerine köyden yaklaşık 15 dakikada yürünür.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında gölge azdır; sabah erken ya da öğleden sonra gidin, su ve şapka alın. Mezar anıtlarının çoğu açıkta ve yokuşta olduğu için rahat, kaymayan ayakkabı önerilir.</p></div>
         </div>
@@ -647,6 +668,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -654,7 +679,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アシュクル・ホユク", "description": "アクサライのアシュクル・ホユク:約1万年前の日干しレンガの村。羊とヤギの初期飼育、復元住居、入場無料、アクセスを解説。", "url": "https://anatoliaguides.com/ja/asikli-hoyuk/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Asikli_Hoyuk_sarah_c_murray_6176.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Aksaray", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3489, "longitude": 34.2297}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "アシュクル・ホユクはどのくらい古いのですか。", "acceptedAnswer": {"@type": "Answer", "text": "集落は紀元前8200年頃、資料によっては紀元前8400年頃に始まり、約千年続きました。中央アナトリアで知られる最古級の村の一つです。"}}, {"@type": "Question", "name": "入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "turkishmuseums.comではすべての区分で無料と表示されています。それでも訪問前に公式サイトかアクサライ博物館で確認してください。"}}, {"@type": "Question", "name": "ここで世界初の脳外科手術が行われたのですか。", "acceptedAnswer": {"@type": "Answer", "text": "アクサライ博物館に展示されている若い女性の頭蓋骨に穿頭の痕があるとされ、最古級の例とみなされています。「世界初の脳外科手術」は一般的な解釈で、確実な「初」を主張するには査読付きの資料が必要です。"}}, {"@type": "Question", "name": "ここでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "入口では、発掘成果に基づいて復元された半地下式と長方形の日干しレンガの家、実験畑、発掘区が見られます。"}}, {"@type": "Question", "name": "イフララ渓谷とはどのくらい近いですか。", "acceptedAnswer": {"@type": "Answer", "text": "メレンディズ川はアシュクルの近くからイフララ渓谷へ流れています。セリメ〜アシュクル〜クズルカヤのハイキングルートはこの近さを活かしており、車でもすぐです。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">村</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">石ではなく日干しレンガの村</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">アシュクル・ホユクは、ギュラアチ郡クズルカヤ村の約1km南、メレンディズ川のほとりにあります。火山性の凝灰岩に覆われたこの谷は、近くの黒曜石の産地と安定した水に恵まれ、最初の定住者にとって好条件でした。</p>
-        <p class="text-slateink leading-relaxed ">家は日干しレンガ、つまり植物や家畜の糞を混ぜた泥を日光で乾燥させたもので造られました。最古の家は半地下式の楕円形で、その後の数世紀に、1室または複数室の長方形の地上式住居が広まりました。外壁には出入口の跡が見つかっておらず、入口は高い位置か屋根にあったと考えられています。</p>
-        <p class="text-slateink leading-relaxed ">同じ場所で何世紀にもわたって家が建て替えられ、炉も同じ隅に作り直され、死者の多くは家の床下に葬られました。この連続性の理由(伝統の尊重、過去への依拠、建物を私有財産とみなさなかったことなど)については議論が続いています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">アシュクル・ホユクは、ギュラアチ郡クズルカヤ村の約1km南、メレンディズ川のほとりにあります。火山性の凝灰岩に覆われたこの谷は、近くの黒曜石の産地と安定した水に恵まれ、最初の定住者にとって好条件でした。</p>
+        <p class="text-slateink leading-relaxed  ">家は日干しレンガ、つまり植物や家畜の糞を混ぜた泥を日光で乾燥させたもので造られました。最古の家は半地下式の楕円形で、その後の数世紀に、1室または複数室の長方形の地上式住居が広まりました。外壁には出入口の跡が見つかっておらず、入口は高い位置か屋根にあったと考えられています。</p>
+        <p class="text-slateink leading-relaxed  m-ek">同じ場所で何世紀にもわたって家が建て替えられ、炉も同じ隅に作り直され、死者の多くは家の床下に葬られました。この連続性の理由(伝統の尊重、過去への依拠、建物を私有財産とみなさなかったことなど)については議論が続いています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="village" class="filter-btn">村の暮らし</button><button type="button" data-val="research" class="filter-btn">調査</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="village" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前8400〜8200年頃</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">最初の定住者</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="build" class="filter-btn">建造物</button><button type="button" data-val="life" class="filter-btn">暮らしと出土品</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yari-gomulu-evler" data-group="build" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative ">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -353,6 +371,8 @@
           <a href="#m-kazi-alani" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      
+      </div>
     </div>
   </section>
 
@@ -364,7 +384,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">村の最初の千年</h2>
         <p class="text-stone-300 leading-relaxed">アシュクル・ホユクの特別さは、村の最初の千年をほぼ途切れなくたどれる点にあります。この長い記録は、定住生活が一気にではなく、ゆるやかな変化の積み重ねで成立したことを示します。</p><p class="text-stone-300 leading-relaxed">研究によれば、建築、集落の配置、羊とヤギの管理における変化は、主に地元の条件の中で発展したと考えられます。中央アナトリアの新石器時代を、近東から届いた完成品のように見ない見方が強まっています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">同じ場所での建て替え</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">家はおよそ30〜60年ごとに、古い壁の上に同じ向きで建て替えられ、炉は同じ隅に残りました。</p>
@@ -386,7 +406,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">発掘チームの査読付き論文と公式の見学ページからの選りすぐりです。要約は紹介を目的としています。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://doi.org/10.1007/s10814-021-09167-z" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">査読付き論文</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aşıklı Höyük: The Generative Evolution of a Central Anatolian PPN Settlement in Regional Context</h3>
@@ -497,10 +517,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アクサライ市街</td><td class="px-5 py-2.5 text-slateink">約25km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">セリメ修道院とイフララ渓谷の北端</td><td class="px-5 py-2.5 text-slateink">約10〜15km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ギュゼルユルト</td><td class="px-5 py-2.5 text-slateink">約30km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ネヴシェヒル(カッパドキア)</td><td class="px-5 py-2.5 text-slateink">約100km</td><td class="px-5 py-2.5 text-slateink">約1時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ネヴシェヒル・カッパドキア空港</td><td class="px-5 py-2.5 text-slateink">約110km</td><td class="px-5 py-2.5 text-slateink">約1時間30分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アシュクル+セリメ+イフララ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">涼しい午前中にアシュクルを見学し、そのままセリメ修道院と、メレンディズ川が刻んだイフララ渓谷へ向かいます。同じ川沿いにある1万年前の村と、ビザンツの教会の両方を1日で見られます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アシュクル+アクサライ博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">丘を見たあとアクサライに戻り、博物館でアシュクルの出土品と頭蓋骨を見ましょう。現地では見られない小さな出土品を補ってくれます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">公共交通は限られます。アクサライからギュゼルユルトやイフララ方面へ市営・郡営のバスはありますが、丘への直通便はありません。車かタクシーが最も実用的です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は朝早い時間がおすすめです。日陰が少ないので、水と帽子を持参してください。通路から外れず、日干しレンガの壁には乗らないでください。</p></div>
         </div>
@@ -582,6 +602,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -589,7 +613,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

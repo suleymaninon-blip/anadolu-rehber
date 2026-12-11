@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Aspendos", "description": "Aspendos rehberi: dünyanın en iyi korunmuş Roma tiyatrosu, sifonlu su kemerleri, kentin tarihi, güncel giriş ücreti, ziyaret saatleri ve ulaşım bilgileri.", "url": "https://anatoliaguides.com/aspendos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aspendos_Amphitheatre.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.94, "longitude": 31.17}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Aspendos nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Antalya'nın Serik ilçesinde, Belkıs Mahallesi'ndedir. Antalya merkezine yaklaşık 45 km, Antalya Havalimanı'na yaklaşık 35 dakikalık yoldadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, T.C. vatandaşları MüzeKart ile girebilir. Yabancı ziyaretçiler için bilet 15 €'dur (1 Nisan 2027'den itibaren 16 €). Museum Pass The Mediterranean da geçerlidir."}}, {"@type": "Question", "name": "Tiyatroda hâlâ gösteri yapılıyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Devlet Opera ve Balesi'nin düzenlediği Uluslararası Aspendos Opera ve Bale Festivali 1994'ten beri yapılıyor; 2026'da 12–26 Eylül arasında 33. kez düzenlendi. Programı ve biletleri DOB'un sitesinden takip edebilirsiniz."}}, {"@type": "Question", "name": "Tiyatro kaç kişilik?", "acceptedAnswer": {"@type": "Answer", "text": "Kaynaklar farklı rakamlar verir: akademik hesaplar 7.000 dolayında, Bakanlık yaklaşık 15.000 kişi der. Fark, oturma sırası başına ayrılan genişliğin farklı hesaplanmasından kaynaklanır."}}, {"@type": "Question", "name": "Su kemerleri bilete dahil mi?", "acceptedAnswer": {"@type": "Answer", "text": "Su kemerleri akropolün kuzeyindeki ovadadır ve dışarıdan ücretsiz görülebilir. Tiyatronun otoparkından araçla birkaç dakika, yürüyerek yaklaşık 20 dakika sürer."}}, {"@type": "Question", "name": "Aspendos'u gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Yalnızca tiyatro için bir saat yeterlidir. Akropoldeki agora, bazilika ve anıtsal çeşmeyle su kemerlerini de görmek isterseniz 2,5–3 saat ayırın."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Irmak kıyısında bir ticaret kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Aspendos, Köprüçay&#39;ın denize ulaşmadan önce geçtiği ovaya bakan iki tepe üzerine kuruldu. Antik yazarlar kentin kuruluşunu Argoslulara ya da kâhin Mopsos&#39;a bağlar; kentin kendi sikkelerinde ise yerel dildeki adı &#39;Estvediya&#39; olarak geçer. Son kazılarda bulunan Geç Kalkolitik çağa ait çanak çömlek, tepedeki yaşamın bu efsanelerden çok daha eski olduğunu gösteriyor.</p>
-        <p class="text-slateink leading-relaxed ">Irmak o dönem gemilerin kente kadar çıkabileceği kadar derindi ve Aspendos bu sayede tuz, zeytinyağı, tahıl ve ünlü atlarıyla Akdeniz ticaretine bağlandı. MÖ 5. yüzyılda Atinalı Kimon, Pers donanmasını ırmağın ağzında yendi. MÖ 333&#39;te Büyük İskender kente geldiğinde halk garnizon istememiş, buna karşılık Pers kralı için yetiştirdiği atları ve gümüş ödemeyi kabul etmişti; sözünü tutmayınca İskender geri dönüp şartları ağırlaştırdı.</p>
-        <p class="text-slateink leading-relaxed ">Asıl parlak dönemi Roma İmparatorluğu&#39;nun MS 2. ve 3. yüzyıllarıydı: tiyatro, bazilika, anıtsal çeşme ve kente su taşıyan kemerler bu dönemde yükseldi. 7. yüzyıldaki Arap akınlarıyla küçülen kent, 13. yüzyılda Anadolu Selçukluları döneminde yeniden önem kazandı; tiyatro saraya dönüştürüldü. Bu sürekli kullanım, yapının bugüne neredeyse eksiksiz ulaşmasının en önemli nedenlerinden biridir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Aspendos, Köprüçay&#39;ın denize ulaşmadan önce geçtiği ovaya bakan iki tepe üzerine kuruldu. Antik yazarlar kentin kuruluşunu Argoslulara ya da kâhin Mopsos&#39;a bağlar; kentin kendi sikkelerinde ise yerel dildeki adı &#39;Estvediya&#39; olarak geçer. Son kazılarda bulunan Geç Kalkolitik çağa ait çanak çömlek, tepedeki yaşamın bu efsanelerden çok daha eski olduğunu gösteriyor.</p>
+        <p class="text-slateink leading-relaxed  ">Irmak o dönem gemilerin kente kadar çıkabileceği kadar derindi ve Aspendos bu sayede tuz, zeytinyağı, tahıl ve ünlü atlarıyla Akdeniz ticaretine bağlandı. MÖ 5. yüzyılda Atinalı Kimon, Pers donanmasını ırmağın ağzında yendi. MÖ 333&#39;te Büyük İskender kente geldiğinde halk garnizon istememiş, buna karşılık Pers kralı için yetiştirdiği atları ve gümüş ödemeyi kabul etmişti; sözünü tutmayınca İskender geri dönüp şartları ağırlaştırdı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Asıl parlak dönemi Roma İmparatorluğu&#39;nun MS 2. ve 3. yüzyıllarıydı: tiyatro, bazilika, anıtsal çeşme ve kente su taşıyan kemerler bu dönemde yükseldi. 7. yüzyıldaki Arap akınlarıyla küçülen kent, 13. yüzyılda Anadolu Selçukluları döneminde yeniden önem kazandı; tiyatro saraya dönüştürüldü. Bu sürekli kullanım, yapının bugüne neredeyse eksiksiz ulaşmasının en önemli nedenlerinden biridir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Erken Dönem</button><button type="button" data-val="classical" class="filter-btn">Klasik &amp; Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="seljuk" class="filter-btn">Selçuklu</button><button type="button" data-val="modern" class="filter-btn">Günümüz</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Geç Kalkolitik – Erken Tunç Çağı</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Tepedeki ilk izler</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="show" class="filter-btn">Gösteri</button><button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="water" class="filter-btn">Su Mühendisliği</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="show" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Aspendos_Theatre_Scaenae_frons_whole_breadth_4777.jpg?width=1920" data-cap="Aspendos Tiyatrosu" aria-label="Fotoğrafı büyüt: Aspendos Tiyatrosu"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aspendos_Theatre_Scaenae_frons_whole_breadth_4777.jpg?width=800" alt="Aspendos Tiyatrosu" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Zenon&#39;un tiyatrosu: neden bu kadar sağlam?</h2>
         <p class="text-stone-300 leading-relaxed">Anadolu&#39;da onlarca Roma tiyatrosu var, ama sahne binası neredeyse tam yüksekliğiyle duran çok azdır. Aspendos&#39;ta bu şans, iyi bir mimariyle kesintisiz kullanımın birleşmesinden doğdu. Zenon, oturma sıralarının alt yarısını doğal yamaca oturttu, üst yarısını ise sağlam tonozlar üzerinde yükseltti; sahne binası ile oturma alanı tek bir kapalı kütle oluşturacak biçimde birleştirildi.</p><p class="text-stone-300 leading-relaxed">Yapı yüzyıllar boyunca boş kalmadı. Selçuklular onu onarıp saray olarak kullandı, ardından gelenler de taşlarını sökmek yerine binayı yaşatmayı seçti. Yirminci yüzyılda yapılan onarımlar ve 1994&#39;ten beri süren festival, tiyatroya özgün işlevini geri verdi: bugün izleyiciler Marcus Aurelius döneminde yapılmış sıralarda opera dinliyor.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Yazıtlardaki imza</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Sahne binasındaki yazıtlar yapıyı yaptıran Curtius kardeşlerin ve mimar Zenon&#39;un adlarını verir; antik bir yapının mimarını bu kadar kesin bilmek nadirdir.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Hiçbir Zaman Susmayan Sahne</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Aspendos Tiyatrosu&#39;nun akustiği bir efsanedir: anlatılana göre sahnenin ortasında fısıldanan bir söz en üst sıradaki seyirciye kadar ulaşır. Mimar Zenon&#39;un bu sesi nasıl yakaladığını kimse tam olarak bilmez.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Rivayete göre Zenon bir yarışmada ikinci olmuş, yenilgiyi kabullenemeyip kendini sahneden aşağı atmıştı. Kral onun tiyatrosunu gördüğünde pişman oldu, çünkü bu yapı yarışmayı kazanan eserden çok daha güzeldi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bölgede anlatılan bir başka hikâyede ise kral, kızını kente en yararlı eseri yapana vereceğini duyurur; biri su kemerlerini, Zenon tiyatroyu inşa eder. Gerçek ne olursa olsun, sahne yaklaşık iki bin yıldır ayakta ve bugün hâlâ opera dinletiyor.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Aspendos Tiyatrosu&#39;nun akustiği bir efsanedir: anlatılana göre sahnenin ortasında fısıldanan bir söz en üst sıradaki seyirciye kadar ulaşır. Mimar Zenon&#39;un bu sesi nasıl yakaladığını kimse tam olarak bilmez.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Rivayete göre Zenon bir yarışmada ikinci olmuş, yenilgiyi kabullenemeyip kendini sahneden aşağı atmıştı. Kral onun tiyatrosunu gördüğünde pişman oldu, çünkü bu yapı yarışmayı kazanan eserden çok daha güzeldi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bölgede anlatılan bir başka hikâyede ise kral, kızını kente en yararlı eseri yapana vereceğini duyurur; biri su kemerlerini, Zenon tiyatroyu inşa eder. Gerçek ne olursa olsun, sahne yaklaşık iki bin yıldır ayakta ve bugün hâlâ opera dinletiyor.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Zenon</h3>
@@ -422,7 +443,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Aspendos üzerine kazı ekibinin, akademik dergilerin ve antik yazarların yayınlarından bir seçki.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://aspendoskazisi.aku.edu.tr/en/tarihce/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kazı</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aspendos: History and Research History</h3>
@@ -527,10 +548,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Serik merkezi</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Belek</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Perge</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Havalimanı</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya merkez</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Side</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aspendos + Perge</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah serinliğinde Aspendos tiyatrosunu ve su kemerlerini gezin. Öğleden sonra Antalya yönüne dönerken Perge&#39;nin sütunlu caddelerine ve stadyumuna uğrayın.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aspendos + Köprülü Kanyon</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Tiyatro ve akropolden sonra Belkıs&#39;taki Selçuklu köprüsünü görün. Köprüçay vadisi boyunca kuzeye çıkıp günü Köprülü Kanyon Milli Parkı&#39;nda tamamlayın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Antalya otogarından Manavgat ya da Alanya yönüne giden otobüs ve dolmuşlar sizi D400 üzerindeki Aspendos kavşağında bırakabilir; buradan ören yerine yaklaşık 4 km&#39;dir, taksi ya da yürüyüş gerekir. En kolay ulaşım özel araç ya da tur ile sağlanır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Tiyatronun içi öğle saatlerinde çok ısınır; açılışta ya da öğleden sonra geç saatte gidin, şapka ve su alın. Festival akşamları tiyatro gündüz ziyaretine erken kapanabilir; temsil günlerinde saatleri önceden kontrol edin.</p></div>
         </div>
@@ -615,6 +636,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -622,7 +647,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

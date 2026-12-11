@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ハッラン", "description": "シャンルウルファ近郊のハッラン。ウマイヤ朝の首都、月神シンの都で、大モスク、城、円錐形ドームの家々が残ります。最新の開場時間とアクセスも紹介。", "url": "https://anatoliaguides.com/ja/harran/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_city_of_Harran_Ruins_-_Sanliurfa.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Şanlıurfa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.8614, "longitude": 39.0267}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ハッランの入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "Turkish Museumsのサイトではすべての券種が無料と表示されていますが、主要区画では少額の料金がかかるとする資料もあります。最新の状況は公式ページか入口でご確認ください。蜂の巣型住居の一部は私営で、心づけ程度の料金がかかることがあります。"}}, {"@type": "Question", "name": "ハッランでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "主な見どころは、大モスクの遺構、ハッラン城、城壁、町の中心にある円錐形ドームの蜂の巣型住居です。発掘区域では、宮殿などの建物の基礎も見学できます。"}}, {"@type": "Question", "name": "ハッランに世界初の大学があったというのは本当ですか。", "acceptedAnswer": {"@type": "Answer", "text": "大モスク周辺の遺構は「最初のイスラーム大学」と俗に呼ばれますが、これは通称です。ハッランに重要な学問と翻訳の伝統があったのは事実ですが、遺構が大学の建物だったという確かな証拠はありません。"}}, {"@type": "Question", "name": "ギョベクリ・テペと同じ日に回れますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。両者は約1時間の距離で、午前にギョベクリ・テペ、午後にハッランという計画が立てられます。夏は暑さを避けるため、ハッランを夕方に回すのがおすすめです。"}}, {"@type": "Question", "name": "ハッランを訪れるのに最適な時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "春と秋が最も快適な季節です。夏は気温が40度を超えることもあるため、早朝か夕方が向いています。"}}, {"@type": "Question", "name": "蜂の巣型住居はなぜドーム型なのですか。", "acceptedAnswer": {"@type": "Answer", "text": "地元の話によれば、木のない平原では、ドームが実用的な屋根でした。厚い壁と円錐形のおかげで、室内は夏は涼しく、冬は穏やかに保たれます。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">道が交わる都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ハッランという名は、古代メソポタミアの言語で「道の交差点」のような意味だったと考えられており、実際にこの都市はユーフラテス川とチグリス川のあいだの交易路が交わる地点にあります。出土品は紀元前6000年頃にさかのぼり、名前は紀元前2千年紀初めのキュルテペ文書やマリ文書にも現れます。この都市は早くから、月神シンの聖地として知られ、その信仰は中世まで生き延びました。</p>
-        <p class="text-slateink leading-relaxed ">紀元前609年、アッシリア最後の王アッシュル・ウバリト2世がこの都市を首都とし、その後の数世紀にわたって、バビロニア、ペルシア、ヘレニズム、ローマの世界の辺境の町となりました。紀元前53年には、カルラエと呼ばれていたこの都市の近くで、ローマ軍がパルティア軍に敗れました。イスラーム勢力の征服後、ウマイヤ朝のカリフ、マルワーン2世は744年から750年までハッランを首都とし、ここに大モスクと宮殿を建てました。</p>
-        <p class="text-slateink leading-relaxed ">中世には、学問と翻訳の中心地となりました。アイユーブ朝のもとで再び栄えましたが、13世紀のモンゴルとマムルークの戦争で破壊され、住民の大半は近隣の町へ移りました。16世紀のオスマン朝の調査では、ハッランは小さな村として記録されています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ハッランという名は、古代メソポタミアの言語で「道の交差点」のような意味だったと考えられており、実際にこの都市はユーフラテス川とチグリス川のあいだの交易路が交わる地点にあります。出土品は紀元前6000年頃にさかのぼり、名前は紀元前2千年紀初めのキュルテペ文書やマリ文書にも現れます。この都市は早くから、月神シンの聖地として知られ、その信仰は中世まで生き延びました。</p>
+        <p class="text-slateink leading-relaxed  ">紀元前609年、アッシリア最後の王アッシュル・ウバリト2世がこの都市を首都とし、その後の数世紀にわたって、バビロニア、ペルシア、ヘレニズム、ローマの世界の辺境の町となりました。紀元前53年には、カルラエと呼ばれていたこの都市の近くで、ローマ軍がパルティア軍に敗れました。イスラーム勢力の征服後、ウマイヤ朝のカリフ、マルワーン2世は744年から750年までハッランを首都とし、ここに大モスクと宮殿を建てました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">中世には、学問と翻訳の中心地となりました。アイユーブ朝のもとで再び栄えましたが、13世紀のモンゴルとマムルークの戦争で破壊され、住民の大半は近隣の町へ移りました。16世紀のオスマン朝の調査では、ハッランは小さな村として記録されています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="ancient" class="filter-btn">メソポタミア時代</button><button type="button" data-val="classical" class="filter-btn">ローマとイスラーム</button><button type="button" data-val="later" class="filter-btn">中世以降</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前6000年頃</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">最初の集落の痕跡</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">信仰と学問の遺産</button><button type="button" data-val="defense" class="filter-btn">防御施設</button><button type="button" data-val="living" class="filter-btn">生きた建築</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ulu-cami" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Great_Mosque_190.jpg?width=1920" data-cap="ハッラン大モスク" aria-label="写真を拡大: ハッラン大モスク"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Great_Mosque_190.jpg?width=800" alt="ハッラン大モスク" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">月神から翻訳の部屋へ</h2>
         <p class="text-stone-300 leading-relaxed">ハッランの性格は、はっきりとした線で二つの時代に分かれています。シン信仰の都市と、イスラーム時代の翻訳の中心です。中世の史料は、サービア教徒として知られるハッランの共同体について、月神シンと天体にもとづく信仰を守っていたと記しています。830年、カリフ・マアムーンの治世の圧力のもとで、ハッランの人々は自分たちをサービア教徒と名乗ったといわれます。</p><p class="text-stone-300 leading-relaxed">この共同体の学者たちは、ギリシア語とシリア語の文献のアラビア語への翻訳や、天文学、数学、医学の発展に役割を果たしました。そのためハッランの遺跡は、石だけでなく、知の伝統があった場所としても記憶されています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">シン信仰</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">ハッランのシン神殿は、メソポタミアの王たちが修復した聖地で、その信仰は中世まで続きました。</p>
@@ -402,11 +422,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">アブラハムの故郷</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">トーラーによれば、アブラハムの父テラハは一族とともにウルを出てカナンへ向かい、ハッランに住みつきました。アブラハムは75歳のとき、神の呼びかけでここからカナンへ旅立ちました。クルアーンはハッランの名を挙げていませんが、イスラームの伝承は、アブラハムをウルファとハッランの一帯に結びつけ、偶像崇拝の秩序に立ち向かった舞台をこの地域に置いています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ハッランの円錐形ドームの家々は、今日も立っています。この尖ったドームは、夏は室内を涼しくし、冬は熱を逃がしません。何世紀もの知恵を伝える建築の伝統が生んだものです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ハッランには名高い学院もありました。9世紀、ハッラン学派の学者たちはギリシア語とシリア語の著作をアラビア語に翻訳し、この翻訳運動は、古代の哲学と科学を後の世界へ伝える重要な環となりました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">トーラーによれば、アブラハムの父テラハは一族とともにウルを出てカナンへ向かい、ハッランに住みつきました。アブラハムは75歳のとき、神の呼びかけでここからカナンへ旅立ちました。クルアーンはハッランの名を挙げていませんが、イスラームの伝承は、アブラハムをウルファとハッランの一帯に結びつけ、偶像崇拝の秩序に立ち向かった舞台をこの地域に置いています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ハッランの円錐形ドームの家々は、今日も立っています。この尖ったドームは、夏は室内を涼しくし、冬は熱を逃がしません。何世紀もの知恵を伝える建築の伝統が生んだものです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ハッランには名高い学院もありました。9世紀、ハッラン学派の学者たちはギリシア語とシリア語の著作をアラビア語に翻訳し、この翻訳運動は、古代の哲学と科学を後の世界へ伝える重要な環となりました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">アブラハム</h3>
@@ -423,7 +444,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ハッランの歴史、建築、学問の遺産について、公的記録と学術出版物から選んだものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/1160689" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">歴史</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ortaçağ&#39;da Harran (Harran in the Middle Ages)</h3>
@@ -534,10 +555,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">シャンルウルファ中心部</td><td class="px-5 py-2.5 text-slateink">約44 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">シャンルウルファGAP空港</td><td class="px-5 py-2.5 text-slateink">約55 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ギョベクリ・テペ</td><td class="px-5 py-2.5 text-slateink">約70 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ビレジク (Birecik)</td><td class="px-5 py-2.5 text-slateink">約110 km</td><td class="px-5 py-2.5 text-slateink">約1.5時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ガジアンテプ</td><td class="px-5 py-2.5 text-slateink">約200 km</td><td class="px-5 py-2.5 text-slateink">約2.5時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ギョベクリ・テペ＋ハッラン</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前にギョベクリ・テペを見て、午後にハッランへ向かいます。大モスクと城を見たあとは、蜂の巣型住居でお茶を飲んで一息つきましょう。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ハッラン＋シャンルウルファ旧市街</h3><p class="text-sm text-slateink mt-2 leading-relaxed">涼しい午前中にハッランを巡り、午後にシャンルウルファへ戻って、バルクルギョルとバザールを歩きます。一日の締めくくりは、この町の食卓で。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">シャンルウルファ中心部からハッランまで、ミニバスが定期的に走っています。帰りの時刻は事前にご確認ください。自家用車かタクシーを使うと、遺跡、蜂の巣型住居、周辺の立ち寄り先を回りやすくなります。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は気温がとても高くなるため、早朝か夕方に訪れ、帽子と水を持参してください。蜂の巣型住居は人々が暮らす集落です。私有地と住民のプライバシーを尊重してください。</p></div>
         </div>
@@ -622,6 +643,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -629,7 +654,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

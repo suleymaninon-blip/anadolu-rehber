@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Ассос (Бехрамкале)", "description": "Путеводитель по Ассосу: архаический дорический храм Афины, годы Аристотеля в Ассосе, театр, агора и стены; история, билеты, часы работы и транспорт.", "url": "https://anatoliaguides.com/ru/assos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Athena%2C_Assos_1.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.49, "longitude": 26.34}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Ассос?", "acceptedAnswer": {"@type": "Answer", "text": "В деревне Бехрамкале района Айвачык провинции Чанаккале. Он лежит на побережье напротив Лесбоса, примерно в 17 км от Айвачыка."}}, {"@type": "Question", "name": "Когда построен храм Афины?", "acceptedAnswer": {"@type": "Answer", "text": "Его датируют серединой VI века до н. э., примерно 540–530 годами до н. э.; он известен как единственный архаический дорический храм в Анатолии."}}, {"@type": "Question", "name": "Чем занимался Аристотель в Ассосе?", "acceptedAnswer": {"@type": "Answer", "text": "Прибыв в 348 году до н. э., Аристотель прожил около трёх лет под покровительством Гермия, женился на племяннице Гермия и продолжал свои исследования."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "Для самого памятника достаточно 1,5–2 часов; с деревней и гаванью запланируйте полдня."}}, {"@type": "Question", "name": "Взимается ли плата за вход?", "acceptedAnswer": {"@type": "Answer", "text": "Да: 11 € для иностранных посетителей и 200 TL для граждан Турции; граждане Турции младше 18 и старше 65 лет проходят бесплатно."}}, {"@type": "Question", "name": "Когда лучше всего ехать?", "acceptedAnswer": {"@type": "Answer", "text": "Весна и осень — самые комфортные сезоны. Летом выбирайте раннее утро или закат."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Портовый город на продуваемой ветрами скале</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">По сообщениям античных авторов, Ассос основали переселенцы с Лесбоса; Министерство культуры и туризма относит это к VII веку до н. э., отмечая при этом, что поселение существовало уже в бронзовом веке. Город поднимается на крутой скале на северном берегу Эдремитского залива напротив Лесбоса. Храм Афины на вершине акрополя датируется серединой VI века до н. э., примерно 540–530 годами до н. э.</p>
-        <p class="text-slateink leading-relaxed ">В середине IV века до н. э. в Ассосе действовал философский кружок под покровительством Гермия, ученика Платона. Аристотель прибыл в 348 году до н. э., женился на племяннице Гермия и около трёх лет преподавал. Этот период закончился тем, что персы заманили Гермия в ловушку и убили; затем город вернулся под власть персов — до прихода Александра Македонского в 334 году до н. э.</p>
-        <p class="text-slateink leading-relaxed ">Последующие века принесли упорядоченную городскую жизнь эллинистического и римского времени, а поселение продолжало существовать в византийскую и османскую эпохи. В конце XIV века у входа в город поднялась мечеть Хюдавендигяр, названная в честь Мурада I, а нынешняя деревня живёт внутри древних стен.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">По сообщениям античных авторов, Ассос основали переселенцы с Лесбоса; Министерство культуры и туризма относит это к VII веку до н. э., отмечая при этом, что поселение существовало уже в бронзовом веке. Город поднимается на крутой скале на северном берегу Эдремитского залива напротив Лесбоса. Храм Афины на вершине акрополя датируется серединой VI века до н. э., примерно 540–530 годами до н. э.</p>
+        <p class="text-slateink leading-relaxed  ">В середине IV века до н. э. в Ассосе действовал философский кружок под покровительством Гермия, ученика Платона. Аристотель прибыл в 348 году до н. э., женился на племяннице Гермия и около трёх лет преподавал. Этот период закончился тем, что персы заманили Гермия в ловушку и убили; затем город вернулся под власть персов — до прихода Александра Македонского в 334 году до н. э.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Последующие века принесли упорядоченную городскую жизнь эллинистического и римского времени, а поселение продолжало существовать в византийскую и османскую эпохи. В конце XIV века у входа в город поднялась мечеть Хюдавендигяр, названная в честь Мурада I, а нынешняя деревня живёт внутри древних стен.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">Раннее время</button><button type="button" data-val="classical" class="filter-btn">Классика и эллинизм</button><button type="button" data-val="later" class="filter-btn">Рим, Византия и Османская эпоха</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">VII в. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Переселенцы с Лесбоса</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилище</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="defense" class="filter-btn">Стены и некрополь</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-athena-tapinagi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-surlar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Годы Аристотеля в Ассосе</h2>
         <p class="text-stone-300 leading-relaxed">Аристотель приехал в Ассос, покинув Академию Платона. Здесь под покровительством Гермия сложился философский кружок. Он прожил здесь около трёх лет, женился на племяннице Гермия и продолжал научные наблюдения; его исследования морской жизни побережья Эгейского моря считают началом его работы в биологии.</p><p class="text-stone-300 leading-relaxed">Когда персы заманили Гермия в ловушку и убили, Аристотель покинул Ассос. В последующие годы он оказался при дворе Филиппа II Македонского и стал наставником Александра.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Наука и море</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Наблюдения Аристотеля на побережье Эгейского моря считаются первыми шагами его обращения к биологии.</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Сад Аристотеля</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Аристотель приехал в Ассос после смерти Платона. Говорят, что он основал школу в тени храма Афины с видом на море. Поскольку он преподавал, прогуливаясь с учениками по берегу, его школу, как рассказывают, называли перипатетической — «школой прогуливающихся».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">В эти годы у него возник интерес к биологии: он изучал и классифицировал морских обитателей Эгейского моря. Его «История животных» — одно из первых великих произведений по биологии.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Воздух этой обращённой к морю скалы вдохновлял его и на философию, и на науку.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Аристотель приехал в Ассос после смерти Платона. Говорят, что он основал школу в тени храма Афины с видом на море. Поскольку он преподавал, прогуливаясь с учениками по берегу, его школу, как рассказывают, называли перипатетической — «школой прогуливающихся».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">В эти годы у него возник интерес к биологии: он изучал и классифицировал морских обитателей Эгейского моря. Его «История животных» — одно из первых великих произведений по биологии.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Воздух этой обращённой к морю скалы вдохновлял его и на философию, и на науку.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_aristoteles_sjqwdb" alt="Аристотель" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Аристотель</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка использованных официальных и научных источников.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2019-canakkale-assos-archaeological-site/2019/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Информация для посетителей</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Çanakkale Assos Archaeological Site</h3>
@@ -541,10 +562,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Айвачык</td><td class="px-5 py-2.5 text-slateink">~17 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ассос-Искелеси (гавань)</td><td class="px-5 py-2.5 text-slateink">~2 км</td><td class="px-5 py-2.5 text-slateink">~5 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Храм Аполлона Сминфея</td><td class="px-5 py-2.5 text-slateink">~25 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кючюккую</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~35 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Чанаккале</td><td class="px-5 py-2.5 text-slateink">~100 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Эдремита Коджа Сеит</td><td class="px-5 py-2.5 text-slateink">~80 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Храм Афины + деревня + гавань</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Рано поднимитесь на акрополь, чтобы увидеть храм и театр, прогуляйтесь по улочкам деревни, а во второй половине дня пообедайте в гавани внизу.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ассос + Сминфейон</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После Ассоса добавьте храм Аполлона Сминфея, примерно в получасе пути, чтобы завершить день в Троаде.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Междугородние автобусы идут до автовокзала Айвачыка; оттуда до Бехрамкале ходит маршрутка или можно взять такси. Вне сезона рейсы нерегулярны, поэтому уточняйте заранее.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Тени мало, а на вершине холма сильный ветер; возьмите воду и наденьте нескользящую обувь. Закат особенно красив от храма Афины.</p></div>
         </div>
@@ -629,6 +650,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -636,7 +661,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

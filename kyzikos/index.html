@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Kyzikos", "description": "Balıkesir Erdek'teki Kyzikos: Marmara'nın üç limanlı antik başkenti, dünyanın sekizinci harikası denen Hadrian Tapınağı, amfiteatr ve ziyaret rehberi.", "url": "https://anatoliaguides.com/kyzikos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075776374.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Balıkesir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.38, "longitude": 27.89}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kyzikos antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Balıkesir'in Erdek ilçesinde, Kapıdağ Yarımadası'nın anakaraya bağlandığı kıstağın güney ucunda, Bandırma–Erdek yolunun hemen yanındadır. Yerel adı Belkıs olarak da geçer."}}, {"@type": "Question", "name": "Giriş ücreti var mı, ne zaman açık?", "acceptedAnswer": {"@type": "Answer", "text": "Resmî kaynaklarda bir giriş ücreti ya da ziyaret saati duyurusu bulunamadı; alan açık bir ören yeri olarak gezilir. Güncel bilgi için Erdek Kaymakamlığı veya Kültür ve Turizm Bakanlığı'na danışmanız önerilir."}}, {"@type": "Question", "name": "Hadrian Tapınağı gerçekten dünyanın yedi harikasından biri mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Klasik yedi harika listesinde yer almaz; 'dünyanın sekizinci harikası' adı, yapının büyüklüğü için sonradan kullanılan bir lakaptır. Sütunlarının yüksekliğinin 21 metreyi aştığı düşünülür."}}, {"@type": "Question", "name": "Kyzikos'ta neler görülebilir?", "acceptedAnswer": {"@type": "Answer", "text": "Ören yerinin en iyi bilinen parçası Hadrian Tapınağı'dır. Amfiteatr ve tiyatro da kentin önemli yapıları arasındadır, ancak kentin büyük bölümü toprak altında ve özel mülkiyetle iç içe olduğundan hepsi ziyarete uygun değildir."}}, {"@type": "Question", "name": "Kazılar hâlâ sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. İlk düzenli kazılar 1989–1997 arasında yapıldı, ikinci dönem kazılar 2006'da başladı ve Bandırma Onyedi Eylül Üniversitesi ekibince Hadrian Tapınağı'nda sürüyor. 2025 kazılarında yeni sütun parçaları ortaya çıkarıldı."}}, {"@type": "Question", "name": "Kyzikos'a ne kadar zaman ayırmalıyım?", "acceptedAnswer": {"@type": "Answer", "text": "Ören yerini gezmek için 1–1,5 saat yeterlidir. Erdek ve Kapıdağ Yarımadası'yla birlikte planlarsanız tam gün ayırmak daha uygun olur."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Ada kenti, yarımada kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kyzikos, antik adıyla Arktonnesos (Ayı Adası) olan Kapıdağ Yarımadası&#39;nın anakarayla birleştiği kıstağın güney ucunda, bugünkü Erdek sınırlarındadır. Kapıdağ&#39;ın önce ada olduğunu, sonraki yüzyıllarda anakarayla birleşip yarımada hâline geldiğini antik yazarlar da belirtir. Kentin üç doğal limanı, hem anakarayı hem Marmara&#39;daki (Propontis) deniz yollarını denetlemesini sağlamıştır.</p>
-        <p class="text-slateink leading-relaxed ">Geleneğe göre kent MÖ 756&#39;da Miletos kolonisi olarak kuruldu (bazı kaynaklar MÖ 679 verir); kuruluş mitinde ise Argonautlar kral Kyzikos&#39;u yanlışlıkla öldürür. MÖ 410&#39;da Atinalı komutan Alkibiades, kentin önünde Sparta donanmasını yendi; MÖ 74&#39;te VI. Mithridates kenti kuşattı ve Lucullus kuşatmayı kaldırdı. Kentin altın-gümüş alaşımlı elektron sikkeleri ise bölgede bir ölçü birimi sayıldı.</p>
-        <p class="text-slateink leading-relaxed ">Roma döneminde, özellikle MS 2. ve 3. yüzyıllarda Kyzikos altın çağını yaşadı; kent Diocletianus&#39;un eyalet düzenlemesiyle Hellespontos Eyaleti&#39;nin başkenti oldu. Sonraki yüzyıllarda sık görülen depremler kenti zayıflattı; nüfus giderek kentten ayrıldı ve yapılar taş ocağı olarak kullanıldı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kyzikos, antik adıyla Arktonnesos (Ayı Adası) olan Kapıdağ Yarımadası&#39;nın anakarayla birleştiği kıstağın güney ucunda, bugünkü Erdek sınırlarındadır. Kapıdağ&#39;ın önce ada olduğunu, sonraki yüzyıllarda anakarayla birleşip yarımada hâline geldiğini antik yazarlar da belirtir. Kentin üç doğal limanı, hem anakarayı hem Marmara&#39;daki (Propontis) deniz yollarını denetlemesini sağlamıştır.</p>
+        <p class="text-slateink leading-relaxed  ">Geleneğe göre kent MÖ 756&#39;da Miletos kolonisi olarak kuruldu (bazı kaynaklar MÖ 679 verir); kuruluş mitinde ise Argonautlar kral Kyzikos&#39;u yanlışlıkla öldürür. MÖ 410&#39;da Atinalı komutan Alkibiades, kentin önünde Sparta donanmasını yendi; MÖ 74&#39;te VI. Mithridates kenti kuşattı ve Lucullus kuşatmayı kaldırdı. Kentin altın-gümüş alaşımlı elektron sikkeleri ise bölgede bir ölçü birimi sayıldı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Roma döneminde, özellikle MS 2. ve 3. yüzyıllarda Kyzikos altın çağını yaşadı; kent Diocletianus&#39;un eyalet düzenlemesiyle Hellespontos Eyaleti&#39;nin başkenti oldu. Sonraki yüzyıllarda sık görülen depremler kenti zayıflattı; nüfus giderek kentten ayrıldı ve yapılar taş ocağı olarak kullanıldı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Arkaik ve Klasik Dönem</button><button type="button" data-val="roman" class="filter-btn">Hellenistik ve Roma Dönemi</button><button type="button" data-val="late" class="filter-btn">Geç Dönem ve Bugün</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 8. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Miletos kolonisi</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Yapılar</button><button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="city" class="filter-btn">Kent, Liman ve Nekropol</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-hadrian-tapinagi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Bandirma_Cyzicus_Zeus_temple_2842.jpg?width=1920" data-cap="Hadrian Tapınağı" aria-label="Fotoğrafı büyüt: Hadrian Tapınağı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bandirma_Cyzicus_Zeus_temple_2842.jpg?width=800" alt="Hadrian Tapınağı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Kyzikos staterleri: bir kentin parası</h2>
         <p class="text-stone-300 leading-relaxed">Kyzikos&#39;un en ünlü ihracatı mimari değil, parasıydı. Kent, MÖ 6. yüzyıldan 4. yüzyıla kadar altın ve gümüşün doğal alaşımı olan elektrondan stater adı verilen sikkeler bastı. Bu sikkeler bölge dışında da kabul gördü; MÖ 4. yüzyılda komşu kentlerin sikke ölçüleri Kyzikos staterine göre ayarlandı.</p><p class="text-stone-300 leading-relaxed">Sikkeler, Kyzikos&#39;un ticaret gücünü Marmara&#39;nın ötesine taşıdı. Müzelerde saklanan örnekler üzerinde okçular, satir başları ve tanrıça portreleri gibi değişik sahneler görülür; bu çeşitlilik, kentin sikke tasarımında özgür davrandığını gösterir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Elektron alaşımı</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Sikkeler altın ve gümüşün doğal karışımı olan elektrondan basılırdı.</p>
@@ -325,11 +343,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Dünyanın Sekizinci Harikası</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Antik dünyanın yedi harikası bilinir, ama Kyzikos&#39;ta yükselen tapınak için yüzyıllar boyunca hep aynı söz söylenmiştir: bu yapı bir harikadır. Bizanslı vakanüvis Ioannes Malalas tapınağı harikalardan biri olarak anar; bugün de halk arasında &#39;dünyanın sekizinci harikası&#39; denir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kapıdağ bir zamanlar bir adaydı; kent de bir ada kentiydi. Zamanla anakarayla birleşti ve sakinleri hem kara hem deniz insanı oldu. Kentin kuruluş mitinde de deniz vardır: Argonautlar, geceleyin yanlışlıkla kral Kyzikos&#39;u öldürür.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bugün tapınaktan geriye yalnızca temeller, kaide parçaları ve kazıda çıkarılan devasa sütun parçaları kaldı. Dünyanın en büyük tapınaklarından biri bu kadar sessizce yok olmuştur; ama kazılar sürdükçe parçalar birer birer yerine oturuyor.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Antik dünyanın yedi harikası bilinir, ama Kyzikos&#39;ta yükselen tapınak için yüzyıllar boyunca hep aynı söz söylenmiştir: bu yapı bir harikadır. Bizanslı vakanüvis Ioannes Malalas tapınağı harikalardan biri olarak anar; bugün de halk arasında &#39;dünyanın sekizinci harikası&#39; denir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Kapıdağ bir zamanlar bir adaydı; kent de bir ada kentiydi. Zamanla anakarayla birleşti ve sakinleri hem kara hem deniz insanı oldu. Kentin kuruluş mitinde de deniz vardır: Argonautlar, geceleyin yanlışlıkla kral Kyzikos&#39;u öldürür.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bugün tapınaktan geriye yalnızca temeller, kaide parçaları ve kazıda çıkarılan devasa sütun parçaları kaldı. Dünyanın en büyük tapınaklarından biri bu kadar sessizce yok olmuştur; ama kazılar sürdükçe parçalar birer birer yerine oturuyor.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_eudoksos_mqooex" alt="Eudoksos" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Eudoksos</h3>
@@ -356,7 +375,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Kyzikos üzerine kazı başkanlarının makalelerinden ve temel başvuru kaynaklarından bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/ataunigsed/issue/2584/33252" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kent Tarihi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kyzikos, Hellespontus&#39;da Bir Eyalet Merkezi</h3>
@@ -467,10 +486,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Erdek</td><td class="px-5 py-2.5 text-slateink">~7–9 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bandırma</td><td class="px-5 py-2.5 text-slateink">~13 km</td><td class="px-5 py-2.5 text-slateink">~15–20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Balıkesir</td><td class="px-5 py-2.5 text-slateink">~120 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bursa</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2–2,5 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bursa Yenişehir Havalimanı</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İstanbul</td><td class="px-5 py-2.5 text-slateink">~350 km</td><td class="px-5 py-2.5 text-slateink">~4,5–5 sa (yol) ya da feribotla Bandırma</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kyzikos + Erdek ve Kapıdağ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Hadrian Tapınağı ve antik kenti gezin. Öğleden sonra Erdek&#39;te Marmara kıyısında yemek yiyin, Kapıdağ Yarımadası&#39;nın sahil yolunu izleyin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kyzikos + Bandırma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Antik kenti gezdikten sonra Bandırma&#39;ya dönüp kent merkezini gezin. İstanbul&#39;dan gelenler için deniz otobüsü veya feribotla Bandırma&#39;ya ulaşmak pratik olabilir.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Erdek&#39;e Bandırma üzerinden ulaşılır: Bandırma otogarından Erdek minibüsleri düzenli kalkar ve yol Kyzikos&#39;un yanından geçer. Kendi aracınızla gelirseniz Bandırma–Erdek yolundaki ören yeri sapağının yalnızca bir kez işaretlendiğini unutmayın, kolay kaçırılabilir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Alan büyük ölçüde özel mülkiyet ve tarım arazileriyle iç içe; yalnızca belirlenmiş yürüyüş yollarını kullanın. Tapınak alanında kazı yapılıyorsa ekibe danışın. Yaz aylarında Erdek çok kalabalık olur, sabah erken saatleri tercih edin.</p></div>
         </div>
@@ -555,6 +574,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -562,7 +585,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

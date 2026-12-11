@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Исторический полуостров Стамбула", "description": "Исторические районы Стамбула: Айя-София, Голубая мечеть, дворец Топкапы, цистерна Базилика, Сулеймание и Сухопутные стены, с билетами и советами.", "url": "https://anatoliaguides.com/ru/istanbul-tarihi-yarimadasi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_Mars_2013.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.0082, "longitude": 28.9784}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Это один музей с единым билетом на весь Исторический полуостров?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Территория, которую ЮНЕСКО охраняет как «Исторические районы Стамбула», состоит из множества зданий, которыми управляют разные организации. У дворца Топкапы, Айя-Софии и цистерны Базилика свои билеты; мечети и стены бесплатны."}}, {"@type": "Question", "name": "Нужно ли платить за вход в Айя-Софию?", "acceptedAnswer": {"@type": "Answer", "text": "Айя-София — действующая мечеть. С 2024 года иностранные посетители входят через отдельный вход и платят 25 € за осмотр верхних галерей. Граждане Турции могут бесплатно войти в молитвенный зал, а за осмотр галерей платят ту же сумму."}}, {"@type": "Question", "name": "В какой день закрыт дворец Топкапы?", "acceptedAnswer": {"@type": "Answer", "text": "Дворец Топкапы закрыт по вторникам, а также в Новый год и в первый день Рамазан-байрама. Касса работает с 09:00 до 17:00."}}, {"@type": "Question", "name": "Действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "MüzeKart не принимается в Гареме Топкапы и в Айя-Ирини; относительно основного дворца уточните в кассе. Галереи Айя-Софии и цистерна Базилика не являются музеями министерства, поэтому действуют другие правила; проверьте перед визитом."}}, {"@type": "Question", "name": "Что нужно знать о посещении мечетей?", "acceptedAnswer": {"@type": "Answer", "text": "Во время молитвы посещения для туристов приостанавливаются, поэтому избегайте прежде всего пятничного полудня. Плечи и колени должны быть прикрыты, женщинам следует покрывать волосы, а обувь снимают у входа."}}, {"@type": "Question", "name": "Сколько дней нужно?", "acceptedAnswer": {"@type": "Answer", "text": "Запланируйте один полный день на Топкапы, Айя-Софию, Голубую мечеть и цистерну Базилика, а второй — на Сулеймание и Сухопутные стены. Третий день для Хоры, Зейрека и Гранд-базара тоже стоит потратить."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">РАЙОН</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Семь холмов, шестнадцать веков столицы</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">По преданию, колонисты из Мегар основали Византий на мысе Сарайбурну в VII веке до н. э. Судьба города изменилась, когда римский император Константин I избрал его своей новой столицей и в 330 году н. э. торжественно открыл как Константинополь. В последующие тысячу с лишним лет, будучи политическим и религиозным сердцем Восточной Римской империи, он обогатился памятниками от Айя-Софии до Сухопутных стен.</p>
-        <p class="text-slateink leading-relaxed ">Когда в 1453 году Мехмед II взял город, Стамбул стал столицей Османской империи. Мехмед построил на вершине холма дворец Топкапы; в XVI веке архитектор Синан изменил силуэт города комплексом Сулеймание; а в начале XVII века прямо напротив Айя-Софии поднялась мечеть Султанахмет. Здесь византийские и османские слои живут бок о бок, а нередко и один внутри другого.</p>
-        <p class="text-slateink leading-relaxed ">В 1985 году ЮНЕСКО внесла этот район в список Всемирного наследия в виде четырёх частей: археологический парк Султанахмет, квартал Сулеймание, Зейрек и полоса вдоль Сухопутных стен. На этой странице рассказано о шести главных памятниках, но настоящая магия полуострова открывается, когда идёшь по базарам, караван-сараям и кварталам, лежащим между ними.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">По преданию, колонисты из Мегар основали Византий на мысе Сарайбурну в VII веке до н. э. Судьба города изменилась, когда римский император Константин I избрал его своей новой столицей и в 330 году н. э. торжественно открыл как Константинополь. В последующие тысячу с лишним лет, будучи политическим и религиозным сердцем Восточной Римской империи, он обогатился памятниками от Айя-Софии до Сухопутных стен.</p>
+        <p class="text-slateink leading-relaxed  ">Когда в 1453 году Мехмед II взял город, Стамбул стал столицей Османской империи. Мехмед построил на вершине холма дворец Топкапы; в XVI веке архитектор Синан изменил силуэт города комплексом Сулеймание; а в начале XVII века прямо напротив Айя-Софии поднялась мечеть Султанахмет. Здесь византийские и османские слои живут бок о бок, а нередко и один внутри другого.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В 1985 году ЮНЕСКО внесла этот район в список Всемирного наследия в виде четырёх частей: археологический парк Султанахмет, квартал Сулеймание, Зейрек и полоса вдоль Сухопутных стен. На этой странице рассказано о шести главных памятниках, но настоящая магия полуострова открывается, когда идёшь по базарам, караван-сараям и кварталам, лежащим между ними.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="bizans" class="filter-btn">Античность и Византия</button><button type="button" data-val="osmanli" class="filter-btn">Османский период</button><button type="button" data-val="cumhuriyet" class="filter-btn">Республика и наши дни</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bizans" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ок. 660 г. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Основание Византия</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="ibadet" class="filter-btn">Мечети и купола</button><button type="button" data-val="saray" class="filter-btn">Дворец</button><button type="button" data-val="altyapi" class="filter-btn">Вода и оборона</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ayasofya" data-group="ibadet" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_-_Apsis_01.jpg?width=1920" data-cap="Айя-София" aria-label="Увеличить фото: Айя-София"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_-_Apsis_01.jpg?width=800" alt="Айя-София" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -388,6 +406,8 @@
           <a href="#m-sultanahmet" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -399,7 +419,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">От Айя-Софии до Сулеймание: тысячелетний разговор куполов</h2>
         <p class="text-stone-300 leading-relaxed">Колоссальный купол, поднятый Айя-Софией в VI веке, стал мерилом для всех великих зданий, появившихся на полуострове позже. Тысячу лет спустя османские архитекторы вступили с ним в своего рода диалог: схема центрального купола, поддерживаемого полукуполами, была переосмыслена в Сулеймание Синана, а в мечети Султанахмет Седефкяра Мехмед-аги стала симметричным целым с четырьмя полукуполами.</p><p class="text-stone-300 leading-relaxed">Встаньте сегодня в Султанахмете, где с одной стороны Айя-София, а с другой Голубая мечеть, и вы увидите оба конца этого диалога одновременно. Со стороны Золотого Рога Сулеймание — самая сильная подпись, оставленная этой традицией в городе.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Купол Айя-Софии</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Первый купол, завершённый в 537 году, обрушился в 558-м; перестроенный в 562 году с более высоким профилем, он сохранился до наших дней благодаря ремонтам после более поздних землетрясений.</p>
@@ -419,11 +439,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город, основанный по сну</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Рассказывают, что когда император Константин искал новую столицу, ему приснился сон: усталая старуха на его глазах превратилась в прекрасную юную девушку. Император принял это за знак, что старый Византий возродится как новая столица, расширил город и заново основал его под своим именем.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">На протяжении веков Константинополь был одним из крупнейших и богатейших городов средиземноморского мира. Тысячу лет Сухопутные стены Феодосия не пропускали ни одного нападавшего с суши; в 1453 году Мехмед Завоеватель смог пробить их лишь огромными пушками.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Другая легенда гласит, что когда османские воины вошли в Айя-Софию, служившие у алтаря литургию священники со священными сосудами в руках ушли в стену и исчезли. Говорят, что однажды стена снова откроется, и неоконченная литургия будет завершена.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Рассказывают, что когда император Константин искал новую столицу, ему приснился сон: усталая старуха на его глазах превратилась в прекрасную юную девушку. Император принял это за знак, что старый Византий возродится как новая столица, расширил город и заново основал его под своим именем.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">На протяжении веков Константинополь был одним из крупнейших и богатейших городов средиземноморского мира. Тысячу лет Сухопутные стены Феодосия не пропускали ни одного нападавшего с суши; в 1453 году Мехмед Завоеватель смог пробить их лишь огромными пушками.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Другая легенда гласит, что когда османские воины вошли в Айя-Софию, служившие у алтаря литургию священники со священными сосудами в руках ушли в стену и исчезли. Говорят, что однажды стена снова откроется, и неоконченная литургия будет завершена.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_fatih_tvekr7" alt="Мехмед Завоеватель" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Мехмед Завоеватель</h3>
@@ -445,7 +466,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка основных публикаций и официальных документов о памятниках Исторического полуострова; аннотации носят вводный характер.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/356/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">ЮНЕСКО</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Historic Areas of Istanbul</h3>
@@ -550,10 +571,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Эминёню / Галатский мост</td><td class="px-5 py-2.5 text-slateink">~1,5 км</td><td class="px-5 py-2.5 text-slateink">~20 мин пешком</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Таксим</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кадыкёй (паром до Эминёню)</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Эдирнекапы (Сухопутные стены)</td><td class="px-5 py-2.5 text-slateink">~6 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Стамбул</td><td class="px-5 py-2.5 text-slateink">~50 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Сабиха Гёкчен</td><td class="px-5 py-2.5 text-slateink">~50 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">День в Султанахмете</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Начните к открытию со дворца Топкапы и Гарема, затем во второй половине дня отправляйтесь в Айя-Софию и цистерну Базилика. Закончите прогулкой мимо обелисков Ипподрома и закатом во дворе Голубой мечети.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Сулеймание и стены</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром поднимитесь от Гранд-базара к Сулеймание, чтобы увидеть комплекс и гробницу Синана. После обеда поезжайте в Эдирнекапы, осмотрите дворец Текфур и пройдите на юг вдоль Сухопутных стен.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">По полуострову проходит трамвай T1 Кабаташ – Багджылар, останавливающийся у Гюльхане, Султанахмета и Баязида – Капалычарши; поезда Мармарая останавливаются в Сиркеджи. К Сухопутным стенам езжайте на T1 до остановки Топкапы или на автобусе до Эдирнекапы.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">В мечетях должны быть прикрыты плечи и колени, а женщины должны покрывать волосы; платки выдают у входа. В Топкапы и Айя-Софии очереди короче рано утром и по будням; помните, что Топкапы закрыт по вторникам.</p></div>
         </div>
@@ -638,6 +659,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -645,7 +670,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

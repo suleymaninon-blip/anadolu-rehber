@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Aphrodisias", "description": "Reiseführer zu Aphrodisias: Tetrapylon, Reliefs des Sebasteions, Stadion und Aphroditetempel, dazu aktuelle Tickets, Öffnungszeiten und Anreise.", "url": "https://anatoliaguides.com/de/afrodisyas/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/APHRODISIAS_Ancient_City_-_The_monumental_gateway_or_tetrapylon.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.7086, "longitude": 28.7228}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Aphrodisias?", "acceptedAnswer": {"@type": "Answer", "text": "Es liegt in Geyre, im Landkreis Karacasu der Provinz Aydın. Von Karacasu sind es etwa 15 Minuten, von Pamukkale etwa 1 Stunde 45 Minuten."}}, {"@type": "Question", "name": "Wie hoch ist der Eintrittspreis, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Inhaber eines türkischen Ausweises können mit der MüzeKart eintreten, und unter 18- und über 65-Jährige haben freien Eintritt. Für ausländische Besucher kostet das Ticket 12 € (ab 1. April 2027 13 €) und schließt das Museum ein."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Planen Sie für den Rundgang über die Stätte 2–3 Stunden und für das Museum etwa eine weitere Stunde ein. Ein halber Tag genügt für einen entspannten Besuch."}}, {"@type": "Question", "name": "Warum ist Aphrodisias für seine Skulptur berühmt?", "acceptedAnswer": {"@type": "Answer", "text": "Die Marmorbrüche unmittelbar neben der Stadt brachten Generationen von Meisterbildhauern hervor. Ihre Werke gelangten bis nach Rom, und die reiche Sammlung, die bei den Ausgrabungen geborgen wurde, ist heute im Museum zu sehen."}}, {"@type": "Question", "name": "Wer war Kenan Erim?", "acceptedAnswer": {"@type": "Answer", "text": "Der türkische Archäologe, der 1961 die systematischen Ausgrabungen in Aphrodisias begann und sie bis zu seinem Tod 1990 leitete. Sein Grab liegt neben dem Tetrapylon, dessen Wiedererrichtung er leitete."}}, {"@type": "Question", "name": "Kann ich mit öffentlichen Verkehrsmitteln hinkommen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, aber es ist aufwendig: Nehmen Sie von Aydın oder Nazilli einen Bus nach Karacasu und von dort ein Taxi oder einen Minibus nach Geyre. Ein Privatwagen oder eine Tagestour ist deutlich praktischer."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Stadt der Göttin und des Marmors</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Aphrodisias besaß zwei große Gaben: seine Göttin und seinen Stein. Im Zentrum stand ein Heiligtum, dessen Kultbild, eine Verschmelzung einer anatolischen Fruchtbarkeitsgöttin mit der griechischen Aphrodite, keinem anderen glich. Nur zwei bis drei Kilometer nordöstlich lieferten Brüche reinen weißen und grauen Marmor, und diese Nähe machte Aphrodisias über mehrere Jahrhunderte zur Heimat einiger der gefragtesten Bildhauer des Reiches.</p>
-        <p class="text-slateink leading-relaxed ">Die Stadt wurde im 2. Jahrhundert v. Chr. im Inneren Kariens nach einem regelmäßigen Plan um das Heiligtum der Aphrodite angelegt. Ihren eigentlichen Aufstieg erlebte sie in den römischen Bürgerkriegen: Aphrodisias widerstand Labienus, der 40 v. Chr. Kleinasien verwüstete, und wurde von Octavian belohnt. Mit Unterstützung des Gaius Iulius Zoilos, eines gebürtigen Aphrodisiers und Freigelassenen Octavians, erlangte sie Steuerfreiheit und Selbstverwaltung, und die Freigebigkeit des Zoilos prägte Tempel, Theater und Stadtzentrum neu.</p>
-        <p class="text-slateink leading-relaxed ">Im Römischen Frieden gelangten Statuen aus den Werkstätten von Aphrodisias bis nach Rom, und die Stadt war auch für ihre Philosophenschulen bekannt. Bis zum Ende des 5. Jahrhunderts ein starkes Zentrum heidnischer Kultur, erlebte Aphrodisias um 500 n. Chr. die Umwandlung seines Tempels in eine Kirche; die Stadt selbst wurde in Stauropolis, „Stadt des Kreuzes“, umbenannt. Ein Erdbeben im frühen 7. Jahrhundert beendete ihren Wohlstand; das Dorf Geyre, das jahrhundertelang auf den Ruinen gelebt hatte, wurde später an seinen heutigen Standort verlegt, um den Ausgrabungen Platz zu machen.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Aphrodisias besaß zwei große Gaben: seine Göttin und seinen Stein. Im Zentrum stand ein Heiligtum, dessen Kultbild, eine Verschmelzung einer anatolischen Fruchtbarkeitsgöttin mit der griechischen Aphrodite, keinem anderen glich. Nur zwei bis drei Kilometer nordöstlich lieferten Brüche reinen weißen und grauen Marmor, und diese Nähe machte Aphrodisias über mehrere Jahrhunderte zur Heimat einiger der gefragtesten Bildhauer des Reiches.</p>
+        <p class="text-slateink leading-relaxed  ">Die Stadt wurde im 2. Jahrhundert v. Chr. im Inneren Kariens nach einem regelmäßigen Plan um das Heiligtum der Aphrodite angelegt. Ihren eigentlichen Aufstieg erlebte sie in den römischen Bürgerkriegen: Aphrodisias widerstand Labienus, der 40 v. Chr. Kleinasien verwüstete, und wurde von Octavian belohnt. Mit Unterstützung des Gaius Iulius Zoilos, eines gebürtigen Aphrodisiers und Freigelassenen Octavians, erlangte sie Steuerfreiheit und Selbstverwaltung, und die Freigebigkeit des Zoilos prägte Tempel, Theater und Stadtzentrum neu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Im Römischen Frieden gelangten Statuen aus den Werkstätten von Aphrodisias bis nach Rom, und die Stadt war auch für ihre Philosophenschulen bekannt. Bis zum Ende des 5. Jahrhunderts ein starkes Zentrum heidnischer Kultur, erlebte Aphrodisias um 500 n. Chr. die Umwandlung seines Tempels in eine Kirche; die Stadt selbst wurde in Stauropolis, „Stadt des Kreuzes“, umbenannt. Ein Erdbeben im frühen 7. Jahrhundert beendete ihren Wohlstand; das Dorf Geyre, das jahrhundertelang auf den Ruinen gelebt hatte, wurde später an seinen heutigen Standort verlegt, um den Ausgrabungen Platz zu machen.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Vorgeschichte &amp; Hellenismus</button><button type="button" data-val="roman" class="filter-btn">Römische Zeit</button><button type="button" data-val="late" class="filter-btn">Spätantike</button><button type="button" data-val="modern" class="filter-btn">Ausgrabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Spätes Chalkolithikum – 3. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Siedlungshügel und ein Heiligtum</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Heiligtümer</button><button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button><button type="button" data-val="spectacle" class="filter-btn">Schauspiel</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tetrapylon" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Aphrodisias_Tetrapylon_4593.jpg?width=1920" data-cap="Das Tetrapylon" aria-label="Foto vergrößern: Das Tetrapylon"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aphrodisias_Tetrapylon_4593.jpg?width=800" alt="Das Tetrapylon" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Meister des Marmors: die Bildhauer von Aphrodisias</h2>
         <p class="text-stone-300 leading-relaxed">Einzigartig machte Aphrodisias, dass es Marmorbrüche vor den Toren hatte. Generationen von Bildhauern verfeinerten hier ihr Handwerk und spielten vom 1. bis zum 5. Jahrhundert n. Chr. eine führende Rolle auf dem Kunstmarkt des Reiches; Werke mit der Signatur aphrodisischer Meister wurden in Rom und anderswo gefunden. Die Stadt selbst wurde zu einem Freilichtschaufenster ihres Könnens.</p><p class="text-stone-300 leading-relaxed">Bei den Ausgrabungen sind so viele Statuen, Reliefs und Porträts zutage getreten, dass Aphrodisias heute einer der wichtigsten Bezugspunkte der römischen Skulptur ist. Im Museum und auf der gesamten Stätte lässt sich jede Stufe einer Bildhauerwerkstatt verfolgen, von unfertigen Stücken bis zu Kaiserporträts.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Die Marmorbrüche</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Brüche 2–3 km nordöstlich der Stadt bilden die zweite Komponente der UNESCO-Stätte; ihr weißer und grauer Marmor war zugleich Material der Statuen und Quelle ihres Ruhms.</p>
@@ -423,11 +443,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Stadt der Aphrodite</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Der Erzählung nach durchwanderte Aphrodite, die Göttin der Schönheit, ganz Anatolien, bis sie diese fruchtbare Ebene am Fuß des Babadağ erblickte und sprach: „Dies soll meine Stadt sein.“</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Der größte Schatz von Aphrodisias war die Statue der Göttin, die in ihrem Tempel stand. Aufrecht wie eine Säule und auf der Vorderseite mit Reliefs geschmückt, war dieses Kultbild eine Aphrodite, wie keine andere Stadt sie kannte; Kopien davon verbreiteten sich in ferne Länder, und Pilger machten sich auf den Weg, um sie zu sehen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Mit der Zeit zählten die Bildhauer von Aphrodisias zu den besten der Welt. Eine ganze Stadt war der Kunst gewidmet; hier war das Meißeln von Stein so heilig wie der Gottesdienst.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Der Erzählung nach durchwanderte Aphrodite, die Göttin der Schönheit, ganz Anatolien, bis sie diese fruchtbare Ebene am Fuß des Babadağ erblickte und sprach: „Dies soll meine Stadt sein.“</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Der größte Schatz von Aphrodisias war die Statue der Göttin, die in ihrem Tempel stand. Aufrecht wie eine Säule und auf der Vorderseite mit Reliefs geschmückt, war dieses Kultbild eine Aphrodite, wie keine andere Stadt sie kannte; Kopien davon verbreiteten sich in ferne Länder, und Pilger machten sich auf den Weg, um sie zu sehen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Mit der Zeit zählten die Bildhauer von Aphrodisias zu den besten der Welt. Eine ganze Stadt war der Kunst gewidmet; hier war das Meißeln von Stein so heilig wie der Gottesdienst.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_aleksandros_af_ccmzk0" alt="Alexander von Aphrodisias" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Alexander von Aphrodisias</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl amtlicher Dokumente, Grabungspublikationen und Inschriftencorpora zu Aphrodisias; die meisten sind auf Englisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1519" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Welterbe</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aphrodisias</h3>
@@ -555,10 +576,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karacasu</td><td class="px-5 py-2.5 text-slateink">~13 km</td><td class="px-5 py-2.5 text-slateink">~15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nazilli</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Aydın</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Pamukkale</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Denizli Çardak</td><td class="px-5 py-2.5 text-slateink">~150 km</td><td class="px-5 py-2.5 text-slateink">~2 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen İzmir Adnan Menderes</td><td class="px-5 py-2.5 text-slateink">~230 km</td><td class="px-5 py-2.5 text-slateink">~2 Std. 45 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aphrodisias + Pamukkale</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Erkunden Sie am Vormittag Aphrodisias und sein Museum und fahren Sie nachmittags über Tavas weiter nach Pamukkale. Lassen Sie den Tag mit dem Sonnenuntergang auf den Sinterterrassen ausklingen und übernachten Sie in Pamukkale.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Das Innere Kariens</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbinden Sie Aphrodisias mit Nysa (Sultanhisar) und den traditionellen Töpferwerkstätten von Karacasu. Auf dem Rückweg nach Aydın durch das Mäandertal können Sie auch in Tralleis haltmachen.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Öffentliche Verkehrsmittel sind begrenzt: Nehmen Sie von Aydın oder Nazilli einen Bus nach Karacasu und von dort ein Taxi oder einen lokalen Minibus nach Geyre. Am bequemsten sind ein Privatwagen oder eine Tagestour ab Pamukkale.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Gehen Sie den Rundweg im Uhrzeigersinn, um den großen Gruppen voraus zu bleiben; zwischen Stadion und Theater gibt es wenig Schatten, nehmen Sie also im Sommer Wasser und einen Hut mit. Heben Sie sich den Sebasteion-Saal des Museums nicht bis zuletzt auf; sehen Sie ihn sich unbedingt vor Schließung an.</p></div>
         </div>
@@ -643,6 +664,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -650,7 +675,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

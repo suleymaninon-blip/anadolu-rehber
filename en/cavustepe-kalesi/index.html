@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Çavuştepe Fortress", "description": "Çavuştepe (Sardurihinili) near Van: the Urartian fortress of Sarduri II, with its temples, palace and excavation history, plus free entry, hours and how to get there.", "url": "https://anatoliaguides.com/en/cavustepe-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Urartian_fort_in_%C3%87avu%C5%9Ftepe.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.2833, "longitude": 43.4}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an entrance fee for Çavuştepe Fortress?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Turkish Museums page, entry is free for all Turkish and foreign visitors. It is a good idea to confirm the current situation with the Van Museum Directorate before you go."}}, {"@type": "Question", "name": "When was the fortress built and by whom?", "acceptedAnswer": {"@type": "Answer", "text": "It was founded in the 8th century BC by the Urartian king Sarduri II (764–735 BC). In inscriptions it is called Sardurihinili, “Sarduri's city”."}}, {"@type": "Question", "name": "What is there to see at the fortress?", "acceptedAnswer": {"@type": "Answer", "text": "You can see the Temple of Haldi in the Upper Fortress and, in the Lower Fortress, the Temple of Irmuşini, the palace, storage buildings, the kitchen, cisterns and the Uçkale. A cuneiform inscription of Sarduri II stands at the temple entrance."}}, {"@type": "Question", "name": "Are excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The first excavations ran from 1961 to 1986 under Afif Erzen, and the second phase under Rafet Çavuşoğlu has continued since 2014."}}, {"@type": "Question", "name": "How much time should I allow?", "acceptedAnswer": {"@type": "Answer", "text": "The fortress alone can be visited in 1–1.5 hours. Combined with Hoşap Castle, allow half a day; combined with a Van city tour, a full day."}}, {"@type": "Question", "name": "When is the best time to go?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn are the most comfortable seasons for both temperature and light. In summer avoid the afternoon heat, and in winter the cold."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE FORTRESS</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Sarduri&#39;s city</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Çavuştepe stands on a long ridge beside the Van–Hakkâri road, commanding the Gürpınar Plain and the passes around it. The Urartian king Sarduri II (764–735 BC) founded Sardurihinili here, the name in the fortress&#39;s inscriptions, meaning “Sarduri&#39;s city”. Spread over two low hills at the western end of Bol Dağı, the fortress has a linear plan typical of Urartian fortresses of its time.</p>
-        <p class="text-slateink leading-relaxed ">The site has two parts, the Upper Fortress and the Lower Fortress. The Upper Fortress holds a temple dedicated to the god Haldi, while the Lower Fortress has the Irmuşini Temple, storage buildings, a kitchen, a palace, cisterns and the Uçkale. The walls are made of two courses of finely worked basalt blocks; the stonework is among the most striking things about the fortress.</p>
-        <p class="text-slateink leading-relaxed ">The first excavations at the fortress were carried out by Afif Erzen between 1961 and 1986, and since 2014 a team led by Rafet Çavuşoğlu has continued the work. The fortress bears traces of a major earthquake and a fire after Sarduri&#39;s time, and it was resettled after the Urartian period.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Çavuştepe stands on a long ridge beside the Van–Hakkâri road, commanding the Gürpınar Plain and the passes around it. The Urartian king Sarduri II (764–735 BC) founded Sardurihinili here, the name in the fortress&#39;s inscriptions, meaning “Sarduri&#39;s city”. Spread over two low hills at the western end of Bol Dağı, the fortress has a linear plan typical of Urartian fortresses of its time.</p>
+        <p class="text-slateink leading-relaxed  ">The site has two parts, the Upper Fortress and the Lower Fortress. The Upper Fortress holds a temple dedicated to the god Haldi, while the Lower Fortress has the Irmuşini Temple, storage buildings, a kitchen, a palace, cisterns and the Uçkale. The walls are made of two courses of finely worked basalt blocks; the stonework is among the most striking things about the fortress.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The first excavations at the fortress were carried out by Afif Erzen between 1961 and 1986, and since 2014 a team led by Rafet Çavuşoğlu has continued the work. The fortress bears traces of a major earthquake and a fire after Sarduri&#39;s time, and it was resettled after the Urartian period.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="urartu" class="filter-btn">Urartian Period</button><button type="button" data-val="after" class="filter-btn">Afterwards and Discovery</button><button type="button" data-val="excavation" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="urartu" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">764–735 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Sarduri founds the city</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="temples" class="filter-btn">Temples</button><button type="button" data-val="palace" class="filter-btn">Palace and Storerooms</button><button type="button" data-val="fortress" class="filter-btn">Fortress and Water</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-haldi-tapinagi" data-group="temples" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-gugunaini-kanali" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A king&#39;s voice written in stone</h2>
         <p class="text-stone-300 leading-relaxed">One of Çavuştepe&#39;s most valuable finds is the cuneiform inscription describing what the king had built. According to it, when Sarduri came to the throne after his father he had a temple built, stressing that the rock was solid and untouched, and he recorded the fortress, the canal, the vineyards and the cultivated fields as his own work.</p><p class="text-stone-300 leading-relaxed">Several inscriptions are known from the fortress. They are not just building records but documents that show how Urartian kings viewed their gods and their land.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The building inscription</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The inscription at the entrance of the Irmuşini Temple records who built the temple and fortress and for which god.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Lion&#39;s Lair</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to local tradition, when the Urartian king Sarduri II finished the fortress he had an inscription made with his own hand: “I built this fortress. Let whoever brings the enemy be punished. Let whoever cuts the water be cursed.”</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Beside this inscription, it is said, stood a statue of a lion. According to the story, there were shepherds who saw the lion roar. One day the fortress fell to the enemy and the lion statue was smashed – but the king&#39;s inscription remained: a 2,700-year-old royal voice held in the stone.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The cuneiform inscription actually found at the fortress records that Sarduri had a temple, a great fortress, a water canal, vineyards and cultivated fields built.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to local tradition, when the Urartian king Sarduri II finished the fortress he had an inscription made with his own hand: “I built this fortress. Let whoever brings the enemy be punished. Let whoever cuts the water be cursed.”</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Beside this inscription, it is said, stood a statue of a lion. According to the story, there were shepherds who saw the lion roar. One day the fortress fell to the enemy and the lion statue was smashed – but the king&#39;s inscription remained: a 2,700-year-old royal voice held in the stone.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The cuneiform inscription actually found at the fortress records that Sarduri had a temple, a great fortress, a water canal, vineyards and cultivated fields built.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_sarduri2_nvdwde" alt="Sarduri II" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Sarduri II</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of scholarly studies and official records on Çavuştepe; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://taed.ktb.gov.tr/Eklenti/109000,53afifpdf.pdf" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation Report</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Çavuştepe Kazısı 1974 Çalışmaları</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van (city centre)</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gürpınar (town centre)</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van Ferit Melen Airport</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Hoşap (Güzelsu) Castle</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Çavuştepe + Hoşap Castle</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start at Çavuştepe with the Urartian temples and the palace. Round off the day at Hoşap Castle, further along the same road.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Çavuştepe + Urartian Van</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Çavuştepe in the morning, then move on to Van Fortress (Tushpa) and Van Museum in the afternoon, so you take in both the Urartian capital and a royal fortress-city.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Since the fortress lies on the main road, a private car or taxi is the easiest way to reach it. For minibus services, ask at Van Museum or the bus terminal and find out the last return time in advance.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The site is open and sits on a windswept ridge, so it can be hot in summer and cold in winter. The ground is stony, so wear comfortable walking shoes. Before you go, ask whether any sections are closed because of excavation and repair work.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

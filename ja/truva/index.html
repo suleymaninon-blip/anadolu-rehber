@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "トロイ", "description": "チャナッカレ近郊のトロイ。九つの地層をもつ丘、ホメロスの『イリアス』、トロイ博物館と、最新の入場料・開場時間・アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/truva/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Legendary_walls_of_Troy_%288708672267%29.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.9573, "longitude": 26.2388}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "トルヴァ、トロヤ、トロイは同じ場所ですか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。トルコ人は一般にトルヴァと言い、学術や公式の場ではトロヤまたはトロイアが好まれます。ギリシア・ローマ時代にはイリオンと呼ばれました。いずれも、チャナッカレ近郊のヒサルルクの丘を指します。"}}, {"@type": "Question", "name": "トロイア戦争は本当にあったのですか。", "acceptedAnswer": {"@type": "Answer", "text": "決定的な証拠はありませんが、後期青銅器時代のトロイの堅固な城壁、広い下町、破壊の層は、叙事詩が実在の都市と時代を軸に作られたことを示しています。考古学者は今も戦争の痕跡を探しています。"}}, {"@type": "Question", "name": "木馬は本物ですか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。遺跡の入口とチャナッカレの海岸にある馬は現代のもので、海岸のものは2004年の映画『トロイ』のセットです。木馬は叙事詩のなかの存在で、考古学的な裏づけはありません。"}}, {"@type": "Question", "name": "入場料はいくらですか。博物館は別料金ですか。", "acceptedAnswer": {"@type": "Answer", "text": "遺跡とトロイ博物館は1枚の入場券で、外国人観光客は27ユーロです。トルコ国民はミュゼカルトを使え、18歳未満と65歳以上は無料です。"}}, {"@type": "Question", "name": "シュリーマンの財宝はどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "シュリーマンが1873年に発見し、プリアモスのものとした財宝の大半は、第二次世界大戦の終わりにベルリンからモスクワへ運ばれ、現在はプーシキン美術館にあります。実際には、ホメロスが描いた時代より約千年古いものです。"}}, {"@type": "Question", "name": "見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "遺跡の周回路は、ゆっくり歩いて1.5〜2時間です。トロイ博物館を加えて半日を見込んでください。博物館を先に見ておくと、遺跡が読み解きやすくなります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">丘の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">叙事詩が大地と出会う場所</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">トロイは、チャナッカレの南西約30 kmにあるテヴフィキイェ村のかたわら、ヒサルルクの尾根にあります。古代には海がずっと近くまで迫っており、その後土砂で埋まって農地となった湾が、都市をエーゲ海と黒海を結ぶ航路のすぐそばに位置づけていました。この立地が、トロイを豊かにするとともに、絶えず狙われる都市にもしました。</p>
-        <p class="text-slateink leading-relaxed ">考古学者は、この丘に九つの主な居住層を区別しています。紀元前3千年紀初めの小さな城塞トロイIから、ローマ時代のイリオンまでです。新しい都市は、地震、火災、戦争で破壊された前の都市の廃墟の上に築かれました。この途切れのない連続によって、トロイはエーゲ海とアナトリアの考古学の基準点となっています。</p>
-        <p class="text-slateink leading-relaxed ">けれども、その真の名声はホメロスの『イリアス』に由来します。後期青銅器時代、トロイVIとトロイVIIaと呼ばれる段階には、下町と防御用の堀を備えたこの城塞が、地域で最も強力な中心の一つでした。ヒッタイトの文書に現れるウィルサという名はトロイ（ギリシア語のウィリオス／イリオス）にあたると考えられ、叙事詩の背後に実在の歴史的世界があったことを示しています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">トロイは、チャナッカレの南西約30 kmにあるテヴフィキイェ村のかたわら、ヒサルルクの尾根にあります。古代には海がずっと近くまで迫っており、その後土砂で埋まって農地となった湾が、都市をエーゲ海と黒海を結ぶ航路のすぐそばに位置づけていました。この立地が、トロイを豊かにするとともに、絶えず狙われる都市にもしました。</p>
+        <p class="text-slateink leading-relaxed  ">考古学者は、この丘に九つの主な居住層を区別しています。紀元前3千年紀初めの小さな城塞トロイIから、ローマ時代のイリオンまでです。新しい都市は、地震、火災、戦争で破壊された前の都市の廃墟の上に築かれました。この途切れのない連続によって、トロイはエーゲ海とアナトリアの考古学の基準点となっています。</p>
+        <p class="text-slateink leading-relaxed  m-ek">けれども、その真の名声はホメロスの『イリアス』に由来します。後期青銅器時代、トロイVIとトロイVIIaと呼ばれる段階には、下町と防御用の堀を備えたこの城塞が、地域で最も強力な中心の一つでした。ヒッタイトの文書に現れるウィルサという名はトロイ（ギリシア語のウィリオス／イリオス）にあたると考えられ、叙事詩の背後に実在の歴史的世界があったことを示しています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="tunc" class="filter-btn">青銅器時代</button><button type="button" data-val="ilion" class="filter-btn">ギリシアとローマのイリオン</button><button type="button" data-val="kazi" class="filter-btn">発掘と現在</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="tunc" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前2920年頃</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">トロイI：最初の城塞</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="tunc" class="filter-btn">青銅器時代</button><button type="button" data-val="ilion" class="filter-btn">ギリシアとローマ</button><button type="button" data-val="kazi" class="filter-btn">発掘と博物館</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-troya6-surlari" data-group="tunc" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Troy_%281%29.jpg?width=1920" data-cap="トロイVIの城壁と東門" aria-label="写真を拡大: トロイVIの城壁と東門"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Troy_%281%29.jpg?width=800" alt="トロイVIの城壁と東門" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -406,6 +424,8 @@
           <a href="#m-odeion-bouleuterion" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（8）</button>
+      </div>
     </div>
   </section>
 
@@ -417,7 +437,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">ホメロスのトロイは実在したのですか</h2>
         <p class="text-stone-300 leading-relaxed">トロイア戦争が本当にあったのかどうかは、150年にわたって議論されてきました。シュリーマンは叙事詩の都市を最下層に求めて誤りました。彼の「財宝」は、ホメロスのプリアモスより約千年古いものだったのです。現在、多くの研究者は『イリアス』の背後にある世界を、紀元前13〜12世紀、トロイVIの末期とトロイVIIaに位置づけています。</p><p class="text-stone-300 leading-relaxed">1988年以降の発掘は状況を大きく変えました。城塞の外側から、岩盤を掘った堀に守られた広い下町が見つかり、トロイが従来考えられていたよりはるかに大きな地域の中心地であったことが分かりました。ヒッタイトの文書庫に残るウィルサの記録も、アナトリア世界との密接なつながりを示しています。叙事詩の細部がすべて歴史というわけではありませんが、その舞台は実在したのです。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">ウィルサとのつながり</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">ヒッタイトの文書に現れるウィルサは、ギリシア語のウィリオス／イリオスと同じ場所だと考えられ、トロイを青銅器時代のアナトリアの政治地図の上に位置づけます。</p>
@@ -437,11 +457,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">トロイの陥落</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">10年に及ぶ包囲のあいだ、アカイア勢はトロイの城壁を破れず、トロイ勢も彼らを浜辺から追い払えませんでした。ついに、狡知で名高いオデュッセウスが一計を案じました。腹の中に選りすぐりの兵士を詰めた、巨大な木馬です。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ある朝、トロイの人々は、アカイア勢が船出して去り、浜辺に巨大な木馬だけが残されているのを見ました。女神アテナへの捧げ物だと信じ込んだ彼らは、木馬を城壁の内側へ引き入れました。その夜、兵士たちは木馬から抜け出して城門を開き、戻ってきた軍勢がなだれ込んで、トロイは火に包まれました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">考古学は、ホメロスが描いた都市が空想ではなかったことを示しました。ヒサルルクからは九つの主要な都市層が見つかり、それぞれが前の都市の灰の上に築かれ、いくつかには火災と破壊の跡が残っています。木馬は存在しなかったかもしれませんが、城壁と城門をもち、そして滅びたトロイは実在したのです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">10年に及ぶ包囲のあいだ、アカイア勢はトロイの城壁を破れず、トロイ勢も彼らを浜辺から追い払えませんでした。ついに、狡知で名高いオデュッセウスが一計を案じました。腹の中に選りすぐりの兵士を詰めた、巨大な木馬です。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ある朝、トロイの人々は、アカイア勢が船出して去り、浜辺に巨大な木馬だけが残されているのを見ました。女神アテナへの捧げ物だと信じ込んだ彼らは、木馬を城壁の内側へ引き入れました。その夜、兵士たちは木馬から抜け出して城門を開き、戻ってきた軍勢がなだれ込んで、トロイは火に包まれました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">考古学は、ホメロスが描いた都市が空想ではなかったことを示しました。ヒサルルクからは九つの主要な都市層が見つかり、それぞれが前の都市の灰の上に築かれ、いくつかには火災と破壊の跡が残っています。木馬は存在しなかったかもしれませんが、城壁と城門をもち、そして滅びたトロイは実在したのです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_homeros_szjoed" alt="ホメロス" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">ホメロス</h3>
@@ -458,7 +479,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">トロイに関する主要な文献と公的記録の選集です。要約は入門的なものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://zenon.dainst.org/Record/000158887" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">古典的研究</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Troy and the Trojans</h3>
@@ -569,10 +590,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">テヴフィキイェ村</td><td class="px-5 py-2.5 text-slateink">約1 km</td><td class="px-5 py-2.5 text-slateink">約3分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チャナッカレ中心部</td><td class="px-5 py-2.5 text-slateink">約30 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チャナッカレ空港</td><td class="px-5 py-2.5 text-slateink">約30 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ゲイイクリ（ボズジャアダ行きフェリー）</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アッソス（ベフラムカレ）</td><td class="px-5 py-2.5 text-slateink">約75 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イスタンブール</td><td class="px-5 py-2.5 text-slateink">約330 km</td><td class="px-5 py-2.5 text-slateink">約4時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">トロイ＋トロイ博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">朝の涼しいうちに遺跡の周回路を歩き、そのあと博物館で、いま見たばかりの城壁や出土品の背景にある物語を聞きます。一日の終わりは、チャナッカレの海岸にある映画の木馬で締めくくります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">トロイ＋アレクサンドレイア・トロアス＋アッソス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">トロイのあと、海岸沿いを南下してアレクサンドレイア・トロアスの遺跡へ。日没時にベフラムカレのアテナ神殿で締めくくります。共通券にはアッソスも含まれています。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">チャナッカレ中心部からテヴフィキイェ／トロイ方面へ、ミニバスが定期的に走っていますが、時刻表は季節で変わるため、帰りの最終便を事前に確認してください。イスタンブールからは、1915チャナッカレ橋を渡って車で行けます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">丘には日陰がほとんどないため、夏は早朝か夕方に訪れ、帽子と水をお持ちください。周回路に沿って番号つきの案内板を順に追えば、入り組んだ地層がずっと理解しやすくなります。</p></div>
         </div>
@@ -657,6 +678,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -664,7 +689,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

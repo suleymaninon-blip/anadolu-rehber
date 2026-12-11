@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Akdamar-Kirche", "description": "Die Heiligkreuzkirche des 10. Jahrhunderts auf der Insel Akdamar im Vansee: berühmte Reliefs, Geschichte, Eintrittspreise, Öffnungszeiten und Überfahrt mit dem Boot.", "url": "https://anatoliaguides.com/de/akdamar-kilisesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Insel_Akdamar_im_Vansee_und_die_Kirche_zum_Heiligen_Kreuz.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3489, "longitude": 43.3497}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie hoch ist der Eintritt zur Akdamar-Kirche?", "acceptedAnswer": {"@type": "Answer", "text": "Nach der Seite von Turkish Museums sind es 200 TL für türkische Erwachsene und 12 € für ausländische Erwachsene. Türkische Kinder und Über-65-Jährige sowie ausländische Kinder unter 8 haben freien Eintritt. Der Bootspreis wird gesondert bezahlt; ob die MüzeKart gilt, prüfen Sie auf der amtlichen Seite."}}, {"@type": "Question", "name": "Wie komme ich nach Akdamar?", "acceptedAnswer": {"@type": "Answer", "text": "Nehmen Sie in Van einen Minibus in Richtung Gevaş, um den Anleger zu erreichen, und dann ein Boot von etwa fünfundzwanzig Minuten zur Insel. Die Boote fahren von den Anlegern in Gevaş und Edremit ab."}}, {"@type": "Question", "name": "Wann und für wen wurde die Kirche erbaut?", "acceptedAnswer": {"@type": "Answer", "text": "Sie wurde zwischen 915 und 921 vom Architekten Manuel für Gagik I., den König von Vaspurakan, erbaut. Sie gehörte zu einem Palastkomplex und wurde später Sitz des Katholikats von Akdamar."}}, {"@type": "Question", "name": "Werden in der Kirche Gottesdienste gefeiert?", "acceptedAnswer": {"@type": "Answer", "text": "Die Kirche ist ein Denkmalmuseum. Mit Sondergenehmigung des Ministeriums für Kultur und Tourismus findet seit 2010 einmal im Jahr im September eine Liturgie statt."}}, {"@type": "Question", "name": "Was ist auf den Reliefs zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Biblische Szenen wie Adam und Eva, Jona und der Wal sowie David und Goliath, dazu Jagd- und Tierfiguren, Pflanzen- und geometrische Motive und das Porträt König Gagiks."}}, {"@type": "Question", "name": "Wann ist die beste Reisezeit?", "acceptedAnswer": {"@type": "Answer", "text": "Die Mandelblüte im Frühjahr und der Blick auf den See im Sommer sind die beliebtesten Zeiten. Auch Schnee und Berge im Winter sind schön, doch erkundigen Sie sich vorab nach den Bootsverbindungen."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE KIRCHE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Palastkirche auf der Insel des Königs</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Die Kirche wurde vom Architekten und Bischof Manuel für Gagik I. Artsruni errichtet, den Herrscher des Königreichs Vaspurakan, das die Region um den Vansee als Vasall der Abbasiden regierte. Gagik wählte die Insel als eine seiner Residenzen und gründete dort eine Siedlung mit Palast, Kloster und Gärten; die Kirche ist das einzige Bauwerk aus jener Zeit, das noch steht. Sie ist dem Heiligen Kreuz geweiht und wurde der Überlieferung nach erbaut, um ein Fragment des Wahren Kreuzes aufzunehmen.</p>
-        <p class="text-slateink leading-relaxed ">Ihr Grundriss gleicht einem vierblättrigen Kreuz mit einer Kuppel in der Mitte, in der armenischen Baukunst als Typ Hripsime bekannt, und sie ist eines der reichsten Beispiele dieses Schemas in der Region. Aus vulkanischem Tuff erbaut, werden die Fassaden vom Rhythmus rechteckiger Quader in unterschiedlichen Farbtönen belebt. Der Innenraum misst etwa 14,8 × 11,5 Meter, und die Kuppel erhebt sich etwa 20,4 Meter über den Boden.</p>
-        <p class="text-slateink leading-relaxed ">Einzigartig wird Akdamar durch die Reliefbänder, die rund um die Außenwände laufen: Biblische Szenen wie der Garten Eden, Jona sowie David und Goliath teilen sich das Mauerwerk mit Jägern, Tieren, Rankenfriesen und geometrischen Motiven. An der Westfassade ist König Gagik dargestellt, wie er Christus ein Modell der Kirche darbringt.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Die Kirche wurde vom Architekten und Bischof Manuel für Gagik I. Artsruni errichtet, den Herrscher des Königreichs Vaspurakan, das die Region um den Vansee als Vasall der Abbasiden regierte. Gagik wählte die Insel als eine seiner Residenzen und gründete dort eine Siedlung mit Palast, Kloster und Gärten; die Kirche ist das einzige Bauwerk aus jener Zeit, das noch steht. Sie ist dem Heiligen Kreuz geweiht und wurde der Überlieferung nach erbaut, um ein Fragment des Wahren Kreuzes aufzunehmen.</p>
+        <p class="text-slateink leading-relaxed  ">Ihr Grundriss gleicht einem vierblättrigen Kreuz mit einer Kuppel in der Mitte, in der armenischen Baukunst als Typ Hripsime bekannt, und sie ist eines der reichsten Beispiele dieses Schemas in der Region. Aus vulkanischem Tuff erbaut, werden die Fassaden vom Rhythmus rechteckiger Quader in unterschiedlichen Farbtönen belebt. Der Innenraum misst etwa 14,8 × 11,5 Meter, und die Kuppel erhebt sich etwa 20,4 Meter über den Boden.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Einzigartig wird Akdamar durch die Reliefbänder, die rund um die Außenwände laufen: Biblische Szenen wie der Garten Eden, Jona sowie David und Goliath teilen sich das Mauerwerk mit Jägern, Tieren, Rankenfriesen und geometrischen Motiven. An der Westfassade ist König Gagik dargestellt, wie er Christus ein Modell der Kirche darbringt.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="kingdom" class="filter-btn">Königreich Vaspurakan</button><button type="button" data-val="catholicosate" class="filter-btn">Katholikat und danach</button><button type="button" data-val="modern" class="filter-btn">Zeit der Republik</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kingdom" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">908–921</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die Insel des Königs</h3>
@@ -209,7 +227,7 @@
         <button type="button" data-val="building" class="filter-btn">Das Bauwerk</button><button type="button" data-val="art" class="filter-btn">Reliefs und Malereien</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kutsal-hac-kilisesi" data-group="building" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Church_of_the_Holy_Cross_on_Akhtamar_Island.JPG?width=1920" data-cap="Die Heiligkreuzkirche" aria-label="Foto vergrößern: Die Heiligkreuzkirche"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Church_of_the_Holy_Cross_on_Akhtamar_Island.JPG?width=800" alt="Die Heiligkreuzkirche" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -308,7 +326,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           <a href="#m-ic-freskler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (7)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Ein heiliges Buch, das ins Freie quillt</h2>
         <p class="text-stone-300 leading-relaxed">Akdamar verdankt seinen weltweiten Ruhm dem Reliefprogramm an den Außenwänden. Das Äußere einer mittelalterlichen armenischen Kirche so dicht und mit so vielen Szenen zu schmücken, war nicht üblich, und wenige Bauten der Region lassen sich in dieser Hinsicht mit Akdamar vergleichen.</p><p class="text-stone-300 leading-relaxed">Die Szenen sind nicht nur religiös: Auch Jagd, Tierkämpfe und Hofleben finden Eingang in die Reliefs. Das Gebäude lässt sich daher sowohl als Kirche als auch als Palastdenkmal lesen, das von Macht und Geschmack der Könige von Vaspurakan erzählt.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Szenen aus dem Alten Testament</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Adam und Eva, Jona und der Wal sowie David und Goliath erscheinen nebeneinander an den Wänden.</p>
@@ -405,11 +425,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Ein Gebet mitten im Wasser</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Einer örtlichen Erzählung zufolge wurden die Steine für die Akdamar-Kirche über den Vansee herangeschafft. Während des Baus wurde Gold in den See geschüttet. In jener Nacht hatte der Architekt einen Traum: „Das Gold ist nicht verloren – es ist das Fundament der Kirche.“ Am Morgen ging die Arbeit weiter.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die biblischen Szenen an den Außenwänden der Kirche sind noch heute deutlich zu sehen: Adam und Eva, Jona und der Wal, David und Goliath.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Wasser und Wind haben es in elfhundert Jahren nicht geschafft, diese Szenen abzutragen.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Einer örtlichen Erzählung zufolge wurden die Steine für die Akdamar-Kirche über den Vansee herangeschafft. Während des Baus wurde Gold in den See geschüttet. In jener Nacht hatte der Architekt einen Traum: „Das Gold ist nicht verloren – es ist das Fundament der Kirche.“ Am Morgen ging die Arbeit weiter.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Die biblischen Szenen an den Außenwänden der Kirche sind noch heute deutlich zu sehen: Adam und Eva, Jona und der Wal, David und Goliath.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Wasser und Wind haben es in elfhundert Jahren nicht geschafft, diese Szenen abzutragen.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Gagik I. Artsruni</h3>
@@ -426,7 +447,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl wissenschaftlicher Studien und amtlicher Unterlagen zu Akdamar; die Zusammenfassungen dienen nur der Orientierung.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/6035/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Akdamar Church (the Church of the Holy Cross)</h3>
@@ -537,10 +558,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Anleger Gevaş (per Boot)</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van (Stadtzentrum)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Van Ferit Melen</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tatvan</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1,5 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Akdamar + das Ufer des Vansees</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Setzen Sie früh am Morgen zur Insel über und verbringen Sie den Nachmittag mit Pausen am Seeufer rund um Gevaş. An klaren Tagen ist der Blick auf See und Berge der schönste Teil des Tages.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Akdamar + die Stadt Van</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kehren Sie gegen Mittag nach Van zurück, um die Festung von Van und das Museum von Van zu besuchen. Am Abend können Sie am See die Frühstücksspezialitäten der Region probieren.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibusse nach Gevaş–Akdamar fahren am Busterminal von Van ab; Boote, die abfahren, sobald sie voll sind, setzen von den Anlegern in Gevaş und Edremit zur Insel über. Die Bootsverbindungen hängen von Jahreszeit und Wetter ab, fragen Sie daher am Anleger nach.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Gehen Sie früh am Morgen, um die vollsten Stunden zu meiden. Das Frühjahr, wenn die Mandelbäume auf der Insel blühen, ist eine der beliebtesten Zeiten für die Aussicht. Bei Wind kann das Boot schaukeln, ziehen Sie sich also warm an.</p></div>
         </div>
@@ -625,6 +646,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -632,7 +657,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

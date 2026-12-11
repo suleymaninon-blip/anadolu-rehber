@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ペルゲ", "description": "アンタルヤ近郊の古代都市ペルゲを案内。ヘレニズム時代の城門塔、列柱道路、競技場、アゴラ、歴史、入場料、開場時間、アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/perge/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Colonnade%2C_Perge_01.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.96, "longitude": 30.85}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ペルゲはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "アンタルヤ県アクス郡にあり、市の中心から東へ約17〜18 km、アンタルヤ空港からは約15分です。"}}, {"@type": "Question", "name": "入場料はいくらですか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "トルコ国民はミュゼカルトで入場できます。外国人観光客のチケットは11ユーロ（2027年4月1日から12ユーロ）で、地中海ミュージアムパスも使えます。"}}, {"@type": "Question", "name": "見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "主な遺構には2〜2.5時間あれば十分です。アクロポリスに登り、競技場をじっくり見るなら3時間を見込んでください。"}}, {"@type": "Question", "name": "彫像はどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "ペルゲの彫像の大半は、アンタルヤ博物館に展示されています。現地ではレリーフのある柱や建築部材が見られますので、本物の彫刻はぜひ博物館でご覧ください。"}}, {"@type": "Question", "name": "劇場には入れますか。", "acceptedAnswer": {"@type": "Answer", "text": "劇場は長年修復中で、閉鎖されていることがあります。訪問前または入口で、現在の状況をお尋ねください。"}}, {"@type": "Question", "name": "ペルゲはユネスコの世界遺産ですか。", "acceptedAnswer": {"@type": "Answer", "text": "ペルゲは2009年からユネスコ世界遺産の暫定リストに載っていますが、正式なリストにはまだ登録されていません。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">一つの川と一人の女性の都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ペルゲは、その大理石の姿から想像されるよりずっと古い都市です。アクロポリスの丘から出た土器は前期青銅器時代にさかのぼり、1986年にヒッタイトの首都ハットゥシャで見つかった青銅板に記された都市「パルハ」は、ペルゲだと考えられています。ギリシアの伝承では、トロイア戦争から帰還した英雄たちが建設したとされています。</p>
-        <p class="text-slateink leading-relaxed ">ケストロス川は、都市の生命線でした。ストラボンは、小さな船ならペルゲまで川をさかのぼれたこと、近くの高台にペルゲのアルテミス神殿があり、毎年祭りが開かれたことを記しています。紀元前333年にアレクサンドロス大王がこの地方に到着したとき、ペルゲは抵抗しませんでした。古代の著述家によれば、住民は大王の軍を道案内までしたといいます。今も立つ二つの丸い塔をもつ城門は、ヘレニズム諸王国のもとでの都市の最初の黄金期のものです。</p>
-        <p class="text-slateink leading-relaxed ">ペルゲの黄金期は、ローマの平和とともに訪れました。2世紀、最大の恩人プランキア・マグナは、ヘレニズム時代の城門の背後の中庭を、彫像が並ぶ壮大な入口に造り替え、劇場、競技場、浴場、立派な噴水もその周囲に築かれました。この都市はキリスト教の歴史にも名を残しています。使徒行伝によれば、パウロとバルナバは最初の伝道旅行でここを通りました。ペルゲは中世に徐々に放棄されましたが、のちの町がその上に築かれなかったため、驚くほど完全な状態で残り、数百体もの彫像が回収されました。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ペルゲは、その大理石の姿から想像されるよりずっと古い都市です。アクロポリスの丘から出た土器は前期青銅器時代にさかのぼり、1986年にヒッタイトの首都ハットゥシャで見つかった青銅板に記された都市「パルハ」は、ペルゲだと考えられています。ギリシアの伝承では、トロイア戦争から帰還した英雄たちが建設したとされています。</p>
+        <p class="text-slateink leading-relaxed  ">ケストロス川は、都市の生命線でした。ストラボンは、小さな船ならペルゲまで川をさかのぼれたこと、近くの高台にペルゲのアルテミス神殿があり、毎年祭りが開かれたことを記しています。紀元前333年にアレクサンドロス大王がこの地方に到着したとき、ペルゲは抵抗しませんでした。古代の著述家によれば、住民は大王の軍を道案内までしたといいます。今も立つ二つの丸い塔をもつ城門は、ヘレニズム諸王国のもとでの都市の最初の黄金期のものです。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ペルゲの黄金期は、ローマの平和とともに訪れました。2世紀、最大の恩人プランキア・マグナは、ヘレニズム時代の城門の背後の中庭を、彫像が並ぶ壮大な入口に造り替え、劇場、競技場、浴場、立派な噴水もその周囲に築かれました。この都市はキリスト教の歴史にも名を残しています。使徒行伝によれば、パウロとバルナバは最初の伝道旅行でここを通りました。ペルゲは中世に徐々に放棄されましたが、のちの町がその上に築かれなかったため、驚くほど完全な状態で残り、数百体もの彫像が回収されました。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">初期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="modern" class="filter-btn">発掘調査</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前13世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ヒッタイトの粘土板のパルハ</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="gates" class="filter-btn">城門と大通り</button><button type="button" data-val="civic" class="filter-btn">公共施設</button><button type="button" data-val="spectacle" class="filter-btn">見世物</button><button type="button" data-val="sacred" class="filter-btn">聖域</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kapilar" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Hellenistic_Tower_%28Perge%29.jpg?width=1920" data-cap="ヘレニズム時代の城門とプランキア・マグナの中庭" aria-label="写真を拡大: ヘレニズム時代の城門とプランキア・マグナの中庭"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hellenistic_Tower_%28Perge%29.jpg?width=800" alt="ヘレニズム時代の城門とプランキア・マグナの中庭" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -397,6 +415,8 @@
           <a href="#m-cadde" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -408,7 +428,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">プランキア・マグナ：都市の姿を変えた女性</h2>
         <p class="text-stone-300 leading-relaxed">ローマ時代のペルゲを、プランキア・マグナほど形づくった人はおそらくいないでしょう。総督マルクス・プランキウス・ウァルスの娘で、アルテミスの巫女であり、都市の最高官職の一つに就き、最も気前のよい後援者でした。2世紀初め、彼女はヘレニズム時代の城門の背後の中庭を大理石で覆い、壁龕を彫像で満たし、入口を儀式用の門で飾りました。</p><p class="text-stone-300 leading-relaxed">中庭に入った人々は、ペルゲの伝説的な創設者たちと皇帝一族の彫像のあいだを歩き、この都市の古さを肌で感じました。評議会が彼女を称えて建てた像と、彼女の名を記した碑文は、ローマの公共生活で女性がどれほど目立つ存在になりえたかを示す、最も強力な例の一つです。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">彫像の中庭</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">壁龕には、トロイア戦争から帰還した英雄として記憶される創設者たちが置かれていました。</p>
@@ -428,11 +448,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">アレクサンドロスの鍵</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝説によれば、ペルゲは、アレクサンドロス大王がアナトリアに遠征したとき、最初に自ら城門を開いた都市の一つでした。門番たちは、若き王に都市の鍵を差し出しました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">アレクサンドロスは馬で入城しましたが、都市を略奪することも住民を傷つけることもありませんでした。ペルゲの人々はその恩を忘れず、大王の名で壮麗な記念碑を建てました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">祭りの日には、1万5千人が劇場に集まり、興奮、祈り、音楽、供犠の肉の香りが辺りを満たしました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">伝説によれば、ペルゲは、アレクサンドロス大王がアナトリアに遠征したとき、最初に自ら城門を開いた都市の一つでした。門番たちは、若き王に都市の鍵を差し出しました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">アレクサンドロスは馬で入城しましたが、都市を略奪することも住民を傷つけることもありませんでした。ペルゲの人々はその恩を忘れず、大王の名で壮麗な記念碑を建てました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">祭りの日には、1万5千人が劇場に集まり、興奮、祈り、音楽、供犠の肉の香りが辺りを満たしました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">ペルゲのアポロニオス</h3>
@@ -449,7 +470,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ペルゲに関する公的記録、発掘報告、古代の文献の抜粋です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5411" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Archaeological Site of Perge</h3>
@@ -560,10 +581,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アクス中心部</td><td class="px-5 py-2.5 text-slateink">約2 km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンタルヤ空港</td><td class="px-5 py-2.5 text-slateink">約12 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンタルヤ中心部（カレイチ）</td><td class="px-5 py-2.5 text-slateink">約18 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アスペンドス</td><td class="px-5 py-2.5 text-slateink">約30 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">シデ (Side)</td><td class="px-5 py-2.5 text-slateink">約60 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ペルゲ＋アンタルヤ博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">涼しい午前中にペルゲを見学し、午後はアンタルヤ博物館のペルゲ展示室で、ここから出土した彫像を見ます。一日の締めくくりは、カレイチのハドリアヌス門です。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">パンフィリアの一日：ペルゲ＋アスペンドス＋シデ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ペルゲから出発して東へ進み、アスペンドスの劇場を訪れます。夕方にはシデに着き、アポロン神殿で夕日を眺めましょう。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">市営バスとトラムがアンタルヤ中心部とアクスを結んでいます。そこから遺跡へは徒歩かタクシーで行きます。最新の路線と停留所は、アンタルヤ大都市圏自治体の交通ページでご確認ください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は気温が40度を超えることがあり、日陰はほとんどありません。開場と同時に、帽子とたっぷりの水を持って到着してください。本物の彫像を見たい方は、アンタルヤ博物館をお見逃しなく。</p></div>
         </div>
@@ -648,6 +669,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -655,7 +680,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

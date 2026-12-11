@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Pergamon Asklepion", "description": "Guide to the Asklepion of Pergamon: Galen's healing sanctuary, the Via Tecta, round temple, treatment centre and theatre; history, tickets, hours and transport.", "url": "https://anatoliaguides.com/en/pergamon-asklepion/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanctuary_of_Asclepius%2C_Pergamon.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.1317, "longitude": 27.184}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the Asklepion?", "acceptedAnswer": {"@type": "Answer", "text": "In Bergama, İzmir province, in a valley southwest of ancient Pergamon. It is about 2 km from the town centre and about 110 km from İzmir."}}, {"@type": "Question", "name": "What was the Asklepion and what was it for?", "acceptedAnswer": {"@type": "Answer", "text": "It was a sanctuary and healing centre dedicated to Asklepios, the god of healing. Patients were treated with dreams, diet, walks, baths and sacred water."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "About 1.5–2 hours. If you plan to combine it with the acropolis, set aside a full day."}}, {"@type": "Question", "name": "Is the ticket the same as for the acropolis?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Asklepion, the acropolis and the Red Basilica are ticketed separately; the Museum Pass Aegean covers all of them."}}, {"@type": "Question", "name": "Did Galen work here?", "acceptedAnswer": {"@type": "Answer", "text": "Galen was born in Pergamon and is understood to have begun his medical life in this setting. He later moved to Rome and became physician to emperors."}}, {"@type": "Question", "name": "When is the best time to visit?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn are the most comfortable seasons. In summer, go early in the morning."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE SANCTUARY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A healing centre born beside a spring</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Pausanias writes that a man from Pergamon named Archias founded the cult of Asklepios here, an event usually dated to around the 4th century BC. At first the site was little more than a few small buildings and a sacred spring in a valley. Patients came to the god, spent the night in the sanctuary and awaited his advice in their dreams.</p>
-        <p class="text-slateink leading-relaxed ">In the early 2nd century BC the Attalid kings turned the site into an enclosed, orderly sanctuary and linked it to Pergamon by a road. The great transformation, however, came in the Roman age: a building programme begun under Hadrian and expanded under Antoninus Pius made the Asklepion a healing town with a vast colonnaded courtyard, a round temple, a treatment building, a library and a theatre.</p>
-        <p class="text-slateink leading-relaxed ">Treatment here was less a hospital routine than a way of life. Diet, rest, walking, bathing and healing waters were all part of it, and the sanctuary&#39;s staff helped interpret dreams. The orator Aelius Aristides, who came and went over many years, recorded his experiences in his Sacred Tales, and it is largely through his words that we know this place today.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Pausanias writes that a man from Pergamon named Archias founded the cult of Asklepios here, an event usually dated to around the 4th century BC. At first the site was little more than a few small buildings and a sacred spring in a valley. Patients came to the god, spent the night in the sanctuary and awaited his advice in their dreams.</p>
+        <p class="text-slateink leading-relaxed  ">In the early 2nd century BC the Attalid kings turned the site into an enclosed, orderly sanctuary and linked it to Pergamon by a road. The great transformation, however, came in the Roman age: a building programme begun under Hadrian and expanded under Antoninus Pius made the Asklepion a healing town with a vast colonnaded courtyard, a round temple, a treatment building, a library and a theatre.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Treatment here was less a hospital routine than a way of life. Diet, rest, walking, bathing and healing waters were all part of it, and the sanctuary&#39;s staff helped interpret dreams. The orator Aelius Aristides, who came and went over many years, recorded his experiences in his Sacred Tales, and it is largely through his words that we know this place today.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Foundation</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="modern" class="filter-btn">Rediscovery</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">4th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The cult of Asklepios is founded</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sacred Buildings</button><button type="button" data-val="healing" class="filter-btn">Healing and Daily Life</button><button type="button" data-val="civic" class="filter-btn">Public Buildings</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-via-tecta" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Via_Tecta_acropolis_Pergamum_487_detail.jpg?width=1920" data-cap="The Via Tecta" aria-label="Enlarge photo: The Via Tecta"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Via_Tecta_acropolis_Pergamum_487_detail.jpg?width=800" alt="The Via Tecta" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -339,7 +357,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -405,6 +423,8 @@
           <a href="#m-tiyatro" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -416,7 +436,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Healing through dreams: the Asklepion as Aristides described it</h2>
         <p class="text-stone-300 leading-relaxed">At the heart of treatment at the Asklepion was incubation: the patient slept in the sanctuary, believing Asklepios would come in a dream to cure the illness or point the way. Staff helped interpret the dream. The prescriptions might be a diet, a cold bath or long walks.</p><p class="text-stone-300 leading-relaxed">The orator Aelius Aristides stayed in the sanctuary for years because of illness and wrote down the commands the god gave him. According to his own account, the god even ordered him not to bathe for years. His texts are among the most valuable ancient sources for understanding daily life at the Asklepion.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Dream therapy</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Patients spent the night in the sanctuary, awaited the god&#39;s advice in their dreams and had them interpreted.</p>
@@ -436,11 +456,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The House of the God of Healing</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The story goes that Asklepios was such a good physician that he even raised the dead. This angered Zeus, who feared for the order of the world and struck Asklepios down with a thunderbolt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Yet belief in Asklepios did not fade. At the Asklepion of Pergamon, patients came to the temple, washed in the sacred water and spent the night in the sanctuary. They believed the god told them in their dreams what to do.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The physician Galen also grew up in this setting. After his early years in Pergamon, where he served as doctor to gladiators, he went to Rome; his writings remained a reference for medicine for centuries.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The story goes that Asklepios was such a good physician that he even raised the dead. This angered Zeus, who feared for the order of the world and struck Asklepios down with a thunderbolt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Yet belief in Asklepios did not fade. At the Asklepion of Pergamon, patients came to the temple, washed in the sacred water and spent the night in the sanctuary. They believed the god told them in their dreams what to do.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The physician Galen also grew up in this setting. After his early years in Pergamon, where he served as doctor to gladiators, he went to Rome; his writings remained a reference for medicine for centuries.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_galenos_hs6p5q" alt="Galen" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Galen</h3>
@@ -457,7 +478,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official and scholarly sources consulted, all available online.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1457" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Pergamon and its Multi-Layered Cultural Landscape</h3>
@@ -568,10 +589,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bergama town centre</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Pergamon Acropolis</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dikili</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ayvalık</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir centre (Konak)</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 h 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~1 h 40 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Asklepion + Acropolis</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Asklepion in the cool of the morning and climb to the acropolis in the afternoon. The distance between them is short, and each needs its own ticket.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Asklepion + Bergama Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Some finds from the Asklepion are displayed in the Bergama Museum; afterwards you can have lunch in the old bazaar.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regular buses run from İzmir Otogar to Bergama in about 2 hours. From Bergama bus station, take a taxi or minibus to the Asklepion.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is little shade and summer heat is strong; come early, and bring water and a hat. The ground along the sacred way and in the courtyard is uneven, so wear comfortable shoes.</p></div>
         </div>
@@ -656,6 +677,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -663,7 +688,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

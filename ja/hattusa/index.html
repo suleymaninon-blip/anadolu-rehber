@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ハットゥシャ", "description": "チョルム県ボアズカレのハットゥシャ。ヒッタイト首都の歴史、獅子門、イェルカプのトンネル、大神殿、ヤズルカヤ、料金、開場時間、アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/hattusa/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_10.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Çorum", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.0197, "longitude": 34.6154}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ハットゥシャはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "チョルム県ボアズカレ郡にあり、チョルムの南西約85 km、アンカラの東約200 kmです。町がかつてボアズキョイと呼ばれていたため、遺跡はボアズキョイ＝ハットゥシャとも呼ばれます。"}}, {"@type": "Question", "name": "入場料はかかりますか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。入場は有料で、ミュゼカルトが使えます。2027年4月1日から、外国人観光客のチケットは5ユーロになります。お出かけ前に、省の博物館サイトで最新の料金をご確認ください。"}}, {"@type": "Question", "name": "見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "周回路を車で走れば、主な遺跡は2〜3時間で見られます。ヤズルカヤとボアズキョイ博物館を加えると半日以上かかり、徒歩なら丸一日を見込んでください。"}}, {"@type": "Question", "name": "ヤズルカヤとは何で、どこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "ヤズルカヤはヒッタイト人の野外聖域で、ハットゥシャの北東約2 kmにある岩の裂け目に神々のレリーフが刻まれています。ユネスコ登録の一部で、通常は都市とあわせて訪れます。"}}, {"@type": "Question", "name": "カデシュ条約の粘土板はどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "ハットゥシャで見つかったアッカド語の粘土板は、イスタンブール考古学博物館に所蔵されています。拡大複製は、ニューヨークの国連本部に展示されています。"}}, {"@type": "Question", "name": "本物のスフィンクスはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "イェルカプの2体の本物のスフィンクスは、ボアズカレのボアズキョイ博物館にあります。1体はベルリンから、もう1体はイスタンブールから、2011年に戻ってきました。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">クズルウルマクの大きな湾曲部に築かれた帝都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ハットゥシャは、チョルム県ボアズカレ郡にあり、クズルウルマク川の大きな湾曲部の内側に広がる起伏のある丘陵地に位置します。その名は、ヒッタイト以前にここに住んでいたハッティ人の町ハットゥシュに由来します。紀元前17世紀にハットゥシリ1世が首都と定めたとき、切り立った岩山と深い谷は、この町を天然の要塞にしました。</p>
-        <p class="text-slateink leading-relaxed ">都市は、王の城塞ビュユクカレ、大神殿のある下市街、そして帝国期に城壁で囲まれ、数十の神殿がひしめいた上市街からなります。塔を備えた城壁、壮大な城門、穀倉、貯水池は、よく組織された国家の首都であったことを伝えます。近くのヤズルカヤは、生きた岩に刻まれた都市の野外聖域でした。</p>
-        <p class="text-slateink leading-relaxed ">しかしハットゥシャ最大の宝は粘土です。宮殿や神殿の文書庫から出た数万点の楔形文字文書は、条約や法律から書簡や儀礼まで、帝国の日々の運営を描き出しています。紀元前1200年ごろに帝国が崩壊すると首都は放棄され、その名が再び読めるようになったのは、まさにこれらの粘土板のおかげで、20世紀初頭のことでした。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ハットゥシャは、チョルム県ボアズカレ郡にあり、クズルウルマク川の大きな湾曲部の内側に広がる起伏のある丘陵地に位置します。その名は、ヒッタイト以前にここに住んでいたハッティ人の町ハットゥシュに由来します。紀元前17世紀にハットゥシリ1世が首都と定めたとき、切り立った岩山と深い谷は、この町を天然の要塞にしました。</p>
+        <p class="text-slateink leading-relaxed  ">都市は、王の城塞ビュユクカレ、大神殿のある下市街、そして帝国期に城壁で囲まれ、数十の神殿がひしめいた上市街からなります。塔を備えた城壁、壮大な城門、穀倉、貯水池は、よく組織された国家の首都であったことを伝えます。近くのヤズルカヤは、生きた岩に刻まれた都市の野外聖域でした。</p>
+        <p class="text-slateink leading-relaxed  m-ek">しかしハットゥシャ最大の宝は粘土です。宮殿や神殿の文書庫から出た数万点の楔形文字文書は、条約や法律から書簡や儀礼まで、帝国の日々の運営を描き出しています。紀元前1200年ごろに帝国が崩壊すると首都は放棄され、その名が再び読めるようになったのは、まさにこれらの粘土板のおかげで、20世紀初頭のことでした。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="bronze" class="filter-btn">青銅器時代</button><button type="button" data-val="research" class="filter-btn">発見と発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bronze" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前2千年紀初頭</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ハッティ人とアッシリア商人</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="gates" class="filter-btn">城門と城壁</button><button type="button" data-val="sacred" class="filter-btn">神殿と聖域</button><button type="button" data-val="royal" class="filter-btn">王の記念碑</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-aslanli-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_09.jpg?width=1920" data-cap="獅子門" aria-label="写真を拡大: 獅子門"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_09.jpg?width=800" alt="獅子門" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-yazilikaya" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">粘土に記された帝国</h2>
         <p class="text-stone-300 leading-relaxed">ハットゥシャを唯一無二にしているのは、石だけでなく粘土でもあります。宮殿、神殿、倉庫の文書庫から出た数万枚の楔形文字の粘土板には、国家間の条約、法律、王の年代記、神託、祭礼の儀式、外国の宮廷とやり取りした書簡が残されています。2001年に、この文書庫はユネスコの「世界の記憶」に登録されました。</p><p class="text-stone-300 leading-relaxed">粘土板の大半はヒッタイト語ですが、文書庫は多言語です。外交の言語であるアッカド語のほか、ハッティ語、ルウィ語、パラー語、フルリ語の文書もあります。発掘は今も驚きをもたらしており、2023年には、儀礼に関する粘土板から、それまで知られていなかったアナトリアの言語の一節が見つかりました。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">カデシュ条約</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">ハットゥシリ3世とラムセス2世の平和条約のアッカド語版がハットゥシャで見つかりました。エジプト語版は神殿の壁に刻まれています。</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">歴史上初の平和条約</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">紀元前1274年、エジプトのファラオ、ラムセス2世とヒッタイト王ムワタリ2世の軍が、現在のシリアにあるカデシュで衝突しました。ラムセスは大勝利を神殿の壁に刻ませましたが、どちらも相手を打ち破れず、国境はほとんど動きませんでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">約15年後、ムワタリの弟ハットゥシリ3世とラムセスは、恒久的な和平に合意しました。条約は、互いに攻撃しないこと、共通の敵に対して助け合うこと、逃亡者を引き渡すことを双方に義務づけました。アッカド語の粘土板の写しがハットゥシャで見つかり、エジプト語版はヒエログリフで神殿の壁に刻まれました。ハットゥシャの粘土板の拡大複製は、現在、ニューヨークの国連本部に展示されています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">およそ1世紀後の紀元前1200年ごろ、帝国は崩壊し、首都は放棄されました。都市には火災の痕跡がありますが、発掘は、炎の前にすでにほとんど無人になっていたことを示しています。誰が、なぜハットゥシャを焼いたのかは、今も未解決の問いです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">紀元前1274年、エジプトのファラオ、ラムセス2世とヒッタイト王ムワタリ2世の軍が、現在のシリアにあるカデシュで衝突しました。ラムセスは大勝利を神殿の壁に刻ませましたが、どちらも相手を打ち破れず、国境はほとんど動きませんでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">約15年後、ムワタリの弟ハットゥシリ3世とラムセスは、恒久的な和平に合意しました。条約は、互いに攻撃しないこと、共通の敵に対して助け合うこと、逃亡者を引き渡すことを双方に義務づけました。アッカド語の粘土板の写しがハットゥシャで見つかり、エジプト語版はヒエログリフで神殿の壁に刻まれました。ハットゥシャの粘土板の拡大複製は、現在、ニューヨークの国連本部に展示されています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">およそ1世紀後の紀元前1200年ごろ、帝国は崩壊し、首都は放棄されました。都市には火災の痕跡がありますが、発掘は、炎の前にすでにほとんど無人になっていたことを示しています。誰が、なぜハットゥシャを焼いたのかは、今も未解決の問いです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">ハットゥシリ3世</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">国際機関と発掘調査団によるハットゥシャに関する刊行物の抜粋です。要約はあくまで目安としてお読みください。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/377/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Hattusha: the Hittite Capital</h3>
@@ -547,10 +568,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ボアズカレの町</td><td class="px-5 py-2.5 text-slateink">約1 km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">スングルル</td><td class="px-5 py-2.5 text-slateink">約30 km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アラジャホユック</td><td class="px-5 py-2.5 text-slateink">約36 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チョルム市中心部</td><td class="px-5 py-2.5 text-slateink">約85 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンカラ</td><td class="px-5 py-2.5 text-slateink">約200 km</td><td class="px-5 py-2.5 text-slateink">約2時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンカラ・エセンボア空港</td><td class="px-5 py-2.5 text-slateink">約210 km</td><td class="px-5 py-2.5 text-slateink">約2時間30分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ハットゥシャ＋ヤズルカヤ＋ボアズキョイ博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前は大神殿から始め、周回路をたどって獅子門、イェルカプ、王の門へ。午後の光のなかでヤズルカヤのレリーフを見て、最後にボアズキョイ博物館で本物のスフィンクスをご覧ください。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ヒッタイトの三角地帯</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ハットゥシャの翌日は北へ向かい、スフィンクス門と博物館があるアラジャホユックへ。時間があれば、チョルムへ向かう前に、オルタキョイ近くのヒッタイトの都市シャピヌワを加えましょう。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アンカラまたはチョルムから都市間バスでスングルルへ行き、残りの30 kmはミニバスかタクシーを使います。ミニバスは本数が少ないため、車かアンカラ発の日帰りツアーが最も簡単です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡は広く起伏があるため、歩きやすい靴、帽子、水をお持ちください。標高が高く、春と秋の朝は涼しく、夏の午後は暑くなります。</p></div>
         </div>
@@ -635,6 +656,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -642,7 +667,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

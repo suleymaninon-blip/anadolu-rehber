@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Samsat (Samosata)", "description": "Kommagene'nin başkenti Samosata bugün Atatürk Barajı gölünün altında. Tarihi, kurtarma kazıları, Lukianos ve Samsat'ı ziyaret etmenin gerçekçi yolları.", "url": "https://anatoliaguides.com/samsat/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atat%C3%BCrk_Dam.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Adıyaman", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.75, "longitude": 38.3}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Samosata'yı ziyaret edebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Antik kentin büyük bölümü ve akropol, 1989'dan beri Atatürk Barajı gölünün altındadır. Bugün gidebileceğiniz yer, gölün kıyısındaki yeni Samsat'tır."}}, {"@type": "Question", "name": "Samsat neden sular altında kaldı?", "acceptedAnswer": {"@type": "Answer", "text": "Fırat üzerinde Güneydoğu Anadolu Projesi kapsamında yapılan Atatürk Barajı'nın gölü eski Samsat'ı kapladı. Halk 1988'de tahliye edildi; kent 1989'da sular altında kaldı."}}, {"@type": "Question", "name": "Eski kentten çıkan eserleri nerede görebilirim?", "acceptedAnswer": {"@type": "Answer", "text": "Kazı buluntularının önemli bir bölümü Adıyaman Müzesi'ndedir. Müzenin 2023 depremlerinden sonra kapalı olduğu duyurulmuştu; gitmeden önce turkishmuseums.com'dan güncel durumu kontrol edin."}}, {"@type": "Question", "name": "Samsat'ta kazı hâlâ sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Saha kazıları 1989'da, gölün dolmasıyla sona erdi. Bugün çalışmalar buluntuların ve arşivlerin incelenmesi üzerinden sürüyor; örneğin saray Münster ve Leiden üniversitelerinin ortak çalışmasıyla yeniden inceleniyor."}}, {"@type": "Question", "name": "Kommagene'nin başkenti Nemrut muydu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Başkent Samosata'ydı; Nemrut Dağı I. Antiochos'un kutsal mezar alanı, Arsameia ve Karakuş ise krallığın başka kutsal ve anıtsal alanlarıdır."}}, {"@type": "Question", "name": "Samsat ile Samsun aynı yer mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Samsat Adıyaman'ın Fırat kıyısındaki ilçesidir; Samsun ise Karadeniz kıyısındaki, antik Amisos'un yerindeki şehirdir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Fırat kıyısında bir başkent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Samosata, Fırat&#39;ın batı yakasında, nehrin geçilebildiği stratejik bir noktada yükselen bir höyük üzerinde kurulmuştu. Geç Hitit çağında Kummuh ülkesinin kentlerinden, büyük olasılıkla başkentiydi; Hellenistik dönemde, MÖ 245&#39;ten önce yeniden kurularak geniş bir kente dönüştü.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 1. yüzyılda Kommagene krallarının hükümet merkezi oldu. Akropolde yürütülen kazılar, geç Hellenistik döneme ait geniş bir saray bölümünü ortaya çıkardı; freskler, mozaikler, sikkeler ve heykel parçaları bulundu. Krallık MS 72–73&#39;te Roma&#39;ya katılınca Samosata bir lejyon üssü olarak önemini korudu.</p>
-        <p class="text-slateink leading-relaxed ">Kent krallardan ve lejyonlardan sonra da yaşamaya devam etti: hiciv yazarı Lukianos ile Antakya piskoposu Samosatalı Pavlos buranın çocuklarıdır, ortaçağda ise Bizans, Haçlı, Selçuklu, Moğol ve Osmanlı arasında el değiştirdi. 1988&#39;de halk tahliye edildi; ertesi yıl Atatürk Barajı&#39;nın gölü eski kenti tümüyle örttü.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Samosata, Fırat&#39;ın batı yakasında, nehrin geçilebildiği stratejik bir noktada yükselen bir höyük üzerinde kurulmuştu. Geç Hitit çağında Kummuh ülkesinin kentlerinden, büyük olasılıkla başkentiydi; Hellenistik dönemde, MÖ 245&#39;ten önce yeniden kurularak geniş bir kente dönüştü.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 1. yüzyılda Kommagene krallarının hükümet merkezi oldu. Akropolde yürütülen kazılar, geç Hellenistik döneme ait geniş bir saray bölümünü ortaya çıkardı; freskler, mozaikler, sikkeler ve heykel parçaları bulundu. Krallık MS 72–73&#39;te Roma&#39;ya katılınca Samosata bir lejyon üssü olarak önemini korudu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Kent krallardan ve lejyonlardan sonra da yaşamaya devam etti: hiciv yazarı Lukianos ile Antakya piskoposu Samosatalı Pavlos buranın çocuklarıdır, ortaçağda ise Bizans, Haçlı, Selçuklu, Moğol ve Osmanlı arasında el değiştirdi. 1988&#39;de halk tahliye edildi; ertesi yıl Atatürk Barajı&#39;nın gölü eski kenti tümüyle örttü.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="kommagene" class="filter-btn">Kummuh ve Kommagene</button><button type="button" data-val="roma" class="filter-btn">Roma Dönemi</button><button type="button" data-val="son" class="filter-btn">Ortaçağdan Bugüne</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kommagene" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 9–8. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Kummuh&#39;un kenti</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="kent" class="filter-btn">Antik Kent (sular altında)</button><button type="button" data-val="bugun" class="filter-btn">Bugün Görülebilenler</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-akropol" data-group="kent" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -292,7 +310,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Sular yükselmeden önce bir kenti kayda geçirmek</h2>
         <p class="text-stone-300 leading-relaxed">Atatürk Barajı gölü dolmadan önce Samsat, Aşağı Fırat Projesi kapsamında bir kurtarma kazısına konu oldu. 1978&#39;den itibaren Nimet Özgüç başkanlığında, yaklaşık yirmi bilim insanından oluşan bir kurul höyüğü kazdı; çalışmalar gölün dolduğu 1989&#39;a kadar sürdü.</p><p class="text-stone-300 leading-relaxed">Katmanlar Orta Tunç Çağı&#39;ndan ortaçağa uzanıyordu: Geç Hitit kalıntıları, freskli Kommagene sarayı, Roma çağının opus reticulatum örgülü duvarları ve 12. yüzyıldan bir İslami kale ile saray.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Üst üste yerleşim</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Höyükte Orta Tunç, Geç Hitit, Hellenistik ve Kommagene, Roma, Bizans ve İslami dönem katmanları ayırt edildi.</p>
@@ -312,11 +330,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Fırat&#39;ın Geçidi</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Samosata, Fırat Nehri&#39;nin en önemli geçit noktasıydı. Anlatılana göre bu şehri tutan, doğudan batıya geçen kervanları da tutardı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kommagene Krallığı bu stratejik konumu sonuna kadar kullandı; anlatıya göre hem Romalılardan hem Partlardan vergi aldı ve iki süper güç arasında ustalıkla denge kurdu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bugün Samosata baraj gölünün altında. Atatürk Barajı dolduğunda şehir suya gömüldü. Efsaneye göre sular çekilince kadim geçidin sesleri hâlâ duyulur.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Samosata, Fırat Nehri&#39;nin en önemli geçit noktasıydı. Anlatılana göre bu şehri tutan, doğudan batıya geçen kervanları da tutardı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Kommagene Krallığı bu stratejik konumu sonuna kadar kullandı; anlatıya göre hem Romalılardan hem Partlardan vergi aldı ve iki süper güç arasında ustalıkla denge kurdu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bugün Samosata baraj gölünün altında. Atatürk Barajı dolduğunda şehir suya gömüldü. Efsaneye göre sular çekilince kadim geçidin sesleri hâlâ duyulur.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Lukianos</h3>
@@ -338,7 +357,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Samosata&#39;nın tarihi, kurtarma kazıları ve bugünkü durumu üzerine bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://belleten.gov.tr/tam-metin/1874/tur" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kazı</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sümeysat Definesi</h3>
@@ -443,10 +462,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman (merkez)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman Havalimanı (ADF)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kâhta</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~55 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Müze ve göl günü</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce Adıyaman&#39;da Kommagene koleksiyonunu görün (müze açıksa), öğleden sonra Samsat kıyısına inip gölü seyredin. Böylece sular altındaki kentin neyi örttüğünü bilerek bakarsınız.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kommagene rotası</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Samsat&#39;ı Kâhta tarafındaki Karakuş Tümülüsü, Cendere Köprüsü, Arsameia ve Nemrut ile aynı gezide birleştirin. Başkentin hikâyesi, krallığın mezar anıtlarıyla tamamlanır.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Adıyaman ve Kâhta&#39;dan Samsat&#39;a minibüs seferleri bulunabilir, ancak sıklığı değişir; en rahat ulaşım araçladır. Güncel seferleri otogardan sorun.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Eski kentin yerinde yürüyecek bir alan beklemeyin; Samosata&#39;yı anlamak için önce müze buluntularına ve Kommagene rotasına bakın. Gölün su seviyesi mevsime ve yağışa göre değişir, kıyıda dikkatli olun.</p></div>
         </div>
@@ -531,6 +550,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -538,7 +561,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "マグネシア（マイアンドロス河畔）", "description": "アイドゥン県ゲルメンジク郡のマグネシア。ヘルモゲネスのアルテミス神殿、古代屈指の競技場、アゴラ、最新の料金・開場時間・アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/magnesia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnesia_Stadium.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.86, "longitude": 27.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市マグネシアはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "アイドゥン県ゲルメンジク郡のテキン地区にあり、オルタクラルから約4 km、オルタクラル〜ソケ道路のすぐ脇です。"}}, {"@type": "Question", "name": "入場料はかかりますか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。トルコ国民の一般券は200トルコリラで、ミュゼカルトも利用でき、18歳未満と65歳以上のトルコ国民は無料です。外国人観光客は3ユーロで、2027年4月1日から5ユーロになります。"}}, {"@type": "Question", "name": "マニサのマグネシアと同じ場所ですか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。このページで取り上げるのは、アイドゥン県のマグネシア（マグネシア・アド・マエアンドルム）です。マニサの古代名であるマグネシア・アド・シピュルムは別の都市で、紀元前190年の有名なマグネシアの戦いの舞台です。"}}, {"@type": "Question", "name": "競技場の収容人数はどれくらいでしたか。", "acceptedAnswer": {"@type": "Answer", "text": "資料により2万5千人から4万人まで幅がありますが、学術的には約3万人とする見方が一般的です。アナトリアで最も保存状態のよい競技場の一つです。"}}, {"@type": "Question", "name": "アルテミス神殿のフリーズは今どこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "アマゾノマキアのフリーズの板石とゼウス・ソシポリス神殿の断片は、ルーヴル美術館（パリ）、イスタンブール考古学博物館、ペルガモン博物館（ベルリン）、アイドゥン考古学博物館に展示されています。"}}, {"@type": "Question", "name": "今も発掘は続いていますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。1840年代のシャルル・テクシエ、1890年代のカール・フマンの調査ののち、アンカラ大学の調査隊が1984年から発掘を続けています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">マイアンドロス河畔の聖なる都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">古代のマグネシアは、エフェソス、プリエネ、トラレイスを結ぶ三角地帯の中央、これらの都市をつなぐ道が交わる場所にありました。伝説によれば、建設者はマグネテス人です。彼らはアポロンの神託に従ってテッサリアからクレタ島へ渡り、さらにアナトリアの海岸に移り住みました。最初のマグネシアの場所は分かっていません。現在見学できるのは第二の集落で、紀元前400年頃に、トラクス山（ギュミュシュダー）のふもと、ギュミュシュチャイ川の谷にあるレウコプリュス（アルテミス）の聖域の隣へ移されたものです。</p>
-        <p class="text-slateink leading-relaxed ">都市は碁盤目状に設計され、聖域、アゴラ、競技施設がひとつの計画にまとめられていました。ここではアルテミスが「白い眉の」を意味するレウコプリュエネの名で崇められました。紀元前221/220年頃、マグネシアの人々は女神が姿を現したと信じ、他の都市にそれを告げました。女神を称えるレウコプリュエナ祭はギリシア世界に広く受け入れられ、都市と聖域は不可侵（アシュロス）と認められました。この祭の競技が行われた競技場にちなみ、マグネシアは「競走の都」と呼ばれました。</p>
-        <p class="text-slateink leading-relaxed ">マグネシアはローマのアジア属州のもとで存続し、ビザンツ時代には司教座が置かれました。ギュミュシュチャイ川が運ぶ土砂にやがて埋もれ、何世紀ものあいだ地中に眠っていました。1890年代のドイツ隊の発掘では、ゼウス神殿とアルテミス神殿の貴重な建築部材がベルリンとパリへ運ばれました。現地では1984年から、アンカラ大学の調査隊が少しずつ都市を掘り出しています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">古代のマグネシアは、エフェソス、プリエネ、トラレイスを結ぶ三角地帯の中央、これらの都市をつなぐ道が交わる場所にありました。伝説によれば、建設者はマグネテス人です。彼らはアポロンの神託に従ってテッサリアからクレタ島へ渡り、さらにアナトリアの海岸に移り住みました。最初のマグネシアの場所は分かっていません。現在見学できるのは第二の集落で、紀元前400年頃に、トラクス山（ギュミュシュダー）のふもと、ギュミュシュチャイ川の谷にあるレウコプリュス（アルテミス）の聖域の隣へ移されたものです。</p>
+        <p class="text-slateink leading-relaxed  ">都市は碁盤目状に設計され、聖域、アゴラ、競技施設がひとつの計画にまとめられていました。ここではアルテミスが「白い眉の」を意味するレウコプリュエネの名で崇められました。紀元前221/220年頃、マグネシアの人々は女神が姿を現したと信じ、他の都市にそれを告げました。女神を称えるレウコプリュエナ祭はギリシア世界に広く受け入れられ、都市と聖域は不可侵（アシュロス）と認められました。この祭の競技が行われた競技場にちなみ、マグネシアは「競走の都」と呼ばれました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">マグネシアはローマのアジア属州のもとで存続し、ビザンツ時代には司教座が置かれました。ギュミュシュチャイ川が運ぶ土砂にやがて埋もれ、何世紀ものあいだ地中に眠っていました。1890年代のドイツ隊の発掘では、ゼウス神殿とアルテミス神殿の貴重な建築部材がベルリンとパリへ運ばれました。現地では1984年から、アンカラ大学の調査隊が少しずつ都市を掘り出しています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">初期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ・ビザンツ時代</button><button type="button" data-val="modern" class="filter-btn">発掘調査</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">古拙期</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">マグネテス人の都市</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="civic" class="filter-btn">公共施設</button><button type="button" data-val="spectacle" class="filter-btn">競技・見世物</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-artemis" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_Magnesia_ad_Meandrum_32_Louvre.jpg?width=1920" data-cap="アルテミス・レウコプリュエネ神殿" aria-label="写真を拡大: アルテミス・レウコプリュエネ神殿"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_Magnesia_ad_Meandrum_32_Louvre.jpg?width=800" alt="アルテミス・レウコプリュエネ神殿" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -362,6 +380,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -373,7 +393,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">ヘルモゲネスと偽二重周柱式：柱で書かれた理論</h2>
         <p class="text-stone-300 leading-relaxed">イオニア式の大神殿は、伝統的に二重の列柱（二重周柱式）に囲まれていました。マグネシアでヘルモゲネスは内側の列を取り除き、外側の列柱を神室（ケッラ）の壁から柱間二つ分だけ離して配置しました。これにより、神殿の周囲に一周歩ける広い回廊が生まれました。この形式は偽二重周柱式と呼ばれ、ウィトルウィウスはヘルモゲネスをその考案者としています。</p><p class="text-stone-300 leading-relaxed">ヘルモゲネスはマグネシアの神殿について書物も著しました。その書は現存しませんが、ウィトルウィウスの記述から、彼の比例理論（エウステュロス）がローマ建築に受け継がれたことが分かります。マグネシアでその理論の最も直接的な痕跡は、柱の基壇の跡と、ルーヴル美術館やベルリンにあるフリーズや柱頭の断片です。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">偽二重周柱式の平面</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">内側の列柱を取り除いたことで、神室の周りに広い回廊が生まれました。神殿は8 × 15本の柱に囲まれています。</p>
@@ -393,11 +413,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">マグネテス人の旅とアルテミスの顕現</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝説によれば、マグネシアはテッサリアのマグネテス人によって建設されました。彼らはデルフォイでアポロンに伺いを立て、神託の導きに従って、まずクレタ島へ、そこからアナトリアの海岸へ渡りました。建国の英雄レウキッポスが、この旅の指導者として記憶されています。マグネテス人がマイアンドロス河畔に築いた最初の都市の場所は、今では分かっていません。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">それから数世紀後の紀元前221/220年頃、マグネシアの人々は、アルテミスが自分たちの都市に姿を現したと信じるようになりました。このときも神託を下したのはデルフォイで、女神のために神殿を建て、都市を聖なるものと宣言するよう助言しました。その神殿の設計を任されたのがヘルモゲネスです。こうしてマグネシアは、白い眉のアルテミスの聖域として、ギリシア世界に名を知られるようになりました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">伝説によれば、マグネシアはテッサリアのマグネテス人によって建設されました。彼らはデルフォイでアポロンに伺いを立て、神託の導きに従って、まずクレタ島へ、そこからアナトリアの海岸へ渡りました。建国の英雄レウキッポスが、この旅の指導者として記憶されています。マグネテス人がマイアンドロス河畔に築いた最初の都市の場所は、今では分かっていません。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">それから数世紀後の紀元前221/220年頃、マグネシアの人々は、アルテミスが自分たちの都市に姿を現したと信じるようになりました。このときも神託を下したのはデルフォイで、女神のために神殿を建て、都市を聖なるものと宣言するよう助言しました。その神殿の設計を任されたのがヘルモゲネスです。こうしてマグネシアは、白い眉のアルテミスの聖域として、ギリシア世界に名を知られるようになりました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">ヘルモゲネス</h3>
@@ -419,7 +440,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">観光文化省の公式ページ、アンカラ大学発掘隊の論文、古代の文献一つ、そしてこの都市の詳しいガイドサイトです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/779038" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">発掘の歴史</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Magnesia ad Maeandrum: 300 Yıllık Araştırma Tarihçesi (1715–2015)</h3>
@@ -536,10 +557,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">オルタクラル (Ortaklar)</td><td class="px-5 py-2.5 text-slateink">約4 km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ソケ (Söke)</td><td class="px-5 py-2.5 text-slateink">約20 km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アイドゥン中心部</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">プリエネ</td><td class="px-5 py-2.5 text-slateink">約40 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">クシャダス (Kuşadası)</td><td class="px-5 py-2.5 text-slateink">約55 km</td><td class="px-5 py-2.5 text-slateink">約55分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">約115 km</td><td class="px-5 py-2.5 text-slateink">約1時間20分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">マグネシア＋プリエネ＋ミレトス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前はマグネシアで過ごし、午後はソケ経由でプリエネとミレトスへ向かいます。同じ日に、プリエネのアテナ神殿で、ふたたびヘルモゲネスの足跡をたどることができます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アイドゥン考古学博物館＋マグネシア</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まずアイドゥン考古学博物館でマグネシアの出土品を見てから、遺跡へ向かいます。博物館の展示品と、現地の基壇や競技場は、互いに補い合っています。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡への公共交通機関は限られています。アイドゥンやソケからオルタクラル方面へミニバスが走っており、そこからはタクシーで行けます。最も簡単なのは、自家用車かレンタカーです。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏はほとんど日陰がないため、早朝か夕方に訪れ、水と帽子を用意してください。競技場の観客席は石がすり減っているので、足元に気をつけてください。</p></div>
         </div>
@@ -624,6 +645,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -631,7 +656,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

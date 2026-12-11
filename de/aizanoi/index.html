@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Aizanoi", "description": "Aizanoi-Führer: Zeustempel, Theater-Stadion-Komplex, Macellum und Brücken in Çavdarhisar, Kütahya; Geschichte, aktuelle Preise, Öffnungszeiten und Anreise.", "url": "https://anatoliaguides.com/de/aizanoi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aizanoi_Zeus_temple_2114.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Kütahya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.0567, "longitude": 29.6458}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Aizanoi?", "acceptedAnswer": {"@type": "Answer", "text": "Im Zentrum von Çavdarhisar in der Provinz Kütahya, etwa 50–57 km südwestlich der Provinzhauptstadt. Von Kütahya aus braucht man mit dem Auto etwa 50 Minuten oder mit dem Minibus etwa eine Stunde."}}, {"@type": "Question", "name": "Wie viel kostet der Eintritt, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, die MüzeKart wird akzeptiert. Ein Erwachsenenticket kostet für türkische Staatsbürger 200 TL und für ausländische Besucher 3 €; ab dem 1. April 2027 kostet das Ticket für Ausländer 5 €. Türkische Staatsbürger unter 18 und über 65 haben freien Eintritt."}}, {"@type": "Question", "name": "Wann ist geöffnet?", "acceptedAnswer": {"@type": "Answer", "text": "Täglich. Sommer (1. März–1. Oktober) 08:45–19:00, Winter (1. Oktober–1. März) 08:45–17:30; die Kasse schließt zur Schließzeit."}}, {"@type": "Question", "name": "Wie viel Zeit sollte man für einen Besuch einplanen?", "acceptedAnswer": {"@type": "Answer", "text": "Etwa 2–3 Stunden sind ein guter Richtwert, um Zeustempel, Theater-Stadion, Macellum und Brücken in Ruhe zu sehen. Die Quellen nennen keine genaue Angabe; dies ist eine Schätzung."}}, {"@type": "Question", "name": "Ist Aizanoi UNESCO-Welterbe?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Aizanoi wurde 2012 in die Tentativliste des UNESCO-Welterbes aufgenommen; das ist ein vorbereitender Schritt auf dem Weg zur Eintragung, und es steht noch nicht auf der Welterbeliste."}}, {"@type": "Question", "name": "Ist das Macellum wirklich „die erste Börse der Welt“?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, das ist ein populärer Vergleich. Das Macellum ist ein Lebensmittelmarkt; die Inschrift an seinen Wänden ist eine Kopie des Preisedikts Diokletians aus dem Jahr 301 n. Chr. und liefert wertvolle Informationen über antike Preise."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Tempelstadt am Penkalas</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Aizanoi breitete sich zu beiden Seiten des Penkalas aus, des heutigen Kocaçay, und war der Mittelpunkt der phrygischen Region Aizanitis. Grabungen rund um den Zeustempel legten Siedlungsschichten bis ins 3. Jahrtausend v. Chr. frei; in hellenistischer Zeit geriet die Stadt zwischen die Königreiche Pergamon und Bithynien, und 133 v. Chr. kam sie unter römische Herrschaft.</p>
-        <p class="text-slateink leading-relaxed ">Der eigentliche Aufstieg begann unter dem Römischen Reich. Durch Getreide, Wein und Wolle zu Reichtum gelangt, erlebte Aizanoi zwischen dem späten 1. und der Mitte des 3. Jahrhunderts n. Chr. den Bau von Zeustempel, Brücken, Bädern, Marktgebäude und dem Theater-Stadion-Komplex. Nach der Blütezeit im 2. und 3. Jahrhundert wurde es in frühbyzantinischer Zeit Bischofssitz und verlor nach dem 7. Jahrhundert an Bedeutung.</p>
-        <p class="text-slateink leading-relaxed ">Im Mittelalter wurde die Anhöhe des Tempels zur Festung ausgebaut, und im 13. Jahrhundert nutzten die Çavdar-Tataren sie als Stützpunkt; der heutige Name Çavdarhisar stammt daher. Europäische Reisende bemerkten die Ruinen 1824 wieder, und das Deutsche Archäologische Institut begann 1926 mit den Grabungen. Heute werden die Arbeiten durch Grabungen der Dumlupınar-Universität Kütahya fortgesetzt.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Aizanoi breitete sich zu beiden Seiten des Penkalas aus, des heutigen Kocaçay, und war der Mittelpunkt der phrygischen Region Aizanitis. Grabungen rund um den Zeustempel legten Siedlungsschichten bis ins 3. Jahrtausend v. Chr. frei; in hellenistischer Zeit geriet die Stadt zwischen die Königreiche Pergamon und Bithynien, und 133 v. Chr. kam sie unter römische Herrschaft.</p>
+        <p class="text-slateink leading-relaxed  ">Der eigentliche Aufstieg begann unter dem Römischen Reich. Durch Getreide, Wein und Wolle zu Reichtum gelangt, erlebte Aizanoi zwischen dem späten 1. und der Mitte des 3. Jahrhunderts n. Chr. den Bau von Zeustempel, Brücken, Bädern, Marktgebäude und dem Theater-Stadion-Komplex. Nach der Blütezeit im 2. und 3. Jahrhundert wurde es in frühbyzantinischer Zeit Bischofssitz und verlor nach dem 7. Jahrhundert an Bedeutung.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Im Mittelalter wurde die Anhöhe des Tempels zur Festung ausgebaut, und im 13. Jahrhundert nutzten die Çavdar-Tataren sie als Stützpunkt; der heutige Name Çavdarhisar stammt daher. Europäische Reisende bemerkten die Ruinen 1824 wieder, und das Deutsche Archäologische Institut begann 1926 mit den Grabungen. Heute werden die Arbeiten durch Grabungen der Dumlupınar-Universität Kütahya fortgesetzt.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Frühe Zeit</button><button type="button" data-val="roman" class="filter-btn">Römisch</button><button type="button" data-val="late" class="filter-btn">Spätantike und Mittelalter</button><button type="button" data-val="modern" class="filter-btn">Wiederentdeckung und Ausgrabung</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">3. Jahrtausend v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Erste Siedlung auf dem Tempelhügel</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Heiliger Bezirk</button><button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button><button type="button" data-val="funerary" class="filter-btn">Gräberfelder</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-zeus" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Aizanoi_Zeus_temple_2120.jpg?width=1920" data-cap="Zeustempel" aria-label="Foto vergrößern: Zeustempel"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aizanoi_Zeus_temple_2120.jpg?width=800" alt="Zeustempel" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Eine Preisliste an der Wand</h2>
         <p class="text-stone-300 leading-relaxed">Im Jahr 301 n. Chr. erließ Kaiser Diokletian ein Edikt, das im ganzen Reich geltende Höchstpreise festsetzte, um die Inflation aufzuhalten. Kopien wurden in Stein gemeißelt und Stadt für Stadt aufgestellt; in Aizanoi fand man die Kopie an den Wänden des Macellums.</p><p class="text-stone-300 leading-relaxed">Das Edikt führt Waren und Dienstleistungen einzeln auf. Der Text an der Wand des Macellums ist eines der wenigen Fenster, durch die wir noch unmittelbar in den Alltag der römischen Wirtschaft blicken können.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">301 n. Chr.</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Diokletians Höchstpreisedikt setzt Obergrenzen für Waren und Dienstleistungen fest und wird im ganzen Reich verkündet.</p>
@@ -423,7 +443,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die letzte Festung des Zeus</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In den klassischen Überlieferungen wächst Zeus auf Kreta auf, doch eine lokale Legende erzählt es anders: Seine Mutter Rhea versteckte ihn in diesen Bergen, um ihn vor seinem Vater Kronos zu schützen. Als Zeus erwachsen war und seinen Vater stürzte, kehrte er aus Dankbarkeit hierher zurück und ließ einen heiligen Tempel erbauen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Geschichte begleitet die Legende auf ihre Weise. Phryger, Lyder, Perser und hellenistische Könige kamen und gingen, und der Tempelhügel blieb durch die Zeiten ein heiliger Ort. In römischer Zeit erhob sich auf dem Hügel der heutige Tempel; im Mittelalter wurde derselbe Ort zur Festung und gab Çavdarhisar seinen Namen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Heute stehen die Säulen des 2. Jahrhunderts noch immer. Die Dorfbewohner teilen seit Jahrhunderten dasselbe Gefühl: als hätte der Schatten des Zeus diese Steine beschützt.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">In den klassischen Überlieferungen wächst Zeus auf Kreta auf, doch eine lokale Legende erzählt es anders: Seine Mutter Rhea versteckte ihn in diesen Bergen, um ihn vor seinem Vater Kronos zu schützen. Als Zeus erwachsen war und seinen Vater stürzte, kehrte er aus Dankbarkeit hierher zurück und ließ einen heiligen Tempel erbauen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Die Geschichte begleitet die Legende auf ihre Weise. Phryger, Lyder, Perser und hellenistische Könige kamen und gingen, und der Tempelhügel blieb durch die Zeiten ein heiliger Ort. In römischer Zeit erhob sich auf dem Hügel der heutige Tempel; im Mittelalter wurde derselbe Ort zur Festung und gab Çavdarhisar seinen Namen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Heute stehen die Säulen des 2. Jahrhunderts noch immer. Die Dorfbewohner teilen seit Jahrhunderten dasselbe Gefühl: als hätte der Schatten des Zeus diese Steine beschützt.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       
     </div>
@@ -434,7 +455,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl von Arbeiten der UNESCO, des Ministeriums und des Deutschen Archäologischen Instituts zu Aizanoi; einige der Veröffentlichungen sind auf Deutsch oder Englisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5724" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Welterbe</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aizanoi Antique City</h3>
@@ -539,10 +560,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ortszentrum von Çavdarhisar</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">wenige Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gediz</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Kütahya</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Kütahya Zafer</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eskişehir</td><td class="px-5 py-2.5 text-slateink">~135 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 50 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ein Tagesausflug von Kütahya</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbringen Sie den Vormittag im Zentrum von Kütahya mit Museum und Fliesenwerkstätten und fahren Sie nachmittags weiter nach Aizanoi. Die Stätte bleibt bis zum Abend geöffnet; im Winter denken Sie an die Schließzeit um 17:30.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ein Tagesausflug von Eskişehir</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Wenn Sie früh in Eskişehir aufbrechen, erreichen Sie Aizanoi über Kütahya. Ein kurzer Halt in Kütahya auf dem Rückweg macht den Tag entspannter.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Vom Busbahnhof Kütahya fahren regelmäßig Minibusse (Dolmuş) nach Çavdarhisar (etwa 1 Stunde); auch Busse nach Gediz und Emet fahren durch Çavdarhisar. Erkundigen Sie sich vorab nach den Abfahrtszeiten.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Rund um den Tempel gibt es wenig Schatten; nehmen Sie im Sommer Hut und Wasser mit. Da die Grabungen andauern, können einzelne Bereiche vorübergehend gesperrt sein.</p></div>
         </div>
@@ -627,6 +648,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -634,7 +659,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

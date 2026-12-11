@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Arsameia (Eski Kale)", "description": "Arsameia in Kahta, Adıyaman: the summer capital of the Commagene kings, with the handshake relief of king and Herakles, a long inscription and a tunnel. Fees and hours.", "url": "https://anatoliaguides.com/en/arsameia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arsameia_on_the_Nymphaion%2C_Eski_Kahta%2C_dexiosis_scene_at_the_inscription_terrace_%282%29.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Adıyaman", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.95, "longitude": 38.74}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is admission to Arsameia charged?", "acceptedAnswer": {"@type": "Answer", "text": "According to the official TurkishMuseums page admission is free; still, check current information before you go."}}, {"@type": "Question", "name": "Which relief at Arsameia is the most famous?", "acceptedAnswer": {"@type": "Answer", "text": "The dexiosis relief in which a king shakes hands with Herakles; the king in the scene is interpreted as Mithridates Kallinikos or Antiochos."}}, {"@type": "Question", "name": "How is Arsameia connected to Mount Nemrut?", "acceptedAnswer": {"@type": "Answer", "text": "Both are hierothesia built by Commagenian kings: Arsameia for Mithridates Kallinikos, and Nemrut as the tomb monument of Antiochos I himself."}}, {"@type": "Question", "name": "Can I enter the tunnel?", "acceptedAnswer": {"@type": "Answer", "text": "According to the official notice, the section with the tunnel and the nearby stele has been closed since the earthquake because of rockfall; confirm the current situation before you travel."}}, {"@type": "Question", "name": "When is the best time to visit Arsameia?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn are best; the midday heat of summer is tiring, so prefer the early morning hours."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Summer capital, sacred burial ground</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Arsameia was the summer capital and administrative centre of the Kingdom of Commagene. The city spread over hills on both banks of the Kahta River (ancient Nymphaios); the fortress on the opposite hill is today called Yeni Kale (the &#39;New Castle&#39;), while this hill is Eski Kale, the &#39;Old Castle&#39;. Tradition and research associate the city with an Orontid ruler named Arsames.</p>
-        <p class="text-slateink leading-relaxed ">After the death of King Mithridates I Kallinikos, his son Antiochos I had a hierothesion built for him here, a royal tomb and sanctuary dedicated to the gods. Its most striking element is a long Greek inscription carved into the rock; it tells of the founding of the city, the laws of the kingdom, the lineage of the dynasty, the buildings and reliefs, and the religious rituals. It is known as the longest Greek inscription in Anatolia.</p>
-        <p class="text-slateink leading-relaxed ">After Commagene was annexed by Rome in AD 72, Arsameia declined and in later periods remained only a fortified hill. In 1951, during research on Mount Nemrut, a local man led Friedrich Karl Dörner to the &#39;Picture Stone&#39;, which revived scholarly interest; Dörner and Theresa Goell excavated here between 1953 and 1956.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Arsameia was the summer capital and administrative centre of the Kingdom of Commagene. The city spread over hills on both banks of the Kahta River (ancient Nymphaios); the fortress on the opposite hill is today called Yeni Kale (the &#39;New Castle&#39;), while this hill is Eski Kale, the &#39;Old Castle&#39;. Tradition and research associate the city with an Orontid ruler named Arsames.</p>
+        <p class="text-slateink leading-relaxed  ">After the death of King Mithridates I Kallinikos, his son Antiochos I had a hierothesion built for him here, a royal tomb and sanctuary dedicated to the gods. Its most striking element is a long Greek inscription carved into the rock; it tells of the founding of the city, the laws of the kingdom, the lineage of the dynasty, the buildings and reliefs, and the religious rituals. It is known as the longest Greek inscription in Anatolia.</p>
+        <p class="text-slateink leading-relaxed  m-ek">After Commagene was annexed by Rome in AD 72, Arsameia declined and in later periods remained only a fortified hill. In 1951, during research on Mount Nemrut, a local man led Friedrich Karl Dörner to the &#39;Picture Stone&#39;, which revived scholarly interest; Dörner and Theresa Goell excavated here between 1953 and 1956.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="krallik" class="filter-btn">Kingdom of Commagene</button><button type="button" data-val="roma" class="filter-btn">Rome and After</button><button type="button" data-val="arastirma" class="filter-btn">Research</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="krallik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">3rd century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The city of Arsames</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="kabartma" class="filter-btn">Reliefs</button><button type="button" data-val="yazit" class="filter-btn">Inscription and Tunnel</button><button type="button" data-val="saray" class="filter-btn">Palace and Acropolis</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dexiosis" data-group="kabartma" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Turecko_Arsameia_%2801%29.jpg?width=1920" data-cap="The Handshake Relief with Herakles" aria-label="Enlarge photo: The Handshake Relief with Herakles"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Turecko_Arsameia_%2801%29.jpg?width=800" alt="The Handshake Relief with Herakles" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -300,7 +318,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -348,6 +366,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (5)</button>
+      </div>
     </div>
   </section>
 
@@ -359,7 +379,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Kings who shook hands with gods</h2>
         <p class="text-stone-300 leading-relaxed">The most famous scene at Arsameia is the dexiosis relief, in which the king shakes hands with a god on equal terms. Such an equal encounter between gods and mortals is rare in the Greek world; the Commagenian rulers traced their own descent to the gods through both Persian and Macedonian kings.</p><p class="text-stone-300 leading-relaxed">This idea reaches its climax in the colossal statues on Mount Nemrut, where Antiochos I proclaims that he stands level with the gods. Arsameia shows an earlier and plainer form of the same idea.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The longest Greek inscription in Anatolia</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The cult inscription, which tells of the founding of the city, the laws of the kingdom and the lineage of the dynasty, is a key document for understanding the Commagenian state.</p>
@@ -379,11 +399,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Monument of the Handshake</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The most famous work at Arsameia is a rock relief: a giant handshake scene. On one side the King of Commagene, on the other the god Herakles. The two clasp hands as equals, with equal dignity.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">This relief was the heart of Commagenian ideology: the king is equal to the god. Neither the servant of the god, nor independent of the god.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The inscription says: &#34;I founded this sacred place. May my son Antiochos come here and pray, and may I watch over him from the sky.&#34;</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The most famous work at Arsameia is a rock relief: a giant handshake scene. On one side the King of Commagene, on the other the god Herakles. The two clasp hands as equals, with equal dignity.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">This relief was the heart of Commagenian ideology: the king is equal to the god. Neither the servant of the god, nor independent of the god.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The inscription says: &#34;I founded this sacred place. May my son Antiochos come here and pray, and may I watch over him from the sky.&#34;</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Mithridates I Kallinikos</h3>
@@ -405,7 +426,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">For the history of Arsameia, consult the excavation reports and the official visitor information.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://vici.org/vici/26783/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation History</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Arsameia am Nymphaios: Die Ausgrabungen im Hierothesion des Mithradates Kallinikos von 1953–1956</h3>
@@ -510,10 +531,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kahta town centre</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman city centre</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1 h 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mount Nemrut summit</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman Airport</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 h 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A Commagene tour on the way to Nemrut</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit Arsameia and Yeni Kale in the morning, stop at the Cendere Bridge, and then head for the sunset on Mount Nemrut.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Day trip from Kahta</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Starting from Kahta, see Yeni Kale, the Cendere Bridge and Arsameia; in the afternoon continue to the Karakuş Tumulus.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Reach the site by private car or tour service from Kahta and Adıyaman; Nemrut excursions usually include Arsameia on their route. Public transport on the village road is limited.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The hill is climbed by stone steps; wear sturdy shoes and prefer the early hours in summer. Check the official notice beforehand for the closed stele and tunnel.</p></div>
         </div>
@@ -595,6 +616,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -602,7 +627,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Nicäa (İznik)", "description": "Führer zu Nicäa (İznik): das Konzil von 325, das Lefke-Tor, römisches Theater, Hagia Sophia, die Basilika im See, Eintrittspreise und Öffnungszeiten des İznik-Museums, Reiseinfos.", "url": "https://anatoliaguides.com/de/nikaia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Iznik_Wall_at_Lefke_Gate_8275.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Bursa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.4272, "longitude": 29.722}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sind Nicäa und İznik derselbe Ort?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Nicäa ist der antike Name; İznik ist die türkische Form, die der Name allmählich annahm."}}, {"@type": "Question", "name": "Wann tagte das Konzil von Nicäa?", "acceptedAnswer": {"@type": "Answer", "text": "Das Erste Konzil tagte 325 n. Chr. auf Einladung Konstantins I., das Siebte Konzil 787 in der Hagia Sophia der Stadt."}}, {"@type": "Question", "name": "Wird Eintritt erhoben?", "acceptedAnswer": {"@type": "Answer", "text": "Das İznik-Museum erhebt eine Gebühr (türkische Erwachsene 200 TL, ausländische Besucher 3 Euro; einige Gruppen frei). Der Eintritt zu den Mauern, den Toren und der Hagia Sophia ist frei."}}, {"@type": "Question", "name": "Kann ich das römische Theater besuchen?", "acceptedAnswer": {"@type": "Answer", "text": "Das Theater wird ausgegraben und restauriert. Da sich die Besuchsbedingungen ändern können, empfiehlt es sich, beim İznik-Museum nachzufragen."}}, {"@type": "Question", "name": "Was ist die Basilika im See?", "acceptedAnswer": {"@type": "Answer", "text": "Eine 2014 entdeckte Basilikaruine im flachen Wasser, etwa 20 m vom Ufer entfernt. Ob sie dem heiligen Neophytos oder der Kirche der Heiligen Väter zuzuordnen ist, wird noch diskutiert."}}, {"@type": "Question", "name": "In welcher Kirche tagte das Konzil?", "acceptedAnswer": {"@type": "Answer", "text": "Der genaue Ort ist nicht bekannt; die Überlieferung verweist auf den Kaiserpalast, und eine bestimmte Kirche ist nicht belegt."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Hauptstadt von vier Reichen</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Die Stadt wurde um 316 v. Chr. von Antigonos, einem von Alexanders Feldherren, unter dem Namen Antigoneia gegründet. Wenige Jahre später benannte Lysimachos sie nach seiner Frau Nikaia um. Bald in das Königreich Bithynien eingegliedert, wurde sie eine der frühen Hauptstädte des Reiches; später stand sie im Schatten von Nikomedeia, blieb aber in römischer Zeit eine der wichtigsten Städte Bithyniens. Plinius der Jüngere beschrieb als Statthalter in seinen Briefen an Trajan den Bau des Theaters der Stadt.</p>
-        <p class="text-slateink leading-relaxed ">Im Jahr 325 n. Chr. versammelte Konstantin I. Bischöfe aus dem ganzen Reich in Nicäa. Die Hauptfrage des Konzils war die Lehre des Arius von Alexandria: War der Sohn wesensgleich mit dem Vater oder ein geschaffenes Wesen? Die Teilnehmer verwarfen die Auffassung des Arius und nahmen ein Glaubensbekenntnis an, nach dem der Sohn „eines Wesens“ mit dem Vater ist. Dieser Text, heute als Nicänisches Glaubensbekenntnis bekannt, gehört zu den am weitesten geteilten Texten des christlichen Glaubens. Auch das Siebte Konzil tagte 787 in der Hagia Sophia der Stadt.</p>
-        <p class="text-slateink leading-relaxed ">Als die Kreuzfahrer 1204 Konstantinopel einnahmen, fand die byzantinische Herrschaft hier Zuflucht; İznik war bis 1261 unter der Dynastie der Laskariden die Hauptstadt des Kaiserreichs von Nicäa. Orhan Gazi eroberte die Stadt 1331. İznik wurde eines der ersten osmanischen Zentren und erlangte im 15. und 16. Jahrhundert weltweiten Ruhm für seine Fliesen.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Die Stadt wurde um 316 v. Chr. von Antigonos, einem von Alexanders Feldherren, unter dem Namen Antigoneia gegründet. Wenige Jahre später benannte Lysimachos sie nach seiner Frau Nikaia um. Bald in das Königreich Bithynien eingegliedert, wurde sie eine der frühen Hauptstädte des Reiches; später stand sie im Schatten von Nikomedeia, blieb aber in römischer Zeit eine der wichtigsten Städte Bithyniens. Plinius der Jüngere beschrieb als Statthalter in seinen Briefen an Trajan den Bau des Theaters der Stadt.</p>
+        <p class="text-slateink leading-relaxed  ">Im Jahr 325 n. Chr. versammelte Konstantin I. Bischöfe aus dem ganzen Reich in Nicäa. Die Hauptfrage des Konzils war die Lehre des Arius von Alexandria: War der Sohn wesensgleich mit dem Vater oder ein geschaffenes Wesen? Die Teilnehmer verwarfen die Auffassung des Arius und nahmen ein Glaubensbekenntnis an, nach dem der Sohn „eines Wesens“ mit dem Vater ist. Dieser Text, heute als Nicänisches Glaubensbekenntnis bekannt, gehört zu den am weitesten geteilten Texten des christlichen Glaubens. Auch das Siebte Konzil tagte 787 in der Hagia Sophia der Stadt.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Als die Kreuzfahrer 1204 Konstantinopel einnahmen, fand die byzantinische Herrschaft hier Zuflucht; İznik war bis 1261 unter der Dynastie der Laskariden die Hauptstadt des Kaiserreichs von Nicäa. Orhan Gazi eroberte die Stadt 1331. İznik wurde eines der ersten osmanischen Zentren und erlangte im 15. und 16. Jahrhundert weltweiten Ruhm für seine Fliesen.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistisch</button><button type="button" data-val="roman" class="filter-btn">Römisch</button><button type="button" data-val="byzantine" class="filter-btn">Byzantinisch</button><button type="button" data-val="ottoman" class="filter-btn">Osmanisch</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">um 316 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Gründung von Antigoneia</h3>
@@ -223,7 +241,7 @@
         <button type="button" data-val="walls" class="filter-btn">Mauern &amp; Tore</button><button type="button" data-val="civic" class="filter-btn">Römische Bauten</button><button type="button" data-val="church" class="filter-btn">Kirchen</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-lefke-kapisi" data-group="walls" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Iznik_Wall_at_Lefke_Gate_8275.jpg?width=1920" data-cap="Lefke-Tor" aria-label="Foto vergrößern: Lefke-Tor"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Iznik_Wall_at_Lefke_Gate_8275.jpg?width=800" alt="Lefke-Tor" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -322,7 +340,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -379,6 +397,8 @@
           <a href="#m-sualti-bazilikasi" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -390,7 +410,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Die zwei Versammlungen, die „Nicäa“ zum Begriff machten</h2>
         <p class="text-stone-300 leading-relaxed">Nicäa ist die einzige Stadt, die in der Geschichte des Christentums zwei Ökumenische Konzile beherbergt hat: das Erste im Jahr 325 n. Chr. und das Siebte im Jahr 787 n. Chr. Beim ersten wurde die Lehre des Arius erörtert und die früheste Form des Nicänischen Glaubensbekenntnisses angenommen; beim zweiten wurde die Verehrung der Ikonen gebilligt.</p><p class="text-stone-300 leading-relaxed">Diese beiden Versammlungen machen die Stadt heute zu einem Wallfahrtsort der christlichen Welt. 2025 wurde der 1700. Jahrestag des Ersten Konzils begangen, und der Besuch von Papst Leo XIV. brachte die Basilika im See wieder in die Nachrichten.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Das Nicänische Glaubensbekenntnis</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Der 325 angenommene Text besagt, dass der Sohn eines Wesens mit dem Vater ist; die in späteren Jahrhunderten erweiterte Fassung ist heute ein gemeinsamer Text der meisten christlichen Gemeinschaften.</p>
@@ -410,11 +430,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Stadt des Glaubens</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Im Jahr 325 n. Chr. rief Kaiser Konstantin I. Bischöfe aus dem ganzen Reich nach Nicäa. Die Überlieferung nennt 318 Teilnehmer; moderne Forscher sprechen von etwa dreihundert. Erörtert wurde die Frage, ob der Sohn wesensgleich mit dem Vater oder ein geschaffenes Wesen war.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Nach tagelanger Debatte wurde die Lehre des Arius verworfen und ein Glaubensbekenntnis angenommen, nach dem der Sohn „eines Wesens“ mit dem Vater ist. Dieser Text wurde zum Kern eines der am weitesten geteilten Texte des christlichen Glaubens.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Wo genau das Konzil tagte, ist nicht bekannt. Die Überlieferung verweist auf den Kaiserpalast; Ausgrabungen an der Basilika im See legen nahe, dass am Ufer später eine Gedächtniskirche errichtet wurde. Sicher ist, dass das Vermächtnis dieser Versammlung fortlebt und dass der Name der Stadt noch heute von Millionen Menschen ausgesprochen wird.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Im Jahr 325 n. Chr. rief Kaiser Konstantin I. Bischöfe aus dem ganzen Reich nach Nicäa. Die Überlieferung nennt 318 Teilnehmer; moderne Forscher sprechen von etwa dreihundert. Erörtert wurde die Frage, ob der Sohn wesensgleich mit dem Vater oder ein geschaffenes Wesen war.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Nach tagelanger Debatte wurde die Lehre des Arius verworfen und ein Glaubensbekenntnis angenommen, nach dem der Sohn „eines Wesens“ mit dem Vater ist. Dieser Text wurde zum Kern eines der am weitesten geteilten Texte des christlichen Glaubens.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Wo genau das Konzil tagte, ist nicht bekannt. Die Überlieferung verweist auf den Kaiserpalast; Ausgrabungen an der Basilika im See legen nahe, dass am Ufer später eine Gedächtniskirche errichtet wurde. Sicher ist, dass das Vermächtnis dieser Versammlung fortlebt und dass der Name der Stadt noch heute von Millionen Menschen ausgesprochen wird.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_konstantinos_hyxykm" alt="Konstantin I." loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Konstantin I.</h3>
@@ -431,7 +452,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl offizieller Seiten, wissenschaftlicher Aufsätze und Presseberichte zu İznik und Nicäa.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/22340-bursa-iznik-museum/22340/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Offizielle Quelle</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Bursa İznik Museum</h3>
@@ -542,10 +563,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Orhangazi</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Yenişehir</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Yalova</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Bursa</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Istanbul</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~3 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Mauern + Museum + Hagia Sophia</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Beginnen Sie am Lefke-Tor, besuchen Sie das İznik-Museum und die Hagia Sophia und gehen Sie am Nachmittag zum Seeufer.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Konzilsroute</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Gehen Sie von der Hagia Sophia zum Seeufer; sehen Sie sich die Basilikaruinen im See und das Grabungsgebiet um sie herum an und schauen Sie am Abend in den Fliesenwerkstätten vorbei.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Von Bursa und Yalova verkehren regelmäßig Busse und Minibusse nach İznik. Mit dem Auto nehmen Sie die Straße Bursa–Orhangazi–İznik oder Yalova–Orhangazi–İznik.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sommernachmittage sind heiß. Beachten Sie beim Betreten der Moschee die Kleiderordnung. Die Sichtbarkeit der Basilika im See hängt vom Wasserstand ab.</p></div>
         </div>
@@ -630,6 +651,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -637,7 +662,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

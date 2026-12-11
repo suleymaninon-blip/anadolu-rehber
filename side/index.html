@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Side", "description": "Side antik kenti rehberi: Apollon ve Athena tapınakları, tiyatro, Side Müzesi, Pamphylia'nın liman kentinin tarihi, güncel ücretler, saatler ve ulaşım.", "url": "https://anatoliaguides.com/side/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Apollo_Side_Wide.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.77, "longitude": 31.39}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Side antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Antalya'nın Manavgat ilçesinde, ilçe merkezinin yaklaşık 7 km güneyinde, denize uzanan bir yarımadadadır. Antalya Havalimanı'ndan yaklaşık 50 dakikalık yoldadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, T.C. vatandaşları MüzeKart ile girebilir. Yabancı ziyaretçiler için ören yeri 7 €, Side Müzesi 5 €'dur; 1 Nisan 2027'den itibaren sırasıyla 8 € ve 6 € olacak."}}, {"@type": "Question", "name": "Side Tiyatrosu ziyarete açık mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın duyurusuna göre tiyatro 29 Kasım 2024'ten beri restorasyon nedeniyle ziyarete kapalıdır. Yeniden açılış tarihini turkishmuseums.com'dan kontrol edin."}}, {"@type": "Question", "name": "Apollon Tapınağı'na girmek ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Tapınaklar yarımadanın ucunda, kıyı yürüyüş yolunun yakınındadır ve dışarıdan rahatça görülebilir. Biletli alanın sınırları kazı ve düzenlemelerle değiştiği için hangi bölümlerin bilete dahil olduğunu girişte sorun."}}, {"@type": "Question", "name": "Side'yi gece gezmek mümkün mü?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Gece müzeciliği kapsamında ören yeri yaz sezonunda 21.30'a kadar açık; anıtlar ışıklandırılıyor. Side Müzesi de yazın 21.00'e kadar açık."}}, {"@type": "Question", "name": "Antonius ile Kleopatra gerçekten Side'de mi buluştu?", "acceptedAnswer": {"@type": "Answer", "text": "Bu sık anlatılan bir hikâyedir, ancak antik kaynaklarda Side'de buluştuklarına dair bir bilgi yoktur. Side'nin belgelenmiş tarihinde korsanlar, Hannibal'in deniz savaşı ve Roma dönemi zenginliği öne çıkar."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LİMAN KENTİ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Kendi dilini konuşan kent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Antik yazarlara göre Side, MÖ 7. yüzyılda Ege kıyısındaki Aiolis bölgesinin Kyme kentinden gelen göçmenlerce kuruldu. Kentin adı ise Yunanca değil, yerel bir Anadolu dilinde &#39;nar&#39; anlamına gelir; nar bu yüzden Side&#39;nin sikkelerindeki simgesi oldu. Arrianos&#39;un aktardığı ilginç bir gelenek, göçmenlerin buraya varır varmaz Yunancayı unutup kendilerine özgü bir dil konuştuğunu söyler; bugün &#39;Sidece&#39; denen bu dil, birkaç yazıt ve sikke dışında hâlâ tam çözülemedi.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 333&#39;te kapılarını Büyük İskender&#39;e açan Side, Hellenistik dönemde Ptolemaioslar ile Seleukoslar arasında el değiştirdi. MÖ 190&#39;da Seleukos donanmasıyla Rodos filosu kentin açıklarında çarpıştı; Seleukos gemilerinin bir kanadını sürgündeki Kartacalı komutan Hannibal yönetiyordu. MÖ 2. ve 1. yüzyıllarda Kilikyalı korsanlar Side limanını üs olarak kullandı ve Strabon&#39;un anlattığına göre esirlerini burada açık artırmayla sattılar.</p>
-        <p class="text-slateink leading-relaxed ">Roma İmparatorluk döneminde, özellikle MS 2. yüzyılda kent en parlak çağını yaşadı: tiyatro, hamamlar, agoralar ve yarımadanın ucundaki tapınaklar bu dönemde biçimlendi. Geç Antik çağda küçülen ve surlarını daraltan Side, 10. yüzyıl dolaylarında halkı Antalya&#39;ya göç edince terk edildi. 1890&#39;larda Girit&#39;ten gelen göçmenlerin kurduğu Selimiye köyü kalıntıların arasına yerleşti; 1947&#39;de Arif Müfid Mansel başkanlığında kazılar başladı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Antik yazarlara göre Side, MÖ 7. yüzyılda Ege kıyısındaki Aiolis bölgesinin Kyme kentinden gelen göçmenlerce kuruldu. Kentin adı ise Yunanca değil, yerel bir Anadolu dilinde &#39;nar&#39; anlamına gelir; nar bu yüzden Side&#39;nin sikkelerindeki simgesi oldu. Arrianos&#39;un aktardığı ilginç bir gelenek, göçmenlerin buraya varır varmaz Yunancayı unutup kendilerine özgü bir dil konuştuğunu söyler; bugün &#39;Sidece&#39; denen bu dil, birkaç yazıt ve sikke dışında hâlâ tam çözülemedi.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 333&#39;te kapılarını Büyük İskender&#39;e açan Side, Hellenistik dönemde Ptolemaioslar ile Seleukoslar arasında el değiştirdi. MÖ 190&#39;da Seleukos donanmasıyla Rodos filosu kentin açıklarında çarpıştı; Seleukos gemilerinin bir kanadını sürgündeki Kartacalı komutan Hannibal yönetiyordu. MÖ 2. ve 1. yüzyıllarda Kilikyalı korsanlar Side limanını üs olarak kullandı ve Strabon&#39;un anlattığına göre esirlerini burada açık artırmayla sattılar.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Roma İmparatorluk döneminde, özellikle MS 2. yüzyılda kent en parlak çağını yaşadı: tiyatro, hamamlar, agoralar ve yarımadanın ucundaki tapınaklar bu dönemde biçimlendi. Geç Antik çağda küçülen ve surlarını daraltan Side, 10. yüzyıl dolaylarında halkı Antalya&#39;ya göç edince terk edildi. 1890&#39;larda Girit&#39;ten gelen göçmenlerin kurduğu Selimiye köyü kalıntıların arasına yerleşti; 1947&#39;de Arif Müfid Mansel başkanlığında kazılar başladı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Kuruluş</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="late" class="filter-btn">Geç Antik &amp; Terk</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 7. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Kymeli göçmenler</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="show" class="filter-btn">Gösteri</button><button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-anitsal-cesme" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/An%C4%B1tsal_%C3%87e%C5%9Fme_%28Side%29.jpg?width=1920" data-cap="Anıtsal Çeşme (Nymphaeum)" aria-label="Fotoğrafı büyüt: Anıtsal Çeşme (Nymphaeum)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/An%C4%B1tsal_%C3%87e%C5%9Fme_%28Side%29.jpg?width=800" alt="Anıtsal Çeşme (Nymphaeum)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           <a href="#m-tapinaklar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Athena, Apollon ve nar: Side&#39;nin kimliği</h2>
         <p class="text-stone-300 leading-relaxed">Side&#39;nin dinî hayatının merkezinde iki tanrı vardı. Athena kentin koruyucusuydu; liman açılırken onun adına bayram düzenlenir, deniz ticaretinin güvenliği ona emanet edilirdi. Apollon ise &#39;Sideli Apollon&#39; adıyla kente özgü bir kimlik kazanmıştı. İki tanrının tapınaklarının limanın girişine, yan yana kurulması bu ikili koruyuculuğun taştaki ifadesidir.</p><p class="text-stone-300 leading-relaxed">Kentin adı olan nar da bu kimliğin parçasıydı. Side sikkelerinde nar ile Athena&#39;nın tasviri birlikte görülür; bereket ve çokluğun simgesi olan meyve, deniz ticaretiyle zenginleşen bir kent için yerinde bir armaydı. Bugün tapınakların önünde gün batımını izlerken, aslında antik denizcilerin limana girerken gördüğü manzaraya bakıyorsunuz.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Nar arması</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Side adı yerel dilde &#39;nar&#39; demektir; meyve kentin sikkelerinde simge olarak kullanıldı.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Güneş Batarken Tanrılar Görünür</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anlatılana göre Apollon Tapınağı, güneşin tam battığı yöne, denize bakan noktaya kurulmuştu. Güneş ufka indiğinde ışık sütunların arasından süzülür, sanki tanrı tapınağın içinden dışarıya bakardı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bu manzarayı görmek için uzak diyarlardan insanlar gelirdi; şairler, gezginler, tüccarlar hep bu sahneyi kendi gözleriyle görmek istedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bugün aynı sahneyi her akşam yüzlerce ziyaretçi yaşıyor. Bazı güzellikler iki bin yıldır hiç değişmemiş.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anlatılana göre Apollon Tapınağı, güneşin tam battığı yöne, denize bakan noktaya kurulmuştu. Güneş ufka indiğinde ışık sütunların arasından süzülür, sanki tanrı tapınağın içinden dışarıya bakardı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bu manzarayı görmek için uzak diyarlardan insanlar gelirdi; şairler, gezginler, tüccarlar hep bu sahneyi kendi gözleriyle görmek istedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bugün aynı sahneyi her akşam yüzlerce ziyaretçi yaşıyor. Bazı güzellikler iki bin yıldır hiç değişmemiş.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Hannibal</h3>
@@ -439,7 +460,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Side üzerine antik yazarlardan, kazı ekibinin yayınlarından ve resmî kaynaklardan bir seçki.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.gutenberg.org/files/46976/46976-h/46976-h.htm" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Antik Kaynak</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">The Anabasis of Alexander, I.26</h3>
@@ -544,10 +565,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manavgat merkezi</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manavgat Şelalesi</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aspendos</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alanya</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Havalimanı</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya merkez</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Side&#39;de bir gün</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Anıtsal Çeşme&#39;den girip sütunlu caddeyi, agorayı ve Side Müzesi&#39;ni gezin. Öğleden sonra kasabada dinlenip akşamüstü Apollon ve Athena tapınaklarına yürüyerek gün batımını izleyin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Side + Aspendos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah erken saatte Aspendos tiyatrosunu ve su kemerlerini gezin. Öğleden sonra Side&#39;ye geçip gece müzeciliği saatlerinde ışıklandırılmış kalıntıları dolaşın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Antalya&#39;dan Manavgat&#39;a sık otobüs vardır; Manavgat otogarından Side&#39;ye dolmuşlar kalkar. Antik kentin girişindeki otoparktan eski kasabaya yürüyerek ya da kasaba içi küçük araçlarla geçilir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yazın öğle sıcağında kalıntılarda gölge çok azdır; sabah erken ya da gece müzeciliği saatlerinde gezin. Gün batımı için tapınaklara erken gidin, yaz akşamları çok kalabalık olur.</p></div>
         </div>
@@ -632,6 +653,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -639,7 +664,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

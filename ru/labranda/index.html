@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Лабранда", "description": "Путеводитель по Лабранде над Миласом: святилище Зевса Лабраундского времён Гекатомнидов, храм, андроны, Священная дорога, сведения для посетителей и как добраться.", "url": "https://anatoliaguides.com/ru/labranda/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sanctuary_of_Zeus_Labraundos%2C_Labraunda%2C_Caria%2C_Turkey.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.42, "longitude": 27.81}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Лабранда?", "acceptedAnswer": {"@type": "Answer", "text": "На горном склоне примерно в 14 км к северу от Миласа в провинции Мугла, близ села Каргыджак, на высоте примерно 650–700 м."}}, {"@type": "Question", "name": "Чем важна Лабранда?", "acceptedAnswer": {"@type": "Answer", "text": "Это святилище Зевса Лабраундского, святейшее место Карии. В IV веке до н. э. династия Гекатомнидов придала ему монументальный облик с храмом, пиршественными залами и террасами."}}, {"@type": "Question", "name": "Есть ли входная плата?", "acceptedAnswer": {"@type": "Answer", "text": "Страница Министерства на turkishmuseums.com указывает вход бесплатным для всех посетителей. Перед поездкой разумно уточнить в Музее Миласа."}}, {"@type": "Question", "name": "Можно ли добраться до Лабранды на общественном транспорте?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, регулярного сообщения нет. Нужно такси из Миласа или собственный автомобиль."}}, {"@type": "Question", "name": "Сколько длится осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "Около 1,5–2 часов. В сочетании с Эвромосом получается маршрут на полдня."}}, {"@type": "Question", "name": "Откуда происходит название «Лабранда»?", "acceptedAnswer": {"@type": "Answer", "text": "От «лабриса» — двусторонней секиры. В этом краю Зевса изображали с двойной секирой на плече."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">СВЯТИЛИЩЕ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Не город, а горное убежище бога</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Лабранда никогда не была городом; это было сельское святилище, которое карийцы посвятили Зевсу Лабраундскому, называемому также Зевсом Стратием. Её название происходит от лабриса — двусторонней секиры: в этом краю Зевса изображали со скипетром, увенчанным лотосом, в одной руке и с двойной секирой на плече. Это место было культовым центром с архаической эпохи, там были священная платановая роща и небольшой храм, предвосхитивший позднейшие памятники.</p>
-        <p class="text-slateink leading-relaxed ">Геродот пишет, что после тяжёлого поражения карийцев от персов уцелевшие укрылись в этой священной роще, и добавляет, что только карийцы приносили жертвы Зевсу под этим именем. Политический вес святилища достиг пика в IV веке до н. э. при династии Гекатомнидов, правивших Карией как персидские сатрапы. Мавсол построил подпорные стены, террасы, мощёную дорогу из Миласы, стою и андрон; его брат Идрией добавил новый храм Зевса, второй андрон и другие здания.</p>
-        <p class="text-slateink leading-relaxed ">После падения Гекатомнидов в III веке до н. э. Лабранда перешла под контроль Миласы, но поселение продолжало существовать в римское и византийское время, а церковь и бани стали поздними слоями. Памятник раскапывают и изучают с 1948 года, и теперь он изучен достаточно, чтобы его можно было легко осматривать. Весь облик места определяет склон: здания расположены на террасах на скалистом холме и соединены лестницами.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Лабранда никогда не была городом; это было сельское святилище, которое карийцы посвятили Зевсу Лабраундскому, называемому также Зевсом Стратием. Её название происходит от лабриса — двусторонней секиры: в этом краю Зевса изображали со скипетром, увенчанным лотосом, в одной руке и с двойной секирой на плече. Это место было культовым центром с архаической эпохи, там были священная платановая роща и небольшой храм, предвосхитивший позднейшие памятники.</p>
+        <p class="text-slateink leading-relaxed  ">Геродот пишет, что после тяжёлого поражения карийцев от персов уцелевшие укрылись в этой священной роще, и добавляет, что только карийцы приносили жертвы Зевсу под этим именем. Политический вес святилища достиг пика в IV веке до н. э. при династии Гекатомнидов, правивших Карией как персидские сатрапы. Мавсол построил подпорные стены, террасы, мощёную дорогу из Миласы, стою и андрон; его брат Идрией добавил новый храм Зевса, второй андрон и другие здания.</p>
+        <p class="text-slateink leading-relaxed  m-ek">После падения Гекатомнидов в III веке до н. э. Лабранда перешла под контроль Миласы, но поселение продолжало существовать в римское и византийское время, а церковь и бани стали поздними слоями. Памятник раскапывают и изучают с 1948 года, и теперь он изучен достаточно, чтобы его можно было легко осматривать. Весь облик места определяет склон: здания расположены на террасах на скалистом холме и соединены лестницами.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">Архаика и классика</button><button type="button" data-val="hekatomnid" class="filter-btn">Гекатомниды</button><button type="button" data-val="later" class="filter-btn">Эллинизм – Византия</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Архаическая эпоха</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Культ в платановой роще</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилище</button><button type="button" data-val="hekatomnid" class="filter-btn">Здания Гекатомнидов</button><button type="button" data-val="landscape" class="filter-btn">Дорога и гробница</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinak" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -406,6 +424,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (8)</button>
+      </div>
     </div>
   </section>
 
@@ -417,7 +437,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Дом бога и витрина династии</h2>
         <p class="text-stone-300 leading-relaxed">Лабранду особой делает то, как религиозное место стало сценой политической демонстрации. Гекатомниды правили Карией как персидские сатрапы, но сумели превратить святилище самого почитаемого бога народа в блестящую рамку для собственной власти.</p><p class="text-stone-300 leading-relaxed">Пиршественные залы, мраморные фасады и торжественные дороги были задуманы так, чтобы посетитель ощутил великолепие и Зевса, и династии. Учёные обсуждают также, не имела ли эта планировка дворцовой функции.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Язык террас</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Здания стоят на террасах, соединённых подпорными стенами и лестницами на покатой земле, поэтому осмотр разворачивается как торжественное восхождение.</p>
@@ -437,11 +457,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Священная гора Гекатомнидов</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Лабранда была святейшим местом Карийского царства. На вершине горы стоял храм, посвящённый Зевсу Лабраундскому.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">«Лабрис» означает двустороннюю секиру. По преданию, эта священная секира хранилась в Лабранде. Тот, кто видел секиру, считался богами законным правителем.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Династия Гекатомнидов ежегодно устраивала здесь большие празднества. Сегодня на склоне стоят полуразрушенные колонны, но священная секира утрачена.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Лабранда была святейшим местом Карийского царства. На вершине горы стоял храм, посвящённый Зевсу Лабраундскому.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">«Лабрис» означает двустороннюю секиру. По преданию, эта священная секира хранилась в Лабранде. Тот, кто видел секиру, считался богами законным правителем.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Династия Гекатомнидов ежегодно устраивала здесь большие празднества. Сегодня на склоне стоят полуразрушенные колонны, но священная секира утрачена.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Мавсол</h3>
@@ -463,7 +484,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных документов, отчётов о раскопках и античных текстов о Лабранде; большинство на английском или турецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2188-mugla-labraunda-archeological-site/2188/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Официальный источник</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Muğla Labraunda Archaeological Site</h3>
@@ -568,10 +589,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Милас</td><td class="px-5 py-2.5 text-slateink">~25 км</td><td class="px-5 py-2.5 text-slateink">~35 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Эвромос</td><td class="px-5 py-2.5 text-slateink">~15 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Милас–Бодрум</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Бодрума</td><td class="px-5 py-2.5 text-slateink">~75 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Гераклея (озеро Бафа)</td><td class="px-5 py-2.5 text-slateink">~50 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Лабранда + Эвромос</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром осмотрите Лабранду, а во второй половине дня загляните в храм Зевса в Эвромосе у главной дороги. За один день вы сравните два разных культа Зевса.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Лабранда + Гераклея + озеро Бафа</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После горного святилища отправляйтесь в Гераклею на берегу озера Бафа. Завершите день у озера среди округлых валунов Латмоса.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Регулярного общественного транспорта до памятника нет. Поезжайте на такси из Миласа или на своей машине; последний отрезок — узкая сельская дорога.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом тени мало, поэтому приезжайте рано и обувайте удобную обувь для ходьбы. В сырую погоду каменные поверхности могут быть скользкими.</p></div>
         </div>
@@ -656,6 +677,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -663,7 +688,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

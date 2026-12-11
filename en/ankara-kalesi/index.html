@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Ankara Castle", "description": "Ankara Castle: inner and outer walls with Roman, Byzantine, Seljuk and Ottoman traces, Akkale, the Alaeddin Mosque and the lanes inside. History and visitor guide.", "url": "https://anatoliaguides.com/en/ankara-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Castillo_de_Ankara%2C_Ankara%2C_Turqu%C3%ADa%2C_2024-10-02%2C_DD_04.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Ankara", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.9418, "longitude": 32.8639}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an entrance fee for Ankara Castle?", "acceptedAnswer": {"@type": "Answer", "text": "No, there is no ticket office at the castle gate, and the lanes can be explored all day. For the towers and the top of the walls, follow the hours announced by the municipality."}}, {"@type": "Question", "name": "How long does it take to see Ankara Castle?", "acceptedAnswer": {"@type": "Answer", "text": "One to two hours is enough to see the lanes inside, Akkale and the Alaeddin Mosque."}}, {"@type": "Question", "name": "Who built Ankara Castle?", "acceptedAnswer": {"@type": "Answer", "text": "It has no single builder. The two wall circuits seen today belong largely to the 7th century, the Byzantine period, and were shaped by Seljuk, Ilkhanid and Ottoman repairs. One view ties the outer circuit to Constans II, but this is not certain."}}, {"@type": "Question", "name": "What is Akkale?", "acceptedAnswer": {"@type": "Answer", "text": "Akkale is the highest tower inside Ankara Castle. Sources describe a Byzantine core with Seljuk additions made around 1249."}}, {"@type": "Question", "name": "What is the easiest way up to the castle?", "acceptedAnswer": {"@type": "Answer", "text": "The easiest way is to take the metro to Ulus and walk about 15 minutes along Anafartalar Avenue. If you come by car, remember that parking around the castle is limited."}}, {"@type": "Question", "name": "What else is near the castle?", "acceptedAnswer": {"@type": "Answer", "text": "Downhill is the Museum of Anatolian Civilizations, around Ulus are the Roman Bath and the Temple of Augustus, and a little further on is the Hacı Bayram Mosque."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CASTLE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city built stone upon stone</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Ankara&#39;s role in history grew from the natural defensibility of the hill that gave the city its name. After the Galatian Tectosages settled there, the city, known as Ancyra, became the capital of Rome&#39;s province of Galatia in 25 BC. The founding date of the walls we see today, however, is uncertain; scholars place the two existing wall lines in the 7th century and after the Persian attack of about 622.</p>
-        <p class="text-slateink leading-relaxed ">The walls are not the work of a single age. While Byzantine emperors strengthened the castle against Arab raids, an inscription from the reign of Michael III recorded a repair of the walls in AD 859. Ankara fell to the Seljuks in 1073, was lost to the Crusaders in 1101 and became Seljuk again in 1227; Ilkhanid, Ottoman and 19th-century repairs then renewed the castle&#39;s face.</p>
-        <p class="text-slateink leading-relaxed ">The castle&#39;s most striking feature is the reused material built into its walls. Inscribed Roman blocks, sarcophagus fragments and sculpted reliefs are set into the masonry. For that reason the castle is both a fortification and an open-air museum of Ankara&#39;s earlier ages.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Ankara&#39;s role in history grew from the natural defensibility of the hill that gave the city its name. After the Galatian Tectosages settled there, the city, known as Ancyra, became the capital of Rome&#39;s province of Galatia in 25 BC. The founding date of the walls we see today, however, is uncertain; scholars place the two existing wall lines in the 7th century and after the Persian attack of about 622.</p>
+        <p class="text-slateink leading-relaxed  ">The walls are not the work of a single age. While Byzantine emperors strengthened the castle against Arab raids, an inscription from the reign of Michael III recorded a repair of the walls in AD 859. Ankara fell to the Seljuks in 1073, was lost to the Crusaders in 1101 and became Seljuk again in 1227; Ilkhanid, Ottoman and 19th-century repairs then renewed the castle&#39;s face.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The castle&#39;s most striking feature is the reused material built into its walls. Inscribed Roman blocks, sarcophagus fragments and sculpted reliefs are set into the masonry. For that reason the castle is both a fortification and an open-air museum of Ankara&#39;s earlier ages.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="antique" class="filter-btn">Galatian and Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="turkish" class="filter-btn">Seljuk, Ilkhanid and Ottoman</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antique" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">3rd century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The Galatians settle at Ancyra</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="defence" class="filter-btn">Walls and Towers</button><button type="button" data-val="inside" class="filter-btn">Inside the Castle</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="defence" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Ankara_Castle_walls.JPG?width=1920" data-cap="The inner and outer wall circuits" aria-label="Enlarge photo: The inner and outer wall circuits"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ankara_Castle_walls.JPG?width=800" alt="The inner and outer wall circuits" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A museum buried in the walls: reused stones</h2>
         <p class="text-stone-300 leading-relaxed">The walls of Ankara Castle were laid over the centuries with stones pulled from the buildings of earlier ages. Looking closely at the wall therefore means reading pieces of the Roman city.</p><p class="text-stone-300 leading-relaxed">In an article on the reused material (spolia) in Ankara&#39;s walls, researcher Selman Oğuzcan Ünal starts from the blocks around the gate and argues that these pieces carried both practical and symbolic meaning.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Herm reliefs</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">On the southern curtain wall beside the main gate, four herms showing a man holding a lion&#39;s head lie on their sides. Researchers suggest the figure may be Hercules with the Nemean lion.</p>
@@ -414,7 +434,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Castle of Four Civilizations</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The stones of Ankara Castle carry the marks of successive civilizations: Roman, Byzantine, Seljuk and Ottoman. Each time it fell into ruin, the castle was repaired by the next age, often with the stones of the one before.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The story goes that a Byzantine treasure is hidden in the castle&#39;s highest tower. The Seljuks searched for it, the Ottomans dug for it with stakes, and none found it. This is folk lore, not something documents support.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">But perhaps the real treasure is the stones themselves: one castle shared by four civilizations.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The stones of Ankara Castle carry the marks of successive civilizations: Roman, Byzantine, Seljuk and Ottoman. Each time it fell into ruin, the castle was repaired by the next age, often with the stones of the one before.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The story goes that a Byzantine treasure is hidden in the castle&#39;s highest tower. The Seljuks searched for it, the Ottomans dug for it with stakes, and none found it. This is folk lore, not something documents support.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">But perhaps the real treasure is the stones themselves: one castle shared by four civilizations.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -425,7 +446,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">The information on this page rests on the following scholarly and official sources.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://medievalblackseaproject.princeton.edu/?p=1750" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Reused Material</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Spolia at Ankara Castle</h3>
@@ -530,10 +551,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ulus Square (Ulus metro station)</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~15 min walk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kızılay</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~10 min by car</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Museum of Anatolian Civilizations</td><td class="px-5 py-2.5 text-slateink">~0.5 km</td><td class="px-5 py-2.5 text-slateink">~7 min walk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Anıtkabir</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~15 min by car</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara Esenboğa Airport</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Half day: castle and museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Enter in the morning by the Parmak Gate and walk to Akkale and the Alaeddin Mosque. In the afternoon go down to the Museum of Anatolian Civilizations.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Full day: from Ulus to the castle</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start at Ulus Square, see the Roman Bath and the Temple of Augustus, then climb to the castle and watch the sunset from the ramparts.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Take the Kızılay–Batıkent metro to Ulus station and walk about 15 minutes along Anafartalar Avenue to the castle. Most buses also stop at Ulus.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The streets are paved with stone and sloping, so wear comfortable shoes. Do not go past the railings on the wall edges and towers. Late afternoon is a good time for sunset views.</p></div>
         </div>
@@ -618,6 +639,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -625,7 +650,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

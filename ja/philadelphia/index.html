@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "フィラデルフィア", "description": "アラシェヒルのフィラデルフィアを案内します。黙示録の七つの教会のひとつ、聖ヨハネ教会の柱脚、トプテペ、ビザンツの城壁、入場と見学の情報。", "url": "https://anatoliaguides.com/ja/philadelphia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ala%C5%9Fehir_Church_of_St._John.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Manisa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.36, "longitude": 28.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市フィラデルフィアはどこにありますか?", "acceptedAnswer": {"@type": "Answer", "text": "マニサ県アラシェヒル郡の、現在の町の中心の下にあります。マニサ市から約110 km、イズミルから約145 kmです。"}}, {"@type": "Question", "name": "入場料はかかりますか?", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省の博物館ポータルによると、聖ヨハネ遺跡への入場は無料です。開場時間については資料によって異なるため、行く前にマニサ博物館局に確認すると安心です。"}}, {"@type": "Question", "name": "フィラデルフィアはなぜ重要なのですか?", "acceptedAnswer": {"@type": "Answer", "text": "ヨハネの黙示録に出てくる七つの教会のひとつで、フィラデルフィアの教会は、称賛だけを受けた二つの教会のひとつです。この都市は、アナトリアで陥落した最後のビザンツの拠点のひとつでもありました。"}}, {"@type": "Question", "name": "アラシェヒルではどのくらい過ごせばよいですか?", "acceptedAnswer": {"@type": "Answer", "text": "聖ヨハネ遺跡には30〜45分あれば十分です。アラシェヒルのバザールと近くのサルデスを加えるなら、半日から1日を見てください。"}}, {"@type": "Question", "name": "教会がほとんど残っていないのはなぜですか?", "acceptedAnswer": {"@type": "Answer", "text": "残っているのは、基礎、壁の遺構、三つの巨大な切石の柱脚だけです。古代都市の大部分が現在のアラシェヒルの下にあるため、発掘を完了させることも難しい状況です。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">ヘルモス谷の「小アテナイ」</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">フィラデルフィアは、サルデスとラオディキアを結ぶ道沿い、ヘルモス川(ゲディズ川)の谷のはずれの斜面に築かれました。名前は、兄エウメネス2世に生涯忠実だったことから「フィラデルフォス(兄弟を愛する者)」と呼ばれた、ペルガモン王アッタロス2世に由来します。紀元前133年、アッタロス3世の遺贈により都市はローマの手に渡り、アジア属州の中で農地とぶどう畑によって富みました。</p>
-        <p class="text-slateink leading-relaxed ">紀元後17年の大地震が都市を荒廃させ、皇帝ティベリウスは復興を助けるために税を免除しました。ローマ時代には神殿と祭礼で名高く、「小アテナイ」と呼ばれました。初期キリスト教の重要な共同体もあり、ヨハネの黙示録の七つの手紙のうち6番目は、フィラデルフィアの教会にあてられています。</p>
-        <p class="text-slateink leading-relaxed ">アナトリアの多くの都市とは異なり、フィラデルフィアは古代末期に放棄されませんでした。東ローマ帝国の最後の数十年まで人が住み続け、アナトリアにおけるビザンツ最後の首都大司教座のひとつとなりました。11世紀にはトルコ人の襲撃に備えて城壁が築かれ、1390年にバヤズィト1世のもとで陥落しました。現在、遺構はアラシェヒルの町の中に、ガヴルテペ丘、トプテペの丘、城壁に囲まれたスリチ地区の三つのゾーンに散らばっています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">フィラデルフィアは、サルデスとラオディキアを結ぶ道沿い、ヘルモス川(ゲディズ川)の谷のはずれの斜面に築かれました。名前は、兄エウメネス2世に生涯忠実だったことから「フィラデルフォス(兄弟を愛する者)」と呼ばれた、ペルガモン王アッタロス2世に由来します。紀元前133年、アッタロス3世の遺贈により都市はローマの手に渡り、アジア属州の中で農地とぶどう畑によって富みました。</p>
+        <p class="text-slateink leading-relaxed  ">紀元後17年の大地震が都市を荒廃させ、皇帝ティベリウスは復興を助けるために税を免除しました。ローマ時代には神殿と祭礼で名高く、「小アテナイ」と呼ばれました。初期キリスト教の重要な共同体もあり、ヨハネの黙示録の七つの手紙のうち6番目は、フィラデルフィアの教会にあてられています。</p>
+        <p class="text-slateink leading-relaxed  m-ek">アナトリアの多くの都市とは異なり、フィラデルフィアは古代末期に放棄されませんでした。東ローマ帝国の最後の数十年まで人が住み続け、アナトリアにおけるビザンツ最後の首都大司教座のひとつとなりました。11世紀にはトルコ人の襲撃に備えて城壁が築かれ、1390年にバヤズィト1世のもとで陥落しました。現在、遺構はアラシェヒルの町の中に、ガヴルテペ丘、トプテペの丘、城壁に囲まれたスリチ地区の三つのゾーンに散らばっています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -164,7 +182,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="ottoman" class="filter-btn">オスマン時代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前2世紀中頃</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アッタロス・フィラデルフォスの都市</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖なる建物</button><button type="button" data-val="civic" class="filter-btn">都市の構造</button><button type="button" data-val="defence" class="filter-btn">防衛</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-stjean" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Biblical_Philadelphia%2C_Ala%C5%9Fehir%2C_Turkey_%28%E2%80%9CSeven_Churches_of_Revelation%E2%80%9D%29_%2851966166907%29.jpg?width=1920" data-cap="聖ヨハネ教会" aria-label="写真を拡大: 聖ヨハネ教会"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Biblical_Philadelphia%2C_Ala%C5%9Fehir%2C_Turkey_%28%E2%80%9CSeven_Churches_of_Revelation%E2%80%9D%29_%2851966166907%29.jpg?width=800" alt="聖ヨハネ教会" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -279,7 +297,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">集合住宅の下に眠る古代の町</h2>
         <p class="text-stone-300 leading-relaxed">フィラデルフィアは、独立した丘の上にある考古学遺跡ではなく、人が暮らす地区の、家々や通り、バスターミナルの間に散らばっています。そのため発掘は困難ですが、同時に、この都市が一度も放棄されなかったことを示しています。東ローマ帝国の最後の年まで、人が住んでいました。</p><p class="text-stone-300 leading-relaxed">研究者は現在、遺構を三つのゾーンでたどっています。ガヴルテペ丘では古代末期の墓は見つかりましたが、居住層は見つかっていません。トプテペでは、ローマ時代の建物が、密集した古代末期の集落と並んでいます。城壁に囲まれたスリチ地区は、ローマ時代からビザンツ時代まで都市の中心でした。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">三つのゾーンにまたがる一つの都市</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">ガヴルテペ丘、トプテペ、スリチ。フィラデルフィアを理解するには、この三つを結びつける必要があります。</p>
@@ -299,11 +317,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">開かれた門の都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ヨハネの黙示録はフィラデルフィアに語ります。「わたしはあなたの前に、だれも閉じることのできない開かれた門を置いた。」この言葉は、都市の象徴となりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">フィラデルフィアは、兄への献身で知られたペルガモンのアッタロス2世が築き、「兄弟愛」を意味する名が与えられました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">現在、アラシェヒルの中心には、聖ヨハネ教会の柱脚が今も立っています。あの「開かれた門」のイメージは、訪れる人々の心に生き続けています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ヨハネの黙示録はフィラデルフィアに語ります。「わたしはあなたの前に、だれも閉じることのできない開かれた門を置いた。」この言葉は、都市の象徴となりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">フィラデルフィアは、兄への献身で知られたペルガモンのアッタロス2世が築き、「兄弟愛」を意味する名が与えられました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">現在、アラシェヒルの中心には、聖ヨハネ教会の柱脚が今も立っています。あの「開かれた門」のイメージは、訪れる人々の心に生き続けています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">アッタロス2世フィラデルフォス</h3>
@@ -320,7 +339,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">文化観光省の記録と、フィラデルフィアに関する学術出版物の抜粋で、多くはトルコ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2146-manisa-alasehir-archaeological-site/2146/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式記録</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Manisa Alaşehir Archaeological Site</h3>
@@ -425,10 +444,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">サルフル</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">サルデス(サルト)遺跡</td><td class="px-5 py-2.5 text-slateink">約45 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マニサ市中心部</td><td class="px-5 py-2.5 text-slateink">約110 km</td><td class="px-5 py-2.5 text-slateink">約1時間20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル中心部</td><td class="px-5 py-2.5 text-slateink">約145 km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">約155 km</td><td class="px-5 py-2.5 text-slateink">約1時間50分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">フィラデルフィア + サルデス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中は聖ヨハネ教会とアラシェヒルのバザールで過ごし、そのあとサルフル近くのサルデスで、アルテミス神殿とシナゴーグを見ます。どちらの都市も、黙示録の七つの教会に含まれます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">七つの教会の巡礼ルート</h3><p class="text-sm text-slateink mt-2 leading-relaxed">フィラデルフィアを、サルデス、アクヒサルのティアティラ、ペルガモンと結ぶと、リュディアとミュシアの教会を一つの行程で回れます。アラシェヒルに1泊すると楽になります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">イズミルとアラシェヒルの間には道路と、近郊または地域列車の接続があり、アラシェヒルのバスターミナルは遺構の近くにあります。遺跡そのものは徒歩で巡ります。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">日陰はほとんどないので、夏は早めに行き、帽子と水を持っていってください。地下トンネルやモザイクなど、アラシェヒルのほかの見どころについては、市の案内所で尋ねてください。</p></div>
         </div>
@@ -510,6 +529,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -517,7 +540,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

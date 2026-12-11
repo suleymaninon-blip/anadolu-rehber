@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Alexandria Troas", "description": "Reiseführer zu Alexandria Troas: Hafen des Antigonos, Thermen des Herodes Atticus, Station auf der Reise des Paulus, Grabungen, freier Eintritt, Öffnungszeiten.", "url": "https://anatoliaguides.com/de/alexandreia-troas/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_alexandriatroas.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.75, "longitude": 26.17}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Alexandria Troas?", "acceptedAnswer": {"@type": "Answer", "text": "Nahe dem Dorf Dalyan im Landkreis Ezine der Provinz Çanakkale, etwa 7 km vom Fähranleger nach Bozcaada in Geyikli und rund 90 km vom Zentrum von Çanakkale entfernt."}}, {"@type": "Question", "name": "Wird Eintritt erhoben?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, der Eintritt zur Stätte ist frei. Sie ist im Sommer von 08:30 bis 20:00 und im Winter von 08:30 bis 17:30 geöffnet; die Zeiten können sich ändern."}}, {"@type": "Question", "name": "Sind Alexandria Troas und Troja derselbe Ort?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Troja ist der Siedlungshügel nahe Çanakkale. Alexandria Troas ist eine eigene Hafenstadt, die in hellenistischer Zeit gegründet und in römischer Zeit ausgebaut wurde; das „Troas“ im Namen bezieht sich auf die Region von Troja."}}, {"@type": "Question", "name": "Wie groß sind die Thermen des Herodes Atticus?", "acceptedAnswer": {"@type": "Answer", "text": "Sie zählen zu den größten in Anatolien freigelegten Badegebäuden der römischen Zeit; ihre Maße werden in den Quellen mit etwa 120 × 85 m angegeben. Das Gebäude stürzte im Erdbeben von 1809–1810 großenteils ein, doch seine riesigen Bögen stehen noch."}}, {"@type": "Question", "name": "Was tat Paulus in dieser Stadt?", "acceptedAnswer": {"@type": "Answer", "text": "Laut Apostelgeschichte hatte Paulus hier eines Nachts eine Vision und setzte daraufhin nach Europa (Mazedonien) über. Auf der Rückreise blieb er sieben Tage und erweckte einen jungen Mann namens Eutychus vom Tod."}}, {"@type": "Question", "name": "Wird noch gegraben?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Seit 2011 laufen Grabungen unter Leitung von Erhan Öztepe von der Universität Ankara; gearbeitet wird weiterhin am Odeion, am Marktgebäude, am Hafen und rund um die Therme."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Die Stadt des Antigonos, der Name Alexanders</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Nach Strabon war die Gegend einst ein kleines Dorf namens Sigia. Um 310 v. Chr. versammelte Antigonos, einer der Generäle Alexanders, die Bewohner der umliegenden Siedlungen hier und gründete eine neue Stadt namens Antigoneia; bald darauf nannte Lysimachos sie zum Gedenken an Alexander den Großen in Alexandreia um. Durch den Zusammenschluss kleiner Siedlungen zu einem einzigen Zentrum wurde die Stadt zur Hauptstadt der Region nördlich der Ebene von Troja und zu einem wichtigen Hafen gegenüber von Bozcaada.</p>
-        <p class="text-slateink leading-relaxed ">Eine frühe Freundschaft mit Rom verschaffte der Stadt Vorrechte: Da sie in den Kriegen gegen Antiochos auf Roms Seite geblieben war, galt sie als freie und autonome Stadt, und unter Augustus wurde sie unter dem Namen Colonia Augusta Troas eine römische Kolonie. Durch die Stiftungen Hadrians und seines engen Freundes Herodes Atticus aus Athen erhielt die Stadt Marmorbauten, Thermen, ein Gymnasium und Aquädukte. Schätzungen zufolge näherte sich ihre Einwohnerzahl hunderttausend.</p>
-        <p class="text-slateink leading-relaxed ">Paulus hielt sich hier sowohl vor als auch nach der Überfahrt nach Europa auf; die Apostelgeschichte erzählt, dass er sieben Tage blieb und einen jungen Mann namens Eutychus vom Tod erweckte. Die christliche Gemeinde der Stadt wuchs zu einem Bistum heran. Antike Quellen berichten, Konstantin habe erwogen, hier die neue Hauptstadt des Reiches zu gründen; er entschied sich schließlich für Byzantion, und der Stern von Troas verblasste langsam. Im Mittelalter durch Erdbeben und Steinraub zerstört, diente die Stadt jahrhundertelang als Steinbruch.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Nach Strabon war die Gegend einst ein kleines Dorf namens Sigia. Um 310 v. Chr. versammelte Antigonos, einer der Generäle Alexanders, die Bewohner der umliegenden Siedlungen hier und gründete eine neue Stadt namens Antigoneia; bald darauf nannte Lysimachos sie zum Gedenken an Alexander den Großen in Alexandreia um. Durch den Zusammenschluss kleiner Siedlungen zu einem einzigen Zentrum wurde die Stadt zur Hauptstadt der Region nördlich der Ebene von Troja und zu einem wichtigen Hafen gegenüber von Bozcaada.</p>
+        <p class="text-slateink leading-relaxed  ">Eine frühe Freundschaft mit Rom verschaffte der Stadt Vorrechte: Da sie in den Kriegen gegen Antiochos auf Roms Seite geblieben war, galt sie als freie und autonome Stadt, und unter Augustus wurde sie unter dem Namen Colonia Augusta Troas eine römische Kolonie. Durch die Stiftungen Hadrians und seines engen Freundes Herodes Atticus aus Athen erhielt die Stadt Marmorbauten, Thermen, ein Gymnasium und Aquädukte. Schätzungen zufolge näherte sich ihre Einwohnerzahl hunderttausend.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Paulus hielt sich hier sowohl vor als auch nach der Überfahrt nach Europa auf; die Apostelgeschichte erzählt, dass er sieben Tage blieb und einen jungen Mann namens Eutychus vom Tod erweckte. Die christliche Gemeinde der Stadt wuchs zu einem Bistum heran. Antike Quellen berichten, Konstantin habe erwogen, hier die neue Hauptstadt des Reiches zu gründen; er entschied sich schließlich für Byzantion, und der Stern von Troas verblasste langsam. Im Mittelalter durch Erdbeben und Steinraub zerstört, diente die Stadt jahrhundertelang als Steinbruch.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenismus</button><button type="button" data-val="roman" class="filter-btn">Römisch</button><button type="button" data-val="late" class="filter-btn">Spätantike &amp; danach</button><button type="button" data-val="modern" class="filter-btn">Ausgrabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">um 310 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Gründung von Antigoneia</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="bath" class="filter-btn">Therme &amp; Gymnasium</button><button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button><button type="button" data-val="harbor" class="filter-btn">Hafen &amp; Mauern</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-hamam" data-group="bath" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Troas_Therme_2.JPG?width=1920" data-cap="Thermen und Gymnasium des Herodes Atticus" aria-label="Foto vergrößern: Thermen und Gymnasium des Herodes Atticus"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Troas_Therme_2.JPG?width=800" alt="Thermen und Gymnasium des Herodes Atticus" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -365,6 +383,8 @@
           <a href="#m-liman" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (5)</button>
+      </div>
     </div>
   </section>
 
@@ -376,7 +396,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Die Stadt, die zum Baustein für Istanbul wurde</h2>
         <p class="text-stone-300 leading-relaxed">Hinter dem heutigen Verfall von Alexandria Troas steht nicht nur die Zeit, sondern auch Menschenhand. Nach der Aufgabe der Stadt hieß sie in osmanischer Zeit Eski Stambul, „Alt-Istanbul“, und ihre Ruinen dienten jahrhundertelang als Quelle für Steine und Säulen. Einigen Quellen zufolge ließ Mehmed IV. von hier Säulen für die Yeni-Valide-Moschee in Istanbul holen.</p><p class="text-stone-300 leading-relaxed">Dieser Raubbau erklärt, warum eine Stadt mit einem so großen Bestand an Gebäuden heute durch einen Thermenbogen und verstreute Fundamente vertreten wird. Das Grabungsteam setzt die erhaltenen Teile jetzt durch Konservierung und Dokumentation wieder zusammen.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Eski Stambul</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">In osmanischer Zeit hieß die Stadt „Alt-Istanbul“, ein Name, der zeigt, dass man die Ruinen als Steinquelle für Istanbul kannte.</p>
@@ -396,11 +416,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Stadt von Alexanders General</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Geschichte von Alexandria Troas beginnt in den Kriegen, in denen die Generäle Alexanders sein Reich untereinander aufteilten. Einer von ihnen, Antigonos, ersetzte um 310 v. Chr. ein kleines Dorf an der Ägäisküste durch eine neue Stadt, versammelte dort die Bewohner der umliegenden Siedlungen und nannte sie Antigoneia. Als sein Rivale Lysimachos die Stadt einnahm, änderte er ihren Namen und taufte sie auf den Namen Alexanders des Großen um.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In römischer Zeit erreichte die Stadt eine solche Blüte, dass antike Quellen berichten, Kaiser Konstantin habe erwogen, sie zu seiner neuen Hauptstadt zu machen. Ein Hafen, der die Meerenge beherrschte, und eine weite Ebene sprachen stark dafür; am Ende aber wählte der Kaiser Byzantion, und der Lauf der Weltgeschichte führte durch eine andere Stadt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Als „die Stadt, die fast Hauptstadt wurde“ in Erinnerung geblieben, trägt Troas heute die Spuren dieser „Hauptstadt, die es nie wurde“ in den Bögen seiner Therme, seinem Hafen und den durch die Grabungen freigelegten Straßen.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Die Geschichte von Alexandria Troas beginnt in den Kriegen, in denen die Generäle Alexanders sein Reich untereinander aufteilten. Einer von ihnen, Antigonos, ersetzte um 310 v. Chr. ein kleines Dorf an der Ägäisküste durch eine neue Stadt, versammelte dort die Bewohner der umliegenden Siedlungen und nannte sie Antigoneia. Als sein Rivale Lysimachos die Stadt einnahm, änderte er ihren Namen und taufte sie auf den Namen Alexanders des Großen um.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">In römischer Zeit erreichte die Stadt eine solche Blüte, dass antike Quellen berichten, Kaiser Konstantin habe erwogen, sie zu seiner neuen Hauptstadt zu machen. Ein Hafen, der die Meerenge beherrschte, und eine weite Ebene sprachen stark dafür; am Ende aber wählte der Kaiser Byzantion, und der Lauf der Weltgeschichte führte durch eine andere Stadt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Als „die Stadt, die fast Hauptstadt wurde“ in Erinnerung geblieben, trägt Troas heute die Spuren dieser „Hauptstadt, die es nie wurde“ in den Bögen seiner Therme, seinem Hafen und den durch die Grabungen freigelegten Straßen.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Antigonos I.</h3>
@@ -417,7 +438,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl amtlicher Seiten, Grabungsberichte und Presseberichte zu Alexandria Troas; die meisten sind auf Türkisch oder Englisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/5574223" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Grabungsbericht</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Alexandria Troas Antik Kenti 2024 Yılı Çalışmaları</h3>
@@ -522,10 +543,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Geyikli (Fähre nach Bozcaada)</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ezine</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gülpınar (Smintheion)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Behramkale (Assos)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Çanakkale</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Çanakkale</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 10 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Troas + Bozcaada</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbringen Sie den Vormittag in Alexandria Troas; nehmen Sie am Nachmittag die Fähre von Geyikli nach Bozcaada und erleben Sie den Sonnenuntergang auf der Insel. Prüfen Sie den Fahrplan der Fähre vorab.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Troas + Smintheion + Assos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie nach Troas den Tempel des Apollon Smintheus in Gülpınar und das kleine Museum dort. Beenden Sie den Tag in Behramkale (Assos) neben dem Athenatempel.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Von Ezine fahren Minibusse zum Dorf Dalyan. Mit dem Auto nimmt man von Çanakkale oder İzmir die D550 bis Ezine und biegt dann Richtung Geyikli und Dalyan ab.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Die Sommernachmittage sind sehr heiß, kommen Sie daher früh am Morgen oder am späten Nachmittag. Die Stätte ist weitläufig; tragen Sie Schuhe mit gutem Profil. Betreten Sie keine Grabungsbereiche oder abgesperrten Zonen.</p></div>
         </div>
@@ -610,6 +631,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -617,7 +642,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

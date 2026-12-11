@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アマスヤ城", "description": "ハルシェナ山のアマスヤ城。ポントス王からオスマン朝までの歴史、乙女の宮殿、岩のトンネル、王の岩窟墓、見学のヒントを紹介します。", "url": "https://anatoliaguides.com/ja/amasya-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kral_Kaya_Mezarlar%C4%B1%2C_Amasya.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Amasya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.65, "longitude": 35.83}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "アマスヤ城の入場料はいくらですか。", "acceptedAnswer": {"@type": "Answer", "text": "現在の料金は公式の情報源で確認できませんでした。出発前に Turkish Museums のウェブサイト（turkishmuseums.com）でご確認ください。城と岩窟墓はミュゼカードの対象と報告されています。"}}, {"@type": "Question", "name": "アマスヤ城はいつ建てられましたか。", "acceptedAnswer": {"@type": "Answer", "text": "正確な創建年代は不明です。資料によって、ポントス王ミトリダテス、またはカルサンやハルサナという名の支配者のものとされています。内城はヘレニズム時代のものと考えられ、城はのちの世紀に何度も修復されました。"}}, {"@type": "Question", "name": "乙女の宮殿とは何ですか。", "acceptedAnswer": {"@type": "Answer", "text": "乙女の宮殿（クズラル・サライ）は、ハルシェナ山の城のテラスにある宮殿の建物です。外壁は石造、内部は煉瓦と木材で、小部屋、貯水槽、井戸があります。城の発掘の二つの主要な区域の一つです。"}}, {"@type": "Question", "name": "岩窟墓は城のどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "王墓は、イェシルウルマク渓谷に面した城の南斜面の、急な石灰岩の断崖に刻まれています。町の中心や川岸から容易に見え、岩を削った小道と階段が墓へ続いています。"}}, {"@type": "Question", "name": "城の見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "上の城へ登り、乙女の宮殿と墓を見るには、2〜3時間で十分です。町のほかの場所も見たい場合は、アマスヤに一日を充ててください。"}}, {"@type": "Question", "name": "アマスヤ城はユネスコ世界遺産ですか。", "acceptedAnswer": {"@type": "Answer", "text": "まだです。ハルシェナ山とポントス王の岩窟墓は、2015年4月13日にユネスコ世界遺産の暫定リストに記載されました。正式な登録に向けた手続きが進められています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">城の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">三段構えの城塞都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">アマスヤ城は一つの建物ではなく、山腹に段状に連なる三つの区画からなります。頂上にあるのは上の城（ハルシェナ城とも呼ばれます）、中ほどには乙女の宮殿（クズラル・サライ）のテラスがあり、イェシルウルマク沿いの最下部は下の城で、今はオスマン時代の家々、浴場、モスクが残るハトゥニイェ地区です。城の正確な創建年代は不明で、資料によってポントス王ミトリダテスのものとも、カルサンやハルサナという名の支配者のものともされています。</p>
-        <p class="text-slateink leading-relaxed ">ポントス王の都としてアマスヤは古代世界の大都市の一つであり、城を囲む断崖には、その時代に王墓が刻まれました。城はペルシア、ローマ、ビザンツの攻撃を受けて、何度も破壊と再建を繰り返しました。1075年にこの地方を征服したトルコ人は城を大規模に修復し、セルジューク朝、エレトナ朝、オスマン朝のもとで、モスク、マドラサ、浴場、牢獄が加えられました。18世紀には軍事上の重要性を失い、徐々に放棄されていきました。</p>
-        <p class="text-slateink leading-relaxed ">2009年からエミネ・ナザ・デンメズ教授が率いる体系的な発掘により、上の城と乙女の宮殿で、四つの異なる時代の建築とテラスが明らかになりました。城が単なる防御施設ではなく、何世紀にもわたって姿を変えた集落であったことがわかります。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">アマスヤ城は一つの建物ではなく、山腹に段状に連なる三つの区画からなります。頂上にあるのは上の城（ハルシェナ城とも呼ばれます）、中ほどには乙女の宮殿（クズラル・サライ）のテラスがあり、イェシルウルマク沿いの最下部は下の城で、今はオスマン時代の家々、浴場、モスクが残るハトゥニイェ地区です。城の正確な創建年代は不明で、資料によってポントス王ミトリダテスのものとも、カルサンやハルサナという名の支配者のものともされています。</p>
+        <p class="text-slateink leading-relaxed  ">ポントス王の都としてアマスヤは古代世界の大都市の一つであり、城を囲む断崖には、その時代に王墓が刻まれました。城はペルシア、ローマ、ビザンツの攻撃を受けて、何度も破壊と再建を繰り返しました。1075年にこの地方を征服したトルコ人は城を大規模に修復し、セルジューク朝、エレトナ朝、オスマン朝のもとで、モスク、マドラサ、浴場、牢獄が加えられました。18世紀には軍事上の重要性を失い、徐々に放棄されていきました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">2009年からエミネ・ナザ・デンメズ教授が率いる体系的な発掘により、上の城と乙女の宮殿で、四つの異なる時代の建築とテラスが明らかになりました。城が単なる防御施設ではなく、何世紀にもわたって姿を変えた集落であったことがわかります。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="antik" class="filter-btn">ポントスと古代</button><button type="button" data-val="turk" class="filter-btn">トルコ時代</button><button type="button" data-val="bugun" class="filter-btn">調査と保存</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ポントス時代</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">王たちの都</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="kale" class="filter-btn">城と宮殿</button><button type="button" data-val="mezar" class="filter-btn">岩窟墓</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yukari-kale" data-group="kale" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -380,6 +398,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -391,7 +411,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">城に埋もれた記憶</h2>
         <p class="text-stone-300 leading-relaxed">2009年にアマスヤ城で始まった体系的な発掘は、地表の城壁だけでなく、四つの異なる時代にまたがる集落の歴史をたどっています。上の城と乙女の宮殿での作業により、建築の遺構とテラスの構造が明らかになりました。</p><p class="text-stone-300 leading-relaxed">地面を掘らずに地下を画像化する磁気探査と地中レーダー（GPR）調査から、乙女の宮殿、内城、モスク周辺に、未発掘の建造物があることがわかりました。発掘で見つかったマムルーク朝の金貨は、アマスヤと遠い地域とのつながりを示す興味深い出土品の一つです。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">一つの丘に四つの時代</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">発掘により、同じ丘から四つの異なる時代の建築とテラスが明らかになりました。</p>
@@ -411,11 +431,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">世界を描いた人</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">古代世界の偉大な地理学者ストラボンは、アマスヤで生まれました。彼の『地誌』は全17巻に及びます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">土地の言い伝えによれば、あるときストラボンは一人の農夫と話し込みました。農夫は言いました。「わたしはこの町から出たことがありません。」ストラボンは驚きました。農夫は笑って答えました。「世界のことは、あなたの本で学んだのです。」</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">没後何世紀を経ても、ストラボンは、世界のどこに何があるのかを人々に伝え続けているのです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">古代世界の偉大な地理学者ストラボンは、アマスヤで生まれました。彼の『地誌』は全17巻に及びます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">土地の言い伝えによれば、あるときストラボンは一人の農夫と話し込みました。農夫は言いました。「わたしはこの町から出たことがありません。」ストラボンは驚きました。農夫は笑って答えました。「世界のことは、あなたの本で学んだのです。」</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">没後何世紀を経ても、ストラボンは、世界のどこに何があるのかを人々に伝え続けているのです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_strabon_on92x8" alt="ストラボン" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">ストラボン</h3>
@@ -437,7 +458,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">城とその周辺についての、公式ページ、発掘の刊行物、古代の文献から選んだ資料です。要約はあくまで目安です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://amasya.ktb.gov.tr/EN-259004/amasya-castle.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式情報</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Amasya Castle</h3>
@@ -548,10 +569,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アマスヤ（町の中心）</td><td class="px-5 py-2.5 text-slateink">約1 km</td><td class="px-5 py-2.5 text-slateink">徒歩約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">メルジフォン（空港）</td><td class="px-5 py-2.5 text-slateink">約50 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">トカト</td><td class="px-5 py-2.5 text-slateink">約125 km</td><td class="px-5 py-2.5 text-slateink">約1.5時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チョルム</td><td class="px-5 py-2.5 text-slateink">約100 km</td><td class="px-5 py-2.5 text-slateink">約1.5時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">サムスン</td><td class="px-5 py-2.5 text-slateink">約130 km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">城＋岩窟墓</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ハトゥニイェのオスマン時代の家々のあいだを斜面に沿って登り、まず岩窟墓を訪れてから、乙女の宮殿と上の城へ向かいます。夕方には、川岸からライトアップされた墓を眺められます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">城＋ヤルブユ家屋</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前に城へ登り、午後はイェシルウルマク沿いのヤルブユ家屋とハゼランラル邸で過ごします。川沿いの散歩で一日を締めくくります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アマスヤへは、メルジフォン空港、サムスン、トカトを経由して道路で行きます。町の中心から城へは徒歩で向かいます。城の斜面の登り道は急で、階段があります。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">歩きやすく滑りにくい靴を履き、夏は水を持参してください。早朝は涼しく静かです。岩場では、お子さまにご注意ください。</p></div>
         </div>
@@ -636,6 +657,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -643,7 +668,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

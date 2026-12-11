@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Karkamış (Carchemish)", "description": "Carchemish in Gaziantep: a Hittite viceroyalty and Late Hittite kingdom on the Euphrates, reliefs, the battle of 605 BC, excavation history and visitor information.", "url": "https://anatoliaguides.com/en/karkamis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrates_from_The_Mound_of_Carchemish._Accidents_of_an_antiquary%27s_life._1910.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Gaziantep", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.8296, "longitude": 38.0165}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Carchemish?", "acceptedAnswer": {"@type": "Answer", "text": "In the Karkamış district of Gaziantep, on the west bank of the Euphrates at the Syrian border, about 73 km from Gaziantep city centre."}}, {"@type": "Question", "name": "Is Carchemish open to visitors?", "acceptedAnswer": {"@type": "Answer", "text": "It has been reported open as an archaeopark since 2019, but the site is inside a military zone on the border and conditions may change. Check the current situation with the Gaziantep Governorate or Metropolitan Municipality before you go."}}, {"@type": "Question", "name": "Is there an entry fee?", "acceptedAnswer": {"@type": "Answer", "text": "The press has reported free entry since 2019; confirm the current situation with an official source."}}, {"@type": "Question", "name": "Where are Carchemish’s reliefs?", "acceptedAnswer": {"@type": "Answer", "text": "Most are in the Museum of Anatolian Civilizations in Ankara; the Late Hittite section of the Gaziantep Archaeology Museum also displays Carchemish finds. Some pieces are in the British Museum."}}, {"@type": "Question", "name": "What happened at Carchemish in 605 BC?", "acceptedAnswer": {"@type": "Answer", "text": "The Babylonian king Nebuchadnezzar II defeated the Egyptian army here and drove it from the region. The victory changed the balance of power in the Near East."}}, {"@type": "Question", "name": "What did T. E. Lawrence do at Carchemish?", "acceptedAnswer": {"@type": "Answer", "text": "Between 1911 and 1914 Lawrence took part in the British Museum excavation team alongside D. G. Hogarth and Leonard Woolley."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A halt for those who crossed the Euphrates</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Carchemish lies on the west bank of the Euphrates, in the Karkamış district of Gaziantep. Because it commanded one of the main river crossings linking Anatolia with Mesopotamia and Syria, the city stayed important for thousands of years. According to Britannica, settlement here goes back to the Neolithic, and the city is named in the Mari letters of the 18th century BC.</p>
-        <p class="text-slateink leading-relaxed ">In the mid-14th century BC, after bringing Syria under Hittite control, Suppiluliuma I installed his son Piyassili (Šarri-Kušuh) as king of Carchemish, and the city became the empire’s administrative centre in the south. When the empire collapsed, Luwian-speaking kings who carried on the Hittite legacy kept Carchemish alive as an independent kingdom. The carved walls and hieroglyphic inscriptions of this period are among the finest examples of Late Hittite art today.</p>
-        <p class="text-slateink leading-relaxed ">In 717 BC Sargon II took the city and made it an Assyrian province. About 110 years later, in 605 BC, the Babylonian king Nebuchadnezzar II changed the balance of power in the region with his victory over the Egyptian army here. The ancient city now spreads across both sides of the border; the part in Türkiye includes the acropolis and the inner town.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Carchemish lies on the west bank of the Euphrates, in the Karkamış district of Gaziantep. Because it commanded one of the main river crossings linking Anatolia with Mesopotamia and Syria, the city stayed important for thousands of years. According to Britannica, settlement here goes back to the Neolithic, and the city is named in the Mari letters of the 18th century BC.</p>
+        <p class="text-slateink leading-relaxed  ">In the mid-14th century BC, after bringing Syria under Hittite control, Suppiluliuma I installed his son Piyassili (Šarri-Kušuh) as king of Carchemish, and the city became the empire’s administrative centre in the south. When the empire collapsed, Luwian-speaking kings who carried on the Hittite legacy kept Carchemish alive as an independent kingdom. The carved walls and hieroglyphic inscriptions of this period are among the finest examples of Late Hittite art today.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In 717 BC Sargon II took the city and made it an Assyrian province. About 110 years later, in 605 BC, the Babylonian king Nebuchadnezzar II changed the balance of power in the region with his victory over the Egyptian army here. The ancient city now spreads across both sides of the border; the part in Türkiye includes the acropolis and the inner town.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="ancient" class="filter-btn">Antiquity</button><button type="button" data-val="research" class="filter-btn">Excavation and Protection</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">18th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">First mention in writing</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="ceremonial" class="filter-btn">Palace Area and Ceremonial Route</button><button type="button" data-val="sculpture" class="filter-btn">Reliefs and the Goddess</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-katuwa-sarayi" data-group="ceremonial" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A kingdom written in stone: the reliefs and Anatolian hieroglyphs</h2>
         <p class="text-stone-300 leading-relaxed">What makes Carchemish unique to scholars is the abundance of stone reliefs and hieroglyphic inscriptions. Showing kings, gods, soldiers and processions, these reliefs reveal how Late Hittite art blended with Assyrian and Aramaean influences.</p><p class="text-stone-300 leading-relaxed">The city stands out not only for Anatolian hieroglyphs but also for a monumental Late Hittite cuneiform inscription that has come to light in the excavations. A significant part of the finds is now in the museums of Ankara, Gaziantep and Istanbul, and the British Museum also holds pieces from Carchemish.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Anatolian hieroglyphs</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Luwian hieroglyphic inscriptions beside the reliefs record the history of the kings and the kingdom.</p>
@@ -327,7 +345,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection from the excavation team’s publications and general reference works; the summaries are introductory only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://doi.org/10.12878/orientlab3" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Exhibition Catalogue</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Karkemish of the Hittites on the Euphrates: New Discoveries and New Acquisitions</h3>
@@ -432,10 +450,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gaziantep city centre</td><td class="px-5 py-2.5 text-slateink">~73 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gaziantep Airport (GZT)</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nizip</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Birecik</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa</td><td class="px-5 py-2.5 text-slateink">~140 km</td><td class="px-5 py-2.5 text-slateink">~2 hrs</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Carchemish + Gaziantep Archaeology Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the ancient city in the morning, and in the afternoon see the Carchemish finds in the Late Hittite section of the Gaziantep Archaeology Museum. That way you connect the remains on site with the objects in the museum.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Gaziantep’s ancient cities</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Combine Carchemish with nearby sites such as Zeugma, Rumkale and Dülük to follow the region’s history from the Hittites to Rome in two or three days. Check the hours of each stop separately.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There may be buses and minibuses from Gaziantep to Karkamış; ask about current services in advance. A taxi or your own car is the most practical way to get there. Carry your ID, as there may be checkpoints in the border area.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Because of the military zone there may be restrictions on access and photography; follow the instructions of officials and signs. It gets very hot in summer, and spring and autumn are the best seasons.</p></div>
         </div>
@@ -520,6 +538,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -527,7 +549,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

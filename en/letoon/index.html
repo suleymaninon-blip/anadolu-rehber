@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Letoon", "description": "Letoon guide: the temples of Leto, Apollo and Artemis, the nymphaeum, the trilingual inscription, current ticket prices, hours and a combined route with Xanthos.", "url": "https://anatoliaguides.com/en/letoon/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Letoon_Temple_Area_2019.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.33, "longitude": 29.28}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Letoon?", "acceptedAnswer": {"@type": "Answer", "text": "In Kumluova village in Seydikemer district of Muğla Province, about 4 km south of Xanthos. It is reached by a short road branching off the Fethiye–Kaş highway."}}, {"@type": "Question", "name": "How much is the entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Ministry's portal, adults pay 200 TL if Turkish citizens and 3 € if foreign visitors. Prices and hours can change, so check the official site before you go."}}, {"@type": "Question", "name": "What is there to see at Letoon?", "acceptedAnswer": {"@type": "Answer", "text": "Three adjacent temples (Leto, Artemis, Apollo), the flooded nymphaeum, the Hellenistic theatre and remains of the Byzantine basilica. The trilingual inscription is in the Fethiye Museum."}}, {"@type": "Question", "name": "Why is the trilingual inscription important?", "acceptedAnswer": {"@type": "Answer", "text": "The stele, written in Lycian, Greek and Aramaic, helped scholars understand Lycian. Its Aramaic text dates it to 358 BC and mentions the satrapy of Pixodaros."}}, {"@type": "Question", "name": "Are Letoon and Xanthos the same place?", "acceptedAnswer": {"@type": "Answer", "text": "No. Xanthos was Lycia's capital, while Letoon is its sanctuary about 4 km away. UNESCO lists them as one property, but they are separate sites."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "Letoon is small; 1–1.5 hours is enough. Allow half a day together with Xanthos."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE SANCTUARY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Not a city, but a place of pilgrimage</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Letoon lies on the bank of the Xanthos river about 4 km south of Xanthos, amid the fields of today&#39;s Kumluova village. It never became a fully inhabited town; instead it served as the religious centre of Xanthos and the Lycian League. Finds go back to the seventh century BC, so the sanctuary is older than Greek influence in Lycia.</p>
-        <p class="text-slateink leading-relaxed ">The cult centred on Leto and her twin children Apollo and Artemis. In the Hellenistic period a local mother goddess and her children were identified with this triad, and research at Letoon suggests that all three temples were built over older Anatolian cult places. Lycian rulers set up inscribed statue bases here and proclaimed decisions here, and the inscriptions found here became some of the most important sources for the Lycian language.</p>
-        <p class="text-slateink leading-relaxed ">Letoon continued under Rome, later became Christian, and a church was built with stones from the temples. The site was abandoned after the seventh century. French excavations have been under way since 1962; the Temple of Leto has been re-erected from its original pieces, but because the water table is high much of the site is still surrounded by water.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Letoon lies on the bank of the Xanthos river about 4 km south of Xanthos, amid the fields of today&#39;s Kumluova village. It never became a fully inhabited town; instead it served as the religious centre of Xanthos and the Lycian League. Finds go back to the seventh century BC, so the sanctuary is older than Greek influence in Lycia.</p>
+        <p class="text-slateink leading-relaxed  ">The cult centred on Leto and her twin children Apollo and Artemis. In the Hellenistic period a local mother goddess and her children were identified with this triad, and research at Letoon suggests that all three temples were built over older Anatolian cult places. Lycian rulers set up inscribed statue bases here and proclaimed decisions here, and the inscriptions found here became some of the most important sources for the Lycian language.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Letoon continued under Rome, later became Christian, and a church was built with stones from the temples. The site was abandoned after the seventh century. French excavations have been under way since 1962; the Temple of Leto has been re-erected from its original pieces, but because the water table is high much of the site is still surrounded by water.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Archaic &amp; Classical</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">First traces of cult</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Temples &amp; Cult</button><button type="button" data-val="civic" class="filter-btn">Surrounding Buildings</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinaklar" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Letoon_Temple_area_5338.jpg?width=1920" data-cap="Temples of Leto, Artemis and Apollo" aria-label="Enlarge photo: Temples of Leto, Artemis and Apollo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Letoon_Temple_area_5338.jpg?width=800" alt="Temples of Leto, Artemis and Apollo" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A goddess&#39;s cult founded at a spring</h2>
         <p class="text-stone-300 leading-relaxed">The story of Letoon is the story of a water source. Leto is said to have wished to drink in Lycia; the sanctuary grew around this spring, and the nymphaeum monumentalised it. Even today the water table often floods the site: the water visitors see is not just scenery but a continuation of the reason for its holiness.</p><p class="text-stone-300 leading-relaxed">According to the French scholar Christian Le Roy, the sanctuary is where the Lycians kept up their ties to memory and the past: the foundation of an older Lycian chapel was found in the cella of the Apollo temple, and a natural rock under the Artemis chapel. The new temples seem to have preserved older cult places rather than covering them.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Spring and nymphaeum</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The sacred water embodies the link with the myth of Leto, and much of the site is still surrounded by water.</p>
@@ -401,7 +421,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Villagers Who Became Frogs</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Leto was pregnant by Zeus and carried his twins. Out of jealousy, Hera had commanded that no land should give her shelter. Wandering in exile, Leto came to Lycia.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Exhausted with thirst, she wanted to drink at a pond; but the villagers working there drove her away, stirred up the water and would not let her drink. Angry, Leto wished that they should live in that pond forever, and the villagers turned into frogs.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Leto gave birth to the twins Apollo and Artemis on Delos, and the Lycians adopted her and her children as their national gods. Today, when frogs croak in Letoon&#39;s flooded nymphaeum, local tradition connects them with the story of those villagers.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Leto was pregnant by Zeus and carried his twins. Out of jealousy, Hera had commanded that no land should give her shelter. Wandering in exile, Leto came to Lycia.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Exhausted with thirst, she wanted to drink at a pond; but the villagers working there drove her away, stirred up the water and would not let her drink. Angry, Leto wished that they should live in that pond forever, and the villagers turned into frogs.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Leto gave birth to the twins Apollo and Artemis on Delos, and the Lycians adopted her and her children as their national gods. Today, when frogs croak in Letoon&#39;s flooded nymphaeum, local tradition connects them with the story of those villagers.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -412,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">UNESCO and ICOMOS documents, excavation reports, scholarly work and official visitor information on Letoon; most are in English or French.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/484" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Xanthos-Letoon</h3>
@@ -523,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Xanthos</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kumluova village</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~15 min walk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Patara</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kalkan</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Airport</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Letoon + Xanthos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Xanthos&#39;s tomb monuments and theatre first, then continue to Letoon in the afternoon. The light on the temples and the nymphaeum is usually best later in the day.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Letoon + Patara</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After Letoon, head to Patara for the ancient city, the Lycian League&#39;s assembly building and the long beach. You can end the day watching the sunset from the shore.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">A car is the easiest way. By public transport, minibuses from Fethiye to Kumluova can be used, and the site is a walk from the village. You can also go from Xanthos at Kınık to Letoon by taxi.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In winter and spring the water table is high and the temple floors may be flooded, so waterproof shoes help. There is no shade in summer, so bring water and a hat.</p></div>
         </div>
@@ -611,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -618,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

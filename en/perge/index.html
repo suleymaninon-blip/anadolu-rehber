@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Perge", "description": "Guide to ancient Perge near Antalya: Hellenistic gate towers, colonnaded street, stadium and agora, plus history, entrance fees, opening hours and transport.", "url": "https://anatoliaguides.com/en/perge/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Colonnade%2C_Perge_01.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.96, "longitude": 30.85}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Perge?", "acceptedAnswer": {"@type": "Answer", "text": "In the Aksu district of Antalya, about 17–18 km east of the city centre and roughly 15 minutes from Antalya Airport."}}, {"@type": "Question", "name": "How much is the entrance fee? Is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Turkish citizens can enter with a MüzeKart. The ticket for foreign visitors is €11 (€12 from 1 April 2027); the Museum Pass The Mediterranean is also valid."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "2–2.5 hours is enough for the main monuments. Allow 3 hours if you want to climb the acropolis and explore the stadium in detail."}}, {"@type": "Question", "name": "Where are the statues?", "acceptedAnswer": {"@type": "Answer", "text": "Most of the statues from Perge are displayed in the Antalya Museum. On site you will see relief-carved columns and architectural pieces; for the original sculpture, visit the museum."}}, {"@type": "Question", "name": "Is the theatre open?", "acceptedAnswer": {"@type": "Answer", "text": "The theatre has been under restoration for years and is sometimes closed. Ask about its current status before or at the entrance."}}, {"@type": "Question", "name": "Is Perge a UNESCO site?", "acceptedAnswer": {"@type": "Answer", "text": "Perge has been on UNESCO's World Heritage Tentative List since 2009 but has not yet been inscribed on the main list."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city of a river and a woman</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Perge is far older than its marble suggests. Pottery from the acropolis hill goes back to the Early Bronze Age, and the city of &#39;Parha&#39; named on a bronze tablet found at the Hittite capital Hattusa in 1986 is thought to be Perge. Greek tradition, for its part, credited the founding to heroes returning from the Trojan War.</p>
-        <p class="text-slateink leading-relaxed ">The Kestros was the city&#39;s lifeline. Strabo records that small ships could sail up the river all the way to Perge, and that on a height nearby stood the temple of Artemis of Perge, whose festival was held every year. When Alexander the Great reached the region in 333 BC, Perge did not resist; ancient writers say its people even guided his army. The gate with its two round towers that still stands today belongs to the city&#39;s first great age, under the Hellenistic kings.</p>
-        <p class="text-slateink leading-relaxed ">Perge&#39;s golden age came with the Roman peace. In the 2nd century AD its greatest benefactor, Plancia Magna, turned the courtyard behind the Hellenistic gate into a monumental entrance lined with statues, while the theatre, stadium, baths and grand fountains rose around it. The city also has a place in Christian history: according to the Acts of the Apostles, Paul and Barnabas passed through on their first journey. Perge was slowly abandoned in the Middle Ages, and because no later town grew on top of it, it survives remarkably intact, with hundreds of statues recovered.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Perge is far older than its marble suggests. Pottery from the acropolis hill goes back to the Early Bronze Age, and the city of &#39;Parha&#39; named on a bronze tablet found at the Hittite capital Hattusa in 1986 is thought to be Perge. Greek tradition, for its part, credited the founding to heroes returning from the Trojan War.</p>
+        <p class="text-slateink leading-relaxed  ">The Kestros was the city&#39;s lifeline. Strabo records that small ships could sail up the river all the way to Perge, and that on a height nearby stood the temple of Artemis of Perge, whose festival was held every year. When Alexander the Great reached the region in 333 BC, Perge did not resist; ancient writers say its people even guided his army. The gate with its two round towers that still stands today belongs to the city&#39;s first great age, under the Hellenistic kings.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Perge&#39;s golden age came with the Roman peace. In the 2nd century AD its greatest benefactor, Plancia Magna, turned the courtyard behind the Hellenistic gate into a monumental entrance lined with statues, while the theatre, stadium, baths and grand fountains rose around it. The city also has a place in Christian history: according to the Acts of the Apostles, Paul and Barnabas passed through on their first journey. Perge was slowly abandoned in the Middle Ages, and because no later town grew on top of it, it survives remarkably intact, with hundreds of statues recovered.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Early Period</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">13th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Parha on a Hittite tablet</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="gates" class="filter-btn">Gates &amp; Street</button><button type="button" data-val="civic" class="filter-btn">Civic</button><button type="button" data-val="spectacle" class="filter-btn">Spectacle</button><button type="button" data-val="sacred" class="filter-btn">Sacred</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kapilar" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Hellenistic_Tower_%28Perge%29.jpg?width=1920" data-cap="Hellenistic Gate and Plancia Magna&#39;s Courtyard" aria-label="Enlarge photo: Hellenistic Gate and Plancia Magna&#39;s Courtyard"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hellenistic_Tower_%28Perge%29.jpg?width=800" alt="Hellenistic Gate and Plancia Magna&#39;s Courtyard" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -396,6 +414,8 @@
           <a href="#m-cadde" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -407,7 +427,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Plancia Magna: the woman who reshaped a city</h2>
         <p class="text-stone-300 leading-relaxed">Perhaps no one shaped Roman Perge as much as Plancia Magna. Daughter of the governor Marcus Plancius Varus, she was a priestess of Artemis, held one of the city&#39;s highest civic offices and was its most generous patron. In the early 2nd century AD she had the courtyard behind the Hellenistic gate clad in marble, filled its niches with statues and crowned the entrance with a ceremonial gateway.</p><p class="text-stone-300 leading-relaxed">Visitors entering the courtyard walked between statues of Perge&#39;s legendary founders and of the imperial family, and felt how ancient the city was. The statues the council raised in her honour and the inscriptions that name her are among the strongest examples of how visible a woman could be in Roman public life.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">A courtyard of statues</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Its niches held the founders, remembered as heroes returning from the Trojan War.</p>
@@ -427,11 +447,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Alexander&#39;s Key</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Legend has it that Perge was one of the first cities to open its gates willingly to Alexander the Great on his Anatolian campaign. The gatekeepers held out the keys of the city to the young king.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Alexander rode in; he did not plunder the city or harm its people. The Pergaeans never forgot the kindness and raised a splendid monument in his name.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">On festival days 15,000 people gathered in the theatre, where excitement, prayer, music and the smell of sacrificial meat filled the air.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Legend has it that Perge was one of the first cities to open its gates willingly to Alexander the Great on his Anatolian campaign. The gatekeepers held out the keys of the city to the young king.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Alexander rode in; he did not plunder the city or harm its people. The Pergaeans never forgot the kindness and raised a splendid monument in his name.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">On festival days 15,000 people gathered in the theatre, where excitement, prayer, music and the smell of sacrificial meat filled the air.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Apollonius of Perga</h3>
@@ -448,7 +469,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official records, excavation reports and ancient texts on Perge.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5411" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Archaeological Site of Perge</h3>
@@ -559,10 +580,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aksu centre</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Airport</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Antalya (Kaleiçi)</td><td class="px-5 py-2.5 text-slateink">~18 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aspendos</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Side</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Perge + Antalya Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Explore Perge in the cool of the morning, then head to the Perge halls of the Antalya Museum in the afternoon to see the statues found here. End the day at Hadrian&#39;s Gate in Kaleiçi.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A Pamphylian day: Perge + Aspendos + Side</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start at Perge and continue east to the theatre of Aspendos. Reach Side by late afternoon and watch the sunset at the Temple of Apollo.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Municipal buses and the tram line connect central Antalya with Aksu; from there walk or take a taxi to the site. Check the Antalya Metropolitan Municipality transport pages for current lines and stops.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Summer temperatures can exceed 40 °C and there is almost no shade; arrive at opening time with a hat and plenty of water. Don&#39;t skip the Antalya Museum if you want to see the original statues.</p></div>
         </div>
@@ -647,6 +668,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -654,7 +679,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Amasya Castle", "description": "Amasya Castle on Mount Harşena: its history from the Pontic kings to the Ottomans, the Maidens' Palace, rock tunnel, royal rock tombs and visiting tips.", "url": "https://anatoliaguides.com/en/amasya-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kral_Kaya_Mezarlar%C4%B1%2C_Amasya.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Amasya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.65, "longitude": 35.83}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is the entrance fee for Amasya Castle?", "acceptedAnswer": {"@type": "Answer", "text": "We could not confirm the current fee from an official source. Please check the Turkish Museums website (turkishmuseums.com) before you go; the castle and the Rock Tombs are reported to be covered by the MüzeKart."}}, {"@type": "Question", "name": "When was Amasya Castle built?", "acceptedAnswer": {"@type": "Answer", "text": "Its exact founding date is unknown. Sources attribute it to the Pontic king Mithridates or to rulers named Karsan and Harsana. The inner castle is thought to be Hellenistic, and the castle was repaired many times in later centuries."}}, {"@type": "Question", "name": "What is the Maidens' Palace?", "acceptedAnswer": {"@type": "Answer", "text": "The Maidens' Palace (Kızlar Sarayı) is the palace building on the castle terrace of Mount Harşena. Its exterior is of stone and its interior of brick and timber, with cells, a cistern and wells. It is one of the two main areas of the castle excavations."}}, {"@type": "Question", "name": "Where are the Rock Tombs in relation to the castle?", "acceptedAnswer": {"@type": "Answer", "text": "The royal tombs are carved into steep limestone cliffs on the castle's southern slope, facing the Yeşilırmak valley. They are easy to see from the town centre and the riverbank, and rock-cut paths and stairs lead up to them."}}, {"@type": "Question", "name": "How long should I allow for the castle?", "acceptedAnswer": {"@type": "Answer", "text": "Two to three hours is enough to climb to the Upper Castle and see the Maidens' Palace and the tombs. If you also want to see the rest of the town, give Amasya a full day."}}, {"@type": "Question", "name": "Is the castle a UNESCO World Heritage Site?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Mount Harşena and the Rock Tombs of the Pontic Kings were placed on UNESCO's World Heritage Tentative List on 13 April 2015; the process towards full inscription is ongoing."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CASTLE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A fortress town in three tiers</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Amasya Castle is not a single building but three sections stepping up the mountainside. At the top is the Upper Castle, also called Harşena Castle; in the middle lies the terrace of the Maidens&#39; Palace (Kızlar Sarayı); and at the bottom, along the Yeşilırmak, is the Lower Castle, today the Hatuniye quarter with its Ottoman houses, baths and mosques. The exact date of the castle&#39;s foundation is unknown, and sources credit it variously to the Pontic king Mithridates or to rulers named Karsan and Harsana.</p>
-        <p class="text-slateink leading-relaxed ">As capital of the Pontic kings, Amasya was one of the great cities of the ancient world, and the cliffs around the castle were carved into royal tombs in that period. The castle was destroyed and rebuilt many times under Persian, Roman and Byzantine attacks. The Turks, who took the region in 1075, repaired it extensively, and mosques, madrasas, baths and a prison were added under the Seljuks, the Eretnids and the Ottomans. In the 18th century it lost its military importance and was gradually abandoned.</p>
-        <p class="text-slateink leading-relaxed ">Systematic excavations led by Prof. Dr. Emine Naza Dönmez since 2009 have revealed architecture and terracing from four different periods in the Upper Castle and the Maidens&#39; Palace. They show that the castle was not only a defensive structure but a settlement that changed over the centuries.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Amasya Castle is not a single building but three sections stepping up the mountainside. At the top is the Upper Castle, also called Harşena Castle; in the middle lies the terrace of the Maidens&#39; Palace (Kızlar Sarayı); and at the bottom, along the Yeşilırmak, is the Lower Castle, today the Hatuniye quarter with its Ottoman houses, baths and mosques. The exact date of the castle&#39;s foundation is unknown, and sources credit it variously to the Pontic king Mithridates or to rulers named Karsan and Harsana.</p>
+        <p class="text-slateink leading-relaxed  ">As capital of the Pontic kings, Amasya was one of the great cities of the ancient world, and the cliffs around the castle were carved into royal tombs in that period. The castle was destroyed and rebuilt many times under Persian, Roman and Byzantine attacks. The Turks, who took the region in 1075, repaired it extensively, and mosques, madrasas, baths and a prison were added under the Seljuks, the Eretnids and the Ottomans. In the 18th century it lost its military importance and was gradually abandoned.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Systematic excavations led by Prof. Dr. Emine Naza Dönmez since 2009 have revealed architecture and terracing from four different periods in the Upper Castle and the Maidens&#39; Palace. They show that the castle was not only a defensive structure but a settlement that changed over the centuries.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="antik" class="filter-btn">Pontic &amp; Ancient Period</button><button type="button" data-val="turk" class="filter-btn">Turkish Period</button><button type="button" data-val="bugun" class="filter-btn">Research &amp; Conservation</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Pontic period</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">City of kings</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="kale" class="filter-btn">Castle &amp; Palace</button><button type="button" data-val="mezar" class="filter-btn">Rock Tombs</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yukari-kale" data-group="kale" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -379,6 +397,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -390,7 +410,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The castle&#39;s buried memory</h2>
         <p class="text-stone-300 leading-relaxed">Systematic excavations that began at Amasya Castle in 2009 are tracing not only the ramparts at the surface but also a settlement history reaching across four different periods. Work in the Upper Castle and the Maidens&#39; Palace has uncovered architectural remains and terracing systems.</p><p class="text-stone-300 leading-relaxed">Magnetic and ground-penetrating radar (GPR) surveys, which image the ground without digging, point to unexcavated structures around the Maidens&#39; Palace, the inner castle and the mosque area. Gold Mamluk coins found in the excavations are among the intriguing finds that point to Amasya&#39;s ties with distant regions.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Four periods, one hill</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The excavations have revealed architecture and terracing from four different periods on the same hill.</p>
@@ -410,11 +430,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Man Who Drew the World</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The great geographer of the ancient world, Strabo, was born in Amasya. His Geographika ran to 17 books.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to local lore, Strabo once got talking to a farmer. The farmer said, &#34;I have never left the city.&#34; Strabo was astonished. The farmer laughed and replied, &#34;I learned the world from your books.&#34;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Centuries after his death, Strabo was still telling people what lay where in the world.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The great geographer of the ancient world, Strabo, was born in Amasya. His Geographika ran to 17 books.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to local lore, Strabo once got talking to a farmer. The farmer said, &#34;I have never left the city.&#34; Strabo was astonished. The farmer laughed and replied, &#34;I learned the world from your books.&#34;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Centuries after his death, Strabo was still telling people what lay where in the world.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_strabon_on92x8" alt="Strabo" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Strabo</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official pages, excavation publications and ancient sources on the castle and its surroundings; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://amasya.ktb.gov.tr/EN-259004/amasya-castle.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Information</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Amasya Castle</h3>
@@ -547,10 +568,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Amasya (town centre)</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~10 min on foot</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Merzifon (airport)</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tokat</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çorum</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Samsun</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Castle + Rock Tombs</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Climb the slope through the Ottoman houses of Hatuniye and visit the Rock Tombs first, then the Maidens&#39; Palace and the Upper Castle. In the evening you can watch the lit-up tombs from the riverbank.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Castle + Yalıboyu Houses</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Climb to the castle in the morning, then spend the afternoon at the Yalıboyu Houses along the Yeşilırmak and the Hazeranlar Mansion. Finish the day with a walk by the river.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Amasya is reached by road via Merzifon Airport, Samsun or Tokat. From the town centre you approach the castle on foot; the way up the castle slope is steep and has steps.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Wear comfortable, non-slip shoes and carry water in summer. Early mornings are cooler and quieter; take care with children on the rocky ground.</p></div>
         </div>
@@ -635,6 +656,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -642,7 +667,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

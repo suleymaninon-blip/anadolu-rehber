@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ミュリナ", "description": "アリアアのミュリナ遺跡ガイド。アイオリス人の港湾都市、世界的に有名なテラコッタ像、ネクロポリス、歴史と見学情報を紹介します。", "url": "https://anatoliaguides.com/ja/myrina/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eros_Myrina_Louvre_Myr67.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.845, "longitude": 26.984}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市ミュリナはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "イズミル県アリアア郡、ギュゼルヒサル川が海に注ぐチャンダルル湾の岸にあります。アリアア中心部から約5km、イズミル中心部から約60kmです。"}}, {"@type": "Question", "name": "入場料や開館時間はありますか。", "acceptedAnswer": {"@type": "Answer", "text": "公式の資料には入場料も開館時間も記載されていません。ミュリナは整備された遺跡ではありません。出発前にイズミル博物館局に問い合わせるのが賢明です。"}}, {"@type": "Question", "name": "ミュリナはなぜ有名なのですか。", "acceptedAnswer": {"@type": "Answer", "text": "ネクロポリスから出土した数千点のヘレニズム時代のテラコッタ像のためです。「ミュリナの像」として、ルーヴル、ベルリンのペルガモン博物館、ボストン美術館に展示されています。"}}, {"@type": "Question", "name": "都市には何が残っていますか。", "acceptedAnswer": {"@type": "Answer", "text": "ごくわずかです。当初の素材のまま残る唯一の構造物は港の石材で、陶片、像の破片、フリーズの断片が丘に散らばっています。"}}, {"@type": "Question", "name": "像はどこで見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "ミュリナの像は、ルーヴル、ベルリンのペルガモン博物館、ボストン美術館、ベルガマ考古学博物館で展示されています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">港、川、そして墓地</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ミュリナは、ギュゼルヒサル川（古代のピュティコス川）の三角州にあり、ベリキ（デイルメン）丘とオテキ（カラバサル）丘にはさまれた谷に築かれた港湾都市でした。名前の由来は、創設者ミュリノスとする説と、墓がトロイア平原で示されていたアマゾンのミュリナとする説があります。紀元前5世紀には、アテナイを盟主とするデロス同盟の貢納リストに名が見え、その後はペルシア、アレクサンドロス、ペルガモンの支配を受けました。</p>
-        <p class="text-slateink leading-relaxed ">ミュリナを有名にしたのは、ヘレニズム時代から墓に納められたテラコッタ像です。副葬品として作られたこれらの小像には、神々やエロスだけでなく、劇場へ向かう女性、教師と生徒、子どもたち、戯画的な人物も表されています。この都市は「建造物ではなく像で知られる」と言われ、石造建築の大半は何世紀もの間に運び去られ、近隣の町の建設に使われました。</p>
-        <p class="text-slateink leading-relaxed ">紀元後17年、アナトリア西部を襲った大地震でミュリナも被害を受け、皇帝ティベリウスが再建させて、一時期は「セバストポリス」と呼ばれました。トラヤヌス帝の時代にも地震があり、そのたびに都市は修復されました。キリスト教の広まりとともにエフェソス管区の司教座となりましたが、やがて放棄されました。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ミュリナは、ギュゼルヒサル川（古代のピュティコス川）の三角州にあり、ベリキ（デイルメン）丘とオテキ（カラバサル）丘にはさまれた谷に築かれた港湾都市でした。名前の由来は、創設者ミュリノスとする説と、墓がトロイア平原で示されていたアマゾンのミュリナとする説があります。紀元前5世紀には、アテナイを盟主とするデロス同盟の貢納リストに名が見え、その後はペルシア、アレクサンドロス、ペルガモンの支配を受けました。</p>
+        <p class="text-slateink leading-relaxed  ">ミュリナを有名にしたのは、ヘレニズム時代から墓に納められたテラコッタ像です。副葬品として作られたこれらの小像には、神々やエロスだけでなく、劇場へ向かう女性、教師と生徒、子どもたち、戯画的な人物も表されています。この都市は「建造物ではなく像で知られる」と言われ、石造建築の大半は何世紀もの間に運び去られ、近隣の町の建設に使われました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">紀元後17年、アナトリア西部を襲った大地震でミュリナも被害を受け、皇帝ティベリウスが再建させて、一時期は「セバストポリス」と呼ばれました。トラヤヌス帝の時代にも地震があり、そのたびに都市は修復されました。キリスト教の広まりとともにエフェソス管区の司教座となりましたが、やがて放棄されました。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="archaic" class="filter-btn">アルカイック・クラシック時代</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ・ビザンツ時代</button><button type="button" data-val="modern" class="filter-btn">発見</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">伝承</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">創設伝説</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="city" class="filter-btn">都市</button><button type="button" data-val="necropolis" class="filter-btn">ネクロポリスと像</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-nekropol" data-group="necropolis" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Draped_Eros_Louvre_Myr124bis.jpg?width=1920" data-cap="ミュリナのネクロポリス" aria-label="写真を拡大: ミュリナのネクロポリス"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Draped_Eros_Louvre_Myr124bis.jpg?width=800" alt="ミュリナのネクロポリス" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -280,7 +298,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">副葬品から博物館のケースへ</h2>
         <p class="text-stone-300 leading-relaxed">ミュリナの像は、粘土の小さな彫刻を作る古代の技法、コロプラスティックの最も優れた例に数えられます。実物大の彫像を模したものもあれば、ヘレニズム時代の劇場や日常生活に題材を取ったものもあり、いずれも死者への贈り物として作られました。</p><p class="text-stone-300 leading-relaxed">19世紀にネクロポリスが見つかると、ヨーロッパの古美術市場に像が殺到し、贋作も現れました。現在では、ルーヴル、ベルリンのペルガモン博物館、ボストン美術館、ベルガマ博物館などが、ミュリナの像を展示しています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">ルーヴルのミュリナ・コレクション</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">フランス・アテネ学院による1880〜82年の発掘で出土した像の大半は、ルーヴルに収められました。</p>
@@ -300,7 +318,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">像の名匠</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ミュリナのテラコッタ像は、古代世界で最も人気のあった小さな作品の一つでした。墓に納められた像には、エロス、アフロディテ、アルテミスなどの神々のほか、劇場へ向かう女性、ボール遊びをする子ども、語り合う二人の友人といった日常の場面もありました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">これらの小さな像は、2000年前の写真のようなものでした。型から複製されても、最後の形は一つひとつ手で与えられました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">大量生産か、芸術か。ミュリナでは、その境目はなくなっていました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ミュリナのテラコッタ像は、古代世界で最も人気のあった小さな作品の一つでした。墓に納められた像には、エロス、アフロディテ、アルテミスなどの神々のほか、劇場へ向かう女性、ボール遊びをする子ども、語り合う二人の友人といった日常の場面もありました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">これらの小さな像は、2000年前の写真のようなものでした。型から複製されても、最後の形は一つひとつ手で与えられました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">大量生産か、芸術か。ミュリナでは、その境目はなくなっていました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -311,7 +330,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">古代の文献、発掘報告、ミュリナに関するトルコの学術研究から選んだ資料です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://archive.org/details/terrescuitesetau00pott/terrescuitesetau00pott" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">発掘報告</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Terres cuites et autres antiquités trouvées dans la nécropole de Myrina (Fouilles de l&#39;École française d&#39;Athènes)</h3>
@@ -416,10 +435,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アリアア中心部</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">グリュネイオン（イェニシャクラン）</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">キュメ</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ベルガマ</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル中心部</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">約55分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ミュリナ＋グリュネイオン＋キュメ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アリアア周辺のアイオリス人の3都市を1日で巡ります。ミュリナの丘、イェニシャクランのアポロン聖域があるグリュネイオン、そしてキュメです。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ミュリナ＋ベルガマ博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まずミュリナの斜面に残る断片を見て、次にベルガマ考古学博物館でミュリナの像を見学し、そのあとペルガモンを巡ります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アリアアへはイズミルからイズバン（近郊列車）とバスで行けますが、ミュリナへは車かタクシーが必要です。直通の公共交通はありません。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡は野外の土地なので、夏は早めに出発し、水、帽子、丈夫な靴を持参してください。私有地や工業地帯にご注意いただき、立ち入りが認められた場所にとどまってください。</p></div>
         </div>
@@ -501,6 +520,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -508,7 +531,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

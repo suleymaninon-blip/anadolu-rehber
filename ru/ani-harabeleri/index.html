@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Археологический комплекс Ани", "description": "Ани близ Карса: армянская столица Багратидов, собор, церкви и мечеть Манучихра, а также актуальные цены на вход, часы работы и дорога.", "url": "https://anatoliaguides.com/ru/ani-harabeleri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AniCathedral.JPG?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Kars", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.5069, "longitude": 43.5731}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько стоит вход и действует ли Müzekart?", "acceptedAnswer": {"@type": "Answer", "text": "Иностранные посетители платят 8 €, с 1 апреля 2027 года — 9 € с аудиогидом. Граждане Турции платят 200 TL, Müzekart принимается; граждане Турции младше 18 и старше 65 лет проходят бесплатно."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Ани?", "acceptedAnswer": {"@type": "Answer", "text": "Основной маршрут от Львиных ворот до собора, церкви Тиграна Хоненца и мечети Манучихра занимает 2,5–3 часа. Если вы любите фотографировать или хотите исследовать края ущелий, отведите полдня."}}, {"@type": "Question", "name": "Когда лучше всего посещать Ани?", "acceptedAnswer": {"@type": "Answer", "text": "Самое комфортное время — с конца мая по октябрь, когда степь из зелёной становится золотой. Зимой комплекс остаётся открытым, но снег и мороз затрудняют прогулку — хотя у заснеженного Ани есть своё волшебство."}}, {"@type": "Question", "name": "Когда построен собор Ани?", "acceptedAnswer": {"@type": "Answer", "text": "Архитектор Тердат начал собор в 989 году при Смбате II; обычно его датируют 1001 годом, хотя в некоторых прочтениях надписи называется 1010 год. Поскольку после завоевания 1064 года он стал мечетью, его называют и мечетью Фетхие."}}, {"@type": "Question", "name": "Почему Ани был заброшен?", "acceptedAnswer": {"@type": "Answer", "text": "Единой катастрофы не было: монгольское нашествие 1236 года, великое землетрясение 1319 года и отток торговли с Шёлкового пути опустошали город веками. К XVII веку он был в основном покинут."}}, {"@type": "Question", "name": "Насколько близко Ани от границы с Арменией?", "acceptedAnswer": {"@type": "Answer", "text": "Река Арпачай, протекающая по восточному краю города, образует нынешнюю границу между Турцией и Арменией, и сторожевые башни на другом берегу видны с территории комплекса. Граница закрыта, а спускаться в ущелье запрещено."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город сорока ворот и тысячи и одной церкви</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Ани построен на вулканическом плато, где ущелье Арпачай, сегодня отмечающее границу между Турцией и Арменией, встречается с долиной Бостанлар на западе, так что с трёх сторон территорию защищают обрывы. Поселение здесь существовало ещё в бронзовом веке, но название впервые появляется в V веке как крепость рода Камсараканов. Подлинный расцвет начался в 961 году, когда царь Багратидов Ашот III перенёс сюда столицу из Карса.</p>
-        <p class="text-slateink leading-relaxed ">Двойные стены Смбата II, перенос в 992 году в Ани престола армянского католикоса, а также собор и церкви, возведённые при Гагике I, принесли городу славу «города сорока ворот и тысячи и одной церкви». Расположенный на караванном пути между Кавказом и Анатолией, Ани превратился в многолюдный средневековый город, обогащённый ремёслами и торговлей.</p>
-        <p class="text-slateink leading-relaxed ">В 1045 году город был присоединён Византией, в 1064 году его взял сельджукский султан Алп-Арслан и вскоре передал эмирам Шеддадидов; после 1199 года он вновь расцвёл при Закаридах, вассалах грузинской короны. Монгольское нашествие 1236 года, землетрясение 1319 года и смена торговых путей постепенно опустошили его. Сегодня объектом управляет Управление музеев Карса, и раскопки и консервационные работы продолжаются.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Ани построен на вулканическом плато, где ущелье Арпачай, сегодня отмечающее границу между Турцией и Арменией, встречается с долиной Бостанлар на западе, так что с трёх сторон территорию защищают обрывы. Поселение здесь существовало ещё в бронзовом веке, но название впервые появляется в V веке как крепость рода Камсараканов. Подлинный расцвет начался в 961 году, когда царь Багратидов Ашот III перенёс сюда столицу из Карса.</p>
+        <p class="text-slateink leading-relaxed  ">Двойные стены Смбата II, перенос в 992 году в Ани престола армянского католикоса, а также собор и церкви, возведённые при Гагике I, принесли городу славу «города сорока ворот и тысячи и одной церкви». Расположенный на караванном пути между Кавказом и Анатолией, Ани превратился в многолюдный средневековый город, обогащённый ремёслами и торговлей.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В 1045 году город был присоединён Византией, в 1064 году его взял сельджукский султан Алп-Арслан и вскоре передал эмирам Шеддадидов; после 1199 года он вновь расцвёл при Закаридах, вассалах грузинской короны. Монгольское нашествие 1236 года, землетрясение 1319 года и смена торговых путей постепенно опустошили его. Сегодня объектом управляет Управление музеев Карса, и раскопки и консервационные работы продолжаются.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="bagratid" class="filter-btn">Столица Багратидов</button><button type="button" data-val="medieval" class="filter-btn">Сельджуки, Шеддадиды и Грузия</button><button type="button" data-val="modern" class="filter-btn">Запустение и наши дни</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bagratid" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">961</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Из Карса в Ани</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Церкви</button><button type="button" data-val="islamic" class="filter-btn">Исламские памятники</button><button type="button" data-val="defense" class="filter-btn">Укрепления</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-katedral" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Ani-Cathedral%2C_Ruine.jpeg?width=1920" data-cap="Собор Ани (мечеть Фетхие)" aria-label="Увеличить фото: Собор Ани (мечеть Фетхие)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ani-Cathedral%2C_Ruine.jpeg?width=800" alt="Собор Ани (мечеть Фетхие)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Где культуры встретились в камне</h2>
         <p class="text-stone-300 leading-relaxed">Внося Ани в список Всемирного наследия, ЮНЕСКО подчеркнуло, что город сохраняет образцы почти всех типов зданий, существовавших в регионе в VII–XIII веках. Армянские, грузинские, византийские и исламские строительные традиции переплелись здесь, создав архитектурный язык, который часто называют «школой Ани» и который распространился из Анатолии на Кавказ.</p><p class="text-stone-300 leading-relaxed">Лучше всего об этом рассказывает сам город: стрельчатые арки собора и цветные каменные потолки мечети Манучихра, фрески в грузинском стиле и сельджукские бани — всё это встречается на одной прогулке.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Мастерство Тердата</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Стрельчатые арки и пучковые столбы собора демонстрируют решения, сходные с европейской готикой, но найденные задолго до неё.</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Потерянный город посреди степи</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно преданию, в Средневековье Ани был одним из величайших городов мира, и население его будто бы достигало ста тысяч — не уступая крупнейшим городам Европы. Его называли «городом тысячи и одной церкви».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Потом всё изменилось. Землетрясения, монгольское нашествие и смена торговых путей постепенно превратили Ани в заброшенный город. Дома рушились, стены крошились, соборы пустели.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Сегодня Ани стоит как город-призрак посреди степи. Среди гигантских стен и полуразрушенных церквей не слышно ни звука — только ветер и тяжёлая тишина истории.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Согласно преданию, в Средневековье Ани был одним из величайших городов мира, и население его будто бы достигало ста тысяч — не уступая крупнейшим городам Европы. Его называли «городом тысячи и одной церкви».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Потом всё изменилось. Землетрясения, монгольское нашествие и смена торговых путей постепенно превратили Ани в заброшенный город. Дома рушились, стены крошились, соборы пустели.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Сегодня Ани стоит как город-призрак посреди степи. Среди гигантских стен и полуразрушенных церквей не слышно ни звука — только ветер и тяжёлая тишина истории.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_gagik_ani_uckcqq" alt="Гагик I" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Гагик I</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных документов, материалов Всемирного наследия и научных публикаций об Ани; часть из них на турецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1518" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Всемирное наследие</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Archaeological Site of Ani</h3>
@@ -547,10 +568,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Карс (центр)</td><td class="px-5 py-2.5 text-slateink">~42 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Карса Харакани</td><td class="px-5 py-2.5 text-slateink">~48 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Сарыкамыш</td><td class="px-5 py-2.5 text-slateink">~100 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Озеро Чылдыр</td><td class="px-5 py-2.5 text-slateink">~100 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ыгдыр</td><td class="px-5 py-2.5 text-slateink">~150 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ани + обзорная экскурсия по Карсу</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утро проведите в Ани, а во второй половине дня возвращайтесь в Карс. Завершите день крепостью Карса, церковью Святых Апостолов (мечеть Кюмбет), каменными зданиями в балтийском стиле и Музеем Карса.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ани + Музей Карса</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Часть находок раскопок Ани выставлена в Музее археологии и этнографии Карса. Если зайти туда после осмотра комплекса, город легче «оживить» в воображении.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Общественный транспорт из Карса в Ани ходит нечасто и в основном в сезон; большинство посетителей едут на машине, на такси, нанятом на день, или в составе экскурсии на микроавтобусе. Если вы берёте такси, договаривайтесь о цене с обратной дорогой.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Плато открыто ветрам, а зимы здесь долгие и суровые; в любое время года берите тёплую одежду, воду и головной убор. Комплекс находится у границы: не сходите с размеченных дорожек, не заходите в закрытые зоны и учтите, что мобильная связь слабая или отсутствует.</p></div>
         </div>
@@ -635,6 +656,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -642,7 +667,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

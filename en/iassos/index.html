@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Iasos", "description": "Guide to Iasos on the Gulf of Güllük: its bouleuterion, the sanctuary of Artemis, the Hermias and dolphin legend, plus visiting hours and travel tips.", "url": "https://anatoliaguides.com/en/iassos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_bouleuterion_in_Iasos_AvL.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.28, "longitude": 27.62}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Iasos?", "acceptedAnswer": {"@type": "Answer", "text": "In the village of Kıyıkışlacık, in the Milas district of Muğla. It is about 30 km from central Milas and about 59 km from Bodrum."}}, {"@type": "Question", "name": "Is there an entrance fee for Iasos?", "acceptedAnswer": {"@type": "Answer", "text": "On the Ministry's turkishmuseums.com page entry shows as free for all categories. Confirm the current position on muze.gov.tr or with the Milas Museum before you go."}}, {"@type": "Question", "name": "What can you see at Iasos?", "acceptedAnswer": {"@type": "Answer", "text": "The agora and bouleuterion, the areas of Artemis and Zeus, the rock-cut theatre, the medieval castle and Christian basilica on the acropolis, the harbour remains, and the Roman-period monumental tomb at the village entrance."}}, {"@type": "Question", "name": "How long should I allow at Iasos?", "acceptedAnswer": {"@type": "Answer", "text": "Two to three hours is enough for the site and the village. If you want to eat fish and enjoy the sea, plan half a day."}}, {"@type": "Question", "name": "What is the legend of Hermias and the dolphin?", "acceptedAnswer": {"@type": "Answer", "text": "A local legend about the friendship of the orphan boy Hermias and a dolphin at Iasos. When Hermias drowned, the dolphin carried his body ashore and died beside him; the story was even struck on Hellenistic coins."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A fishing town sheltered on a peninsula</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Iasos stands on a peninsula that was once an island, on the shore of the gulf that carried its name in antiquity (today&#39;s Gulf of Güllük); river silt joined it to the mainland. Strabo writes that the city drew most of its living from the sea, which teemed with fish, while its soil was very poor. Excavations show the settlement is far older, going back to the 3rd millennium BC and showing Cretan and Mycenaean influence in the Bronze Age.</p>
-        <p class="text-slateink leading-relaxed ">According to ancient sources, Iasos was a city of colonists from Argos. Hard pressed by the native Carians, the Argives called on the son of Neleus, founder of Miletus, and the city grew stronger with new settlers. It joined the Athenian-led Delian League, was taken and plundered by the Spartans during the Peloponnesian War while held by the Persian rebel Amorges, and in the 4th century BC came under the Hecatomnid dynasty and then Alexander the Great.</p>
-        <p class="text-slateink leading-relaxed ">Under Rome and Byzantium Iasos remained a significant coastal city. A Christian basilica and a medieval castle rose on the acropolis, and harbour breakwaters and monumental tombs were built. The settlement eventually declined and was abandoned; today the fishing village of Kıyıkışlacık lies over the ancient city. Excavations were carried out by an Italian mission from 1960, and work now continues with a Turkish team.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Iasos stands on a peninsula that was once an island, on the shore of the gulf that carried its name in antiquity (today&#39;s Gulf of Güllük); river silt joined it to the mainland. Strabo writes that the city drew most of its living from the sea, which teemed with fish, while its soil was very poor. Excavations show the settlement is far older, going back to the 3rd millennium BC and showing Cretan and Mycenaean influence in the Bronze Age.</p>
+        <p class="text-slateink leading-relaxed  ">According to ancient sources, Iasos was a city of colonists from Argos. Hard pressed by the native Carians, the Argives called on the son of Neleus, founder of Miletus, and the city grew stronger with new settlers. It joined the Athenian-led Delian League, was taken and plundered by the Spartans during the Peloponnesian War while held by the Persian rebel Amorges, and in the 4th century BC came under the Hecatomnid dynasty and then Alexander the Great.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Under Rome and Byzantium Iasos remained a significant coastal city. A Christian basilica and a medieval castle rose on the acropolis, and harbour breakwaters and monumental tombs were built. The settlement eventually declined and was abandoned; today the fishing village of Kıyıkışlacık lies over the ancient city. Excavations were carried out by an Italian mission from 1960, and work now continues with a Turkish team.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Bronze Age</button><button type="button" data-val="classical" class="filter-btn">Archaic &amp; Classical</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman &amp; Byzantine</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">3rd millennium BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first settlement</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="civic" class="filter-btn">Civic</button><button type="button" data-val="sacred" class="filter-btn">Sanctuary</button><button type="button" data-val="other" class="filter-btn">Theatre, Castle &amp; Tomb</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bouleuterion" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_bouleuterion_in_Iasos_AvL.JPG?width=1920" data-cap="Bouleuterion" aria-label="Enlarge photo: Bouleuterion"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_bouleuterion_in_Iasos_AvL.JPG?width=800" alt="Bouleuterion" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The city of fish, dolphin and harbour</h2>
         <p class="text-stone-300 leading-relaxed">The whole story of Iasos is written by the sea. With little arable land, the city lived off fishing and maritime trade, a tradition that continues today with the fishermen of Kıyıkışlacık and the fish restaurants along the shore.</p><p class="text-stone-300 leading-relaxed">Two stories that define the city&#39;s character both concern the sea: Strabo&#39;s tale of the fish-market bell, and the legend of Hermias and the dolphin, which even reached Hellenistic coins. They show how Iasos saw itself.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Hermias and the dolphin</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Hellenistic coins show a youth swimming with a dolphin; sources read this figure as Hermias, the hero of the local legend.</p>
@@ -405,7 +425,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Fish-Market Bell</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Strabo relates that in Iasos a cithara player was once giving a public concert. Everyone listened spellbound, until the bell of the fish market rang. At the sound, the whole audience left the musician and hurried to the market. Only one man stayed behind, who was hard of hearing.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The musician went up to him and thanked him, saying he appreciated his love of music, since everyone else had abandoned him when the bell rang. The man asked in surprise: &#39;What did you say, has the bell rung?&#39; When the musician said yes, the man answered &#39;Then goodbye&#39;, and went off to the market too.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Another story told in Iasos is the friendship of the orphan boy Hermias with a dolphin. According to the legend, Hermias would leave the gymnasium every day and go down to the sea to play with a dolphin. One day he drowned; the dolphin carried his body to the shore and died beside him. The story was even struck on Hellenistic coins.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Strabo relates that in Iasos a cithara player was once giving a public concert. Everyone listened spellbound, until the bell of the fish market rang. At the sound, the whole audience left the musician and hurried to the market. Only one man stayed behind, who was hard of hearing.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The musician went up to him and thanked him, saying he appreciated his love of music, since everyone else had abandoned him when the bell rang. The man asked in surprise: &#39;What did you say, has the bell rung?&#39; When the musician said yes, the man answered &#39;Then goodbye&#39;, and went off to the market too.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Another story told in Iasos is the friendship of the orphan boy Hermias with a dolphin. According to the legend, Hermias would leave the gymnasium every day and go down to the sea to play with a dolphin. One day he drowned; the dolphin carried his body to the shore and died beside him. The story was even struck on Hellenistic coins.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -416,7 +437,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official records, ancient texts and scholarly publications on Iasos and its excavation history; most are in English or Italian.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2184-mugla-the-archaeological-site-of-iassos/2184/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Muğla The Archaeological Site of Iassos</h3>
@@ -527,10 +548,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Euromos ancient city</td><td class="px-5 py-2.5 text-slateink">~22 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Milas</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas–Bodrum Airport</td><td class="px-5 py-2.5 text-slateink">~34 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Bodrum</td><td class="px-5 py-2.5 text-slateink">~59 km</td><td class="px-5 py-2.5 text-slateink">~55 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Euromos + Iasos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Temple of Zeus at Euromos on the Milas road in the morning, then head down to Iasos in the afternoon for the acropolis and bouleuterion. End the day with fish on the Kıyıkışlacık waterfront.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Iasos + Milas</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Iasos first, then the Uzunyuva Tomb Monument and the Milas Museum in Milas. The museum displays some of the finds from the city.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">A car is easiest. Minibuses run from the Milas bus station to the village from time to time, but services are infrequent and seasonal. A boat link from Güllük is reported; ask locally for current times.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In summer come early in the morning or late in the afternoon, and bring water and a hat. Wear sturdy shoes for the climb to the acropolis. Do not forget to look at the monumental tomb beside the road as you enter the village.</p></div>
         </div>
@@ -612,6 +633,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +644,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

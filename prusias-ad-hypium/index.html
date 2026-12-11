@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Prusias ad Hypium", "description": "Düzce Konuralp'teki Prusias ad Hypium: Kırk Basamaklar tiyatrosu, Roma köprüsü, surlar ve Konuralp Müzesi; kentin tarihi, ulaşım ve ziyaret bilgileri.", "url": "https://anatoliaguides.com/prusias-ad-hypium/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prusias_ad_Hypium_04.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Düzce", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.906, "longitude": 31.148}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Prusias ad Hypium nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Düzce il merkezinin yaklaşık 8 km kuzeyinde, Düzce–Akçakoca yolu üzerindeki Konuralp'tedir. Kent eskiden Bolu iline bağlıydı, bugün Düzce sınırları içindedir."}}, {"@type": "Question", "name": "Antik kente giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın tarifesinde Konuralp Müzesi ücretsiz görünüyor; tiyatro ve açık alan için ayrı bilet bilgisine rastlanmadı. Güncel durum için muze.gov.tr'yi kontrol edin."}}, {"@type": "Question", "name": "Konuralp Müzesi açık mı?", "acceptedAnswer": {"@type": "Answer", "text": "Müzenin 11 Ocak 2024'ten itibaren güçlendirme çalışması nedeniyle ziyarete kapalı olduğu bildirildi. Gitmeden müzeyi arayarak ya da muze.gov.tr'den kontrol etmeniz gerekir."}}, {"@type": "Question", "name": "Tiyatro kaç kişilikti?", "acceptedAnswer": {"@type": "Answer", "text": "Resmî kaynaklara göre tiyatro yaklaşık 10.000 kişilikti; yaklaşık 36 sıradan oluşuyordu ve 100 × 74 m'lik bir alana yayılıyordu. Bugün alt kısımda 17, üst kısımda 15 sıra yerinde durur."}}, {"@type": "Question", "name": "Hannibal gerçekten burada mı öldü?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Antik kaynaklar Hannibal'ın Bithynia Kralı I. Prusias'a sığındığını ve Libyssa'da öldüğünü yazar; Libyssa Marmara kıyısındadır. Prusias ad Hypium'u kuran kral bu hikâyede yer aldığı için kentle birlikte anılır."}}, {"@type": "Question", "name": "Ne kadar sürede gezilir?", "acceptedAnswer": {"@type": "Answer", "text": "Tiyatro, surlar ve köprü için 2–3 saat yeterlidir. Müze açıksa buna 45 dakika kadar ekleyin."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Üç adı olan bir tepe</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kent, Hypios Dağı&#39;nın güney yamacında, Hypios (bugünkü Melen) Çayı yakınında savunması kolay bir tepeye kurulmuştur. Önce Hypios, sonra Kieros adıyla anılan yerleşim, Karadeniz kıyısındaki Herakleia Pontike&#39;nin (bugünkü Karadeniz Ereğli) denetimindeydi. Antik kaynaklarda Nikomedeia ile Amastris arasındaki yol üzerinde bir durak olarak görünür.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 183 dolayında Bithynia Kralı I. Prusias kenti Herakleia&#39;dan aldı ve ona kendi adını verdi; kent o günden sonra &#39;Hypios Irmağı üzerindeki Prusias&#39;, yani Prusias ad Hypium diye anıldı. Son Bithynia kralı IV. Nikomedes&#39;in vasiyetiyle MÖ 74&#39;te krallık Roma&#39;ya bırakılınca kent imparatorluğun bir parçası oldu.</p>
-        <p class="text-slateink leading-relaxed ">Roma döneminde kent hızla büyüdü; yurttaş bölümlerinin (phyle) sayısı 2. yüzyıla kadar dörtten on ikiye çıktı, kent kendi sikkesini bastı ve Hadrianus, Caracalla ile Elagabalus&#39;un burayı ziyaret ettiği aktarılır. 4. yüzyıldan itibaren piskoposluk merkeziydi. 1323&#39;te Osman Gazi&#39;nin komutanı Konur Alp Bey kenti aldı; ortaçağ kent merkezi terk edildi, yerleşim önce Üskübü, Cumhuriyet&#39;ten sonra Konuralp adını aldı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kent, Hypios Dağı&#39;nın güney yamacında, Hypios (bugünkü Melen) Çayı yakınında savunması kolay bir tepeye kurulmuştur. Önce Hypios, sonra Kieros adıyla anılan yerleşim, Karadeniz kıyısındaki Herakleia Pontike&#39;nin (bugünkü Karadeniz Ereğli) denetimindeydi. Antik kaynaklarda Nikomedeia ile Amastris arasındaki yol üzerinde bir durak olarak görünür.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 183 dolayında Bithynia Kralı I. Prusias kenti Herakleia&#39;dan aldı ve ona kendi adını verdi; kent o günden sonra &#39;Hypios Irmağı üzerindeki Prusias&#39;, yani Prusias ad Hypium diye anıldı. Son Bithynia kralı IV. Nikomedes&#39;in vasiyetiyle MÖ 74&#39;te krallık Roma&#39;ya bırakılınca kent imparatorluğun bir parçası oldu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Roma döneminde kent hızla büyüdü; yurttaş bölümlerinin (phyle) sayısı 2. yüzyıla kadar dörtten on ikiye çıktı, kent kendi sikkesini bastı ve Hadrianus, Caracalla ile Elagabalus&#39;un burayı ziyaret ettiği aktarılır. 4. yüzyıldan itibaren piskoposluk merkeziydi. 1323&#39;te Osman Gazi&#39;nin komutanı Konur Alp Bey kenti aldı; ortaçağ kent merkezi terk edildi, yerleşim önce Üskübü, Cumhuriyet&#39;ten sonra Konuralp adını aldı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Klasik Dönem</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button><button type="button" data-val="modern" class="filter-btn">Osmanlı &amp; Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Klasik Dönem</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Hypios ve Kieros</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="life" class="filter-btn">Gösteri &amp; Yaşam</button><button type="button" data-val="defence" class="filter-btn">Savunma &amp; Altyapı</button><button type="button" data-val="museum" class="filter-btn">Müze &amp; Mezarlık</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           <a href="#m-kemerkasim" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (5)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Tiyatroda her sezon yeni bir parça</h2>
         <p class="text-stone-300 leading-relaxed">Kentin kazıları, Konuralp Müze Müdürlüğü&#39;nün başkanlığında ve Düzce Belediyesi&#39;nin desteğiyle birkaç yıldır tiyatro çevresinde yoğunlaşıyor. Sahne önündeki çalışmalar, kentin zengin bir heykel ve mozaik donanımına sahip olduğunu gösterdi.</p><p class="text-stone-300 leading-relaxed">Bu yüzden Prusias ad Hypium&#39;a gitmek, bitmiş bir ören yerini değil, açılmakta olan bir kenti görmek demektir. Gezinizin sezonuna göre sahnenin önünde çalışan bir ekip ya da yeni açılmış bir sondaj görebilirsiniz.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Medusa, Apollon, İskender</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Kazılarda 2020&#39;de bir Medusa başı, sonraki yıllarda Apollon heykeli, bir İskender başı ve 2023&#39;te aslanlı bir zemin mozaiği bulundu.</p>
@@ -405,11 +425,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Hannibal&#39;ın Son Sığınağı</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Roma&#39;dan kaçan Kartacalı komutan Hannibal, yıllarca Doğu&#39;daki kralların saraylarını dolaştıktan sonra Bithynia Kralı I. Prusias&#39;a sığındı. Kenti alıp adını verdiği için bugün adı Konuralp&#39;in altındaki Prusias ad Hypium ile anılan kral, anlatıya göre Hannibal&#39;ı Romalılardan korumaya çalışıyordu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Sonunda Roma elçisi Flamininus kralın karşısına dikilip Hannibal&#39;ın teslimini istedi ve Prusias direnemedi. Livius&#39;a göre Hannibal, evinin çıkışlarının tutulduğunu görünce zehir içti; son sözleri, &#39;Romalıları kaygıdan kurtaralım, bir ihtiyarın ölümünü beklemek onlara uzun geliyor&#39; anlamına gelir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Antik kaynaklar Hannibal&#39;ın öldüğü yeri Libyssa olarak verir; bu yer Konuralp değil, Marmara kıyısındadır. Yine de kentin kurucusu olan kralın bu hikâyedeki rolü, Prusias ad Hypium&#39;a gelenlerin Roma köprüsünde durup hayal ettiği bir sahnedir.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Roma&#39;dan kaçan Kartacalı komutan Hannibal, yıllarca Doğu&#39;daki kralların saraylarını dolaştıktan sonra Bithynia Kralı I. Prusias&#39;a sığındı. Kenti alıp adını verdiği için bugün adı Konuralp&#39;in altındaki Prusias ad Hypium ile anılan kral, anlatıya göre Hannibal&#39;ı Romalılardan korumaya çalışıyordu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Sonunda Roma elçisi Flamininus kralın karşısına dikilip Hannibal&#39;ın teslimini istedi ve Prusias direnemedi. Livius&#39;a göre Hannibal, evinin çıkışlarının tutulduğunu görünce zehir içti; son sözleri, &#39;Romalıları kaygıdan kurtaralım, bir ihtiyarın ölümünü beklemek onlara uzun geliyor&#39; anlamına gelir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Antik kaynaklar Hannibal&#39;ın öldüğü yeri Libyssa olarak verir; bu yer Konuralp değil, Marmara kıyısındadır. Yine de kentin kurucusu olan kralın bu hikâyedeki rolü, Prusias ad Hypium&#39;a gelenlerin Roma köprüsünde durup hayal ettiği bir sahnedir.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">I. Prusias</h3>
@@ -426,7 +447,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Prusias ad Hypium üzerine resmî kurum sayfaları, bir akademik bildiri ve antik kaynaklardan bir seçki; çoğu Türkçe ya da İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://duzce.ktb.gov.tr/TR-210468/prusias-ad-hypium-antik-kenti.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî Kaynak</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Prusias ad Hypium Antik Kenti</h3>
@@ -525,10 +546,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Düzce şehir merkezi</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Akçakoca</td><td class="px-5 py-2.5 text-slateink">~27 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bolu</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~55 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adapazarı (Sakarya)</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İstanbul Sabiha Gökçen Havalimanı</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İstanbul merkez</td><td class="px-5 py-2.5 text-slateink">~220 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 30 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Konuralp yarım gün</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce Konuralp Müzesi&#39;nden bilgi alın, ardından tiyatro, Atlı Kapı ve sur parçaları ile Roma köprüsünü yürüyerek dolaşın. Beldedeki Konur Alp Bey ve Hacı Ali mezarlarını da rota üzerine ekleyin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Düzce + Akçakoca</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Konuralp&#39;te antik kenti gezin, öğleden sonra Düzce–Akçakoca yolunu izleyip Karadeniz kıyısındaki Akçakoca&#39;ya geçin ve günü sahilde kapatın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Düzce şehir merkezinden Akçakoca yönündeki yoldan yaklaşık 8 km; araçla ya da taksiyle 10 dakikada ulaşılır. Toplu taşıma seçeneklerini Düzce otogarından sorun.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Tiyatronun basamakları düzensiz ve yamaçtadır; sağlam taban ayakkabı giyin, yağmurda taşlar kayganlaşır. Kazı sezonunda sahne önü çitle kapalı olabilir; fotoğraf için öğleden sonra ışığı daha uygundur.</p></div>
         </div>
@@ -613,6 +634,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -620,7 +645,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

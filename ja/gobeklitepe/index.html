@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ギョベクリ・テペ", "description": "シャンルウルファのギョベクリ・テペ。1万1千年以上前のT字形の石柱、囲い遺構A〜D、発掘の歴史、最新の料金・開場時間・アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/gobeklitepe/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6bekli_Tepe%2C_Urfa.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Şanlıurfa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.2231, "longitude": 38.9225}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ギョベクリ・テペはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "シャンルウルファ県ハリリイェ郡のエレンジク近く、市の中心部から北東に約18〜20 km、ゲルムシュ山地の丘の上にあります。"}}, {"@type": "Question", "name": "入場料はかかりますか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。外国人観光客は20ユーロで、2027年4月1日からはギョベクリ・テペとカラハン・テペの共通券が22ユーロになります。ミュゼカルトが使え、18歳未満と65歳以上のトルコ国民は無料です。"}}, {"@type": "Question", "name": "ギョベクリ・テペは本当に世界最古の神殿ですか。", "acceptedAnswer": {"@type": "Answer", "text": "クラウス・シュミットはこの遺跡を「最初の神殿」として紹介しました。近年の発掘で住居や水の貯蔵施設も見つかったため、研究者は現在、ギョベクリ・テペを、儀礼的な役割をもつ記念碑的建築を含む集落とみなしています。"}}, {"@type": "Question", "name": "どれくらい古いのですか。", "acceptedAnswer": {"@type": "Answer", "text": "最古の記念碑的建築は紀元前9600年頃、約1万1,500年前のものです。ユネスコは、遺跡の使用期間を紀元前9600年から8200年のあいだとしています。"}}, {"@type": "Question", "name": "ギョベクリ・テペの出土品はどこで見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "彫刻、刻まれた石、「トーテムポール」を含む多くの重要な出土品が、シャンルウルファ考古学博物館に展示されています。石柱そのものは、保護屋根の下の元の場所にあります。"}}, {"@type": "Question", "name": "カラハン・テペとはどのような関係ですか。", "acceptedAnswer": {"@type": "Answer", "text": "カラハン・テペは、同様のT字形の石柱をもつ同時代の集落です。この二つの遺跡は、シャンルウルファ地方の新石器時代の遺跡を調査するタシュ・テペレル計画の中核をなしています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">遺跡について</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">最初の農耕民より前にいた、熟練の建築者たち</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ギョベクリ・テペは、シャンルウルファ中心部の北東約15〜18 km、海抜約770 mのゲルムシュ山地の石灰岩の尾根にあります。地元で「太鼓腹の丘」と呼ばれるこの丘は、自然の地形ではなく、高さ約15 m、幅約9 haの人工の丘で、何千年にもわたる建造物と充填土が積み重なってできました。</p>
-        <p class="text-slateink leading-relaxed ">ここで暮らした人々は、まだ土器をつくることを知らず、農耕を試みはじめたばかりでした。それでも彼らは、周囲の岩盤から長さ数メートルの石灰岩の塊を切り出して成形し、巨大な一対の中央石柱を囲む円形の壁の内側に立てました。この規模の作業には、計画に沿って多くの人が力を合わせる必要がありました。</p>
-        <p class="text-slateink leading-relaxed ">発掘の初期には、この遺跡は日常の村から離れた山上の聖域と解釈されていました。しかし近年の調査で、記念碑的建築の周囲から、住居、炉、石臼、雨水をためる岩盤の水盤が見つかっています。現在、ギョベクリ・テペは、共同の儀礼と日々の暮らしが一体となった大きな中心地であり、地域各地の同様の遺跡と密接に結びついていたと考えられています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ギョベクリ・テペは、シャンルウルファ中心部の北東約15〜18 km、海抜約770 mのゲルムシュ山地の石灰岩の尾根にあります。地元で「太鼓腹の丘」と呼ばれるこの丘は、自然の地形ではなく、高さ約15 m、幅約9 haの人工の丘で、何千年にもわたる建造物と充填土が積み重なってできました。</p>
+        <p class="text-slateink leading-relaxed  ">ここで暮らした人々は、まだ土器をつくることを知らず、農耕を試みはじめたばかりでした。それでも彼らは、周囲の岩盤から長さ数メートルの石灰岩の塊を切り出して成形し、巨大な一対の中央石柱を囲む円形の壁の内側に立てました。この規模の作業には、計画に沿って多くの人が力を合わせる必要がありました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">発掘の初期には、この遺跡は日常の村から離れた山上の聖域と解釈されていました。しかし近年の調査で、記念碑的建築の周囲から、住居、炉、石臼、雨水をためる岩盤の水盤が見つかっています。現在、ギョベクリ・テペは、共同の儀礼と日々の暮らしが一体となった大きな中心地であり、地域各地の同様の遺跡と密接に結びついていたと考えられています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="neolithic" class="filter-btn">新石器時代</button><button type="button" data-val="research" class="filter-btn">発見と発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="neolithic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前9600年頃〜8700年頃</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">大きな円環の時代</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="enclosure" class="filter-btn">記念碑的な囲い遺構</button><button type="button" data-val="daily" class="filter-btn">暮らしと景観</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yapi-a" data-group="enclosure" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Urfa_G%C3%B6beklitepe_Building_A_5345.jpg?width=1920" data-cap="囲いA：蛇の石柱" aria-label="写真を拡大: 囲いA：蛇の石柱"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Urfa_G%C3%B6beklitepe_Building_A_5345.jpg?width=800" alt="囲いA：蛇の石柱" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -393,6 +411,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -404,7 +424,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">T字形の石柱：石の身体と、岩に刻まれた動物たち</h2>
         <p class="text-stone-300 leading-relaxed">ギョベクリ・テペを特徴づけるT字形の石柱は、単なる屋根の支柱ではありません。保存状態のよいものでは、側面に腕が下り、前面で両手が合わさり、その下に帯と腰布が刻まれ、Tの上部は頭に、柱身は身体になっています。このため研究者は、大きな中央石柱を、様式化された人間、あるいは祖先の姿と読み解いています。</p><p class="text-stone-300 leading-relaxed">表面には動物があふれており、その大半は危険な動物や肉食動物です。蛇、キツネ、イノシシ、ハゲワシ、サソリ、大型のネコ科動物などです。クラウス・シュミットはこの遺跡を、かつて「石器時代の動物園」と呼びました。囲いごとに異なる動物が好まれていることは、集団や氏族、物語を表していたかもしれない象徴的な言語を示唆します。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">人の姿に似た石柱</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">囲いDの18号・31号石柱は、腕、手、帯を備え、遺跡で最も印象的な人体の抽象的表現です。</p>
@@ -424,11 +444,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">時が始まった丘</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">1994年の秋、クラウス・シュミットがこの草木の乏しい丘に登ったとき、歴史が書き換えられようとしていることを、彼は知りませんでした。翌年の発掘で、紀元前10千年紀の巨大なT字形の石が姿を現し、シュミットはこれを人類最古の神殿として世界に紹介しました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">それまでの定説では、まず農耕があり、次に村や町が生まれ、記念碑的な礼拝の場はその後に現れるとされていました。ギョベクリ・テペはこの順序を覆しました。まだ農耕を知らなかった狩猟採集民が、数トンもの石を切り出し、運び、巧みに彫っていたのです。シュミットの言葉を借りれば、神殿が先にあり、農耕はそのあとに続きました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">さらに、建物はのちに土の下に姿を消しました。長いあいだ、これは聖なる秘密を守るための意図的な埋め戻しだと考えられてきました。現在では、この堆積物は斜面から流れ込んだ土砂だと論じる研究者もいます。誰が、なぜ埋めたのか。あるいは、丘がひとりでに覆ってしまったのか。その問いは今も開かれたままです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">1994年の秋、クラウス・シュミットがこの草木の乏しい丘に登ったとき、歴史が書き換えられようとしていることを、彼は知りませんでした。翌年の発掘で、紀元前10千年紀の巨大なT字形の石が姿を現し、シュミットはこれを人類最古の神殿として世界に紹介しました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">それまでの定説では、まず農耕があり、次に村や町が生まれ、記念碑的な礼拝の場はその後に現れるとされていました。ギョベクリ・テペはこの順序を覆しました。まだ農耕を知らなかった狩猟採集民が、数トンもの石を切り出し、運び、巧みに彫っていたのです。シュミットの言葉を借りれば、神殿が先にあり、農耕はそのあとに続きました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">さらに、建物はのちに土の下に姿を消しました。長いあいだ、これは聖なる秘密を守るための意図的な埋め戻しだと考えられてきました。現在では、この堆積物は斜面から流れ込んだ土砂だと論じる研究者もいます。誰が、なぜ埋めたのか。あるいは、丘がひとりでに覆ってしまったのか。その問いは今も開かれたままです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_schmidt_my7to5" alt="クラウス・シュミット" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">クラウス・シュミット</h3>
@@ -445,7 +466,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">発掘チームと国際機関による刊行物の選集です。要約は入門的なものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1572/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Göbekli Tepe</h3>
@@ -556,10 +577,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">シャンルウルファ中心部（バルクル湖）</td><td class="px-5 py-2.5 text-slateink">約20 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">シャンルウルファGAP空港</td><td class="px-5 py-2.5 text-slateink">約45 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カラハン・テペ</td><td class="px-5 py-2.5 text-slateink">約60 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ハッラン</td><td class="px-5 py-2.5 text-slateink">約65 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ハルフェティ</td><td class="px-5 py-2.5 text-slateink">約125 km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ガジアンテプ</td><td class="px-5 py-2.5 text-slateink">約160 km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ギョベクリ・テペ＋シャンルウルファ博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">朝の涼しいうちにギョベクリ・テペを見学し、町へ戻って、遺跡の出土品が展示されているシャンルウルファ考古学博物館とハレプリバフチェ・モザイク博物館を訪れます。夜はバルクル湖とバザールの散策で締めくくります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">タシュ・テペレル・ルート</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ギョベクリ・テペのあと、東のカラハン・テペへ向かいます。壁から現れる人の頭部と岩盤を掘った建物で知られる遺跡です。時間があれば、南のハッランにある蜂の巣型の家にも立ち寄り、新石器時代から中世までをめぐる一日にしましょう。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">シャンルウルファ中心部から遺跡へは、市営バスとタクシーが運行していますが、時刻表が変わることがあるため事前にご確認ください。特にグループには、市内発の日帰りツアーが現実的な選択肢です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">シャンルウルファは夏にとても暑くなるため、早い時間に訪れ、帽子と水をお持ちください。発掘区は通路からのみ見学でき、石に触れることは禁止されています。春と秋が最も快適な季節です。</p></div>
         </div>
@@ -644,6 +665,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -651,7 +676,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

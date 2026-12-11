@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Anemurium", "description": "Anemurium antik kenti rehberi: Anamur Burnu'ndaki Roma-Bizans kentinin tarihi, odeon, hamamlar, nekropol, güncel giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/anemurium/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anemurium_8773.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.04, "longitude": 32.83}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Anemurium antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Mersin'in Anamur ilçesindeki Ören Mahallesi'ndedir; Anamur merkezine yaklaşık 10 km, Anadolu'nun en güney burnu olan Anamur Burnu'nun hemen yanındadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın müze portalına göre T.C. vatandaşı yetişkin 200 TL, yabancı yetişkin 3 €. Çocuk ve yaşlılar için muafiyetler vardır; güncel bilgi için resmî siteye bakın."}}, {"@type": "Question", "name": "Anemurium'u gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Ören yerinin kendisi için en az 2 saat, nekropolü de görmek isterseniz 3 saat ayırmak iyi olur."}}, {"@type": "Question", "name": "Anemurium neden önemli?", "acceptedAnswer": {"@type": "Answer", "text": "Roma ve Bizans çağlarının gündelik kent yaşamını olağandışı bütünlükte gösterdiği için: hamamlar, odeon, tiyatro, kiliseler ve yaklaşık 350 yapılık bir nekropol bir arada görülebilir."}}, {"@type": "Question", "name": "Kent neden terk edildi?", "acceptedAnswer": {"@type": "Answer", "text": "6. yüzyıl sonundaki deprem ve sonraki akınlar kenti zayıflattı; 7. yüzyıl ortasından sonra yaşam sona erdi. Kent yeniden kurulmadığı için yapıları bugün ayakta."}}, {"@type": "Question", "name": "Anemurium'da yüzülebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, ören yerinin yanında çakıllı bir kıyı vardır. Kıyıdaki kalıntılara zarar vermemeye dikkat edin."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Kıbrıs&#39;a bakan burunda bir liman kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Anemurium, Anadolu&#39;nun güney ucundaki Anamur Burnu&#39;nun hemen kuzeyinde, denizle yamaç arasına sıkışmış dar bir şeritte kurulmuştur. Burun, Kıbrıs&#39;a yaklaşık 64 kilometre uzaklıkta olup Strabon&#39;un da belirttiği gibi Kilikya&#39;nın adaya en yakın noktasıdır. Bu konum kenti denizciler için hem bir işaret, hem de ticaret ve savunma için değerli bir yer yaptı. Erken dönemde yakındaki Nagidos&#39;a bağlı olan kent, Hellenistik çağdan itibaren Anamur ovasının pazar ve yönetim merkezi oldu.</p>
-        <p class="text-slateink leading-relaxed ">Roma döneminde Anemurium Batı Dağlık Kilikya&#39;nın en önemli kentlerinden biri haline geldi. Agorası ve sütunlu caddesi, tiyatrosu ve odeonu, birkaç büyük hamamı ve bol sulu bir şebekeyle donatıldı. Kentin ardındaki yamaca yayılan nekropol, 1. yüzyıldan 4. yüzyıl başına uzanan yaklaşık 350 yapıyla bölgenin en geniş ve en iyi korunmuş mezar alanlarından biridir. 3. yüzyıl krizlerinde sarsılan kent, Geç Antik Çağ&#39;da yeniden canlandı ve birkaç kilise ile hamam kazandı.</p>
-        <p class="text-slateink leading-relaxed ">6. yüzyıl sonlarında yaşanan deprem kentin birçok yapısına zarar verdi; 7. yüzyıl ortasından sonra yerleşim terk edildi ve halkı yakındaki kıyı yerleşimlerine ve yeni kaleye çekildi. Kent hiçbir zaman yeniden kurulmadığı için sokakları, hamam tonozları ve mezarları bugün olağandışı bir bütünlükle görülebilir; Roma döneminin sıradan şehir yaşamını görmek isteyenler için seçkin bir örnektir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Anemurium, Anadolu&#39;nun güney ucundaki Anamur Burnu&#39;nun hemen kuzeyinde, denizle yamaç arasına sıkışmış dar bir şeritte kurulmuştur. Burun, Kıbrıs&#39;a yaklaşık 64 kilometre uzaklıkta olup Strabon&#39;un da belirttiği gibi Kilikya&#39;nın adaya en yakın noktasıdır. Bu konum kenti denizciler için hem bir işaret, hem de ticaret ve savunma için değerli bir yer yaptı. Erken dönemde yakındaki Nagidos&#39;a bağlı olan kent, Hellenistik çağdan itibaren Anamur ovasının pazar ve yönetim merkezi oldu.</p>
+        <p class="text-slateink leading-relaxed  ">Roma döneminde Anemurium Batı Dağlık Kilikya&#39;nın en önemli kentlerinden biri haline geldi. Agorası ve sütunlu caddesi, tiyatrosu ve odeonu, birkaç büyük hamamı ve bol sulu bir şebekeyle donatıldı. Kentin ardındaki yamaca yayılan nekropol, 1. yüzyıldan 4. yüzyıl başına uzanan yaklaşık 350 yapıyla bölgenin en geniş ve en iyi korunmuş mezar alanlarından biridir. 3. yüzyıl krizlerinde sarsılan kent, Geç Antik Çağ&#39;da yeniden canlandı ve birkaç kilise ile hamam kazandı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">6. yüzyıl sonlarında yaşanan deprem kentin birçok yapısına zarar verdi; 7. yüzyıl ortasından sonra yerleşim terk edildi ve halkı yakındaki kıyı yerleşimlerine ve yeni kaleye çekildi. Kent hiçbir zaman yeniden kurulmadığı için sokakları, hamam tonozları ve mezarları bugün olağandışı bir bütünlükle görülebilir; Roma döneminin sıradan şehir yaşamını görmek isteyenler için seçkin bir örnektir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="late" class="filter-btn">Geç Antik &amp; Bizans</button><button type="button" data-val="modern" class="filter-btn">Araştırmalar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 4. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">İlk yerleşim</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="life" class="filter-btn">Yaşam &amp; Hamamlar</button><button type="button" data-val="death" class="filter-btn">Nekropol</button><button type="button" data-val="sea" class="filter-btn">Burun &amp; Kıyı</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-odeon" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Anemurium_Odeon_8859.jpg?width=1920" data-cap="Odeon" aria-label="Fotoğrafı büyüt: Odeon"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Anemurium_Odeon_8859.jpg?width=800" alt="Odeon" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -375,6 +393,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -386,7 +406,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Yamaçtaki ölüler kenti</h2>
         <p class="text-stone-300 leading-relaxed">Anemurium&#39;un nekropolü, kentin kendisi kadar ilgi çekicidir. Yaklaşık 350 yapıdan oluşan bu mezar alanı, 1. yüzyıldan 4. yüzyıl başına uzanır ve gelişmiş bir kentin ölü kültürünü gün gibi gösterir. Birçok mezar, bir ailenin birden fazla kuşağını barındıracak biçimde tasarlanmış küçük evler gibidir.</p><p class="text-stone-300 leading-relaxed">Ziyaret sırasında mezarlar arasında yürümek, burada dar patikaların yamaçta nasıl iç içe geçtiğini ve her mezarın önündeki odanın aileler için ritüel yapılan bir mekân olduğunu anlamak için iyi bir fırsat. Kazı çalışmaları 1960&#39;larda bu alanda başladı ve Rosenbaum&#39;un çalışması alanın ayrıntılı kaydını yayımladı.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Beşik tonozlu yapılar</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Mezarların çoğu beşik tonoz örtülü, iki odalı basit yapılardır: önde ailenin sunu yaptığı oda, arkada kemerli sedirlerin bulunduğu mezar odası.</p>
@@ -406,7 +426,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Kıyıda Donmuş Zaman</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anemurium&#39;a son gelen kişi M.S. 7. yüzyılda Arap akınlarından kaçan bir Bizanslıydı. Kapısını kilitledi, gitmek zorunda kaldı — ve bir daha dönemedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bugün o kişinin kilitlediği kapı hâlâ orada. Sokaklar, kilise, mezarlık hâlâ orada. Hiç yeniden inşa edilmedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Efsane şöyle anlatılır: Burada her gece mum ışığı görünür. Son sakinin yaktığı mumu söndürmeyi unutmuş.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anemurium&#39;a son gelen kişi M.S. 7. yüzyılda Arap akınlarından kaçan bir Bizanslıydı. Kapısını kilitledi, gitmek zorunda kaldı — ve bir daha dönemedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bugün o kişinin kilitlediği kapı hâlâ orada. Sokaklar, kilise, mezarlık hâlâ orada. Hiç yeniden inşa edilmedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Efsane şöyle anlatılır: Burada her gece mum ışığı görünür. Son sakinin yaktığı mumu söndürmeyi unutmuş.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -417,7 +438,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Anemurium için resmî müze bilgileri, kazı raporları ve seçili makaleler; çoğu İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2158-mersin-anamorium-archaeological-site/2158/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî Kaynak</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mersin Anemurium Archaeological Site</h3>
@@ -522,10 +543,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Anamur merkezi</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mamure Kalesi</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gazipaşa-Alanya Havalimanı</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alanya</td><td class="px-5 py-2.5 text-slateink">~120 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Silifke</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Anemurium + Mamure Kalesi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah erken Anemurium&#39;u gezin, öğleden sonra Anamur&#39;daki Mamure Kalesi&#39;ne ve Anamur Müzesi&#39;ne geçin. Akşamı sahilde yemekle kapatın.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Anemurium + kıyıda yüzme</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ören yerinin hemen yanında çakıl bir plaj vardır; yıkıntıları gezdikten sonra serinlemek için kullanılabilir.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Anamur&#39;dan Ören yönüne giden dolmuşlar ve taksiler ören yerinin giriş yoluna ulaşır. Kendi aracınızla Antalya–Mersin karayolundan sapıp yaklaşık 1,5 km&#39;lik yolu izleyebilirsiniz.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında çok sıcak olur ve gölge yoktur; sabah erken gelin, şapka, su ve sağlam ayakkabı alın. Alan geniştir, yön bulmak için girişteki levhaları izleyin; mezar yapılarının içine girerken dikkatli olun.</p></div>
         </div>
@@ -610,6 +631,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -617,7 +642,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

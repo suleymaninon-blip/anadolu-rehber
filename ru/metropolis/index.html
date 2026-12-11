@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Метрополис", "description": "Путеводитель по Метрополису близ Измира: театр времён Пергама, булевтерий, римская баня и дом с мозаикой. Вход свободный, часы работы, как добраться из Измира.", "url": "https://anatoliaguides.com/ru/metropolis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.125, "longitude": 27.3225}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится античный город Метрополис?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Торбалы провинции Измир, на холме между деревнями Йенийёй и Озбей. До центра Измира около 45 км, до центра Торбалы около 5 км."}}, {"@type": "Question", "name": "Платный ли вход в Метрополис?", "acceptedAnswer": {"@type": "Answer", "text": "Согласно порталу музеев министерства, вход бесплатный для всех категорий посетителей. Перед поездкой проверьте актуальную информацию на turkishmuseums.com."}}, {"@type": "Question", "name": "Что можно увидеть в Метрополисе?", "acceptedAnswer": {"@type": "Answer", "text": "Можно увидеть мраморный античный театр, террасу булевтерия и стою, стены акрополя, большой Нижний банно-палестровый комплекс и дом с мозаичным полом рядом с театром."}}, {"@type": "Question", "name": "Что означает название Метрополис?", "acceptedAnswer": {"@type": "Answer", "text": "Название означает «город Матери богов». Город связывают с Матерью богов Метер Галлесией, а название Торбалы происходит от слова «Метрополис»."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Метрополиса?", "acceptedAnswer": {"@type": "Answer", "text": "Для основных зон достаточно полутора-двух часов. В сочетании с Эфесом или Археологическим музеем Измира получается программа на полдня или целый день."}}, {"@type": "Question", "name": "Ведутся ли в Метрополисе раскопки до сих пор?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Систематические раскопки начались в 1989 году, с 2007 года их возглавляет Сердар Айбек; с разрешения Министерства культуры и туризма и при поддержке Фонда Сабанджи работы продолжаются в течение всего года."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Ионийский город, спускающийся с вершины холма в долину</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">История Метрополиса начинается раньше самого города: на холме Бадемгедиги, где стоит его акрополь, обнаружены следы поселения, восходящие к неолиту. Холм отождествляют с Пурандой, упоминаемой в хеттских текстах позднего бронзового века; здесь найдена и микенская керамика XIV–XII веков до н. э. Жизнь на акрополе подтверждена с середины VII века до н. э., а в III веке до н. э. холм обнесли мощной стеной, и поселение стало спланированным городом.</p>
-        <p class="text-slateink leading-relaxed ">Во II веке до н. э. город разбогател благодаря поддержке Пергамского царства и получил такие общественные здания, как театр, стоя и булевтерий. Он держался сначала Пергама, затем Рима и продолжал расти при Августе и Тиберии; после землетрясения 17 года н. э. его восстановили и украсили новыми общественными постройками. Античные географы помещают Метрополис на дороге из Эфеса в Смирну, в 120 стадиях от Эфеса.</p>
-        <p class="text-slateink leading-relaxed ">После землетрясений и набегов III века н. э. масштаб строительства сократился, но в VI веке город был центром епископства, и эту роль могла выполнять его византийская церковь. Из-за войн и экономических трудностей город пришёл в упадок; с XIV века, при бейлике Айдынидов, он так и не вернул себе прежнего значения, а поселение переместилось в Торбалы. Название Торбалы — видоизменённая форма слова «Метрополис».</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">История Метрополиса начинается раньше самого города: на холме Бадемгедиги, где стоит его акрополь, обнаружены следы поселения, восходящие к неолиту. Холм отождествляют с Пурандой, упоминаемой в хеттских текстах позднего бронзового века; здесь найдена и микенская керамика XIV–XII веков до н. э. Жизнь на акрополе подтверждена с середины VII века до н. э., а в III веке до н. э. холм обнесли мощной стеной, и поселение стало спланированным городом.</p>
+        <p class="text-slateink leading-relaxed  ">Во II веке до н. э. город разбогател благодаря поддержке Пергамского царства и получил такие общественные здания, как театр, стоя и булевтерий. Он держался сначала Пергама, затем Рима и продолжал расти при Августе и Тиберии; после землетрясения 17 года н. э. его восстановили и украсили новыми общественными постройками. Античные географы помещают Метрополис на дороге из Эфеса в Смирну, в 120 стадиях от Эфеса.</p>
+        <p class="text-slateink leading-relaxed  m-ek">После землетрясений и набегов III века н. э. масштаб строительства сократился, но в VI веке город был центром епископства, и эту роль могла выполнять его византийская церковь. Из-за войн и экономических трудностей город пришёл в упадок; с XIV века, при бейлике Айдынидов, он так и не вернул себе прежнего значения, а поселение переместилось в Торбалы. Название Торбалы — видоизменённая форма слова «Метрополис».</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">Ранний период</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Римская эпоха</button><button type="button" data-val="late" class="filter-btn">Поздняя античность и Византия</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Неолит — VII век до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">От холма Бадемгедиги к акрополю</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="civic" class="filter-btn">Гражданские здания</button><button type="button" data-val="life" class="filter-btn">Зрелища и повседневная жизнь</button><button type="button" data-val="defence" class="filter-btn">Оборона и святилище</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=1920" data-cap="Античный театр" aria-label="Увеличить фото: Античный театр"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=800" alt="Античный театр" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           <a href="#m-akropolis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Акрополь с катапультами: стойкий ионийский город</h2>
         <p class="text-stone-300 leading-relaxed">Небольшой ионийский город Метрополис заботился и о собственной обороне. Статья Айбека и Дрейера, опубликованная в 2011 году, показывает, что в позднеэллинистическо-римский период в городе были арсеналы катапульт и склады каменных ядер, что делало его «городом, готовым к обороне». Этим Метрополис отличается от мирных ионийских городов, более известных своими театрами и банями.</p><p class="text-stone-300 leading-relaxed">Традиция обороны распространялась и на святилище: храм Ареса на эллинистическом акрополе называют одним из двух известных храмов, посвящённых этому богу. Новые работы направлены на то, чтобы благоустроить акрополь для посетителей, восстановить его восточные ворота и добавить к маршруту смотровую площадку.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Арсеналы катапульт</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Каменные ядра, найденные на акрополе, подтверждают подготовку города к обороне в позднеэллинистическо-римский период.</p>
@@ -402,7 +422,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Скрытый античный город</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Посетители Метрополиса чаще всего удивляются: трудно понять, почему такой большой город так мало известен. Он находится всего в сорока километрах от Измира, но кажется принадлежащим другому часовому поясу.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно местным рассказам, над одной из лавок города висела вывеска «Здесь продаётся лучшее вино» — двухтысячелетняя рекламная доска. Город и впрямь лежал в области, славившейся виноделием.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">По народному преданию, под городом проходит система туннелей. Говорят, что при землетрясении туннели поглощают звук и защищают город.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Посетители Метрополиса чаще всего удивляются: трудно понять, почему такой большой город так мало известен. Он находится всего в сорока километрах от Измира, но кажется принадлежащим другому часовому поясу.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Согласно местным рассказам, над одной из лавок города висела вывеска «Здесь продаётся лучшее вино» — двухтысячелетняя рекламная доска. Город и впрямь лежал в области, славившейся виноделием.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">По народному преданию, под городом проходит система туннелей. Говорят, что при землетрясении туннели поглощают звук и защищают город.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       
     </div>
@@ -413,7 +434,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Две статьи участников раскопок, один античный источник и посетительская информация министерства; большинство публикаций — на турецком или немецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/1297123" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">История города</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Metropolis&#39;te Bulunan Mezarlar ve Kentin Nekropolis Lokalizasyonu Üzerine Düşünceler</h3>
@@ -524,10 +545,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Торбалы</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира (Конак)</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Сельчук / Эфес</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~35 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Метрополис + Археологический музей Измира</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Сначала осмотрите театр и баню на месте, а затем взгляните на оригинал почётного сиденья с грифоном в Археологическом музее Измира. Так вы увидите находки города и на месте, и в музее.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Метрополис + Эфес</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Метрополис лежит на дороге, соединявшей в древности Смирну и Эфес. Если посетить Метрополис утром, а Эфес в Сельчуке во второй половине дня, можно пройти этот старый путь в обратном направлении.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из Измира до Торбалы можно добраться на автобусе, долмуше или пригородном поезде; от Торбалы в сторону Йенийёя понадобится такси или собственный автомобиль. Актуальную информацию о маршрутах уточняйте у перевозчиков. Удобнее всего ехать на машине.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом тени мало, поэтому приезжайте пораньше и возьмите воду и шляпу. Надевайте обувь с хорошим сцеплением: древние поверхности могут быть скользкими.</p></div>
         </div>
@@ -612,6 +633,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +644,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

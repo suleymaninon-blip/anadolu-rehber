@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ヴァン要塞", "description": "ヴァン要塞は、ウラルトゥの都トゥシュパの岩の城塞です。サルドゥリとクセルクセスの碑文、王墓、最新の入場情報と行き方を紹介します。", "url": "https://anatoliaguides.com/ja/van-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Fortress_From_Northwest.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.5, "longitude": 43.37}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ヴァン要塞の入場料はいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省のページによると、外国人旅行者は3ユーロ、トルコ国民の大人は200リラです。0〜18歳と65歳以上のトルコ国民は無料です。料金は変更されることがあるため、訪問前に公式サイトをご確認ください。"}}, {"@type": "Question", "name": "要塞はいつ開いていますか？", "acceptedAnswer": {"@type": "Answer", "text": "掲載されている時間は、4月1日〜10月1日が08:00〜19:00、10月2日〜4月2日が08:00〜18:00で、チケット売り場は30分前に閉まります。公式ページでは月曜が休みとなっているため、訪問前にご確認ください。"}}, {"@type": "Question", "name": "クセルクセスの碑文はどこにありますか？", "acceptedAnswer": {"@type": "Answer", "text": "要塞の南面の、平らな岩の面にあり、幅は数mです。古代ペルシア語、エラム語、バビロニア語で書かれています。"}}, {"@type": "Question", "name": "王墓には入れますか？", "acceptedAnswer": {"@type": "Answer", "text": "岩窟墓は要塞の南面にありますが、現在の見学の可否は確認できませんでした。チケット売り場か入口の係員にお尋ねください。"}}, {"@type": "Question", "name": "見学にはどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "碑文、墓、眺めを見るには、1時間半〜2時間ほどで十分です。ヴァン博物館も加えるなら、半日を見ておきましょう。"}}, {"@type": "Question", "name": "訪れるのにいちばんよい時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "5月から10月は気候が快適で、夕方の光がすばらしい時期です。ヴァンの冬はとても寒く、雪が多く、岩が凍ることがあります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">要塞</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">トゥシュパ：岩に刻まれた都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ヴァン湖の東岸から内陸へ約850 m、おおよそ東西に延びる石灰岩の尾根の上に、ウラルトゥの都トゥシュパの城塞があります。北にはヴァン要塞の丘が、南には旧ヴァン市街があり、これらを合わせたものが、文化観光省が示す約97ヘクタールの範囲です。丘には前期青銅器時代からウラルトゥ時代までの層があり、旧市街は主にトルコ・イスラーム建築で知られています。</p>
-        <p class="text-slateink leading-relaxed ">王国の創設者サルドゥリ1世は、要塞の西端にあるサルドゥル堡塁に、アッシリア語で六度繰り返し刻んだ碑文で、自らの都と王国を宣言しました。のちの王たちは、岩に墓、宮殿、神殿を設け、下の平地には水利施設をつくりました。要塞は防衛のためだけでなく、王国の政治と宗教の中心でもありました。</p>
-        <p class="text-slateink leading-relaxed ">ウラルトゥ滅亡後も、この岩はアケメネス朝の支配のもとで生き続け、中世には再び王国の中心となり、オスマン朝時代には城壁に囲まれた都市となりました。今日、要塞のふもとにある旧ヴァンの崩れたモスクは、1915年に破壊された都市の静かな証人となっています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ヴァン湖の東岸から内陸へ約850 m、おおよそ東西に延びる石灰岩の尾根の上に、ウラルトゥの都トゥシュパの城塞があります。北にはヴァン要塞の丘が、南には旧ヴァン市街があり、これらを合わせたものが、文化観光省が示す約97ヘクタールの範囲です。丘には前期青銅器時代からウラルトゥ時代までの層があり、旧市街は主にトルコ・イスラーム建築で知られています。</p>
+        <p class="text-slateink leading-relaxed  ">王国の創設者サルドゥリ1世は、要塞の西端にあるサルドゥル堡塁に、アッシリア語で六度繰り返し刻んだ碑文で、自らの都と王国を宣言しました。のちの王たちは、岩に墓、宮殿、神殿を設け、下の平地には水利施設をつくりました。要塞は防衛のためだけでなく、王国の政治と宗教の中心でもありました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ウラルトゥ滅亡後も、この岩はアケメネス朝の支配のもとで生き続け、中世には再び王国の中心となり、オスマン朝時代には城壁に囲まれた都市となりました。今日、要塞のふもとにある旧ヴァンの崩れたモスクは、1915年に破壊された都市の静かな証人となっています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="urartu" class="filter-btn">ウラルトゥ</button><button type="button" data-val="sonrasi" class="filter-btn">後の時代</button><button type="button" data-val="bugun" class="filter-btn">現在</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="urartu" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">前期青銅器時代から</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">丘の最初の集落</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="yazit" class="filter-btn">碑文</button><button type="button" data-val="kaya" class="filter-btn">岩を掘った構造物</button><button type="button" data-val="su" class="filter-btn">水利建築</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sardur-burcu" data-group="yazit" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Inscriptions_of_Sarduri%2C_son_of_Lutibri.jpg?width=1920" data-cap="サルドゥル堡塁とアッシリア語碑文" aria-label="写真を拡大: サルドゥル堡塁とアッシリア語碑文"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inscriptions_of_Sarduri%2C_son_of_Lutibri.jpg?width=800" alt="サルドゥル堡塁とアッシリア語碑文" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -397,6 +415,8 @@
           <a href="#m-analikiz" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -408,7 +428,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">ひとつの岩に刻まれた二つの帝国</h2>
         <p class="text-stone-300 leading-relaxed">ヴァン要塞のいちばん珍しい点は、異なる時代の公式の文字が、同じ岩に刻まれていることです。西端では、ウラルトゥの創設者サルドゥリ1世が、アッシリア語の碑文で王国を宣言し、南面では、ペルシア王クセルクセスが三言語の碑文を残しました。二つの間には約3世紀の隔たりがありますが、どちらも同じ崖に書かれています。</p><p class="text-stone-300 leading-relaxed">クセルクセスの文は、父が岩を整えさせたものの何も書かせなかったと述べています。つまり、ペルシア王は、新しい記念碑として、あえて碑文を加えたのです。二つの文は、ウラルトゥとペルシアの支配のどちらのもとでも、トゥシュパがいかに重要な中心だったかを示しています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">6つのアッシリア語碑文</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">サルドゥル堡塁の碑文は、同じ文を6回繰り返し、ウラルトゥの都と王国を宣言しています。</p>
@@ -428,11 +448,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">湖畔の要塞</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">言い伝えによれば、ウラルトゥの宝は要塞の奥深くにあります。毎年、何人かの宝探しが岩の中へ下り、夜に掘るといわれますが、何かを見つけた人はいません。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ヴァン湖の色も、季節によって変わります。春はターコイズ、夏は青、秋は緑、冬は鉛色の灰色です。要塞は、湖のあらゆる表情を見守る、物言わぬ番人のように立っています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">言い伝えによれば、ウラルトゥの宝は要塞の奥深くにあります。毎年、何人かの宝探しが岩の中へ下り、夜に掘るといわれますが、何かを見つけた人はいません。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ヴァン湖の色も、季節によって変わります。春はターコイズ、夏は青、秋は緑、冬は鉛色の灰色です。要塞は、湖のあらゆる表情を見守る、物言わぬ番人のように立っています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_sarduri1_c8yxge" alt="サルドゥリ1世" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">サルドゥリ1世</h3>
@@ -449,7 +470,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">要塞について、公式の記録と発掘の刊行物から選んだ資料です。要約は入門用のものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/2254-van-castle/2254/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式情報</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Van Castle</h3>
@@ -560,10 +581,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ヴァン市街中心部</td><td class="px-5 py-2.5 text-slateink">約4〜5 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ヴァン博物館</td><td class="px-5 py-2.5 text-slateink">要塞のふもと</td><td class="px-5 py-2.5 text-slateink">徒歩圏内</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チャヴシュテペ要塞</td><td class="px-5 py-2.5 text-slateink">約25 km</td><td class="px-5 py-2.5 text-slateink">約30〜35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アヤニス要塞</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約40〜45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アクダマル島（ゲヴァシュの船着き場）</td><td class="px-5 py-2.5 text-slateink">約45 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ヴァン・フェリト・メレン空港</td><td class="px-5 py-2.5 text-slateink">約15 km（目安）</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">要塞＋ヴァン博物館＋夕日</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午後にヴァン博物館を訪れ、そのあと要塞に登って湖に沈む夕日を眺めます。同じ日に、旧ヴァンの崩れたモスクも見られます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ウラルトゥの要塞めぐりの一日</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前にヴァン要塞、午後にチャヴシュテペとアヤニスを組み合わせると、ウラルトゥの三つの重要な中心地を一日で見られます。それぞれが、異なる時代と建築の考え方を示しています。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ヴァン市街中心部から、ドルムシュとタクシーで簡単に行けます。ミニバスの路線は季節によって変わることがあるため、最寄りの停留所を前もってお尋ねください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">写真は夕方の光がいちばんきれいです。冬は風と寒さが厳しく、岩が滑りやすくなります。階段は場所によって急なので、歩きやすい靴をお履きになり、水をお持ちください。</p></div>
         </div>
@@ -648,6 +669,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -655,7 +680,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

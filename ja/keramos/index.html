@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ケラモス", "description": "ギョコヴァ湾のオレンにあるケラモスのガイド:カリアの都市、ゼウス・クリュサオレウス信仰、ヘレニズム期の城壁、ローマ時代の橋と水道橋、行き方。", "url": "https://anatoliaguides.com/ja/keramos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96ren_%28Milas%29%2C_r%C3%B6m._Ruinen_von_Keramos.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.19, "longitude": 28}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市ケラモスはどこにありますか?", "acceptedAnswer": {"@type": "Answer", "text": "ムーラ県ミラス郡のオレン町、ギョコヴァ湾の北岸です。ミラス中心部から約40kmです。"}}, {"@type": "Question", "name": "ケラモスに入場料はありますか?", "acceptedAnswer": {"@type": "Answer", "text": "公式の情報源では料金は確認できませんでした。遺構は村とその周辺にあるため、現状はmuze.gov.trまたはミラス博物館で確認してください。"}}, {"@type": "Question", "name": "ケラモスでは何が見られますか?", "acceptedAnswer": {"@type": "Answer", "text": "村の中の城壁の一部、バクジャクのゼウス・クリュサオレウス神殿の段丘、ローマ時代の橋と水道橋です。都市は体系的に発掘されていないため、遺構は地表から読み取ります。"}}, {"@type": "Question", "name": "ケラモスという名はどういう意味ですか?", "acceptedAnswer": {"@type": "Answer", "text": "ギリシア語の「ケラモス」は陶土を意味し、「ceramic」の語源です。伝説では、都市はディオニュソスとアリアドネの子ケラモスにちなんで名づけられたとされ、古代にはギョコヴァ湾もこの都市の名で呼ばれていました。"}}, {"@type": "Question", "name": "オレンという名はどこから来たのですか?", "acceptedAnswer": {"@type": "Answer", "text": "オレンは「廃墟」を意味します。最近までこの場所はゲレメまたはゲルメと呼ばれ、村が古代の遺構の上に築かれたため、のちにオレンの名を得ました。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">この都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">湾に名を与えた都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ケラモスの創建年代ははっきりしませんが、集落はアナトリア起源と考えられています。都市はギョコヴァ湾の北、カリア沿岸の、海から数km内陸の険しい岩の段丘に置かれ、のちに肥沃な小平野へ広がりました。古代、この湾は都市にちなんで「ケラモス湾(ケラメイコス・コルポス)」と呼ばれました。</p>
-        <p class="text-slateink leading-relaxed ">紀元前6世紀からケラモスはヘレニズム化が進むカリアの集落で、アテナイ主導のデロス同盟に貢納する加盟都市のひとつになりました。紀元前188年のアパメイアの和約でカリア全体と同様にロドスの支配下に置かれ、碑文からは、隣のストラトニケイアとシンポリテイア(市民権の共有)の協定を結んだことがうかがえます。紀元前2世紀には独自の貨幣を発行し、紀元前129年にローマのアシア属州に加わりました。</p>
-        <p class="text-slateink leading-relaxed ">ストラボンは紀元前1世紀末、ケラモスを、独立しておらず多くの村を含む小さな町のひとつに挙げています。主神はゼウス・クリュサオレウスで、近隣の都市を結ぶクリュサオレイア同盟も司っていました。ローマ時代には橋や水道橋で周囲の道とつながり、ビザンツ時代には司教座が置かれ、その地位は12〜13世紀まで続きました。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ケラモスの創建年代ははっきりしませんが、集落はアナトリア起源と考えられています。都市はギョコヴァ湾の北、カリア沿岸の、海から数km内陸の険しい岩の段丘に置かれ、のちに肥沃な小平野へ広がりました。古代、この湾は都市にちなんで「ケラモス湾(ケラメイコス・コルポス)」と呼ばれました。</p>
+        <p class="text-slateink leading-relaxed  ">紀元前6世紀からケラモスはヘレニズム化が進むカリアの集落で、アテナイ主導のデロス同盟に貢納する加盟都市のひとつになりました。紀元前188年のアパメイアの和約でカリア全体と同様にロドスの支配下に置かれ、碑文からは、隣のストラトニケイアとシンポリテイア(市民権の共有)の協定を結んだことがうかがえます。紀元前2世紀には独自の貨幣を発行し、紀元前129年にローマのアシア属州に加わりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ストラボンは紀元前1世紀末、ケラモスを、独立しておらず多くの村を含む小さな町のひとつに挙げています。主神はゼウス・クリュサオレウスで、近隣の都市を結ぶクリュサオレイア同盟も司っていました。ローマ時代には橋や水道橋で周囲の道とつながり、ビザンツ時代には司教座が置かれ、その地位は12〜13世紀まで続きました。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="early" class="filter-btn">アルカイック期・古典期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム期</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="late" class="filter-btn">ビザンツ時代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前6世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ヘレニズム化するカリアの都市</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="defense" class="filter-btn">防御</button><button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="infra" class="filter-btn">道路と水利施設</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="defense" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96ren_%28Milas%29%2C_r%C3%B6m._Ruinen_von_Keramos.JPG?width=1920" data-cap="城壁" aria-label="写真を拡大: 城壁"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96ren_%28Milas%29%2C_r%C3%B6m._Ruinen_von_Keramos.JPG?width=800" alt="城壁" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -280,7 +298,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">ゲレメからオレンへ:廃墟の上に築かれた村</h2>
         <p class="text-stone-300 leading-relaxed">ケラモスで最も興味深いのは、古代都市が現代の集落の中にあることです。最近までこの場所はゲレメまたはゲルメと呼ばれ、のちに「廃墟」を意味するオレンの名を得ました。村の家々、庭、道は、古代の遺構の間や上に造られました。</p><p class="text-stone-300 leading-relaxed">このため、ケラモスでは体系的な発掘が行われておらず、都市は主に調査によって知られています。ギョコヴァ沿岸の静かな海辺の村で、城壁の一部、神殿の段丘、ローマ時代の構造物を見つけることは、訪問そのものを小さな発見に変えます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">湾の名</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">古代、ギョコヴァ湾は「ケラモス湾」と呼ばれ、その名はケラモスに直接由来します。</p>
@@ -300,7 +318,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">粘土の都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ケラモスという名はギリシア語で「陶土」を意味し、英語の「ceramic(セラミック)」も同じ語源です。土地の伝承では、都市は陶芸の創始者とされる英雄ケラモスによって建てられ、その名にちなんで名づけられたといいます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">物語では、このケラモスはワインの神ディオニュソスとアリアドネの子とされます。建国伝説はしばしば都市の名を英雄に結びつけますが、ここでは、その名が都市の個性を形づくった粘土と火を指しています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">今日オレンを歩くときは、この都市が湾にも名を与えたことを思い出してください。ギョコヴァの古代の名は、この小さな都市に由来します。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ケラモスという名はギリシア語で「陶土」を意味し、英語の「ceramic(セラミック)」も同じ語源です。土地の伝承では、都市は陶芸の創始者とされる英雄ケラモスによって建てられ、その名にちなんで名づけられたといいます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">物語では、このケラモスはワインの神ディオニュソスとアリアドネの子とされます。建国伝説はしばしば都市の名を英雄に結びつけますが、ここでは、その名が都市の個性を形づくった粘土と火を指しています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">今日オレンを歩くときは、この都市が湾にも名を与えたことを思い出してください。ギョコヴァの古代の名は、この小さな都市に由来します。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -311,7 +330,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ケラモスは体系的に発掘されたことがないため、史料は主に調査、貨幣や碑文の研究です。大半はトルコ語または英語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://pleiades.stoa.org/places/599707" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">地名記録</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Keramos</h3>
@@ -422,10 +441,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ミラス中心部</td><td class="px-5 py-2.5 text-slateink">約40km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ミラス=ボドルム空港</td><td class="px-5 py-2.5 text-slateink">約56km</td><td class="px-5 py-2.5 text-slateink">約55分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダラマン空港</td><td class="px-5 py-2.5 text-slateink">約80km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ケラモス+オレンのビーチ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中に村の城壁の一部とバクジャクの段丘を見たあと、オレンのビーチで泳いだり食事をしたりして過ごします。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ケラモス+ミラス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">先にケラモスを見学し、ミラスに戻ってミラス博物館とウズンユヴァ墓廟を訪れます。博物館には、この地域の古代都市の出土品が展示されています。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ミラスのバスターミナルからオレンへ、ミニバスが間隔をあけて運行しています。夏の週末はとても混むことがあります。車なら、ミラスから村まで約45分です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は早朝か夕方に訪れましょう。遺構は村の中にあるため、私有地に入らないよう注意してください。水と歩きやすい靴を持参してください。</p></div>
         </div>
@@ -507,6 +526,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -514,7 +537,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

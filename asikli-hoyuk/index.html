@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Aşıklı Höyük", "description": "Aksaray'daki Aşıklı Höyük: yaklaşık 10.000 yıllık kerpiç köy, koyun-keçi yönetiminin izleri, yeniden kurulmuş evler, ücretsiz giriş ve ulaşım rehberi.", "url": "https://anatoliaguides.com/asikli-hoyuk/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Asikli_Hoyuk_sarah_c_murray_6176.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Aksaray", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3489, "longitude": 34.2297}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Aşıklı Höyük ne kadar eski?", "acceptedAnswer": {"@type": "Answer", "text": "Yerleşim yaklaşık MÖ 8200'de, bazı yayınlara göre MÖ 8400'e doğru kurulmuş ve yaklaşık bin yıl sürmüştür. Bu, onu Orta Anadolu'nun bilinen en eski köylerinden biri yapar."}}, {"@type": "Question", "name": "Giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Turkishmuseums.com'da bütün kategoriler için ücretsiz görünüyor. Yine de gitmeden resmî siteden ya da Aksaray Müzesi'nden teyit edin."}}, {"@type": "Question", "name": "Dünyanın ilk beyin ameliyatı burada mı yapıldı?", "acceptedAnswer": {"@type": "Answer", "text": "Aksaray Müzesi'nde sergilenen, genç bir kadına ait kafatasında trepanasyon izi bulunduğu belirtilir ve bu en eski örneklerden biri sayılır. \"Dünyanın ilk beyin ameliyatı\" ifadesi ise popüler bir yorumdur; kesin bir \"ilk\" iddiası için hakemli kaynaklara bakmak gerekir."}}, {"@type": "Question", "name": "Burada ne görülür?", "acceptedAnswer": {"@type": "Answer", "text": "Höyüğün girişinde kazı verilerine dayanarak yeniden kurulmuş yarı gömülü ve dikdörtgen kerpiç evler, deneysel tarla ve kazı alanı görülür."}}, {"@type": "Question", "name": "Ihlara Vadisi'ne ne kadar yakın?", "acceptedAnswer": {"@type": "Answer", "text": "Melendiz Çayı, Aşıklı'nın kıyısından Ihlara Vadisi'ne doğru akar. Selime–Aşıklı–Kızılkaya yürüyüş rotaları bu yakınlığı kullanır; araçla da kısa sürede ulaşılır."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KÖY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Taşın değil, kerpicin köyü</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Aşıklı Höyük, Gülağaç ilçesine bağlı Kızılkaya köyünün yaklaşık bir kilometre güneyinde, Melendiz Çayı&#39;nın kıyısında yükselir. Volkanik tüfle kaplı bu vadi, çevresindeki obsidiyen yataklarına ve çayın taşıdığı suya yakınlığıyla ilk yerleşimciler için elverişliydi.</p>
-        <p class="text-slateink leading-relaxed ">Köyün evleri kerpiçten, yani bitki ve hayvan gübresiyle karıştırılıp güneşte kurutulmuş çamur tuğladan yapılmıştı. En eski evler yarı gömülü ve ovaldi; sonraki yüzyıllarda tek ya da çok odalı, dikdörtgen planlı, yer üstü evler yaygınlaştı. Dış duvarlarda kapı izine rastlanmaz; girişlerin yüksekte ya da dam üzerinde olduğu düşünülür.</p>
-        <p class="text-slateink leading-relaxed ">Aynı yerde evler yüzyıllar boyunca yenilendi, ocaklar hep aynı köşede yeniden kuruldu; ölüler çoğunlukla ev tabanlarının altına gömüldü. Bu sürekliliğin nedeni (gelenekçilik, geçmişe bağlılık, yapıların bireysel mülk sayılmaması gibi) tartışılmaktadır.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Aşıklı Höyük, Gülağaç ilçesine bağlı Kızılkaya köyünün yaklaşık bir kilometre güneyinde, Melendiz Çayı&#39;nın kıyısında yükselir. Volkanik tüfle kaplı bu vadi, çevresindeki obsidiyen yataklarına ve çayın taşıdığı suya yakınlığıyla ilk yerleşimciler için elverişliydi.</p>
+        <p class="text-slateink leading-relaxed  ">Köyün evleri kerpiçten, yani bitki ve hayvan gübresiyle karıştırılıp güneşte kurutulmuş çamur tuğladan yapılmıştı. En eski evler yarı gömülü ve ovaldi; sonraki yüzyıllarda tek ya da çok odalı, dikdörtgen planlı, yer üstü evler yaygınlaştı. Dış duvarlarda kapı izine rastlanmaz; girişlerin yüksekte ya da dam üzerinde olduğu düşünülür.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Aynı yerde evler yüzyıllar boyunca yenilendi, ocaklar hep aynı köşede yeniden kuruldu; ölüler çoğunlukla ev tabanlarının altına gömüldü. Bu sürekliliğin nedeni (gelenekçilik, geçmişe bağlılık, yapıların bireysel mülk sayılmaması gibi) tartışılmaktadır.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="village" class="filter-btn">Köy Yaşamı</button><button type="button" data-val="research" class="filter-btn">Araştırma</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="village" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 8400–8200 dolayı</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">İlk yerleşimciler</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="build" class="filter-btn">Yapılar</button><button type="button" data-val="life" class="filter-btn">Yaşam ve Buluntular</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yari-gomulu-evler" data-group="build" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative ">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -352,6 +370,8 @@
           <a href="#m-kazi-alani" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      
+      </div>
     </div>
   </section>
 
@@ -363,7 +383,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Bir köyün ilk bin yılı</h2>
         <p class="text-stone-300 leading-relaxed">Aşıklı Höyük&#39;ü eşsiz kılan, köyün ilk bin yılını neredeyse kesintisiz izleyebilmemizdir. Bu uzun kayıt, yerleşik yaşamın bir anda değil, yavaş ve birikimli değişimlerle geliştiğini gösterir.</p><p class="text-stone-300 leading-relaxed">Araştırmalar, mimarideki, yerleşim düzenindeki ve koyun-keçi yönetimindeki değişimin büyük ölçüde yerel koşullarda geliştiğini öne sürüyor. Bu yorumlar Orta Anadolu&#39;nun Neolitik&#39;ini Yakın Doğu&#39;dan gelen hazır bir paketten ibaret görmeyen yaklaşımı güçlendirir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Aynı yerde yeniden inşa</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Evler yaklaşık 30–60 yılda bir, eski duvarların üstünde ve aynı hizada yenilenmiştir; ocaklar aynı köşede kalmıştır.</p>
@@ -385,7 +405,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Aşıklı Höyük üzerine kazı ekibinin hakemli yayınları ve resmî tanıtım sayfalarından bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://doi.org/10.1007/s10814-021-09167-z" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Hakemli Makale</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aşıklı Höyük: The Generative Evolution of a Central Anatolian PPN Settlement in Regional Context</h3>
@@ -496,10 +516,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aksaray kent merkezi</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Selime Manastırı ve Ihlara Vadisi&#39;nin kuzey ucu</td><td class="px-5 py-2.5 text-slateink">~10–15 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Güzelyurt</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nevşehir (Kapadokya)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nevşehir Kapadokya Havalimanı</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 30 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aşıklı + Selime + Ihlara</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah serinliğinde Aşıklı&#39;yı gezin, ardından Selime Manastırı&#39;na ve Melendiz&#39;in kazdığı Ihlara Vadisi&#39;ne geçin. Böylece aynı çayın hem on bin yıllık köyünü hem de Bizans kiliselerini görürsünüz.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aşıklı + Aksaray Müzesi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Höyükten sonra Aksaray&#39;a dönüp Aksaray Müzesi&#39;nde Aşıklı buluntularını ve kafatasını görün. Müze, höyükte göremeyeceğiniz küçük buluntuları tamamlar.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Toplu taşıma sınırlıdır: Aksaray&#39;dan Güzelyurt ve Ihlara yönüne belediye ve ilçe araçları vardır, ancak höyüğe doğrudan sefer yoktur. En pratik yol araç ya da taksidir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında sabah erken saatleri tercih edin; höyükte gölge azdır, su ve şapka bulundurun. Yürüyüş yolundan ayrılmayın ve kerpiç duvarlara basmayın.</p></div>
         </div>
@@ -581,6 +601,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -588,7 +612,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

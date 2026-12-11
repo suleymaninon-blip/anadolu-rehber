@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Colophon", "description": "Guide to Colophon: the Ionian city at Değirmendere in Menderes, its cavalry, Xenophanes, the link to Klaros and Notion, the research history and visiting notes.", "url": "https://anatoliaguides.com/en/kolophon/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolophon_SS_4468_Rv.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.1085, "longitude": 27.1392}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Colophon?", "acceptedAnswer": {"@type": "Answer", "text": "On three hills east of Değirmendere in the Menderes district of İzmir, about 45 km from central İzmir."}}, {"@type": "Question", "name": "Is there an entrance fee or set opening time at Colophon?", "acceptedAnswer": {"@type": "Answer", "text": "Colophon is not listed in the Ministry's İzmir ticket tariff or opening-hours table; it is not a fenced, ticketed site. Ask the İzmir Provincial Directorate of Culture and Tourism before going."}}, {"@type": "Question", "name": "What can you see at Colophon?", "acceptedAnswer": {"@type": "Answer", "text": "Very little is visible; most of the city's known structures lie under soil and vegetation. You mainly read the settlement plan and the surrounding hills, and a visit is more meaningful when combined with Klaros and Notion."}}, {"@type": "Question", "name": "Does the word 'colophon' come from the city?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The name given to the closing note of a book derives from the Greek kolophōn, meaning 'summit' and 'finishing touch', a word also linked to the city's name. 'Colophony', the resin for bows, is named directly after the city."}}, {"@type": "Question", "name": "How do Colophon, Notion and Klaros differ?", "acceptedAnswer": {"@type": "Answer", "text": "Colophon is the main inland city, Notion its coastal harbour, and Klaros the sanctuary with the oracle of Apollo. Notion eventually came to be called 'Colophon-by-the-Sea'."}}, {"@type": "Question", "name": "Are excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "There is no systematic excavation at present. American excavations took place in 1922 and 1925, and between 2010 and 2014 a Turkish-Austrian team carried out survey, geophysical work and LiDAR scans."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The Ionian city with no sea</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">According to Strabo, citing Mimnermus, Colophon was founded by Andraemon, a Pylian; other sources credit Neleus. It counts among the oldest members of the Ionian League and was known for its military strength, above all its cavalry. In the first half of the 7th century BC the Lydian king Gyges took the city, and under Persian rule from the second half of the 6th century BC its importance began to fade.</p>
-        <p class="text-slateink leading-relaxed ">Colophon&#39;s door to the sea was the harbour of Notion, about 15 km to the south. As Colophon declined under the Persians, Notion grew; in 302 BC Lysimachus moved the Colophonians to the new city of Ephesus and Colophon emptied, to be refounded in 281 BC after his death. From the 2nd century BC Notion was called &#39;Colophon-by-the-Sea&#39; or &#39;New Colophon&#39;, and the old city became &#39;Old Colophon&#39;.</p>
-        <p class="text-slateink leading-relaxed ">The sanctuary of Klaros, famous for the oracle of Apollo, was in fact part of Colophon&#39;s territory. The hills east of present-day Değirmendere, by contrast, are covered in olive groves and fields, and the city&#39;s ancient streets lie mostly beneath the soil. To see Colophon is therefore less a matter of walking from stone to stone than of reading the city&#39;s plan from the landscape.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">According to Strabo, citing Mimnermus, Colophon was founded by Andraemon, a Pylian; other sources credit Neleus. It counts among the oldest members of the Ionian League and was known for its military strength, above all its cavalry. In the first half of the 7th century BC the Lydian king Gyges took the city, and under Persian rule from the second half of the 6th century BC its importance began to fade.</p>
+        <p class="text-slateink leading-relaxed  ">Colophon&#39;s door to the sea was the harbour of Notion, about 15 km to the south. As Colophon declined under the Persians, Notion grew; in 302 BC Lysimachus moved the Colophonians to the new city of Ephesus and Colophon emptied, to be refounded in 281 BC after his death. From the 2nd century BC Notion was called &#39;Colophon-by-the-Sea&#39; or &#39;New Colophon&#39;, and the old city became &#39;Old Colophon&#39;.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The sanctuary of Klaros, famous for the oracle of Apollo, was in fact part of Colophon&#39;s territory. The hills east of present-day Değirmendere, by contrast, are covered in olive groves and fields, and the city&#39;s ancient streets lie mostly beneath the soil. To see Colophon is therefore less a matter of walking from stone to stone than of reading the city&#39;s plan from the landscape.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -163,7 +181,7 @@
           <button type="button" data-val="early" class="filter-btn">Early Period</button><button type="button" data-val="archaic" class="filter-btn">Archaic &amp; Classical</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="research" class="filter-btn">Research</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Late 2nd millennium BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Mycenaean traces and foundation stories</h3>
@@ -211,7 +229,7 @@
         <button type="button" data-val="city" class="filter-btn">The City</button><button type="button" data-val="burial" class="filter-btn">Cemetery</button><button type="button" data-val="nearby" class="filter-btn">Nearby</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="city" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -291,7 +309,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Colophon: the city that left its mark on language</h2>
         <p class="text-stone-300 leading-relaxed">The name Colophon is linked to the Greek word kolophōn, meaning &#39;summit&#39; and &#39;finishing touch&#39;, and the publishing term &#39;colophon&#39; for the note at the end of a book derives from it. The city may have taken its name from its position along a line of hills. The proverb Strabo records says that wherever the Colophonian cavalry joined, the battle was settled.</p><p class="text-stone-300 leading-relaxed">The city&#39;s tie to music is just as strong. Strabo lists the poets and musicians Colophon produced; weights found at Colophon show the city&#39;s emblem, a tortoise-shell lyre, and its coins show a kithara. &#39;Colophony&#39;, the pine resin rubbed on the bows of stringed instruments, is also named after the city.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Cavalry and a proverb</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">According to Strabo, the Colophonian horse decided any battle they joined, and &#39;he put Colophon to it&#39; came to mean bringing a matter to a decisive end.</p>
@@ -311,11 +329,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City Buried Under the Olive Groves</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Colophon was once among the twelve Ionian cities. The thinker Xenophanes was born here; he is remembered as one of the first to say that people imagine the gods in their own image.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Then the harbour town of Notion rose and Colophon declined. Olive trees grew over the old streets.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Local folk say that every spring, when the olive groves blossom, music rises from beneath the ground: Colophon&#39;s forgotten poets are still singing.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Colophon was once among the twelve Ionian cities. The thinker Xenophanes was born here; he is remembered as one of the first to say that people imagine the gods in their own image.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Then the harbour town of Notion rose and Colophon declined. Olive trees grew over the old streets.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Local folk say that every spring, when the olive groves blossom, music rises from beneath the ground: Colophon&#39;s forgotten poets are still singing.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_xenophanes_dzz30a" alt="Xenophanes" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Xenophanes</h3>
@@ -342,7 +361,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of archaeological publications, official pages and ancient texts on Colophon; most are in English or Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://izmir.ktb.gov.tr/EN-240334/kolophon-degirmendere--menderes.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Body</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kolophon (Değirmendere–Menderes)</h3>
@@ -453,10 +472,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Menderes town centre</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Klaros sanctuary</td><td class="px-5 py-2.5 text-slateink">~13 km (as the crow flies)</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Selçuk / Ephesus</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central İzmir (Konak)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Colophon + Klaros + Notion</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In the morning read the city&#39;s plan from the hills at Değirmendere, then head south in the afternoon to Klaros and the coastal ruins of Notion. Together the three complete the picture of an inland city, its sanctuary and its harbour.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Colophon + Ephesus</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Cross from Menderes to Selçuk and visit Ephesus in the afternoon. One day then holds both ends of the Ionian world, olive-covered Colophon and marble Ephesus.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is no direct public transport to Colophon. Dolmuş and buses run from İzmir to Menderes, after which you continue to Değirmendere by local dolmuş or taxi. Coming by your own or a rented car is the most practical option.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The remains are mostly under vegetation, so visibility is better in early spring and autumn. To get more out of the visit, see Klaros first and look at the finds in the İzmir Archaeology Museum; they make it easier to understand the city.</p></div>
         </div>
@@ -541,6 +560,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -548,7 +571,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

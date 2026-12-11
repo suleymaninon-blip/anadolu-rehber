@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Mount Nemrut", "description": "Mount Nemrut, King Antiochus I's tumulus with colossal gods at 2,150 m: history, terraces, sunrise, current ticket prices, opening hours and transport.", "url": "https://anatoliaguides.com/en/nemrut-dagi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_da%C4%9F%C4%B1_1.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Adıyaman", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.981, "longitude": 38.7411}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sunrise or sunset?", "acceptedAnswer": {"@type": "Answer", "text": "Sunrise is watched from the East Terrace and sunset from the West Terrace. Sunrise is colder and quieter; sunset is easier logistically and combines well with the Commagene route on the way back."}}, {"@type": "Question", "name": "Is Nemrut open in winter?", "acceptedAnswer": {"@type": "Answer", "text": "The summit road is usually closed by snow from December to March, and the site is temporarily closed to visitors during those months. In shoulder months such as late March and November, check with the Adıyaman Museum Directorate before you go."}}, {"@type": "Question", "name": "How much is admission, and is the Müzekart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Admission for foreign visitors is €10; from 1 April 2027 it will be €11 including an audio guide. Turkish citizens enter with the Müzekart, and Turkish citizens under 18 and over 65 enter free."}}, {"@type": "Question", "name": "Has Antiochus' tomb been found?", "acceptedAnswer": {"@type": "Answer", "text": "No. Despite all the research, including Theresa Goell's excavations, the burial chamber beneath the tumulus has never been reached. It is even debated whether the tomb really lies under the mound."}}, {"@type": "Question", "name": "Is the climb to the summit difficult?", "acceptedAnswer": {"@type": "Answer", "text": "A sloping path of about 600–800 metres leads from the car park to the terraces; at a gentle pace it takes 20–30 minutes. The altitude and wind can leave you short of breath, so take your time."}}, {"@type": "Question", "name": "How long should I stay?", "acceptedAnswer": {"@type": "Answer", "text": "One full day is enough for the summit and the monuments of the national park. If you want to see the sunrise, spending a night in Karadut or Kâhta makes things much easier."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE SANCTUARY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The tomb closest to heaven</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Commagene was a small but wealthy kingdom between the Taurus and the Euphrates, with its capital at Samosata (now beneath the waters of the Atatürk Dam). Breaking away from the Seleucid Empire in the 2nd century BC, it survived by balancing between Rome and Parthia. It reached its height under Antiochus I, who reigned from about 69 to 36 BC.</p>
-        <p class="text-slateink leading-relaxed ">Antiochus proclaimed descent from the Persian king Darius I on his father&#39;s side and from the Seleucid dynasty, founded by one of Alexander the Great&#39;s generals, on his mother&#39;s. He turned this double heritage into a new royal cult that placed him among the gods, and on the highest mountain of his kingdom he built his own sacred tomb sanctuary, a hierothesion. In his inscriptions he decreed that his body would rest here for eternity and that his people should gather here to offer sacrifices on his birthday and coronation day.</p>
-        <p class="text-slateink leading-relaxed ">The summit tumulus was built by heaping up fist-sized pieces of crushed stone; today it stands about 50 metres high and 145 metres across. Terraces to the east, west and north were laid out for ceremonies. Antiochus&#39; burial chamber has never been found, and what lies beneath the tumulus remains Nemrut&#39;s greatest mystery.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Commagene was a small but wealthy kingdom between the Taurus and the Euphrates, with its capital at Samosata (now beneath the waters of the Atatürk Dam). Breaking away from the Seleucid Empire in the 2nd century BC, it survived by balancing between Rome and Parthia. It reached its height under Antiochus I, who reigned from about 69 to 36 BC.</p>
+        <p class="text-slateink leading-relaxed  ">Antiochus proclaimed descent from the Persian king Darius I on his father&#39;s side and from the Seleucid dynasty, founded by one of Alexander the Great&#39;s generals, on his mother&#39;s. He turned this double heritage into a new royal cult that placed him among the gods, and on the highest mountain of his kingdom he built his own sacred tomb sanctuary, a hierothesion. In his inscriptions he decreed that his body would rest here for eternity and that his people should gather here to offer sacrifices on his birthday and coronation day.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The summit tumulus was built by heaping up fist-sized pieces of crushed stone; today it stands about 50 metres high and 145 metres across. Terraces to the east, west and north were laid out for ceremonies. Antiochus&#39; burial chamber has never been found, and what lies beneath the tumulus remains Nemrut&#39;s greatest mystery.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="kommagene" class="filter-btn">Kingdom of Commagene</button><button type="button" data-val="roma" class="filter-btn">Roman Period</button><button type="button" data-val="kesif" class="filter-btn">Discovery &amp; Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kommagene" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">2nd century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">An independent kingdom</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="summit" class="filter-btn">Summit</button><button type="button" data-val="park" class="filter-btn">National Park</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dogu-terasi" data-group="summit" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_Dagi_1.JPG?width=1920" data-cap="The Tumulus and East Terrace" aria-label="Enlarge photo: The Tumulus and East Terrace"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_Dagi_1.JPG?width=800" alt="The Tumulus and East Terrace" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -388,6 +406,8 @@
           <a href="#m-cendere" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (8)</button>
+      </div>
     </div>
   </section>
 
@@ -399,7 +419,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Gods where East meets West</h2>
         <p class="text-stone-300 leading-relaxed">What makes Nemrut unique is the hybrid pantheon Antiochus created. Each god bears both a Greek and a Persian name: Zeus is merged with Oromasdes, the Persian Ahura Mazda; Apollo with the sun god Mithras, Helios and Hermes; and Heracles with Artagnes and Ares. The faces of the statues follow Greek sculptural tradition, while their headdresses and garments recall the Persian court.</p><p class="text-stone-300 leading-relaxed">The king placed himself among these gods, on the same scale as them. The handshake reliefs show the gods receiving him as an equal, and the stelae of the ancestor gallery back the claim with a family tree. It is one of the boldest royal cults of the Hellenistic age.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Gods with two names</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The inscriptions name every god in both Greek and Persian, merging the beliefs of two worlds into a single pantheon.</p>
@@ -419,11 +439,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Throne of the Gods</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Antiochus I was a king with both Greek and Persian blood. He believed himself a descendant of the gods and wished to be worshipped after his death. So he had a giant tumulus raised on the summit of Mount Nemrut, 2,150 metres high.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Around it he set up colossal stone statues of Zeus, Apollo, Heracles and himself. It is said that every time the sun rose and set, their silhouettes turned crimson.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today the heads of the statues have fallen from their bodies and lie on the ground, their faces turned to the wind of millennia. Yet every day hundreds of people climb the mountain to watch that sunrise; in a way, Antiochus&#39; dream came true.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Antiochus I was a king with both Greek and Persian blood. He believed himself a descendant of the gods and wished to be worshipped after his death. So he had a giant tumulus raised on the summit of Mount Nemrut, 2,150 metres high.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Around it he set up colossal stone statues of Zeus, Apollo, Heracles and himself. It is said that every time the sun rose and set, their silhouettes turned crimson.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today the heads of the statues have fallen from their bodies and lie on the ground, their faces turned to the wind of millennia. Yet every day hundreds of people climb the mountain to watch that sunrise; in a way, Antiochus&#39; dream came true.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Antiochus I Theos</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of key publications and official sources on Mount Nemrut and Commagene; the summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/448/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Nemrut Dağ</h3>
@@ -545,10 +566,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karadut</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kâhta</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman (centre)</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 h 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman Airport (ADF)</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1 h 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Malatya (northern access)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~2 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2 h 45 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">The Commagene route</h3><p class="text-sm text-slateink mt-2 leading-relaxed">From Kâhta, visit the Karakuş Tumulus, the Cendere Bridge and Arsameia, then climb Nemrut for sunset. You can spend the night in Karadut or Kâhta.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sunrise and Şanlıurfa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Set off after midnight to watch the sunrise from the East Terrace and stop at Arsameia on the way down. In the afternoon cross the Atatürk Dam and continue to Şanlıurfa and Göbeklitepe.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is no public transport to the summit. Minibus tours from Kâhta and Karadut timed for sunrise and sunset are the most practical option; tours to the northern slope also run from Malatya.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Bring a warm jacket, a windbreaker and a torch even in summer; for sunrise you will walk up in the dark. Climbing on the statues or the stones of the tumulus is forbidden and causes lasting damage.</p></div>
         </div>
@@ -633,6 +654,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -640,7 +665,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

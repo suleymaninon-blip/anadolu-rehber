@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ヒエラポリス・パムッカレ", "description": "白い石灰棚、ローマ劇場、プルトンの門、聖フィリポの殉教記念堂まで、ヒエラポリス＝パムッカレを最新の料金・開場時間・アクセスとともに紹介します。", "url": "https://anatoliaguides.com/ja/hierapolis-pamukkale/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pamukkale_Travertines_-_2014.10_-_panoramio.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Denizli", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.92, "longitude": 29.1233}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "パムッカレとヒエラポリスは同じ入場券で入れますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。石灰棚とヒエラポリス遺跡は1枚の入場券で見学でき、ヒエラポリス考古学博物館も遺跡内にあります。アンティーク・プールでの遊泳は別料金です。"}}, {"@type": "Question", "name": "入場料はいくらですか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "トルコ国民はミュゼカルトで入場でき、18歳未満と65歳以上は無料です。外国人観光客の入場券は30ユーロ（2027年4月1日から35ユーロ）です。"}}, {"@type": "Question", "name": "石灰棚を靴のまま歩けますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。石灰棚を守るため、指定された道を裸足でのみ歩くことができます。場所によっては滑りやすく、ざらついているので、足元に注意してください。"}}, {"@type": "Question", "name": "プルトニオンはどこにありますか。中に入れますか。", "acceptedAnswer": {"@type": "Answer", "text": "プルトニオンは劇場の下、アポロン神殿の隣にあります。洞窟からは今も高濃度の二酸化炭素が出ているため、中には入れず、聖域を囲む道から眺めます。"}}, {"@type": "Question", "name": "ヒエラポリスの見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "石灰棚、劇場、プルトニオン、博物館には最低3〜4時間が必要です。聖フィリポの殉教記念堂、ネクロポリス、アンティーク・プールも加えるなら、半日以上を見込んでください。"}}, {"@type": "Question", "name": "夜に見学できますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。文化観光省の夜間博物館事業により、夏季にはヒエラポリスが夜まで開場します。2025年と2026年は6月1日から10月1日まで実施されました。次のシーズンの日程は turkishmuseums.com でご確認ください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">断層の上に築かれた温泉都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ヒエラポリスは、地下から湧き出る温泉のおかげで生まれた都市です。都市の下を走る活断層が、カルシウムと二酸化炭素を含んだ湧水を地表に運び、水は斜面を流れ下るあいだに石灰分を残して、パムッカレの有名な石灰棚を築きました。同じ断層は、古代の人々が冥界への入口と考えた有毒ガスの洞窟にもつながっており、この都市の癒やしと恐怖は同じ源から来ていたのです。</p>
-        <p class="text-slateink leading-relaxed ">都市は紀元前2世紀、ペルガモンのアッタロス朝のもとで、リュコス（チュリュクス）川の谷を見下ろす台地に創建されました。伝承ではエウメネス2世の事績とされますが、確かではありません。名前は一般に「聖なる都市」と解されますが、ペルガモンの伝説的な創建者テレフォスの妻ヒエラに由来するという伝承もあります。紀元前133年にペルガモンの遺贈によりローマ領となり、紀元後60年の大地震の後に一から再建され、織物と交易で栄える豊かな中心地となって、温泉の名声を広めました。</p>
-        <p class="text-slateink leading-relaxed ">キリスト教の伝承では、使徒フィリポ（ピリポ）がヒエラポリスで殉教したとされ、5世紀に彼を記念して建てられた八角形の殉教記念堂によって、この都市は重要な巡礼地となりました。相次ぐ地震と中世の混乱によって町は徐々に縮小し、14世紀には完全に放棄されました。現在、遺跡と石灰棚は一つの遺跡として訪れられ、ユネスコは自然と文化の両方の価値から「複合遺産」として登録しています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ヒエラポリスは、地下から湧き出る温泉のおかげで生まれた都市です。都市の下を走る活断層が、カルシウムと二酸化炭素を含んだ湧水を地表に運び、水は斜面を流れ下るあいだに石灰分を残して、パムッカレの有名な石灰棚を築きました。同じ断層は、古代の人々が冥界への入口と考えた有毒ガスの洞窟にもつながっており、この都市の癒やしと恐怖は同じ源から来ていたのです。</p>
+        <p class="text-slateink leading-relaxed  ">都市は紀元前2世紀、ペルガモンのアッタロス朝のもとで、リュコス（チュリュクス）川の谷を見下ろす台地に創建されました。伝承ではエウメネス2世の事績とされますが、確かではありません。名前は一般に「聖なる都市」と解されますが、ペルガモンの伝説的な創建者テレフォスの妻ヒエラに由来するという伝承もあります。紀元前133年にペルガモンの遺贈によりローマ領となり、紀元後60年の大地震の後に一から再建され、織物と交易で栄える豊かな中心地となって、温泉の名声を広めました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">キリスト教の伝承では、使徒フィリポ（ピリポ）がヒエラポリスで殉教したとされ、5世紀に彼を記念して建てられた八角形の殉教記念堂によって、この都市は重要な巡礼地となりました。相次ぐ地震と中世の混乱によって町は徐々に縮小し、14世紀には完全に放棄されました。現在、遺跡と石灰棚は一つの遺跡として訪れられ、ユネスコは自然と文化の両方の価値から「複合遺産」として登録しています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="modern" class="filter-btn">発掘調査</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前2世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">台地の上の新都市</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="nature" class="filter-btn">自然</button><button type="button" data-val="civic" class="filter-btn">都市</button><button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="funerary" class="filter-btn">ネクロポリス</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-travertenler" data-group="nature" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Travertine_terraces_of_Pamukkale.jpg?width=1920" data-cap="パムッカレの石灰棚" aria-label="写真を拡大: パムッカレの石灰棚"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Travertine_terraces_of_Pamukkale.jpg?width=800" alt="パムッカレの石灰棚" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -397,6 +415,8 @@
           <a href="#m-travertenler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -408,7 +428,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">プルトンの門からクレオパトラのプールまで：断層の都市</h2>
         <p class="text-stone-300 leading-relaxed">ヒエラポリスでは、自然と信仰を切り離すことができません。都市を走る断層は、一方では癒やしの温泉を、もう一方では致死性の二酸化炭素を地表にもたらします。古代の人々はこの二面性を神々で説明しました。温かい水はアポロンの贈り物、洞窟から立ちのぼる死は冥界の主プルトンのものだというのです。生贄の雄牛が倒れる一方で、去勢された神官たちが無傷で歩き出る光景は、訪れた人々にとって奇跡そのものでした。</p><p class="text-stone-300 leading-relaxed">今日も同じ水のおかげで、アンティーク・プールでは地震で倒れた円柱のあいだを泳ぐことができ、石灰棚もその沈殿物で成長を続けています。都市の富もこの力に支えられていました。ネクロポリスにある石棺のレリーフには、水力で動く石切り機械が描かれています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">プルトニオン</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">ストラボンがスズメを投げ入れて即死させた洞窟は、2013年に入口で非常に高濃度の二酸化炭素が計測され、古代の記述が裏づけられました。</p>
@@ -428,11 +448,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">涙から生まれた白い楽園</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">昔、ロイキッポスという若者が、アポロンが追っていた美しいダフネに恋をしました。けれどもアポロンも彼女を愛していました。嫉妬した神は恋敵に耐えられず、ロイキッポスを殺させました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ダフネは泣き、その涙は地面に落ちて、輝く白い岩に変わりました。雪に覆われた斜面のようなパムッカレの白い石灰棚は、この涙からできたと伝えられています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ローマ時代、この奇跡の水の上にヒエラポリスの町が築かれました。ストア派の哲学者エピクテトスもここで生まれました。彼は奴隷としてこの世に生まれながら、自由な思想の最も偉大な声の一人となりました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">昔、ロイキッポスという若者が、アポロンが追っていた美しいダフネに恋をしました。けれどもアポロンも彼女を愛していました。嫉妬した神は恋敵に耐えられず、ロイキッポスを殺させました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ダフネは泣き、その涙は地面に落ちて、輝く白い岩に変わりました。雪に覆われた斜面のようなパムッカレの白い石灰棚は、この涙からできたと伝えられています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ローマ時代、この奇跡の水の上にヒエラポリスの町が築かれました。ストア派の哲学者エピクテトスもここで生まれました。彼は奴隷としてこの世に生まれながら、自由な思想の最も偉大な声の一人となりました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_epiktetos_u6thdn" alt="エピクテトス" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">エピクテトス</h3>
@@ -449,7 +470,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ヒエラポリスに関する公的記録、発掘報告、古代の文献から選んだ資料です。大半は英語、イタリア語、トルコ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/485" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Hierapolis-Pamukkale</h3>
@@ -554,10 +575,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">パムッカレ村</td><td class="px-5 py-2.5 text-slateink">約1 km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カラハユト</td><td class="px-5 py-2.5 text-slateink">約5 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ラオディキア</td><td class="px-5 py-2.5 text-slateink">約12 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デニズリ中心部</td><td class="px-5 py-2.5 text-slateink">約18 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デニズリ・チャルダク空港</td><td class="px-5 py-2.5 text-slateink">約65 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アフロディシアス</td><td class="px-5 py-2.5 text-slateink">約100 km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ヒエラポリス＋ラオディキア</h3><p class="text-sm text-slateink mt-2 leading-relaxed">早めに南門から入り、まだ涼しいうちに石灰棚を見てから、劇場、プルトニオン、博物館へ進みます。午後は近くのラオディキアへ。ヨハネの黙示録に記された七つの教会の一つがあった都市です。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">北から南へ縦断する一日コース</h3><p class="text-sm text-slateink mt-2 leading-relaxed">北門から入り、ネクロポリスとフロンティヌス大通りを歩いて都市を横切り、石灰棚へ下ります。殉教記念堂へ登り、アンティーク・プールでくつろいで、棚の上から夕日を眺めます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">デニズリのバスターミナルからパムッカレとカラハユトへは、ドルムシュ（ミニバス）が頻繁に出ています。デニズリへは、イズミルからの列車、主要都市からの長距離バス、チャルダク空港経由の空路で行けます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">石灰棚は裸足で歩くため、脱ぎ履きしやすい靴と小さなバッグを用意してください。白い地面は日差しを反射するので、サングラスと帽子は必須です。混雑を避けるには、開場直後か日没前に訪れるのがおすすめです。</p></div>
         </div>
@@ -642,6 +663,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -649,7 +674,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

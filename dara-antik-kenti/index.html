@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Dara Antik Kenti", "description": "Mardin Dara Antik Kenti: Bizans'ın Pers sınırındaki garnizon kenti, surları, kaya mezarlı nekropolü, sarnıçları ve güncel ziyaret bilgileri.", "url": "https://anatoliaguides.com/dara-antik-kenti/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.21, "longitude": 40.92}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dara Antik Kenti giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Türkiye Müzeleri sayfasında tüm bilet kategorileri ücretsiz görünüyor ve Mardin İl Kültür ve Turizm Müdürlüğü de girişin ücretsiz olduğunu belirtiyor."}}, {"@type": "Question", "name": "Dara hangi gün kapalı?", "acceptedAnswer": {"@type": "Answer", "text": "Pazartesi günleri kapalıdır. Diğer günler kış aylarında 08.00-17.00, yaz aylarında Türkiye Müzeleri sayfasına göre 08.00-17.30 arası açıktır."}}, {"@type": "Question", "name": "Dara ne kadar sürede gezilir?", "acceptedAnswer": {"@type": "Answer", "text": "Kalıntılar köy içinde ve çevresinde geniş bir alana dağıldığından yarım gün ayırmak gerekir; araçla gezmek süreyi kısaltır."}}, {"@type": "Question", "name": "Dara'ya toplu taşıma var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Mardin İl Kültür ve Turizm Müdürlüğü bölgeye toplu taşıma hizmeti olmadığını belirtir. Taksi, kiralık araç ya da organize tur en pratik yoldur."}}, {"@type": "Question", "name": "Dara'da neler görülür?", "acceptedAnswer": {"@type": "Answer", "text": "Başlıca duraklar nekropol ve Büyük Galeri Mezarı, kayaya oyulmuş sarnıçlar, surlar ve kapılar, agora ve sütunlu cadde ile Büyük Kilise'nin vaftiz havuzudur."}}, {"@type": "Question", "name": "Dara'nın adı Pers kralı Darius'tan mı geliyor?", "acceptedAnswer": {"@type": "Answer", "text": "Bu yaygın bir anlatıdır ancak Mardin İl Kültür ve Turizm Müdürlüğü iddianın arkeolojik olarak doğrulanmadığını belirtir. Bugün görülen yapılar 6. yüzyıl Bizans dönemine aittir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Sınırın taş bekçisi</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Dara, Doğu Roma İmparatoru I. Anastasios zamanında Sasani sınırına yakın bir garnizon kenti olarak kuruldu; yapım çalışmalarının 503-507 arasında yürütüldüğü belirtilir. Kent kurucusunun adına Anastasiopolis diye anıldı. Tur Abdin&#39;in güney yamacında, Mezopotamya ovasına bakan konumu onu hem savunma hem gözetleme için ideal kıldı.</p>
-        <p class="text-slateink leading-relaxed ">Justinianos döneminde surlar güçlendirildi. 530&#39;da Belisarios komutasındaki Bizans ordusu Dara önünde Sasani ordusunu yendi; tarihçi Prokopios hem savaşı hem kentin yapılarını yazdığı eserlerde anlatır. Kent 573&#39;te Sasanilerin eline geçti, 7. yüzyılın ortasından itibaren de Arap yönetimine girdi.</p>
-        <p class="text-slateink leading-relaxed ">Orta Çağ&#39;da kent yavaş yavaş önemini yitirdi; 1251-1259 arasında İlhanlı saldırılarıyla büyük zarar gördü ve 14. yüzyılda küçük bir kırsal yerleşime dönüştü. Bugünkü Oğuz köyü 18. yüzyılın sonunda bu kalıntıların arasında kuruldu; evlerin çoğunda antik yapı taşları yeniden kullanıldı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Dara, Doğu Roma İmparatoru I. Anastasios zamanında Sasani sınırına yakın bir garnizon kenti olarak kuruldu; yapım çalışmalarının 503-507 arasında yürütüldüğü belirtilir. Kent kurucusunun adına Anastasiopolis diye anıldı. Tur Abdin&#39;in güney yamacında, Mezopotamya ovasına bakan konumu onu hem savunma hem gözetleme için ideal kıldı.</p>
+        <p class="text-slateink leading-relaxed  ">Justinianos döneminde surlar güçlendirildi. 530&#39;da Belisarios komutasındaki Bizans ordusu Dara önünde Sasani ordusunu yendi; tarihçi Prokopios hem savaşı hem kentin yapılarını yazdığı eserlerde anlatır. Kent 573&#39;te Sasanilerin eline geçti, 7. yüzyılın ortasından itibaren de Arap yönetimine girdi.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Orta Çağ&#39;da kent yavaş yavaş önemini yitirdi; 1251-1259 arasında İlhanlı saldırılarıyla büyük zarar gördü ve 14. yüzyılda küçük bir kırsal yerleşime dönüştü. Bugünkü Oğuz köyü 18. yüzyılın sonunda bu kalıntıların arasında kuruldu; evlerin çoğunda antik yapı taşları yeniden kullanıldı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="byz" class="filter-btn">Bizans Dönemi</button><button type="button" data-val="after" class="filter-btn">Gerileme</button><button type="button" data-val="dig" class="filter-btn">Kazı Dönemi</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="byz" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">503-507</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Anastasios&#39;un garnizon kenti</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="defense" class="filter-btn">Savunma ve Su</button><button type="button" data-val="funeral" class="filter-btn">Nekropol</button><button type="button" data-val="city" class="filter-btn">Kent Yapıları</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="defense" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=1920" data-cap="Dara Surları ve Kapıları" aria-label="Fotoğrafı büyüt: Dara Surları ve Kapıları"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=800" alt="Dara Surları ve Kapıları" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           <a href="#m-sarnic" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Savaşın gölgesinde su mühendisliği</h2>
         <p class="text-stone-300 leading-relaxed">Dara&#39;yı diğer sınır kentlerinden ayıran, suyu hem savunma hem yaşam aracı olarak kullanma biçimidir. Kordes Deresi surların içinden geçer ve iki su kapısından girip çıkar; kayaya oyulmuş sarnıçlar da bu düzene bağlı depolardır. Sasani ordusunun kuşatma sırasında dereyi kesmeye çalıştığı kaynaklarda anlatılır.</p><p class="text-stone-300 leading-relaxed">Bu yüzden Dara&#39;yı gezerken surları ve sarnıçları birlikte düşünmek gerekir: biri düşmanı durdurmak, diğeri kenti susuz bırakmamak içindi.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Çift demir kapaklı su kapısı</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Kuzey su kapısının çift demir kapağı bugün de sağlamdır; dere bu kemerli açıklıktan kente girer.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Bizans&#39;ın Gözcüsü</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Dara kenti Pers topraklarıyla tam sınırdaydı. Her yıl savaş, her yıl antlaşma.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kentin dev sarnıçları büyük bir gizem olarak anlatılır: yeraltında kilometrelerce uzanan su tünelleri.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Halk anlatısına göre bu tüneller Pers tarafına kadar uzanıyor. Bir Bizanslı asker geceleri tünelden geçer, Pers kampındaki bilgileri getirirmiş. Arkeolojik olarak böyle bir tünel belgelenmiş değildir; sarnıçlar ise gerçektir.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Dara kenti Pers topraklarıyla tam sınırdaydı. Her yıl savaş, her yıl antlaşma.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Kentin dev sarnıçları büyük bir gizem olarak anlatılır: yeraltında kilometrelerce uzanan su tünelleri.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Halk anlatısına göre bu tüneller Pers tarafına kadar uzanıyor. Bir Bizanslı asker geceleri tünelden geçer, Pers kampındaki bilgileri getirirmiş. Arkeolojik olarak böyle bir tünel belgelenmiş değildir; sarnıçlar ise gerçektir.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">I. Anastasios</h3>
@@ -437,7 +458,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Dara&#39;nın tarihi, yapıları ve kazısına dair resmî sayfalar, akademik bir veri tabanı ve haber kaynakları.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/22330-mardin-dara-archaeological-site/22330/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mardin Dara Archaeological Site (Türkiye Müzeleri)</h3>
@@ -536,10 +557,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mardin şehir merkezi</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nusaybin</td><td class="px-5 py-2.5 text-slateink">~18 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Deyrulzafaran Manastırı</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mardin Havalimanı</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~2 saat</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Yarım gün: Dara</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce girişteki nekropolü, ardından sarnıçları ve surları gezin; agoradaki sütunlu caddeye uğrayıp köyde mola verin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Tam gün: Dara ve Mardin</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Dara&#39;yı gezin, öğleden sonra Mardin&#39;e dönüp Deyrulzafaran&#39;ı ve eski şehri ekleyin.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Mardin İl Kültür ve Turizm Müdürlüğü bölgeye toplu taşıma hizmeti olmadığını belirtir; taksi, kiralık araç ya da organize tur en pratik seçeneklerdir. Bazı kaynaklar Oğuz&#39;a sınırlı sayıda minibüs seferinden söz ediyor; bunları önceden teyit edin.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yazın sıcaklık çok yüksektir; sabah erken gelin, su ve şapka alın. Kalıntılar köy içinde olduğundan özel evlere ve ekili alanlara girmeyin, sarnıç ve mezar girişlerinde dikkatli olun.</p></div>
         </div>
@@ -624,6 +645,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -631,7 +656,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

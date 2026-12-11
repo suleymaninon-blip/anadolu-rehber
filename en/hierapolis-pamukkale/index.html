@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Hierapolis – Pamukkale", "description": "Your guide to Hierapolis–Pamukkale: white travertines, the Roman theatre, Pluto's Gate and the Martyrium of St Philip, plus current tickets, hours and travel.", "url": "https://anatoliaguides.com/en/hierapolis-pamukkale/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pamukkale_Travertines_-_2014.10_-_panoramio.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Denizli", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.92, "longitude": 29.1233}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are Pamukkale and Hierapolis on the same ticket?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The travertines and the ruins of Hierapolis are visited on a single ticket, and the Hierapolis Archaeological Museum is inside the site. Swimming in the Antique Pool is charged separately."}}, {"@type": "Question", "name": "How much is the entrance fee, and is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Turkish citizens can enter with a MüzeKart, and those under 18 or over 65 enter free. For foreign visitors the ticket is €30 (€35 from 1 April 2027)."}}, {"@type": "Question", "name": "Can I walk on the travertines in shoes?", "acceptedAnswer": {"@type": "Answer", "text": "No. To protect the travertines you may only walk barefoot along the designated path. The surface is slippery in places and rough in others, so tread carefully."}}, {"@type": "Question", "name": "Where is the Ploutonion, and can I go inside?", "acceptedAnswer": {"@type": "Answer", "text": "The Ploutonion lies below the theatre, next to the Temple of Apollo. Because dense carbon dioxide still escapes from the cave, you cannot enter it; it is viewed from the path around the sanctuary."}}, {"@type": "Question", "name": "How long does it take to visit Hierapolis?", "acceptedAnswer": {"@type": "Answer", "text": "Allow at least 3–4 hours for the travertines, theatre, Ploutonion and museum. If you want to add the Martyrium of St Philip, the necropolis and the Antique Pool, plan for more than half a day."}}, {"@type": "Question", "name": "Can I visit at night?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Under the Ministry's night museum programme, Hierapolis stays open into the evening in summer; in 2025 and 2026 it ran from 1 June to 1 October. Check turkishmuseums.com for the new season's dates."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A spa town built on a fault line</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Hierapolis owes its existence to the hot water that wells up from below. An active fault running beneath the city brings spring water laden with calcium and carbon dioxide to the surface; as it flows down the slope it leaves lime behind, building the famous travertine steps of Pamukkale. The same fault feeds the poison-gas cave that the ancients took for a gateway to the underworld, so the city&#39;s healing and its terror came from the very same source.</p>
-        <p class="text-slateink leading-relaxed ">The city was founded in the 2nd century BC under the Attalid kings of Pergamon, on a plateau overlooking the Lycus (Çürüksu) valley; tradition credits Eumenes II, though this is not certain. Its name is usually read as &#39;holy city&#39;, while another tradition links it to Hiera, wife of Telephus, the legendary founder of Pergamon. Passing to Rome with the Pergamene inheritance in 133 BC, Hierapolis was rebuilt from scratch after the great earthquake of AD 60 and grew into a wealthy centre of textiles and trade, famous for its thermal waters.</p>
-        <p class="text-slateink leading-relaxed ">Christian tradition holds that the apostle Philip was martyred at Hierapolis, and the octagonal martyrium built in his memory in the 5th century made the city an important pilgrimage centre. Repeated earthquakes and the turbulent Middle Ages gradually shrank the town, and by the 14th century it had been abandoned altogether. Today the ruins and the travertines are visited as a single site, and UNESCO listed it as a &#39;mixed&#39; property for both its natural and its cultural value.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Hierapolis owes its existence to the hot water that wells up from below. An active fault running beneath the city brings spring water laden with calcium and carbon dioxide to the surface; as it flows down the slope it leaves lime behind, building the famous travertine steps of Pamukkale. The same fault feeds the poison-gas cave that the ancients took for a gateway to the underworld, so the city&#39;s healing and its terror came from the very same source.</p>
+        <p class="text-slateink leading-relaxed  ">The city was founded in the 2nd century BC under the Attalid kings of Pergamon, on a plateau overlooking the Lycus (Çürüksu) valley; tradition credits Eumenes II, though this is not certain. Its name is usually read as &#39;holy city&#39;, while another tradition links it to Hiera, wife of Telephus, the legendary founder of Pergamon. Passing to Rome with the Pergamene inheritance in 133 BC, Hierapolis was rebuilt from scratch after the great earthquake of AD 60 and grew into a wealthy centre of textiles and trade, famous for its thermal waters.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Christian tradition holds that the apostle Philip was martyred at Hierapolis, and the octagonal martyrium built in his memory in the 5th century made the city an important pilgrimage centre. Repeated earthquakes and the turbulent Middle Ages gradually shrank the town, and by the 14th century it had been abandoned altogether. Today the ruins and the travertines are visited as a single site, and UNESCO listed it as a &#39;mixed&#39; property for both its natural and its cultural value.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">2nd century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">A new city on the plateau</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="nature" class="filter-btn">Nature</button><button type="button" data-val="civic" class="filter-btn">City</button><button type="button" data-val="sacred" class="filter-btn">Sacred</button><button type="button" data-val="funerary" class="filter-btn">Necropolis</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-travertenler" data-group="nature" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Travertine_terraces_of_Pamukkale.jpg?width=1920" data-cap="The Travertines of Pamukkale" aria-label="Enlarge photo: The Travertines of Pamukkale"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Travertine_terraces_of_Pamukkale.jpg?width=800" alt="The Travertines of Pamukkale" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -396,6 +414,8 @@
           <a href="#m-travertenler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -407,7 +427,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">From Pluto&#39;s Gate to Cleopatra&#39;s Pool: a city of the fault line</h2>
         <p class="text-stone-300 leading-relaxed">At Hierapolis, nature and belief cannot be separated. The fault that runs through the city brings healing hot water to the surface on one side and lethal carbon dioxide on the other. The ancients explained this duality through their gods: the warm water was the gift of Apollo, the death rising from the cave that of Pluto, lord of the underworld. To visitors, the sight of sacrificial bulls collapsing while the eunuch priests walked out unharmed was nothing short of a miracle.</p><p class="text-stone-300 leading-relaxed">Today the same water lets you swim among columns toppled by earthquakes in the Antique Pool, and the travertines are still growing from its deposits. The city&#39;s wealth rested on this energy too: a relief on a sarcophagus in the necropolis shows a stone-cutting machine driven by water.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The Ploutonion</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The cave into which Strabo threw sparrows that promptly died confirmed the ancient accounts in 2013, when very high carbon dioxide levels were measured at its mouth.</p>
@@ -427,11 +447,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The White Paradise Born of Tears</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The story goes that a young man named Leucippus once fell in love with the beautiful Daphne, whom Apollo was pursuing. But Apollo loved her too; the jealous god could not bear his rival and had Leucippus killed.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Daphne wept, and her tears fell to the ground and turned into gleaming white rock. The white travertines of Pamukkale, which look like a snow-covered slope, are said to have formed from these tears.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In Roman times the city of Hierapolis rose above these miraculous waters. The Stoic philosopher Epictetus was born here too: he came into the world a slave, yet became one of the greatest voices of free thought.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The story goes that a young man named Leucippus once fell in love with the beautiful Daphne, whom Apollo was pursuing. But Apollo loved her too; the jealous god could not bear his rival and had Leucippus killed.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Daphne wept, and her tears fell to the ground and turned into gleaming white rock. The white travertines of Pamukkale, which look like a snow-covered slope, are said to have formed from these tears.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">In Roman times the city of Hierapolis rose above these miraculous waters. The Stoic philosopher Epictetus was born here too: he came into the world a slave, yet became one of the greatest voices of free thought.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_epiktetos_u6thdn" alt="Epictetus" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Epictetus</h3>
@@ -448,7 +469,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official records, excavation publications and ancient texts on Hierapolis; most are in English, Italian or Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/485" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Hierapolis-Pamukkale</h3>
@@ -553,10 +574,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Pamukkale village</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karahayıt</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Laodicea</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Denizli</td><td class="px-5 py-2.5 text-slateink">~18 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Denizli Çardak Airport</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aphrodisias</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 45 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Hierapolis + Laodicea</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Enter early through the South Gate to see the travertines while it is still cool, then carry on to the theatre, the Ploutonion and the museum. In the afternoon, head to nearby Laodicea, home to one of the Seven Churches of the Book of Revelation.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">North-to-south full tour</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Enter through the North Gate and walk through the necropolis and along Frontinus Street, crossing the city down to the travertines. Climb to the martyrium, relax in the Antique Pool, then watch the sunset from the top of the terraces.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Frequent minibuses (dolmuş) run from Denizli bus station to Pamukkale and Karahayıt. Denizli can be reached by train from İzmir, by coach from major cities or by air via Çardak Airport.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Since you walk the travertines barefoot, wear shoes that slip off easily and bring a small bag; the white surface reflects the sun, so sunglasses and a hat are essential. Go at opening time or near sunset to avoid the crowds.</p></div>
         </div>
@@ -641,6 +662,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -648,7 +673,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

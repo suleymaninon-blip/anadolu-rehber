@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Древний город Дара", "description": "Древний город Дара в Мардине: византийский гарнизонный город на персидской границе со стенами, скальным некрополем, цистернами и актуальной информацией.", "url": "https://anatoliaguides.com/ru/dara-antik-kenti/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.21, "longitude": 40.92}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Платный ли вход в древний город Дара?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. На странице Turkish Museums все категории билетов указаны как бесплатные, и Мардинское провинциальное управление культуры и туризма также сообщает, что вход бесплатный."}}, {"@type": "Question", "name": "В какой день Дара закрыта?", "acceptedAnswer": {"@type": "Answer", "text": "По понедельникам. В остальные дни она открыта с 08:00 до 17:00 зимой, а летом, по данным страницы Turkish Museums, с 08:00 до 17:30."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Дары?", "acceptedAnswer": {"@type": "Answer", "text": "Остатки разбросаны на большой площади в деревне и вокруг неё, поэтому отведите полдня; на машине осмотр занимает меньше времени."}}, {"@type": "Question", "name": "Есть ли общественный транспорт до Дары?", "acceptedAnswer": {"@type": "Answer", "text": "Мардинское провинциальное управление культуры и туризма сообщает, что общественного транспорта в этот район нет. Самый практичный способ — такси, арендованная машина или организованный тур."}}, {"@type": "Question", "name": "Что можно увидеть в Даре?", "acceptedAnswer": {"@type": "Answer", "text": "Главные остановки — некрополь и Большая галерейная гробница, скальные цистерны, стены и ворота, агора и колоннадная улица, а также купель Большой церкви."}}, {"@type": "Question", "name": "Назван ли город Дара в честь персидского царя Дария?", "acceptedAnswer": {"@type": "Answer", "text": "Это распространённое предание, но Мардинское провинциальное управление культуры и туризма сообщает, что оно археологически не подтверждено. Видимые сегодня сооружения относятся к византийскому периоду VI века."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Каменный страж на границе</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Дара была основана при восточноримском императоре Анастасии I как гарнизонный город близ границы с державой Сасанидов; строительство, как говорят, шло с 503 по 507 год. По имени основателя город назывался Анастасиополем. Стоя на южном склоне Тур-Абдина и глядя на Месопотамскую равнину, он идеально подходил и для обороны, и для наблюдения.</p>
-        <p class="text-slateink leading-relaxed ">При Юстиниане стены были усилены. В 530 году византийская армия под командованием Велизария разбила сасанидское войско под Дарой; историк Прокопий описывает в своих трудах и битву, и здания города. В 573 году город пал перед Сасанидами, а с середины VII века перешёл под власть арабов.</p>
-        <p class="text-slateink leading-relaxed ">В Средние века город медленно терял значение; в 1251–1259 годах он был сильно разрушен ильханами, а к XIV веку превратился в небольшое сельское поселение. Нынешняя деревня Огуз возникла среди этих руин в конце XVIII века, и во многих её домах использован древний строительный камень.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Дара была основана при восточноримском императоре Анастасии I как гарнизонный город близ границы с державой Сасанидов; строительство, как говорят, шло с 503 по 507 год. По имени основателя город назывался Анастасиополем. Стоя на южном склоне Тур-Абдина и глядя на Месопотамскую равнину, он идеально подходил и для обороны, и для наблюдения.</p>
+        <p class="text-slateink leading-relaxed  ">При Юстиниане стены были усилены. В 530 году византийская армия под командованием Велизария разбила сасанидское войско под Дарой; историк Прокопий описывает в своих трудах и битву, и здания города. В 573 году город пал перед Сасанидами, а с середины VII века перешёл под власть арабов.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В Средние века город медленно терял значение; в 1251–1259 годах он был сильно разрушен ильханами, а к XIV веку превратился в небольшое сельское поселение. Нынешняя деревня Огуз возникла среди этих руин в конце XVIII века, и во многих её домах использован древний строительный камень.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="byz" class="filter-btn">Византийский период</button><button type="button" data-val="after" class="filter-btn">Упадок</button><button type="button" data-val="dig" class="filter-btn">Эпоха раскопок</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="byz" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">503–507</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Гарнизонный город Анастасия</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="defense" class="filter-btn">Оборона и вода</button><button type="button" data-val="funeral" class="filter-btn">Некрополь</button><button type="button" data-val="city" class="filter-btn">Городские здания</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="defense" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=1920" data-cap="Стены и ворота Дары" aria-label="Увеличить фото: Стены и ворота Дары"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=800" alt="Стены и ворота Дары" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           <a href="#m-sarnic" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Водное строительство в тени войны</h2>
         <p class="text-stone-300 leading-relaxed">От других пограничных городов Дару отличает то, как она использовала воду и для обороны, и для жизни. Поток Кордес проходит сквозь стены, входя и выходя через двое водных ворот, а скальные цистерны — это резервуары, встроенные в эту систему. Источники описывают, как сасанидское войско во время осады пыталось перекрыть поток.</p><p class="text-stone-300 leading-relaxed">Поэтому, посещая Дару, стены и цистерны стоит рассматривать вместе: одни должны были остановить врага, другие — не дать городу остаться без воды.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Водные ворота с двойной железной решёткой</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Двойная железная решётка северных водных ворот и сегодня в хорошем состоянии; поток входит в город через этот арочный проём.</p>
@@ -402,11 +422,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Дозорный пост Византии</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Город Дара стоял прямо на границе с персидскими землями. Каждый год война, каждый год договор.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">О гигантских цистернах города рассказывают как о великой тайне: водяные туннели, тянущиеся под землёй на километры.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно народному преданию, эти туннели доходили до самой персидской стороны. Византийский воин ночью проходил по туннелю и приносил вести из персидского лагеря. Такой туннель археологически не подтверждён, но цистерны вполне реальны.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Город Дара стоял прямо на границе с персидскими землями. Каждый год война, каждый год договор.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">О гигантских цистернах города рассказывают как о великой тайне: водяные туннели, тянущиеся под землёй на километры.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Согласно народному преданию, эти туннели доходили до самой персидской стороны. Византийский воин ночью проходил по туннелю и приносил вести из персидского лагеря. Такой туннель археологически не подтверждён, но цистерны вполне реальны.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Анастасий I</h3>
@@ -438,7 +459,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Официальные страницы, академическая база данных и новостные источники об истории, сооружениях и раскопках Дары.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/22330-mardin-dara-archaeological-site/22330/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Официальные</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mardin Dara Archaeological Site (Turkish Museums)</h3>
@@ -537,10 +558,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Мардина</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Нусайбин</td><td class="px-5 py-2.5 text-slateink">~18 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Монастырь Дейрульзафаран</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Мардина</td><td class="px-5 py-2.5 text-slateink">~40 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Диярбакыр</td><td class="px-5 py-2.5 text-slateink">~125 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Полдня: Дара</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Начните с некрополя у входа, затем осмотрите цистерны и стены; загляните на колоннадную улицу на агоре и передохните в деревне.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Целый день: Дара и Мардин</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром осмотрите Дару, а во второй половине дня вернитесь в Мардин и добавьте Дейрульзафаран и старый город.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Мардинское провинциальное управление культуры и туризма сообщает, что общественного транспорта в этот район нет; самый практичный вариант — такси, арендованная машина или организованный тур. Некоторые источники упоминают ограниченное число маршруток в Огуз; подтвердите их заранее.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом температура очень высока; приходите рано, возьмите воду и головной убор. Поскольку остатки расположены в пределах деревни, не заходите в частные дома и на возделанные поля и будьте осторожны у входов в цистерны и гробницы.</p></div>
         </div>
@@ -625,6 +646,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -632,7 +657,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

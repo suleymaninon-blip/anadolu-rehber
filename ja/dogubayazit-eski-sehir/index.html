@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ドウバヤズット旧市街（旧バヤズット）", "description": "アララト山の麓にある旧バヤズット。城、旧バヤズット・モスク、アフメド・ハニの墓、宮殿墓地が残る国境の廃墟の町を、見学情報とともに紹介します。", "url": "https://anatoliaguides.com/ja/dogubayazit-eski-sehir/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%90%D1%80%D1%88%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0%D0%BD%2C_%D0%91%D0%B0%D1%8F%D0%B7%D0%B5%D1%82.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Ağrı", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.55, "longitude": 44.05}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "旧バヤズットとイシャク・パシャ宮殿は同じ場所ですか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。イシャク・パシャ宮殿は旧バヤズットの遺構のなかで最も壮麗な建物ですが、旧市街には城、モスク、墓地、墓廟も含まれます。宮殿は入場券が必要な博物館として別に見学します。"}}, {"@type": "Question", "name": "旧バヤズット・モスクの内部に入れますか。", "acceptedAnswer": {"@type": "Answer", "text": "モスクは礼拝には使われておらず、修復によって姿を保っています。内部に入れるかどうかは現地でお尋ねください。いずれにせよ、外観と城の麓との関係が主な見どころです。"}}, {"@type": "Question", "name": "旧市街はなぜ見捨てられたのですか。", "acceptedAnswer": {"@type": "Answer", "text": "ロシアの占領で町が繰り返し疲弊し、共和国初期に県庁所在地がカラキョセに移って重要性が下がったためです。1930年代に人々は平野の新しい集落へ移り、新しいドウバヤズットは1938年から成長しました。"}}, {"@type": "Question", "name": "アフメド・ハニとは誰ですか。", "acceptedAnswer": {"@type": "Answer", "text": "1651年に生まれ、1707年にドウバヤズットで亡くなったスーフィーの詩人・思想家です。最もよく知られた作品は、二人の若い恋人の物語であるマスナヴィー『メム・ウ・ジン』です。墓はイシャク・パシャ宮殿の近くにあります。"}}, {"@type": "Question", "name": "入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "旧市街の遺跡は野外にあり、入場料は確認されていません。イシャク・パシャ宮殿は有料です。最新の料金とミュゼカルトの有効性は、トルコ博物館のウェブサイトでご確認ください。"}}, {"@type": "Question", "name": "訪れるのにいちばんよい時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "夏と秋は天候が最も快適で、アララト山もよく見えます。冬は一帯が雪に覆われて非常に寒く、道路が閉鎖されることもあります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">旧市街</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">城の麓の町</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">旧バヤズットは、現在の郡の中心から南東へおよそ7〜8キロメートル、標高1,800メートルを超える場所にありました。バヤズット城は北西の険しい岩の上にそびえ、モスクは斜面の麓に、イシャク・パシャ宮殿はさらに高い所に位置していました。町の名は、ジャライル朝の君主アフマド・ジャライルの兄弟バヤズットに由来するというのが、多くの研究者の一致した見方です。</p>
-        <p class="text-slateink leading-relaxed ">ウラルトゥ人の後、この地域はアッシリア、メディア、ペルシア、ローマ、ビザンツの手を経て、アラブ人、バグラト朝、そして11世紀からはセルジューク朝が支配しました。ティムールは1386〜1387年に城を奪い、カラ・コユンル朝の君主カラ・ユスフは城内に財宝を保管しました。町は1514年のチャルディラーンの戦いの後にオスマン帝国に加わり、バヤズット県の中心となりました。</p>
-        <p class="text-slateink leading-relaxed ">19世紀にはロシアとペルシアの攻撃を受け、町は繰り返し疲弊しました。共和国初期に県庁所在地がカラキョセに移り、1935年にバヤズットはドウバヤズットと改称され、人々は平野の新しい集落へ移り始めました。旧市街は石材、城、墓地とともに残され、今日それを訪れることは、わずかに残る建物から過去のすべてを読み取ることでもあります。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">旧バヤズットは、現在の郡の中心から南東へおよそ7〜8キロメートル、標高1,800メートルを超える場所にありました。バヤズット城は北西の険しい岩の上にそびえ、モスクは斜面の麓に、イシャク・パシャ宮殿はさらに高い所に位置していました。町の名は、ジャライル朝の君主アフマド・ジャライルの兄弟バヤズットに由来するというのが、多くの研究者の一致した見方です。</p>
+        <p class="text-slateink leading-relaxed  ">ウラルトゥ人の後、この地域はアッシリア、メディア、ペルシア、ローマ、ビザンツの手を経て、アラブ人、バグラト朝、そして11世紀からはセルジューク朝が支配しました。ティムールは1386〜1387年に城を奪い、カラ・コユンル朝の君主カラ・ユスフは城内に財宝を保管しました。町は1514年のチャルディラーンの戦いの後にオスマン帝国に加わり、バヤズット県の中心となりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">19世紀にはロシアとペルシアの攻撃を受け、町は繰り返し疲弊しました。共和国初期に県庁所在地がカラキョセに移り、1935年にバヤズットはドウバヤズットと改称され、人々は平野の新しい集落へ移り始めました。旧市街は石材、城、墓地とともに残され、今日それを訪れることは、わずかに残る建物から過去のすべてを読み取ることでもあります。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="early" class="filter-btn">古代・中世</button><button type="button" data-val="ottoman" class="filter-btn">オスマン朝の県</button><button type="button" data-val="modern" class="filter-btn">国境の町の終わり</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ウラルトゥ時代</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">最初の要塞と岩窟墓</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="fortress" class="filter-btn">城</button><button type="button" data-val="sacred" class="filter-btn">宗教建築</button><button type="button" data-val="memory" class="filter-btn">墓地と記憶</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bayezid-kalesi" data-group="fortress" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%90%D1%80%D1%88%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0%D0%BD%2C_%D0%91%D0%B0%D1%8F%D0%B7%D0%B5%D1%82.JPG?width=1920" data-cap="バヤズット城" aria-label="写真を拡大: バヤズット城"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%90%D1%80%D1%88%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0%D0%BD%2C_%D0%91%D0%B0%D1%8F%D0%B7%D0%B5%D1%82.JPG?width=800" alt="バヤズット城" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -293,7 +311,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">石を持ち去られ、名を変えた町</h2>
         <p class="text-stone-300 leading-relaxed">旧バヤズットの物語は、建物だけでなく、それらが消えていった経緯によっても語られます。19世紀の旅行者の版画には、町を囲む外壁がはっきりと描かれていますが、今ではほとんど痕跡が残っていません。</p><p class="text-stone-300 leading-relaxed">町が見捨てられた後、石材は持ち去られ、廃墟は宝探しによる被害も受けました。そのため研究者は、この地域に今も立つすべての建造物を記録することの重要性を強調しています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">版画に描かれた町</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">19世紀のフランスやイギリスの旅行者の素描には、旧バヤズットが城壁に囲まれた小さな町として描かれています。</p>
@@ -313,11 +331,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">ノアの山</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">この山がなぜアール（痛み）と呼ばれるのかという問いに、地元の人々には答えがあります。大洪水の後、ノアはこの山に箱舟を着け、岸に降りようとしたとき、足が岩に引っかかって痛みを負ったというのです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">箱舟を探す人々は、山頂の近くに木材が残っていて、10年に一度、誰かがそこへ登ろうとすると言います。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ノアの箱舟が本当にそこにあるのかどうかは、誰にもわかりません。けれどもアララト山は毎朝、陽の光に頬を染め、麓に暮らす人々は今も同じ伝説を語り継いでいます。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">この山がなぜアール（痛み）と呼ばれるのかという問いに、地元の人々には答えがあります。大洪水の後、ノアはこの山に箱舟を着け、岸に降りようとしたとき、足が岩に引っかかって痛みを負ったというのです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">箱舟を探す人々は、山頂の近くに木材が残っていて、10年に一度、誰かがそこへ登ろうとすると言います。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ノアの箱舟が本当にそこにあるのかどうかは、誰にもわかりません。けれどもアララト山は毎朝、陽の光に頬を染め、麓に暮らす人々は今も同じ伝説を語り継いでいます。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">アフメド・ハニ</h3>
@@ -334,7 +353,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">旧バヤズットの歴史と建物に関する学術論文、百科事典の項目、公的記録の一部です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/pub/ataunigsfd/article/33421" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">建築</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ağrı ve Çevresinde Osmanlı Döneminde Mimari Yapılaşma</h3>
@@ -439,10 +458,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イシャク・パシャ宮殿</td><td class="px-5 py-2.5 text-slateink">約0.2 km</td><td class="px-5 py-2.5 text-slateink">徒歩約3分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ドウバヤズット中心部</td><td class="px-5 py-2.5 text-slateink">約7 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ウードゥル</td><td class="px-5 py-2.5 text-slateink">約85 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アール（市）</td><td class="px-5 py-2.5 text-slateink">約110 km</td><td class="px-5 py-2.5 text-slateink">約1時間40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ヴァン</td><td class="px-5 py-2.5 text-slateink">約190 km</td><td class="px-5 py-2.5 text-slateink">約3時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">旧市街と宮殿の半日コース</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まず旧バヤズット・モスクと城の麓を訪れ、アフメド・ハニの墓に立ち寄ってから、イシャク・パシャ宮殿を見学します。午後はドウバヤズットの町へ下り、アフメド・ハニ市立博物館を加えます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アララト山の眺め</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夕暮れ近くに、宮殿周辺の展望地からアララト山を眺めます。夕食はドウバヤズットの中心部でどうぞ。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ドウバヤズットの中心部から宮殿まで、ドルムシュ（乗合ミニバス）とタクシーが走っています。時刻表は季節により変わるため、出発前にご確認ください。遺跡は宮殿へ向かう道のすぐ周辺にあります。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">標高1,800メートルを超えるため、天候が急に冷え込むことがあります。ウインドブレーカーをお持ちください。遺跡に登ったり石を動かしたりしないでください。訪問前に郡庁のお知らせもご確認ください。</p></div>
         </div>
@@ -527,6 +546,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -534,7 +557,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

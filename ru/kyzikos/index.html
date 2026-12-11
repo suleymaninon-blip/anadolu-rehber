@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Кизик", "description": "Кизик в Эрдеке, Балыкесир: древняя столица Мраморного моря с тремя гаванями, храм Адриана, названный восьмым чудом света, амфитеатр и путеводитель.", "url": "https://anatoliaguides.com/ru/kyzikos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075776374.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Balıkesir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.38, "longitude": 27.89}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний город Кизик?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Эрдек провинции Балыкесир, близ южного конца перешейка, соединяющего полуостров Капыдаг с материком, прямо у дороги Бандырма–Эрдек. Местное название также указывают как Белкыс."}}, {"@type": "Question", "name": "Есть ли входная плата и когда открыто?", "acceptedAnswer": {"@type": "Answer", "text": "Официального объявления о плате за вход или часах работы не найдено; памятник посещается как открытая археологическая территория. Актуальные сведения советуем узнавать в канцелярии каймакама Эрдека или в Министерстве культуры и туризма."}}, {"@type": "Question", "name": "Действительно ли храм Адриана — одно из семи чудес света?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Его нет в классическом списке семи чудес; «восьмое чудо света» — позднее прозвище, данное за размеры. Высота его колонн, как полагают, превышала 21 метр."}}, {"@type": "Question", "name": "Что можно увидеть в Кизике?", "acceptedAnswer": {"@type": "Answer", "text": "Самая известная часть памятника — храм Адриана. Амфитеатр и театр также относятся к важным зданиям города, но поскольку значительная часть города лежит под землёй и в частной собственности, не всё открыто для посетителей."}}, {"@type": "Question", "name": "Продолжаются ли раскопки?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Первые регулярные раскопки проходили в 1989–1997 годах, а второй этап начался в 2006 году и продолжается у храма Адриана силами группы из Университета Бандырма Онеди Эйлюль. В сезон 2025 года обнаружены новые фрагменты колонн."}}, {"@type": "Question", "name": "Сколько времени отвести на Кизик?", "acceptedAnswer": {"@type": "Answer", "text": "Для осмотра памятника достаточно одного–полутора часов. Если сочетать его с Эрдеком и полуостровом Капыдаг, отведите целый день."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город-остров, город-полуостров</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Кизик лежит близ южного конца перешейка, где полуостров Капыдаг, в древности называвшийся Арктонесос («Медвежий остров»), соединяется с материком, на территории нынешнего района Эрдек. Античные авторы отмечают, что Капыдаг сначала был островом и стал полуостровом, слившись с материком в последующие века. Три естественные гавани позволяли городу контролировать и сушу, и морские пути Мраморного моря (Пропонтиды).</p>
-        <p class="text-slateink leading-relaxed ">По преданию, город основал Милет в 756 году до н. э. (по некоторым источникам, в 679 году до н. э.), а в мифе об основании аргонавты случайно убивают царя Кизика. В 410 году до н. э. афинский полководец Алкивиад разбил спартанский флот у города, а в 74 году до н. э. Митридат VI осаждал его, пока Лукулл не снял осаду. Электровые монеты города — сплав золота и серебра — служили эталоном в регионе.</p>
-        <p class="text-slateink leading-relaxed ">Золотой век Кизика пришёлся на римское время, особенно на II и III века н. э., а при реорганизации провинций Диоклетианом он стал столицей провинции Геллеспонт. В последующие века частые землетрясения ослабили город; население постепенно ушло, а здания разбирали на камень.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Кизик лежит близ южного конца перешейка, где полуостров Капыдаг, в древности называвшийся Арктонесос («Медвежий остров»), соединяется с материком, на территории нынешнего района Эрдек. Античные авторы отмечают, что Капыдаг сначала был островом и стал полуостровом, слившись с материком в последующие века. Три естественные гавани позволяли городу контролировать и сушу, и морские пути Мраморного моря (Пропонтиды).</p>
+        <p class="text-slateink leading-relaxed  ">По преданию, город основал Милет в 756 году до н. э. (по некоторым источникам, в 679 году до н. э.), а в мифе об основании аргонавты случайно убивают царя Кизика. В 410 году до н. э. афинский полководец Алкивиад разбил спартанский флот у города, а в 74 году до н. э. Митридат VI осаждал его, пока Лукулл не снял осаду. Электровые монеты города — сплав золота и серебра — служили эталоном в регионе.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Золотой век Кизика пришёлся на римское время, особенно на II и III века н. э., а при реорганизации провинций Диоклетианом он стал столицей провинции Геллеспонт. В последующие века частые землетрясения ослабили город; население постепенно ушло, а здания разбирали на камень.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Архаика и классика</button><button type="button" data-val="roman" class="filter-btn">Эллинизм и Рим</button><button type="button" data-val="late" class="filter-btn">Поздний период и наши дни</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">VIII век до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Милетская колония</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Культовые здания</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="city" class="filter-btn">Город, гавани и некрополь</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-hadrian-tapinagi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Bandirma_Cyzicus_Zeus_temple_2842.jpg?width=1920" data-cap="Храм Адриана" aria-label="Увеличить фото: Храм Адриана"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bandirma_Cyzicus_Zeus_temple_2842.jpg?width=800" alt="Храм Адриана" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -306,7 +324,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Кизикские статеры: деньги города</h2>
         <p class="text-stone-300 leading-relaxed">Самым знаменитым экспортом Кизика была не архитектура, а его деньги. С VI по IV век до н. э. город чеканил монеты-статеры из электра — природного сплава золота и серебра. Эти монеты принимали за пределами региона, и в IV веке до н. э. соседние города определяли вес своих монет по кизикскому статеру.</p><p class="text-stone-300 leading-relaxed">Монеты разнесли торговое могущество Кизика далеко за пределы Мраморного моря. Сохранившиеся в музеях экземпляры показывают такие сюжеты, как лучники, головы сатиров и портреты богинь; это разнообразие говорит о свободе города в оформлении монет.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Электровый сплав</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Монеты чеканились из электра — природной смеси золота и серебра.</p>
@@ -326,11 +344,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Восьмое чудо света</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Античность знала семь чудес света, но веками о храме в Кизике говорили то же самое: это чудо. Византийский хронист Иоанн Малала называет храм одним из чудес, а сегодня его по-прежнему называют восьмым чудом света.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Капыдаг когда-то был островом, а город — городом-островом. Со временем он соединился с материком, и его жители стали и людьми суши, и людьми моря. Море присутствует и в мифе об основании города: аргонавты случайно убивают царя Кизика ночью.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">От храма сегодня остались лишь фундаменты, обломки баз и огромные части колонн, найденные при раскопках. Один из крупнейших храмов мира исчез так тихо, но по мере раскопок его части одна за другой встают на место.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Античность знала семь чудес света, но веками о храме в Кизике говорили то же самое: это чудо. Византийский хронист Иоанн Малала называет храм одним из чудес, а сегодня его по-прежнему называют восьмым чудом света.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Капыдаг когда-то был островом, а город — городом-островом. Со временем он соединился с материком, и его жители стали и людьми суши, и людьми моря. Море присутствует и в мифе об основании города: аргонавты случайно убивают царя Кизика ночью.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">От храма сегодня остались лишь фундаменты, обломки баз и огромные части колонн, найденные при раскопках. Один из крупнейших храмов мира исчез так тихо, но по мере раскопок его части одна за другой встают на место.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_eudoksos_mqooex" alt="Евдокс Книдский" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Евдокс Книдский</h3>
@@ -357,7 +376,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка статей руководителей раскопок и классических справочных трудов о Кизике; краткие описания даны лишь для ориентации.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/ataunigsed/issue/2584/33252" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">История города</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kyzikos, Hellespontus&#39;da Bir Eyalet Merkezi</h3>
@@ -468,10 +487,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Эрдек</td><td class="px-5 py-2.5 text-slateink">~7–9 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Бандырма</td><td class="px-5 py-2.5 text-slateink">~13 км</td><td class="px-5 py-2.5 text-slateink">~15–20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Балыкесир</td><td class="px-5 py-2.5 text-slateink">~120 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Бурса</td><td class="px-5 py-2.5 text-slateink">~130 км</td><td class="px-5 py-2.5 text-slateink">~2–2,5 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Бурса Енишехир</td><td class="px-5 py-2.5 text-slateink">~130 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Стамбул</td><td class="px-5 py-2.5 text-slateink">~350 км</td><td class="px-5 py-2.5 text-slateink">~4,5–5 ч по дороге или паромом до Бандырмы</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Кизик + Эрдек и Капыдаг</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром осмотрите храм Адриана и древний город. Во второй половине дня пообедайте на берегу Мраморного моря в Эрдеке и проедьте по прибрежной дороге вокруг полуострова Капыдаг.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Кизик + Бандырма</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После древнего города вернитесь в Бандырму, чтобы осмотреть центр города. Гостям из Стамбула удобно добраться на скоростном морском автобусе или пароме до Бандырмы.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">До Эрдека добираются через Бандырму: маршрутки в Эрдек регулярно отходят от автовокзала Бандырмы и проезжают мимо Кизика. Если вы за рулём, помните, что поворот к памятнику на дороге Бандырма–Эрдек обозначен указателем лишь один раз, и его легко пропустить.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Значительная часть территории смешана с частными владениями и полями; пользуйтесь только проторёнными тропами. Если у храма идут раскопки, уточните у группы. Летом в Эрдеке очень людно, поэтому выбирайте ранние утренние часы.</p></div>
         </div>
@@ -556,6 +575,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -563,7 +586,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

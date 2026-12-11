@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Arslantepe", "description": "Arslantepe in Malatya: earliest traces of the state and bureaucracy, a 4th-millennium BC palace, Melid’s lions, UNESCO listing, tickets, hours and travel tips.", "url": "https://anatoliaguides.com/en/arslantepe/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arslantepe1.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Malatya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3822, "longitude": 38.3612}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Arslantepe?", "acceptedAnswer": {"@type": "Answer", "text": "In Orduzu, in the Battalgazi district of Malatya, about 7 km east of the city centre."}}, {"@type": "Question", "name": "Why is Arslantepe on the UNESCO list?", "acceptedAnswer": {"@type": "Answer", "text": "Because it shows, on the ground and in an excellent state of preservation, how state organisation and a sophisticated bureaucracy emerged in the late 4th millennium BC before writing; the palace complex, seal impressions and earliest swords underpin that assessment."}}, {"@type": "Question", "name": "Is it open to visitors now?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Malatya Governorate, yes: the site, closed on 1 September 2025 for walkway and roof maintenance, reopened on 8 August 2026. Check turkishmuseums.com for the current status before you go."}}, {"@type": "Question", "name": "How much is entry, and is MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "The official website lists 200 TL for Turkish citizens and €5 for foreign visitors; MüzeKart is valid. Prices may change."}}, {"@type": "Question", "name": "How long should I allow?", "acceptedAnswer": {"@type": "Answer", "text": "1.5–2 hours is enough for the mound. If you also visit the Malatya Museum, plan half a day."}}, {"@type": "Question", "name": "Are the statues at the Lion Gate original?", "acceptedAnswer": {"@type": "Answer", "text": "No. The king statue and lion figures at the entrance are copies; the originals are displayed in the Museum of Anatolian Civilizations in Ankara."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE MOUND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Layer upon layer, a short way from the Euphrates</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Arslantepe is an artificial hill about 7 km east of Malatya, rising among the orchards of Orduzu. The tell covers roughly 4.5 hectares and stands in the middle of the fertile Malatya plain, some 15 km from the right bank of the Euphrates. According to UNESCO, people lived here from at least the 6th millennium BC until the late Roman period.</p>
-        <p class="text-slateink leading-relaxed ">What makes the mound famous is its late 4th-millennium BC layer. At that time a palace complex rose here, with storerooms, ceremonial halls and painted walls. Thousands of clay seal impressions show that goods and people were managed through records, in other words that a sophisticated bureaucracy was running before writing existed.</p>
-        <p class="text-slateink leading-relaxed ">The story goes on. Known as Malitiya in Hittite sources, the town became Melid (Malizi), the centre of a Late Hittite kingdom after the empire collapsed, and was famous for its gate guarded by lions. In 712 BC the Assyrian king Sargon II destroyed it, and the mound never regained its former importance.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Arslantepe is an artificial hill about 7 km east of Malatya, rising among the orchards of Orduzu. The tell covers roughly 4.5 hectares and stands in the middle of the fertile Malatya plain, some 15 km from the right bank of the Euphrates. According to UNESCO, people lived here from at least the 6th millennium BC until the late Roman period.</p>
+        <p class="text-slateink leading-relaxed  ">What makes the mound famous is its late 4th-millennium BC layer. At that time a palace complex rose here, with storerooms, ceremonial halls and painted walls. Thousands of clay seal impressions show that goods and people were managed through records, in other words that a sophisticated bureaucracy was running before writing existed.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The story goes on. Known as Malitiya in Hittite sources, the town became Melid (Malizi), the centre of a Late Hittite kingdom after the empire collapsed, and was famous for its gate guarded by lions. In 712 BC the Assyrian king Sargon II destroyed it, and the mound never regained its former importance.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="chalco" class="filter-btn">Chalcolithic</button><button type="button" data-val="bronze" class="filter-btn">Bronze and Iron Ages</button><button type="button" data-val="research" class="filter-btn">Discovery and Protection</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="chalco" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">c. 4300–3900 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first mudbrick houses</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="state" class="filter-btn">Traces of the State in the 4th Millennium</button><button type="button" data-val="later" class="filter-btn">Later Ages and the Museum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-saray" data-group="state" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-malatya-muzesi" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Records before writing: the silent archive of the state</h2>
         <p class="text-stone-300 leading-relaxed">What makes Arslantepe unique is that it can show the emergence of the state and bureaucracy before writing, on the ground. The seal impressions suggest that the flow of goods and people was monitored through records, and the palace plan seems to give that control a spatial form.</p><p class="text-stone-300 leading-relaxed">Its relationship with the Uruk world of southern Mesopotamia has long been debated. According to Marcella Frangipane, who led the excavations for many years, the development at Arslantepe was local in origin and the palace a natural continuation of earlier ceremonial buildings; this view is widely accepted, though every detail remains open to discussion.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Administration without writing</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Thousands of seal impressions show that record-keeping began long before writing.</p>
@@ -416,7 +436,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of UNESCO documents and publications by the excavation team; the summaries are introductory only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1622/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Arslantepe Mound</h3>
@@ -521,10 +541,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Malatya</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Malatya Museum</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Malatya Airport (MLX)</td><td class="px-5 py-2.5 text-slateink">~28 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Battalgazi (Old Malatya)</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Darende</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Elazığ</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 45 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Arslantepe + Malatya Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the mound first, then see the weapons, seals and reliefs from it in the Malatya Museum. That way you connect the structures seen in place with the objects in the display cases.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Arslantepe + Battalgazi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In the afternoon move on to Battalgazi (Old Malatya) and stroll through its historic fabric. The day then runs from the mound’s prehistoric layers to the later ages of the region.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Public transport lines and schedules change, so ask in Malatya for current options. A taxi or your own car is the most practical way to get there.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The plain gets very hot in summer, so arrive early and bring a hat and water. The walkways were renovated in 2026; for wheelchair and pushchair access, contact the museum in advance (+90 422 337 24 82).</p></div>
         </div>
@@ -609,6 +629,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -616,7 +640,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

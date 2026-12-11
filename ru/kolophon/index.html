@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Колофон", "description": "Путеводитель по Колофону: ионийский город у Дейирмендере в Мендересе, его конница, Ксенофан, связь с Кларосом и Нотионом, история раскопок и советы.", "url": "https://anatoliaguides.com/ru/kolophon/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolophon_SS_4468_Rv.JPG?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.1085, "longitude": 27.1392}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний город Колофон?", "acceptedAnswer": {"@type": "Answer", "text": "На трёх холмах к востоку от Дейирмендере в районе Мендерес провинции Измир, примерно в 45 км от центра Измира."}}, {"@type": "Question", "name": "Есть ли в Колофоне входная плата или установленные часы работы?", "acceptedAnswer": {"@type": "Answer", "text": "Колофона нет ни в тарифе Министерства на билеты по Измиру, ни в таблице часов работы; это не огороженный и не билетируемый памятник. Перед поездкой спросите в Измирском управлении культуры и туризма."}}, {"@type": "Question", "name": "Что можно увидеть в Колофоне?", "acceptedAnswer": {"@type": "Answer", "text": "Видно очень мало; большинство известных построек города лежит под землёй и растительностью. В основном вы читаете план поселения и окружающие холмы, а посещение становится содержательнее в сочетании с Кларосом и Нотионом."}}, {"@type": "Question", "name": "Происходит ли слово «колофон» от названия города?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Название заключительной записи в книге восходит к греческому kolophōn — «вершина» и «завершающий штрих»; это слово связывают и с именем города. «Канифоль», смола для смычков, названа непосредственно по городу."}}, {"@type": "Question", "name": "Чем различаются Колофон, Нотион и Кларос?", "acceptedAnswer": {"@type": "Answer", "text": "Колофон — главный внутренний город, Нотион — его прибрежная гавань, а Кларос — святилище с оракулом Аполлона. Нотион в итоге стали называть «Колофоном-на-море»."}}, {"@type": "Question", "name": "Продолжаются ли раскопки?", "acceptedAnswer": {"@type": "Answer", "text": "Систематических раскопок сейчас нет. Американские раскопки проходили в 1922 и 1925 годах, а в 2010–2014 годах турецко-австрийская группа провела разведку, геофизические работы и лидарную съёмку."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Ионийский город без моря</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">По Страбону, ссылающемуся на Мимнерма, Колофон основал пилосец Андремон; другие источники называют Нелея. Город входил в число старейших членов Ионийского союза и славился военной силой, прежде всего конницей. В первой половине VII века до н. э. его захватил лидийский царь Гигес, а с середины VI века до н. э., при персидском владычестве, значение города начало падать.</p>
-        <p class="text-slateink leading-relaxed ">Выходом Колофона к морю была гавань Нотион в 15 км к югу. Пока Колофон при персах приходил в упадок, Нотион рос; в 302 году до н. э. Лисимах переселил колофонцев в новый Эфес, и Колофон опустел, а в 281 году до н. э., после его смерти, был заселён заново. Со II века до н. э. Нотион называли «Колофоном-на-море» или «Новым Колофоном», а прежний город стал «Старым Колофоном».</p>
-        <p class="text-slateink leading-relaxed ">Святилище Кларос, известное оракулом Аполлона, на деле входило в состав владений Колофона. Холмы к востоку от нынешнего Дейирмендере, напротив, покрыты оливковыми рощами и полями, а древние улицы города лежат в основном под землёй. Поэтому увидеть Колофон — значит не столько ходить от камня к камню, сколько читать план города по рельефу.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">По Страбону, ссылающемуся на Мимнерма, Колофон основал пилосец Андремон; другие источники называют Нелея. Город входил в число старейших членов Ионийского союза и славился военной силой, прежде всего конницей. В первой половине VII века до н. э. его захватил лидийский царь Гигес, а с середины VI века до н. э., при персидском владычестве, значение города начало падать.</p>
+        <p class="text-slateink leading-relaxed  ">Выходом Колофона к морю была гавань Нотион в 15 км к югу. Пока Колофон при персах приходил в упадок, Нотион рос; в 302 году до н. э. Лисимах переселил колофонцев в новый Эфес, и Колофон опустел, а в 281 году до н. э., после его смерти, был заселён заново. Со II века до н. э. Нотион называли «Колофоном-на-море» или «Новым Колофоном», а прежний город стал «Старым Колофоном».</p>
+        <p class="text-slateink leading-relaxed  m-ek">Святилище Кларос, известное оракулом Аполлона, на деле входило в состав владений Колофона. Холмы к востоку от нынешнего Дейирмендере, напротив, покрыты оливковыми рощами и полями, а древние улицы города лежат в основном под землёй. Поэтому увидеть Колофон — значит не столько ходить от камня к камню, сколько читать план города по рельефу.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -164,7 +182,7 @@
           <button type="button" data-val="early" class="filter-btn">Ранний период</button><button type="button" data-val="archaic" class="filter-btn">Архаика и классика</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="research" class="filter-btn">Исследования</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Конец II тыс. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Микенские следы и предания об основании</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="city" class="filter-btn">Город</button><button type="button" data-val="burial" class="filter-btn">Некрополь</button><button type="button" data-val="nearby" class="filter-btn">Поблизости</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="city" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -292,7 +310,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Колофон: город, оставивший след в языке</h2>
         <p class="text-stone-300 leading-relaxed">Название Колофон связано с греческим словом «колофон» (kolophōn) — «вершина» и «завершающий штрих», и от него происходит издательский термин «колофон» — заключительная запись в книге. Возможно, город получил имя по положению вдоль цепи холмов. Поговорка, приведённая Страбоном, гласит, что где бы ни появилась колофонская конница, исход битвы был решён.</p><p class="text-stone-300 leading-relaxed">Связь города с музыкой столь же прочна. Страбон перечисляет поэтов и музыкантов, вышедших из Колофона; на найденных там гирях изображена эмблема города — лира из черепашьего панциря, а на монетах — кифара. Канифоль, сосновая смола для смычков струнных инструментов, тоже названа по этому городу.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Конница и поговорка</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">По Страбону, колофонская конница решала исход любой битвы, в которой участвовала, а выражение «он поставил точку, как Колофон» стало означать доведение дела до решительного конца.</p>
@@ -312,11 +330,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город, погребённый под оливковыми рощами</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Колофон был когда-то одним из двенадцати ионийских городов. Здесь родился мыслитель Ксенофан; его помнят как одного из первых, кто сказал, что люди представляют богов по своему образу.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Затем поднялся портовый Нотион, а Колофон пришёл в упадок. Оливы проросли над старыми улицами.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Местные рассказывают, что каждую весну, когда цветут оливковые рощи, из-под земли слышна музыка: это всё ещё поют забытые поэты Колофона.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Колофон был когда-то одним из двенадцати ионийских городов. Здесь родился мыслитель Ксенофан; его помнят как одного из первых, кто сказал, что люди представляют богов по своему образу.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Затем поднялся портовый Нотион, а Колофон пришёл в упадок. Оливы проросли над старыми улицами.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Местные рассказывают, что каждую весну, когда цветут оливковые рощи, из-под земли слышна музыка: это всё ещё поют забытые поэты Колофона.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_xenophanes_dzz30a" alt="Ксенофан" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Ксенофан</h3>
@@ -343,7 +362,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка археологических публикаций, официальных страниц и античных текстов о Колофоне; большинство на английском или турецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://izmir.ktb.gov.tr/EN-240334/kolophon-degirmendere--menderes.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Официальный орган</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kolophon (Değirmendere–Menderes)</h3>
@@ -454,10 +473,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр города Мендерес</td><td class="px-5 py-2.5 text-slateink">~20 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Святилище Кларос</td><td class="px-5 py-2.5 text-slateink">~13 км (по прямой)</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Сельчук / Эфес</td><td class="px-5 py-2.5 text-slateink">~40 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира (Конак)</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Колофон + Кларос + Нотион</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром прочитайте план города по холмам у Дейирмендере, а во второй половине дня отправляйтесь на юг, в Кларос и к прибрежным руинам Нотиона. Вместе эти три места дают цельную картину внутреннего города, его святилища и гавани.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Колофон + Эфес</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из Мендереса проедьте в Сельчук и осмотрите Эфес во второй половине дня. Так за один день можно увидеть оба полюса ионийского мира: поросший оливами Колофон и мраморный Эфес.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Прямого общественного транспорта до Колофона нет. Из Измира до Мендереса ходят долмуши и автобусы, затем до Дейирмендере можно добраться местным долмушем или такси. Самый удобный вариант — собственный или арендованный автомобиль.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Остатки в основном скрыты растительностью, поэтому лучше приезжать ранней весной и осенью. Чтобы получить от поездки больше, сначала посмотрите Кларос и изучите находки в Измирском археологическом музее: так город становится понятнее.</p></div>
         </div>
@@ -542,6 +561,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -549,7 +572,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

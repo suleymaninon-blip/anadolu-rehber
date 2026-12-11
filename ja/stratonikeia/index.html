@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ストラトニケイア", "description": "ヤタウアンの剣闘士と永遠の愛の都市ストラトニケイア案内:体育場、ブレウテリオン、今も人が暮らすエスキヒサル村、料金、開館時間、アクセス。", "url": "https://anatoliaguides.com/ja/stratonikeia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stratonicea_Gymnasium_Elaeothesium_in_2015_4052.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.33, "longitude": 28.06}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ストラトニケイアはどこにありますか", "acceptedAnswer": {"@type": "Answer", "text": "ムーラ県ヤタウアン郡のエスキヒサル村で、ヤタウアン~ミラス道路沿い、ヤタウアン中心部から西へ約6~7kmです。ミラスからは約30km、ムーラからは約49kmです。"}}, {"@type": "Question", "name": "入場料と開館時間を教えてください", "acceptedAnswer": {"@type": "Answer", "text": "省の turkishmuseums.com のページには、トルコ国民の大人200トルコリラ、外国人の大人3ユーロとあります。夏季は08:30~20:00、冬季は08:30~18:30に開いています。料金と時間は変わることがあるので、訪れる前に公式サイトでご確認ください。"}}, {"@type": "Question", "name": "なぜストラトニケイアは剣闘士と永遠の愛の都市と呼ばれるのですか", "acceptedAnswer": {"@type": "Answer", "text": "都市に名を与えた王妃ストラトニケと、セレウコスとその息子アンティオコスの物語は、古代世界で最も語り継がれた恋物語の一つです。剣闘士の碑文や墓碑も数多く見つかっているため、都市は両方の名で知られています。"}}, {"@type": "Question", "name": "遺跡の中に今も住んでいる人はいますか", "acceptedAnswer": {"@type": "Answer", "text": "エスキヒサルの住民の大半は、1950年代末から近くの新しい集落へ移り、旧村には数世帯が残るだけです。村のカフェ、モスク、家々は見学ルート上にあり、見学できます。"}}, {"@type": "Question", "name": "ストラトニケイアはユネスコ世界遺産ですか", "acceptedAnswer": {"@type": "Answer", "text": "まだです。トルコは2015年にユネスコの暫定リストに推薦しました。正式な世界遺産リストに入るには、別の推薦手続きが必要です。"}}, {"@type": "Question", "name": "ストラトニケイアとラギナは同じ日に訪れられますか", "acceptedAnswer": {"@type": "Answer", "text": "はい。ラギナはストラトニケイアの北にあるヘカテの聖域で、古代には聖なる道で都市とつながっていました。チケットと開館時間は別なので、公式サイトでご確認ください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">古代都市の上で続いた暮らし</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ストラトニケイアは、ムーラ県ヤタウアン郡のエスキヒサル村の中、カドゥクレの丘のふもとにあります。省の見学者向けページによれば、この一帯には青銅器時代から人が住み、都市は、ヘレニズム時代の紀元前3世紀に、セレウコス朝の王アンティオコス1世の妻ストラトニケにちなんで名を得ました。</p>
-        <p class="text-slateink leading-relaxed ">カリアの内陸に築かれた都市は、ヘレニズム時代とローマ時代に急速に発展しました。発掘責任者ビラル・ソウトによれば、最盛期の人口は7万人を超えていました。近くにある二つの田園の聖域、ラギナのヘカテ神殿とパナマラのゼウス神殿は、都市の領域に組み込まれ、ストラトニケイアの人々は毎年そこへ行列を行いました。カリア人の共通の集会所であるゼウス・クリュサオレウス神殿も近くで探されていますが、正確な場所はまだ見つかっていません。</p>
-        <p class="text-slateink leading-relaxed ">都市はローマ時代以降も放棄されませんでした。ビザンツ時代の教会、15世紀とされるトルコ式の浴場、1876年に再建されたシャバン・アア・モスク、村の家々が、同じ通りに並んで立っています。エスキヒサルの住民の大半は、1950年代末の地震と、近くの褐炭鉱のために、西の新しい集落へ移り、旧村には数世帯が残るだけです。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ストラトニケイアは、ムーラ県ヤタウアン郡のエスキヒサル村の中、カドゥクレの丘のふもとにあります。省の見学者向けページによれば、この一帯には青銅器時代から人が住み、都市は、ヘレニズム時代の紀元前3世紀に、セレウコス朝の王アンティオコス1世の妻ストラトニケにちなんで名を得ました。</p>
+        <p class="text-slateink leading-relaxed  ">カリアの内陸に築かれた都市は、ヘレニズム時代とローマ時代に急速に発展しました。発掘責任者ビラル・ソウトによれば、最盛期の人口は7万人を超えていました。近くにある二つの田園の聖域、ラギナのヘカテ神殿とパナマラのゼウス神殿は、都市の領域に組み込まれ、ストラトニケイアの人々は毎年そこへ行列を行いました。カリア人の共通の集会所であるゼウス・クリュサオレウス神殿も近くで探されていますが、正確な場所はまだ見つかっていません。</p>
+        <p class="text-slateink leading-relaxed  m-ek">都市はローマ時代以降も放棄されませんでした。ビザンツ時代の教会、15世紀とされるトルコ式の浴場、1876年に再建されたシャバン・アア・モスク、村の家々が、同じ通りに並んで立っています。エスキヒサルの住民の大半は、1950年代末の地震と、近くの褐炭鉱のために、西の新しい集落へ移り、旧村には数世帯が残るだけです。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム</button><button type="button" data-val="roman" class="filter-btn">ローマ</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ</button><button type="button" data-val="turkish" class="filter-btn">トルコ時代</button><button type="button" data-val="modern" class="filter-btn">発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前3世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ストラトニケの名をもつ都市</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="civic" class="filter-btn">公共建築</button><button type="button" data-val="sacred" class="filter-btn">聖なる道</button><button type="button" data-val="later" class="filter-btn">後代</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-gymnasion" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-gymnasion" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">古代、オスマン、共和国が並んで</h2>
         <p class="text-stone-300 leading-relaxed">ストラトニケイアが似た遺跡と異なるのは、遺跡とともに都市の後代の暮らしも保存されている点です。石畳のオスマン時代の通りを歩くと、一方には古代の柱頭があり、もう一方には村のカフェとモスクがあります。発掘チームは作業で時代を分けず、出土品の約3分の1がトルコ時代のものです。</p><p class="text-stone-300 leading-relaxed">この連続性は、アナトリアの都市が層をなして暮らしてきた様子を理解する、貴重な機会となります。夏の夜に開かれる催しや、修復された入口の建物での伝統工芸の復活により、ここは博物館というより、生きた街区のように感じられます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">三つの聖なる中心</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">都市の領域には、ラギナのヘカテと、パナマラのゼウスの聖域が含まれ、カリア人の共通の中心であるゼウス・クリュサオレウスの神殿は、近くで今も探されています。</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">愛の代償:ストラトニケの物語</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">都市の名は、セレウコス朝の王アンティオコス1世の妻ストラトニケに由来します。古代の著述家によれば、ストラトニケは最初アンティオコスの父セレウコスの妻でした。若いアンティオコスは、継母に抱いた恋を誰にも打ち明けられず、日ごとに病で衰えていきました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">医師は、ストラトニケが部屋に入るたびに王子の脈が速まることから、病の原因を悟りました。息子の命を救うため、セレウコスは妻を手放すことに同意し、アンティオコスを共同統治者とし、ストラトニケの夫としました。この話は、古代世界で最も語り継がれた宮廷物語の一つとなりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">永遠の愛の物語は都市の個性に深く入り込み、ストラトニケイアは今も「剣闘士と永遠の愛の都市」と呼ばれています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">都市の名は、セレウコス朝の王アンティオコス1世の妻ストラトニケに由来します。古代の著述家によれば、ストラトニケは最初アンティオコスの父セレウコスの妻でした。若いアンティオコスは、継母に抱いた恋を誰にも打ち明けられず、日ごとに病で衰えていきました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">医師は、ストラトニケが部屋に入るたびに王子の脈が速まることから、病の原因を悟りました。息子の命を救うため、セレウコスは妻を手放すことに同意し、アンティオコスを共同統治者とし、ストラトニケの夫としました。この話は、古代世界で最も語り継がれた宮廷物語の一つとなりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">永遠の愛の物語は都市の個性に深く入り込み、ストラトニケイアは今も「剣闘士と永遠の愛の都市」と呼ばれています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">王妃ストラトニケ</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ユネスコの推薦書、発掘責任者の論文、省の見学者向けページからの抜粋です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/fr/listesindicatives/6041" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient City of Stratonikeia</h3>
@@ -547,10 +568,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ヤタウアン中心部</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ミラス</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ムーラ中心部</td><td class="px-5 py-2.5 text-slateink">~49 km</td><td class="px-5 py-2.5 text-slateink">~50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ボドルム</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1時間10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ミラス=ボドルム空港</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダラマン空港</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1時間30分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ストラトニケイア+ラギナ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中はエスキヒサルで体育場、ブレウテリオン、村を見学し、村のカフェで休憩します。午後は、古代に聖なる道で都市とつながっていたラギナのヘカテ聖域へ進みます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ストラトニケイア+ミラス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中をストラトニケイアで過ごし、午後はミラスへ下ります。ミラス博物館には剣闘士の墓碑の例が展示されており、エウロモスも同じ地域にあります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ムーラ、ミラス、ボドルムからヤタウアンへバスとミニバスが走っており、ヤタウアンからエスキヒサルへはタクシーか自家用車で行けます。レンタカーが最も簡単です。最新の運行状況は、地元の事業者でご確認ください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は日陰が少ないので、早朝か夕方に訪れ、水と帽子をお持ちください。発掘が続いているため、一部の区間が一時的に閉鎖されることがあります。ルートの標識に従ってください。</p></div>
         </div>
@@ -635,6 +656,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -642,7 +667,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

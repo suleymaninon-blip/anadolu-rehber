@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Hierapolis – Pamukkale", "description": "Hierapolis–Pamukkale rehberi: beyaz travertenler, antik tiyatro, Ploutonion ve Philippus Martyrionu; kentin tarihi, güncel giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/hierapolis-pamukkale/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pamukkale_Travertines_-_2014.10_-_panoramio.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Denizli", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.92, "longitude": 29.1233}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pamukkale ve Hierapolis aynı bilet mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Travertenler ve Hierapolis ören yeri tek biletle gezilir; Hierapolis Arkeoloji Müzesi de alanın içindedir. Antik Havuz'da yüzmek ise ayrı ücrete tabidir."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "T.C. vatandaşları MüzeKart ile girebilir; 18 yaş altı ve 65 yaş üstü T.C. vatandaşları ücretsizdir. Yabancı ziyaretçiler için bilet 30 €'dur (1 Nisan 2027'den itibaren 35 €)."}}, {"@type": "Question", "name": "Travertenlere ayakkabıyla çıkılabilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Travertenleri korumak için belirlenen yürüyüş hattında yalnızca çıplak ayakla yürünebilir. Yüzey yer yer kaygan, yer yer pürüzlüdür; dikkatli adım atın."}}, {"@type": "Question", "name": "Ploutonion nerede, içine girilebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Ploutonion, tiyatronun aşağısında Apollon Tapınağı'nın yanındadır. Mağaradan hâlâ yoğun karbondioksit çıktığı için içine girilmez; kutsal alan çevresindeki yoldan izlenir."}}, {"@type": "Question", "name": "Hierapolis'i gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Travertenler, tiyatro, Ploutonion ve müze için en az 3–4 saat gerekir. Philippus Martyrionu, nekropol ve Antik Havuz'u da eklemek isterseniz yarım günden fazlasını ayırın."}}, {"@type": "Question", "name": "Gece ziyareti mümkün mü?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Bakanlığın gece müzeciliği uygulamasıyla Hierapolis yaz aylarında akşam saatlerinde de açık oluyor; 2025 ve 2026'da uygulama 1 Haziran–1 Ekim arasında sürdü. Yeni sezonun takvimini turkishmuseums.com'dan kontrol edin."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Fay hattının üzerinde bir kaplıca kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Hierapolis&#39;in varlık nedeni yerin altından gelen sıcak sudur. Kentin altından geçen aktif fay hattı, kalsiyum ve karbondioksitle yüklü kaynak sularını yüzeye çıkarır; bu sular yamaçtan aşağı akarken kireci çökelterek Pamukkale&#39;nin ünlü traverten basamaklarını oluşturur. Aynı fay, antik çağda yeraltı dünyasının kapısı sayılan zehirli gazlı mağarayı da besler; yani kentin hem şifası hem korkusu aynı kaynaktan gelir.</p>
-        <p class="text-slateink leading-relaxed ">Kent, MÖ 2. yüzyılda Bergama Krallığı&#39;nın, yani Attalosoğulları&#39;nın döneminde Lykos (Çürüksu) vadisine bakan bu platoda kuruldu; kuruluşu geleneksel olarak II. Eumenes&#39;e bağlansa da bu kesin değildir. Adının &#39;kutsal kent&#39; anlamına geldiği düşünülür; bir başka gelenek ise onu Bergama&#39;nın efsanevi kurucusu Telephos&#39;un eşi Hiera&#39;ya bağlar. MÖ 133&#39;te Bergama mirasıyla birlikte Roma&#39;ya geçen kent, MS 60&#39;taki büyük depremin ardından baştan yeniden kuruldu ve Roma döneminde termal sularıyla ünlü, zengin bir dokuma ve ticaret merkezine dönüştü.</p>
-        <p class="text-slateink leading-relaxed ">Hristiyan geleneği, İsa&#39;nın havarilerinden Philippus&#39;un Hierapolis&#39;te şehit edildiğini anlatır; 5. yüzyılda onun anısına yapılan sekizgen martyrion kenti önemli bir hac merkezi yaptı. Ardı ardına gelen depremler ve Orta Çağ&#39;ın karışık yılları kenti zamanla küçülttü ve Hierapolis 14. yüzyılda tamamen terk edildi. Bugün ören yeri ile travertenler tek bir ziyaret alanı olarak geziliyor; UNESCO da burayı hem doğal hem kültürel değerleri nedeniyle &#39;karma alan&#39; olarak listeye aldı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Hierapolis&#39;in varlık nedeni yerin altından gelen sıcak sudur. Kentin altından geçen aktif fay hattı, kalsiyum ve karbondioksitle yüklü kaynak sularını yüzeye çıkarır; bu sular yamaçtan aşağı akarken kireci çökelterek Pamukkale&#39;nin ünlü traverten basamaklarını oluşturur. Aynı fay, antik çağda yeraltı dünyasının kapısı sayılan zehirli gazlı mağarayı da besler; yani kentin hem şifası hem korkusu aynı kaynaktan gelir.</p>
+        <p class="text-slateink leading-relaxed  ">Kent, MÖ 2. yüzyılda Bergama Krallığı&#39;nın, yani Attalosoğulları&#39;nın döneminde Lykos (Çürüksu) vadisine bakan bu platoda kuruldu; kuruluşu geleneksel olarak II. Eumenes&#39;e bağlansa da bu kesin değildir. Adının &#39;kutsal kent&#39; anlamına geldiği düşünülür; bir başka gelenek ise onu Bergama&#39;nın efsanevi kurucusu Telephos&#39;un eşi Hiera&#39;ya bağlar. MÖ 133&#39;te Bergama mirasıyla birlikte Roma&#39;ya geçen kent, MS 60&#39;taki büyük depremin ardından baştan yeniden kuruldu ve Roma döneminde termal sularıyla ünlü, zengin bir dokuma ve ticaret merkezine dönüştü.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Hristiyan geleneği, İsa&#39;nın havarilerinden Philippus&#39;un Hierapolis&#39;te şehit edildiğini anlatır; 5. yüzyılda onun anısına yapılan sekizgen martyrion kenti önemli bir hac merkezi yaptı. Ardı ardına gelen depremler ve Orta Çağ&#39;ın karışık yılları kenti zamanla küçülttü ve Hierapolis 14. yüzyılda tamamen terk edildi. Bugün ören yeri ile travertenler tek bir ziyaret alanı olarak geziliyor; UNESCO da burayı hem doğal hem kültürel değerleri nedeniyle &#39;karma alan&#39; olarak listeye aldı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 2. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Plato üzerinde yeni bir kent</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="nature" class="filter-btn">Doğa</button><button type="button" data-val="civic" class="filter-btn">Kent</button><button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="funerary" class="filter-btn">Nekropol</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-travertenler" data-group="nature" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Travertine_terraces_of_Pamukkale.jpg?width=1920" data-cap="Pamukkale Travertenleri" aria-label="Fotoğrafı büyüt: Pamukkale Travertenleri"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Travertine_terraces_of_Pamukkale.jpg?width=800" alt="Pamukkale Travertenleri" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -396,6 +414,8 @@
           <a href="#m-travertenler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -407,7 +427,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Cehennemin kapısından Kleopatra Havuzu&#39;na: fay hattının kenti</h2>
         <p class="text-stone-300 leading-relaxed">Hierapolis&#39;te doğa ile inanç birbirinden ayrılmaz. Kenti ikiye bölen fay hattı bir yanda şifalı sıcak suları, öte yanda ölümcül karbondioksiti yüzeye taşır. Antik insan bu ikiliği tanrılarla açıkladı: sıcak su Apollon&#39;un, mağaradan yükselen ölüm ise yeraltı tanrısı Pluton&#39;un armağanıydı. Ploutonion&#39;da kurban edilen boğalar ölürken gazdan etkilenmeyen hadım rahiplerin hayatta kalması, ziyaretçilerin gözünde bir mucizeydi.</p><p class="text-stone-300 leading-relaxed">Bugün aynı su, Antik Havuz&#39;da depremde yıkılmış sütunların arasında yüzme imkânı sunuyor; travertenler de bu suyun bıraktığı tortudan oluşmaya devam ediyor. Kentin zenginliği de bu enerjiye dayanıyordu: nekropoldeki bir lahdin kabartması, suyla çalışan bir taş kesme makinesini gösterir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Ploutonion</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Strabon&#39;un içine serçe atıp öldüklerini anlattığı mağara, 2013&#39;te ölçülen yüksek karbondioksit oranlarıyla antik anlatıları doğruladı.</p>
@@ -427,11 +447,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Gözyaşından Doğan Beyaz Cennet</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anlatılana göre bir zamanlar Leukippos adında genç bir adam, Apollon&#39;un peşinden koştuğu güzel Daphne&#39;ye âşık oldu. Ama Apollon da aynı güzeli seviyordu; kıskanç tanrı rakibine dayanamadı ve Leukippos&#39;u öldürttü.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Daphne ağladı; gözyaşları yere düştü ve bembeyaz kayalara dönüştü. Pamukkale&#39;nin karlı bir yamacı andıran beyaz travertenlerinin bu gözyaşlarından oluştuğu söylenir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Roma döneminde Hierapolis kenti bu mucizevi suların üzerinde yükseldi. Stoacı filozof Epiktetos da bu kentte doğdu: köle olarak dünyaya gelmişti ama özgür düşüncenin en büyük temsilcilerinden biri oldu.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anlatılana göre bir zamanlar Leukippos adında genç bir adam, Apollon&#39;un peşinden koştuğu güzel Daphne&#39;ye âşık oldu. Ama Apollon da aynı güzeli seviyordu; kıskanç tanrı rakibine dayanamadı ve Leukippos&#39;u öldürttü.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Daphne ağladı; gözyaşları yere düştü ve bembeyaz kayalara dönüştü. Pamukkale&#39;nin karlı bir yamacı andıran beyaz travertenlerinin bu gözyaşlarından oluştuğu söylenir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Roma döneminde Hierapolis kenti bu mucizevi suların üzerinde yükseldi. Stoacı filozof Epiktetos da bu kentte doğdu: köle olarak dünyaya gelmişti ama özgür düşüncenin en büyük temsilcilerinden biri oldu.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_epiktetos_u6thdn" alt="Epiktetos" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Epiktetos</h3>
@@ -448,7 +469,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Hierapolis üzerine resmî kayıtlar, kazı yayınları ve antik metinlerden bir seçki; yayınların çoğu İngilizce, İtalyanca ya da Türkçedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/485" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Hierapolis-Pamukkale</h3>
@@ -553,10 +574,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Pamukkale kasabası</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~5 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karahayıt</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Laodikeia</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Denizli merkez</td><td class="px-5 py-2.5 text-slateink">~18 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Denizli Çardak Havalimanı</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Afrodisyas</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 45 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Hierapolis + Laodikeia</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah erken Güney Kapı&#39;dan girip travertenleri serinken gezin, ardından tiyatro, Ploutonion ve müzeyle günü sürdürün. Öğleden sonra yakındaki Laodikeia&#39;ya geçerek Kutsal Kitap&#39;taki yedi kiliseden birinin kentini görün.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kuzeyden güneye tam tur</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kuzey Kapı&#39;dan girip nekropol ve Frontinus Caddesi boyunca yürüyerek kentin içinden travertenlere inin. Martyriona tırmanıp Antik Havuz&#39;da dinlendikten sonra gün batımını travertenlerin üstünde izleyin.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Denizli otogarından Pamukkale ve Karahayıt&#39;a düzenli dolmuşlar kalkar. Denizli&#39;ye İzmir&#39;den trenle, büyük şehirlerden otobüsle ya da Çardak Havalimanı&#39;na uçakla ulaşılabilir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Travertenlerde çıplak ayakla yürüneceği için kolay çıkarılan ayakkabı ve küçük bir çanta alın; beyaz yüzey güneşi yansıttığından güneş gözlüğü ve şapka şart. Kalabalıktan kaçmak için açılışta ya da gün batımına yakın saatlerde gidin.</p></div>
         </div>
@@ -641,6 +662,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -648,7 +673,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

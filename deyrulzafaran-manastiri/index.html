@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Deyrulzafaran (Mor Hananyo) Manastırı", "description": "Mardin'deki Deyrulzafaran (Mor Hananyo) Manastırı: yaşayan Süryani Ortodoks manastırı, 1932'ye kadar patrikhane merkezi. Tarihi, yapıları ve ziyaret adabı.", "url": "https://anatoliaguides.com/deyrulzafaran-manastiri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deyrul_Zafaran_-_Ancient_Syriac_Monastery_-_Outside_Mardin_-_Turkey_-_02_%285789013289%29.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.2995, "longitude": 40.7929}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Deyrulzafaran bugün hâlâ kullanılan bir manastır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Süryani Ortodoks cemaati manastırı bugün de ibadet ve manastır yaşamı için kullanır; yapı bir müze değil, yaşayan bir manastırdır. Ziyaret, manastırın düzenlediği rehberli turlarla yapılır."}}, {"@type": "Question", "name": "Neden “Deyrulzafaran” (safran manastırı) deniyor?", "acceptedAnswer": {"@type": "Answer", "text": "Ad 15. yüzyıldan itibaren kullanılıyor. Kaynaklar farklı açıklamalar verir: duvar harcına karıştırıldığı söylenen safran, çevredeki safran tarlaları ya da taşın sarımsı rengi. Resmî adı Mor Hananyo Manastırı'dır."}}, {"@type": "Question", "name": "Patrikhane ne zaman buradan ayrıldı?", "acceptedAnswer": {"@type": "Answer", "text": "Süryani Ortodoks Patrikhanesi 1932'de önce Humus'a, sonra Şam'a taşındı. Manastır, kaynaklara göre 12. yüzyılın ikinci yarısından beri, kesintilerle patrikhane merkeziydi; başlangıç tarihi kaynaklarda 1160'lar ile 1293 arasında değişiyor."}}, {"@type": "Question", "name": "“Güneş Tapınağı” gerçekten bir tapınak mıydı?", "acceptedAnswer": {"@type": "Answer", "text": "Manastırın altındaki yarı yeraltı odaya “Güneş Tapınağı” denir; ancak orada bir güneş tapınağı ya da Roma karakolu bulunduğuna dair kazıyla doğrulanmış bir kanıt yoktur. Yorum bir gelenek ve varsayım olarak ele alınmalıdır."}}, {"@type": "Question", "name": "Mor Gabriel Manastırı ile ilişkisi nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Mor Gabriel (Deyrulumur), Midyat yakınlarında Tur Abdin'in merkezinde yer alır ve geleneğe göre 397'de kurulmuştur. Deyrulzafaran, Mardin yakınında olup iki manastır bölgenin Süryani Ortodoks kültürünün başlıca merkezleri sayılır."}}, {"@type": "Question", "name": "Girişte ücret var mı, rehber şart mı?", "acceptedAnswer": {"@type": "Answer", "text": "Giriş ücretlidir ve rehberli tur ücrete dahildir; güncel tutarı manastırdan öğrenin. Ziyaret rehberli turla yapılır, bu yüzden serbest dolaşım beklemeyin."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">MANASTIR</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Safran renkli taşın evi</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Süryani geleneğine göre manastırı, Roma askerlerinin kaleyi terk etmesinin ardından Mor Şlemun kurdu; yazılı kaynaklar kuruluşu 493 dolaylarına, en eski mimari kalıntılar ise 6. yüzyıl başına tarihler. Sonraki yüzyıllarda 607&#39;de Perslerce tahrip edildiği, Moğol ve Timur dönemlerinde zarar gördüğü anlatılır. 793&#39;te Mardin ve Kfartuta Metropoliti Mor Hananyo yapıyı onardı; manastır bugünkü resmî adını ondan alır.</p>
-        <p class="text-slateink leading-relaxed ">Deyrulzafaran adı, “safran manastırı” anlamına gelir ve 15. yüzyıldan itibaren kullanılır. Adın kaynağı için farklı anlatılar vardır: duvar harcına karışan safran, çevredeki safran tarlaları ya da taşın sarımsı tonu. Manastır 12. yüzyıldan 1932&#39;ye kadar, kesintilerle, Süryani Ortodoks Patrikhanesi&#39;nin merkeziydi; 1166&#39;da Büyük Mikael burada patrik olarak göreve başladı. Patrikhane 1932&#39;de önce Humus&#39;a, sonra Şam&#39;a taşındı.</p>
-        <p class="text-slateink leading-relaxed ">Bölgede yaşananlar manastırın hikâyesinden ayrılamaz: 19. yüzyılın sonundaki saldırılar ve I. Dünya Savaşı sırasında Süryani halkının yaşadığı katliam ve sürgünler (Süryani belleğinde Sayfo, “kılıç”), manastırı bir sığınak hâline getirdi ve manastır kuşatma altında kaldı. Bugün cemaat bu mirasın bakımını üstleniyor; ziyaretçiler ise bir ibadet yerinin konuğudur.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Süryani geleneğine göre manastırı, Roma askerlerinin kaleyi terk etmesinin ardından Mor Şlemun kurdu; yazılı kaynaklar kuruluşu 493 dolaylarına, en eski mimari kalıntılar ise 6. yüzyıl başına tarihler. Sonraki yüzyıllarda 607&#39;de Perslerce tahrip edildiği, Moğol ve Timur dönemlerinde zarar gördüğü anlatılır. 793&#39;te Mardin ve Kfartuta Metropoliti Mor Hananyo yapıyı onardı; manastır bugünkü resmî adını ondan alır.</p>
+        <p class="text-slateink leading-relaxed  ">Deyrulzafaran adı, “safran manastırı” anlamına gelir ve 15. yüzyıldan itibaren kullanılır. Adın kaynağı için farklı anlatılar vardır: duvar harcına karışan safran, çevredeki safran tarlaları ya da taşın sarımsı tonu. Manastır 12. yüzyıldan 1932&#39;ye kadar, kesintilerle, Süryani Ortodoks Patrikhanesi&#39;nin merkeziydi; 1166&#39;da Büyük Mikael burada patrik olarak göreve başladı. Patrikhane 1932&#39;de önce Humus&#39;a, sonra Şam&#39;a taşındı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Bölgede yaşananlar manastırın hikâyesinden ayrılamaz: 19. yüzyılın sonundaki saldırılar ve I. Dünya Savaşı sırasında Süryani halkının yaşadığı katliam ve sürgünler (Süryani belleğinde Sayfo, “kılıç”), manastırı bir sığınak hâline getirdi ve manastır kuşatma altında kaldı. Bugün cemaat bu mirasın bakımını üstleniyor; ziyaretçiler ise bir ibadet yerinin konuğudur.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="kurulus" class="filter-btn">Kuruluş</button><button type="button" data-val="patrikhane" class="filter-btn">Patrikhane Dönemi</button><button type="button" data-val="yakin" class="filter-btn">Yakın Dönem</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kurulus" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">5. yy sonu – 6. yy başı</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Kuruluş</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="sacred" class="filter-btn">İbadet Mekânları</button><button type="button" data-val="complex" class="filter-btn">Manastır Yapıları</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-kilise" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Yaşayan bir manastırda konuk olmak</h2>
         <p class="text-stone-300 leading-relaxed">Deyrulzafaran&#39;ın en önemli özelliği, geçmişte kalmış bir anıt olmaması: yapılar bugün de cemaatin ibadetine ve manastır yaşamına hizmet ediyor. Bu yüzden ziyaret, bir müze gezisinden çok bir cemaatin evine konuk olmaya benzer.</p><p class="text-stone-300 leading-relaxed">Ziyaret rehberli turla yapılır; bu, hem ibadet alanlarının korunmasını hem de yapıların anlamının aktarılmasını sağlar. Manastırın Haziran 2026&#39;dan beri “dumansız hava sahası” ilan edilmiş olduğunu, uygun giyinmeyi ve sessiz konuşmayı unutmayın.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Süryanice ayin</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Kilisede ibadet bugün de Süryanice (Aramice) yapılır; dilin yaşayan bir ibadet dili olduğunu burada duyabilirsiniz.</p>
@@ -327,7 +345,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Deyrulzafaran üzerine akademik ve kurumsal kaynaklardan ve güncel haberlerden bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://origenesdeeuropa.eu/patrimonio/turquia/the-monastery-of-mor-hananyo/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Yapı ve Koruma</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">The Monastery of Mor Hananyo</h3>
@@ -432,10 +450,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mardin (şehir merkezi)</td><td class="px-5 py-2.5 text-slateink">~6–8 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mardin Havalimanı</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dara Antik Kenti</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Midyat</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mor Gabriel Manastırı</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1,5 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1,5 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Mardin ve çevresi günü</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Deyrulzafaran&#39;a gidip öğleden sonra Mardin Eski Şehir&#39;e geçin. Akşamüstü Kasımiye Medresesi ve Ulu Cami çevresini gezebilirsiniz.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Süryani mirası turu</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Deyrulzafaran&#39;ı Dara Antik Kenti ve Midyat yolu üzerindeki Mor Gabriel Manastırı ile birleştirerek bir Süryani Ortodoks mirası rotası kurun. Mor Gabriel&#39;in ziyaret düzeni farklıdır, ayrıca danışın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Manastıra doğrudan düzenli toplu taşıma bilgisi bulunamadı (eski rehberler toplu taşıma olmadığını yazar); Mardin&#39;den taksi ya da düzenlenen turlarla gidebilirsiniz.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Omuz ve dizleri örten sade bir giyim tercih edin; sigara bütün alanlarda yasaktır. Fotoğraf çekerken rehberin yönlendirmesine uyun ve ibadet sırasında çekim yapmayın. Rehberin anlattığı kurallar, bu sayfadaki genel öneriler yerine geçer.</p></div>
         </div>
@@ -520,6 +538,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -527,7 +549,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

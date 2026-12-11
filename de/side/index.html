@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Side", "description": "Reiseführer zur antiken Stadt Side: Tempel des Apollon und der Athena, Theater, Museum von Side, Geschichte einer pamphylischen Hafenstadt, Preise, Zeiten, Anreise.", "url": "https://anatoliaguides.com/de/side/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Apollo_Side_Wide.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.77, "longitude": 31.39}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt das antike Side?", "acceptedAnswer": {"@type": "Answer", "text": "Auf einer Halbinsel etwa 7 km südlich des Zentrums von Manavgat in der Provinz Antalya. Vom Flughafen Antalya sind es etwa 50 Minuten mit dem Auto."}}, {"@type": "Question", "name": "Was kostet das Ticket, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, Inhaber eines türkischen Ausweises können mit der MüzeKart eintreten. Ausländische Besucher zahlen 7 € für die archäologische Stätte und 5 € für das Museum von Side; ab 1. April 2027 steigen die Preise auf 8 € und 6 €."}}, {"@type": "Question", "name": "Ist das Theater von Side geöffnet?", "acceptedAnswer": {"@type": "Answer", "text": "Nach Angaben des Ministeriums ist das Theater seit dem 29. November 2024 wegen Restaurierung für Besucher geschlossen. Das Datum der Wiedereröffnung finden Sie auf turkishmuseums.com."}}, {"@type": "Question", "name": "Brauche ich ein Ticket, um den Apollontempel zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Die Tempel stehen an der Spitze der Halbinsel nahe dem Uferweg und sind von außen leicht zu sehen. Da sich die Grenzen des kostenpflichtigen Bereichs mit den Grabungs- und Landschaftsarbeiten ändern, fragen Sie am Eingang, welche Abschnitte eingeschlossen sind."}}, {"@type": "Question", "name": "Kann ich Side nachts besichtigen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Im Rahmen der Museumsnächte bleibt die Stätte in der Sommersaison bis 21:30 geöffnet, und die Bauten werden beleuchtet. Auch das Museum von Side ist im Sommer bis 21:00 geöffnet."}}, {"@type": "Question", "name": "Haben sich Antonius und Kleopatra wirklich in Side getroffen?", "acceptedAnswer": {"@type": "Answer", "text": "Es ist eine beliebte Geschichte, doch keine antike Quelle sagt, dass sie sich in Side begegneten. Die belegte Geschichte der Stadt handelt von Piraten, Hannibals Seeschlacht und ihrem Wohlstand unter Rom."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">HAFENSTADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Stadt mit eigener Sprache</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Antiken Autoren zufolge wurde Side im 7. Jahrhundert v. Chr. von Siedlern aus dem äolischen Kyme an der Ägäisküste gegründet. Doch der Name der Stadt ist nicht griechisch: In einer einheimischen anatolischen Sprache bedeutet er „Granatapfel“, weshalb die Frucht zum Emblem auf Sides Münzen wurde. Arrian überliefert die kuriose Tradition, die Siedler hätten im Augenblick der Landung das Griechische vergessen und eine eigene Sprache zu sprechen begonnen; diese Sprache, heute Sidetisch genannt, ist nur in wenigen Inschriften und auf Münzen erhalten und noch immer nicht vollständig entziffert.</p>
-        <p class="text-slateink leading-relaxed ">Side öffnete 333 v. Chr. Alexander dem Großen seine Tore und wechselte in hellenistischer Zeit mehrfach zwischen Ptolemäern und Seleukiden. 190 v. Chr. stieß vor der Stadt eine seleukidische Flotte mit der rhodischen Marine zusammen; einen Flügel der seleukidischen Schiffe befehligte der verbannte karthagische Feldherr Hannibal. Im 2. und 1. Jahrhundert v. Chr. nutzten kilikische Piraten Sides Hafen als Stützpunkt, und Strabon berichtet, dass sie hier ihre Gefangenen versteigerten.</p>
-        <p class="text-slateink leading-relaxed ">Unter dem Römischen Reich, vor allem im 2. Jahrhundert n. Chr., erreichte die Stadt ihren Höhepunkt: Theater, Bäder, Agoren und die Tempel an der Spitze der Halbinsel entstanden. In der Spätantike schrumpfte Side und zog seine Mauern enger; um das 10. Jahrhundert wurde die Stadt aufgegeben, als ihre Bewohner nach Antalya zogen. In den 1890er Jahren gründeten muslimische Siedler aus Kreta zwischen den Ruinen das Dorf Selimiye, und 1947 begannen unter Arif Müfid Mansel die Ausgrabungen.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Antiken Autoren zufolge wurde Side im 7. Jahrhundert v. Chr. von Siedlern aus dem äolischen Kyme an der Ägäisküste gegründet. Doch der Name der Stadt ist nicht griechisch: In einer einheimischen anatolischen Sprache bedeutet er „Granatapfel“, weshalb die Frucht zum Emblem auf Sides Münzen wurde. Arrian überliefert die kuriose Tradition, die Siedler hätten im Augenblick der Landung das Griechische vergessen und eine eigene Sprache zu sprechen begonnen; diese Sprache, heute Sidetisch genannt, ist nur in wenigen Inschriften und auf Münzen erhalten und noch immer nicht vollständig entziffert.</p>
+        <p class="text-slateink leading-relaxed  ">Side öffnete 333 v. Chr. Alexander dem Großen seine Tore und wechselte in hellenistischer Zeit mehrfach zwischen Ptolemäern und Seleukiden. 190 v. Chr. stieß vor der Stadt eine seleukidische Flotte mit der rhodischen Marine zusammen; einen Flügel der seleukidischen Schiffe befehligte der verbannte karthagische Feldherr Hannibal. Im 2. und 1. Jahrhundert v. Chr. nutzten kilikische Piraten Sides Hafen als Stützpunkt, und Strabon berichtet, dass sie hier ihre Gefangenen versteigerten.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Unter dem Römischen Reich, vor allem im 2. Jahrhundert n. Chr., erreichte die Stadt ihren Höhepunkt: Theater, Bäder, Agoren und die Tempel an der Spitze der Halbinsel entstanden. In der Spätantike schrumpfte Side und zog seine Mauern enger; um das 10. Jahrhundert wurde die Stadt aufgegeben, als ihre Bewohner nach Antalya zogen. In den 1890er Jahren gründeten muslimische Siedler aus Kreta zwischen den Ruinen das Dorf Selimiye, und 1947 begannen unter Arif Müfid Mansel die Ausgrabungen.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Gründung</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenismus</button><button type="button" data-val="roman" class="filter-btn">Römische Zeit</button><button type="button" data-val="late" class="filter-btn">Spätantike &amp; Aufgabe</button><button type="button" data-val="modern" class="filter-btn">Ausgrabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Siedler aus Kyme</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button><button type="button" data-val="show" class="filter-btn">Schauspiel</button><button type="button" data-val="sacred" class="filter-btn">Heiligtum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-anitsal-cesme" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/An%C4%B1tsal_%C3%87e%C5%9Fme_%28Side%29.jpg?width=1920" data-cap="Monumentalbrunnen (Nymphäum)" aria-label="Foto vergrößern: Monumentalbrunnen (Nymphäum)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/An%C4%B1tsal_%C3%87e%C5%9Fme_%28Side%29.jpg?width=800" alt="Monumentalbrunnen (Nymphäum)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           <a href="#m-tapinaklar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Athena, Apollon und der Granatapfel: die Identität Sides</h2>
         <p class="text-stone-300 leading-relaxed">Zwei Gottheiten standen im Mittelpunkt des religiösen Lebens von Side. Athena war die Beschützerin der Stadt: Ein Fest in ihrem Namen eröffnete die Schifffahrtssaison, und die Sicherheit des Seehandels vertraute man ihr an. Apollon, verehrt als „Apollon von Side“, hatte einen ganz eigenen Charakter der Stadt angenommen. Indem man ihre Tempel nebeneinander an der Hafeneinfahrt errichtete, wurde dieser doppelte Schutz in Stein gefasst.</p><p class="text-stone-300 leading-relaxed">Der Granatapfel, der der Stadt ihren Namen gab, gehörte zur selben Identität. Sides Münzen zeigen den Granatapfel zusammen mit dem Bild der Athena; eine Frucht als Sinnbild von Fruchtbarkeit und Fülle war ein passendes Emblem für eine Stadt, die durch den Seehandel reich geworden war. Wer heute vor den Tempeln den Sonnenuntergang betrachtet, sieht in etwa dieselbe Aussicht wie die antiken Seeleute bei der Einfahrt in den Hafen.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Das Granatapfelemblem</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Der Name Side bedeutet in einer einheimischen Sprache „Granatapfel“, und die Frucht erscheint als Symbol auf den Münzen der Stadt.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Götter erscheinen bei Sonnenuntergang</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Man erzählt, der Apollontempel sei dem Meer zugewandt errichtet worden, genau dort, wo die Sonne untergeht. Wenn die Sonne den Horizont berührte, fiel Licht zwischen die Säulen, als blicke der Gott selbst aus dem Inneren des Tempels hinaus.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Menschen aus fernen Ländern kamen, um diesen Anblick zu sehen; Dichter, Reisende und Kaufleute wollten ihn mit eigenen Augen erleben.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Heute teilen jeden Abend Hunderte von Besuchern dieselbe Szene. Manche Arten von Schönheit haben sich in zweitausend Jahren nicht verändert.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Man erzählt, der Apollontempel sei dem Meer zugewandt errichtet worden, genau dort, wo die Sonne untergeht. Wenn die Sonne den Horizont berührte, fiel Licht zwischen die Säulen, als blicke der Gott selbst aus dem Inneren des Tempels hinaus.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Menschen aus fernen Ländern kamen, um diesen Anblick zu sehen; Dichter, Reisende und Kaufleute wollten ihn mit eigenen Augen erleben.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Heute teilen jeden Abend Hunderte von Besuchern dieselbe Szene. Manche Arten von Schönheit haben sich in zweitausend Jahren nicht verändert.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Hannibal</h3>
@@ -439,7 +460,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl antiker Autoren, Veröffentlichungen des Grabungsteams und amtlicher Quellen zu Side.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.gutenberg.org/files/46976/46976-h/46976-h.htm" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Antike Quelle</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Anabasis Alexandrou I.26</h3>
@@ -544,10 +565,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Manavgat</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Wasserfall von Manavgat</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aspendos</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alanya</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Antalya</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Antalya</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ein Tag in Side</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Betreten Sie die Stadt am Vormittag am Monumentalbrunnen und erkunden Sie die Säulenstraße, die Agora und das Museum von Side. Ruhen Sie sich nachmittags im Ort aus und gehen Sie dann zum Sonnenuntergang zu den Tempeln des Apollon und der Athena.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Side + Aspendos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie Theater und Aquädukt von Aspendos früh am Morgen. Fahren Sie nachmittags weiter nach Side und erkunden Sie die beleuchteten Ruinen während der Nachtöffnung.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Von Antalya fahren häufig Busse nach Manavgat, und vom Busbahnhof Manavgat fahren Minibusse (Dolmuş) nach Side. Vom Parkplatz am Eingang zur antiken Stadt können Sie in die Altstadt gehen oder die kleinen Shuttle-Fahrzeuge im Ort nehmen.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Zwischen den Ruinen gibt es im Sommer mittags kaum Schatten; besuchen Sie sie daher früh am Morgen oder zu den Nachtöffnungszeiten. Gehen Sie für den Sonnenuntergang frühzeitig zu den Tempeln, denn die Sommerabende sind sehr voll.</p></div>
         </div>
@@ -632,6 +653,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -639,7 +664,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

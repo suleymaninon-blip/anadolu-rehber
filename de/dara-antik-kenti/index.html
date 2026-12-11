@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Antike Stadt Dara", "description": "Antike Stadt Dara bei Mardin: Garnisonsstadt von Byzanz an der persischen Grenze mit Mauern, Felsnekropole, Zisternen und aktuellen Besucherinformationen.", "url": "https://anatoliaguides.com/de/dara-antik-kenti/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.21, "longitude": 40.92}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wird für die antike Stadt Dara Eintritt erhoben?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Auf der Seite der Turkish Museums sind alle Ticketkategorien kostenlos, und auch die Kulturdirektion der Provinz Mardin gibt freien Eintritt an."}}, {"@type": "Question", "name": "An welchem Tag ist Dara geschlossen?", "acceptedAnswer": {"@type": "Answer", "text": "Montags ist geschlossen. An den übrigen Tagen ist im Winter von 08:00 bis 17:00 Uhr und laut der Seite der Turkish Museums im Sommer von 08:00 bis 17:30 Uhr geöffnet."}}, {"@type": "Question", "name": "Wie lange dauert die Besichtigung von Dara?", "acceptedAnswer": {"@type": "Answer", "text": "Die Überreste verteilen sich über ein weites Gebiet im und um das Dorf, planen Sie daher einen halben Tag ein; mit dem Auto verkürzt sich die Zeit."}}, {"@type": "Question", "name": "Gibt es öffentliche Verkehrsmittel nach Dara?", "acceptedAnswer": {"@type": "Answer", "text": "Die Kulturdirektion der Provinz Mardin gibt an, dass es keinen öffentlichen Verkehr in die Gegend gibt. Ein Taxi, ein Mietwagen oder eine organisierte Tour ist die praktischste Möglichkeit."}}, {"@type": "Question", "name": "Was gibt es in Dara zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Die wichtigsten Stationen sind die Nekropole und das Große Galeriegrab, die Felszisternen, die Mauern und Tore, die Agora mit der Säulenstraße und das Taufbecken der Großen Kirche."}}, {"@type": "Question", "name": "Ist Dara nach dem Perserkönig Dareios benannt?", "acceptedAnswer": {"@type": "Answer", "text": "Das ist eine verbreitete Geschichte, doch die Kulturdirektion der Provinz Mardin sagt, sie sei archäologisch nicht belegt. Die heute sichtbaren Bauten gehören der byzantinischen Zeit des 6. Jahrhunderts an."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Ein steinerner Wächter an der Grenze</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Dara wurde unter dem oströmischen Kaiser Anastasios I. als Garnisonsstadt nahe der sasanidischen Grenze gegründet; der Bau soll von 503 bis 507 gedauert haben. Nach ihrem Gründer hieß die Stadt Anastasiupolis. Am Südhang des Tur Abdin gelegen und mit Blick über die mesopotamische Ebene, war sie sowohl für die Verteidigung als auch für die Beobachtung ideal platziert.</p>
-        <p class="text-slateink leading-relaxed ">Unter Justinian wurden die Mauern verstärkt. Im Jahr 530 besiegte das byzantinische Heer unter Belisar das sasanidische Heer vor Dara; der Historiker Prokop beschreibt in seinen Werken sowohl die Schlacht als auch die Bauten der Stadt. 573 fiel die Stadt an die Sasaniden und stand ab der Mitte des 7. Jahrhunderts unter arabischer Herrschaft.</p>
-        <p class="text-slateink leading-relaxed ">Im Mittelalter verlor die Stadt langsam an Bedeutung; zwischen 1251 und 1259 wurde sie von den Ilchanen schwer beschädigt und war im 14. Jahrhundert zu einer kleinen ländlichen Siedlung geschrumpft. Das heutige Dorf Oğuz wurde im späten 18. Jahrhundert zwischen diesen Ruinen gegründet, und viele seiner Häuser verwenden antikes Baumaterial wieder.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Dara wurde unter dem oströmischen Kaiser Anastasios I. als Garnisonsstadt nahe der sasanidischen Grenze gegründet; der Bau soll von 503 bis 507 gedauert haben. Nach ihrem Gründer hieß die Stadt Anastasiupolis. Am Südhang des Tur Abdin gelegen und mit Blick über die mesopotamische Ebene, war sie sowohl für die Verteidigung als auch für die Beobachtung ideal platziert.</p>
+        <p class="text-slateink leading-relaxed  ">Unter Justinian wurden die Mauern verstärkt. Im Jahr 530 besiegte das byzantinische Heer unter Belisar das sasanidische Heer vor Dara; der Historiker Prokop beschreibt in seinen Werken sowohl die Schlacht als auch die Bauten der Stadt. 573 fiel die Stadt an die Sasaniden und stand ab der Mitte des 7. Jahrhunderts unter arabischer Herrschaft.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Im Mittelalter verlor die Stadt langsam an Bedeutung; zwischen 1251 und 1259 wurde sie von den Ilchanen schwer beschädigt und war im 14. Jahrhundert zu einer kleinen ländlichen Siedlung geschrumpft. Das heutige Dorf Oğuz wurde im späten 18. Jahrhundert zwischen diesen Ruinen gegründet, und viele seiner Häuser verwenden antikes Baumaterial wieder.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="byz" class="filter-btn">Byzantinische Zeit</button><button type="button" data-val="after" class="filter-btn">Niedergang</button><button type="button" data-val="dig" class="filter-btn">Zeit der Ausgrabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="byz" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">503-507</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die Garnisonsstadt des Anastasios</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="defense" class="filter-btn">Verteidigung und Wasser</button><button type="button" data-val="funeral" class="filter-btn">Nekropole</button><button type="button" data-val="city" class="filter-btn">Bauten der Stadt</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="defense" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=1920" data-cap="Die Mauern und Tore von Dara" aria-label="Foto vergrößern: Die Mauern und Tore von Dara"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/DaraFortifications.JPG?width=800" alt="Die Mauern und Tore von Dara" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           <a href="#m-sarnic" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Wasserbaukunst im Schatten des Krieges</h2>
         <p class="text-stone-300 leading-relaxed">Was Dara von anderen Grenzstädten unterscheidet, ist die Art, wie es Wasser sowohl für die Verteidigung als auch für das Leben nutzte. Der Kordes-Bach fließt durch die Mauern und tritt durch zwei Wassertore ein und aus, und die in den Fels gehauenen Zisternen sind Speicher, die in dieses System eingebunden sind. Quellen beschreiben, wie das sasanidische Heer während der Belagerung versuchte, den Bach abzuschneiden.</p><p class="text-stone-300 leading-relaxed">Deshalb sollte man beim Besuch von Dara Mauern und Zisternen zusammen denken: Die einen sollten den Feind aufhalten, die anderen verhindern, dass die Stadt austrocknet.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Ein Wassertor mit doppeltem eisernem Fallgitter</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Das doppelte eiserne Fallgitter des Nordwassertors ist noch intakt; durch diese Bogenöffnung tritt der Bach in die Stadt ein.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Der Ausguck von Byzanz</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Stadt Dara lag unmittelbar an der Grenze zu den persischen Gebieten. Jedes Jahr ein Krieg, jedes Jahr ein Vertrag.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Von den riesigen Zisternen der Stadt erzählt man als von einem großen Geheimnis: Wassertunnel, die kilometerweit unter der Erde verlaufen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Nach der Volksüberlieferung reichten diese Tunnel bis auf die persische Seite. Ein byzantinischer Soldat habe nachts durch den Tunnel gehen und Nachrichten aus dem persischen Lager mitbringen können. Ein solcher Tunnel ist archäologisch nicht belegt, aber die Zisternen sind real.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Die Stadt Dara lag unmittelbar an der Grenze zu den persischen Gebieten. Jedes Jahr ein Krieg, jedes Jahr ein Vertrag.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Von den riesigen Zisternen der Stadt erzählt man als von einem großen Geheimnis: Wassertunnel, die kilometerweit unter der Erde verlaufen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Nach der Volksüberlieferung reichten diese Tunnel bis auf die persische Seite. Ein byzantinischer Soldat habe nachts durch den Tunnel gehen und Nachrichten aus dem persischen Lager mitbringen können. Ein solcher Tunnel ist archäologisch nicht belegt, aber die Zisternen sind real.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Anastasios I.</h3>
@@ -437,7 +458,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Amtliche Seiten, eine wissenschaftliche Datenbank und Pressequellen zu Daras Geschichte, Bauten und Ausgrabungen.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/22330-mardin-dara-archaeological-site/22330/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Amtlich</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mardin Dara Archaeological Site (Turkish Museums)</h3>
@@ -536,10 +557,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Mardin</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nusaybin</td><td class="px-5 py-2.5 text-slateink">~18 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kloster Deyrulzafaran</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Mardin</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~2 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Halbtags: Dara</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Beginnen Sie mit der Nekropole am Eingang, besuchen Sie dann Zisternen und Mauern; schauen Sie an der Säulenstraße in der Agora vorbei und machen Sie im Dorf eine Pause.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ganztags: Dara und Mardin</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besichtigen Sie Dara am Vormittag, kehren Sie am Nachmittag nach Mardin zurück und ergänzen Sie Deyrulzafaran und die Altstadt.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Die Kulturdirektion der Provinz Mardin gibt an, dass es keinen öffentlichen Verkehr in die Gegend gibt; ein Taxi, ein Mietwagen oder eine organisierte Tour ist die praktischste Möglichkeit. Einige Quellen erwähnen vereinzelte Minibusverbindungen nach Oğuz; bestätigen Sie diese vorab.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Im Sommer sind die Temperaturen sehr hoch; kommen Sie früh und nehmen Sie Wasser und einen Hut mit. Da die Überreste im Dorf liegen, betreten Sie keine Privathäuser oder bestellten Felder und seien Sie an den Zugängen zu Zisternen und Gräbern vorsichtig.</p></div>
         </div>
@@ -624,6 +645,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -631,7 +656,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

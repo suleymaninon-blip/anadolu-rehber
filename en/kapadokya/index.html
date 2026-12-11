@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Cappadocia", "description": "Cappadocia's Göreme Open-Air Museum, fairy chimneys, Uçhisar, Zelve and valleys: history, highlights, current ticket prices and opening hours.", "url": "https://anatoliaguides.com/en/kapadokya/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6reme%2C_Love_Valley%2C_fairy_chimneys_%2811894167096%29.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Nevşehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.6431, "longitude": 34.8289}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a single ticket for Cappadocia?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Göreme Open-Air Museum, the Dark Church, Zelve-Paşabağ, Uçhisar Castle and the underground cities are ticketed separately. Foreign visitors can buy the Museum Pass Cappadocia (€65), covering the Ministry's sites in Nevşehir and Aksaray for 3 days; Turkish citizens use the Müzekart at Ministry sites."}}, {"@type": "Question", "name": "Is the Dark Church included in the Göreme ticket?", "acceptedAnswer": {"@type": "Answer", "text": "No. Although it is inside the Göreme Open-Air Museum, the Dark Church is charged separately, and Müzekart holders pay a reduced price there. The Tokalı Church is covered by the main ticket."}}, {"@type": "Question", "name": "How many days do I need for Cappadocia?", "acceptedAnswer": {"@type": "Answer", "text": "You need at least two full days for the main sites and a valley walk. If you want to add a balloon flight, an underground city and further sights such as the Ihlara Valley, three to four days is ideal."}}, {"@type": "Question", "name": "When is the best season for a balloon flight?", "acceptedAnswer": {"@type": "Answer", "text": "Flights run all year but are frequently cancelled depending on wind and visibility. Spring and autumn are usually more settled; winter offers snowy views but a higher chance of cancellation."}}, {"@type": "Question", "name": "Are the underground cities covered on this page?", "acceptedAnswer": {"@type": "Answer", "text": "The underground cities of Kaymaklı and Derinkuyu are part of the UNESCO property. We cover Derinkuyu in detail on its own page; both underground cities have separate tickets."}}, {"@type": "Question", "name": "Do I have to pay to walk in the valleys?", "acceptedAnswer": {"@type": "Answer", "text": "The walking trails in valleys such as Red, Rose, Pigeon and Love Valley are open countryside and need no ticket. Some trails are unmarked, so bring water, proper shoes and an offline map."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE REGION</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A world inside the rock</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Cappadocia is not a town but a historical region of Central Anatolia stretching between Nevşehir, Kayseri, Aksaray and Niğde. Its name comes from Katpatuka, recorded in Persian royal inscriptions; it is often said to mean &#34;land of beautiful horses&#34;, although linguists dispute that reading. The core of the UNESCO site is the cluster of valleys between Göreme, Ürgüp, Avanos and Uçhisar, while the underground cities of Kaymaklı and Derinkuyu and the rock settlements of Karain, Karlık, Yeşilöz and Soğanlı are also part of the property.</p>
-        <p class="text-slateink leading-relaxed ">The region&#39;s present face was shaped in the Byzantine era. In the 4th century the teachings of Basil the Great, Bishop of Caesarea (Kayseri), and his circle gave direction to monastic life; over the following centuries monks, villagers and landowners carved churches, refectories, wineries and houses into the tuff. During Iconoclasm (726–842) churches were decorated only with symbols such as the cross; afterwards their walls filled with rich figurative painting.</p>
-        <p class="text-slateink leading-relaxed ">After 1071 the region passed to the Seljuks and later the Ottomans, and Muslim and Greek Orthodox communities shared the same valleys for centuries. The 1924 population exchange saw the Greek population leave, and some rock villages made unsafe by erosion were abandoned in the mid-20th century. Today, with separately ticketed sites, freely walkable valleys and cave hotels, Cappadocia is one of Türkiye&#39;s most visited regions.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Cappadocia is not a town but a historical region of Central Anatolia stretching between Nevşehir, Kayseri, Aksaray and Niğde. Its name comes from Katpatuka, recorded in Persian royal inscriptions; it is often said to mean &#34;land of beautiful horses&#34;, although linguists dispute that reading. The core of the UNESCO site is the cluster of valleys between Göreme, Ürgüp, Avanos and Uçhisar, while the underground cities of Kaymaklı and Derinkuyu and the rock settlements of Karain, Karlık, Yeşilöz and Soğanlı are also part of the property.</p>
+        <p class="text-slateink leading-relaxed  ">The region&#39;s present face was shaped in the Byzantine era. In the 4th century the teachings of Basil the Great, Bishop of Caesarea (Kayseri), and his circle gave direction to monastic life; over the following centuries monks, villagers and landowners carved churches, refectories, wineries and houses into the tuff. During Iconoclasm (726–842) churches were decorated only with symbols such as the cross; afterwards their walls filled with rich figurative painting.</p>
+        <p class="text-slateink leading-relaxed  m-ek">After 1071 the region passed to the Seljuks and later the Ottomans, and Muslim and Greek Orthodox communities shared the same valleys for centuries. The 1924 population exchange saw the Greek population leave, and some rock villages made unsafe by erosion were abandoned in the mid-20th century. Today, with separately ticketed sites, freely walkable valleys and cave hotels, Cappadocia is one of Türkiye&#39;s most visited regions.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="antik" class="filter-btn">Antiquity</button><button type="button" data-val="bizans" class="filter-btn">Byzantine</button><button type="button" data-val="turk" class="filter-btn">Seljuk &amp; Ottoman</button><button type="button" data-val="modern" class="filter-btn">Republic</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">2nd millennium BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">On the edge of the Hittite world</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Rock Churches</button><button type="button" data-val="settlement" class="filter-btn">Rock Settlements</button><button type="button" data-val="landscape" class="filter-btn">Natural Landscape</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-goreme-acik-hava" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.G%C3%B6reme038.jpg?width=1920" data-cap="Göreme Open-Air Museum" aria-label="Enlarge photo: Göreme Open-Air Museum"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.G%C3%B6reme038.jpg?width=800" alt="Göreme Open-Air Museum" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-uchisar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">How were the fairy chimneys formed?</h2>
         <p class="text-stone-300 leading-relaxed">Millions of years ago Erciyes (3,916 m), Hasandağı (3,253 m) and neighbouring volcanoes blanketed the region in thick layers of ash and tuff. In places, harder layers of lava or ignimbrite were left on top of these soft deposits. As rain, snowmelt, frost and wind wore away the soft tuff, the hard caps shielded the rock beneath, producing the &#34;capped&#34; fairy chimneys we see today.</p><p class="text-stone-300 leading-relaxed">The same softness was an opportunity for people: tuff could be carved with simple tools, and the spaces cut into it stayed cool in summer and mild in winter. But erosion never stops; a chimney that loses its cap slowly thins and collapses. That is why conservation here has to care for natural and cultural heritage together.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Capped towers</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">A hard rock cap protects the soft tuff beneath it from rain; once the cap falls, the tower erodes quickly.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Secret of the Fairy Chimneys</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Local people tell it like this: once upon a time two villages quarrelled endlessly. At last God grew angry with them and turned them all to stone. The fairy chimneys rising in the valleys, they say, are those people turned to rock.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The first Christians saw this landscape differently. According to tradition, believers fleeing persecution carved churches and monasteries into the chimneys and cliffs, and dug underground cities such as Derinkuyu to hide in when danger came.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">For them Cappadocia was not merely a refuge but a holy homeland where their faith could live on.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Local people tell it like this: once upon a time two villages quarrelled endlessly. At last God grew angry with them and turned them all to stone. The fairy chimneys rising in the valleys, they say, are those people turned to rock.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The first Christians saw this landscape differently. According to tradition, believers fleeing persecution carved churches and monasteries into the chimneys and cliffs, and dug underground cities such as Derinkuyu to hide in when danger came.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">For them Cappadocia was not merely a refuge but a holy homeland where their faith could live on.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Basil the Great (St Basil)</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of scholarly studies and official sources on Cappadocia; the summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/357/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Göreme National Park and the Rock Sites of Cappadocia</h3>
@@ -545,10 +566,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Göreme (centre)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nevşehir (centre)</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ürgüp</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Avanos</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Cappadocia Airport (NAV)</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kayseri Airport (ASR)</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 h 10 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day in northern Cappadocia</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Göreme Open-Air Museum and the Dark Church in the morning, then move on to Paşabağ and Zelve. In the afternoon stop by the pottery workshops of Avanos and end the day with sunset at Uçhisar Castle.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Valleys and the underworld</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start the day with a walk in the Red Valley or Pigeon Valley while it is still cool. In the afternoon head south to the underground city of Kaymaklı or Derinkuyu.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There are regular coaches from Ankara, Istanbul and other major cities to Nevşehir and Göreme, and shuttles run from both airports to hotels. Municipal buses and minibuses link Göreme, Ürgüp, Avanos and Nevşehir, but a rental car or a tour saves time between sites.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Balloon flights take off at sunrise and are often cancelled because of the weather, so build a spare morning into your stay. Visit the Göreme Open-Air Museum at opening time or late in the day; photography is not allowed inside the churches.</p></div>
         </div>
@@ -633,6 +654,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -640,7 +665,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

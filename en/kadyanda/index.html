@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Kadyanda", "description": "Your guide to Kadyanda: the Lycian mountain city above Fethiye, with its theatre, agora, tombs and pankration inscription, plus history and getting there.", "url": "https://anatoliaguides.com/en/kadyanda/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kadyanda_Theatre_7563.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.7, "longitude": 29.18}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Kadyanda?", "acceptedAnswer": {"@type": "Answer", "text": "On a mountaintop at Tekirlik in the Yeşilüzümlü neighbourhood of Fethiye district, Muğla. It is about 24 km from central Fethiye and about 7–8 km from Yeşilüzümlü village."}}, {"@type": "Question", "name": "Is there an entrance fee for Kadyanda?", "acceptedAnswer": {"@type": "Answer", "text": "There is no official record of a ticket being charged, and entry is generally taken to be free. Check with the Fethiye Museum or muze.gov.tr for the current situation."}}, {"@type": "Question", "name": "How do you get to Kadyanda?", "acceptedAnswer": {"@type": "Answer", "text": "Take the Üzümlü exit from the D400 and follow the 'Cadianda' signs onto the forest road. A dolmuş runs from Fethiye to Yeşilüzümlü; beyond the village you go on foot or by car along the forest road."}}, {"@type": "Question", "name": "Does Kadyanda have a stadium?", "acceptedAnswer": {"@type": "Answer", "text": "The long stepped structure in the city was long taken for a stadium; the French study of the 1980s treated it as a broad avenue. There are, however, inscriptions showing that wrestling and pankration contests were held in the city."}}, {"@type": "Question", "name": "How long does a visit to Kadyanda take?", "acceptedAnswer": {"@type": "Answer", "text": "Allow 2–3 hours including the walk along the forest road. Seeing all of the theatre, agora, broad avenue, tombs and walls may take longer."}}, {"@type": "Question", "name": "Is research or excavation still going on at Kadyanda?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A rescue excavation led by the Fethiye Museum began in 2022, and since 2024 an international team led by Akdeniz University has been running a survey, which brought 30 new inscriptions to light in 2024."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city above the roads</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kadyanda appears in Lycian inscriptions as Kadawanti (and as Xadawãti in a Carian decree). It stands on a walled, steep hilltop at Tekirlik, near Yeşilüzümlü, north-east of Fethiye. Its position put it on the routes linking Lycian cities such as Araxa, Oinoanda, Telmessos, Tlos, Letoon and Xanthos, and it commands both Telmessos harbour and the Xanthos Valley.</p>
-        <p class="text-slateink leading-relaxed ">It began as a Lycian dynastic centre; coins of the ruler Hntruma from the late 5th century BC suggest that it held considerable power at that time. Dynastic tombs, an inscribed pillar tomb and rock tombs imitating Lycian wooden houses are traces of this period. In the 2nd century BC the city became a polis and joined the Lycian League.</p>
-        <p class="text-slateink leading-relaxed ">Most of the ruins visible today belong to the Hellenistic and Roman periods: a theatre, an agora, a bath, a broad avenue and temple remains. Among ancient writers only Pliny mentions the city, so understanding Kadyanda depends largely on reading its stones and inscriptions. Its Byzantine period is undocumented.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kadyanda appears in Lycian inscriptions as Kadawanti (and as Xadawãti in a Carian decree). It stands on a walled, steep hilltop at Tekirlik, near Yeşilüzümlü, north-east of Fethiye. Its position put it on the routes linking Lycian cities such as Araxa, Oinoanda, Telmessos, Tlos, Letoon and Xanthos, and it commands both Telmessos harbour and the Xanthos Valley.</p>
+        <p class="text-slateink leading-relaxed  ">It began as a Lycian dynastic centre; coins of the ruler Hntruma from the late 5th century BC suggest that it held considerable power at that time. Dynastic tombs, an inscribed pillar tomb and rock tombs imitating Lycian wooden houses are traces of this period. In the 2nd century BC the city became a polis and joined the Lycian League.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Most of the ruins visible today belong to the Hellenistic and Roman periods: a theatre, an agora, a bath, a broad avenue and temple remains. Among ancient writers only Pliny mentions the city, so understanding Kadyanda depends largely on reading its stones and inscriptions. Its Byzantine period is undocumented.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="lycia" class="filter-btn">Lycian Period</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="late" class="filter-btn">Later Period</button><button type="button" data-val="modern" class="filter-btn">Research</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lycia" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">5th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">A dynastic centre</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="life" class="filter-btn">Spectacle &amp; Daily Life</button><button type="button" data-val="civic" class="filter-btn">Civic</button><button type="button" data-val="necro" class="filter-btn">Tombs</button><button type="button" data-val="defence" class="filter-btn">Defence</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Kadyanda_Theatre_7563.jpg?width=1920" data-cap="Theatre" aria-label="Enlarge photo: Theatre"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kadyanda_Theatre_7563.jpg?width=800" alt="Theatre" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           <a href="#m-tiyatro" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A city of contests at 970 metres</h2>
         <p class="text-stone-300 leading-relaxed">The most surprising thing about Kadyanda is the importance given to sport in a city so high up and so deep in the forest. One of the inscriptions found in the 2024 survey mentions pankration alongside wrestling on the statue base of the man who organised the contests; researchers say it is the first time they have found this sport mentioned in an inscription at the city.</p><p class="text-stone-300 leading-relaxed">Pankration combined boxing and wrestling and was among the toughest contests of the ancient world. The remains of the gymnasium and the broad avenue in the city also suggest that Kadyanda was a city with a tradition of competitions.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The pankration inscription</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">A statue base of the 2nd century AD honours the organiser of the contests and mentions pankration as well as wrestling; it is the first inscription at the city in which this sport appears.</p>
@@ -401,7 +421,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City on the Mountaintop</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kadyanda was built on the top of the mountain, so high that clouds sometimes passed through the city. The Lycians called it &#39;the eagles&#39; nest&#39;.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The advantage of the position was obvious: no enemy could climb up without becoming exhausted. The remains of the city&#39;s broad, stepped avenue can still be seen today, and for a long time it was taken for a stadium.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Imagine people holding sporting contests on top of the mountain, running and wrestling at a height where the wind howls. Perhaps overcoming the difficulty was a kind of worship for them.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Kadyanda was built on the top of the mountain, so high that clouds sometimes passed through the city. The Lycians called it &#39;the eagles&#39; nest&#39;.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The advantage of the position was obvious: no enemy could climb up without becoming exhausted. The remains of the city&#39;s broad, stepped avenue can still be seen today, and for a long time it was taken for a stadium.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Imagine people holding sporting contests on top of the mountain, running and wrestling at a height where the wind howls. Perhaps overcoming the difficulty was a kind of worship for them.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -412,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of pages from the current survey, a necropolis article, a classical archaeology encyclopedia and news reports on Kadyanda; most are in English or Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://edkb.akdeniz.edu.tr/en/kadyanda_survey_%7C_kadyanda-13006" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Current Research</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kadyanda Survey | Kadyanda</h3>
@@ -523,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Yeşilüzümlü village</td><td class="px-5 py-2.5 text-slateink">~7–8 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Fethiye</td><td class="px-5 py-2.5 text-slateink">~24 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ölüdeniz</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tlos Ancient City</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Airport</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kadyanda + Fethiye Museum + Telmessos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start with the Fethiye Museum and the rock tombs and theatre of Telmessos, then climb to Kadyanda to see the city&#39;s position above the roads.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kadyanda + Tlos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">On a day heading into inland Lycia, go from Kadyanda to the ancient city of Tlos and compare the two mountain cities.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is a dolmuş service from Fethiye to Yeşilüzümlü village; from the village you either walk or follow the forest road by car. The road is stabilised rather than paved, so take care after rain.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Bring sturdy shoes, water and sun protection, and in summer go before noon. Watch for wildlife in the forest and take care not to slip on the stepped stones.</p></div>
         </div>
@@ -611,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -618,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "エリュトライ", "description": "イオニア十二都市の一つエリュトライ（ウルドゥル）。アテナ・ポリアス神殿、アクロポリス、劇場、エリュトライのシビュラ、アクセスと見学のヒントを紹介します。", "url": "https://anatoliaguides.com/ja/erythrai/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ildiri_Erythrai.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3828, "longitude": 26.4808}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "エリュトライはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "イズミル県チェシュメ郡のウルドゥル村のすぐ北で、チェシュメ中心部から約22 kmです。"}}, {"@type": "Question", "name": "エリュトライはなぜ重要ですか。", "acceptedAnswer": {"@type": "Answer", "text": "パニオニオンを構成したイオニア十二都市の一つで、アテナ・ポリアス神殿、劇場、約5 kmの城壁がありました。エリュトライのシビュラとも結びつけられています。"}}, {"@type": "Question", "name": "エリュトライのシビュラとは誰ですか。", "acceptedAnswer": {"@type": "Answer", "text": "古代の伝承では、エリュトライと結びつくヘロピレという巫女です。その予言はクマエを経てローマに届いたといわれ、この話は伝説と歴史のあいだにあります。"}}, {"@type": "Question", "name": "エリュトライの入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "チケット売り場はなく、料金が徴収されるという公式の報告も見つかりませんでした。出発前にmuze.gov.trでご確認ください。"}}, {"@type": "Question", "name": "エリュトライの見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "アクロポリス、神殿、劇場は1.5〜2時間で十分です。半日あれば、ウルドゥルの海岸でも過ごせます。"}}, {"@type": "Question", "name": "エリュトライにガイドや案内表示はありますか。", "acceptedAnswer": {"@type": "Answer", "text": "遺跡の表示はわずかで、定期的な博物館のサービスもありません。このページを読んでから丘に登るのが、いちばんの準備です。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">キオス島を望むイオニアの都市、巫女の記憶</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">パウサニアスによれば、エリュトライはクレタ島から来たラダマンテュスの子エリュトロスによって築かれ、のちにリュキア人、カリア人、パンフィリア人が住みつき、さらにアテナイ王コドロスの子クレオポス（またはクノポス）がイオニア人の入植者団を連れてきました。考古学の成果はさらに古くまでさかのぼり、近くのジェンネットテペでは紀元前3千年紀の集落の層が見つかっており、プロトゲオメトリック期の出土品はイオニア人の入植を示しています。</p>
-        <p class="text-slateink leading-relaxed ">エリュトライはパニオニオンに加わったイオニア十二都市の一つでした。支配は王に始まり、選ばれたバシレウスの家系へ移り、短い僭主政を経ましたが、その間に都市は石臼の輸出で富を築きました。リュディアとペルシアの支配の後、アレクサンドロス大王が紀元前334年に都市を解放し、その後はペルガモンの支配下に入り、紀元前133年からはローマのアジア属州内で自由都市の地位を享受しました。ワイン、ヤギ、石臼、そしてシビュラやヘロピレのような女性の予言者で知られていました。</p>
-        <p class="text-slateink leading-relaxed ">今日のエリュトライは、ウルドゥルの家々とオリーブ畑のあいだに点在する野外の遺跡で、改札も案内板もほとんどありません。丘へ向かう小道では、劇場の階段、アクロポリスの神殿の遺構、ビザンツ時代の城壁に出会います。小さな入り江とキオス島を望む眺めが、何よりの報酬です。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">パウサニアスによれば、エリュトライはクレタ島から来たラダマンテュスの子エリュトロスによって築かれ、のちにリュキア人、カリア人、パンフィリア人が住みつき、さらにアテナイ王コドロスの子クレオポス（またはクノポス）がイオニア人の入植者団を連れてきました。考古学の成果はさらに古くまでさかのぼり、近くのジェンネットテペでは紀元前3千年紀の集落の層が見つかっており、プロトゲオメトリック期の出土品はイオニア人の入植を示しています。</p>
+        <p class="text-slateink leading-relaxed  ">エリュトライはパニオニオンに加わったイオニア十二都市の一つでした。支配は王に始まり、選ばれたバシレウスの家系へ移り、短い僭主政を経ましたが、その間に都市は石臼の輸出で富を築きました。リュディアとペルシアの支配の後、アレクサンドロス大王が紀元前334年に都市を解放し、その後はペルガモンの支配下に入り、紀元前133年からはローマのアジア属州内で自由都市の地位を享受しました。ワイン、ヤギ、石臼、そしてシビュラやヘロピレのような女性の予言者で知られていました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">今日のエリュトライは、ウルドゥルの家々とオリーブ畑のあいだに点在する野外の遺跡で、改札も案内板もほとんどありません。丘へ向かう小道では、劇場の階段、アクロポリスの神殿の遺構、ビザンツ時代の城壁に出会います。小さな入り江とキオス島を望む眺めが、何よりの報酬です。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">初期</button><button type="button" data-val="ionian" class="filter-btn">イオニア時代とペルシア時代</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代以降</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前3千年紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ジェンネットテペの集落</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="civic" class="filter-btn">公共施設</button><button type="button" data-val="defense" class="filter-btn">城壁と周辺</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-athena" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">エリュトライのシビュラ：イタリアへ渡った予言</h2>
         <p class="text-stone-300 leading-relaxed">シビュラと呼ばれる古代の巫女たちのなかで最も有名な一人が、エリュトライと結びつけられています。エリュトライのヘロピレはアポロンの名で神託を告げたと伝えられ、その言葉はクマエを経てローマに届いたとされます。ローマに保管されたシビュラの予言書の一部は、この伝承に由来するといわれます。</p><p class="text-stone-300 leading-relaxed">都市の周辺で見つかった岩の聖域やキュベレのレリーフは、エリュトライの宗教生活の豊かさも示しています。アンカラ大学の新しい発掘で、キュベレの聖域が見つかったと報告されており、第1級の考古学的保護地域に登録されています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">シビュラの伝承</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">エリュトライは古代の巫女たちと結びつく都市の一つで、ヘロピレがその筆頭です。</p>
@@ -402,7 +422,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">ホメロスの伝承の都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">エリュトライは、ホメロスの生地を名乗った都市の一つでした。その栄誉を7つの都市が競い合いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ここからは、予言者であるシビュラが出たと伝えられます。エリュトライのシビュラの予言はイタリアに届き、ローマの運命を導いたとされる予言のいくつかは、このイオニアの女性に由来するともいわれます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">今日、アテナの神殿は畑のはずれに並ぶ数個の石材として残るだけです。けれども、あの巫女の声はかつて、地中海の遠い岸まで届いたのです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">エリュトライは、ホメロスの生地を名乗った都市の一つでした。その栄誉を7つの都市が競い合いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ここからは、予言者であるシビュラが出たと伝えられます。エリュトライのシビュラの予言はイタリアに届き、ローマの運命を導いたとされる予言のいくつかは、このイオニアの女性に由来するともいわれます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">今日、アテナの神殿は畑のはずれに並ぶ数個の石材として残るだけです。けれども、あの巫女の声はかつて、地中海の遠い岸まで届いたのです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -413,7 +434,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">エリュトライに関する発掘・研究の出版物、公式ページ、古代文献の集成の一部です。大半はトルコ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/780819" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">祭祀</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Erythrai&#39;de Demeter Tapınımı</h3>
@@ -512,10 +533,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チェシュメ中心部</td><td class="px-5 py-2.5 text-slateink">約22 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アラチャトゥ</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ウルラ</td><td class="px-5 py-2.5 text-slateink">約50 km</td><td class="px-5 py-2.5 text-slateink">約55分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">約100 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル中心部（コナック）</td><td class="px-5 py-2.5 text-slateink">約95 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">エリュトライ＋ウルドゥルの海岸</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にアクロポリスに登り、神殿と劇場を見学します。午後はウルドゥルの浜辺で泳ぎ、魚料理のレストランで食事をします。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">エリュトライ＋チェシュメ＋アラチャトゥ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ウルドゥルの後はチェシュメ城と、アラチャトゥの石造りの街並みへ向かいます。半島の北岸と西岸を一日でまわれます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">イズミルからチェシュメへは定期バスが走っています。チェシュメからはドルムシュかタクシーでウルドゥル方面へ向かいます。車がもっとも快適な方法です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏の昼どきのアクロポリスには日陰がほとんどないため、早い時間か遅い時間に訪れましょう。神殿の遺構は草に覆われていることがあるので、足元にご注意ください。</p></div>
         </div>
@@ -600,6 +621,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -607,7 +632,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

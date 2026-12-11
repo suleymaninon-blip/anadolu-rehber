@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アフロディシアス", "description": "アフロディシアスのガイド。テトラピュロン、セバステイオンのレリーフ、競技場、アフロディテ神殿のほか、最新の料金、開場時間、アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/afrodisyas/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/APHRODISIAS_Ancient_City_-_The_monumental_gateway_or_tetrapylon.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.7086, "longitude": 28.7228}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "アフロディシアスはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "アイドゥン県カラジャス郡のゲイレにあります。カラジャスから約15分、パムッカレから約1時間45分です。"}}, {"@type": "Question", "name": "入場料はいくらですか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "トルコ国民はミュゼカルトで入場でき、18歳未満と65歳以上は無料です。外国人観光客は12ユーロ（2027年4月1日から13ユーロ）で、博物館も含まれます。"}}, {"@type": "Question", "name": "見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "遺跡の周遊に2〜3時間、博物館にさらに約1時間を見込んでください。ゆっくり見学するなら半日で十分です。"}}, {"@type": "Question", "name": "アフロディシアスはなぜ彫刻で有名なのですか。", "acceptedAnswer": {"@type": "Answer", "text": "都市のすぐそばにあった大理石の採石場が、何世代もの名匠を育てたからです。彼らの作品はローマにまで届き、発掘で出土した豊富な収蔵品は、現在博物館に展示されています。"}}, {"@type": "Question", "name": "ケナン・エリムとはどんな人ですか。", "acceptedAnswer": {"@type": "Answer", "text": "1961年にアフロディシアスの組織的な発掘を始め、1990年に亡くなるまで指揮を執ったトルコの考古学者です。彼の墓は、再建を指揮したテトラピュロンのそばにあります。"}}, {"@type": "Question", "name": "公共交通機関で行けますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい、ただし手間がかかります。アイドゥンまたはナズィッリからカラジャスまでバスで行き、そこからゲイレまでタクシーかミニバスを利用します。自家用車か日帰りツアーのほうがはるかに現実的です。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">女神と大理石の都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">アフロディシアスには二つの恵みがありました。女神と石です。都市の中心には聖域があり、その崇拝像は、アナトリア土着の豊穣の女神とギリシアのアフロディテが融合した、他に類を見ないものでした。北東わずか2〜3キロメートルの採石場からは純白と灰色の大理石が産出し、この近さのおかげで、アフロディシアスは数世紀にわたって、帝国で最も求められた彫刻家たちの拠点となりました。</p>
-        <p class="text-slateink leading-relaxed ">都市は紀元前2世紀、カリア地方の内陸で、アフロディテの聖域を中心に規則的な計画に基づいて造られました。本格的な発展は、ローマの内乱期に始まります。アフロディシアスは、紀元前40年に小アジアを荒らしたラビエヌスに抵抗し、オクタウィアヌスから報われました。この都市の出身で、オクタウィアヌスの解放奴隷であったガイウス・ユリウス・ゾイロスの後ろ盾により、都市は免税と自治を得ました。ゾイロスの寛大な寄進は、神殿、劇場、都市の中心部の姿を一新しました。</p>
-        <p class="text-slateink leading-relaxed ">ローマの平和のもとで、アフロディシアスの工房の彫像はローマにまで運ばれ、都市は哲学の学派でも知られました。5世紀末まで異教文化の強い中心地であったアフロディシアスは、紀元後500年頃に神殿が教会に改められ、都市そのものも「十字架の都市」を意味するスタウロポリスと改称されました。7世紀初頭の地震で繁栄は終わり、何世紀も遺跡の上で暮らしていたゲイレ村は、のちに発掘のために現在の場所へ移されました。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">アフロディシアスには二つの恵みがありました。女神と石です。都市の中心には聖域があり、その崇拝像は、アナトリア土着の豊穣の女神とギリシアのアフロディテが融合した、他に類を見ないものでした。北東わずか2〜3キロメートルの採石場からは純白と灰色の大理石が産出し、この近さのおかげで、アフロディシアスは数世紀にわたって、帝国で最も求められた彫刻家たちの拠点となりました。</p>
+        <p class="text-slateink leading-relaxed  ">都市は紀元前2世紀、カリア地方の内陸で、アフロディテの聖域を中心に規則的な計画に基づいて造られました。本格的な発展は、ローマの内乱期に始まります。アフロディシアスは、紀元前40年に小アジアを荒らしたラビエヌスに抵抗し、オクタウィアヌスから報われました。この都市の出身で、オクタウィアヌスの解放奴隷であったガイウス・ユリウス・ゾイロスの後ろ盾により、都市は免税と自治を得ました。ゾイロスの寛大な寄進は、神殿、劇場、都市の中心部の姿を一新しました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ローマの平和のもとで、アフロディシアスの工房の彫像はローマにまで運ばれ、都市は哲学の学派でも知られました。5世紀末まで異教文化の強い中心地であったアフロディシアスは、紀元後500年頃に神殿が教会に改められ、都市そのものも「十字架の都市」を意味するスタウロポリスと改称されました。7世紀初頭の地震で繁栄は終わり、何世紀も遺跡の上で暮らしていたゲイレ村は、のちに発掘のために現在の場所へ移されました。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">先史・ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="late" class="filter-btn">古代末期</button><button type="button" data-val="modern" class="filter-btn">発掘調査</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">銅石器時代後期〜紀元前3世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">丘と聖域</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖なる場所</button><button type="button" data-val="civic" class="filter-btn">公共施設</button><button type="button" data-val="spectacle" class="filter-btn">競技・見世物</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tetrapylon" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Aphrodisias_Tetrapylon_4593.jpg?width=1920" data-cap="テトラピュロン" aria-label="写真を拡大: テトラピュロン"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aphrodisias_Tetrapylon_4593.jpg?width=800" alt="テトラピュロン" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -393,6 +411,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -404,7 +424,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">大理石の名匠たち：アフロディシアスの彫刻家</h2>
         <p class="text-stone-300 leading-relaxed">アフロディシアスを唯一無二の存在にしたのは、門前にあった大理石の採石場でした。何世代もの彫刻家がここで腕を磨き、紀元後1世紀から5世紀にかけて、帝国の美術市場で主導的な役割を果たしました。アフロディシアスの名匠の署名入りの作品は、ローマをはじめ各地で見つかっています。都市そのものが、彼らの技を示す野外のショーケースになりました。</p><p class="text-stone-300 leading-relaxed">発掘からは非常に多くの彫像、レリーフ、肖像が出土しており、アフロディシアスは今やローマ彫刻研究の重要な基準点の一つです。博物館と遺跡のなかで、未完成の作品から皇帝の肖像まで、彫刻家の工房のあらゆる段階をたどることができます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">大理石の採石場</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">都市の北東2〜3 kmにある採石場は、世界遺産の第二の構成要素です。そこで採れる白と灰色の大理石は、彫像の素材であると同時に、その名声の源でもありました。</p>
@@ -424,11 +444,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">アフロディテの都</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝承によれば、美の女神アフロディテはアナトリア中を旅し、バーバダー山のふもとのこの肥沃な平野を見つけて、「ここを私の都にしましょう」と言いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">アフロディシアスの最大の宝は、神殿に立っていた女神の像でした。柱のようにまっすぐ立ち、前面にレリーフが施されたこの崇拝像は、他のどの都市にもない姿のアフロディテで、その模刻は遠い国々にまで広まり、巡礼者たちはそれを見るために旅に出ました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">やがてアフロディシアスの彫刻家たちは、世界でも屈指の存在となりました。都市全体が芸術に捧げられ、ここでは石を刻むことが、祈りと同じように神聖でした。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">伝承によれば、美の女神アフロディテはアナトリア中を旅し、バーバダー山のふもとのこの肥沃な平野を見つけて、「ここを私の都にしましょう」と言いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">アフロディシアスの最大の宝は、神殿に立っていた女神の像でした。柱のようにまっすぐ立ち、前面にレリーフが施されたこの崇拝像は、他のどの都市にもない姿のアフロディテで、その模刻は遠い国々にまで広まり、巡礼者たちはそれを見るために旅に出ました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">やがてアフロディシアスの彫刻家たちは、世界でも屈指の存在となりました。都市全体が芸術に捧げられ、ここでは石を刻むことが、祈りと同じように神聖でした。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_aleksandros_af_ccmzk0" alt="アフロディシアスのアレクサンドロス" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">アフロディシアスのアレクサンドロス</h3>
@@ -445,7 +466,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">アフロディシアスに関する公的記録、発掘報告、碑文集から選んだ資料です。大半は英語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1519" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aphrodisias</h3>
@@ -556,10 +577,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カラジャス (Karacasu)</td><td class="px-5 py-2.5 text-slateink">約13 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ナズィッリ (Nazilli)</td><td class="px-5 py-2.5 text-slateink">約50 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アイドゥン中心部</td><td class="px-5 py-2.5 text-slateink">約95 km</td><td class="px-5 py-2.5 text-slateink">約1時間20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">パムッカレ</td><td class="px-5 py-2.5 text-slateink">約100 km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デニズリ・チャルダク空港</td><td class="px-5 py-2.5 text-slateink">約150 km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">約230 km</td><td class="px-5 py-2.5 text-slateink">約2時間45分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アフロディシアス＋パムッカレ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にアフロディシアスとその博物館を見学し、午後はタヴァス経由でパムッカレへ向かいます。石灰棚の夕日で一日を締めくくり、パムッカレに泊まります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">カリア内陸部</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アフロディシアスを、ニュサ（スルタンヒサル）やカラジャスの伝統的な陶器工房と組み合わせます。メンデレス川の谷沿いにアイドゥンへ戻る途中、トラレイスに立ち寄ることもできます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">公共交通機関は限られています。アイドゥンまたはナズィッリからカラジャスまでバスで行き、そこからゲイレまでタクシーか地元のミニバスを利用します。最も簡単なのは、自家用車か、パムッカレからの日帰りツアーです。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">大人数のグループより先に回るため、周遊コースは時計回りに歩くのがおすすめです。競技場と劇場のあいだは日陰が少ないので、夏は水と帽子を用意してください。博物館のセバステイオン展示室を最後にとっておくのはやめ、閉館前に必ず見学してください。</p></div>
         </div>
@@ -644,6 +665,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -651,7 +676,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

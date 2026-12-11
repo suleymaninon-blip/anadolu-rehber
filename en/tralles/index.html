@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Tralleis (Tralles)", "description": "Guide to Tralleis, the ancient city beneath modern Aydın: the Üç Gözler gymnasium, its huge bath-gymnasium complex, sculptors, the Seikilos epitaph and visit information.", "url": "https://anatoliaguides.com/en/tralles/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tralleis%2C_AYDIN_-_panoramio.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.85, "longitude": 27.84}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Tralleis?", "acceptedAnswer": {"@type": "Answer", "text": "In the Efeler district of Aydın, just north of the city centre at the foot of the Mesogis range. Modern Aydın's outer districts extend up to the southern edge of the ancient city."}}, {"@type": "Question", "name": "What is Üç Gözler?", "acceptedAnswer": {"@type": "Answer", "text": "It is the arched high wall left from a gymnasium-bath complex of the 2nd century AD. It is the largest standing structure of ancient Tralleis, and locals call it 'Three Eyes' after its three arches."}}, {"@type": "Question", "name": "Is Tralleis open to visitors, and is there an entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "The site was planned to open to visitors in 2025, but we could not confirm current hours or fees. Check muze.gov.tr or the Aydın Provincial Directorate of Culture and Tourism before you go."}}, {"@type": "Question", "name": "What is the Seikilos epitaph?", "acceptedAnswer": {"@type": "Answer", "text": "A short song written with musical notation on the gravestone of Seikilos of Tralleis, regarded as one of the oldest complete musical compositions known. The original stone is in the National Museum of Denmark."}}, {"@type": "Question", "name": "Are excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Excavations run by Aydın Adnan Menderes University under Prof. Dr. Murat Çekilmez continue within the Heritage for the Future project, with the bath-gymnasium complex being opened up in particular."}}, {"@type": "Question", "name": "Who were the famous people of Tralleis?", "acceptedAnswer": {"@type": "Answer", "text": "Anthemius, one of the architects of Hagia Sophia, and his brother the physician Alexander of Tralles were the city's best-known sons. The sculptors Apollonios and Tauriskos are also said to have grown up here."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The lost ancestor of Aydın</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Ancient Tralleis was founded on a fertile plateau on the southern slopes of the Mesogis range, just north of modern Aydın. By tradition it was settled jointly by colonists from Argos and the native Tralleis people; a Carian origin has also been suggested. Its exact founding date is unknown, but we know that Alexander the Great took it without a fight in 334 BC.</p>
-        <p class="text-slateink leading-relaxed ">Passed between Hellenistic kingdoms, the city joined Rome in 133 BC and became one of the wealthy towns of the province of Asia. It was known for leatherwork, red pottery and above all sculpture; Apollonios and Tauriskos, linked with the Farnese Bull, are said to have grown up here. In Roman times the city gained a huge bath-gymnasium complex, a theatre, an agora and a stadium.</p>
-        <p class="text-slateink leading-relaxed ">A major bishopric in the Byzantine period, Tralleis slowly shrank under the Seljuks and Ottomans, and its stones were reused in newer buildings for centuries. The largest surviving structure today is the gymnasium ruin that Strabo mentions. The rest still lies beneath the soil and is emerging piece by piece as excavations continue.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Ancient Tralleis was founded on a fertile plateau on the southern slopes of the Mesogis range, just north of modern Aydın. By tradition it was settled jointly by colonists from Argos and the native Tralleis people; a Carian origin has also been suggested. Its exact founding date is unknown, but we know that Alexander the Great took it without a fight in 334 BC.</p>
+        <p class="text-slateink leading-relaxed  ">Passed between Hellenistic kingdoms, the city joined Rome in 133 BC and became one of the wealthy towns of the province of Asia. It was known for leatherwork, red pottery and above all sculpture; Apollonios and Tauriskos, linked with the Farnese Bull, are said to have grown up here. In Roman times the city gained a huge bath-gymnasium complex, a theatre, an agora and a stadium.</p>
+        <p class="text-slateink leading-relaxed  m-ek">A major bishopric in the Byzantine period, Tralleis slowly shrank under the Seljuks and Ottomans, and its stones were reused in newer buildings for centuries. The largest surviving structure today is the gymnasium ruin that Strabo mentions. The rest still lies beneath the soil and is emerging piece by piece as excavations continue.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="early" class="filter-btn">Early Period</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="late" class="filter-btn">Byzantine &amp; After</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Foundation legend</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Argives and Tralleis</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="life" class="filter-btn">Sport &amp; Daily Life</button><button type="button" data-val="civic" class="filter-btn">Civic</button><button type="button" data-val="art" class="filter-btn">Art &amp; Inscription</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-gymnasium" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/TrallesB%C3%B6gen.jpg?width=1920" data-cap="Üç Gözler (Gymnasium)" aria-label="Enlarge photo: Üç Gözler (Gymnasium)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/TrallesB%C3%B6gen.jpg?width=800" alt="Üç Gözler (Gymnasium)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -279,7 +297,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A city of sculptors</h2>
         <p class="text-stone-300 leading-relaxed">Tralleis was famous for marble and sculpture. The names of Apollonios and Tauriskos, who grew up in the city&#39;s workshops in the Pergamene period, are linked with the Farnese Bull now in Naples. The tradition continued into Roman times in the portraits and statues recovered from the city.</p><p class="text-stone-300 leading-relaxed">Finds from Tralleis are now scattered across several museums: the Istanbul Archaeology Museums, Naples, London and the Aydın Archaeology Museum. The best way to understand the city is therefore to visit both the site and the Aydın Archaeology Museum.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The Farnese Bull</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Apollonios and Tauriskos are held to have been trained here; the famous sculptural group is now in Naples.</p>
@@ -299,11 +317,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Genius of Tralles</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The most famous son of Tralleis was a mathematician: Anthemius. He was one of the two architects, alongside Isidore of Miletus, who designed the Hagia Sophia. The mind that calculated that enormous dome was trained in Tralleis.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The dome pushed the limits of its age. After an earthquake it did in fact collapse, and Isidore the Younger, Isidore&#39;s nephew, rebuilt it higher and stronger. That dome has stood over Istanbul for more than 1,400 years.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The Roman arches known as &#39;Üç Gözler&#39; still stand today. The rest of the city sleeps under the ground, but those arches go on carrying the pride of Tralleis.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The most famous son of Tralleis was a mathematician: Anthemius. He was one of the two architects, alongside Isidore of Miletus, who designed the Hagia Sophia. The mind that calculated that enormous dome was trained in Tralleis.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The dome pushed the limits of its age. After an earthquake it did in fact collapse, and Isidore the Younger, Isidore&#39;s nephew, rebuilt it higher and stronger. That dome has stood over Istanbul for more than 1,400 years.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The Roman arches known as &#39;Üç Gözler&#39; still stand today. The rest of the city sleeps under the ground, but those arches go on carrying the pride of Tralleis.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Anthemius</h3>
@@ -325,7 +344,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of Ministry pages, press reports and museum publications on Tralleis; information may change as excavations continue.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.ktb.gov.tr/EN-114112/tralleis.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Tralleis</h3>
@@ -436,10 +455,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Aydın</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aydın Archaeology Museum</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nysa (Sultanhisar)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ephesus (Selçuk)</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Tralleis + Aydın Archaeology Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start at the site with Üç Gözler and the bath complex, then see the sculptures from the city and the Seikilos displays at the museum.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Tralleis + Nysa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at Tralleis and the afternoon at Nysa in Sultanhisar. Together they show the Roman wealth of the Maeander valley from two angles.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Reach the site from central Aydın by minibus or taxi; it is a short ride north of the city. Trains and buses run from İzmir to Aydın.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Aydın is very hot in summer, so go early or late in the day and bring a hat and water. Some parts may be closed while excavations continue.</p></div>
         </div>
@@ -524,6 +543,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -531,7 +554,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Phaselis", "description": "Phaselis antik kenti rehberi: üç limanı, Hadrianus Kapısı, tiyatrosu ve su kemeri; Kemer'deki Likya kentinin tarihi, giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/phaselis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phaselis.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.53, "longitude": 30.55}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Phaselis antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Antalya'nın Kemer ilçesinde, Tekirova'nın hemen kuzeyindedir. Kemer'e yaklaşık 15 km, Antalya şehir merkezine yaklaşık 55 km uzaklıktadır."}}, {"@type": "Question", "name": "Phaselis giriş ücreti ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın müze portalına göre T.C. vatandaşı yetişkinler için 200 TL, yabancı yetişkinler için 10 €'dur. Çocuk ve yaşlılar için muafiyetler vardır; güncel bilgi için resmî siteye bakın."}}, {"@type": "Question", "name": "Phaselis'i gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Yıkıntılar için en az 2–2,5 saat yeterlidir. Koyda yüzmek ve piknik yapmak isterseniz yarım günü ayırmak iyi olur."}}, {"@type": "Question", "name": "Phaselis'te yüzülebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Güney liman çevresindeki koylarda kıyıya girmek mümkündür; ancak ören yerinin korunması için kalıntılara tırmanmamak ve çöp bırakmamak gerekir."}}, {"@type": "Question", "name": "Phaselis neden önemliydi?", "acceptedAnswer": {"@type": "Answer", "text": "Üç doğal limanı sayesinde Ege, Mısır ve Fenike arasındaki deniz yolu üzerinde güvenli bir durak olduğu için. Büyük İskender'in kışı burada geçirmesi de kentin ünü açısından önemlidir."}}, {"@type": "Question", "name": "Phaselis'e tekneyle gidilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Kemer ve Antalya'dan kalkan günlük tekne turlarının birçoğu Phaselis koyunda mola verir; kente denizden ulaşmak antik tüccarların yolunu izlemek anlamına gelir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Limanları rüzgâra göre seçilen kent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Gelenek, Phaselis&#39;i MÖ 7. yüzyılın sonlarında, yaklaşık 690 dolayında Rodos&#39;tan gelen yerleşimcilerin kurduğunu anlatır. Kent, Tahtalı Dağı&#39;nın gölgesindeki bir yarımadada, iki yanında doğal liman bulunan bir kıstağa oturuyordu; üçüncü bir liman ve bir de bataklık göl bu düzeni tamamlıyordu. Strabon da kenti &#39;üç limanı ve bir gölü olan önemli bir şehir&#39; diye anar.</p>
-        <p class="text-slateink leading-relaxed ">Bu coğrafya, Phaselis&#39;i Mısır, Fenike, Ege ve Yunanistan arasındaki deniz yolunun doğal bir durağı yaptı. Kent Likya Birliği&#39;ne de, Pamfilya&#39;ya da tam olarak ait olmadı; antik yazarlar onu bazen birinin, bazen ötekinin içinde sayar. Pers egemenliğinden sonra MÖ 334&#39;te Büyük İskender&#39;i ağırladı; İskender kışı burada geçirip bölgenin içlerine yöneldi. Daha sonra Ptolemaioslar, Rodos ve Roma arasında el değiştirdi, MÖ 1. yüzyılın başında korsanların elinde kaldı.</p>
-        <p class="text-slateink leading-relaxed ">Roma İmparatorluk Dönemi&#39;nde Phaselis yeniden toparlandı: ana cadde sütunlu bir yola dönüştü, agoralar ve hamamlar yapıldı, İmparator Hadrianus&#39;un ziyareti için güney limanın ucuna anıtsal bir kapı dikildi. Bizans&#39;ta piskoposluk merkeziydi. Limanların dolması ve kıyıya yönelen akınlarla zamanla küçüldü ve Ortaçağ içinde terk edildi. Yıkıntılarını bugün çamlar ve zeytin ağaçları sarmış durumda.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Gelenek, Phaselis&#39;i MÖ 7. yüzyılın sonlarında, yaklaşık 690 dolayında Rodos&#39;tan gelen yerleşimcilerin kurduğunu anlatır. Kent, Tahtalı Dağı&#39;nın gölgesindeki bir yarımadada, iki yanında doğal liman bulunan bir kıstağa oturuyordu; üçüncü bir liman ve bir de bataklık göl bu düzeni tamamlıyordu. Strabon da kenti &#39;üç limanı ve bir gölü olan önemli bir şehir&#39; diye anar.</p>
+        <p class="text-slateink leading-relaxed  ">Bu coğrafya, Phaselis&#39;i Mısır, Fenike, Ege ve Yunanistan arasındaki deniz yolunun doğal bir durağı yaptı. Kent Likya Birliği&#39;ne de, Pamfilya&#39;ya da tam olarak ait olmadı; antik yazarlar onu bazen birinin, bazen ötekinin içinde sayar. Pers egemenliğinden sonra MÖ 334&#39;te Büyük İskender&#39;i ağırladı; İskender kışı burada geçirip bölgenin içlerine yöneldi. Daha sonra Ptolemaioslar, Rodos ve Roma arasında el değiştirdi, MÖ 1. yüzyılın başında korsanların elinde kaldı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Roma İmparatorluk Dönemi&#39;nde Phaselis yeniden toparlandı: ana cadde sütunlu bir yola dönüştü, agoralar ve hamamlar yapıldı, İmparator Hadrianus&#39;un ziyareti için güney limanın ucuna anıtsal bir kapı dikildi. Bizans&#39;ta piskoposluk merkeziydi. Limanların dolması ve kıyıya yönelen akınlarla zamanla küçüldü ve Ortaçağ içinde terk edildi. Yıkıntılarını bugün çamlar ve zeytin ağaçları sarmış durumda.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Arkaik &amp; Klasik</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 7. yüzyıl sonu</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Rodos kolonisi</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="street" class="filter-btn">Cadde &amp; Agoralar</button><button type="button" data-val="life" class="filter-btn">Yaşam &amp; Su</button><button type="button" data-val="sea" class="filter-btn">Limanlar</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-hadrian" data-group="street" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Phaselis_Hadrian%27s_Gate_in_2012_5316.jpg?width=1920" data-cap="Hadrianus Kapısı ve Ana Cadde" aria-label="Fotoğrafı büyüt: Hadrianus Kapısı ve Ana Cadde"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phaselis_Hadrian%27s_Gate_in_2012_5316.jpg?width=800" alt="Hadrianus Kapısı ve Ana Cadde" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           <a href="#m-limanlar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Rüzgâra göre liman değiştiren kent</h2>
         <p class="text-stone-300 leading-relaxed">Phaselis&#39;in önemini anlamak için haritaya bakmak yeter: kent, Tahtalı Dağı&#39;nın bittiği yerde, denize uzanan bir kıstağın üzerindedir. Bu kıstağın iki yanındaki doğal koylar farklı yönlere açıldığı için rüzgâr nereden eserse eserse gemiler korunaklı bir limana girebiliyordu.</p><p class="text-stone-300 leading-relaxed">Bu avantaj, kenti Likya ile Pamfilya arasında, Ege&#39;yle Mısır ve Fenike&#39;yi birleştiren yolun üzerinde değerli bir durak yaptı. Tüccarlar ve donanmalar için güvenli sığınaktı; kentin hem zenginleşmesinin hem de sürekli ilgi çekmesinin nedeni buydu.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Üç ayrı liman</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Kuzey liman, savaş limanı ve güney liman, kentin etrafında farklı yönlere bakar. Güney liman günümüzde en çok görülen ve en korunaklı olanıdır.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">İskender&#39;in Kış Konaklığı</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">MÖ 334, kış ayları. Büyük İskender Phaselis&#39;e geldi. Şehrin kapıları açıldı, büyük hediyeler verildi. İskender kışı burada geçirmeye karar verdi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Phaselis&#39;in üç limanı vardı: Biri kuzeye, biri güneye, biri doğuya bakıyordu. Rüzgâra göre liman değiştirilirdi. Bu akıllıca tasarım kenti antik dünyanın en önemli ticaret noktalarından biri yaptı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">İskender bu sessiz kışta Asya seferini planladı. İlkbaharda yola çıktı ve tarihi değiştirdi.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">MÖ 334, kış ayları. Büyük İskender Phaselis&#39;e geldi. Şehrin kapıları açıldı, büyük hediyeler verildi. İskender kışı burada geçirmeye karar verdi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Phaselis&#39;in üç limanı vardı: Biri kuzeye, biri güneye, biri doğuya bakıyordu. Rüzgâra göre liman değiştirilirdi. Bu akıllıca tasarım kenti antik dünyanın en önemli ticaret noktalarından biri yaptı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">İskender bu sessiz kışta Asya seferini planladı. İlkbaharda yola çıktı ve tarihi değiştirdi.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_iskender_cvfsar" alt="Büyük İskender" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Büyük İskender</h3>
@@ -439,7 +460,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Phaselis için resmî müze bilgileri, saha tanıtımları ve seçili makaleler; yayınların çoğu İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/1970-antalya-phaselis-archaeological-site/1970/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî Kaynak</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Antalya Phaselis Archaeological Site</h3>
@@ -544,10 +565,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tekirova</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~8 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kemer</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Olympos / Çıralı</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya merkez</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Havalimanı</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 10 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Phaselis + Kemer</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah erken gelip yıkıntıları serinlik varken gezin, öğleden sonra güney limanın koyunda yüzün. Akşam Kemer&#39;e dönüp marinada yemek yiyin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Phaselis + Olympos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce Phaselis&#39;i gezin, ardından güneye inip Olympos antik kentine ve Çıralı kıyısına geçin. İki ören yeri aynı gün rahatça birleştirilir.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Antalya ve Kemer&#39;den Tekirova yönüne giden dolmuşlar ören yerinin giriş yolunda indirir. Kendi aracınızla Kemer–Kumluca yolundan gelmek en rahatıdır; ayrıca Kemer ve Antalya&#39;dan günlük tekne turlarıyla da koya denizden ulaşılabilir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında hem sıcak hem kalabalık olur; sabah erken ya da öğleden sonra gelin. Ayakkabınız yürümeye uygun olsun, yanınıza su alın. Endemik bitkilere ve kalıntılara zarar vermemek için patika dışına çıkmayın.</p></div>
         </div>
@@ -632,6 +653,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -639,7 +664,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

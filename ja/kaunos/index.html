@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "カウノス", "description": "カウノスのガイド:ダルヤンの岩窟墓、劇場、港、ビザンツ教会、歴史、入場料、開館時間、ボートでの行き方。", "url": "https://anatoliaguides.com/ja/kaunos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lycian_Kings_Tombs-Dalyan.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.84, "longitude": 28.58}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市カウノスはどこにありますか?", "acceptedAnswer": {"@type": "Answer", "text": "ムーラ県キョイジェイズ郡のチャンドゥル地区、ダルヤン川の西岸で、ダルヤンの真向かいです。ダルヤンからボートで約10分、ダラマン空港から約35分です。"}}, {"@type": "Question", "name": "カウノスへはどう行きますか?", "acceptedAnswer": {"@type": "Answer", "text": "最も一般的なのは、ダルヤンから川のボートで行く方法です。乗船は約10分で、そのあと並木道を15分ほど歩きます。カーフェリーで渡るか、チャンドゥル村経由で車で行き、遺跡の前に駐車することもできます。"}}, {"@type": "Question", "name": "入場料はいくらですか?ミュゼカードは使えますか?", "acceptedAnswer": {"@type": "Answer", "text": "外国人は3ユーロ(2027年4月1日から5ユーロ)で、8歳未満は無料です。トルコ国民証の所持者はミュゼカードで入場でき、18歳未満と65歳以上のトルコ国民は無料です。"}}, {"@type": "Question", "name": "王の墓の中には入れますか?", "acceptedAnswer": {"@type": "Answer", "text": "墓は川の対岸の断崖の高い位置にあり、ボートから眺めるのが最適です。保存上の理由で立入が制限されていることがあります。現在の状況は、ボートの運航者かフェティエ博物館にお尋ねください。"}}, {"@type": "Question", "name": "カウノスはユネスコの世界遺産ですか?", "acceptedAnswer": {"@type": "Answer", "text": "まだです。カウノスは2014年からユネスコの世界遺産暫定リストに登録されており、正式登録に向けた作業が続いています。"}}, {"@type": "Question", "name": "発掘は今も行われていますか?", "acceptedAnswer": {"@type": "Answer", "text": "はい。1966年にバキ・エウンが始めた発掘は途切れることなく続き、2000〜2021年はジェンギズ・ウシュク、2021年からはウフク・チョルテュクが指揮しています。2026年で60年目を迎えました。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">この都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">海と川のあいだの国境の都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">カウノスは、ダルヤン川(古代のカルビス川)の西岸、現在のダルヤンの真向かいにあります。古代にはカリアとリュキアの境界地域の中心で、カウノス人はカリア語に近いが別の言語を話していました。神話では、ミレトスの子カウノスが建てた都市とされます。ヘロドトスはカウノス人をカリアの土着の民としつつ、彼ら自身はクレタ島の出身だと主張していたと記しています。</p>
-        <p class="text-slateink leading-relaxed ">紀元前4世紀、都市はカリアの支配者マウソロスのもとで発展し、ギリシア的な性格を帯びました。その後の数世紀にはマケドニア、ロドス、ローマの支配を受けます。ローマ時代には浴場、パライストラ、拡張された劇場が加わりました。しかし紀元前200年頃には、ダルヤン川が運ぶ土砂がすでに海を押し戻し始めており、今日の都市は海岸から約8km内陸にあります。</p>
-        <p class="text-slateink leading-relaxed ">淀んだ水のため、カウノスはマラリアの町としても知られました。15世紀の深刻なマラリアの流行と、この地方へのトルクメン諸部族の到来により、都市は完全に放棄されました。何世紀も忘れられていたこの場所は、1842年にイギリスの考古学者ホスキンによって特定され、1966年に始まった発掘は途切れることなく続いています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">カウノスは、ダルヤン川(古代のカルビス川)の西岸、現在のダルヤンの真向かいにあります。古代にはカリアとリュキアの境界地域の中心で、カウノス人はカリア語に近いが別の言語を話していました。神話では、ミレトスの子カウノスが建てた都市とされます。ヘロドトスはカウノス人をカリアの土着の民としつつ、彼ら自身はクレタ島の出身だと主張していたと記しています。</p>
+        <p class="text-slateink leading-relaxed  ">紀元前4世紀、都市はカリアの支配者マウソロスのもとで発展し、ギリシア的な性格を帯びました。その後の数世紀にはマケドニア、ロドス、ローマの支配を受けます。ローマ時代には浴場、パライストラ、拡張された劇場が加わりました。しかし紀元前200年頃には、ダルヤン川が運ぶ土砂がすでに海を押し戻し始めており、今日の都市は海岸から約8km内陸にあります。</p>
+        <p class="text-slateink leading-relaxed  m-ek">淀んだ水のため、カウノスはマラリアの町としても知られました。15世紀の深刻なマラリアの流行と、この地方へのトルクメン諸部族の到来により、都市は完全に放棄されました。何世紀も忘れられていたこの場所は、1842年にイギリスの考古学者ホスキンによって特定され、1966年に始まった発掘は途切れることなく続いています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">アルカイック期・古典期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム期</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="modern" class="filter-btn">発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前9世紀以前</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">最初の痕跡</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="necro" class="filter-btn">墓</button><button type="button" data-val="life" class="filter-btn">見世物と日常</button><button type="button" data-val="civic" class="filter-btn">市民生活と科学</button><button type="button" data-val="sacred" class="filter-btn">教会</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kayamezarlari" data-group="necro" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Kaunos_Kral_Mezarlar%C4%B1_Dalyan_Ortaca_Mu%C4%9Fla.jpg?width=1920" data-cap="岩窟墓(王の墓)" aria-label="写真を拡大: 岩窟墓(王の墓)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaunos_Kral_Mezarlar%C4%B1_Dalyan_Ortaca_Mu%C4%9Fla.jpg?width=800" alt="岩窟墓(王の墓)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -393,6 +411,8 @@
           <a href="#m-kayamezarlari" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -404,7 +424,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">土砂に消えた港</h2>
         <p class="text-stone-300 leading-relaxed">カウノスの物語は、川の泥に刻まれています。ダルヤン川が運ぶ土砂が古代の入り江を埋め、紀元前200年頃に始まったこの過程により、都市は今日の海岸から約8km内陸に取り残されました。都市には南の港と内港(現在のスリュクリュ湖)の二つの港があり、その跡は今、葦に覆われたデルタになっています。</p><p class="text-stone-300 leading-relaxed">この変化は交易にも健康にも影響しました。港周辺の淀んだ水がマラリアをもたらし、カウノスは古代世界でその名を知られました。それでも、塩と交易と関税制度を持つこの都市は、古代で最もよく記録された小さな経済のひとつとして生き延びました。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">二つの港</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">南の港と、現在のスリュクリュ湖にあたる内港が都市を海と結んでいましたが、後退した水は葦とラグーンの風景を残しました。</p>
@@ -424,11 +444,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">河口の都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">カウノスは、沼地に近いため悪い評判を得ていました。古代には「なぜカウノス人は顔色が悪いのか」と問われたといいます。答えは明らかで、マラリアのためでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">それでもカウノス人は、この苦難の中で美しいものを作りました。岩に刻まれた神殿正面型の墓は、ダルヤン運河をボートで通る人すべてを今も魅了します。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝説によれば、これらの墓に葬られた人々は毎夜、川で泳ぐといいます。船頭たちは、水面に影を見たと語ることがあります。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">カウノスは、沼地に近いため悪い評判を得ていました。古代には「なぜカウノス人は顔色が悪いのか」と問われたといいます。答えは明らかで、マラリアのためでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">それでもカウノス人は、この苦難の中で美しいものを作りました。岩に刻まれた神殿正面型の墓は、ダルヤン運河をボートで通る人すべてを今も魅了します。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">伝説によれば、これらの墓に葬られた人々は毎夜、川で泳ぐといいます。船頭たちは、水面に影を見たと語ることがあります。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">プロトゲネス</h3>
@@ -445,7 +466,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">カウノスに関する公式の推薦文書、研究史、見学情報、報道記事の抜粋です。一部の文献はトルコ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5906/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient City of Kaunos</h3>
@@ -550,10 +571,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダルヤン中心部(ボート)</td><td class="px-5 py-2.5 text-slateink">約2〜3km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">オルタジャ</td><td class="px-5 py-2.5 text-slateink">約15km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イシュトゥズ・ビーチ</td><td class="px-5 py-2.5 text-slateink">約12km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">キョイジェイズ</td><td class="px-5 py-2.5 text-slateink">約28km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダラマン空港</td><td class="px-5 py-2.5 text-slateink">約30km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">フェティエ</td><td class="px-5 py-2.5 text-slateink">約75km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ダルヤン川ツアー</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ダルヤンからボートでカウノスへ渡って遺跡を見学し、帰りは川から王の墓を眺めます。ツアーはスリュクリュ湖やイシュトゥズへの立ち寄りと組み合わされることがよくあります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">カウノス+イシュトゥズ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">涼しい午前中に都市を見学し、約12km離れたイシュトゥズ・ビーチで1日を締めくくります。ビーチはアカウミガメの産卵地なので、夏はルールに従ってください。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ダルヤンへは、ダラマン空港から、またフェティエ方面やムーラ方面からのバスで行けます。ダルヤンの桟橋から遺跡へは川のボートとカーフェリーがあり、車の場合はチャンドゥル村経由で遺跡の前に駐車できます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏の昼間、都市には日陰がほとんどないので、早朝か夕方に訪れ、水、帽子、丈夫な靴を持参してください。王の墓は、光がやわらぐ時間に川から眺めるのが最もきれいです。</p></div>
         </div>
@@ -638,6 +659,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -645,7 +670,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

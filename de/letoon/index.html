@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Letoon", "description": "Letoon-Führer: die Tempel der Leto, des Apollon und der Artemis, das Nymphäum, die dreisprachige Inschrift, aktuelle Eintrittspreise, Öffnungszeiten und eine kombinierte Route mit Xanthos.", "url": "https://anatoliaguides.com/de/letoon/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Letoon_Temple_Area_2019.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.33, "longitude": 29.28}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Letoon?", "acceptedAnswer": {"@type": "Answer", "text": "Im Dorf Kumluova im Landkreis Seydikemer der Provinz Muğla, etwa 4 km südlich von Xanthos. Man erreicht es über eine kurze, von der Fernstraße Fethiye–Kaş abzweigende Straße."}}, {"@type": "Question", "name": "Wie hoch ist der Eintritt?", "acceptedAnswer": {"@type": "Answer", "text": "Laut dem Portal des Ministeriums zahlen Erwachsene 200 TL als türkische Staatsbürger und 3 € als ausländische Besucher. Preise und Öffnungszeiten können sich ändern, prüfen Sie daher vor der Fahrt die offizielle Seite."}}, {"@type": "Question", "name": "Was gibt es in Letoon zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Drei benachbarte Tempel (Leto, Artemis, Apollon), das überflutete Nymphäum, das hellenistische Theater und Reste der byzantinischen Basilika. Die dreisprachige Inschrift befindet sich im Museum Fethiye."}}, {"@type": "Question", "name": "Warum ist die dreisprachige Inschrift wichtig?", "acceptedAnswer": {"@type": "Answer", "text": "Die in Lykisch, Griechisch und Aramäisch geschriebene Stele half der Forschung, das Lykische zu verstehen. Ihr aramäischer Text datiert sie auf 358 v. Chr. und erwähnt die Satrapie des Pixodaros."}}, {"@type": "Question", "name": "Sind Letoon und Xanthos derselbe Ort?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Xanthos war die Hauptstadt Lykiens, Letoon dagegen sein Heiligtum, etwa 4 km entfernt. Die UNESCO führt sie als ein Gut, doch es sind getrennte Stätten."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Letoon ist klein; 1–1,5 Stunden genügen. Zusammen mit Xanthos planen Sie einen halben Tag ein."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DAS HEILIGTUM</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Keine Stadt, sondern ein Wallfahrtsort</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Letoon liegt am Ufer des Xanthos-Flusses etwa 4 km südlich von Xanthos, inmitten der Felder des heutigen Dorfes Kumluova. Es wurde nie eine vollständig bewohnte Stadt, sondern diente als religiöses Zentrum von Xanthos und des Lykischen Bundes. Die Funde reichen bis ins siebte Jahrhundert v. Chr. zurück, das Heiligtum ist also älter als der griechische Einfluss in Lykien.</p>
-        <p class="text-slateink leading-relaxed ">Der Kult drehte sich um Leto und ihre Zwillingskinder Apollon und Artemis. In hellenistischer Zeit wurden eine einheimische Muttergöttin und ihre Kinder mit dieser Trias gleichgesetzt, und die Forschung in Letoon legt nahe, dass alle drei Tempel über älteren anatolischen Kultplätzen errichtet wurden. Lykische Herrscher stellten hier beschriftete Statuenbasen auf und verkündeten hier Beschlüsse, und die hier gefundenen Inschriften wurden zu einigen der wichtigsten Quellen für die lykische Sprache.</p>
-        <p class="text-slateink leading-relaxed ">Letoon bestand unter Rom fort, wurde später christlich, und aus den Steinen der Tempel wurde eine Kirche errichtet. Nach dem siebten Jahrhundert wurde die Stätte aufgegeben. Seit 1962 laufen französische Grabungen; der Letotempel wurde aus seinen originalen Teilen wieder aufgerichtet, doch wegen des hohen Grundwasserspiegels ist ein großer Teil der Stätte noch immer von Wasser umgeben.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Letoon liegt am Ufer des Xanthos-Flusses etwa 4 km südlich von Xanthos, inmitten der Felder des heutigen Dorfes Kumluova. Es wurde nie eine vollständig bewohnte Stadt, sondern diente als religiöses Zentrum von Xanthos und des Lykischen Bundes. Die Funde reichen bis ins siebte Jahrhundert v. Chr. zurück, das Heiligtum ist also älter als der griechische Einfluss in Lykien.</p>
+        <p class="text-slateink leading-relaxed  ">Der Kult drehte sich um Leto und ihre Zwillingskinder Apollon und Artemis. In hellenistischer Zeit wurden eine einheimische Muttergöttin und ihre Kinder mit dieser Trias gleichgesetzt, und die Forschung in Letoon legt nahe, dass alle drei Tempel über älteren anatolischen Kultplätzen errichtet wurden. Lykische Herrscher stellten hier beschriftete Statuenbasen auf und verkündeten hier Beschlüsse, und die hier gefundenen Inschriften wurden zu einigen der wichtigsten Quellen für die lykische Sprache.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Letoon bestand unter Rom fort, wurde später christlich, und aus den Steinen der Tempel wurde eine Kirche errichtet. Nach dem siebten Jahrhundert wurde die Stätte aufgegeben. Seit 1962 laufen französische Grabungen; der Letotempel wurde aus seinen originalen Teilen wieder aufgerichtet, doch wegen des hohen Grundwasserspiegels ist ein großer Teil der Stätte noch immer von Wasser umgeben.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Archaik &amp; Klassik</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenismus</button><button type="button" data-val="roman" class="filter-btn">Römische Zeit</button><button type="button" data-val="byzantine" class="filter-btn">Byzantinische Zeit</button><button type="button" data-val="modern" class="filter-btn">Grabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Erste Kultspuren</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Tempel &amp; Kult</button><button type="button" data-val="civic" class="filter-btn">Umgebende Bauten</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinaklar" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Letoon_Temple_area_5338.jpg?width=1920" data-cap="Tempel der Leto, der Artemis und des Apollon" aria-label="Foto vergrößern: Tempel der Leto, der Artemis und des Apollon"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Letoon_Temple_area_5338.jpg?width=800" alt="Tempel der Leto, der Artemis und des Apollon" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Der Kult einer Göttin, an einer Quelle gegründet</h2>
         <p class="text-stone-300 leading-relaxed">Die Geschichte von Letoon ist die Geschichte einer Wasserquelle. Leto soll in Lykien trinken gewollt haben; das Heiligtum wuchs um diese Quelle, und das Nymphäum machte sie monumental. Noch heute überflutet der Grundwasserspiegel die Stätte oft: Das Wasser, das Besucher sehen, ist nicht nur Kulisse, sondern eine Fortsetzung des Grundes für ihre Heiligkeit.</p><p class="text-stone-300 leading-relaxed">Nach dem französischen Forscher Christian Le Roy ist das Heiligtum der Ort, an dem die Lykier ihre Bindung an Erinnerung und Vergangenheit pflegten: In der Cella des Apollontempels wurde das Fundament einer älteren lykischen Kapelle gefunden, unter der Artemiskapelle ein natürlicher Fels. Die neuen Tempel scheinen ältere Kultplätze bewahrt statt überdeckt zu haben.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Quelle und Nymphäum</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Das heilige Wasser verkörpert die Verbindung zum Mythos der Leto, und ein großer Teil der Stätte ist noch immer von Wasser umgeben.</p>
@@ -401,7 +421,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Dorfbewohner, die zu Fröschen wurden</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Leto war von Zeus schwanger und trug seine Zwillinge. Aus Eifersucht hatte Hera befohlen, dass kein Land ihr Zuflucht gewähren solle. Im Exil umherirrend kam Leto nach Lykien.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Vor Durst erschöpft wollte sie an einem Teich trinken; doch die dort arbeitenden Dorfbewohner vertrieben sie, rührten das Wasser auf und ließen sie nicht trinken. Zornig wünschte Leto, sie sollten für immer in diesem Teich leben, und die Dorfbewohner verwandelten sich in Frösche.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Leto gebar die Zwillinge Apollon und Artemis auf Delos, und die Lykier nahmen sie und ihre Kinder als ihre Nationalgötter an. Wenn heute im überfluteten Nymphäum von Letoon die Frösche quaken, bringt die örtliche Überlieferung sie mit der Geschichte jener Dorfbewohner in Verbindung.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Leto war von Zeus schwanger und trug seine Zwillinge. Aus Eifersucht hatte Hera befohlen, dass kein Land ihr Zuflucht gewähren solle. Im Exil umherirrend kam Leto nach Lykien.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Vor Durst erschöpft wollte sie an einem Teich trinken; doch die dort arbeitenden Dorfbewohner vertrieben sie, rührten das Wasser auf und ließen sie nicht trinken. Zornig wünschte Leto, sie sollten für immer in diesem Teich leben, und die Dorfbewohner verwandelten sich in Frösche.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Leto gebar die Zwillinge Apollon und Artemis auf Delos, und die Lykier nahmen sie und ihre Kinder als ihre Nationalgötter an. Wenn heute im überfluteten Nymphäum von Letoon die Frösche quaken, bringt die örtliche Überlieferung sie mit der Geschichte jener Dorfbewohner in Verbindung.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       
     </div>
@@ -412,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">UNESCO- und ICOMOS-Dokumente, Grabungsberichte, wissenschaftliche Arbeiten und amtliche Besucherinformationen zu Letoon; die meisten sind auf Englisch oder Französisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/484" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Welterbe</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Xanthos-Letoon</h3>
@@ -523,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Xanthos</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dorf Kumluova</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~15 Min. zu Fuß</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Patara</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kalkan</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Dalaman</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 30 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Letoon + Xanthos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sehen Sie zuerst die Grabmonumente und das Theater von Xanthos und fahren Sie am Nachmittag weiter nach Letoon. Das Licht auf den Tempeln und dem Nymphäum ist meist später am Tag am besten.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Letoon + Patara</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Fahren Sie nach Letoon weiter nach Patara, zur antiken Stadt, zum Versammlungsgebäude des Lykischen Bundes und zum langen Strand. Den Tag können Sie mit dem Sonnenuntergang am Ufer beschließen.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Am einfachsten ist das Auto. Mit öffentlichen Verkehrsmitteln können Sie Minibusse von Fethiye nach Kumluova nutzen; vom Dorf aus ist die Stätte ein Fußweg. Sie können auch von Xanthos bei Kınık mit dem Taxi nach Letoon fahren.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Im Winter und Frühjahr steht das Grundwasser hoch, und die Tempelböden können überflutet sein; wasserdichte Schuhe helfen. Im Sommer gibt es keinen Schatten, nehmen Sie daher Wasser und einen Hut mit.</p></div>
         </div>
@@ -611,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -618,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

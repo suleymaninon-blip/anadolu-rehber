@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "トラレイス（トラレス）", "description": "現在のアイドゥンの下に眠る古代都市トラレイスのガイド。ユチ・ギョズレルのギュムナシオン、巨大な浴場複合施設、彫刻家、セイキロスの墓碑、見学情報を紹介します。", "url": "https://anatoliaguides.com/ja/tralles/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tralleis%2C_AYDIN_-_panoramio.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.85, "longitude": 27.84}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市トラレイスはどこにありますか？", "acceptedAnswer": {"@type": "Answer", "text": "アイドゥン市エフェレル郡、メソギス山脈のふもとにある、市街中心部のすぐ北です。現在のアイドゥンの外縁の地区は、古代都市の南端まで広がっています。"}}, {"@type": "Question", "name": "ユチ・ギョズレルとは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "紀元後2世紀のギュムナシオンと浴場の複合施設に残る、アーチのある高い壁です。古代トラレイスで立っている最大の構造物で、三つのアーチにちなみ、地元の人々は「三つの目」と呼んでいます。"}}, {"@type": "Question", "name": "トラレイスは見学できますか？ 入場料はかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "遺跡は2025年に見学者向けに開く予定でしたが、現在の開場時間と料金は確認できませんでした。訪問前に、muze.gov.trかアイドゥン県文化観光局でご確認ください。"}}, {"@type": "Question", "name": "セイキロスの墓碑とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "トラレイスのセイキロスの墓碑に、楽譜とともに書かれた短い歌で、知られている最古の完全な楽曲のひとつとされています。原石はデンマーク国立博物館にあります。"}}, {"@type": "Question", "name": "発掘は今も続いていますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。ムラト・チェキルメズ教授のもと、アイドゥン・アドナン・メンデレス大学による発掘が「未来への遺産」プロジェクトの一環として続いており、特に浴場とギュムナシオンの複合施設が掘り進められています。"}}, {"@type": "Question", "name": "トラレイスの有名人は誰ですか？", "acceptedAnswer": {"@type": "Answer", "text": "アヤソフィアの建築家のひとりアンテミオスと、その兄弟で医師のトラレスのアレクサンドロスが、この都市で最もよく知られた人物です。彫刻家のアポッロニオスとタウリスコスも、ここで育ったといわれます。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歩み</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">アイドゥンの失われた祖先</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">古代のトラレイスは、現在のアイドゥンのすぐ北、メソギス山脈の南斜面にある肥沃な台地に築かれました。伝承では、アルゴスからの植民者と先住のトラレイス人が共同で入植したとされ、カリア起源とする説もあります。正確な創建の時期はわかっていませんが、紀元前334年にアレクサンドロス大王が戦わずにこの都市を手に入れたことは知られています。</p>
-        <p class="text-slateink leading-relaxed ">ヘレニズム諸王国のあいだを移り変わったのち、都市は紀元前133年にローマに加わり、アシア属州の豊かな町のひとつとなりました。皮革製品、赤色土器、そして何よりも彫刻で知られ、ファルネーゼの牡牛に関わるアポッロニオスとタウリスコスは、ここで育ったといわれます。ローマ時代には、巨大な浴場とギュムナシオンの複合施設、劇場、アゴラ、競技場が加わりました。</p>
-        <p class="text-slateink leading-relaxed ">ビザンツ時代には重要な司教座でしたが、セルジューク朝とオスマン朝のもとでトラレイスは少しずつ縮小し、その石は何世紀ものあいだ、新しい建物に再利用されました。今日残る最大の構造物は、ストラボンも言及しているギュムナシオンの遺構です。そのほかは今も土の下にあり、発掘が進むにつれて少しずつ現れています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">古代のトラレイスは、現在のアイドゥンのすぐ北、メソギス山脈の南斜面にある肥沃な台地に築かれました。伝承では、アルゴスからの植民者と先住のトラレイス人が共同で入植したとされ、カリア起源とする説もあります。正確な創建の時期はわかっていませんが、紀元前334年にアレクサンドロス大王が戦わずにこの都市を手に入れたことは知られています。</p>
+        <p class="text-slateink leading-relaxed  ">ヘレニズム諸王国のあいだを移り変わったのち、都市は紀元前133年にローマに加わり、アシア属州の豊かな町のひとつとなりました。皮革製品、赤色土器、そして何よりも彫刻で知られ、ファルネーゼの牡牛に関わるアポッロニオスとタウリスコスは、ここで育ったといわれます。ローマ時代には、巨大な浴場とギュムナシオンの複合施設、劇場、アゴラ、競技場が加わりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ビザンツ時代には重要な司教座でしたが、セルジューク朝とオスマン朝のもとでトラレイスは少しずつ縮小し、その石は何世紀ものあいだ、新しい建物に再利用されました。今日残る最大の構造物は、ストラボンも言及しているギュムナシオンの遺構です。そのほかは今も土の下にあり、発掘が進むにつれて少しずつ現れています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="early" class="filter-btn">初期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム期</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="late" class="filter-btn">ビザンツ時代以降</button><button type="button" data-val="modern" class="filter-btn">発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">創建伝説</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アルゴス人とトラレイス人</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="life" class="filter-btn">スポーツと日常生活</button><button type="button" data-val="civic" class="filter-btn">公共の場</button><button type="button" data-val="art" class="filter-btn">芸術と碑文</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-gymnasium" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/TrallesB%C3%B6gen.jpg?width=1920" data-cap="ユチ・ギョズレル（ギュムナシオン）" aria-label="写真を拡大: ユチ・ギョズレル（ギュムナシオン）"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/TrallesB%C3%B6gen.jpg?width=800" alt="ユチ・ギョズレル（ギュムナシオン）" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -280,7 +298,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">彫刻家たちの都市</h2>
         <p class="text-stone-300 leading-relaxed">トラレイスは大理石と彫刻で有名でした。ペルガモン時代に都市の工房で育ったアポッロニオスとタウリスコスの名は、現在ナポリにあるファルネーゼの牡牛と結びつけられています。この伝統は、都市から出土した肖像や彫像に見られるように、ローマ時代にも受け継がれました。</p><p class="text-stone-300 leading-relaxed">トラレイスの出土品は、現在、イスタンブール考古学博物館群、ナポリ、ロンドン、アイドゥン考古学博物館など、いくつもの博物館に分かれています。そのため、この都市を理解するには、遺跡とアイドゥン考古学博物館の両方を訪れるのが最良です。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">ファルネーゼの牡牛</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">アポッロニオスとタウリスコスはここで修業したとされ、有名な彫刻群は現在ナポリにあります。</p>
@@ -300,11 +318,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">トラレスの天才</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">トラレイス出身で最も有名なのは、数学者のアンテミオスです。彼は、ミレトスのイシドロスとともに、アヤソフィアを設計した二人の建築家のひとりでした。あの巨大なドームを計算した頭脳は、トラレイスで育ちました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ドームは当時の限界に挑むものでした。実際に地震のあとで崩れ、イシドロスの甥である小イシドロスが、より高く、より強く再建しました。そのドームは、1400年以上にわたってイスタンブールの上に立っています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">「ユチ・ギョズレル」として知られるローマ時代のアーチは、今も立っています。都市のそのほかの部分は地下で眠っていますが、あのアーチは、トラレイスの誇りを背負い続けています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">トラレイス出身で最も有名なのは、数学者のアンテミオスです。彼は、ミレトスのイシドロスとともに、アヤソフィアを設計した二人の建築家のひとりでした。あの巨大なドームを計算した頭脳は、トラレイスで育ちました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ドームは当時の限界に挑むものでした。実際に地震のあとで崩れ、イシドロスの甥である小イシドロスが、より高く、より強く再建しました。そのドームは、1400年以上にわたってイスタンブールの上に立っています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">「ユチ・ギョズレル」として知られるローマ時代のアーチは、今も立っています。都市のそのほかの部分は地下で眠っていますが、あのアーチは、トラレイスの誇りを背負い続けています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">アンテミオス</h3>
@@ -326,7 +345,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">トラレイスについて、文化観光省のページ、報道、博物館の刊行物から選んだ資料です。発掘が続くため、情報は変わることがあります。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.ktb.gov.tr/EN-114112/tralleis.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式資料</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Tralleis</h3>
@@ -437,10 +456,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アイドゥン中心部</td><td class="px-5 py-2.5 text-slateink">約3 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アイドゥン考古学博物館</td><td class="px-5 py-2.5 text-slateink">約3 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ニュサ（スルタンヒサル）</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">エフェソス（セルチュク）</td><td class="px-5 py-2.5 text-slateink">約65 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">約110 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">トラレイス＋アイドゥン考古学博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まず遺跡でユチ・ギョズレルと浴場複合施設を見て、そのあと博物館で、都市から出土した彫刻とセイキロスの展示をご覧ください。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">トラレイス＋ニュサ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中はトラレイス、午後はスルタンヒサルのニュサで過ごします。二つを合わせると、マイアンドロス川の谷のローマ時代の豊かさを、二つの角度から見られます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アイドゥン中心部からは、ミニバスかタクシーで遺跡へ行けます。町の北へ少し行ったところです。イズミルからアイドゥンへは、電車とバスが走っています。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アイドゥンは夏にとても暑いため、朝か夕方に訪れ、帽子と水をお持ちください。発掘が続くあいだ、一部のエリアが閉鎖されていることがあります。</p></div>
         </div>
@@ -525,6 +544,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -532,7 +555,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

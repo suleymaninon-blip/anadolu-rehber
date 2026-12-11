@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Крепость Ван", "description": "Крепость Ван: скальная цитадель урартской столицы Тушпы с надписями Сардури и Ксеркса и царскими гробницами. Актуальные цены, часы работы и как добраться.", "url": "https://anatoliaguides.com/ru/van-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Fortress_From_Northwest.JPG?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.5, "longitude": 43.37}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько стоит вход в крепость Ван?", "acceptedAnswer": {"@type": "Answer", "text": "По данным страницы Министерства культуры и туризма, 3 € для иностранных посетителей и 200 TL для взрослых граждан Турции. Граждане Турции от 0 до 18 лет и старше 65 лет проходят бесплатно. Цены могут меняться, поэтому проверьте официальный сайт перед поездкой."}}, {"@type": "Question", "name": "Когда открыта крепость?", "acceptedAnswer": {"@type": "Answer", "text": "Указанные часы: 08:00–19:00 с 1 апреля по 1 октября и 08:00–18:00 со 2 октября по 2 апреля; касса закрывается за полчаса до этого. На официальной странице понедельник указан как выходной, поэтому уточните перед посещением."}}, {"@type": "Question", "name": "Где находится надпись Ксеркса?", "acceptedAnswer": {"@type": "Answer", "text": "Она находится на южной стороне крепости, на плоской поверхности скалы, и имеет несколько метров в поперечнике. Она написана на древнеперсидском, эламском и вавилонском языках."}}, {"@type": "Question", "name": "Можно ли войти в царские гробницы?", "acceptedAnswer": {"@type": "Answer", "text": "Скальные гробницы расположены на южной стороне крепости, но подтвердить текущий доступ посетителей не удалось. Спросите в кассе или у смотрителя у входа."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "Около 1,5–2 часов достаточно для надписей, гробниц и вида. Если хотите добавить Музей Вана, запланируйте полдня."}}, {"@type": "Question", "name": "Когда лучше ехать?", "acceptedAnswer": {"@type": "Answer", "text": "С мая по октябрь стоит приятная погода, а закатный свет великолепен. Зимы в Ване очень холодные и снежные, а скалы могут покрываться льдом."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">КРЕПОСТЬ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Тушпа: столица, вписанная в скалу</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Примерно в 850 метрах вглубь суши от восточного берега озера Ван известняковый гребень, тянущийся примерно с востока на запад, несёт цитадель урартской столицы Тушпы. К северу от него лежит холм Ванской крепости, к югу — Старый город Ван; вместе они образуют примерно 97-гектарную территорию, указанную министерством. На холме есть слои от раннего бронзового века до урартского периода, а Старый город известен главным образом турецко-исламскими постройками.</p>
-        <p class="text-slateink leading-relaxed ">Сардури I, основатель царства, объявил о своей столице и царстве в шести повторяющихся надписях на ассирийском языке на бастионе Сардура на западной оконечности крепости. Последующие цари украсили скалу гробницами, дворцами и храмами, а равнину внизу — водными сооружениями. Крепость была не только обороной, но и политическим и религиозным центром царства.</p>
-        <p class="text-slateink leading-relaxed ">После Урарту скала жила при Ахеменидах, снова как центр царства в Средние века и как город в стенах в османский период. Сегодня разрушенные мечети Старого Вана у подножия крепости — тихие свидетели города, разрушенного в 1915 г.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Примерно в 850 метрах вглубь суши от восточного берега озера Ван известняковый гребень, тянущийся примерно с востока на запад, несёт цитадель урартской столицы Тушпы. К северу от него лежит холм Ванской крепости, к югу — Старый город Ван; вместе они образуют примерно 97-гектарную территорию, указанную министерством. На холме есть слои от раннего бронзового века до урартского периода, а Старый город известен главным образом турецко-исламскими постройками.</p>
+        <p class="text-slateink leading-relaxed  ">Сардури I, основатель царства, объявил о своей столице и царстве в шести повторяющихся надписях на ассирийском языке на бастионе Сардура на западной оконечности крепости. Последующие цари украсили скалу гробницами, дворцами и храмами, а равнину внизу — водными сооружениями. Крепость была не только обороной, но и политическим и религиозным центром царства.</p>
+        <p class="text-slateink leading-relaxed  m-ek">После Урарту скала жила при Ахеменидах, снова как центр царства в Средние века и как город в стенах в османский период. Сегодня разрушенные мечети Старого Вана у подножия крепости — тихие свидетели города, разрушенного в 1915 г.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="urartu" class="filter-btn">Урарту</button><button type="button" data-val="sonrasi" class="filter-btn">Позднейшие периоды</button><button type="button" data-val="bugun" class="filter-btn">Наши дни</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="urartu" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">С раннего бронзового века</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Первые поселения на холме</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="yazit" class="filter-btn">Надписи</button><button type="button" data-val="kaya" class="filter-btn">Скальные сооружения</button><button type="button" data-val="su" class="filter-btn">Водная архитектура</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sardur-burcu" data-group="yazit" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Inscriptions_of_Sarduri%2C_son_of_Lutibri.jpg?width=1920" data-cap="Бастион Сардура и ассирийские надписи" aria-label="Увеличить фото: Бастион Сардура и ассирийские надписи"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Inscriptions_of_Sarduri%2C_son_of_Lutibri.jpg?width=800" alt="Бастион Сардура и ассирийские надписи" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -397,6 +415,8 @@
           <a href="#m-analikiz" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -408,7 +428,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Две империи, записанные на одной скале</h2>
         <p class="text-stone-300 leading-relaxed">Редчайшая особенность Ванской крепости в том, что на одной скале сохранились официальные тексты разных эпох. На западной оконечности Сардури I, основатель Урарту, объявил своё царство в ассирийских надписях, а на южной стороне персидский царь Ксеркс оставил трёхъязычную надпись. Между ними около трёх столетий, но оба текста вписаны в одну и ту же скалу.</p><p class="text-stone-300 leading-relaxed">В тексте Ксеркса сказано, что его отец велел обработать скалу, ничего на ней не написав; иными словами, персидский царь намеренно добавил надпись как новый памятник. Вместе два текста показывают, насколько важным центром была Тушпа и при урартах, и при персах.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Шесть ассирийских надписей</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Надписи на бастионе Сардура шесть раз повторяют один и тот же текст, объявляющий о столице и царстве Урарту.</p>
@@ -428,11 +448,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Крепость на берегу озера</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно преданию, глубоко внутри крепости лежит урартское сокровище. Говорят, что каждый год несколько кладоискателей спускаются в скалу и копают по ночам, но никто ничего не нашёл.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Цвет озера Ван тоже меняется с временами года: бирюзовый весной, синий летом, зелёный осенью и свинцово-серый зимой. Крепость стоит как безмолвный страж, наблюдающий за каждым настроением озера.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Согласно преданию, глубоко внутри крепости лежит урартское сокровище. Говорят, что каждый год несколько кладоискателей спускаются в скалу и копают по ночам, но никто ничего не нашёл.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Цвет озера Ван тоже меняется с временами года: бирюзовый весной, синий летом, зелёный осенью и свинцово-серый зимой. Крепость стоит как безмолвный страж, наблюдающий за каждым настроением озера.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_sarduri1_c8yxge" alt="Сардури I" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Сардури I</h3>
@@ -449,7 +470,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных записей и публикаций о раскопках крепости; аннотации носят вводный характер.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/2254-van-castle/2254/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Официальная информация</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Van Castle</h3>
@@ -560,10 +581,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Вана</td><td class="px-5 py-2.5 text-slateink">~4–5 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Музей Вана</td><td class="px-5 py-2.5 text-slateink">у подножия крепости</td><td class="px-5 py-2.5 text-slateink">в пешей доступности</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Крепость Чавуштепе</td><td class="px-5 py-2.5 text-slateink">~25 км</td><td class="px-5 py-2.5 text-slateink">~30–35 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Крепость Аянис</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~40–45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Остров Ахтамар (пристань Геваш)</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Ван Ферит Мелен</td><td class="px-5 py-2.5 text-slateink">~15 км (прибл.)</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Крепость + Музей Вана + закат</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Посетите Музей Вана во второй половине дня, затем поднимитесь на крепость и встретьте закат над озером. В тот же день можно увидеть и разрушенные мечети Старого Вана.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">День урартских крепостей</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Сочетайте крепость Ван утром с Чавуштепе и Аянисом днём, чтобы за один день увидеть три важных урартских центра. Каждый показывает свою эпоху и подход к архитектуре.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из центра Вана до крепости легко добраться на долмуше и такси; маршруты маршруток могут меняться по сезону, поэтому заранее узнайте о ближайшей остановке.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Лучшие фотографии получаются в закатном свете; зимой ветер и холод суровы, а камни могут быть скользкими. Местами ступени круты, поэтому наденьте удобную обувь и возьмите воду.</p></div>
         </div>
@@ -648,6 +669,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -655,7 +680,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

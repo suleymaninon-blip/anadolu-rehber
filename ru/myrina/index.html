@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Мирина", "description": "Путеводитель по древней Мирине в Алиаге: эолийский портовый город, его знаменитые терракотовые статуэтки, некрополь, история и информация для посетителей.", "url": "https://anatoliaguides.com/ru/myrina/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eros_Myrina_Louvre_Myr67.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.845, "longitude": 26.984}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится античный город Мирина?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Алиага провинции Измир, на берегу залива Чандарлы, там, где ручей Гюзельхисар впадает в море. До центра Алиаги около 5 км, до центра Измира около 60 км."}}, {"@type": "Question", "name": "Есть ли цены на билеты и часы работы?", "acceptedAnswer": {"@type": "Answer", "text": "В официальных источниках нет ни цены билета, ни часов работы: Мирина не является благоустроенным памятником. Перед поездкой разумно уточнить в Музейном управлении Измира."}}, {"@type": "Question", "name": "Чем знаменита Мирина?", "acceptedAnswer": {"@type": "Answer", "text": "Тысячами эллинистических терракотовых статуэток, найденных в её некрополе. Они выставлены как «статуэтки из Мирины» в Лувре, берлинском Пергамском музее и Музее изящных искусств в Бостоне."}}, {"@type": "Question", "name": "Что осталось от города?", "acceptedAnswer": {"@type": "Answer", "text": "Очень немногое. Единственное сооружение, сохранившееся в первоначальном материале, — камни гавани; обломки керамики, статуэток и фриза разбросаны по холмам."}}, {"@type": "Question", "name": "Где можно увидеть статуэтки?", "acceptedAnswer": {"@type": "Answer", "text": "Статуэтки из Мирины выставлены в Лувре, берлинском Пергамском музее, Музее изящных искусств в Бостоне и Археологическом музее Бергамы."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Гавань, река и кладбище</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Мирина была портовым городом в долине между холмами Берики (Дейирмен) и Отеки (Калабасар), в дельте ручья Гюзельхисар (древний Питик). Предание выводит её название либо от основателя по имени Мирин, либо от амазонки Мирины, могилу которой показывали на Троянской равнине. В V веке до н. э. город упоминается в списках дани Делосского союза, возглавляемого Афинами, а позднее находился под властью персов, Александра и Пергама.</p>
-        <p class="text-slateink leading-relaxed ">Славу Мирине принесли терракотовые статуэтки, которые с эллинистического времени клали в могилы. Эти небольшие фигурки, сделанные как погребальные дары, изображают не только богов и Эротов, но и женщин, идущих в театр, учителей и учеников, детей и карикатурные образы. О самом городе говорят, что он известен «не постройками, а статуэтками»: большую часть его каменных зданий за века растащили на строительство соседних городов.</p>
-        <p class="text-slateink leading-relaxed ">В 17 году н. э. великое землетрясение, поразившее запад Анатолии, повредило Мирину; император Тиберий приказал отстроить её, и некоторое время она называлась «Себастополь». При Траяне последовало второе землетрясение, и каждый раз город восстанавливали. С распространением христианства он стал епископской кафедрой в подчинении Эфеса и в конце концов был покинут.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Мирина была портовым городом в долине между холмами Берики (Дейирмен) и Отеки (Калабасар), в дельте ручья Гюзельхисар (древний Питик). Предание выводит её название либо от основателя по имени Мирин, либо от амазонки Мирины, могилу которой показывали на Троянской равнине. В V веке до н. э. город упоминается в списках дани Делосского союза, возглавляемого Афинами, а позднее находился под властью персов, Александра и Пергама.</p>
+        <p class="text-slateink leading-relaxed  ">Славу Мирине принесли терракотовые статуэтки, которые с эллинистического времени клали в могилы. Эти небольшие фигурки, сделанные как погребальные дары, изображают не только богов и Эротов, но и женщин, идущих в театр, учителей и учеников, детей и карикатурные образы. О самом городе говорят, что он известен «не постройками, а статуэтками»: большую часть его каменных зданий за века растащили на строительство соседних городов.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В 17 году н. э. великое землетрясение, поразившее запад Анатолии, повредило Мирину; император Тиберий приказал отстроить её, и некоторое время она называлась «Себастополь». При Траяне последовало второе землетрясение, и каждый раз город восстанавливали. С распространением христианства он стал епископской кафедрой в подчинении Эфеса и в конце концов был покинут.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Архаика и классика</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Рим и Византия</button><button type="button" data-val="modern" class="filter-btn">Открытие</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Предание</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Легенда об основании</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="city" class="filter-btn">Город</button><button type="button" data-val="necropolis" class="filter-btn">Некрополь и статуэтки</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-nekropol" data-group="necropolis" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Draped_Eros_Louvre_Myr124bis.jpg?width=1920" data-cap="Некрополь Мирины" aria-label="Увеличить фото: Некрополь Мирины"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Draped_Eros_Louvre_Myr124bis.jpg?width=800" alt="Некрополь Мирины" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -280,7 +298,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">От погребального дара до музейной витрины</h2>
         <p class="text-stone-300 leading-relaxed">Статуэтки Мирины — одни из лучших образцов коропластики, древнего искусства малой глиняной скульптуры. Одни копируют статуи в натуральную величину, другие берут сюжеты из эллинистического театра и повседневной жизни; их делали как дары умершим.</p><p class="text-stone-300 leading-relaxed">Когда в XIX веке нашли некрополь, на европейском антикварном рынке начался ажиотаж вокруг статуэток, появились и подделки. Сегодня статуэтки Мирины выставлены в таких собраниях, как Лувр, берлинский Пергамский музей, Музей изящных искусств в Бостоне и музей Бергамы.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Собрание Мирины в Лувре</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Большая часть статуэток из раскопок Французской школы в Афинах 1880–1882 годов попала в Лувр.</p>
@@ -300,7 +318,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Мастер статуэток</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Терракотовые статуэтки Мирины были одними из самых востребованных малых произведений древнего мира. В могилах оставляли фигурки богов, таких как Эрот, Афродита и Артемида, а также сцены повседневной жизни: женщину, идущую в театр, ребёнка с мячом, двух беседующих друзей.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Эти маленькие статуи были как фотографии двухтысячелетней давности. Даже когда фигурки тиражировали по формам, окончательный вид каждой придавали вручную.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Массовое производство или искусство? В Мирине грань между ними стёрлась.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Терракотовые статуэтки Мирины были одними из самых востребованных малых произведений древнего мира. В могилах оставляли фигурки богов, таких как Эрот, Афродита и Артемида, а также сцены повседневной жизни: женщину, идущую в театр, ребёнка с мячом, двух беседующих друзей.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Эти маленькие статуи были как фотографии двухтысячелетней давности. Даже когда фигурки тиражировали по формам, окончательный вид каждой придавали вручную.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Массовое производство или искусство? В Мирине грань между ними стёрлась.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       
     </div>
@@ -311,7 +330,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка античного текста, публикации раскопок и турецких научных исследований о Мирине.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://archive.org/details/terrescuitesetau00pott/terrescuitesetau00pott" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Публикация раскопок</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Terres cuites et autres antiquités trouvées dans la nécropole de Myrina (Fouilles de l&#39;École française d&#39;Athènes)</h3>
@@ -416,10 +435,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Алиаги</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Гринейон (Йенишакран)</td><td class="px-5 py-2.5 text-slateink">~10 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кима</td><td class="px-5 py-2.5 text-slateink">~15 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Бергама</td><td class="px-5 py-2.5 text-slateink">~40 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира</td><td class="px-5 py-2.5 text-slateink">~60 км</td><td class="px-5 py-2.5 text-slateink">~55 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~75 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Мирина + Гринейон + Кима</h3><p class="text-sm text-slateink mt-2 leading-relaxed">За один день можно увидеть три эолийских города вокруг Алиаги: холмы Мирины, Гринейон со святилищем Аполлона в Йенишакране и Киму.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Мирина + музей Бергамы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Сначала осмотрите фрагменты на склоне Мирины, затем посетите Археологический музей Бергамы, где хранятся статуэтки из Мирины, а после этого отправляйтесь в Пергам.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">До Алиаги из Измира можно добраться пригородным поездом İZBAN и автобусом, но до Мирины понадобится автомобиль или такси; прямого общественного транспорта нет.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Поскольку памятник находится под открытым небом, летом приезжайте рано и берите воду, шляпу и крепкую обувь. Остерегайтесь частных земель и промышленных зон и оставайтесь в разрешённых местах.</p></div>
         </div>
@@ -501,6 +520,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -508,7 +531,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

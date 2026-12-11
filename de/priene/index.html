@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Priene", "description": "Reiseführer zum antiken Priene: Athenatempel, Ratshaus und Theater, die Geschichte einer hellenistischen Stadt mit Rasterplan, aktuelle Preise, Öffnungszeiten, Anreise.", "url": "https://anatoliaguides.com/de/priene/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Temple_of_Athena_Polias%2C_Priene%2C_Turkey_%288395514280%29.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.66, "longitude": 27.29}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Priene?", "acceptedAnswer": {"@type": "Answer", "text": "Im Landkreis Söke der Provinz Aydın, direkt oberhalb des Dorfes Güllübahçe am Südhang des Dilek-Gebirges. Es ist etwa 20 Minuten von Söke und etwa 45 Minuten von Kuşadası entfernt."}}, {"@type": "Question", "name": "Wie hoch ist der Eintrittspreis, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, die MüzeKart gilt. Das Erwachsenenticket für türkische Staatsbürger kostet 200 TL; ausländische Besucher zahlen 4 € (ab 1. April 2027 5 €)."}}, {"@type": "Question", "name": "Warum heißt es „Pompeji Anatoliens“?", "acceptedAnswer": {"@type": "Answer", "text": "Weil nach der Aufgabe Prienes keine neue Stadt darüber gebaut wurde, sind sein hellenistischer Plan, seine Straßen und Gebäude bemerkenswert vollständig erhalten. Wie Pompeji lässt es den alltäglichen Grundriss einer antiken Stadt ablesen."}}, {"@type": "Question", "name": "Hat Hippodamos Priene entworfen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Prienes Raster folgt der mit Hippodamos von Milet verbundenen Planungstradition, doch Hippodamos lebte im 5. Jahrhundert v. Chr., während das neue Priene Mitte des 4. Jahrhunderts v. Chr. gegründet wurde."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Für die wichtigsten Bauten genügen 1,5–2 Stunden. Planen Sie einen halben Tag ein, wenn Sie auch zum Demeterheiligtum hinaufsteigen und die Wohnviertel erkunden möchten; Milet und Didyma lassen sich am selben Tag anschließen."}}, {"@type": "Question", "name": "Ist Priene eine UNESCO-Stätte?", "acceptedAnswer": {"@type": "Answer", "text": "Priene steht seit 2018 auf der Vorschlagsliste für das UNESCO-Welterbe, ist aber noch nicht in die Hauptliste eingetragen."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Ein Plan, gezeichnet am Fuß einer Felswand</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Die antike Überlieferung nennt Aipytos, den Sohn des Königs Neleus von Pylos, und Philotas, der aus Theben kam, als Gründer Prienes. Die Stadt war eine der zwölf ionischen Städte, die sich am Panionion versammelten, und der Poseidonpriester an diesem gemeinsamen Heiligtum wurde aus den Prienern gewählt. Doch der Ort dieses ersten Priene ist noch immer unbekannt: Als der Schlamm des Mäander die Küstenlinie vorschob, wurde die alte Stadt entweder aufgegeben oder verschüttet.</p>
-        <p class="text-slateink leading-relaxed ">Die Stadt, durch die wir heute gehen, wurde Mitte des 4. Jahrhunderts v. Chr. von Grund auf am Fuß einer steilen, etwa 380 Meter über die Ebene aufragenden Felswand gegründet. Von dem steilen Hang unbeirrt, zeichneten ihre Planer ein Netz sich rechtwinklig kreuzender Straßen; die ost-westlichen Hauptstraßen verlaufen eben entlang der Terrassen, während die nord-südlichen Gassen oft zu Treppen werden. Agora, Tempel, Theater und Häuser wurden alle in die Blöcke dieses Rasters eingefügt.</p>
-        <p class="text-slateink leading-relaxed ">Alexander der Große traf 334 v. Chr. ein und weihte den damals noch im Bau befindlichen Athenatempel, indem er seinen Namen an dessen Wand einmeißeln ließ. Da die Stadt nie grundlegend umgebaut wurde, bewahrte sie ihre hellenistische Substanz; die Römer fügten einige Bauten hinzu, und in byzantinischer Zeit wurde Priene Bischofssitz. Nach dem späten 13. Jahrhundert gibt es keine Spuren einer Besiedlung mehr, und die verlassene Stadt wartete still zwischen den Pinien, bis sie im 19. Jahrhundert wiederentdeckt wurde.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Die antike Überlieferung nennt Aipytos, den Sohn des Königs Neleus von Pylos, und Philotas, der aus Theben kam, als Gründer Prienes. Die Stadt war eine der zwölf ionischen Städte, die sich am Panionion versammelten, und der Poseidonpriester an diesem gemeinsamen Heiligtum wurde aus den Prienern gewählt. Doch der Ort dieses ersten Priene ist noch immer unbekannt: Als der Schlamm des Mäander die Küstenlinie vorschob, wurde die alte Stadt entweder aufgegeben oder verschüttet.</p>
+        <p class="text-slateink leading-relaxed  ">Die Stadt, durch die wir heute gehen, wurde Mitte des 4. Jahrhunderts v. Chr. von Grund auf am Fuß einer steilen, etwa 380 Meter über die Ebene aufragenden Felswand gegründet. Von dem steilen Hang unbeirrt, zeichneten ihre Planer ein Netz sich rechtwinklig kreuzender Straßen; die ost-westlichen Hauptstraßen verlaufen eben entlang der Terrassen, während die nord-südlichen Gassen oft zu Treppen werden. Agora, Tempel, Theater und Häuser wurden alle in die Blöcke dieses Rasters eingefügt.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Alexander der Große traf 334 v. Chr. ein und weihte den damals noch im Bau befindlichen Athenatempel, indem er seinen Namen an dessen Wand einmeißeln ließ. Da die Stadt nie grundlegend umgebaut wurde, bewahrte sie ihre hellenistische Substanz; die Römer fügten einige Bauten hinzu, und in byzantinischer Zeit wurde Priene Bischofssitz. Nach dem späten 13. Jahrhundert gibt es keine Spuren einer Besiedlung mehr, und die verlassene Stadt wartete still zwischen den Pinien, bis sie im 19. Jahrhundert wiederentdeckt wurde.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Archaik &amp; Klassik</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenismus</button><button type="button" data-val="roman" class="filter-btn">Römische &amp; Byzantinische Zeit</button><button type="button" data-val="modern" class="filter-btn">Entdeckung &amp; Ausgrabung</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Frühes 1. Jahrtausend v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Eine der ionischen Städte</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Heiligtum</button><button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button><button type="button" data-val="life" class="filter-btn">Schauspiel &amp; Alltag</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-athena" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Athena_temple_at_Priene.jpg?width=1920" data-cap="Tempel der Athena Polias" aria-label="Foto vergrößern: Tempel der Athena Polias"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Athena_temple_at_Priene.jpg?width=800" alt="Tempel der Athena Polias" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (7)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Eine rechtwinklige Stadt am steilen Hang</h2>
         <p class="text-stone-300 leading-relaxed">Einzigartig ist Priene, weil sich der Plan einer Stadt so ablesen lässt, wie er gezeichnet wurde. Trotz des steilen Hangs legten die Gründer die Straßen auf einem strengen Raster an: Die ost-westlichen Straßen verlaufen eben entlang der Terrassen, während die sie kreuzenden Gassen den Hang hinaufsteigen, stellenweise als Treppen. Öffentliche Bauten und Häuser wurden in die Blöcke dieses Rasters eingefügt.</p><p class="text-stone-300 leading-relaxed">Der Grundriss gehört zur Tradition der Rasterplanung, die mit Hippodamos von Milet verbunden wird; da Hippodamos aber ein Jahrhundert früher lebte, kann er das neue Priene nicht selbst entworfen haben. Weil die Stadt nie grundlegend umgebaut wurde, konnten die deutschen Grabungen des späten 19. Jahrhunderts diesen Plan fast vollständig freilegen, und Priene taucht seither in der Geschichte des Städtebaus auf.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Terrassen und Treppenstraßen</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Hauptstraßen folgen den Höhenlinien, während die Querstraßen zu Treppen werden; beim Gehen spürt man mit den eigenen Füßen, wie die Stadt Stufe für Stufe erbaut wurde.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Das Pompeji Anatoliens</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Einer in der Gegend erzählten Volkssage zufolge legte eine Amazonenkönigin den ersten Stein Prienes: Die tapfere Kriegerin wählte diesen geschützten Ort mit den Bergen im Rücken und Herrschaft über die Ebene. Antike Autoren erzählen eine andere Gründungsgeschichte und nennen Aipytos, den Sohn des Neleus, und Philotas von Theben als Gründer der Stadt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Tatsächlich wurde das Priene, das wir heute besuchen, im 4. Jahrhundert v. Chr. von Grund auf geplant, mit rechtwinkligen Straßen, einer zentralen Agora und regelmäßigen Blöcken. Dieser Rasterplan stammt aus der mit Hippodamos von Milet verbundenen Planungstradition und wird noch heute in vielen modernen Städten der Welt verwendet.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Deshalb wird Priene das „Pompeji Anatoliens“ genannt: Da nach seiner Aufgabe keine neue Stadt darüber gebaut wurde, scheint es in der Zeit eingefroren.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Einer in der Gegend erzählten Volkssage zufolge legte eine Amazonenkönigin den ersten Stein Prienes: Die tapfere Kriegerin wählte diesen geschützten Ort mit den Bergen im Rücken und Herrschaft über die Ebene. Antike Autoren erzählen eine andere Gründungsgeschichte und nennen Aipytos, den Sohn des Neleus, und Philotas von Theben als Gründer der Stadt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Tatsächlich wurde das Priene, das wir heute besuchen, im 4. Jahrhundert v. Chr. von Grund auf geplant, mit rechtwinkligen Straßen, einer zentralen Agora und regelmäßigen Blöcken. Dieser Rasterplan stammt aus der mit Hippodamos von Milet verbundenen Planungstradition und wird noch heute in vielen modernen Städten der Welt verwendet.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Deshalb wird Priene das „Pompeji Anatoliens“ genannt: Da nach seiner Aufgabe keine neue Stadt darüber gebaut wurde, scheint es in der Zeit eingefroren.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_bias_on8npj" alt="Bias" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Bias</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl von Grabungspublikationen, Museumsunterlagen und antiken Texten zu Priene; einige Werke sind auf Deutsch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://digi.ub.uni-heidelberg.de/diglit/wiegand1904" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Grabungsbericht</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Priene: Ergebnisse der Ausgrabungen und Untersuchungen in den Jahren 1895–1898</h3>
@@ -540,10 +561,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Söke</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ausgrabungsstätte Milet</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kuşadası</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Didim (Didyma)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Bodrum-Milas</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen İzmir Adnan Menderes</td><td class="px-5 py-2.5 text-slateink">~120 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 30 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Priene + Milet + Didyma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Erkunden Sie Priene in der Kühle des Vormittags und fahren Sie dann über die Ebene zum riesigen Theater und zum Museum von Milet. Beschließen Sie den Tag zum Sonnenuntergang am Apollontempel von Didyma.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Priene + Halbinsel Dilek</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Fahren Sie nach Priene in Richtung Güzelçamlı und zum Nationalpark Halbinsel Dilek–Delta des Büyük Menderes. Verbringen Sie den Nachmittag mit Baden in den Buchten oder mit Abkühlung in der Zeushöhle.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regelmäßige Minibusse (Dolmuş) fahren vom Busbahnhof Söke nach Güllübahçe und halten auf dem Dorfplatz, wenige Gehminuten vom Eingang der Stätte entfernt. Söke selbst erreicht man mit dem Bus von İzmir, Kuşadası und Aydın.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Die Stadt liegt am Hang, tragen Sie daher bequeme Schuhe und nehmen Sie Wasser mit. Der Athenatempel wirkt im Licht des Nachmittags am schönsten; im Sommer ist der frühe Morgen kühler.</p></div>
         </div>
@@ -628,6 +649,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -635,7 +660,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

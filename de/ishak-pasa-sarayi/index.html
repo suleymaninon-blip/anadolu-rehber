@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Ishak-Pascha-Palast", "description": "Ishak-Pascha-Palast in Doğubayazıt: Reliefportale, Harem, Moschee und Grabbau, mit Geschichte, aktuellen Eintrittspreisen, Öffnungszeiten und Anreise.", "url": "https://anatoliaguides.com/de/ishak-pasa-sarayi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishakpa%C5%9Fa_sarayiii.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Ağrı", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.7167, "longitude": 44.4833}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie hoch ist der Eintrittspreis, und gilt die Müzekart?", "acceptedAnswer": {"@type": "Answer", "text": "Ausländische Besucher zahlen 3 €, ab 1. April 2027 5 €. Türkische Staatsbürger zahlen 200 TL, die Müzekart wird akzeptiert; türkische Staatsbürger unter 18 und über 65 Jahren haben freien Eintritt."}}, {"@type": "Question", "name": "Hat der Bau des Palastes wirklich 99 Jahre gedauert?", "acceptedAnswer": {"@type": "Answer", "text": "Das ist eine beliebte Geschichte: Çolak Abdi Pascha soll ihn 1685 begonnen und sein Enkel Ishak Pascha 1784 vollendet haben. Die einzige datierte Inschrift am Bau ist jedoch das Datum 1784/85 über dem Haremstor, und das frühe Anfangsdatum lässt sich durch keine Dokumente belegen."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Für die Höfe, den Selamlık, den Harem, die Moschee und den Grabbau genügen ein bis anderthalb Stunden. Wenn Sie fotografieren und zu den nahen Ruinen der Altstadt wandern möchten, planen Sie einen halben Tag ein."}}, {"@type": "Question", "name": "Wann ist die beste Reisezeit?", "acceptedAnswer": {"@type": "Answer", "text": "Von Mai bis Oktober ist es zum Reisen und Besichtigen am angenehmsten. Im Winter wirkt der verschneite Palast wie aus einem Märchen, doch Straßen und Wetter können schwierig sein."}}, {"@type": "Question", "name": "Sieht man den Berg Ararat vom Palast aus?", "acceptedAnswer": {"@type": "Answer", "text": "Ja – an klaren Tagen ist der schneebedeckte Gipfel des Ararat von den Höfen und vom Aussichtsbereich vor dem Palast aus zu sehen. Nachmittags ziehen oft Wolken um den Berg, am besten kommen Sie daher am Morgen."}}, {"@type": "Question", "name": "Wer hat den Palast gebaut, und warum so weit von der Hauptstadt entfernt?", "acceptedAnswer": {"@type": "Answer", "text": "Der Palast gehörte der Familie der Çıldıroğulları, die im 18. Jahrhundert den Sandschak Bayezid verwaltete. Seine strategische Lage an der Karawanenstraße nach Iran und in den Kaukasus ist der Hauptgrund, warum er in dieser Grenzregion errichtet wurde."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DER PALAST</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Der Palast eines Paschas an der Grenze</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Doğubayazıt war eines der Tore nach Anatolien an der Karawanenstraße nach Iran und in den Kaukasus. Im 18. Jahrhundert errichtete die Familie der Çıldıroğulları, die den Sandschak Bayezid verwaltete, auf einem felsigen Hang über dieser strategisch wichtigen Ebene einen Palast, der zugleich Regierungssitz, Residenz und Festung war. Seine geschlossene, burgartige Masse und die reich verzierten Portale verkünden Macht und Reichtum eines Paschas.</p>
-        <p class="text-slateink leading-relaxed ">Die Inschrift über dem Haremsportal besagt, dass der Palast 1199 nach der Hidschra (1784/85 n. Chr.) von Ishak Pascha vollendet wurde. Nach einer verbreiteten Überlieferung begann Çolak Abdi Pascha den Bau 1685 und sein Enkel Ishak Pascha stellte ihn fertig; kein Dokument bestätigt jedoch dieses frühe Datum, und die Forschung setzt den größten Teil des Baus ins 18. Jahrhundert.</p>
-        <p class="text-slateink leading-relaxed ">Ishak Pascha, ein Statthalter im Rang eines Wesirs, der in Çıldır und Ahıska diente, fiel später in Ungnade und wurde verbannt. Das Leben im Palast ging bis ins 19. Jahrhundert weiter, doch die russischen Besatzungen im Krieg von 1877–78 und im Ersten Weltkrieg richteten schwere Schäden an. Nach Bestandsaufnahmen in den 1960er-Jahren begann die Restaurierung, die bis heute andauert; der Palast ist unter der Museumsdirektion Ağrı für Besucher geöffnet.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Doğubayazıt war eines der Tore nach Anatolien an der Karawanenstraße nach Iran und in den Kaukasus. Im 18. Jahrhundert errichtete die Familie der Çıldıroğulları, die den Sandschak Bayezid verwaltete, auf einem felsigen Hang über dieser strategisch wichtigen Ebene einen Palast, der zugleich Regierungssitz, Residenz und Festung war. Seine geschlossene, burgartige Masse und die reich verzierten Portale verkünden Macht und Reichtum eines Paschas.</p>
+        <p class="text-slateink leading-relaxed  ">Die Inschrift über dem Haremsportal besagt, dass der Palast 1199 nach der Hidschra (1784/85 n. Chr.) von Ishak Pascha vollendet wurde. Nach einer verbreiteten Überlieferung begann Çolak Abdi Pascha den Bau 1685 und sein Enkel Ishak Pascha stellte ihn fertig; kein Dokument bestätigt jedoch dieses frühe Datum, und die Forschung setzt den größten Teil des Baus ins 18. Jahrhundert.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Ishak Pascha, ein Statthalter im Rang eines Wesirs, der in Çıldır und Ahıska diente, fiel später in Ungnade und wurde verbannt. Das Leben im Palast ging bis ins 19. Jahrhundert weiter, doch die russischen Besatzungen im Krieg von 1877–78 und im Ersten Weltkrieg richteten schwere Schäden an. Nach Bestandsaufnahmen in den 1960er-Jahren begann die Restaurierung, die bis heute andauert; der Palast ist unter der Museumsdirektion Ağrı für Besucher geöffnet.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="build" class="filter-btn">Bauzeit</button><button type="button" data-val="ottoman" class="filter-btn">Osmanische Zeit</button><button type="button" data-val="modern" class="filter-btn">Republik &amp; Gegenwart</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="build" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1685 (Überlieferung)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Çolak Abdi Pascha legt den Grundstein</h3>
@@ -209,7 +227,7 @@
         <button type="button" data-val="gates" class="filter-btn">Tore &amp; Höfe</button><button type="button" data-val="palace" class="filter-btn">Palastbereiche</button><button type="button" data-val="sacred" class="filter-btn">Moschee &amp; Grabbau</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -321,7 +339,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (7)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Stile, die sich an den Portalen begegnen</h2>
         <p class="text-stone-300 leading-relaxed">Einzigartig wird der Ishak-Pascha-Palast durch seine Portale, von denen jedes anders gestaltet ist, und durch die Reliefs, die seine Flächen überziehen. Die seldschukische Tradition der Grabbauten und Tore, der osmanische Palastgrundriss, die Ornamentik Irans und des Kaukasus und die vom Istanbul des 18. Jahrhunderts ausgehenden, westlich beeinflussten Motive erscheinen hier nebeneinander.</p><p class="text-stone-300 leading-relaxed">Der Eintrag auf der UNESCO-Tentativliste hebt diese Verbindung hervor und beschreibt den Palast als herausragendes Beispiel dafür, wie der westliche Einfluss in der nachklassischen osmanischen Architektur die Provinz erreichte.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Zypressen</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Zypressenreliefs am Haupttor, Sinnbilder von Ewigkeit und Paradies, sind ein beliebtes Motiv der anatolischen Steinmetzkunst.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Der Palast über den Wolken</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Der Legende nach dauerte der Bau des Ishak-Pascha-Palastes genau 99 Jahre. Die Handwerker, die bei Baubeginn jung waren, waren bei der Fertigstellung alte Männer; jede Generation errichtete ihren eigenen Teil.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Einheimischen erzählen, die vergoldeten Türen des Palastes seien während der Besatzung von russischen Soldaten herausgerissen worden und stünden heute in der Eremitage. „Als die Türen gingen, ging die Seele des Palastes mit ihnen“, sagen die Alten.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Jeden Winter bedecken Schneestürme den Palast; in den ersten Frühlingstagen, wenn der Schnee schmilzt, taucht er wieder auf. Deshalb nennen ihn manche „den verlorenen Palast“.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Der Legende nach dauerte der Bau des Ishak-Pascha-Palastes genau 99 Jahre. Die Handwerker, die bei Baubeginn jung waren, waren bei der Fertigstellung alte Männer; jede Generation errichtete ihren eigenen Teil.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Die Einheimischen erzählen, die vergoldeten Türen des Palastes seien während der Besatzung von russischen Soldaten herausgerissen worden und stünden heute in der Eremitage. „Als die Türen gingen, ging die Seele des Palastes mit ihnen“, sagen die Alten.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Jeden Winter bedecken Schneestürme den Palast; in den ersten Frühlingstagen, wenn der Schnee schmilzt, taucht er wieder auf. Deshalb nennen ihn manche „den verlorenen Palast“.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_ishakpasa_nr8dbv" alt="Ishak Pascha" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Ishak Pascha</h3>
@@ -439,7 +460,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl von Enzyklopädieeinträgen, wissenschaftlichen Studien und amtlichen Unterlagen zum Ishak-Pascha-Palast; mehrere davon sind auf Türkisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://islamansiklopedisi.org.tr/ishak-pasa-sarayi" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Encyclopedia</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">İshak Paşa Sarayı</h3>
@@ -550,10 +571,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Doğubayazıt (Zentrum)</td><td class="px-5 py-2.5 text-slateink">~6 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Iğdır</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Iğdır Şehit Bülent Aydın</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ağrı (Zentrum)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Ağrı Ahmed-i Hani</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van</td><td class="px-5 py-2.5 text-slateink">~180 km</td><td class="px-5 py-2.5 text-slateink">~2 Std. 30 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Palast + Alt-Doğubayazıt</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Gehen Sie nach dem Palast zu den Überresten von Alt-Doğubayazıt an den Hängen unmittelbar dahinter, mit der Alten Bayezid-Moschee und der Burg. Das Grab des Ahmed-i Hani ist ebenfalls nur wenige Minuten entfernt.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Palast + rund um den Berg Ararat</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie den Palast früh, wenn der Berg Ararat meist am klarsten zu sehen ist. Runden Sie den Tag am Nachmittag mit Naturschauplätzen rund um Doğubayazıt ab, etwa dem Meteoritenkrater und der als Spur der Arche Noah bekannten Formation.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Doğubayazıt hat regelmäßige Bus- und Minibusverbindungen nach Ağrı, Iğdır und Van. Vom Ortszentrum erreichen Sie den Palast per Taxi; im Sommer gibt es auch Dolmuş-Verbindungen (Sammelminibus).</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Der Palast liegt hoch auf einem windumtosten Hang; die Abende sind selbst im Sommer kühl, und im Winter können Schnee und Schneestürme die Anfahrt erschweren. Kommen Sie morgens, dann ist die Chance am größten, den Berg Ararat wolkenfrei zu sehen.</p></div>
         </div>
@@ -638,6 +659,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -645,7 +670,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

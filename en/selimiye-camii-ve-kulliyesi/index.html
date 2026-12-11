@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Selimiye Mosque and Complex", "description": "Sinan's Selimiye Mosque and Complex in Edirne: one dome, four minarets, UNESCO listing; restoration finished in 2026, visiting rules and getting there.", "url": "https://anatoliaguides.com/en/selimiye-camii-ve-kulliyesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Selimiye_Mosque.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Edirne", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.6781, "longitude": 26.5594}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Selimiye Mosque closed for restoration?", "acceptedAnswer": {"@type": "Answer", "text": "After the restoration that began in November 2021, the mosque reopened for worship at full capacity on 18 February 2026, the first day of Ramadan, and the official ceremony took place in June 2026. No notice of closed sections was found, but you should confirm the current situation with official sources before you go."}}, {"@type": "Question", "name": "Is there an entrance fee for the Selimiye Mosque?", "acceptedAnswer": {"@type": "Answer", "text": "No. The mosque is a working place of worship and entry is free. The Turkish and Islamic Arts Museum in the complex is ticketed, and the MüzeKart is valid there."}}, {"@type": "Question", "name": "What should I wear in the mosque?", "acceptedAnswer": {"@type": "Answer", "text": "Shoulders and knees should be covered, women are expected to cover their hair, and shoes are taken off. Worshippers have priority at prayer times, so visiting outside those hours is easier."}}, {"@type": "Question", "name": "Is the Selimiye's dome really bigger than Hagia Sophia's?", "acceptedAnswer": {"@type": "Answer", "text": "That is Sinan's own account; in fact the two domes are very close in diameter (about 31.3 m for the Selimiye) and figures vary with the measuring method. The claim should be read as Sinan's boast and his contemporaries' praise."}}, {"@type": "Question", "name": "Why is the Selimiye on the UNESCO World Heritage List?", "acceptedAnswer": {"@type": "Answer", "text": "In 2011 UNESCO inscribed it under criteria (i) and (iv) and called the complex the most harmonious expression of the Ottoman külliye. The mosque, madrasas, arasta and courtyard together make up the protected property."}}, {"@type": "Question", "name": "Where are the museums in the complex?", "acceptedAnswer": {"@type": "Answer", "text": "The Turkish and Islamic Arts Museum is in the Dar'ül Hadis madrasa in the south-east; the Selimiye Foundation Museum is in the Dar'ül Kurra madrasa in the south-west and is run by the General Directorate of Foundations."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">MOSQUE AND COMPLEX</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A dome that took on Hagia Sophia</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">The Selimiye was built in Edirne by Mimar Sinan on the orders of Sultan Selim II. Work began in 1568 or 1569 and the mosque was completed in 1574 or 1575, depending on the source; the sultan died in December 1574 without seeing it finished. Part of the cost was met from revenue linked to the conquest of Cyprus in 1571.</p>
-        <p class="text-slateink leading-relaxed ">According to Sâî Mustafa Çelebi, Sinan&#39;s biographer, the master claimed that this dome surpassed that of Hagia Sophia and counted the Selimiye as his masterwork; this is Sinan&#39;s own claim. A single dome roughly 31 metres across sits on eight great piers inside a rectangular shell, and because buttresses carry much of the load from the outside, the interior reads as one almost uninterrupted space.</p>
-        <p class="text-slateink leading-relaxed ">The mosque does not stand alone. Around it are two madrasas (the Dar&#39;ül Kurra and the Dar&#39;ül Hadis), an elementary school, a clock house and, to the south, an arasta (covered bazaar) of 124 shops. UNESCO regards the ensemble as the most harmonious expression of the Ottoman külliye (mosque complex).</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">The Selimiye was built in Edirne by Mimar Sinan on the orders of Sultan Selim II. Work began in 1568 or 1569 and the mosque was completed in 1574 or 1575, depending on the source; the sultan died in December 1574 without seeing it finished. Part of the cost was met from revenue linked to the conquest of Cyprus in 1571.</p>
+        <p class="text-slateink leading-relaxed  ">According to Sâî Mustafa Çelebi, Sinan&#39;s biographer, the master claimed that this dome surpassed that of Hagia Sophia and counted the Selimiye as his masterwork; this is Sinan&#39;s own claim. A single dome roughly 31 metres across sits on eight great piers inside a rectangular shell, and because buttresses carry much of the load from the outside, the interior reads as one almost uninterrupted space.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The mosque does not stand alone. Around it are two madrasas (the Dar&#39;ül Kurra and the Dar&#39;ül Hadis), an elementary school, a clock house and, to the south, an arasta (covered bazaar) of 124 shops. UNESCO regards the ensemble as the most harmonious expression of the Ottoman külliye (mosque complex).</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="founding" class="filter-btn">Foundation</button><button type="button" data-val="ottoman" class="filter-btn">Ottoman Period</button><button type="button" data-val="modern" class="filter-btn">Modern Era</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="founding" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1568–1569</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The sultan and the architect&#39;s Edirne project</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="mosque" class="filter-btn">Mosque</button><button type="button" data-val="complex" class="filter-btn">Complex</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kubbe" data-group="mosque" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Edirne_Selimiye_mosque_Central_dome_in_2017_3296.jpg?width=1920" data-cap="The Dome and Its Support" aria-label="Enlarge photo: The Dome and Its Support"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edirne_Selimiye_mosque_Central_dome_in_2017_3296.jpg?width=800" alt="The Dome and Its Support" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           <a href="#m-medreseler-muzeler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Sinan&#39;s contest with Hagia Sophia</h2>
         <p class="text-stone-300 leading-relaxed">Hagia Sophia was the building Ottoman architects had measured themselves against for centuries. At the Süleymaniye Sinan had reinterpreted it once with half-domes; at the Selimiye he tried a different solution, tying the dome directly to piers and buttresses and shaping the interior as one volume. According to Sâî Mustafa Çelebi, Sinan said his dome surpassed that of Hagia Sophia.</p><p class="text-stone-300 leading-relaxed">The best way to test the claim is to stand under the dome and look at the mahfil and the mihrab. Still, the two domes are very close in diameter and the figures depend on how they are measured, so the words &#34;surpassed&#34; are best read as Sinan&#39;s own reckoning and his contemporaries&#39; praise.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">An octagon of eight piers</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The dome rests on eight piers arranged in an octagon, with buttresses taking much of the load from outside.</p>
@@ -425,7 +445,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection from UNESCO documents, restoration announcements and museum pages on the Selimiye; the summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1366" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Selimiye Mosque and its Social Complex</h3>
@@ -536,10 +556,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Old Mosque (Eski Cami)</td><td class="px-5 py-2.5 text-slateink">~0.6 km</td><td class="px-5 py-2.5 text-slateink">~8 min walk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Üç Şerefeli Mosque</td><td class="px-5 py-2.5 text-slateink">~0.7 km</td><td class="px-5 py-2.5 text-slateink">~10 min walk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bayezid II Complex</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~10 min by car</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kapıkule border crossing</td><td class="px-5 py-2.5 text-slateink">~18 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Istanbul</td><td class="px-5 py-2.5 text-slateink">~240 km</td><td class="px-5 py-2.5 text-slateink">~2.5–3 hrs</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Selimiye + central Edirne</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Selimiye and its museums in the morning, then walk from the arasta to the Old Mosque and the Üç Şerefeli Mosque. Finish the afternoon around the Meriç and Tunca bridges.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Edirne as an Ottoman capital</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the Selimiye, continue to the Edirne Palace area and the Bayezid II Complex. This route fits the monuments Edirne left as a 15th–16th-century Ottoman capital into one day.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The complex is reachable on foot from the bazaar in the city centre; Edirne is reached from Istanbul by motorway and intercity bus. Walking is usually the easiest way around town.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Shoulders and knees should be covered, women are expected to cover their hair, and shoes are removed; follow the attendants&#39; guidance at the entrance. Crowds grow at Friday noon prayer, during religious holidays and in Ramadan. For the current situation after the restoration (closed sections, special days), check official sources such as the Edirne Provincial Mufti&#39;s office or the Edirne Provincial Directorate of Culture and Tourism before you go.</p></div>
         </div>
@@ -624,6 +644,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -631,7 +655,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

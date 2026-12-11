@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Mevlana-Museum", "description": "Reiseführer zum Mevlana-Museum in Konya: Grüne Kuppel, Rumis Grab, Semahane und Derwischzellen, Geschichte des Mevlevi-Ordens, freier Eintritt, Zeiten, Anreise.", "url": "https://anatoliaguides.com/de/mevlana-muzesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mevlana_M%C3%BCzesi_01.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Konya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.8714, "longitude": 32.5047}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wird für das Mevlana-Museum Eintritt erhoben?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Laut dem Ministerium für Kultur und Tourismus ist der Eintritt für alle Besucher frei, für türkische wie für ausländische."}}, {"@type": "Question", "name": "Wann öffnet das Mevlana-Museum?", "acceptedAnswer": {"@type": "Answer", "text": "Das Museum ist täglich geöffnet; die Seite des Ministeriums nennt 08:00–17:00. Die Zeiten können je nach Saison abweichen, prüfen Sie daher vor dem Besuch muze.gov.tr."}}, {"@type": "Question", "name": "Kann ich im Museum eine Sema-Zeremonie erleben?", "acceptedAnswer": {"@type": "Answer", "text": "Das Sema wird nicht im Museum selbst aufgeführt. Mevlevi-Sema-Zeremonien finden im Mevlana-Kulturzentrum nebenan statt; am besten erkundigen Sie sich vorab nach dem Terminplan."}}, {"@type": "Question", "name": "Was ist Şeb-i Arus, und wann findet es statt?", "acceptedAnswer": {"@type": "Answer", "text": "Es ist die Gedenkfeier am 17. Dezember, dem Todestag Rumis; weil er den Tod als Wiedervereinigung mit dem Geliebten verstand, heißt sie „Hochzeitsnacht“. Die Zeremonie findet im Rahmen mehrtägiger Veranstaltungen im Dezember statt."}}, {"@type": "Question", "name": "Gibt es eine Kleiderordnung?", "acceptedAnswer": {"@type": "Answer", "text": "Eine förmliche Kleiderordnung ist nicht angegeben, doch da das Grabmal eine Pilgerstätte ist, sind Kleidung, die Schultern und Knie bedeckt, und ein ruhiges Auftreten angemessen."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Für Grabmal, Zeremoniensaal und Derwischzellen sollten Sie 1–1,5 Stunden einplanen. Mit der Selimiye-Moschee und dem Grab von Schams planen Sie einen halben Tag ein."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE TEKKE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Vom Rosengarten zum Herzen des Mevlevi-Ordens</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Die Geschichte beginnt mit dem Grab eines Vaters. Der Gelehrte Bahaeddin Veled aus Balch hatte seine Familie auf Einladung des seldschukischen Sultans Alaeddin Keykubad nach Konya gebracht. Als er 1231 starb, wurde er im Rosengarten des Palastes beigesetzt. Zweiundvierzig Jahre später, am 17. Dezember 1273, fand sein Sohn Dschalaladdin neben ihm die letzte Ruhe, und ein Jahr darauf erhob sich über den Gräbern ein Grabbau des Architekten Bedreddin aus Täbris.</p>
-        <p class="text-slateink leading-relaxed ">Nach Rumis Tod formte sein Sohn Sultan Veled aus den Schülern seines Vaters einen Sufi-Orden. Mit der Zeit wuchs das Grabmal zu einer Anlage heran: Die Karamaniden gaben dem Grab seinen heutigen gerippten, gekachelten Tambour, die Osmanen fügten den Zeremoniensaal, die Moschee, die Derwischzellen und die Küche hinzu. Die Tekke in Konya wurde zur Asitane, zum Mutterhaus von Hunderten Mevlevi-Tekken zwischen dem Balkan und Ägypten.</p>
-        <p class="text-slateink leading-relaxed ">Als 1925 die Sufi-Tekken geschlossen wurden, traf es auch diese. Im folgenden Jahr wurde sie zum „Museum für Altertümer von Konya“, 1954 erhielt sie den Namen Mevlana-Museum. Heute begegnen sich im selben Hof Pilger, die vor Rumis Kenotaph beten, Reisende, die sich für Handschriften interessieren, und Besucher, die die Musik des Sema anzieht.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Die Geschichte beginnt mit dem Grab eines Vaters. Der Gelehrte Bahaeddin Veled aus Balch hatte seine Familie auf Einladung des seldschukischen Sultans Alaeddin Keykubad nach Konya gebracht. Als er 1231 starb, wurde er im Rosengarten des Palastes beigesetzt. Zweiundvierzig Jahre später, am 17. Dezember 1273, fand sein Sohn Dschalaladdin neben ihm die letzte Ruhe, und ein Jahr darauf erhob sich über den Gräbern ein Grabbau des Architekten Bedreddin aus Täbris.</p>
+        <p class="text-slateink leading-relaxed  ">Nach Rumis Tod formte sein Sohn Sultan Veled aus den Schülern seines Vaters einen Sufi-Orden. Mit der Zeit wuchs das Grabmal zu einer Anlage heran: Die Karamaniden gaben dem Grab seinen heutigen gerippten, gekachelten Tambour, die Osmanen fügten den Zeremoniensaal, die Moschee, die Derwischzellen und die Küche hinzu. Die Tekke in Konya wurde zur Asitane, zum Mutterhaus von Hunderten Mevlevi-Tekken zwischen dem Balkan und Ägypten.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Als 1925 die Sufi-Tekken geschlossen wurden, traf es auch diese. Im folgenden Jahr wurde sie zum „Museum für Altertümer von Konya“, 1954 erhielt sie den Namen Mevlana-Museum. Heute begegnen sich im selben Hof Pilger, die vor Rumis Kenotaph beten, Reisende, die sich für Handschriften interessieren, und Besucher, die die Musik des Sema anzieht.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -163,7 +181,7 @@
           <button type="button" data-val="seljuk" class="filter-btn">Seldschukisch</button><button type="button" data-val="beylik" class="filter-btn">Beyliks &amp; Osmanen</button><button type="button" data-val="republic" class="filter-btn">Republik</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="seljuk" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1231</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Ein Grab im Rosengarten</h3>
@@ -216,7 +234,7 @@
         <button type="button" data-val="turbe" class="filter-btn">Grabmal</button><button type="button" data-val="dergah" class="filter-btn">Leben in der Tekke</button><button type="button" data-val="sema" class="filter-btn">Sema</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yesil-kubbe" data-group="turbe" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.Konya068.jpg?width=1920" data-cap="Die Grüne Kuppel (Kubbe-i Hadra)" aria-label="Foto vergrößern: Die Grüne Kuppel (Kubbe-i Hadra)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.Konya068.jpg?width=800" alt="Die Grüne Kuppel (Kubbe-i Hadra)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -283,7 +301,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Ein kreisendes Universum: die Mevlevi-Sema-Zeremonie</h2>
         <p class="text-stone-300 leading-relaxed">Weltweit bekannt wurde der Mevlevi-Orden durch seine tanzenden Derwische in weißen Röcken. Das Sema wuchs aus dem ekstatischen Kreisen in Rumis eigenem Leben, erhielt seine feste, regelgebundene Form aber erst in den Jahrhunderten nach ihm. Zu Ney, Kudüm und Rebab beschreibt die Zeremonie in vier Teilen den Weg des Derwischs vom Selbst fort zu Gott und wieder zurück.</p><p class="text-stone-300 leading-relaxed">Die UNESCO erklärte die Mevlevi-Sema-Zeremonie 2005 zum Meisterwerk des mündlichen und immateriellen Erbes der Menschheit und nahm sie 2008 in ihre Repräsentative Liste auf. Die im Zeremoniensaal des Museums ausgestellten Rohrflöten, Trommeln und Rebabs sind die Instrumente dieser Tradition, während die Zeremonie selbst im benachbarten Kulturzentrum weiterlebt.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Die Klage des Rohrs</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Der Masnawi beginnt mit der Stimme einer Rohrflöte, die aus ihrem Röhricht gerissen wurde und die Trennung beklagt. Deshalb ist die Ney das erste und symbolträchtigste Instrument der Mevlevi-Musik.</p>
@@ -303,11 +321,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Der Meister der Liebe und der Toleranz</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Dschalaladdin wurde 1207 in Balch geboren und brach als Kind mit seinem Vater zu einer langen Reise auf, während die mongolische Gefahr näher rückte. Als die Familie sich Jahre später in Konya niederließ, war er ein angesehener Religionsgelehrter geworden, bis er dem wandernden Derwisch Schams von Täbris begegnete.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Schams lehrte ihn eine Liebe jenseits der Bücher. Als Schams verschwand, ergoss sich Rumis Trauer in die Tausende Verse des Diwan-e Kabir; Jahre später begann er auf Drängen seines Schülers Hüsameddin Çelebi, den Masnawi zu diktieren.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Es gibt einen Ruf, den die Volksüberlieferung als Rumis Stimme kennt: „Komm, komm, wer immer du bist, komm wieder; ob du ungläubig bist, Feueranbeter oder Götzendiener, komm wieder.“ Die Forschung weist darauf hin, dass dieser Vierzeiler in seinen Werken nicht vorkommt und auch Abu Said Abul Chair zugeschrieben wird, der vor ihm lebte; dennoch drückt er seit Jahrhunderten den Glauben aus, dass Rumis Tür allen offensteht. Heute kommen Menschen aus allen Winkeln der Welt zu seinem grün überkuppelten Grab.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Dschalaladdin wurde 1207 in Balch geboren und brach als Kind mit seinem Vater zu einer langen Reise auf, während die mongolische Gefahr näher rückte. Als die Familie sich Jahre später in Konya niederließ, war er ein angesehener Religionsgelehrter geworden, bis er dem wandernden Derwisch Schams von Täbris begegnete.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Schams lehrte ihn eine Liebe jenseits der Bücher. Als Schams verschwand, ergoss sich Rumis Trauer in die Tausende Verse des Diwan-e Kabir; Jahre später begann er auf Drängen seines Schülers Hüsameddin Çelebi, den Masnawi zu diktieren.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Es gibt einen Ruf, den die Volksüberlieferung als Rumis Stimme kennt: „Komm, komm, wer immer du bist, komm wieder; ob du ungläubig bist, Feueranbeter oder Götzendiener, komm wieder.“ Die Forschung weist darauf hin, dass dieser Vierzeiler in seinen Werken nicht vorkommt und auch Abu Said Abul Chair zugeschrieben wird, der vor ihm lebte; dennoch drückt er seit Jahrhunderten den Glauben aus, dass Rumis Tür allen offensteht. Heute kommen Menschen aus allen Winkeln der Welt zu seinem grün überkuppelten Grab.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_rumi_xq3iga" alt="Mevlana Dschalaladdin Rumi" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Mevlana Dschalaladdin Rumi</h3>
@@ -324,7 +343,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl enzyklopädischer und wissenschaftlicher Quellen sowie amtlicher Unterlagen zur Mevlana-Tekke und zum Mevlevi-Orden; einige sind auf Türkisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://islamansiklopedisi.org.tr/mevlana-kulliyesi" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Architektur</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mevlânâ Külliyesi</h3>
@@ -429,10 +448,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alaeddin-Hügel</td><td class="px-5 py-2.5 text-slateink">~1,5 km</td><td class="px-5 py-2.5 text-slateink">~20 Min. zu Fuß</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bahnhof Konya (Hochgeschwindigkeitszug)</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sille</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Konya</td><td class="px-5 py-2.5 text-slateink">~18 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çatalhöyük</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Mevlana + seldschukisches Konya</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbringen Sie den Vormittag im Museum und in der benachbarten Selimiye-Moschee. Am Nachmittag gehen Sie die Mevlana-Straße entlang zum Alaeddin-Hügel, zum Karatay-Medrese-Fliesenmuseum und zur İnce-Minareli-Medrese.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Mevlana + Schams + Sema</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie nach dem Museum die nahe gelegene Moschee mit dem Grab von Schams von Täbris. Wenn es der Terminplan erlaubt, beschließen Sie den Tag mit einer Sema-Zeremonie im Mevlana-Kulturzentrum.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Konya erreicht man mit dem Hochgeschwindigkeitszug aus Ankara, İstanbul und Karaman sowie mit Bus und Flugzeug. Das Museum liegt im Stadtzentrum und ist mit Straßenbahn oder Stadtbus oder zu Fuß vom Alaeddin-Hügel gut zu erreichen.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Der Ort ist auch eine Pilgerstätte: Tragen Sie Kleidung, die Schultern und Knie bedeckt, und verhalten Sie sich im Grabmal still. In der Gedenkwoche im Dezember und an Wochenenden ist es sehr voll; für einen ruhigeren Besuch kommen Sie an einem Werktag am Vormittag.</p></div>
         </div>
@@ -517,6 +536,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -524,7 +547,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

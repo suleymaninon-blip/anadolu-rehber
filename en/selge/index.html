@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Selge", "description": "Selge in Köprülü Canyon National Park: a Pisidian mountain city with a theatre, hilltop temples and the Oluk Bridge. History, visitor information, getting there.", "url": "https://anatoliaguides.com/en/selge/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SelgeTheater.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.03, "longitude": 31.18}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is entry to Selge paid?", "acceptedAnswer": {"@type": "Answer", "text": "We could not find official fee information. Visitor sources report that the ruins are unguarded and no entry fee is collected, though a separate charge may apply for Köprülü Canyon National Park."}}, {"@type": "Question", "name": "Which region was Selge part of?", "acceptedAnswer": {"@type": "Answer", "text": "It was a city of ancient Pisidia, later counted as part of Pamphylia. Today it lies in Altınkaya village in Antalya's Manavgat district."}}, {"@type": "Question", "name": "What can I see at Selge?", "acceptedAnswer": {"@type": "Answer", "text": "The main monuments are the theatre, the remains of the neighbouring stadium and bath, two temples on the hilltop, and the agora and odeon remains and cisterns of the acropolis. On the way you can also see the Oluk Bridge."}}, {"@type": "Question", "name": "How do I get to Selge?", "acceptedAnswer": {"@type": "Answer", "text": "Leave the Antalya–Manavgat highway at the Selge signpost and follow the Köprüçay valley for about 55 km. Since public transport is limited, a car or an organised tour is best."}}, {"@type": "Question", "name": "When should I go?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn are best. Because of the mountain road and altitude, winter can be cold and the road difficult."}}, {"@type": "Question", "name": "Is Selge connected to any hiking routes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Altınkaya is also a stop for walkers on the St Paul Trail, which runs from Perge to Yalvaç (ancient Antioch in Pisidia)."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The free city of the mountains</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">In antiquity Selge was a city of Pisidia, later counted as part of Pamphylia; it stands on a plateau above the point where the Köprüçay (the ancient Eurymedon) cuts through the Taurus towards the south. Strabo says it was founded by Spartans, while another tradition names the seer Calchas as its founder. The fertile land around it yielded wine, olive oil and timber, and the city was known for its storax resin and an ointment made from iris root.</p>
-        <p class="text-slateink leading-relaxed ">Thanks to its laws and political order, Selge became one of the most populous and influential cities of Pisidia; our sources say it could put an army of twenty thousand into the field. Its mountain warriors kept it from bowing to any foreign power. In 333 BC, as Alexander passed through Pisidia, Selge sent him an embassy, winning his friendship against rivals such as Termessos and Sagalassos.</p>
-        <p class="text-slateink leading-relaxed ">Under Rome the city kept much of its autonomy and went on minting coins until the 3rd century AD. It later passed to Byzantine rule; after the Turks took the region in the 13th century, the name gradually changed to Zerk. Today the village of Altınkaya sits on top of the ruins, and many of its houses are built of ancient stone.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">In antiquity Selge was a city of Pisidia, later counted as part of Pamphylia; it stands on a plateau above the point where the Köprüçay (the ancient Eurymedon) cuts through the Taurus towards the south. Strabo says it was founded by Spartans, while another tradition names the seer Calchas as its founder. The fertile land around it yielded wine, olive oil and timber, and the city was known for its storax resin and an ointment made from iris root.</p>
+        <p class="text-slateink leading-relaxed  ">Thanks to its laws and political order, Selge became one of the most populous and influential cities of Pisidia; our sources say it could put an army of twenty thousand into the field. Its mountain warriors kept it from bowing to any foreign power. In 333 BC, as Alexander passed through Pisidia, Selge sent him an embassy, winning his friendship against rivals such as Termessos and Sagalassos.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Under Rome the city kept much of its autonomy and went on minting coins until the 3rd century AD. It later passed to Byzantine rule; after the Turks took the region in the 13th century, the name gradually changed to Zerk. Today the village of Altınkaya sits on top of the ruins, and many of its houses are built of ancient stone.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Founding &amp; Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="late" class="filter-btn">Late Antique &amp; After</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Legendary age</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Spartans or Calchas?</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="show" class="filter-btn">Entertainment &amp; Sport</button><button type="button" data-val="sacred" class="filter-btn">Sanctuaries</button><button type="button" data-val="city" class="filter-btn">City &amp; Road</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="show" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/SelgeTheater.jpg?width=1920" data-cap="The Theatre" aria-label="Enlarge photo: The Theatre"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/SelgeTheater.jpg?width=800" alt="The Theatre" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -361,6 +379,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (5)</button>
+      </div>
     </div>
   </section>
 
@@ -372,7 +392,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Trees, terraces and a mountain city</h2>
         <p class="text-stone-300 leading-relaxed">Selge&#39;s wealth came from a mountain economy: timber, wine, olive oil and aromatic resins. The agricultural terraces around the city have also been studied as a landscape; a 2026 paper shows that the Selge landscape has developed in layers since the 13th century BC.</p><p class="text-stone-300 leading-relaxed">Even the city&#39;s sanctuary bears traces of this tree culture: the two trunks shown on coins have been identified as juniper or cypress and linked with Selge&#39;s role as a timber producer.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The sanctuary on the coins</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The sanctuary with two tree trunks on Selge&#39;s coins preserves the trace of a nature cult.</p>
@@ -392,7 +412,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City Above the Canyon</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">To reach Selge you must first cross the deep valley of Köprülü Canyon. The ancient stone bridges that span it have stood for centuries; the waters have never carried them away.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The Selgians were famed as mountain warriors. They made their own laws and struck their own coins; they befriended Alexander and under Rome kept their autonomy. The Romans knew them as a free city.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today the ruins of the temple stand among the village houses. Few places mix history and everyday life so closely.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">To reach Selge you must first cross the deep valley of Köprülü Canyon. The ancient stone bridges that span it have stood for centuries; the waters have never carried them away.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The Selgians were famed as mountain warriors. They made their own laws and struck their own coins; they befriended Alexander and under Rome kept their autonomy. The Romans knew them as a free city.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today the ruins of the temple stand among the village houses. Few places mix history and everyday life so closely.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -403,7 +424,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of excavation, inscription and landscape studies on Selge; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://publications.dainst.org/journals/efb/article/view/1736" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Research</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Selge, Türkei: Eine Stadt in den pisidischen Bergen</h3>
@@ -508,10 +529,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Köprülü Canyon</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aspendos</td><td class="px-5 py-2.5 text-slateink">~56 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manavgat</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya (centre)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~2 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alanya</td><td class="px-5 py-2.5 text-slateink">~140 km</td><td class="px-5 py-2.5 text-slateink">~2 hr 15 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Selge + Köprülü Canyon</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Selge&#39;s theatre and the hilltop temples in the morning, then drop down to the canyon for lunch beside the Köprüçay. Do not forget to stop at the Oluk Bridge on the way.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Selge + Aspendos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the mountain city of Selge first and then Aspendos on the plain, to compare Pisidia with Pamphylia in a single day. The drive is long, so set out early.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Public transport is limited; the easiest way is a rented car from Antalya, Manavgat or Side, or a rafting and canyon tour. Tour companies often include Selge in their programmes.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The road is narrow and winding and the Oluk Bridge is single-lane, so drive carefully. In summer the canyon and village are cool while the coast is very hot, but spring and autumn are the best times.</p></div>
         </div>
@@ -596,6 +617,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -603,7 +628,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

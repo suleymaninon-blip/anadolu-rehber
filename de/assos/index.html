@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Assos (Behramkale)", "description": "Reiseführer zu Assos: der archaische dorische Athenatempel, Aristoteles' Jahre in Assos, Theater, Agora und Mauern; Geschichte, Tickets, Zeiten und Anreise.", "url": "https://anatoliaguides.com/de/assos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Athena%2C_Assos_1.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.49, "longitude": 26.34}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Assos?", "acceptedAnswer": {"@type": "Answer", "text": "Im Dorf Behramkale im Landkreis Ayvacık der Provinz Çanakkale. Es liegt an der Küste gegenüber von Lesbos, etwa 17 km von Ayvacık entfernt."}}, {"@type": "Question", "name": "Wann wurde der Athenatempel erbaut?", "acceptedAnswer": {"@type": "Answer", "text": "Er wird in die Mitte des 6. Jahrhunderts v. Chr. datiert, etwa 540–530 v. Chr., und gilt als der einzige archaische dorische Tempel Anatoliens."}}, {"@type": "Question", "name": "Was tat Aristoteles in Assos?", "acceptedAnswer": {"@type": "Answer", "text": "Aristoteles kam 348 v. Chr., blieb etwa drei Jahre unter der Schirmherrschaft des Hermias, heiratete dessen Nichte und setzte seine Studien fort."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Für die Stätte genügen 1,5–2 Stunden; mit Dorf und Hafen sollten Sie einen halben Tag einplanen."}}, {"@type": "Question", "name": "Gibt es Eintritt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja: 11 € für ausländische Besucher und 200 TL für türkische Staatsbürger; türkische Staatsbürger unter 18 und über 65 Jahren haben freien Eintritt."}}, {"@type": "Question", "name": "Wann ist die beste Reisezeit?", "acceptedAnswer": {"@type": "Answer", "text": "Frühling und Herbst sind am angenehmsten. Wählen Sie im Sommer den frühen Morgen oder den Sonnenuntergang."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Hafenstadt auf einem windumtosten Felsen</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Antiken Autoren zufolge wurde Assos von Siedlern aus Lesbos gegründet; das Ministerium für Kultur und Tourismus setzt dies ins 7. Jahrhundert v. Chr., weist aber darauf hin, dass die Besiedlung bis in die Bronzezeit zurückreicht. Die Stadt erhebt sich auf einem steilen Felsen am Nordufer des Golfs von Edremit, gegenüber von Lesbos. Der Athenatempel auf dem Gipfel der Akropolis stammt aus der Mitte des 6. Jahrhunderts v. Chr., etwa 540–530 v. Chr.</p>
-        <p class="text-slateink leading-relaxed ">In der Mitte des 4. Jahrhunderts v. Chr. beherbergte Assos unter Hermias, einem Schüler Platons, einen philosophischen Kreis. Aristoteles kam 348 v. Chr., heiratete die Nichte des Hermias und lehrte etwa drei Jahre lang. Die Zeit endete, als die Perser Hermias in eine Falle lockten und töteten; die Stadt fiel danach unter persische Herrschaft zurück, bis Alexander der Große 334 v. Chr. eintraf.</p>
-        <p class="text-slateink leading-relaxed ">Die folgenden Jahrhunderte brachten das geordnete Stadtleben der hellenistischen und römischen Zeit, und die Besiedlung setzte sich in byzantinischer und osmanischer Zeit fort. Am Ende des 14. Jahrhunderts entstand am Eingang der Stadt die nach Murad I. benannte Hüdavendigâr-Moschee, und das heutige Dorf liegt innerhalb der antiken Mauern.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Antiken Autoren zufolge wurde Assos von Siedlern aus Lesbos gegründet; das Ministerium für Kultur und Tourismus setzt dies ins 7. Jahrhundert v. Chr., weist aber darauf hin, dass die Besiedlung bis in die Bronzezeit zurückreicht. Die Stadt erhebt sich auf einem steilen Felsen am Nordufer des Golfs von Edremit, gegenüber von Lesbos. Der Athenatempel auf dem Gipfel der Akropolis stammt aus der Mitte des 6. Jahrhunderts v. Chr., etwa 540–530 v. Chr.</p>
+        <p class="text-slateink leading-relaxed  ">In der Mitte des 4. Jahrhunderts v. Chr. beherbergte Assos unter Hermias, einem Schüler Platons, einen philosophischen Kreis. Aristoteles kam 348 v. Chr., heiratete die Nichte des Hermias und lehrte etwa drei Jahre lang. Die Zeit endete, als die Perser Hermias in eine Falle lockten und töteten; die Stadt fiel danach unter persische Herrschaft zurück, bis Alexander der Große 334 v. Chr. eintraf.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Die folgenden Jahrhunderte brachten das geordnete Stadtleben der hellenistischen und römischen Zeit, und die Besiedlung setzte sich in byzantinischer und osmanischer Zeit fort. Am Ende des 14. Jahrhunderts entstand am Eingang der Stadt die nach Murad I. benannte Hüdavendigâr-Moschee, und das heutige Dorf liegt innerhalb der antiken Mauern.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Frühzeit</button><button type="button" data-val="classical" class="filter-btn">Klassik &amp; Hellenismus</button><button type="button" data-val="later" class="filter-btn">Römer, Byzantiner &amp; Osmanen</button><button type="button" data-val="modern" class="filter-btn">Ausgrabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Siedler aus Lesbos</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Heiligtum</button><button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button><button type="button" data-val="defense" class="filter-btn">Mauern und Nekropole</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-athena-tapinagi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-surlar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Aristoteles&#39; Jahre in Assos</h2>
         <p class="text-stone-300 leading-relaxed">Aristoteles kam nach Assos, nachdem er Platons Akademie verlassen hatte. Hier bildete sich unter der Schirmherrschaft des Hermias ein philosophischer Kreis. Er blieb etwa drei Jahre, heiratete die Nichte des Hermias und setzte seine wissenschaftlichen Beobachtungen fort; seine Studien zur Meeresfauna der Ägäisküste gelten als Beginn seiner Arbeit in der Biologie.</p><p class="text-stone-300 leading-relaxed">Als die Perser Hermias in eine Falle lockten und töteten, verließ Aristoteles Assos. In späteren Jahren ging er an den Hof Philipps II. von Makedonien und wurde Alexanders Lehrer.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Wissenschaft und Meer</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Aristoteles&#39; Beobachtungen an der Ägäisküste gelten als erste Schritte seiner Hinwendung zur Biologie.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Aristoteles&#39; Garten</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Aristoteles kam nach Platons Tod nach Assos. Er soll im Schatten des Athenatempels mit Blick aufs Meer eine Schule gegründet haben. Weil er mit seinen Schülern am Ufer entlangwandelnd lehrte, soll seine Schule die peripatetische genannt worden sein, was „die Umherwandelnden“ bedeutet.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In diesen Jahren entwickelte er ein Interesse an der Biologie; er untersuchte und ordnete die Meerestiere der Ägäis. Seine „Tierkunde“ ist eines der ersten großen Werke der Biologie.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Luft dieses meerzugewandten Felsens inspirierte ihn zu Philosophie und Wissenschaft gleichermaßen.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Aristoteles kam nach Platons Tod nach Assos. Er soll im Schatten des Athenatempels mit Blick aufs Meer eine Schule gegründet haben. Weil er mit seinen Schülern am Ufer entlangwandelnd lehrte, soll seine Schule die peripatetische genannt worden sein, was „die Umherwandelnden“ bedeutet.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">In diesen Jahren entwickelte er ein Interesse an der Biologie; er untersuchte und ordnete die Meerestiere der Ägäis. Seine „Tierkunde“ ist eines der ersten großen Werke der Biologie.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Die Luft dieses meerzugewandten Felsens inspirierte ihn zu Philosophie und Wissenschaft gleichermaßen.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_aristoteles_sjqwdb" alt="Aristoteles" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Aristoteles</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl der herangezogenen amtlichen und wissenschaftlichen Quellen.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2019-canakkale-assos-archaeological-site/2019/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Besucherinformation</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Çanakkale Assos Archaeological Site</h3>
@@ -540,10 +561,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ayvacık</td><td class="px-5 py-2.5 text-slateink">~17 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Assos İskelesi (Hafen)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tempel des Apollon Smintheus</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Küçükkuyu</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Çanakkale</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Edremit Koca Seyit</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Athenatempel + Dorf + Hafen</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Steigen Sie früh zur Akropolis hinauf, um Tempel und Theater zu sehen, schlendern Sie durch die Dorfgassen und essen Sie am Nachmittag im Hafen unten zu Mittag.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Assos + Smintheion</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ergänzen Sie Assos um den etwa eine halbe Stunde entfernten Tempel des Apollon Smintheus und runden Sie so einen Tag in der Troas ab.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Überlandbusse fahren zum Busbahnhof von Ayvacık; von dort geht es mit dem Minibus oder Taxi nach Behramkale. Außerhalb der Saison verkehren sie selten, erkundigen Sie sich daher vorab.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Auf dem Gipfel gibt es kaum Schatten, und der Wind ist stark; nehmen Sie Wasser mit und tragen Sie rutschfeste Schuhe. Besonders schön ist der Sonnenuntergang am Athenatempel.</p></div>
         </div>
@@ -628,6 +649,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -635,7 +660,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

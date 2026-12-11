@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Крепость Амасьи", "description": "Крепость Амасьи на горе Харшена: история от понтийских царей до османов, Дворец девушек, туннель в скале, царские скальные гробницы и советы посетителям.", "url": "https://anatoliaguides.com/ru/amasya-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kral_Kaya_Mezarlar%C4%B1%2C_Amasya.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Amasya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.65, "longitude": 35.83}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько стоит вход в крепость Амасьи?", "acceptedAnswer": {"@type": "Answer", "text": "Актуальную стоимость по официальному источнику подтвердить не удалось. Пожалуйста, проверьте сайт Turkish Museums (turkishmuseums.com) перед поездкой; сообщается, что крепость и скальные гробницы входят в MüzeKart."}}, {"@type": "Question", "name": "Когда построена крепость Амасьи?", "acceptedAnswer": {"@type": "Answer", "text": "Точная дата основания неизвестна. Источники приписывают её понтийскому царю Митридату или правителям по имени Карсан и Харсана. Внутреннюю крепость считают эллинистической, а в последующие века крепость много раз ремонтировали."}}, {"@type": "Question", "name": "Что такое Дворец девушек?", "acceptedAnswer": {"@type": "Answer", "text": "Дворец девушек (Кызлар-сарай) — дворцовое здание на крепостной террасе горы Харшена. Его наружная часть каменная, а внутренняя — из кирпича и дерева, с кельями, цистерной и колодцами. Это один из двух главных участков раскопок крепости."}}, {"@type": "Question", "name": "Где скальные гробницы по отношению к крепости?", "acceptedAnswer": {"@type": "Answer", "text": "Царские гробницы высечены в крутых известняковых скалах на южном склоне крепости, обращённом к долине Ешильырмака. Их хорошо видно из центра города и с берега реки, а к ним ведут высеченные в скале тропы и лестницы."}}, {"@type": "Question", "name": "Сколько времени отвести на крепость?", "acceptedAnswer": {"@type": "Answer", "text": "Двух-трёх часов хватит, чтобы подняться в Верхнюю крепость и осмотреть Дворец девушек и гробницы. Если вы хотите увидеть и остальной город, отведите на Амасью целый день."}}, {"@type": "Question", "name": "Входит ли крепость в список Всемирного наследия ЮНЕСКО?", "acceptedAnswer": {"@type": "Answer", "text": "Пока нет. Гора Харшена и скальные гробницы понтийских царей были внесены в Предварительный список Всемирного наследия ЮНЕСКО 13 апреля 2015 года; процесс включения в основной список продолжается."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">КРЕПОСТЬ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Крепостной город в три яруса</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Крепость Амасьи — не одно здание, а три части, поднимающиеся уступами по склону горы. Вверху находится Верхняя крепость, называемая также крепостью Харшена; посередине — терраса Дворца девушек (Кызлар-сарай); а внизу, вдоль Ешильырмака, расположена Нижняя крепость, сегодня квартал Хатуние с османскими домами, банями и мечетями. Точная дата основания крепости неизвестна, и источники приписывают её то понтийскому царю Митридату, то правителям по имени Карсан и Харсана.</p>
-        <p class="text-slateink leading-relaxed ">Будучи столицей понтийских царей, Амасья была одним из великих городов древнего мира, и скалы вокруг крепости в ту эпоху были превращены в царские гробницы. Крепость много раз разрушали и отстраивали заново при нападениях персов, римлян и византийцев. Турки, взявшие край в 1075 году, основательно её отремонтировали, а при сельджуках, эретнидах и османах были добавлены мечети, медресе, бани и тюрьма. В XVIII веке она утратила военное значение и постепенно опустела.</p>
-        <p class="text-slateink leading-relaxed ">Систематические раскопки под руководством проф. д-ра Эмине Наза Дёнмез, идущие с 2009 года, открыли в Верхней крепости и Дворце девушек архитектуру и террасы четырёх разных периодов. Они показывают, что крепость была не только оборонительным сооружением, но и поселением, менявшимся на протяжении веков.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Крепость Амасьи — не одно здание, а три части, поднимающиеся уступами по склону горы. Вверху находится Верхняя крепость, называемая также крепостью Харшена; посередине — терраса Дворца девушек (Кызлар-сарай); а внизу, вдоль Ешильырмака, расположена Нижняя крепость, сегодня квартал Хатуние с османскими домами, банями и мечетями. Точная дата основания крепости неизвестна, и источники приписывают её то понтийскому царю Митридату, то правителям по имени Карсан и Харсана.</p>
+        <p class="text-slateink leading-relaxed  ">Будучи столицей понтийских царей, Амасья была одним из великих городов древнего мира, и скалы вокруг крепости в ту эпоху были превращены в царские гробницы. Крепость много раз разрушали и отстраивали заново при нападениях персов, римлян и византийцев. Турки, взявшие край в 1075 году, основательно её отремонтировали, а при сельджуках, эретнидах и османах были добавлены мечети, медресе, бани и тюрьма. В XVIII веке она утратила военное значение и постепенно опустела.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Систематические раскопки под руководством проф. д-ра Эмине Наза Дёнмез, идущие с 2009 года, открыли в Верхней крепости и Дворце девушек архитектуру и террасы четырёх разных периодов. Они показывают, что крепость была не только оборонительным сооружением, но и поселением, менявшимся на протяжении веков.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="antik" class="filter-btn">Понтийский и античный период</button><button type="button" data-val="turk" class="filter-btn">Турецкий период</button><button type="button" data-val="bugun" class="filter-btn">Исследования и сохранение</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Понтийский период</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Город царей</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="kale" class="filter-btn">Крепость и дворец</button><button type="button" data-val="mezar" class="filter-btn">Скальные гробницы</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yukari-kale" data-group="kale" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -380,6 +398,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -391,7 +411,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Погребённая память крепости</h2>
         <p class="text-stone-300 leading-relaxed">Систематические раскопки, начатые в крепости Амасьи в 2009 году, прослеживают не только валы на поверхности, но и историю поселения, охватывающую четыре разных периода. Работы в Верхней крепости и Дворце девушек открыли архитектурные остатки и системы террас.</p><p class="text-stone-300 leading-relaxed">Магнитные и георадарные (GPR) обследования, дающие изображение грунта без раскопок, указывают на нераскопанные сооружения вокруг Дворца девушек, внутренней крепости и района мечети. Золотые мамлюкские монеты, найденные при раскопках, — одни из любопытных находок, говорящих о связях Амасьи с далёкими краями.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Четыре периода на одном холме</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Раскопки открыли архитектуру и террасы четырёх разных периодов на одном холме.</p>
@@ -411,11 +431,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Человек, нарисовавший мир</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Великий географ древнего мира Страбон родился в Амасье. Его «География» насчитывала 17 книг.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно местному преданию, Страбон однажды разговорился с земледельцем. Тот сказал: «Я никогда не выезжал из города». Страбон удивился. Земледелец рассмеялся и ответил: «Я узнал мир по твоим книгам».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Спустя века после смерти Страбон всё ещё рассказывал людям, что и где находится в мире.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Великий географ древнего мира Страбон родился в Амасье. Его «География» насчитывала 17 книг.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Согласно местному преданию, Страбон однажды разговорился с земледельцем. Тот сказал: «Я никогда не выезжал из города». Страбон удивился. Земледелец рассмеялся и ответил: «Я узнал мир по твоим книгам».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Спустя века после смерти Страбон всё ещё рассказывал людям, что и где находится в мире.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_strabon_on92x8" alt="Страбон" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Страбон</h3>
@@ -437,7 +458,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных страниц, публикаций о раскопках и античных источников о крепости и её окрестностях; краткие описания даны лишь для ориентира.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://amasya.ktb.gov.tr/EN-259004/amasya-castle.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Официальные сведения</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Amasya Castle</h3>
@@ -548,10 +569,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Амасья (центр города)</td><td class="px-5 py-2.5 text-slateink">~1 км</td><td class="px-5 py-2.5 text-slateink">~10 мин пешком</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Мерзифон (аэропорт)</td><td class="px-5 py-2.5 text-slateink">~50 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Токат</td><td class="px-5 py-2.5 text-slateink">~125 км</td><td class="px-5 py-2.5 text-slateink">~1,5 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Чорум</td><td class="px-5 py-2.5 text-slateink">~100 км</td><td class="px-5 py-2.5 text-slateink">~1,5 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Самсун</td><td class="px-5 py-2.5 text-slateink">~130 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Крепость + скальные гробницы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Поднимитесь по склону через османские дома Хатуние и сначала осмотрите скальные гробницы, затем Дворец девушек и Верхнюю крепость. Вечером можно полюбоваться освещёнными гробницами с берега реки.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Крепость + дома Ялыбою</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром поднимитесь к крепости, а вторую половину дня проведите у домов Ялыбою вдоль Ешильырмака и особняка Хазеранлар. Завершите день прогулкой у реки.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">В Амасью добираются по дорогам через аэропорт Мерзифон, Самсун или Токат. От центра города к крепости идут пешком; путь вверх по склону крутой и со ступенями.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Наденьте удобную нескользящую обувь, а летом берите с собой воду. Ранним утром прохладнее и тише; с детьми будьте осторожны на скалистой местности.</p></div>
         </div>
@@ -636,6 +657,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -643,7 +668,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

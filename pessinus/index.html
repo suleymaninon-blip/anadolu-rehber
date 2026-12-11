@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Pessinus", "description": "Pessinus rehberi: Kibele kültünün merkezi, Roma'ya götürülen kutsal taş, Tiberius dönemi tapınağı, tiyatro ve kanal. Ücretsiz giriş, saatler ve ulaşım.", "url": "https://anatoliaguides.com/pessinus/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pessinus_Ancient_City_-_2.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Eskişehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.3314, "longitude": 31.5833}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pessinus antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Eskişehir'in Sivrihisar ilçesine bağlı Ballıhisar Mahallesi'nde, ilçe merkezine yaklaşık 13 km uzaklıktadır. Ankara'dan yaklaşık 120 km, Eskişehir merkezden yaklaşık 95 km yoldadır."}}, {"@type": "Question", "name": "Pessinus'a giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın müzeler portalına göre bütün ziyaretçi kategorileri için giriş ücretsizdir. Yine de gitmeden önce turkishmuseums.com sayfasındaki güncel bilgiyi kontrol edin."}}, {"@type": "Question", "name": "Pessinus'ta Kibele tapınağı görülebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır, Kibele'nin asıl kutsal alanı henüz bulunamadı. Ören yerindeki mermer tapınak Tiberius döneminde imparatorluk kültü için yapılmıştır; uzun süre Kibele tapınağı sanılmıştı."}}, {"@type": "Question", "name": "Roma'ya götürülen kutsal taş neydi?", "acceptedAnswer": {"@type": "Answer", "text": "Antik yazarlar, Pessinus'ta Tanrıların Anası olarak saygı gören bir taştan söz eder. Taşın bir göktaşı olduğu fikri sonradan ortaya atılmış bir yorumdur; taş MÖ 205/204'te Roma'ya götürüldü ve bugün nerede olduğu bilinmiyor."}}, {"@type": "Question", "name": "Pessinus'u gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Tapınak, tiyatro ve kanal alanını görmek için 1–2 saat yeterlidir. Eskişehir Eti Arkeoloji Müzesi ile birleştirirseniz yarım ya da bir günlük bir program çıkar."}}, {"@type": "Question", "name": "Pessinus'ta kazılar sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Gent Üniversitesi 1967'den 2008'e kadar, Melbourne Üniversitesi de 2009'dan sonra çalıştı. Alanın büyük bölümü hâlâ Ballıhisar köyünün altında olduğundan çalışmalar zor ve kesintili ilerliyor; güncel durum için Eskişehir Eti Arkeoloji Müzesi'ne ya da il kültür müdürlüğüne bakın."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Taşın ve rahiplerin kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Pessinus, Anadolu platosunun yüksek bir vadisinde, Sakarya&#39;ya karışan bir derenin kıyısında kuruldu. Gelenek kenti Frigya Kralı Midas&#39;a bağlar, ama kazılar kent dokusunun en erken MÖ 400 dolayında belirginleştiğini düşündürüyor; Frig geçmişi bugün de belirsizliğini koruyor. Alanda bulunan en eski iz, MÖ 16.–15. yüzyıla ait tek bir Hitit çanak parçasıdır.</p>
-        <p class="text-slateink leading-relaxed ">Hellenistik çağda Pessinus bir tapınak devletiydi: kenti Kibele&#39;nin hadım rahipleri &#39;Galloi&#39;den oluşan bir ruhban yönetimi idare ediyordu. MÖ 3. yüzyılda Anadolu&#39;ya gelen Galatlar&#39;dan Tolistobogii boyu bu bölgeye yerleşti, Pergamon kralları ise kutsal alanı beyaz mermer sütunlu galerilerle donattı. Strabon kenti bölgenin en büyük ticaret merkezi olarak anar.</p>
-        <p class="text-slateink leading-relaxed ">Roma, MÖ 205/204&#39;te bir Sibylla kehanetine uyarak tanrıçanın taşını buradan alıp başkente götürdü ve Pessinus ile uzun sürecek bir bağ kurdu. Augustus&#39;tan sonra kent, Galatia eyaletinde Tolistobogii&#39;nin yönetim merkezi oldu; mermer döşeli ana cadde, kanal sistemi, tiyatro ve imparatorluk kültüne adanmış bir tapınak yapıldı. Geç Antik Çağ&#39;da piskoposluk merkezi olan kent, 7.–9. yüzyıllardan sonra önemini yitirdi ve yerini bugünkü Ballıhisar köyüne bıraktı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Pessinus, Anadolu platosunun yüksek bir vadisinde, Sakarya&#39;ya karışan bir derenin kıyısında kuruldu. Gelenek kenti Frigya Kralı Midas&#39;a bağlar, ama kazılar kent dokusunun en erken MÖ 400 dolayında belirginleştiğini düşündürüyor; Frig geçmişi bugün de belirsizliğini koruyor. Alanda bulunan en eski iz, MÖ 16.–15. yüzyıla ait tek bir Hitit çanak parçasıdır.</p>
+        <p class="text-slateink leading-relaxed  ">Hellenistik çağda Pessinus bir tapınak devletiydi: kenti Kibele&#39;nin hadım rahipleri &#39;Galloi&#39;den oluşan bir ruhban yönetimi idare ediyordu. MÖ 3. yüzyılda Anadolu&#39;ya gelen Galatlar&#39;dan Tolistobogii boyu bu bölgeye yerleşti, Pergamon kralları ise kutsal alanı beyaz mermer sütunlu galerilerle donattı. Strabon kenti bölgenin en büyük ticaret merkezi olarak anar.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Roma, MÖ 205/204&#39;te bir Sibylla kehanetine uyarak tanrıçanın taşını buradan alıp başkente götürdü ve Pessinus ile uzun sürecek bir bağ kurdu. Augustus&#39;tan sonra kent, Galatia eyaletinde Tolistobogii&#39;nin yönetim merkezi oldu; mermer döşeli ana cadde, kanal sistemi, tiyatro ve imparatorluk kültüne adanmış bir tapınak yapıldı. Geç Antik Çağ&#39;da piskoposluk merkezi olan kent, 7.–9. yüzyıllardan sonra önemini yitirdi ve yerini bugünkü Ballıhisar köyüne bıraktı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Erken Dönem</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="late" class="filter-btn">Geç Antik &amp; Bizans</button><button type="button" data-val="modern" class="filter-btn">Araştırmalar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 8. yy (gelenek) / MÖ 400 dolayı (kanıt)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Midas&#39;ın kenti mi?</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="water" class="filter-btn">Su Mühendisliği</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinak" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Roma&#39;ya giden tanrıça: Magna Mater&#39;in yolculuğu</h2>
         <p class="text-stone-300 leading-relaxed">Pessinus&#39;u dünya tarihine bağlayan olay, MÖ 205/204&#39;teki bir yolculuktur. İkinci Pön Savaşı&#39;nın en sıkışık yıllarında Roma, Sibylla Kitapları&#39;nda bulunan bir öğüde uydu: Yabancı düşman ancak Ida Anası Roma&#39;ya getirilirse İtalya&#39;dan atılabilirdi. Bu &#39;anne&#39;, Pessinus&#39;ta tapılan, yerlilerin Tanrıların Anası saydığı kutsal bir taştı; Livius&#39;un anlatısına göre taş, Pergamon Kralı Attalos&#39;un aracılığıyla Roma elçilerine verildi.</p><p class="text-stone-300 leading-relaxed">Taş gemiyle İtalya&#39;ya, oradan Roma&#39;ya taşındı; Palatinus Tepesi&#39;nde ona bir tapınak yapıldı ve her yıl Megalesia oyunlarıyla anıldı. Böylece Frig kökenli Ana Tanrıça Kibele, Roma&#39;nın &#39;Magna Mater&#39;i oldu. Pessinus ise Roma için kutsal bir kaynak olarak kaldı; imparatorluk döneminde bile kentin rahipleri Roma Senatosu&#39;yla ilişki kurabiliyordu.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Sibylla&#39;nın öğüdü</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Roma&#39;nın en zor savaş yıllarında verilen dinî karar, Anadolu&#39;daki küçük bir tapınak kentini bir anda uluslararası bir merkez yaptı.</p>
@@ -405,7 +425,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Ana Tanrıça&#39;nın Doğduğu Yer</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Pessinus, Kibele&#39;nin yeryüzündeki evi sayılırdı. Doğanın ve bereketin tanrıçası olan Ana Tanrıça burada tapınılıyordu; kutsal nesnesi ise gökten düştüğüne inanılan bir taştı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">MÖ 204&#39;te bir kehanet Romalılara şunu söyledi: Yabancı düşmanı, yani Hannibal&#39;ı, ancak Ana Tanrıça&#39;nın yardımıyla İtalya&#39;dan atabilirlerdi. Taş büyük bir törenle Roma&#39;ya taşındı. Roma gerçekten de savaşı kazandı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bugün Pessinus&#39;ta tapınağın mermer temelleri, tiyatro basamakları ve bir kanal görülebiliyor. Anlatılana göre tanrıçanın gücü bu vadide hâlâ hissediliyor.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Pessinus, Kibele&#39;nin yeryüzündeki evi sayılırdı. Doğanın ve bereketin tanrıçası olan Ana Tanrıça burada tapınılıyordu; kutsal nesnesi ise gökten düştüğüne inanılan bir taştı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">MÖ 204&#39;te bir kehanet Romalılara şunu söyledi: Yabancı düşmanı, yani Hannibal&#39;ı, ancak Ana Tanrıça&#39;nın yardımıyla İtalya&#39;dan atabilirlerdi. Taş büyük bir törenle Roma&#39;ya taşındı. Roma gerçekten de savaşı kazandı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bugün Pessinus&#39;ta tapınağın mermer temelleri, tiyatro basamakları ve bir kanal görülebiliyor. Anlatılana göre tanrıçanın gücü bu vadide hâlâ hissediliyor.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -416,7 +437,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Pessinus üzerine bir derleme makalesi, kazı ekibinden bir monografi, bir antik kaynak ve Bakanlığın ziyaretçi bilgileri; yayınların çoğu İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/katman/article/1716884" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Derleme</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ana Tanrıça ve Kutsal Kent Pessinus</h3>
@@ -515,10 +536,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sivrihisar merkezi</td><td class="px-5 py-2.5 text-slateink">~13 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eskişehir merkez</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~120 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eskişehir Hasan Polatkan Havalimanı</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara Esenboğa Havalimanı</td><td class="px-5 py-2.5 text-slateink">~170 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Pessinus + Sivrihisar</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah ören yerini gezip öğleden sonra Sivrihisar ilçe merkezinin tarihî dokusuna geçin. Ankara ile Eskişehir arasında yarım günlük bir mola için uygundur.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Eskişehir Eti Arkeoloji Müzesi + Pessinus</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Bakanlığa göre kazı buluntularının önemli bir kısmı Eskişehir&#39;deki Eti Arkeoloji Müzesi&#39;nde ve Ballıhisar&#39;daki açık hava sergisinde yer alır. Önce müzeyi görüp ardından ören yerine inmek, kalıntıları anlamayı kolaylaştırır.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ankara–Eskişehir karayolu üzerindeki Sivrihisar&#39;a otobüsle gidilebilir; oradan Ballıhisar&#39;a toplu taşıma sınırlıdır, taksi ya da kendi aracınız gerekir. En rahat seçenek kendi araçla gelmektir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yüksek bir plato olduğu için kışın soğuk, yazın güneşli ve gölgesizdir; kat kat giyinin, su ve şapka alın. Ören yeri ile köy iç içe olduğundan özel mülklere girmemeye ve işaretli yolları izlemeye dikkat edin.</p></div>
         </div>
@@ -603,6 +624,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -610,7 +635,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "トゥロス", "description": "フェティエ近郊のトゥロス。リュキア最古級の都市で、ベレロフォンの墓、競技場、劇場、オスマン朝の砦が残ります。歴史、入場料、開場時間、行き方を紹介します。", "url": "https://anatoliaguides.com/ja/tlos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_ruins_Turkey.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.55, "longitude": 29.45}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "トゥロスの入場料はいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "トルコ博物館のページによると、外国人旅行者は3ユーロ、トルコ国民の大人は200リラです。子ども、65歳以上のトルコ国民、関連分野の学生は無料です。料金は変更されることがあるため、訪問前に公式ページをご確認ください。"}}, {"@type": "Question", "name": "ベレロフォンの墓は、本当に英雄の墓ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。入口に翼のある馬のレリーフがあることから、その名で呼ばれています。碑文にはフリクスティビリとその妻が持ち主として記され、紀元前5世紀前半のものとされています。"}}, {"@type": "Question", "name": "トゥロスの見学にはどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "劇場、競技場、ローマ時代の市街の中心に約1時間、アクロポリスと墓にさらに1時間を見ておきましょう。写真撮影や眺めを楽しむと、もっとかかります。"}}, {"@type": "Question", "name": "アクロポリスへの登りは大変ですか？", "acceptedAnswer": {"@type": "Answer", "text": "登り道は、すり減った階段と急な小道を進む、ほどほどの散策です。車いすやベビーカーには向きません。"}}, {"@type": "Question", "name": "トゥロスの劇場は見学できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。劇場は元の部材を使って修復されており、2026年には太陽光発電の照明設備が設置されました。発掘と修復が続いているため、一部のエリアが一時的に閉鎖されることがあります。"}}, {"@type": "Question", "name": "訪れるのにいちばんよい時期はいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "春と秋が最も快適です。夏はアクロポリスに日陰がほとんどないため、早朝か夕方をお選びください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歩み</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">アクダー山脈の斜面にあった首都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">トゥロスは、リュキア語の碑文ではトゥラワ (Tlawa)、ヒッタイトの文書ではダラワ (Dalawa) と呼ばれています。つまり、リュキア語という言葉が形づくられる前から、この名前が書き記されていたことになります。発掘によれば、集落の歴史はさらにさかのぼります。競技場の周辺の調査では、紀元前5千年紀の初めにあたる銅石器時代中期の出土品が見つかりました。4000年以上途切れずに続いたことで、トゥロスはこの地域で最も長く栄えた都市のひとつとなっています。</p>
-        <p class="text-slateink leading-relaxed ">都市は、クサントス渓谷の北端、海岸と内陸を結ぶ道の分岐点に築かれました。ストラボンによれば、紀元前100年ごろ、トゥロスは3票をもつリュキア同盟の六大都市のひとつでした。ローマ時代には、都市の中心がアクロポリスから下の平地に移り、劇場が拡張され、競技場、浴場、アゴラのまわりに新しい街区が育ちました。</p>
-        <p class="text-slateink leading-relaxed ">トゥロスが完全に見捨てられることはありませんでした。キリスト教の時代には司教座がおかれ、オスマン朝時代には、地元の領主カンル・アリ・アー (Kanlı Ali Ağa) が、アクロポリスの頂上にある古い城壁の上に砦を築きました。今では、あらゆる時代の歴史が、同じ丘の斜面に積み重なって見られます。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">トゥロスは、リュキア語の碑文ではトゥラワ (Tlawa)、ヒッタイトの文書ではダラワ (Dalawa) と呼ばれています。つまり、リュキア語という言葉が形づくられる前から、この名前が書き記されていたことになります。発掘によれば、集落の歴史はさらにさかのぼります。競技場の周辺の調査では、紀元前5千年紀の初めにあたる銅石器時代中期の出土品が見つかりました。4000年以上途切れずに続いたことで、トゥロスはこの地域で最も長く栄えた都市のひとつとなっています。</p>
+        <p class="text-slateink leading-relaxed  ">都市は、クサントス渓谷の北端、海岸と内陸を結ぶ道の分岐点に築かれました。ストラボンによれば、紀元前100年ごろ、トゥロスは3票をもつリュキア同盟の六大都市のひとつでした。ローマ時代には、都市の中心がアクロポリスから下の平地に移り、劇場が拡張され、競技場、浴場、アゴラのまわりに新しい街区が育ちました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">トゥロスが完全に見捨てられることはありませんでした。キリスト教の時代には司教座がおかれ、オスマン朝時代には、地元の領主カンル・アリ・アー (Kanlı Ali Ağa) が、アクロポリスの頂上にある古い城壁の上に砦を築きました。今では、あらゆる時代の歴史が、同じ丘の斜面に積み重なって見られます。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">初期・リュキア時代</button><button type="button" data-val="roman" class="filter-btn">ヘレニズム・ローマ時代</button><button type="button" data-val="late" class="filter-btn">ビザンツ時代以降</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前5千年紀初め</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">最初の住民</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="tomb" class="filter-btn">墓とアクロポリス</button><button type="button" data-val="civic" class="filter-btn">公共建築</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bellerophon-mezari" data-group="tomb" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_Bellerophon_grave_5615.jpg?width=1920" data-cap="ベレロフォンの墓" aria-label="写真を拡大: ベレロフォンの墓"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_Bellerophon_grave_5615.jpg?width=800" alt="ベレロフォンの墓" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           <a href="#m-tiyatro-stadyum" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">ベレロフォンとペガサスの都市</h2>
         <p class="text-stone-300 leading-relaxed">ギリシア神話では、英雄ベレロフォンはリュキア王イオバテスに試され、翼のある馬ペガサスに乗って、火を吹くキマイラを倒します。トゥロスでは、この物語は単なる昔話ではなく、都市のアイデンティティそのものでした。市民は、ベレロフォン、イオバテス、サルペドンと名づけられた区に分かれていたのです。</p><p class="text-stone-300 leading-relaxed">この神話は、アクロポリスの斜面にある神殿風の岩窟墓の入口に、石に刻まれています。レリーフは未完成で、岩肌も一部は粗いままですが、騎手の動きは今も読み取れます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">石に刻まれた伝説</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">墓の前室のレリーフには、ペガサスにまたがってキマイラと戦うベレロフォンが表されています。</p>
@@ -402,7 +422,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">ベレロフォンの故郷</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝説は、トゥロスをベレロフォンと結びつけています。英雄は翼のある馬ペガサスに乗り、火を吹く怪物キマイラを倒しました。そのあとオリュンポスへ登ろうとします。物語では、ゼウスが送った虻がペガサスを暴れさせ、ベレロフォンは落ちてしまいました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">足が不自由になり目が見えなくなった彼は、何年もさまよったといいます。リュキアに戻ったとも伝えられ、その痕跡が残っているとされますが、今トゥロスで見られる岩窟墓は英雄の墓ではなく、ペガサスのレリーフがある別の人の墓です。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">トゥロスのいちばんの魅力は、ローマ時代の競技場、リュキアの墓、オスマン朝の砦が、同じ斜面に並んで立っていることです。ここでは、歴史が積み重なるのをやめ、ひとつに溶け合っているかのようです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">伝説は、トゥロスをベレロフォンと結びつけています。英雄は翼のある馬ペガサスに乗り、火を吹く怪物キマイラを倒しました。そのあとオリュンポスへ登ろうとします。物語では、ゼウスが送った虻がペガサスを暴れさせ、ベレロフォンは落ちてしまいました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">足が不自由になり目が見えなくなった彼は、何年もさまよったといいます。リュキアに戻ったとも伝えられ、その痕跡が残っているとされますが、今トゥロスで見られる岩窟墓は英雄の墓ではなく、ペガサスのレリーフがある別の人の墓です。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">トゥロスのいちばんの魅力は、ローマ時代の競技場、リュキアの墓、オスマン朝の砦が、同じ斜面に並んで立っていることです。ここでは、歴史が積み重なるのをやめ、ひとつに溶け合っているかのようです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -413,7 +434,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">トゥロスについて、発掘報告、学術論文、公的な記録から選んだ資料です。要約は目安としてお読みください。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://avesis.akdeniz.edu.tr/yayin/11987421-32f0-4751-8310-c3d1223a837c/excavations-at-the-ancient-city-of-tlos-2005-2017" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">発掘報告</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Excavations at the Ancient City of Tlos (2005–2017)</h3>
@@ -524,10 +545,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">セイディケメル（ケメル）</td><td class="px-5 py-2.5 text-slateink">約17 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">フェティエ（中心部）</td><td class="px-5 py-2.5 text-slateink">約50 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">サクルケント峡谷</td><td class="px-5 py-2.5 text-slateink">約10 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ピナラ</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダラマン空港</td><td class="px-5 py-2.5 text-slateink">約85 km</td><td class="px-5 py-2.5 text-slateink">約1時間10分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">トゥロス＋サクルケント峡谷</h3><p class="text-sm text-slateink mt-2 leading-relaxed">涼しい午前中にトゥロスのアクロポリスを歩き、午後はサクルケントの冷たい水の中を歩いて進みます。二つはとても近い場所にあります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">トゥロス＋ピナラ＋クサントス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">クサントス渓谷を北から南へたどる、リュキアの一日です。トゥロスの砦と墓、ピナラの岩窟墓、夕方にはクサントスを訪れます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">フェティエからセイディケメルやヤカ方面へドルムシュ（ミニバス）が走っていますが、遺跡まで定期的な公共交通があるとは期待しないでください。自家用車か、フェティエからのツアーがいちばん簡単です。入口に小さな駐車場があります。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アクロポリスへの階段はすり減っていて急なので、丈夫な靴をお勧めします。日陰が少ないため、夏は早い時間帯を選びましょう。発掘が続いているため、一部のエリアが一時的に閉鎖されることがあります。</p></div>
         </div>
@@ -612,6 +633,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +644,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

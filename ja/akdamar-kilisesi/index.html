@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アクダマル教会", "description": "ワン湖のアクダマル島にある10世紀の聖十字架教会。名高い浮き彫り、歴史、入場料、開場時間、船での行き方を紹介します。", "url": "https://anatoliaguides.com/ja/akdamar-kilisesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Insel_Akdamar_im_Vansee_und_die_Kirche_zum_Heiligen_Kreuz.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3489, "longitude": 43.3497}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "アクダマル教会の入場料はいくらですか。", "acceptedAnswer": {"@type": "Answer", "text": "トルコ博物館のページによれば、トルコ人の大人は200トルコリラ、外国人の大人は12ユーロです。トルコ人の子ども、65歳以上、8歳未満の外国人の子どもは無料です。船賃は別料金です。ミュゼカルトが使えるかどうかは、公式サイトでご確認ください。"}}, {"@type": "Question", "name": "アクダマルへはどうやって行きますか。", "acceptedAnswer": {"@type": "Answer", "text": "ワンからゲヴァシュ行きのミニバスで船着き場へ行き、そこから約25分の船で島へ渡ります。船は、ゲヴァシュとエドレミットの船着き場から出ています。"}}, {"@type": "Question", "name": "教会はいつ、誰のために建てられましたか。", "acceptedAnswer": {"@type": "Answer", "text": "915年から921年にかけて、建築家マヌエルが、ヴァスプラカン王ガギク1世のために建てました。宮廷の建築群の一部で、のちにアクダマル総主教座の所在地となりました。"}}, {"@type": "Question", "name": "教会で礼拝は行われていますか。", "acceptedAnswer": {"@type": "Answer", "text": "教会は記念建造物博物館です。文化観光省の特別許可を得て、2010年から毎年9月に、年に一度の典礼が行われています。"}}, {"@type": "Question", "name": "浮き彫りでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "アダムとエヴァ、ヨナと鯨、ダビデとゴリアテなどの聖書の場面のほか、狩猟や動物の姿、植物や幾何学の文様、ガギク王の肖像があります。"}}, {"@type": "Question", "name": "訪れるのに最適な時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "春のアーモンドの花と、夏の湖の眺めが最も愛されています。冬の雪と山並みも美しいですが、船の運航について事前にお尋ねください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">教会の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">王の島にある宮廷教会</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">この教会は、建築家で司教のマヌエルが、ヴァスプラカン王国の君主ガギク1世アルツルニのために建てました。ヴァスプラカン王国は、アッバース朝の宗主権のもとでワン湖周辺を治めていた国です。ガギクはこの島を居所の一つに選び、宮殿、修道院、庭園を備えた集落を築きました。当時の建造物で現存するのは、この教会だけです。聖十字架に捧げられ、伝承によれば、真の十字架の断片を納めるために建てられました。</p>
-        <p class="text-slateink leading-relaxed ">平面は、中央にドームをいただく四つ葉の十字形で、アルメニア建築ではフリプシメ型として知られ、この地方でこの形式の最も豊かな例の一つです。火山性の凝灰岩で造られ、ファサードは、濃淡の異なる長方形の切り石のリズムで生き生きとした表情を見せています。内部は約14.8 × 11.5メートルで、ドームは地上約20.4メートルの高さにそびえます。</p>
-        <p class="text-slateink leading-relaxed ">アクダマルを唯一無二のものにしているのは、外壁をめぐる浮き彫りの帯です。エデンの園、ヨナ、ダビデとゴリアテなどの聖書の場面が、狩人、動物、蔓草、幾何学模様と、石の上で肩を並べています。西のファサードには、ガギク王がキリストに教会の模型を捧げる姿が表されています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">この教会は、建築家で司教のマヌエルが、ヴァスプラカン王国の君主ガギク1世アルツルニのために建てました。ヴァスプラカン王国は、アッバース朝の宗主権のもとでワン湖周辺を治めていた国です。ガギクはこの島を居所の一つに選び、宮殿、修道院、庭園を備えた集落を築きました。当時の建造物で現存するのは、この教会だけです。聖十字架に捧げられ、伝承によれば、真の十字架の断片を納めるために建てられました。</p>
+        <p class="text-slateink leading-relaxed  ">平面は、中央にドームをいただく四つ葉の十字形で、アルメニア建築ではフリプシメ型として知られ、この地方でこの形式の最も豊かな例の一つです。火山性の凝灰岩で造られ、ファサードは、濃淡の異なる長方形の切り石のリズムで生き生きとした表情を見せています。内部は約14.8 × 11.5メートルで、ドームは地上約20.4メートルの高さにそびえます。</p>
+        <p class="text-slateink leading-relaxed  m-ek">アクダマルを唯一無二のものにしているのは、外壁をめぐる浮き彫りの帯です。エデンの園、ヨナ、ダビデとゴリアテなどの聖書の場面が、狩人、動物、蔓草、幾何学模様と、石の上で肩を並べています。西のファサードには、ガギク王がキリストに教会の模型を捧げる姿が表されています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="kingdom" class="filter-btn">ヴァスプラカン王国</button><button type="button" data-val="catholicosate" class="filter-btn">総主教座とその後</button><button type="button" data-val="modern" class="filter-btn">共和国時代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kingdom" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">908〜921年</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">王の島</h3>
@@ -210,7 +228,7 @@
         <button type="button" data-val="building" class="filter-btn">建物</button><button type="button" data-val="art" class="filter-btn">浮き彫りと絵画</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kutsal-hac-kilisesi" data-group="building" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Church_of_the_Holy_Cross_on_Akhtamar_Island.JPG?width=1920" data-cap="聖十字架教会" aria-label="写真を拡大: 聖十字架教会"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Church_of_the_Holy_Cross_on_Akhtamar_Island.JPG?width=800" alt="聖十字架教会" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -309,7 +327,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -375,6 +393,8 @@
           <a href="#m-ic-freskler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -386,7 +406,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">外にあふれ出した聖典</h2>
         <p class="text-stone-300 leading-relaxed">アクダマルが世界的に有名なのは、外壁の浮き彫りのプログラムのおかげです。中世のアルメニア教会の外側を、これほど多くの場面で密に飾ることは一般的ではなく、この点でアクダマルに並ぶ建物は、この地方にはほとんどありません。</p><p class="text-stone-300 leading-relaxed">場面は宗教的なものだけではありません。狩猟、動物の闘い、宮廷生活も浮き彫りに登場します。そのため、この建物は教会としても、ヴァスプラカン王の力と趣味を物語る宮廷の記念建造物としても読み解くことができます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">旧約聖書の場面</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">アダムとエヴァ、ヨナと鯨、ダビデとゴリアテが、壁の上で並んで登場します。</p>
@@ -406,11 +426,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">水の真ん中の祈り</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">地元の言い伝えによれば、アクダマル教会の石は、ワン湖を越えて運ばれました。建設の途中、金が湖に注がれました。その夜、建築家は夢を見ました。「金は失われたのではない。教会の礎となったのだ」。朝になると、作業は続けられました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">教会の外壁の聖書の場面は、今もはっきりと見ることができます。アダムとエヴァ、ヨナと鯨、ダビデとゴリアテです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">水も風も、1100年のあいだ、これらの場面をすり減らすことはできませんでした。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">地元の言い伝えによれば、アクダマル教会の石は、ワン湖を越えて運ばれました。建設の途中、金が湖に注がれました。その夜、建築家は夢を見ました。「金は失われたのではない。教会の礎となったのだ」。朝になると、作業は続けられました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">教会の外壁の聖書の場面は、今もはっきりと見ることができます。アダムとエヴァ、ヨナと鯨、ダビデとゴリアテです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">水も風も、1100年のあいだ、これらの場面をすり減らすことはできませんでした。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">ガギク1世アルツルニ</h3>
@@ -427,7 +448,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">アクダマルに関する学術研究と公的記録から選んだ資料です。要約は概要を知るためのものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/6035/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">ユネスコ</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Akdamar Church (the Church of the Holy Cross)</h3>
@@ -538,10 +559,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ゲヴァシュの船着き場（船で）</td><td class="px-5 py-2.5 text-slateink">約3 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ワン市内</td><td class="px-5 py-2.5 text-slateink">約45 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ワン・フェリト・メレン空港</td><td class="px-5 py-2.5 text-slateink">約55 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">タトヴァン (Tatvan)</td><td class="px-5 py-2.5 text-slateink">約90 km</td><td class="px-5 py-2.5 text-slateink">約1.5時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アクダマル＋ワン湖畔</h3><p class="text-sm text-slateink mt-2 leading-relaxed">朝早くに島へ渡り、午後はゲヴァシュ周辺の湖畔で足を止めながら過ごします。晴れた日には、湖と山々の眺めが一日のハイライトになります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アクダマル＋ワン市内</h3><p class="text-sm text-slateink mt-2 leading-relaxed">昼ごろにワンへ戻り、ワン城塞とワン博物館を訪れます。夕方は、湖のほとりでこの地方の朝食の名物を味わえます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ゲヴァシュ・アクダマル行きのミニバスは、ワンのバスターミナルから出ています。船は、人が集まると出発し、ゲヴァシュとエドレミット (Edremit) の船着き場から島へ渡ります。船の運航は季節や天候によって変わるため、船着き場でご確認ください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">混雑する時間帯を避けるため、朝早く訪れてください。島のアーモンドの花が咲く春は、景色が最も愛される季節の一つです。風の強い日は船が揺れることがあるので、暖かい服装でお出かけください。</p></div>
         </div>
@@ -626,6 +647,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -633,7 +658,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

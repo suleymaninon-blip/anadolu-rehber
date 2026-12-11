@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Книд", "description": "Путеводитель по Книду: Афродита Праксителя, две гавани и круглый храм на оконечности полуострова Датча; история, памятники, билеты, часы работы и дорога.", "url": "https://anatoliaguides.com/ru/knidos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Knidos-H%C3%A4fen.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.69, "longitude": 27.37}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Книд?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Датча провинции Мугла, на мысе Текир на западной оконечности полуострова Датча, в границах квартала Язы. Это примерно в 35 км от центра Датчи, а последние 8 км дороги — гравий."}}, {"@type": "Question", "name": "Какова стоимость входа и часы работы?", "acceptedAnswer": {"@type": "Answer", "text": "Страница министерства turkishmuseums.com указывает 200 TL для взрослых граждан Турции и 5 € для взрослых иностранных посетителей. Объект открыт с 08:30 до 20:00 в летний период и с 08:30 до 17:30 зимой; цены и часы могут меняться, поэтому проверьте официальный сайт перед посещением."}}, {"@type": "Question", "name": "Где сегодня Афродита Книдская?", "acceptedAnswer": {"@type": "Answer", "text": "Оригинал статуи утрачен. До нас дошли только копии римского времени, одна из которых выставлена в Глиптотеке в Мюнхене. У круглого храма в Книде найдены основание и обломки статуи."}}, {"@type": "Question", "name": "Где Книдский лев?", "acceptedAnswer": {"@type": "Answer", "text": "Статуя льва из Книда сегодня выставлена в большом зале Британского музея в Лондоне. Сидящая Деметра из города находится в том же музее."}}, {"@type": "Question", "name": "Как добраться до Книда?", "acceptedAnswer": {"@type": "Answer", "text": "На арендованной машине по 35-километровой дороге из Датчи, на маршрутке с автовокзала Датчи летом или на лодочных турах. Последние 8 км дороги — гравий."}}, {"@type": "Question", "name": "Сколько времени отвести на Книд?", "acceptedAnswer": {"@type": "Answer", "text": "Отведите не менее 2–3 часов, чтобы осмотреть объект без спешки. Поскольку он находится на оконечности полуострова Датча, заранее уточните часы, если хотите остаться до заката."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Гавань, где встречаются два моря</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Книд входил в дорийское Шестиградие, союз шести дорийских городов, и античное предание связывает город с поселенцами из Спарты. Стоял ли город в двух разных местах — вопрос спорный: гипотеза, основанная на исследованиях Бина и Кука 1950-х годов, гласит, что старый Книд находился в другом месте полуострова, а на нынешнее место город переселился в IV веке до н. э. Эта точка зрения долго господствовала, но геометрические и архаические находки с объекта вновь открыли дискуссию.</p>
-        <p class="text-slateink leading-relaxed ">Город на мысе был распланирован по сетке, на основе градостроительных идей Гипподама, и окружён стенами. Небольшой остров соединили с материком дамбой, образовав две гавани: одну для военных кораблей, другую для торговых судов. В эллинистический период торговля амфорами с вином и оливковым маслом обогатила город.</p>
-        <p class="text-slateink leading-relaxed ">Книд выделялся также в науке и искусстве: здесь родился астроном и математик Евдокс, в городе была знаменитая медицинская школа, а с Книдом связывают Сострата, архитектора Александрийского маяка. Но по-настоящему прославила город статуя Афродиты, стоявшая в центре его храма.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Книд входил в дорийское Шестиградие, союз шести дорийских городов, и античное предание связывает город с поселенцами из Спарты. Стоял ли город в двух разных местах — вопрос спорный: гипотеза, основанная на исследованиях Бина и Кука 1950-х годов, гласит, что старый Книд находился в другом месте полуострова, а на нынешнее место город переселился в IV веке до н. э. Эта точка зрения долго господствовала, но геометрические и архаические находки с объекта вновь открыли дискуссию.</p>
+        <p class="text-slateink leading-relaxed  ">Город на мысе был распланирован по сетке, на основе градостроительных идей Гипподама, и окружён стенами. Небольшой остров соединили с материком дамбой, образовав две гавани: одну для военных кораблей, другую для торговых судов. В эллинистический период торговля амфорами с вином и оливковым маслом обогатила город.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Книд выделялся также в науке и искусстве: здесь родился астроном и математик Евдокс, в городе была знаменитая медицинская школа, а с Книдом связывают Сострата, архитектора Александрийского маяка. Но по-настоящему прославила город статуя Афродиты, стоявшая в центре его храма.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Архаика</button><button type="button" data-val="classical" class="filter-btn">Классика</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм и Рим</button><button type="button" data-val="byzantine" class="filter-btn">Византия</button><button type="button" data-val="excavation" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Архаический период</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Дорийское Шестиградие</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилища</button><button type="button" data-val="civic" class="filter-btn">Городская жизнь</button><button type="button" data-val="harbor" class="filter-btn">Гавани и оборона</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-afrodit" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Knidos_Temple_of_Aphrodite_95_014.jpg?width=1920" data-cap="Храм Афродиты" aria-label="Увеличить фото: Храм Афродиты"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Knidos_Temple_of_Aphrodite_95_014.jpg?width=800" alt="Храм Афродиты" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -402,6 +420,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (8)</button>
+      </div>
     </div>
   </section>
 
@@ -413,7 +433,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Статуя Афродиты и храм, видимый со всех сторон</h2>
         <p class="text-stone-300 leading-relaxed">Пракситель создал статую Афродиты, заказанную жителями Коса, обнажённой, и когда косцы её отвергли, книдяне её купили. Так Книд стал домом первой культовой статуи, показавшей богиню нагой. Статуя считалась одним из самых знаменитых произведений античного мира, с неё сделали бесчисленные копии.</p><p class="text-stone-300 leading-relaxed">Статуя стояла в центре круглого храма, чтобы её можно было видеть со всех сторон; в храме были двери и сзади, а среди окружающих кустов для посетителей поставили сиденья. Сегодня остались лишь фундамент и основание храма, а оригинал статуи утрачен. Римские копии можно увидеть в музеях, например в мюнхенской Глиптотеке.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Статуя, видимая со всех сторон</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Статуя стояла не в конце целлы, а в её середине; задняя дверь позволяла посетителям обойти её кругом.</p>
@@ -433,11 +453,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Цена красоты</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Величайшим сокровищем Книда была Афродита, считавшаяся первой обнажённой статуей богини в античном мире. Работа Праксителя показывала богиню в миг, когда она готова шагнуть в купальню.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">По преданию, однажды ночью кто-то проник в храм, влюбился в статую и поцеловал её; утром на ней заметили след. Эта молва разошлась по всему античному миру, и Книд стал ещё знаменитее.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Другой рассказ повествует о моряке, который так долго смотрел на статую, что в конце концов бросился в море. Не такова ли цена красоты?</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Величайшим сокровищем Книда была Афродита, считавшаяся первой обнажённой статуей богини в античном мире. Работа Праксителя показывала богиню в миг, когда она готова шагнуть в купальню.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">По преданию, однажды ночью кто-то проник в храм, влюбился в статую и поцеловал её; утром на ней заметили след. Эта молва разошлась по всему античному миру, и Книд стал ещё знаменитее.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Другой рассказ повествует о моряке, который так долго смотрел на статую, что в конце концов бросился в море. Не такова ли цена красоты?</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_praksiteles_b1vwwh" alt="Пракситель" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Пракситель</h3>
@@ -469,7 +490,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка из энциклопедической статьи, отчётов о раскопках, научной статьи и страницы министерства для посетителей.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.britannica.com/place/Cnidus" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Справочник</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Cnidus</h3>
@@ -574,10 +595,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Датчи</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Мармарис</td><td class="px-5 py-2.5 text-slateink">~110 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Муглы</td><td class="px-5 py-2.5 text-slateink">~180 км</td><td class="px-5 py-2.5 text-slateink">~3 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Даламан</td><td class="px-5 py-2.5 text-slateink">~190 км</td><td class="px-5 py-2.5 text-slateink">~3 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Книд + Датча</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Приезжайте в Книд до полуденной жары, чтобы увидеть две гавани и храм Афродиты. На обратном пути остановитесь в Старой Датче или в центре Датчи.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Книд на лодке</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом экскурсионные лодки из гавани Датчи заходят в Книд. Увидеть город с моря, как это делали античные мореходы, — совсем другое впечатление.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">До Книда можно добраться из Датчи на арендованной машине или летом на маршрутках, отправляющихся с автовокзала Датчи; время отправления уточняйте заранее. В сезон сюда также можно попасть на лодочных турах.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Тени мало, поэтому в летнюю жару приходите утром или ближе к вечеру и берите воду, шляпу и крепкую обувь. Последние 8 км гравийной дороги проезжайте медленно.</p></div>
         </div>
@@ -662,6 +683,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -669,7 +694,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

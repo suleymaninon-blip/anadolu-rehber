@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Церковь Ахтамар", "description": "Церковь Святого Креста X века на острове Ахтамар (Акдамар) в озере Ван: знаменитые рельефы, история, цены, часы работы и как добраться на лодке.", "url": "https://anatoliaguides.com/ru/akdamar-kilisesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Insel_Akdamar_im_Vansee_und_die_Kirche_zum_Heiligen_Kreuz.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3489, "longitude": 43.3497}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько стоит вход в церковь Ахтамар?", "acceptedAnswer": {"@type": "Answer", "text": "По данным страницы Turkish Museums, 200 TL для взрослых граждан Турции и 12 € для иностранных взрослых. Турецкие дети и граждане старше 65 лет, а также иностранные дети младше 8 лет проходят бесплатно. Лодка оплачивается отдельно; действие MüzeKart уточняйте на официальном сайте."}}, {"@type": "Question", "name": "Как добраться до Ахтамара?", "acceptedAnswer": {"@type": "Answer", "text": "Сядьте в Ване на маршрутку в сторону Гевяша, чтобы добраться до пристани, а затем на лодку примерно на двадцать пять минут до острова. Лодки отходят от пристаней Гевяша и Эдремита."}}, {"@type": "Question", "name": "Когда и для кого построена церковь?", "acceptedAnswer": {"@type": "Answer", "text": "Она построена в 915–921 годах архитектором Мануэлом для Гагика I, царя Васпуракана. Она была частью дворцового комплекса, а позднее стала резиденцией Ахтамарского католикосата."}}, {"@type": "Question", "name": "Проводятся ли в церкви службы?", "acceptedAnswer": {"@type": "Answer", "text": "Церковь — музей-памятник. С особого разрешения Министерства культуры и туризма литургия проводится раз в год, в сентябре, с 2010 года."}}, {"@type": "Question", "name": "Что можно увидеть на рельефах?", "acceptedAnswer": {"@type": "Answer", "text": "Библейские сцены, такие как Адам и Ева, Иона и кит, Давид и Голиаф, а также охотничьи сцены и фигуры животных, растительные и геометрические мотивы и портрет царя Гагика."}}, {"@type": "Question", "name": "Когда лучше всего ехать?", "acceptedAnswer": {"@type": "Answer", "text": "Цветение миндаля весной и виды на озеро летом — самые любимые времена. Зимний снег и горы тоже прекрасны, но о расписании лодок нужно узнавать заранее."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЦЕРКОВЬ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Дворцовая церковь на острове царя</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Церковь построил архитектор-епископ Мануэл для Гагика I Арцруни, правителя царства Васпуракан, которое управляло областью озера Ван как вассал Аббасидов. Гагик выбрал остров как одну из своих резиденций и основал на нём поселение с дворцом, монастырём и садами; церковь — единственное сооружение того времени, сохранившееся до наших дней. Она посвящена Святому Кресту и, по преданию, была построена для хранения частицы Животворящего Креста.</p>
-        <p class="text-slateink leading-relaxed ">Её план напоминает четырёхлепестковый крест с куполом в центре, известный в армянской архитектуре как тип Рипсиме, и является одним из богатейших образцов этой схемы в регионе. Фасады из вулканического туфа оживляет ритм прямоугольных тёсаных камней разных оттенков. Внутреннее пространство имеет размеры около 14,8 × 11,5 метра, а купол поднимается примерно на 20,4 метра над землёй.</p>
-        <p class="text-slateink leading-relaxed ">Уникальность Ахтамара создают пояса рельефов, идущие по внешним стенам: библейские сцены, такие как Эдемский сад, Иона и Давид с Голиафом, соседствуют в камне с охотниками, животными, виноградными завитками и геометрическими мотивами. На западном фасаде изображён царь Гагик, подносящий Христу модель церкви.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Церковь построил архитектор-епископ Мануэл для Гагика I Арцруни, правителя царства Васпуракан, которое управляло областью озера Ван как вассал Аббасидов. Гагик выбрал остров как одну из своих резиденций и основал на нём поселение с дворцом, монастырём и садами; церковь — единственное сооружение того времени, сохранившееся до наших дней. Она посвящена Святому Кресту и, по преданию, была построена для хранения частицы Животворящего Креста.</p>
+        <p class="text-slateink leading-relaxed  ">Её план напоминает четырёхлепестковый крест с куполом в центре, известный в армянской архитектуре как тип Рипсиме, и является одним из богатейших образцов этой схемы в регионе. Фасады из вулканического туфа оживляет ритм прямоугольных тёсаных камней разных оттенков. Внутреннее пространство имеет размеры около 14,8 × 11,5 метра, а купол поднимается примерно на 20,4 метра над землёй.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Уникальность Ахтамара создают пояса рельефов, идущие по внешним стенам: библейские сцены, такие как Эдемский сад, Иона и Давид с Голиафом, соседствуют в камне с охотниками, животными, виноградными завитками и геометрическими мотивами. На западном фасаде изображён царь Гагик, подносящий Христу модель церкви.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="kingdom" class="filter-btn">Царство Васпуракан</button><button type="button" data-val="catholicosate" class="filter-btn">Католикосат и после</button><button type="button" data-val="modern" class="filter-btn">Эпоха Республики</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kingdom" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">908–921</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Остров царя</h3>
@@ -210,7 +228,7 @@
         <button type="button" data-val="building" class="filter-btn">Здание</button><button type="button" data-val="art" class="filter-btn">Рельефы и росписи</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kutsal-hac-kilisesi" data-group="building" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Church_of_the_Holy_Cross_on_Akhtamar_Island.JPG?width=1920" data-cap="Церковь Святого Креста" aria-label="Увеличить фото: Церковь Святого Креста"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Church_of_the_Holy_Cross_on_Akhtamar_Island.JPG?width=800" alt="Церковь Святого Креста" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -309,7 +327,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -375,6 +393,8 @@
           <a href="#m-ic-freskler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -386,7 +406,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Священная книга, выплеснувшаяся наружу</h2>
         <p class="text-stone-300 leading-relaxed">Всемирной известностью Ахтамар обязан программе рельефов на внешних стенах. Так густо, с таким количеством сцен украшать экстерьер средневековой армянской церкви было не принято, и в этом отношении с Ахтамаром сравнимы немногие здания региона.</p><p class="text-stone-300 leading-relaxed">Сцены не только религиозные: в рельефы входят и охота, схватки животных и придворная жизнь. Поэтому здание можно читать и как церковь, и как дворцовый памятник, рассказывающий о могуществе и вкусе царей Васпуракана.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Сцены Ветхого Завета</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Адам и Ева, Иона и кит, Давид и Голиаф соседствуют на стенах.</p>
@@ -406,11 +426,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Молитва посреди воды</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">По местному сказанию, камни для церкви Ахтамар перевозили через озеро Ван. Во время строительства в озеро высыпали золото. В ту ночь архитектору приснился сон: «Золото не потеряно — оно основание церкви». Утром работа продолжилась.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Библейские сцены на внешних стенах церкви и сегодня хорошо различимы: Адам и Ева, Иона и кит, Давид и Голиаф.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Вода и ветер за одиннадцать веков не смогли стереть эти сцены.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">По местному сказанию, камни для церкви Ахтамар перевозили через озеро Ван. Во время строительства в озеро высыпали золото. В ту ночь архитектору приснился сон: «Золото не потеряно — оно основание церкви». Утром работа продолжилась.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Библейские сцены на внешних стенах церкви и сегодня хорошо различимы: Адам и Ева, Иона и кит, Давид и Голиаф.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Вода и ветер за одиннадцать веков не смогли стереть эти сцены.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Гагик I Арцруни</h3>
@@ -427,7 +448,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка научных исследований и официальных записей об Ахтамаре; резюме приведены лишь для ориентировки.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/6035/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">ЮНЕСКО</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Akdamar Church (the Church of the Holy Cross)</h3>
@@ -538,10 +559,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Пристань Гевяш (на лодке)</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ван (центр города)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Вана имени Ферита Мелена</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Татван</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1,5 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ахтамар + берег озера Ван</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Переправьтесь на остров рано утром, а днём останавливайтесь вдоль берега озера вокруг Гевяша. В ясные дни вид на озеро и горы — лучшее, что есть в этом дне.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ахтамар + город Ван</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Вернитесь в Ван около полудня, чтобы посетить Ванскую крепость и Музей Вана. Вечером у озера можно попробовать фирменные блюда местного завтрака.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Маршрутки до Гевяша–Ахтамара отходят от автовокзала Вана; лодки, отправляющиеся, когда наполнятся, ходят на остров от пристаней Гевяша и Эдремита. Расписание лодок зависит от сезона и погоды, поэтому спрашивайте на пристани.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Приезжайте рано утром, чтобы избежать самых людных часов. Весна, когда на острове цветёт миндаль, — одно из самых любимых времён для видов. В ветреную погоду лодку может качать, поэтому одевайтесь теплее.</p></div>
         </div>
@@ -626,6 +647,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -633,7 +658,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アニ遺跡", "description": "カルス近郊のアニ。アルメニア・バグラトゥニ朝の首都で、大聖堂、教会、マヌチフル・モスクが残ります。最新の料金、開場時間、アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/ani-harabeleri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AniCathedral.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Kars", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.5069, "longitude": 43.5731}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "入場料はいくらですか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "外国人観光客は8ユーロで、2027年4月1日から音声ガイド込みで9ユーロになります。トルコ国民は200トルコリラで、ミュゼカルトが使えます。18歳未満と65歳以上のトルコ国民は無料です。"}}, {"@type": "Question", "name": "アニの見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "獅子門から大聖堂、ティグラン・ホネンツ教会、マヌチフル・モスクへ向かう主なルートは2.5〜3時間です。写真を楽しみたい方や、渓谷の縁も歩きたい方は、半日を見込んでください。"}}, {"@type": "Question", "name": "アニを訪れるのに最適な時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "ステップが緑から金色に変わる5月下旬から10月が最も快適です。冬も開場していますが、雪と厳しい寒さで歩くのは大変です。それでも、雪に閉ざされたアニには独特の魅力があります。"}}, {"@type": "Question", "name": "アニ大聖堂はいつ建てられましたか。", "acceptedAnswer": {"@type": "Answer", "text": "建築家トルダトが、スムバト2世のもとで989年に着工しました。一般に1001年の完成とされますが、碑文の読み方によっては1010年とする説もあります。1064年の征服後にモスクとなったため、フェティイェ・モスクとも呼ばれます。"}}, {"@type": "Question", "name": "アニはなぜ放棄されたのですか。", "acceptedAnswer": {"@type": "Answer", "text": "一つの大災害があったわけではありません。1236年のモンゴルの侵攻、1319年の大地震、シルクロードの交易路の変化が、何世紀もかけて都市から人を奪いました。17世紀にはほとんど無人になっていました。"}}, {"@type": "Question", "name": "アニはアルメニアとの国境にどれくらい近いですか。", "acceptedAnswer": {"@type": "Answer", "text": "都市の東端を流れるアルパチャイ川が、現在のトルコとアルメニアの国境をなしており、遺跡からは対岸の監視塔が見えます。国境は閉鎖されており、渓谷に下りることは禁じられています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">四十の門と千一の教会の都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">アニは火山性の台地に築かれました。現在トルコとアルメニアの国境をなすアルパチャイ渓谷が、西のボスタンラル谷と出会う場所にあり、三方を断崖に守られています。この地には青銅器時代から人が暮らしていましたが、名前が最初に現れるのは5世紀で、カムサラカン家の要塞としてでした。本格的な発展は961年、バグラトゥニ朝の王アショト3世が首都をカルスからここに移したときに始まります。</p>
-        <p class="text-slateink leading-relaxed ">スムバト2世の二重の城壁、992年のアルメニア教会総主教座のアニへの移転、ガギク1世のもとで建てられた大聖堂と教会によって、この都は「四十の門と千一の教会の都」として知られるようになりました。カフカスとアナトリアを結ぶキャラバン路の上にあったアニは、工芸と交易で潤う、人であふれる中世都市へと成長しました。</p>
-        <p class="text-slateink leading-relaxed ">1045年にビザンツ帝国に併合され、1064年にはセルジューク朝のスルタン、アルプ・アルスラーンが攻略して、まもなくシャッダード朝の首長たちに与えられました。1199年以降は、グルジア王家の家臣であるザカリ家のもとで再び繁栄します。1236年のモンゴル侵攻、1319年の地震、交易路の移動によって、都市は徐々に人を失いました。現在、遺跡はカルス博物館局が管理しており、発掘と保存の作業が続けられています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">アニは火山性の台地に築かれました。現在トルコとアルメニアの国境をなすアルパチャイ渓谷が、西のボスタンラル谷と出会う場所にあり、三方を断崖に守られています。この地には青銅器時代から人が暮らしていましたが、名前が最初に現れるのは5世紀で、カムサラカン家の要塞としてでした。本格的な発展は961年、バグラトゥニ朝の王アショト3世が首都をカルスからここに移したときに始まります。</p>
+        <p class="text-slateink leading-relaxed  ">スムバト2世の二重の城壁、992年のアルメニア教会総主教座のアニへの移転、ガギク1世のもとで建てられた大聖堂と教会によって、この都は「四十の門と千一の教会の都」として知られるようになりました。カフカスとアナトリアを結ぶキャラバン路の上にあったアニは、工芸と交易で潤う、人であふれる中世都市へと成長しました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">1045年にビザンツ帝国に併合され、1064年にはセルジューク朝のスルタン、アルプ・アルスラーンが攻略して、まもなくシャッダード朝の首長たちに与えられました。1199年以降は、グルジア王家の家臣であるザカリ家のもとで再び繁栄します。1236年のモンゴル侵攻、1319年の地震、交易路の移動によって、都市は徐々に人を失いました。現在、遺跡はカルス博物館局が管理しており、発掘と保存の作業が続けられています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="bagratid" class="filter-btn">バグラトゥニ朝の首都</button><button type="button" data-val="medieval" class="filter-btn">セルジューク・シャッダード・グルジア</button><button type="button" data-val="modern" class="filter-btn">放棄と現在</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bagratid" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">961</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">カルスからアニへ</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">教会</button><button type="button" data-val="islamic" class="filter-btn">イスラム建築</button><button type="button" data-val="defense" class="filter-btn">防御施設</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-katedral" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Ani-Cathedral%2C_Ruine.jpeg?width=1920" data-cap="アニ大聖堂（フェティイェ・モスク）" aria-label="写真を拡大: アニ大聖堂（フェティイェ・モスク）"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ani-Cathedral%2C_Ruine.jpeg?width=800" alt="アニ大聖堂（フェティイェ・モスク）" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">文化が石の上で出会った場所</h2>
         <p class="text-stone-300 leading-relaxed">ユネスコはアニを世界遺産に登録するにあたり、この都市が、7世紀から13世紀のこの地域に見られたほぼすべての建物の種類の例を保っていることを強調しました。アルメニア、グルジア、ビザンツ、イスラムの建築の伝統がここで交わり、アナトリアからカフカスへ広がる「アニ派」と呼ばれる建築様式を生み出しました。</p><p class="text-stone-300 leading-relaxed">この物語を最もよく語るのは都市そのものです。大聖堂の尖頭アーチとマヌチフル・モスクの色石の天井、グルジア様式のフレスコ画とセルジューク朝の浴場が、同じ道のりのなかに現れます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">トルダトの技</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">大聖堂の尖頭アーチと束ね柱は、ヨーロッパのゴシックよりはるか以前に到達した、それに似た解決策を示しています。</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">ステップの真ん中の失われた都</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝説によれば、中世のアニは世界有数の大都市で、人口は10万人に達したともいわれ、ヨーロッパの大都市に並ぶ規模でした。人々はこの町を「千一の教会の都」と呼びました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">やがてすべてが変わります。地震、モンゴルの侵攻、交易路の移動が、アニをゆっくりと見捨てられた都市に変えていきました。家々は倒れ、城壁は崩れ、大聖堂は人影を失いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">今日のアニは、ステップの真ん中に立つゴーストタウンのようです。巨大な城壁と半ば崩れた教会のあいだには音がなく、あるのは風と、歴史の重い静けさだけです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">伝説によれば、中世のアニは世界有数の大都市で、人口は10万人に達したともいわれ、ヨーロッパの大都市に並ぶ規模でした。人々はこの町を「千一の教会の都」と呼びました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">やがてすべてが変わります。地震、モンゴルの侵攻、交易路の移動が、アニをゆっくりと見捨てられた都市に変えていきました。家々は倒れ、城壁は崩れ、大聖堂は人影を失いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">今日のアニは、ステップの真ん中に立つゴーストタウンのようです。巨大な城壁と半ば崩れた教会のあいだには音がなく、あるのは風と、歴史の重い静けさだけです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_gagik_ani_uckcqq" alt="ガギク1世" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">ガギク1世</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">アニに関する公的記録、世界遺産の文書、学術出版物の抜粋です。一部はトルコ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1518" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Archaeological Site of Ani</h3>
@@ -547,10 +568,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カルス（中心部）</td><td class="px-5 py-2.5 text-slateink">約42 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カルス・ハラカニ空港</td><td class="px-5 py-2.5 text-slateink">約48 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">サルカムシュ (Sarıkamış)</td><td class="px-5 py-2.5 text-slateink">約100 km</td><td class="px-5 py-2.5 text-slateink">約1時間20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チルドゥル湖</td><td class="px-5 py-2.5 text-slateink">約100 km</td><td class="px-5 py-2.5 text-slateink">約1時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ウードゥル (Iğdır)</td><td class="px-5 py-2.5 text-slateink">約150 km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アニ＋カルス市内</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前をアニで過ごし、午後にカルスへ戻ります。カルス城、聖使徒教会（キュンベト・モスク）、バルト様式の石造建築、カルス博物館で一日を締めくくりましょう。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アニ＋カルス博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アニの発掘の出土品の一部は、カルス考古学民族学博物館に展示されています。遺跡のあとで訪れると、都市の姿が心の中によみがえります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">カルスからアニへの公共交通機関は本数が少なく、季節運行です。多くの人は車、一日貸切のタクシー、またはミニバスのツアーで行きます。タクシーを使う場合は、往復を含めた料金で話をつけてください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">台地は風が強く、冬は長く厳しいため、季節を問わず、もう一枚の上着、水、帽子を用意してください。遺跡は国境沿いにあります。決められた道を歩き、立入禁止の区域には入らず、携帯電話の電波が弱いか届かないことを想定してください。</p></div>
         </div>
@@ -635,6 +656,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -642,7 +667,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

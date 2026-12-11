@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Soli-Pompeiopolis", "description": "Mersin Mezitli'deki Soli-Pompeiopolis: sütunlu caddesi, antik limanı, Soli Höyük ve solekizm kelimesinin hikâyesiyle tarihçe, kazılar ve ziyaret rehberi.", "url": "https://anatoliaguides.com/soli-pompeiopolis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pompeiopolis_Vue_g%C3%A9n%C3%A9rale_de_la_colonnade_-_Laborde_L%C3%A9on_Emmanuel_Simon_Joseph_-_1838.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.72, "longitude": 34.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Soli-Pompeiopolis Mersin'in neresindedir?", "acceptedAnswer": {"@type": "Answer", "text": "Kent, Mersin'in Mezitli ilçesinde Viranşehir Mahallesi'ndedir; Mersin kent merkezine yaklaşık 10–11 km uzaklıktadır ve sahile yakın, yerleşim alanlarının arasındadır."}}, {"@type": "Question", "name": "Sütunlu cadde ne zaman yapıldı?", "acceptedAnswer": {"@type": "Answer", "text": "Caddenin ana evresi MS 2. yüzyılda, büyük olasılıkla Hadrianus döneminde şekillendi; sonraki evreler 3. yüzyıla uzanır. İlk evresinin MÖ 1. yüzyıla, Pompeius dönemine inebileceği de öne sürülür."}}, {"@type": "Question", "name": "Kaç sütun ayakta?", "acceptedAnswer": {"@type": "Answer", "text": "Özgün düzende yaklaşık 200 sütun olduğu tahmin edilir. Bugün ayakta kalan sütunların sayısı kaynağa göre 33 ile 42 arasında verilir; 19. yüzyılda Beaufort 44 sütun görmüştü."}}, {"@type": "Question", "name": "Giriş ücreti var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Resmî kaynaklarda güncel bir ücret ya da saat bilgisi bulamadık. Gitmeden önce Mezitli Belediyesi ya da Mersin İl Kültür ve Turizm Müdürlüğü'ne danışmanızı öneririz."}}, {"@type": "Question", "name": "Kentin adı neden Pompeiopolis?", "acceptedAnswer": {"@type": "Answer", "text": "Roma komutanı Pompeius, MÖ 67'de Kilikya korsanlarını yendikten sonra teslim olanların bir bölümünü Soli'ye yerleştirdi. Kent bu olaydan sonra \"Pompeius'un kenti\" anlamında Pompeiopolis adıyla anıldı."}}, {"@type": "Question", "name": "Solekizm sözcüğü gerçekten Soli'den mi geliyor?", "acceptedAnswer": {"@type": "Answer", "text": "Antik gelenek öyle söyler: Soli'ye yerleşen Yunanlıların Attika lehçesini bozduğu anlatılır. Modern dilbilimciler bu açıklamayı kesin saymaz, ama kent adı bugün de bu sözcükle birlikte anılır."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Dil hatasının doğduğu liman</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Soli&#39;nin kuruluşu geleneksel olarak MÖ 8.–7. yüzyıllara, Rodos&#39;taki Lindos&#39;tan ve Argos&#39;tan gelen kolonistlere bağlanır. Kentin ilk çekirdeği, bugün Soli Höyük diye bilinen yığıntır ve kazılar burada çok daha eski yerleşim katmanları olduğunu gösterir. Kent Pers egemenliğinde de, ardından Makedon ve Seleukos yönetiminde de varlığını sürdürdü; MÖ 5. yüzyıldan itibaren kendi adına sikke bastı.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 1. yüzyılda Ermenistan Kralı Tigranes&#39;in yağması kenti zayıflattı. Roma komutanı Pompeius, Kilikya korsanlarını yendikten sonra teslim olanların bir bölümünü Soli&#39;ye yerleştirdi ve kent onun onuruna Pompeiopolis adını aldı. Hadrianus&#39;un MS 130 dolaylarındaki ziyaretinde limana mali destek sağladığı bilinir; sütunlu cadde ve limanın bugün görülen düzeni de büyük ölçüde bu Roma dönemi canlanmasının eseridir.</p>
-        <p class="text-slateink leading-relaxed ">Piskoposluk merkezi de olan kent, 6. yüzyıldaki büyük depremle ağır hasar gördü ve 7. yüzyılda Arap akınlarına uğradı. Bundan sonra yeniden kalıcı biçimde iskân edilmedi; Mersin 19. yüzyılda büyürken Soli&#39;nin taşları yeni binalar için kullanıldı. Yerin bugünkü adı Viranşehir, yani &#34;yıkık şehir&#34;dir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Soli&#39;nin kuruluşu geleneksel olarak MÖ 8.–7. yüzyıllara, Rodos&#39;taki Lindos&#39;tan ve Argos&#39;tan gelen kolonistlere bağlanır. Kentin ilk çekirdeği, bugün Soli Höyük diye bilinen yığıntır ve kazılar burada çok daha eski yerleşim katmanları olduğunu gösterir. Kent Pers egemenliğinde de, ardından Makedon ve Seleukos yönetiminde de varlığını sürdürdü; MÖ 5. yüzyıldan itibaren kendi adına sikke bastı.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 1. yüzyılda Ermenistan Kralı Tigranes&#39;in yağması kenti zayıflattı. Roma komutanı Pompeius, Kilikya korsanlarını yendikten sonra teslim olanların bir bölümünü Soli&#39;ye yerleştirdi ve kent onun onuruna Pompeiopolis adını aldı. Hadrianus&#39;un MS 130 dolaylarındaki ziyaretinde limana mali destek sağladığı bilinir; sütunlu cadde ve limanın bugün görülen düzeni de büyük ölçüde bu Roma dönemi canlanmasının eseridir.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Piskoposluk merkezi de olan kent, 6. yüzyıldaki büyük depremle ağır hasar gördü ve 7. yüzyılda Arap akınlarına uğradı. Bundan sonra yeniden kalıcı biçimde iskân edilmedi; Mersin 19. yüzyılda büyürken Soli&#39;nin taşları yeni binalar için kullanıldı. Yerin bugünkü adı Viranşehir, yani &#34;yıkık şehir&#34;dir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="early" class="filter-btn">Erken ve Klasik Dönem</button><button type="button" data-val="roman" class="filter-btn">Hellenistik ve Roma</button><button type="button" data-val="later" class="filter-btn">Geç Antik ve Bugün</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 8.–7. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Höyükte kolonistler</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kentsel Yapılar</button><button type="button" data-val="harbour" class="filter-btn">Liman</button><button type="button" data-val="early" class="filter-btn">Erken Katmanlar ve Mezarlar</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sutunlu-cadde" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -292,7 +310,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Heykeller taşıyan sütunlar</h2>
         <p class="text-stone-300 leading-relaxed">Soli&#39;nin sütunlu caddesini ayıran, Korinth başlıkların üzerindeki ayrıntılardır. Başlıkların bir bölümüne tanrı ve tanrıça figürleri işlenmiştir; sütun gövdelerine ise konsol denen çıkmalar eklenmiş ve bunların üzerine heykeller yerleştirilmiştir.</p><p class="text-stone-300 leading-relaxed">Konsol yazıtlarında imparatorlar, yüksek devlet görevlileri ve kentin varlıklı kişileri anılır. Böylece cadde yalnızca bir ulaşım hattı değil, kentin kendi kendini sergilediği açık hava galerisiydi.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Figürlü başlıklar</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Yaklaşık 70 başlıktan 17&#39;sinde Athena, Herakles, Serapis ve Dioskurlar gibi tanrı figürleri seçilebilir.</p>
@@ -312,11 +330,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Dilin Bozulduğu Şehir</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Antik anlatılara göre Soli&#39;ye yerleşen Yunanlılar, anayurtlarından uzaklaştıkça konuştukları Yunancayı bozdular. Öyle ki yanlış konuşmaya &#34;Solili gibi konuşmak&#34; denir oldu ve &#34;solekizm&#34; sözcüğü, yani dil hatası, kentin adından türedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Sonra Pompeius kenti yeniden kurdu ve ona kendi adını verdi. Roma döneminde limana inen sütunlu caddeyi süsleyen yapılar, kenti Kilikya&#39;nın gözde limanlarından biri yaptı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kentin ironisi şu: Dil hatasıyla anılan bir şehirden, hataların adı bütün dillere yayıldı.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Antik anlatılara göre Soli&#39;ye yerleşen Yunanlılar, anayurtlarından uzaklaştıkça konuştukları Yunancayı bozdular. Öyle ki yanlış konuşmaya &#34;Solili gibi konuşmak&#34; denir oldu ve &#34;solekizm&#34; sözcüğü, yani dil hatası, kentin adından türedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Sonra Pompeius kenti yeniden kurdu ve ona kendi adını verdi. Roma döneminde limana inen sütunlu caddeyi süsleyen yapılar, kenti Kilikya&#39;nın gözde limanlarından biri yaptı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Kentin ironisi şu: Dil hatasıyla anılan bir şehirden, hataların adı bütün dillere yayıldı.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_aratos_nk0qbc" alt="Aratos" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Aratos</h3>
@@ -333,7 +352,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Soli-Pompeiopolis üzerine akademik makaleler ve basın haberlerinden bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/316007" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Sütunlu Cadde ve Liman</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Yeni Araştırmaların Işığında Soloi-Pompeiopolis Liman Caddesi</h3>
@@ -444,10 +463,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mersin (kent merkezi)</td><td class="px-5 py-2.5 text-slateink">~10–11 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mezitli (merkez)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tarsus</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kızkalesi (Korykos)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adana Şakirpaşa Havalimanı</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Soli + Mersin kent turu</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah sütunlu caddeyi gezin, öğleden sonra Mersin Müzesi ve kent merkezindeki tarihî dokuya geçin. Akşam sahilde yürüyüşle günü bitirin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Soli + Kilikya kıyısı</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Soli&#39;yi gezdikten sonra sahil yolundan Kızkalesi ve Korykos&#39;a uzanın. Dönüşte Elaiussa Sebaste gibi diğer Kilikya kentlerine de uğrayabilirsiniz.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Mersin kent merkezinden Viranşehir yönüne şehir içi otobüsler ve dolmuşlar işler. Güzergâh ve sefer saatleri sık değiştiğinden güncel hatları Mersin Büyükşehir Belediyesi&#39;nden öğrenin.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Alan açıktır ve gölge azdır; yaz aylarında sabah erken ya da akşamüstü gitmeniz önerilir. Kazı sezonunda ekiplerin çalıştığı bölümlere girmeyin.</p></div>
         </div>
@@ -532,6 +551,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -539,7 +562,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

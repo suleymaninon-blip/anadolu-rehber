@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "セルゲ", "description": "キョプリュリュ・カニオン国立公園内のセルゲ。劇場、丘上の神殿、オルク橋が残るピシディアの山岳都市。歴史、見学情報、アクセス。", "url": "https://anatoliaguides.com/ja/selge/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SelgeTheater.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.03, "longitude": 31.18}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "セルゲは有料ですか", "acceptedAnswer": {"@type": "Answer", "text": "公式の料金情報は見つかりませんでした。見学者の情報では、遺跡に管理人はおらず入場料も徴収されていませんが、キョプリュリュ・カニオン国立公園には別途料金がかかる場合があります。"}}, {"@type": "Question", "name": "セルゲはどの地域に属していましたか", "acceptedAnswer": {"@type": "Answer", "text": "古代ピシディアの都市で、後にパンフィリアの一部とみなされました。現在はアンタルヤ県マナヴガト郡のアルトゥンカヤ村にあります。"}}, {"@type": "Question", "name": "セルゲでは何が見られますか", "acceptedAnswer": {"@type": "Answer", "text": "主な遺構は、劇場、隣接する競技場と浴場の跡、丘上の二つの神殿、アクロポリスのアゴラとオデイオンの遺構、貯水槽です。途中ではオルク橋も見られます。"}}, {"@type": "Question", "name": "セルゲへはどう行きますか", "acceptedAnswer": {"@type": "Answer", "text": "アンタルヤ~マナヴガト間の幹線道路をセルゲの標識で降り、キョプリュチャイ川の谷に沿って約55km進みます。公共交通機関は限られているので、車か団体ツアーが最適です。"}}, {"@type": "Question", "name": "いつ行くのがよいですか", "acceptedAnswer": {"@type": "Answer", "text": "春と秋が最適です。山道と標高のため、冬は寒く、道が通りにくくなることがあります。"}}, {"@type": "Question", "name": "セルゲはハイキングコースとつながっていますか", "acceptedAnswer": {"@type": "Answer", "text": "はい。アルトゥンカヤは、ペルゲからヤルヴァチ(古代のピシディアのアンティオキア)まで続く聖パウロ・トレイルの歩行者の立ち寄り先でもあります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">山の自由都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">古代のセルゲはピシディアの都市で、後にパンフィリアの一部とみなされました。タウルス山脈を南へ切り裂くキョプリュチャイ川(古代のエウリュメドン川)を見下ろす台地に位置しています。ストラボンはスパルタ人の建設としていますが、別の伝承では予言者カルカスを創設者としています。周囲の肥沃な土地ではワイン、オリーブ油、木材が産出し、都市はストラクス樹脂とアイリスの根から作る香油でも知られていました。</p>
-        <p class="text-slateink leading-relaxed ">法と政治体制のおかげで、セルゲはピシディアで最も人口が多く、影響力のある都市の一つになりました。史料によれば、2万人の軍勢を出すことができました。山岳の戦士たちは、どの外国勢力にも屈しませんでした。紀元前333年、アレクサンドロスがピシディアを通過した際、セルゲは使節を送り、テルメッソスやサガラソスといったライバルを退けて、彼の友好を得ました。</p>
-        <p class="text-slateink leading-relaxed ">ローマ支配下でも都市は自治の多くを保ち、紀元後3世紀まで貨幣を鋳造し続けました。その後ビザンツの支配下に入り、13世紀にトルコ人がこの地域を支配すると、名前は次第にゼルクへと変わっていきました。現在は遺跡の上にアルトゥンカヤ村があり、多くの家が古代の石で建てられています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">古代のセルゲはピシディアの都市で、後にパンフィリアの一部とみなされました。タウルス山脈を南へ切り裂くキョプリュチャイ川(古代のエウリュメドン川)を見下ろす台地に位置しています。ストラボンはスパルタ人の建設としていますが、別の伝承では予言者カルカスを創設者としています。周囲の肥沃な土地ではワイン、オリーブ油、木材が産出し、都市はストラクス樹脂とアイリスの根から作る香油でも知られていました。</p>
+        <p class="text-slateink leading-relaxed  ">法と政治体制のおかげで、セルゲはピシディアで最も人口が多く、影響力のある都市の一つになりました。史料によれば、2万人の軍勢を出すことができました。山岳の戦士たちは、どの外国勢力にも屈しませんでした。紀元前333年、アレクサンドロスがピシディアを通過した際、セルゲは使節を送り、テルメッソスやサガラソスといったライバルを退けて、彼の友好を得ました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ローマ支配下でも都市は自治の多くを保ち、紀元後3世紀まで貨幣を鋳造し続けました。その後ビザンツの支配下に入り、13世紀にトルコ人がこの地域を支配すると、名前は次第にゼルクへと変わっていきました。現在は遺跡の上にアルトゥンカヤ村があり、多くの家が古代の石で建てられています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">創建とヘレニズム</button><button type="button" data-val="roman" class="filter-btn">ローマ</button><button type="button" data-val="late" class="filter-btn">古代末期とその後</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">伝説の時代</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">スパルタ人かカルカスか</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="show" class="filter-btn">娯楽とスポーツ</button><button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="city" class="filter-btn">都市と道</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="show" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/SelgeTheater.jpg?width=1920" data-cap="劇場" aria-label="写真を拡大: 劇場"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/SelgeTheater.jpg?width=800" alt="劇場" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -362,6 +380,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（5）</button>
+      </div>
     </div>
   </section>
 
@@ -373,7 +393,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">木々、テラス、山の都市</h2>
         <p class="text-stone-300 leading-relaxed">セルゲの富は、木材、ワイン、オリーブ油、芳香樹脂といった山の経済から生まれました。都市周辺の農業用テラスも景観として研究されており、2026年の論文は、セルゲの景観が紀元前13世紀から層をなして形成されてきたことを示しています。</p><p class="text-stone-300 leading-relaxed">都市の聖域にも、こうした樹木の文化の痕跡があります。貨幣に描かれた2本の幹はビャクシンまたはイトスギと同定され、セルゲが木材の産地であったことと結びつけられています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">貨幣に刻まれた聖域</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">セルゲの貨幣に描かれた2本の木の幹がある聖域は、自然崇拝の痕跡を伝えています。</p>
@@ -393,7 +413,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">峡谷の上の都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">セルゲに行くには、まずキョプリュリュ・カニオンの深い谷を渡らなければなりません。そこに架かる古代の石橋は何世紀も立ち続けており、水に流されたことはありません。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">セルゲ人は山岳の戦士として名高い人々でした。自分たちの法を作り、自分たちの貨幣を鋳造し、アレクサンドロスと友好を結び、ローマのもとでも自治を保ちました。ローマ人は、彼らを自由都市として知っていました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">現在、神殿の遺構は村の家々の間に立っています。歴史と日常がこれほど近く混じり合う場所は、そう多くありません。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">セルゲに行くには、まずキョプリュリュ・カニオンの深い谷を渡らなければなりません。そこに架かる古代の石橋は何世紀も立ち続けており、水に流されたことはありません。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">セルゲ人は山岳の戦士として名高い人々でした。自分たちの法を作り、自分たちの貨幣を鋳造し、アレクサンドロスと友好を結び、ローマのもとでも自治を保ちました。ローマ人は、彼らを自由都市として知っていました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">現在、神殿の遺構は村の家々の間に立っています。歴史と日常がこれほど近く混じり合う場所は、そう多くありません。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -404,7 +425,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">セルゲについての発掘、碑文、景観の研究を選んで紹介します。要約は概要をつかむためのものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://publications.dainst.org/journals/efb/article/view/1736" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">研究</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Selge, Türkei: Eine Stadt in den pisidischen Bergen</h3>
@@ -509,10 +530,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">キョプリュリュ・カニオン</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アスペンドス</td><td class="px-5 py-2.5 text-slateink">~56 km</td><td class="px-5 py-2.5 text-slateink">~1時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マナヴガト</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1時間45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンタルヤ(中心部)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~2時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アランヤ</td><td class="px-5 py-2.5 text-slateink">~140 km</td><td class="px-5 py-2.5 text-slateink">~2時間15分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">セルゲ+キョプリュリュ・カニオン</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にセルゲの劇場と丘上の神殿を見て、その後、峡谷に下りてキョプリュチャイ川のほとりで昼食をとります。途中でオルク橋に立ち寄るのもお忘れなく。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">セルゲ+アスペンドス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まず山の都市セルゲを訪れ、次に平野のアスペンドスへ。ピシディアとパンフィリアを一日で見比べられます。移動時間が長いので、早めに出発してください。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">公共交通機関は限られています。アンタルヤ、マナヴガト、シデから借りたレンタカーか、ラフティングと峡谷のツアーが最も簡単です。ツアー会社のプログラムにセルゲが含まれることも多くあります。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">道は狭く曲がりくねり、オルク橋は一車線なので、慎重に運転してください。夏は海岸が非常に暑くても峡谷と村は涼しいですが、春と秋が最適な季節です。</p></div>
         </div>
@@ -597,6 +618,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -604,7 +629,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

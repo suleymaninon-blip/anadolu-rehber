@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "デイルルザファラン（モル・ハナニョ）修道院", "description": "マルディンのデイルルザファラン（モル・ハナニョ）修道院。1932年まで総主教座が置かれた、現役のシリア正教会の修道院。歴史、建物、見学のマナー。", "url": "https://anatoliaguides.com/ja/deyrulzafaran-manastiri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deyrul_Zafaran_-_Ancient_Syriac_Monastery_-_Outside_Mardin_-_Turkey_-_02_%285789013289%29.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.2995, "longitude": 40.7929}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "デイルルザファランは今も現役の修道院ですか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。シリア正教会の信徒の共同体は、今も礼拝と修道生活のためにこの修道院を使っています。博物館ではなく、生きた修道院です。見学は、修道院が行うガイドツアーで行います。"}}, {"@type": "Question", "name": "なぜ「デイルルザファラン」（サフランの修道院）と呼ばれるのですか。", "acceptedAnswer": {"@type": "Answer", "text": "この名は15世紀から使われています。資料には、壁のモルタルに混ぜたというサフラン、周辺のサフラン畑、石の黄みがかった色など、さまざまな説明があります。正式名はモル・ハナニョ修道院です。"}}, {"@type": "Question", "name": "総主教座はいつここを離れましたか。", "acceptedAnswer": {"@type": "Answer", "text": "シリア正教会の総主教座は1932年に、まずホムスへ、次にダマスカスへ移りました。資料によれば、修道院は12世紀後半から、中断をはさみながら総主教座でした。開始時期は資料によって、1160年代から1293年までと幅があります。"}}, {"@type": "Question", "name": "「太陽の神殿」は本当に神殿だったのですか。", "acceptedAnswer": {"@type": "Answer", "text": "修道院の下の半地下の部屋は「太陽の神殿」と呼ばれますが、そこに太陽神殿やローマの哨所があったことを示す、発掘で確認された証拠はありません。この解釈は、伝承と推測として受け止めるべきです。"}}, {"@type": "Question", "name": "モル・ガブリエル修道院とはどのような関係ですか。", "acceptedAnswer": {"@type": "Answer", "text": "モル・ガブリエル（デイルルムル）はミディヤト近郊、トゥル・アブディンの中心にあり、伝承では397年の創建です。デイルルザファランはマルディン近郊にあり、二つの修道院は、この地域のシリア正教会文化の主な中心とされています。"}}, {"@type": "Question", "name": "入場料はかかりますか。ガイドは必須ですか。", "acceptedAnswer": {"@type": "Answer", "text": "入場は有料で、ガイドツアー代が含まれます。現在の金額は修道院にお尋ねください。見学はガイドツアーで行うため、自由に歩き回れるとは考えないでください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">修道院</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">サフラン色の石の家</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">シリアの伝承によると、ローマ人が砦を去ったあと、モル・シュレムンがこの修道院を創建しました。文献の伝承は創建を493年ごろとし、現存する最古の建築は6世紀初めのものとされています。607年にペルシア人に破壊され、モンゴルやティムールの時代にも被害を受けたと伝えられます。793年にマルディンとクファルトゥタの府主教モル・ハナニョが修復し、修道院は今の正式名をこの人物から得ました。</p>
-        <p class="text-slateink leading-relaxed ">デイルルザファランという名は「サフランの修道院」を意味し、15世紀から使われています。由来には諸説あり、壁のモルタルに混ぜたというサフラン、周辺のサフラン畑、石の黄みがかった色などが挙げられます。12世紀から1932年まで、中断をはさみながら、この修道院はシリア正教会の総主教座でした。1166年には、ここで大ミカエルが総主教に就任しました。1932年に総主教座はまずホムスへ、のちにダマスカスへ移りました。</p>
-        <p class="text-slateink leading-relaxed ">修道院の歴史は、この地域の歴史と切り離せません。19世紀末の襲撃や、第一次世界大戦中にシリア系の人々が受けた虐殺と強制移住（シリア系の人々の記憶ではサイフォ、「剣」）によって、ここは避難所となり、包囲もされました。現在は信徒の共同体がこの遺産を守っており、訪問者は祈りの場への客人です。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">シリアの伝承によると、ローマ人が砦を去ったあと、モル・シュレムンがこの修道院を創建しました。文献の伝承は創建を493年ごろとし、現存する最古の建築は6世紀初めのものとされています。607年にペルシア人に破壊され、モンゴルやティムールの時代にも被害を受けたと伝えられます。793年にマルディンとクファルトゥタの府主教モル・ハナニョが修復し、修道院は今の正式名をこの人物から得ました。</p>
+        <p class="text-slateink leading-relaxed  ">デイルルザファランという名は「サフランの修道院」を意味し、15世紀から使われています。由来には諸説あり、壁のモルタルに混ぜたというサフラン、周辺のサフラン畑、石の黄みがかった色などが挙げられます。12世紀から1932年まで、中断をはさみながら、この修道院はシリア正教会の総主教座でした。1166年には、ここで大ミカエルが総主教に就任しました。1932年に総主教座はまずホムスへ、のちにダマスカスへ移りました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">修道院の歴史は、この地域の歴史と切り離せません。19世紀末の襲撃や、第一次世界大戦中にシリア系の人々が受けた虐殺と強制移住（シリア系の人々の記憶ではサイフォ、「剣」）によって、ここは避難所となり、包囲もされました。現在は信徒の共同体がこの遺産を守っており、訪問者は祈りの場への客人です。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="kurulus" class="filter-btn">創建</button><button type="button" data-val="patrikhane" class="filter-btn">総主教座の時代</button><button type="button" data-val="yakin" class="filter-btn">近年</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kurulus" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">5世紀末〜6世紀初め</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">創建</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="sacred" class="filter-btn">礼拝の場</button><button type="button" data-val="complex" class="filter-btn">修道院の建物</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-kilise" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -306,7 +324,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">現役の修道院の客人になる</h2>
         <p class="text-stone-300 leading-relaxed">デイルルザファランの最も大切な特徴は、過去の遺跡ではないことです。建物は今も信徒の礼拝と修道生活のために使われています。そのため、見学は博物館めぐりというより、共同体の家に客として訪れるようなものです。</p><p class="text-stone-300 leading-relaxed">見学はガイドツアーで行われ、礼拝の場を守ると同時に、建物の意味を伝えてくれます。2026年6月から修道院が禁煙区域とされていること、控えめな服装と静かな声が求められることを忘れないでください。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">シリア語の典礼</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">聖堂での礼拝は今もシリア語（アラム語）で行われ、生きた典礼言語としてこの言語を聞くことができます。</p>
@@ -328,7 +346,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">デイルルザファランに関する学術的・公的な資料と最新ニュースの抜粋です。要約は案内を目的としたものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://origenesdeeuropa.eu/patrimonio/turquia/the-monastery-of-mor-hananyo/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">建物と保存</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">The Monastery of Mor Hananyo</h3>
@@ -433,10 +451,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マルディン（市中心部）</td><td class="px-5 py-2.5 text-slateink">約6〜8 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マルディン空港</td><td class="px-5 py-2.5 text-slateink">約25 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">古代都市ダラ</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ミディヤト</td><td class="px-5 py-2.5 text-slateink">約65 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">モル・ガブリエル修道院</td><td class="px-5 py-2.5 text-slateink">約85 km</td><td class="px-5 py-2.5 text-slateink">約1時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ディヤルバクル</td><td class="px-5 py-2.5 text-slateink">約100 km</td><td class="px-5 py-2.5 text-slateink">約1時間30分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">マルディンとその周辺の1日</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にデイルルザファランを訪れ、午後はマルディン旧市街へ移ります。夕方近くには、カスムイェ・メドレセと大モスク周辺を歩けます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">シリア系の遺産をめぐる旅</h3><p class="text-sm text-slateink mt-2 leading-relaxed">デイルルザファランを、古代都市ダラやミディヤトへ向かう道沿いのモル・ガブリエル修道院と組み合わせ、シリア正教会の遺産をめぐるルートにします。モル・ガブリエルには独自の見学の決まりがあるため、別途お問い合わせください。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">修道院へ直通する定期的な公共交通機関は見つかりませんでした（古いガイドブックには、ないと書かれています）。マルディンからタクシーか、ツアーで行けます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">肩と膝を覆う控えめな服装でお越しください。敷地内は全域で禁煙です。撮影の際はガイドの指示に従い、礼拝中は撮影しないでください。ガイドが説明するルールは、このページの一般的な案内より優先されます。</p></div>
         </div>
@@ -521,6 +539,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -528,7 +550,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

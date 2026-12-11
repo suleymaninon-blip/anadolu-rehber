@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Музей Мевляны", "description": "Путеводитель по музею Мевляны в Конье: Зелёный купол, гробница Руми, семахане и кельи дервишей, орден мевлеви, бесплатный вход, часы работы и дорога.", "url": "https://anatoliaguides.com/ru/mevlana-muzesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mevlana_M%C3%BCzesi_01.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Konya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.8714, "longitude": 32.5047}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли платить за вход в музей Мевляны?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. По данным Министерства культуры и туризма, вход бесплатный для всех посетителей, как турецких, так и иностранных."}}, {"@type": "Question", "name": "Во сколько открывается музей Мевляны?", "acceptedAnswer": {"@type": "Answer", "text": "Музей открыт каждый день; на странице министерства указано время с 08:00 до 17:00. Часы могут меняться в зависимости от сезона, поэтому перед поездкой проверьте их на muze.gov.tr."}}, {"@type": "Question", "name": "Можно ли увидеть церемонию сема в музее?", "acceptedAnswer": {"@type": "Answer", "text": "Внутри музея сема не проводят. Церемонии сема мевлеви проходят в соседнем Культурном центре Мевляны; расписание лучше уточнить заранее."}}, {"@type": "Question", "name": "Что такое Шеб-и Арус и когда его отмечают?", "acceptedAnswer": {"@type": "Answer", "text": "Это памятное событие 17 декабря, в годовщину смерти Руми; поскольку он видел в смерти встречу с Возлюбленным, его называют «брачной ночью». Церемония проходит в рамках нескольких дней декабрьских мероприятий."}}, {"@type": "Question", "name": "Есть ли дресс-код?", "acceptedAnswer": {"@type": "Answer", "text": "Формального дресс-кода нет, но, поскольку гробница — место паломничества, уместна одежда, закрывающая плечи и колени, и тихое поведение."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "На гробницу, зал церемоний и кельи дервишей отведите 1–1,5 часа. Если добавить мечеть Селимие и гробницу Шамса, планируйте полдня."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ОБИТЕЛЬ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">От розового сада до сердца ордена мевлеви</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">История начинается с могилы отца. Учёный Бахауддин Велед из Балха переселился с семьёй в Конью по приглашению сельджукского султана Алаэддина Кейкубада. Когда он умер в 1231 году, его похоронили в розовом саду дворца. Спустя сорок два года, 17 декабря 1273 года, рядом с ним упокоили его сына Джалаладдина, а годом позже над могилами поднялась гробница, построенная архитектором Бедреддином из Тебриза.</p>
-        <p class="text-slateink leading-relaxed ">После смерти Руми его сын Султан Велед превратил собравшихся вокруг отца учеников в суфийский орден. Со временем гробница разрослась в комплекс: караманиды придали ей нынешний рифлёный барабан с облицовкой плиткой, а османы добавили зал церемоний, мечеть, кельи дервишей и кухню. Обитель в Конье стала Аситане — материнским домом сотен обителей мевлеви, раскинувшихся от Балкан до Египта.</p>
-        <p class="text-slateink leading-relaxed ">Когда в 1925 году суфийские обители закрыли, закрылась и эта. На следующий год здесь открыли «Музей древностей Коньи», а в 1954 году его переименовали в Музей Мевляны. Сегодня паломники, молящиеся у кенотафа Руми, путешественники, интересующиеся рукописями, и гости, которых привлекает музыка сема, встречаются в одном дворе.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">История начинается с могилы отца. Учёный Бахауддин Велед из Балха переселился с семьёй в Конью по приглашению сельджукского султана Алаэддина Кейкубада. Когда он умер в 1231 году, его похоронили в розовом саду дворца. Спустя сорок два года, 17 декабря 1273 года, рядом с ним упокоили его сына Джалаладдина, а годом позже над могилами поднялась гробница, построенная архитектором Бедреддином из Тебриза.</p>
+        <p class="text-slateink leading-relaxed  ">После смерти Руми его сын Султан Велед превратил собравшихся вокруг отца учеников в суфийский орден. Со временем гробница разрослась в комплекс: караманиды придали ей нынешний рифлёный барабан с облицовкой плиткой, а османы добавили зал церемоний, мечеть, кельи дервишей и кухню. Обитель в Конье стала Аситане — материнским домом сотен обителей мевлеви, раскинувшихся от Балкан до Египта.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Когда в 1925 году суфийские обители закрыли, закрылась и эта. На следующий год здесь открыли «Музей древностей Коньи», а в 1954 году его переименовали в Музей Мевляны. Сегодня паломники, молящиеся у кенотафа Руми, путешественники, интересующиеся рукописями, и гости, которых привлекает музыка сема, встречаются в одном дворе.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -164,7 +182,7 @@
           <button type="button" data-val="seljuk" class="filter-btn">Сельджуки</button><button type="button" data-val="beylik" class="filter-btn">Бейлики и Османская империя</button><button type="button" data-val="republic" class="filter-btn">Республика</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="seljuk" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1231</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Могила в розовом саду</h3>
@@ -217,7 +235,7 @@
         <button type="button" data-val="turbe" class="filter-btn">Гробница</button><button type="button" data-val="dergah" class="filter-btn">Жизнь обители</button><button type="button" data-val="sema" class="filter-btn">Сема</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yesil-kubbe" data-group="turbe" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.Konya068.jpg?width=1920" data-cap="Зелёный купол (Кубба-и Хадра)" aria-label="Увеличить фото: Зелёный купол (Кубба-и Хадра)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.Konya068.jpg?width=800" alt="Зелёный купол (Кубба-и Хадра)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -284,7 +302,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Вращающаяся вселенная: церемония сема мевлеви</h2>
         <p class="text-stone-300 leading-relaxed">Всемирную известность ордену мевлеви принесли кружащиеся дервиши в белых юбках. Сема выросла из экстатического кружения в жизни самого Руми, но строгую, подчинённую правилам форму обрела в века после него. Церемония, исполняемая под звуки нея, кудума и рабаба, в четырёх частях описывает путь дервиша от себя к Богу и обратно.</p><p class="text-stone-300 leading-relaxed">ЮНЕСКО провозгласило церемонию сема мевлеви шедевром устного и нематериального наследия человечества в 2005 году, а в 2008 году внесло её в Репрезентативный список. Тростниковые флейты, барабаны и рабабы, выставленные в зале церемоний музея, — инструменты этой традиции, а сама церемония живёт в соседнем культурном центре.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Плач тростника</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">«Маснави» начинается с голоса тростниковой флейты, оторванной от тростниковой заводи и оплакивающей разлуку. Поэтому ней — первый и самый символичный инструмент музыки мевлеви.</p>
@@ -304,11 +322,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Учитель любви и терпимости</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Джалаладдин родился в Балхе в 1207 году и ребёнком отправился с отцом в долгий путь, когда приближалась монгольская угроза. К тому времени, когда спустя годы семья поселилась в Конье, он стал уважаемым богословом — пока не встретил странствующего дервиша Шамса из Тебриза.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Шамс научил его любви, лежащей за пределами книг. Когда Шамс исчез, горе Руми излилось в тысячи строк «Дивани Кебир»; спустя годы, по настоянию ученика Хусамеддина Челеби, он начал диктовать «Маснави».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Есть призыв, который народное предание считает голосом Руми: «Приходи, приходи, кто бы ты ни был, приходи снова; даже если ты неверующий, огнепоклонник или идолопоклонник, приходи снова». Учёные отмечают, что этого четверостишия нет в его сочинениях и что его приписывают также Абу Саиду Абу-ль-Хайру, жившему раньше; тем не менее веками оно выражает убеждение, что дверь Руми открыта для всех. Сегодня к его гробнице под зелёным куполом приезжают люди со всех концов света.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Джалаладдин родился в Балхе в 1207 году и ребёнком отправился с отцом в долгий путь, когда приближалась монгольская угроза. К тому времени, когда спустя годы семья поселилась в Конье, он стал уважаемым богословом — пока не встретил странствующего дервиша Шамса из Тебриза.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Шамс научил его любви, лежащей за пределами книг. Когда Шамс исчез, горе Руми излилось в тысячи строк «Дивани Кебир»; спустя годы, по настоянию ученика Хусамеддина Челеби, он начал диктовать «Маснави».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Есть призыв, который народное предание считает голосом Руми: «Приходи, приходи, кто бы ты ни был, приходи снова; даже если ты неверующий, огнепоклонник или идолопоклонник, приходи снова». Учёные отмечают, что этого четверостишия нет в его сочинениях и что его приписывают также Абу Саиду Абу-ль-Хайру, жившему раньше; тем не менее веками оно выражает убеждение, что дверь Руми открыта для всех. Сегодня к его гробнице под зелёным куполом приезжают люди со всех концов света.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_rumi_xq3iga" alt="Мевляна Джалаладдин Руми" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Мевляна Джалаладдин Руми</h3>
@@ -325,7 +344,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка энциклопедических и научных источников и официальных документов об обители Мевляны и ордене мевлеви; несколько из них на турецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://islamansiklopedisi.org.tr/mevlana-kulliyesi" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Архитектура</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mevlânâ Külliyesi</h3>
@@ -430,10 +449,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Холм Аладдина</td><td class="px-5 py-2.5 text-slateink">~1,5 км</td><td class="px-5 py-2.5 text-slateink">~20 мин пешком</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Вокзал Коньи (скоростной поезд)</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Силле</td><td class="px-5 py-2.5 text-slateink">~10 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Коньи</td><td class="px-5 py-2.5 text-slateink">~18 км</td><td class="px-5 py-2.5 text-slateink">~25 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Чатал-Хююк</td><td class="px-5 py-2.5 text-slateink">~50 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Мевляна + сельджукская Конья</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утро проведите в музее и в соседней мечети Селимие. Во второй половине дня пройдите по проспекту Мевляны к холму Аладдина, в Музей плитки медресе Каратай и к медресе Индже Минарели.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Мевляна + Шамс + сема</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После музея посетите расположенные неподалёку мечеть и гробницу Шамса из Тебриза. Если позволяет расписание, завершите день церемонией сема в Культурном центре Мевляны.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">В Конью можно добраться скоростным поездом из Анкары, Стамбула и Карамана, а также автобусом и самолётом. Музей находится в центре города, до него легко доехать на трамвае или городском автобусе либо дойти пешком от холма Аладдина.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Это также место паломничества, поэтому одевайтесь так, чтобы плечи и колени были закрыты, и соблюдайте тишину в гробнице. В декабрьскую неделю памятных мероприятий и по выходным здесь очень многолюдно; для более спокойного визита приходите утром в будний день.</p></div>
         </div>
@@ -518,6 +537,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -525,7 +548,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

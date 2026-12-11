@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Tlos", "description": "Tlos near Fethiye: one of Lycia's oldest cities, with the Tomb of Bellerophon, a stadium, theatre and Ottoman fort. History, ticket prices, hours and how to get there.", "url": "https://anatoliaguides.com/en/tlos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_ruins_Turkey.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.55, "longitude": 29.45}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is the entrance fee for Tlos?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Turkish Museums page it is €3 for foreign visitors and 200 TL for adult Turkish citizens. Children, Turkish citizens over 65 and students of the relevant subjects enter free. Prices can change, so check the official page before you go."}}, {"@type": "Question", "name": "Is the Tomb of Bellerophon really the hero's tomb?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is called that because of the winged-horse relief at its entrance. An inscription gives Hrixttibili and his wife as the owners, and it is dated to the first half of the 5th century BC."}}, {"@type": "Question", "name": "How long does a visit to Tlos take?", "acceptedAnswer": {"@type": "Answer", "text": "Allow about an hour for the theatre, stadium and Roman city centre, and another hour for the acropolis and tombs. Photography and views can stretch it further."}}, {"@type": "Question", "name": "Is the climb to the acropolis difficult?", "acceptedAnswer": {"@type": "Answer", "text": "The way up follows worn steps and steep paths and is a moderate walk. It is not suitable for wheelchairs or pushchairs."}}, {"@type": "Question", "name": "Is the theatre at Tlos open to visitors?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The theatre has been restored using original pieces, and in 2026 a solar-powered lighting system was installed. Some areas may close from time to time while excavation and restoration continue."}}, {"@type": "Question", "name": "When is the best time to visit?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn are the most pleasant. In summer there is little shade on the acropolis, so choose early morning or late afternoon."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A capital on the slopes of the Akdağlar</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Tlos is called Tlawa in Lycian inscriptions and Dalawa in Hittite texts, which means its name was written down before the word Lycian even took shape. Excavations show the settlement goes back even further: research at the stadium area has turned up finds from the Middle Chalcolithic, the beginning of the 5th millennium BC. A continuity of more than 4,000 years makes Tlos one of the longest-lived cities in the region.</p>
-        <p class="text-slateink leading-relaxed ">The city was founded at the northern end of the Xanthos Valley, at a junction of routes linking the coast and the interior. According to Strabo, around 100 BC Tlos was one of the six great cities of the Lycian League with three votes. In Roman times the centre of the city shifted from the acropolis to the plain below; the theatre was enlarged and a new urban fabric grew up around the stadium, baths and agora.</p>
-        <p class="text-slateink leading-relaxed ">Tlos was never entirely abandoned. In Christian times it was a bishopric; in the Ottoman period the local feudal lord Kanlı Ali Ağa built his fort over the old walls on the summit of the acropolis. Today every layer of history can be seen stacked on the same hillside.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Tlos is called Tlawa in Lycian inscriptions and Dalawa in Hittite texts, which means its name was written down before the word Lycian even took shape. Excavations show the settlement goes back even further: research at the stadium area has turned up finds from the Middle Chalcolithic, the beginning of the 5th millennium BC. A continuity of more than 4,000 years makes Tlos one of the longest-lived cities in the region.</p>
+        <p class="text-slateink leading-relaxed  ">The city was founded at the northern end of the Xanthos Valley, at a junction of routes linking the coast and the interior. According to Strabo, around 100 BC Tlos was one of the six great cities of the Lycian League with three votes. In Roman times the centre of the city shifted from the acropolis to the plain below; the theatre was enlarged and a new urban fabric grew up around the stadium, baths and agora.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Tlos was never entirely abandoned. In Christian times it was a bishopric; in the Ottoman period the local feudal lord Kanlı Ali Ağa built his fort over the old walls on the summit of the acropolis. Today every layer of history can be seen stacked on the same hillside.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Early &amp; Lycian</button><button type="button" data-val="roman" class="filter-btn">Hellenistic &amp; Roman</button><button type="button" data-val="late" class="filter-btn">Byzantine &amp; After</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Early 5th millennium BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">First settlers</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="tomb" class="filter-btn">Tombs &amp; Acropolis</button><button type="button" data-val="civic" class="filter-btn">Public Buildings</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bellerophon-mezari" data-group="tomb" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_Bellerophon_grave_5615.jpg?width=1920" data-cap="The Tomb of Bellerophon" aria-label="Enlarge photo: The Tomb of Bellerophon"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_Bellerophon_grave_5615.jpg?width=800" alt="The Tomb of Bellerophon" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           <a href="#m-tiyatro-stadyum" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The city of Bellerophon and Pegasus</h2>
         <p class="text-stone-300 leading-relaxed">In Greek myth the hero Bellerophon, tested by the Lycian king Iobates, kills the fire-breathing Chimera riding the winged horse Pegasus. At Tlos the story is not merely a tale but the city&#39;s identity: its citizens divided themselves into demes named Bellerophon, Iobates and Sarpedon.</p><p class="text-stone-300 leading-relaxed">The myth is carved into stone at the entrance of the temple-fronted rock tomb on the slope of the acropolis. The relief was left unfinished and the rock rough in places, but the movement of the horseman can still be read.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">A legend in stone</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The relief in the tomb&#39;s antechamber shows Bellerophon mounted on Pegasus, fighting the Chimera.</p>
@@ -401,7 +421,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Home of Bellerophon</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Legends tie Tlos to Bellerophon. Riding the winged horse Pegasus, the hero killed the fire-breathing monster Chimera. Then he tried to climb to Olympus. In the story, Zeus sent a gadfly that drove Pegasus wild, and Bellerophon fell.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">For years he wandered lame and blind. He is said to have returned to Lycia, where his trace remains; but the rock tomb shown at Tlos today is not the hero&#39;s grave, only the tomb of someone else that carries a relief of Pegasus.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The best thing about Tlos is that the Roman stadium, the Lycian tombs and the Ottoman fort stand together on the same slope: history here seems to have stopped layering and merged.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Legends tie Tlos to Bellerophon. Riding the winged horse Pegasus, the hero killed the fire-breathing monster Chimera. Then he tried to climb to Olympus. In the story, Zeus sent a gadfly that drove Pegasus wild, and Bellerophon fell.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">For years he wandered lame and blind. He is said to have returned to Lycia, where his trace remains; but the rock tomb shown at Tlos today is not the hero&#39;s grave, only the tomb of someone else that carries a relief of Pegasus.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The best thing about Tlos is that the Roman stadium, the Lycian tombs and the Ottoman fort stand together on the same slope: history here seems to have stopped layering and merged.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -412,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of excavation reports, academic articles and official records on Tlos; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://avesis.akdeniz.edu.tr/yayin/11987421-32f0-4751-8310-c3d1223a837c/excavations-at-the-ancient-city-of-tlos-2005-2017" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation Report</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Excavations at the Ancient City of Tlos (2005–2017)</h3>
@@ -523,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Seydikemer (Kemer)</td><td class="px-5 py-2.5 text-slateink">~17 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye (centre)</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Saklıkent Gorge</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Pinara</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Airport</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 10 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Tlos + Saklıkent Gorge</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Explore the acropolis of Tlos in the cool of the morning, then wade through the cold waters of Saklıkent in the afternoon. The two lie very close to each other.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Tlos + Pinara + Xanthos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">A Lycian day from the north to the south of the Xanthos Valley: the fort and tombs of Tlos, the rock tombs of Pinara, and Xanthos towards evening.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dolmuş minibuses run from Fethiye towards Seydikemer and Yaka, but do not count on regular public transport all the way to the site; your own car or a tour from Fethiye is the easiest option. There is a small car park at the entrance.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The steps up to the acropolis are worn and steep, so wear sturdy shoes. Shade is scarce, so choose early hours in summer. Because excavations are ongoing, some areas may be closed from time to time.</p></div>
         </div>
@@ -611,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -618,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

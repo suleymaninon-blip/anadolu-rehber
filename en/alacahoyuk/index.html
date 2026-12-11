@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Alacahöyük", "description": "Alacahöyük near Alaca, Çorum: the Hittite Sphinx Gate, the Hattian royal tombs, excavation history, the museum, visiting hours and tips for combining it with Hattusa.", "url": "https://anatoliaguides.com/en/alacahoyuk/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sphinx_Gate%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Çorum", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.2333, "longitude": 34.6833}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are the sphinxes at Alacahöyük original?", "acceptedAnswer": {"@type": "Answer", "text": "No. The sphinxes at the gate and most of the reliefs are replicas; the originals are displayed in the Museum of Anatolian Civilizations in Ankara."}}, {"@type": "Question", "name": "Do the royal tombs at Alacahöyük belong to the Hittites?", "acceptedAnswer": {"@type": "Answer", "text": "No. The royal tombs belong to the Hattian people, who lived centuries before the Hittites, and date to the second half of the 3rd millennium BCE. The Hittites kept the mound later as a sacred city."}}, {"@type": "Question", "name": "How far is Alacahöyük from Hattusa?", "acceptedAnswer": {"@type": "Answer", "text": "About 35 kilometres, roughly 40 minutes by car. The two sites are usually visited on the same day or on two consecutive days."}}, {"@type": "Question", "name": "What is in the Alacahöyük Museum?", "acceptedAnswer": {"@type": "Answer", "text": "The museum displays Chalcolithic, Early Bronze Age, Hittite and Phrygian finds from the mound. The most valuable gold and silver pieces are in Ankara."}}, {"@type": "Question", "name": "How long does a visit to Alacahöyük take?", "acceptedAnswer": {"@type": "Answer", "text": "Allow 1.5–2 hours for the site and the museum. If you are combining it with Hattusa, plan on most of a day."}}, {"@type": "Question", "name": "Can you see the sun discs at Alacahöyük?", "acceptedAnswer": {"@type": "Answer", "text": "The original sun discs are in the Museum of Anatolian Civilizations in Ankara, not at Alacahöyük. At the site you can see the remains of the tombs, and a replica of a grave in the Çorum Museum."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">One mound, four cultures</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Alacahöyük lies about 45 kilometres southwest of Çorum, inside the village of the same name in the district of Alaca. According to the Ministry of Culture and Tourism the mound contains four cultural layers: the Chalcolithic (4000–3000 BCE), the Early Bronze Age (3000–2000 BCE), the Hittite period (about 1800–1200 BCE) and a Phrygian settlement after about 750 BCE.</p>
-        <p class="text-slateink leading-relaxed ">In the Early Bronze Age tombs filled with gold, silver and bronze objects were built here; the Hittites later kept the mound as a sacred city and temple-palace centre. The sphinx gate and reliefs at the entrance are the most impressive remains of that Hittite phase. Most scholars link the city with Arinna, the city of the Hittite sun goddess, but this is not certain.</p>
-        <p class="text-slateink leading-relaxed ">The British traveller Hamilton brought the mound to scholarly attention in 1835, and in 1907 Theodor Makridi carried out a short excavation for the Istanbul Museums. The first systematic excavation was begun in 1935, at Atatürk&#39;s wish, by Remzi Oğuz Arık and Hamit Zübeyr Koşay for the Turkish Historical Society; it continued with Koşay and Mahmut Akok until 1983 and was resumed in later years under Aykut Çınaroğlu.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Alacahöyük lies about 45 kilometres southwest of Çorum, inside the village of the same name in the district of Alaca. According to the Ministry of Culture and Tourism the mound contains four cultural layers: the Chalcolithic (4000–3000 BCE), the Early Bronze Age (3000–2000 BCE), the Hittite period (about 1800–1200 BCE) and a Phrygian settlement after about 750 BCE.</p>
+        <p class="text-slateink leading-relaxed  ">In the Early Bronze Age tombs filled with gold, silver and bronze objects were built here; the Hittites later kept the mound as a sacred city and temple-palace centre. The sphinx gate and reliefs at the entrance are the most impressive remains of that Hittite phase. Most scholars link the city with Arinna, the city of the Hittite sun goddess, but this is not certain.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The British traveller Hamilton brought the mound to scholarly attention in 1835, and in 1907 Theodor Makridi carried out a short excavation for the Istanbul Museums. The first systematic excavation was begun in 1935, at Atatürk&#39;s wish, by Remzi Oğuz Arık and Hamit Zübeyr Koşay for the Turkish Historical Society; it continued with Koşay and Mahmut Akok until 1983 and was resumed in later years under Aykut Çınaroğlu.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="erken" class="filter-btn">Prehistory and Bronze Age</button><button type="button" data-val="hitit" class="filter-btn">The Hittite Age</button><button type="button" data-val="sonrasi" class="filter-btn">Afterwards and Discovery</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="erken" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">4000–3000 BCE</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">A Chalcolithic settlement</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="kapi" class="filter-btn">Gate and Reliefs</button><button type="button" data-val="mezar" class="filter-btn">Royal Tombs</button><button type="button" data-val="muze" class="filter-btn">Museum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sfenksli-kapi" data-group="kapi" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2825533882333%29.jpg?width=1920" data-cap="The Sphinx Gate" aria-label="Enlarge photo: The Sphinx Gate"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2825533882333%29.jpg?width=800" alt="The Sphinx Gate" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           <a href="#m-muze" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The Hattian royal tombs and the sun discs</h2>
         <p class="text-stone-300 leading-relaxed">Alacahöyük&#39;s most famous finds come from royal tombs of the Hattian people, who lived centuries before the Hittites. For their time these tombs hold the richest grave goods in central Anatolia.</p><p class="text-stone-300 leading-relaxed">Only adult men and women lie in the tombs, all facing the same direction. Since the identities of those buried are unknown, calling them royal tombs is an inference; still, the richness of the offerings suggests that these people belonged to an elite dynasty.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Adults only</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">There are no children or babies in the tombs; the burials share the same orientation, which points to a carefully ordered burial tradition.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Gate of the Sphinxes</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anyone who wanted to enter Alacahöyük first had to pass the gaze of two stone sphinxes. The people of the city believed the gate was a boundary: the boundary between the sacred place and the world. The sphinxes were more than guards; they were an unseen sentry watching over the gate of the gods.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Beneath the mound lie tombs from long before the gate. Only adults rest in them, all facing the same way. Beside them were placed sun discs, stag and bull figures, and objects of gold and silver. Who they were is not known.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Those bronze sun discs and ritual standards waited under the earth for thousands of years. Today one of them has become an emblem of Ankara. The owners of the tombs and the secrets of the gate still do not speak; the sphinxes keep silent.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anyone who wanted to enter Alacahöyük first had to pass the gaze of two stone sphinxes. The people of the city believed the gate was a boundary: the boundary between the sacred place and the world. The sphinxes were more than guards; they were an unseen sentry watching over the gate of the gods.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Beneath the mound lie tombs from long before the gate. Only adults rest in them, all facing the same way. Beside them were placed sun discs, stag and bull figures, and objects of gold and silver. Who they were is not known.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Those bronze sun discs and ritual standards waited under the earth for thousands of years. Today one of them has become an emblem of Ankara. The owners of the tombs and the secrets of the gate still do not speak; the sphinxes keep silent.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Hamit Zübeyr Koşay</h3>
@@ -422,7 +443,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">This page draws on Ministry of Culture and Tourism documents, Turkish Historical Society publications and academic articles.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.ktb.gov.tr/EN-114132/alacahoyuk.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Overview</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Alacahöyük</h3>
@@ -533,10 +554,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alaca town centre</td><td class="px-5 py-2.5 text-slateink">~17 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Hattusa (Boğazkale)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çorum city centre</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~200 km</td><td class="px-5 py-2.5 text-slateink">~2 h 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara Esenboğa Airport</td><td class="px-5 py-2.5 text-slateink">~210 km</td><td class="px-5 py-2.5 text-slateink">~2 h 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">The Hittite Triangle: Alacahöyük + Hattusa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at Alacahöyük, seeing the Sphinx Gate and the royal tombs, then continue to Hattusa in the afternoon for the Lion Gate and Yazılıkaya. You can stay overnight in Sungurlu.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day in Çorum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">First see the replica of an Alacahöyük grave and other finds in the Çorum Museum, then continue to Alacahöyük. On the way back you can explore Çorum&#39;s historic bazaar.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">From Çorum or Sungurlu you can take a minibus towards Alaca and finish the last stretch by taxi; services are infrequent. To see Alacahöyük and Hattusa in a single day, a private car or a day tour is the most comfortable option.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The mound is high and windy; bring a hat and water in summer and dress in layers in spring and autumn. The sphinxes and reliefs at the entrance are replicas; to see the originals, stop at the Museum of Anatolian Civilizations in Ankara.</p></div>
         </div>
@@ -621,6 +642,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -628,7 +653,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

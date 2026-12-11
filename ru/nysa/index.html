@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Ниса", "description": "Путеводитель по Нисе на Меандре: карийский город по обе стороны долины близ Султанхисара — библиотека, театр, геронтикон, Страбон, цены на билеты, часы работы и транспорт.", "url": "https://anatoliaguides.com/ru/nysa/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_gerontikon_%28Council_House_of_the_Elders%29%2C_originally_built_during_the_Hellenistic_and_adapted_as_an_odeon_in_the_2nd_century_AD%2C_the_capacity_was_700%2C_Nysa_on_the_Meander%2C_Turkey_%2820678728039%29.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.9, "longitude": 28.147}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится античный город Ниса?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Султанхисар провинции Айдын, на склоне примерно в 3 км к северу от центра района. До центра Айдына около 40 км, до Назилли около 20 км."}}, {"@type": "Question", "name": "Сколько стоит вход и действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Граждане Турции (взрослые) платят 200 TL, иностранные посетители — 3 € (5 € с 1 апреля 2027 года). MüzeKart действует; граждане Турции младше 18 и старше 65 лет проходят бесплатно."}}, {"@type": "Question", "name": "Каковы часы работы Нисы?", "acceptedAnswer": {"@type": "Answer", "text": "Открыто ежедневно, примерно с 09:00 до 19:00 летом и с 08:30 до 17:00 зимой (касса закрывается немного раньше). Источники указывают разные даты сезонного перехода, поэтому перед поездкой проверьте muze.gov.tr."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Нисы?", "acceptedAnswer": {"@type": "Answer", "text": "Для осмотра библиотеки, театра, геронтикона, агоры и мостового сооружения достаточно 2–2,5 часов. Если вы хотите добавить Ахараку, запланируйте полдня."}}, {"@type": "Question", "name": "Что делал Страбон в Нисе?", "acceptedAnswer": {"@type": "Answer", "text": "Географ Страбон из Амасии в молодости учился в Нисе и пишет, что посещал лекции Аристодема. В «Географии» он описывает город как «двойной»."}}, {"@type": "Question", "name": "Продолжаются ли раскопки?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Раскопки продолжаются под руководством Дирекции раскопок Нисы Университета Анкары; группа под руководством проф. Сердара Хакана Эзтанера работает на улице с колоннадой и вокруг библиотеки."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город, две половины которого соединяет мост</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Страбон описывает Нису как «диполис», двойной город: ущелье, прорезанное паводковым потоком, делит его надвое, мост соединяет два берега, а в другой части ущелья стоит стадион со скрытым под ним каналом для пропуска паводковых вод. Основание города переплетено с легендами. Страбон сообщает, что три брата — Атимбр, Атимбрад и Гидрел — основали каждый по городу своего имени, а Нису позднее основали жившие там люди; сами нисейцы считали истинным основателем Атимбра.</p>
-        <p class="text-slateink leading-relaxed ">Построенный на месте Атимбры, поселения, связанного со святилищем Плутона и Коры в Ахараке, город связывается с Антиохом надписью 281/280 года до н. э., тогда как название Ниса и её бронзовая монета появляются в начале II века до н. э. При Риме он стал известен как «город образования и культуры»: с гимнасием, библиотекой, геронтиконом и театром он был одним из ведущих центров долины Меандра. Страбон пишет, что учился здесь в молодости и посещал все лекции Аристодема.</p>
-        <p class="text-slateink leading-relaxed ">Ортогональная уличная сетка была приспособлена к склону, с кварталами примерно 58,8 × 115 метров, то есть 200 × 400 римских футов. При Риме город рос, обзаводясь улицами с колоннадами, форумом и базиликой; к VI веку его старые общественные здания выходили из употребления. Первый план был составлен по раскопкам начала XX века, а сегодня раскопки Университета Анкары шаг за шагом прочитывают город.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Страбон описывает Нису как «диполис», двойной город: ущелье, прорезанное паводковым потоком, делит его надвое, мост соединяет два берега, а в другой части ущелья стоит стадион со скрытым под ним каналом для пропуска паводковых вод. Основание города переплетено с легендами. Страбон сообщает, что три брата — Атимбр, Атимбрад и Гидрел — основали каждый по городу своего имени, а Нису позднее основали жившие там люди; сами нисейцы считали истинным основателем Атимбра.</p>
+        <p class="text-slateink leading-relaxed  ">Построенный на месте Атимбры, поселения, связанного со святилищем Плутона и Коры в Ахараке, город связывается с Антиохом надписью 281/280 года до н. э., тогда как название Ниса и её бронзовая монета появляются в начале II века до н. э. При Риме он стал известен как «город образования и культуры»: с гимнасием, библиотекой, геронтиконом и театром он был одним из ведущих центров долины Меандра. Страбон пишет, что учился здесь в молодости и посещал все лекции Аристодема.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Ортогональная уличная сетка была приспособлена к склону, с кварталами примерно 58,8 × 115 метров, то есть 200 × 400 римских футов. При Риме город рос, обзаводясь улицами с колоннадами, форумом и базиликой; к VI веку его старые общественные здания выходили из употребления. Первый план был составлен по раскопкам начала XX века, а сегодня раскопки Университета Анкары шаг за шагом прочитывают город.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Рим</button><button type="button" data-val="late" class="filter-btn">Поздняя античность</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">281/280 до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Атимбрийцы и Антиох</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="learning" class="filter-btn">Образование и культура</button><button type="button" data-val="civic" class="filter-btn">Гражданские здания</button><button type="button" data-val="show" class="filter-btn">Зрелища и инженерия</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kutuphane" data-group="learning" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-kutuphane" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Долина, описанная Страбоном: город, спланированный вокруг русла паводкового потока</h2>
         <p class="text-stone-300 leading-relaxed">Чтобы понять Нису, нужно прежде всего взглянуть на местность: два холма на склоне, русло паводкового потока между ними и мосты через него. Места, о которых пишет Страбон, в основном соответствуют тому, по чему ходят посетители сегодня; на одном из двух холмов рядом с театром стоял гимнасий, на другом — агора и геронтикон. Планировка города также была приспособлена к рельефу: ортогональная уличная сетка вписана в склон, а театр повёрнут примерно на шесть градусов относительно сетки, следуя уклону.</p><p class="text-stone-300 leading-relaxed">Поэтому Нису понимаешь, ходя пешком, а не осматривая один памятник. Маршрут от библиотеки к гимнасию, от агоры к театру и далее к мосту через ручей показывает, как древний город заключал сделку с природой.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">200 × 400 римских футов</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Кварталы были размечены примерно 58,8 × 115 метров, в пропорции 1:2; главная улица восток — запад (улица 1) имеет колоннаду, а в восточной части обрамлена основаниями статуй.</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город Меандра</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Ниса была основана на склоне над долиной извилистой реки Меандр (Маиандрос). Слово «меандр», означающее изгиб, происходит от названия этой реки и сегодня используется во многих языках.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Главной особенностью города было русло паводкового потока, разделявшее его надвое. Страбон упоминает мост, соединявший два берега, и стадион со скрытым под ним каналом для пропуска паводковых вод. Эти решения причисляют к выдающимся достижениям античной инженерии.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно древнему преданию, из трёх братьев по имени Атимбр, Атимбрад и Гидрел город основал Атимбр, и нисейцы никогда этого не забывали. Географ Страбон описывает город, по которому ходил и в котором учился в молодости, и называет этот город, раскинувшийся по двум сторонам долины, «двойным».</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Ниса была основана на склоне над долиной извилистой реки Меандр (Маиандрос). Слово «меандр», означающее изгиб, происходит от названия этой реки и сегодня используется во многих языках.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Главной особенностью города было русло паводкового потока, разделявшее его надвое. Страбон упоминает мост, соединявший два берега, и стадион со скрытым под ним каналом для пропуска паводковых вод. Эти решения причисляют к выдающимся достижениям античной инженерии.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Согласно древнему преданию, из трёх братьев по имени Атимбр, Атимбрад и Гидрел город основал Атимбр, и нисейцы никогда этого не забывали. Географ Страбон описывает город, по которому ходил и в котором учился в молодости, и называет этот город, раскинувшийся по двум сторонам долины, «двойным».</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_strabon_on92x8" alt="Страбон" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Страбон</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных документов, статьи руководителя раскопок и античного текста о Нисе; большинство — на турецком или английском языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/lycus/article/1219100" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Статья руководителя раскопок</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Büyük Menderes Vadisinin Çift Yakalı Kenti: Nysa ad Maeandrum (A Dipolis on the Meander)</h3>
@@ -541,10 +562,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Султанхисара</td><td class="px-5 py-2.5 text-slateink">~3 км</td><td class="px-5 py-2.5 text-slateink">~5 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Назилли</td><td class="px-5 py-2.5 text-slateink">~20 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Айдына</td><td class="px-5 py-2.5 text-slateink">~40 км</td><td class="px-5 py-2.5 text-slateink">~35 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Афродисиас</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Денизли / Памуккале</td><td class="px-5 py-2.5 text-slateink">~105 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~150 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 45 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ниса + Ахарака (Плутонион)</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Сначала осмотрите Нису, затем продолжите путь к святилищу Плутона и Коры в Ахараке и дороге некрополя. Это хорошее дополнение для понимания эллинистических корней Нисы.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ниса + Афродисиас</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утро проведите у библиотеки и театра Нисы, а во второй половине дня отправляйтесь через Назилли в Афродисиас. За один день можно сравнить два великих римских города долины Меандра.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Автобусы и маршрутки с автовокзала Айдына и из Назилли идут в центр Султанхисара; оттуда до памятника можно доехать на такси или дойти пешком. Если вы приедете на машине, можно воспользоваться парковкой.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом склон сильно нагревается, поэтому приходите утром или ближе к вечеру и берите воду и шляпу. Для ступеней и каменистой почвы надевайте крепкую обувь; после дождя камни скользкие.</p></div>
         </div>
@@ -629,6 +650,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -636,7 +661,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

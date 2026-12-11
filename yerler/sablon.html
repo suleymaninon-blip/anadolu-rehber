@@ -32,6 +32,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{{ jsonld | safe }}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -97,11 +114,12 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">{{ c.story.eyebrow }}</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">{{ c.story.title }}</h2>
-        {% for p in c.story.paragraphs %}<p class="text-slateink leading-relaxed {{ 'text-base sm:text-lg' if loop.first }}">{{ p }}</p>
+        {% for p in c.story.paragraphs %}<p class="text-slateink leading-relaxed {{ 'text-base sm:text-lg' if loop.first }} {{ 'm-ek' if loop.index > 2 }}">{{ p }}</p>
         {% endfor %}
+        {% if c.story.paragraphs|length > 2 %}<button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">{{ ui.readMore }} ↓</button>{% endif %}
       </div>
       <div class="lg:col-span-5 space-y-5">
         {% if c.story.quote %}<blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -133,7 +151,7 @@
           {% for g in c.timeline.groups %}<button type="button" data-val="{{ g.id }}" class="filter-btn">{{ g.label }}</button>{% endfor %}
         </div>{% endif %}
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {% for t in c.timeline['items'] %}<article data-group="{{ t.group }}" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">{{ t.period }}</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">{{ t.title }}</h3>
@@ -156,7 +174,7 @@
         {% for g in c.monuments.categories %}<button type="button" data-val="{{ g.id }}" class="filter-btn">{{ g.label }}</button>{% endfor %}
       </div>{% endif %}
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       {% for m in c.monuments['items'] %}<article id="m-{{ m.id }}" data-group="{{ m.category }}" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         {% if mon_photos.get(m.id) %}<button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="{{ mon_photos[m.id].full }}" data-cap="{{ m.title }}" aria-label="{{ ui.enlarge }}: {{ m.title }}"><img src="{{ mon_photos[m.id].sm }}" alt="{{ m.title }}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>{% endif %}
         <div class="p-6 flex-1 flex flex-col">
@@ -201,7 +219,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative {{ 'm-kisa' if c.walk.stops|length > 4 }}">
         {% for s in c.walk.stops %}<li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="{{ loop.index0 }}">
           {% if not loop.last %}<span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>{% endif %}
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">{{ loop.index }}</span>
@@ -213,6 +231,8 @@
           {% if s.monument %}<a href="#m-{{ s.monument }}" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">{{ ui.wSee }} →</a>{% endif %}
         </li>{% endfor %}
       </ol>
+      {% if c.walk.stops|length > 4 %}<button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">{{ ui.wMore | replace('{n}', c.walk.stops|length|string) }}</button>{% endif %}
+      </div>
     </div>
   </section>{% endif %}
 
@@ -224,7 +244,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">{{ c.feature.title }}</h2>
         {% for p in c.feature.paragraphs %}<p class="text-stone-300 leading-relaxed">{{ p }}</p>{% endfor %}
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         {% for h in c.feature.highlights %}<div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">{{ '%02d' % loop.index }}</span><h3 class="font-semibold text-white">{{ h.title }}</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">{{ h.text }}</p>
@@ -238,11 +258,12 @@
       {% if c.legend %}<div class="{{ 'lg:col-span-7' if c.people else 'lg:col-span-12 max-w-3xl' }}">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">{{ ui.legend }}</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">{{ c.legend.title }}</h2>
-        {% for p in c.legend.text.split('\n\n') %}<p class="font-editorial text-xl leading-relaxed text-slateink mb-4">{{ p }}</p>{% endfor %}
+        {% set lp = c.legend.text.split('\n\n') %}<div class="m-devam m-kapali">{% for p in lp %}<p class="font-editorial text-xl leading-relaxed text-slateink mb-4 {{ 'm-ek' if loop.index > 1 }}">{{ p }}</p>{% endfor %}
+        {% if lp|length > 1 %}<button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">{{ ui.readMore }} ↓</button>{% endif %}</div>
       </div>{% endif %}
       {% if c.people %}<div class="{{ 'lg:col-span-5' if c.legend else 'lg:col-span-12' }}">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">{{ ui.people }}</span>
-        <div class="mt-4 grid gap-4 {{ '' if c.legend else 'sm:grid-cols-2 lg:grid-cols-4' }}">
+        <div class="m-kaydir mt-4 grid gap-4 {{ '' if c.legend else 'sm:grid-cols-2 lg:grid-cols-4' }}">
           {% for p in c.people %}<div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             {% if p.photo %}<img src="{{ p.photo }}" alt="{{ p.name }}" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />{% endif %}
             <div><h3 class="font-display font-bold text-obsidian">{{ p.name }}</h3>
@@ -259,7 +280,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">{{ ui.sources }}</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">{{ ui.sourcesTitle }}</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">{{ c.sources.intro }}</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {% for s in c.sources['items'] %}<a href="{{ s.url }}" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">{{ s.category }}</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">{{ s.title }}</h3>
@@ -332,10 +353,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">{{ ui.from }}</th><th class="text-left px-5 py-2 font-medium">{{ ui.distance }}</th><th class="text-left px-5 py-2 font-medium">{{ ui.time }}</th></tr></thead>
             <tbody>{% for d in c.visit.distances %}<tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">{{ d['from'] }}</td><td class="px-5 py-2.5 text-slateink">{{ d.km }}</td><td class="px-5 py-2.5 text-slateink">{{ d.time }}</td></tr>{% endfor %}</tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           {% for r in c.visit.routes %}<div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">{{ r.title }}</h3><p class="text-sm text-slateink mt-2 leading-relaxed">{{ r.text }}</p></div>{% endfor %}
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">{{ ui.transport }}</h3><p class="text-sm text-slateink mt-2 leading-relaxed">{{ c.visit.transport }}</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">{{ ui.tips }}</h3><p class="text-sm text-slateink mt-2 leading-relaxed">{{ c.visit.tips }}</p></div>
         </div>
@@ -396,6 +417,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   {% if walk_geo %}<script src="/assets/gezi-harita.js" defer></script>{% endif %}
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -403,7 +428,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

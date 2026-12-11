@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Myra and the Church of St Nicholas", "description": "Myra's Lycian rock tombs and Roman theatre and the Church of St Nicholas, the real Santa Claus, in Demre: history, separate tickets, fees, hours and transport.", "url": "https://anatoliaguides.com/en/myra-demre/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra_theatre.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.25, "longitude": 29.98}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are Myra and the Church of St Nicholas in the same place?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Myra site (rock tombs and theatre) is north of Demre, while the church is in the town centre. They are about 2 km apart and ticketed separately."}}, {"@type": "Question", "name": "How much are the tickets? Is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "For foreign visitors, Myra costs €13 and the Church of St Nicholas €17 (€15 and €19 from 1 April 2027). Turkish citizens can enter both with a MüzeKart, and the Museum Pass The Mediterranean is valid."}}, {"@type": "Question", "name": "Did Santa Claus really live in Demre?", "acceptedAnswer": {"@type": "Answer", "text": "St Nicholas, who inspired the Santa Claus tradition, was bishop of Myra in the 4th century and died here. Most stories about him are legend, but his link with Myra is accepted as historical."}}, {"@type": "Question", "name": "Is the saint's tomb still in the church?", "acceptedAnswer": {"@type": "Answer", "text": "You can see the sarcophagus regarded as his tomb, but his bones were taken to Italy by sailors from Bari in 1087 and are now in Bari."}}, {"@type": "Question", "name": "How long does it take to see Demre?", "acceptedAnswer": {"@type": "Answer", "text": "Half a day is enough for Myra and the church. Add Andriake and the Museum of Lycian Civilizations and plan a full day."}}, {"@type": "Question", "name": "Can you climb up to the rock tombs?", "acceptedAnswer": {"@type": "Answer", "text": "No. The tombs are protected and climbing is forbidden. The best views are from the upper rows of the theatre and from the visitor path."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A bishop&#39;s city at the heart of Lycia</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Myra grew up on the edge of the fertile plain of the Demre river, a few kilometres inland. Most of the tombs carved into its cliffs date to the 5th–4th centuries BC, showing that the city was a wealthy centre under local dynasts in the Classical period. In the Lycian League formed under Roman protection, Myra was one of the six great cities with three votes each.</p>
-        <p class="text-slateink leading-relaxed ">Under Rome, the harbour of Andriake made Myra an important stop on Mediterranean trade routes. The emperor Hadrian built a vast granary there, and according to Acts, Paul changed ships at Myra on his way to Rome. The theatre, rebuilt after the great earthquake of AD 141, is the largest in the region. In the 5th century Theodosius II made Myra the capital of Lycia.</p>
-        <p class="text-slateink leading-relaxed ">What made Myra famous worldwide, though, was Nicholas, the city&#39;s bishop in the 4th century. Stories of his secret gifts to the poor and to children grew over the centuries into Europe&#39;s Santa Claus tradition. The church over his tomb became a place of pilgrimage until Italian sailors carried his bones off to Bari in 1087. Because silt from the Demre river has buried much of the city under metres of earth, its excavation director calls Myra &#39;the Pompeii of Anatolia&#39;.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Myra grew up on the edge of the fertile plain of the Demre river, a few kilometres inland. Most of the tombs carved into its cliffs date to the 5th–4th centuries BC, showing that the city was a wealthy centre under local dynasts in the Classical period. In the Lycian League formed under Roman protection, Myra was one of the six great cities with three votes each.</p>
+        <p class="text-slateink leading-relaxed  ">Under Rome, the harbour of Andriake made Myra an important stop on Mediterranean trade routes. The emperor Hadrian built a vast granary there, and according to Acts, Paul changed ships at Myra on his way to Rome. The theatre, rebuilt after the great earthquake of AD 141, is the largest in the region. In the 5th century Theodosius II made Myra the capital of Lycia.</p>
+        <p class="text-slateink leading-relaxed  m-ek">What made Myra famous worldwide, though, was Nicholas, the city&#39;s bishop in the 4th century. Stories of his secret gifts to the poor and to children grew over the centuries into Europe&#39;s Santa Claus tradition. The church over his tomb became a place of pilgrimage until Italian sailors carried his bones off to Bari in 1087. Because silt from the Demre river has buried much of the city under metres of earth, its excavation director calls Myra &#39;the Pompeii of Anatolia&#39;.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="lycian" class="filter-btn">Lycian</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="modern" class="filter-btn">Modern</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lycian" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">5th–4th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The rock tombs</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="city" class="filter-btn">Myra Site</button><button type="button" data-val="church" class="filter-btn">St Nicholas</button><button type="button" data-val="harbour" class="filter-btn">Andriake</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="city" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Demre_Myra_06.JPG?width=1920" data-cap="Theatre of Myra" aria-label="Enlarge photo: Theatre of Myra"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Demre_Myra_06.JPG?width=800" alt="Theatre of Myra" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           <a href="#m-andriake" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">From the bishop of Myra to Santa Claus</h2>
         <p class="text-stone-300 leading-relaxed">Historians admit that hard facts about Nicholas are scarce, but there is broad agreement that he served as bishop of Myra in the 4th century and died here. After his death his tomb drew sailors and pilgrims, and the miracles told of him spread from Byzantium to Russia and on to Western Europe.</p><p class="text-stone-300 leading-relaxed">In the best-known story, Nicholas secretly left bags of gold by night at the home of three young women who had no dowry. The kindly figure who brings gifts in secret became Sinterklaas in the Netherlands and, from there, Santa Claus in America. The church in Demre still welcomes visitors who come every 6 December to honour the saint.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Bones bound for Bari</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">In 1087 sailors from Bari opened the tomb and took the bones to Italy; they are kept today in the Basilica of San Nicola in Bari.</p>
@@ -405,11 +425,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Miracle of Father Christmas</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Nicholas&#39;s most famous miracle happened at sea. Sailors on a ship about to founder in a storm cried out, &#39;Call on Nicholas!&#39; At that very moment Nicholas came running down to the shore; the sea grew calm and everyone was saved.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">During a great famine, a ship laden with wheat put into the harbour. Nicholas asked the captain for grain for the people and told him, &#39;You will find your cargo complete when you reach Alexandria.&#39; The captain gave the wheat, and indeed found his load undiminished.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">After his death Nicholas was declared a saint. The people of Myra believed his spirit never left their city; the story of the old man who brings gifts, whom we know as Santa Claus, begins here.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Nicholas&#39;s most famous miracle happened at sea. Sailors on a ship about to founder in a storm cried out, &#39;Call on Nicholas!&#39; At that very moment Nicholas came running down to the shore; the sea grew calm and everyone was saved.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">During a great famine, a ship laden with wheat put into the harbour. Nicholas asked the captain for grain for the people and told him, &#39;You will find your cargo complete when you reach Alexandria.&#39; The captain gave the wheat, and indeed found his load undiminished.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">After his death Nicholas was declared a saint. The people of Myra believed his spirit never left their city; the story of the old man who brings gifts, whom we know as Santa Claus, begins here.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_nikolaos_etspex" alt="St Nicholas" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">St Nicholas</h3>
@@ -426,7 +447,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official records, excavation publications and ancient texts on Myra, Andriake and the Church of St Nicholas.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5408" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient Cities of Lycian Civilization</h3>
@@ -537,10 +558,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Demre (church to Myra)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Andriake / Çayağzı</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Üçağız (Kekova)</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kaş</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Antalya</td><td class="px-5 py-2.5 text-slateink">~145 km</td><td class="px-5 py-2.5 text-slateink">~2 h 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Airport</td><td class="px-5 py-2.5 text-slateink">~155 km</td><td class="px-5 py-2.5 text-slateink">~2 h 40 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A Demre day: Myra + Church + Andriake</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit Myra&#39;s theatre and rock tombs at opening time, then move on to the Church of St Nicholas in town. In the afternoon tour the Museum of Lycian Civilizations at Andriake and relax on Çayağzı beach.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Myra + Kekova</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Myra and the church in the morning, then drive to Üçağız. Finish the day on the Lycian coast with a boat trip past the Sunken City and Simena (Kaleköy).</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Buses from Antalya&#39;s main bus station towards Kaş or Fethiye stop in Demre; the trip takes about 3 hours. From central Demre you can walk to the church, walk or take a taxi to Myra, and catch a minibus to Andriake.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is little shade at Myra in summer; go early in the morning or late afternoon. The church gets very crowded at midday when tour buses arrive; visit at opening time and remember that it is a place of worship.</p></div>
         </div>
@@ -625,6 +646,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -632,7 +657,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

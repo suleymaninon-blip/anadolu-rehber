@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Bergama (Pergamon)", "description": "Pergamon akropolü rehberi: dik tiyatro, Zeus Sunağı, Trajan Tapınağı ve Kızıl Avlu; Attalos krallarının başkentinin tarihi, giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/bergama/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pergamon_Acropolis.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.1317, "longitude": 27.184}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bergama Akropolü nerede?", "acceptedAnswer": {"@type": "Answer", "text": "İzmir'in Bergama ilçesinde, ilçe merkezinin hemen kuzeyindeki tepededir. İzmir'den yaklaşık 1,5 saat, Ayvalık'tan yaklaşık 50 dakika uzaklıktadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Yabancı ziyaretçiler için bilet 15 €, T.C. vatandaşları için 200 TL'dir; T.C. vatandaşları MüzeKart ile girebilir. Teleferik ayrı ücretlidir ve MüzeKart geçmez."}}, {"@type": "Question", "name": "Akropole teleferikle mi çıkmak gerekir?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Teleferik kolay ve manzaralı bir seçenektir, ama tepeye çıkan yoldan araçla ya da taksiyle üst otoparka kadar gidebilirsiniz."}}, {"@type": "Question", "name": "Bergama Sunağı nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Sunağın frizleri ve yeniden kurulan cephesi Berlin'deki Pergamonmuseum'dadır; akropolde yalnızca temeli görülür. Berlin'deki müzenin sunak salonu 4 Haziran 2027'de yeniden açılacak."}}, {"@type": "Question", "name": "Asklepion akropolle aynı yerde mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Asklepion, kentin güneybatısında, akropolden birkaç kilometre uzakta ayrı biletli bir ören yeridir. İkisini aynı günde gezmek kolaydır."}}, {"@type": "Question", "name": "Bergama'yı gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Akropol için en az 2 saat ayırın. Asklepion, Kızıl Avlu ve Bergama Müzesi'ni de görmek isterseniz tam bir gün planlayın."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Bir hazineden doğan krallık</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Pergamon&#39;un yükselişi bir emanetle başladı. İskender&#39;in generallerinden Lysimakhos, savaş hazinesini bu sarp tepedeki kaleye koymuş ve korumasını Philetairos adlı bir subaya bırakmıştı. MÖ 281&#39;de Lysimakhos ölünce Philetairos hazineyi elinde tuttu ve kendi hanedanının temelini attı; yeğeni ve halefleri Attalos adıyla anılan bu soy, bir buçuk yüzyıl boyunca Batı Anadolu&#39;nun en güçlü krallığını yönetti.</p>
-        <p class="text-slateink leading-relaxed ">I. Attalos, Anadolu&#39;yu yağmalayan Galatları yenince kral unvanını aldı; oğlu II. Eumenes ise kenti bir vitrine dönüştürdü. Tepenin yamaçlarına yelpaze gibi dizilen teraslara tiyatro, sunak, kütüphane, saraylar ve gymnasionlar yerleştirildi. Amaç açıktı: Pergamon, Atina&#39;nın kültür mirasının yeni bekçisi olarak görünmek istiyordu.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 133&#39;te son kral III. Attalos, ölürken krallığını vasiyetle Roma&#39;ya bıraktı. Roma döneminde kent tepeden ovaya doğru genişledi; Trajan Tapınağı akropolün tepesine, Kızıl Avlu ise aşağı kente yükseldi ve Asklepion ünlü bir şifa merkezine dönüştü. Bizans döneminde küçülen yerleşim surlar ardına çekildi; 14. yüzyılda Karesioğulları&#39;nın, ardından Osmanlıların eline geçen Bergama bugün antik kentin eteklerinde yaşamaya devam ediyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Pergamon&#39;un yükselişi bir emanetle başladı. İskender&#39;in generallerinden Lysimakhos, savaş hazinesini bu sarp tepedeki kaleye koymuş ve korumasını Philetairos adlı bir subaya bırakmıştı. MÖ 281&#39;de Lysimakhos ölünce Philetairos hazineyi elinde tuttu ve kendi hanedanının temelini attı; yeğeni ve halefleri Attalos adıyla anılan bu soy, bir buçuk yüzyıl boyunca Batı Anadolu&#39;nun en güçlü krallığını yönetti.</p>
+        <p class="text-slateink leading-relaxed  ">I. Attalos, Anadolu&#39;yu yağmalayan Galatları yenince kral unvanını aldı; oğlu II. Eumenes ise kenti bir vitrine dönüştürdü. Tepenin yamaçlarına yelpaze gibi dizilen teraslara tiyatro, sunak, kütüphane, saraylar ve gymnasionlar yerleştirildi. Amaç açıktı: Pergamon, Atina&#39;nın kültür mirasının yeni bekçisi olarak görünmek istiyordu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">MÖ 133&#39;te son kral III. Attalos, ölürken krallığını vasiyetle Roma&#39;ya bıraktı. Roma döneminde kent tepeden ovaya doğru genişledi; Trajan Tapınağı akropolün tepesine, Kızıl Avlu ise aşağı kente yükseldi ve Asklepion ünlü bir şifa merkezine dönüştü. Bizans döneminde küçülen yerleşim surlar ardına çekildi; 14. yüzyılda Karesioğulları&#39;nın, ardından Osmanlıların eline geçen Bergama bugün antik kentin eteklerinde yaşamaya devam ediyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Helenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="later" class="filter-btn">Bizans &amp; Türk</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 281</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Philetairos hazineyi elinde tutar</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="lower" class="filter-btn">Aşağı Kent</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Theatre_of_Pergamon.jpg?width=1920" data-cap="Akropol Tiyatrosu" aria-label="Fotoğrafı büyüt: Akropol Tiyatrosu"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Theatre_of_Pergamon.jpg?width=800" alt="Akropol Tiyatrosu" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Parşömenin kenti: Pergamon kütüphanesi</h2>
         <p class="text-stone-300 leading-relaxed">Attalos kralları güçlerini yalnızca ordularla değil, kitaplarla da göstermek istediler. II. Eumenes&#39;in akropolde kurduğu kütüphane, İskenderiye&#39;den sonra Helenistik dünyanın en büyüklerinden biri oldu; kente filologlar, gramerciler ve sanatçılar çekildi. Krallar bilginleri saraylarına davet ediyor, Atina&#39;nın düşünürlerine bağışlar yapıyor, eski heykellerin kopyalarını toplatıyordu.</p><p class="text-stone-300 leading-relaxed">Romalı yazar Plinius&#39;un Varro&#39;ya dayanarak aktardığı bir rivayete göre, Pergamon&#39;la yarışmaktan çekinen Mısır kralları papirüs ihracatını yasaklayınca Pergamonlular yazı için hayvan derisini işlemenin yollarını geliştirdiler. Hikâyenin ne kadarının doğru olduğu tartışmalıdır, ama Avrupa dillerindeki &#39;parşömen&#39; sözcüğü bugün hâlâ kentin adını taşır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Charta pergamena</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Latince &#39;Pergamon kâğıdı&#39; anlamına gelen bu ad, İngilizce parchment ve Almanca Pergament sözcüklerinin kökenidir.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Telephos ve Pergamon&#39;un Yükselişi</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Efsaneye göre Pergamon&#39;un soyu, Herakles&#39;in oğlu Telephos&#39;a dayanır. Annesi Auge, Athena&#39;nın rahibesiydi; yasak bir aşkın meyvesi olan bebek doğar doğmaz dağlara bırakıldı. Onu bir dişi geyik emzirdi, çobanlar büyüttü.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Telephos büyüyünce kökenini öğrenmek için Delfi kâhinine danıştı. Kâhin onu denizin ötesine, Mysia&#39;ya gönderdi. Orada Kral Teuthras&#39;ın yanında annesini buldu, kralın güvenini kazandı ve sonunda Mysialıların kralı oldu; kehanet Bergama topraklarında gerçekleşti. Attalos kralları kendilerini Telephos&#39;un torunları sayar, hikâyesini Zeus Sunağı&#39;nın iç frizine işletirlerdi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Roma döneminde ise Bergama&#39;nın asıl efsanesi tıpla yazıldı. Tanrı Asklepios&#39;a adanan şifa merkezinde hastalar kutsal rüyalar görür, kutsal sularda yıkanır, müzikle dinlenirdi. Bergamalı hekim Galenos bu ortamda yetişti; kaleme aldığı tıp eserleri yaklaşık bin dört yüz yıl boyunca hekimlere yol gösterdi.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Efsaneye göre Pergamon&#39;un soyu, Herakles&#39;in oğlu Telephos&#39;a dayanır. Annesi Auge, Athena&#39;nın rahibesiydi; yasak bir aşkın meyvesi olan bebek doğar doğmaz dağlara bırakıldı. Onu bir dişi geyik emzirdi, çobanlar büyüttü.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Telephos büyüyünce kökenini öğrenmek için Delfi kâhinine danıştı. Kâhin onu denizin ötesine, Mysia&#39;ya gönderdi. Orada Kral Teuthras&#39;ın yanında annesini buldu, kralın güvenini kazandı ve sonunda Mysialıların kralı oldu; kehanet Bergama topraklarında gerçekleşti. Attalos kralları kendilerini Telephos&#39;un torunları sayar, hikâyesini Zeus Sunağı&#39;nın iç frizine işletirlerdi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Roma döneminde ise Bergama&#39;nın asıl efsanesi tıpla yazıldı. Tanrı Asklepios&#39;a adanan şifa merkezinde hastalar kutsal rüyalar görür, kutsal sularda yıkanır, müzikle dinlenirdi. Bergamalı hekim Galenos bu ortamda yetişti; kaleme aldığı tıp eserleri yaklaşık bin dört yüz yıl boyunca hekimlere yol gösterdi.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_galenos_hs6p5q" alt="Galenos" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Galenos</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Pergamon üzerine resmî kayıtlar, kazı yayınları ve antik metinlerden bir seçki; yayınların bir kısmı İngilizce ya da Almancadır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1457" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Pergamon and its Multi-Layered Cultural Landscape</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bergama merkezi (teleferik istasyonu)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Asklepion</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dikili</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ayvalık</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir merkez (Konak)</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Havalimanı</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 40 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Akropol + Kızıl Avlu + Bergama Müzesi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah serinliğinde teleferikle akropole çıkın, tiyatroyu ve sunak terasını gezip yürüyerek ya da teleferikle inin. Öğleden sonra Kızıl Avlu&#39;yu, eski Bergama çarşısını ve buluntuların sergilendiği Bergama Müzesi&#39;ni ziyaret edin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Akropol + Asklepion</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Akropolden sonra kentin öbür ucundaki Asklepion&#39;a geçerek antik çağın ünlü şifa merkezini görün. Akşamüstü Ayvalık ya da Dikili&#39;ye geçip günü kıyıda tamamlayabilirsiniz.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">İzmir Otogarı&#39;ndan Bergama&#39;ya düzenli otobüsler kalkar; yolculuk yaklaşık 2 saat sürer. Bergama otogarı kent dışındadır; merkeze servis ya da dolmuşla, oradan teleferik istasyonuna yürüyerek ya da taksiyle ulaşılır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Tepede gölge azdır ve rüzgâr serttir; yazın açılışta gidin, su, şapka ve kaymayan ayakkabı alın. Tiyatronun basamakları çok diktir; aşağı inerken dikkatli olun.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "メヴラーナ博物館", "description": "コンヤのメヴラーナ博物館を紹介。緑のドーム、ルーミーの廟、セマーハーネ、修行僧の個室、メヴレヴィー教団の歴史、無料入場、開館時間とアクセス。", "url": "https://anatoliaguides.com/ja/mevlana-muzesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mevlana_M%C3%BCzesi_01.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Konya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.8714, "longitude": 32.5047}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "メヴラーナ博物館の入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。文化観光省によると、トルコ人も外国人も、すべての来館者は入場無料です。"}}, {"@type": "Question", "name": "メヴラーナ博物館は何時に開きますか。", "acceptedAnswer": {"@type": "Answer", "text": "博物館は毎日開館しており、省のページでは8:00〜17:00とされています。時期によって変わることがあるため、お出かけ前に muze.gov.tr でご確認ください。"}}, {"@type": "Question", "name": "博物館でセマー儀礼を見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "セマーは博物館の中では行われません。メヴレヴィーのセマー儀礼は隣のメヴラーナ文化センターで開かれるため、事前に日程をご確認ください。"}}, {"@type": "Question", "name": "シェブ・イ・アルスとは何ですか。いつ行われますか。", "acceptedAnswer": {"@type": "Answer", "text": "ルーミーの命日である12月17日に行われる記念行事です。ルーミーが死を愛する方との再会と考えたことから、「結婚の夜」と呼ばれます。儀礼は、12月の数日間にわたる行事とあわせて行われます。"}}, {"@type": "Question", "name": "服装の決まりはありますか。", "acceptedAnswer": {"@type": "Answer", "text": "正式な服装規定は示されていませんが、廟は巡礼の場所でもあるため、肩と膝を覆う服装と、静かな振る舞いが望ましいです。"}}, {"@type": "Question", "name": "見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "廟、儀礼の間、修行僧の個室に1〜1.5時間を見込んでください。セリミエ・モスクとシャムスの廟も含めるなら、半日ほど考えておくとよいでしょう。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">修道場の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">バラ園から、メヴレヴィー教団の中心へ</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">物語は、一人の父の墓から始まります。バルフ出身の学者バハーエッディーン・ヴェレドは、セルジューク朝のスルタン、アラエッディーン・カイクバードの招きで家族とともにコンヤに移り住みました。1231年に亡くなると、宮殿のバラ園に埋葬されます。42年後の1273年12月17日、息子のジャラールッディーンがその傍らに葬られ、翌年には建築家タブリーズのベドレッディーンによる廟が墓の上に建てられました。</p>
-        <p class="text-slateink leading-relaxed ">ルーミーの死後、息子のスルタン・ヴェレドが、父のもとに集まった弟子たちをスーフィー教団としてまとめました。廟は時代とともに複合施設へと広がります。カラマン侯国は廟に現在の溝彫りのあるタイル張りの円筒部を与え、オスマン朝は儀礼の間、モスク、修行僧の個室、厨房を加えました。コンヤの修道場は「アスターネ」、すなわちバルカン半島からエジプトまで広がる数百のメヴレヴィー修道場の総本山となりました。</p>
-        <p class="text-slateink leading-relaxed ">1925年にスーフィー修道場が閉鎖されると、ここも閉じられました。翌年に「コンヤ古美術博物館」となり、1954年にメヴラーナ博物館と改称されました。今日、ルーミーの棺の前で祈る巡礼者、写本に関心をもつ旅行者、セマーの音楽にひかれて訪れる人々が、同じ中庭で出会っています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">物語は、一人の父の墓から始まります。バルフ出身の学者バハーエッディーン・ヴェレドは、セルジューク朝のスルタン、アラエッディーン・カイクバードの招きで家族とともにコンヤに移り住みました。1231年に亡くなると、宮殿のバラ園に埋葬されます。42年後の1273年12月17日、息子のジャラールッディーンがその傍らに葬られ、翌年には建築家タブリーズのベドレッディーンによる廟が墓の上に建てられました。</p>
+        <p class="text-slateink leading-relaxed  ">ルーミーの死後、息子のスルタン・ヴェレドが、父のもとに集まった弟子たちをスーフィー教団としてまとめました。廟は時代とともに複合施設へと広がります。カラマン侯国は廟に現在の溝彫りのあるタイル張りの円筒部を与え、オスマン朝は儀礼の間、モスク、修行僧の個室、厨房を加えました。コンヤの修道場は「アスターネ」、すなわちバルカン半島からエジプトまで広がる数百のメヴレヴィー修道場の総本山となりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">1925年にスーフィー修道場が閉鎖されると、ここも閉じられました。翌年に「コンヤ古美術博物館」となり、1954年にメヴラーナ博物館と改称されました。今日、ルーミーの棺の前で祈る巡礼者、写本に関心をもつ旅行者、セマーの音楽にひかれて訪れる人々が、同じ中庭で出会っています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -164,7 +182,7 @@
           <button type="button" data-val="seljuk" class="filter-btn">セルジューク朝</button><button type="button" data-val="beylik" class="filter-btn">侯国・オスマン朝</button><button type="button" data-val="republic" class="filter-btn">共和国</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="seljuk" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1231</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">バラ園の墓</h3>
@@ -217,7 +235,7 @@
         <button type="button" data-val="turbe" class="filter-btn">廟</button><button type="button" data-val="dergah" class="filter-btn">修道場の暮らし</button><button type="button" data-val="sema" class="filter-btn">セマー</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yesil-kubbe" data-group="turbe" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.Konya068.jpg?width=1920" data-cap="緑のドーム（クッベ・イ・ハドラー）" aria-label="写真を拡大: 緑のドーム（クッベ・イ・ハドラー）"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.Konya068.jpg?width=800" alt="緑のドーム（クッベ・イ・ハドラー）" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -284,7 +302,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">回り続ける宇宙：メヴレヴィーのセマー儀礼</h2>
         <p class="text-stone-300 leading-relaxed">メヴレヴィー教団を世界に知らしめたのは、白い衣をひるがえして旋回する修行僧たちです。セマーはルーミー自身の生涯にあった恍惚の旋回から生まれ、その後の何世紀かをかけて、規則に基づく正式な形になりました。ネイ、クドゥム、レバーブの演奏にあわせて行われ、修行僧が自己から神へと向かい、また戻ってくる旅を四つの部分で表します。</p><p class="text-stone-300 leading-relaxed">ユネスコは2005年にメヴレヴィーのセマー儀礼を「人類の口承及び無形遺産の傑作」と宣言し、2008年に代表一覧表に記載しました。博物館の儀礼の間に展示された葦笛、太鼓、レバーブはこの伝統の楽器であり、儀礼そのものは隣の文化センターで受け継がれています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">葦笛の嘆き</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">『マスナヴィー』は、葦の茂みから引き離され、別離を嘆く葦笛の声で始まります。そのためネイは、メヴレヴィー音楽で最初に挙げられる、最も象徴的な楽器です。</p>
@@ -304,11 +322,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">愛と寛容の師</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">1207年にバルフで生まれたジャラールッディーンは、モンゴルの脅威が迫るなか、幼くして父とともに長い旅に出ました。数年後に一家がコンヤに落ち着いたとき、彼はすでに尊敬される宗教学者になっており、そこで放浪の修行僧タブリーズのシャムスと出会います。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">シャムスは、書物の外にある愛を教えました。シャムスが姿を消すと、ルーミーの悲しみは『ディーワーネ・ケビール』の数千の詩句となってあふれ出しました。数年後には弟子フサームッディーン・チェレビーに促され、『マスナヴィー』を口述しはじめます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">民間では、次の呼びかけがルーミーの声として知られています。「来なさい、来なさい、あなたが誰であろうと、もう一度来なさい。たとえ不信者でも、拝火教徒でも、偶像崇拝者でも、もう一度来なさい。」学者たちは、この四行詩がルーミーの作品には見当たらず、彼より前に生きたアブー・サイード・アブルハイルのものともされると指摘しています。それでも何世紀ものあいだ、この詩はルーミーの門が誰にでも開かれているという信念を表してきました。今日も世界中から人々が、緑のドームの廟を訪れています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">1207年にバルフで生まれたジャラールッディーンは、モンゴルの脅威が迫るなか、幼くして父とともに長い旅に出ました。数年後に一家がコンヤに落ち着いたとき、彼はすでに尊敬される宗教学者になっており、そこで放浪の修行僧タブリーズのシャムスと出会います。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">シャムスは、書物の外にある愛を教えました。シャムスが姿を消すと、ルーミーの悲しみは『ディーワーネ・ケビール』の数千の詩句となってあふれ出しました。数年後には弟子フサームッディーン・チェレビーに促され、『マスナヴィー』を口述しはじめます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">民間では、次の呼びかけがルーミーの声として知られています。「来なさい、来なさい、あなたが誰であろうと、もう一度来なさい。たとえ不信者でも、拝火教徒でも、偶像崇拝者でも、もう一度来なさい。」学者たちは、この四行詩がルーミーの作品には見当たらず、彼より前に生きたアブー・サイード・アブルハイルのものともされると指摘しています。それでも何世紀ものあいだ、この詩はルーミーの門が誰にでも開かれているという信念を表してきました。今日も世界中から人々が、緑のドームの廟を訪れています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_rumi_xq3iga" alt="メヴラーナ・ジャラールッディーン・ルーミー" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">メヴラーナ・ジャラールッディーン・ルーミー</h3>
@@ -325,7 +344,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">メヴラーナ修道場とメヴレヴィー教団に関する百科事典、学術文献、公的記録の抜粋です。多くはトルコ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://islamansiklopedisi.org.tr/mevlana-kulliyesi" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">建築</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mevlânâ Külliyesi</h3>
@@ -430,10 +449,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アラエッディン丘</td><td class="px-5 py-2.5 text-slateink">約1.5 km</td><td class="px-5 py-2.5 text-slateink">徒歩約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">コンヤ駅（高速鉄道）</td><td class="px-5 py-2.5 text-slateink">約5 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">スィッレ (Sille)</td><td class="px-5 py-2.5 text-slateink">約10 km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">コンヤ空港</td><td class="px-5 py-2.5 text-slateink">約18 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">チャタルホユック</td><td class="px-5 py-2.5 text-slateink">約50 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">メヴラーナ＋セルジューク朝のコンヤ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前は博物館と隣のセリミエ・モスクで過ごします。午後はメヴラーナ通りを歩いて、アラエッディン丘、カラタイ神学校（タイル博物館）、インジェ・ミナーレ神学校を訪れます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">メヴラーナ＋シャムス＋セマー</h3><p class="text-sm text-slateink mt-2 leading-relaxed">博物館のあとは、近くにあるタブリーズのシャムスのモスクと廟を訪れます。日程が合えば、メヴラーナ文化センターでのセマー儀礼で一日を締めくくります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">コンヤへは、アンカラ、イスタンブール、カラマンからの高速鉄道のほか、バスや飛行機でも行けます。博物館は市の中心にあり、トラムや市バス、またはアラエッディン丘から徒歩で簡単に行けます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ここは巡礼の地でもあるため、肩と膝を覆う服装で、廟の中では静かにお過ごしください。12月の記念週間と週末はとても混雑します。落ち着いて見学するなら、平日の午前がおすすめです。</p></div>
         </div>
@@ -518,6 +537,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -525,7 +548,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

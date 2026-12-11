@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Сарды", "description": "Путеводитель по Сардам: лидийская столица, золото Креза, храм Артемиды, гимнасий и крупнейшая синагога древнего мира; актуальные цены, часы работы и транспорт.", "url": "https://anatoliaguides.com/ru/sardes/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_%2816391012853%29.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Manisa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.48, "longitude": 28.05}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находятся Сарды?", "acceptedAnswer": {"@type": "Answer", "text": "В квартале Сарт района Салихли провинции Маниса, рядом с шоссе Измир – Анкара. До Салихли около 10 минут, до Измира около 1 часа 15 минут."}}, {"@type": "Question", "name": "Сколько стоит вход и действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Да, MüzeKart действует. Взрослый билет для граждан Турции стоит 200 TL; иностранные посетители платят 3 € (5 € с 1 апреля 2027 года)."}}, {"@type": "Question", "name": "Правда ли, что первые монеты чеканили в Сардах?", "acceptedAnswer": {"@type": "Answer", "text": "Первые монеты были отчеканены в Лидии из электра в конце VII или начале VI века до н. э., а Сарды были столицей этого царства. Монеты из чистого золота и серебра приписывают правлению Креза, а очистительные мастерские Сард — древнейшее свидетельство этого процесса."}}, {"@type": "Question", "name": "Входят ли Сарды в Список всемирного наследия ЮНЕСКО?", "acceptedAnswer": {"@type": "Answer", "text": "Да. В 2025 году они были внесены в Список всемирного наследия ЮНЕСКО как «Сарды и лидийские курганы Бинтепе»."}}, {"@type": "Question", "name": "Сколько времени занимает посещение?", "acceptedAnswer": {"@type": "Answer", "text": "Для гимнасия, синагоги и храма Артемиды достаточно 2–3 часов. Если хотите увидеть и курганы Бинтепе, отведите полдня."}}, {"@type": "Question", "name": "Входят ли Сарды в число Семи церквей?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сарды — одна из семи церквей Азии, к которым обращена Книга Откровения в Новом Завете. Небольшая византийская часовня в углу храма Артемиды — один из следов этой эпохи."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Столица золота и денег</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Сарды выросли у подножия отвесного акрополя, где Пактол (нынешний Сарт-Чайы) стекает с Бозьдага на равнину Гедиза. В VII и VI веках до н. э. город был столицей лидийских царей — Гигеса, Алиатта и Креза, — правивших государством от побережья Эгейского моря до реки Галис. Золото-самородок, которое несёт Пактол, принесло городу славу самого богатого места древнего мира.</p>
-        <p class="text-slateink leading-relaxed ">Это богатство лидийцы пустили в оборот благодаря новому изобретению: монетам, стоимость которых гарантировалась государственным клеймом. Первые монеты чеканили из электра — природного сплава золота и серебра; монеты из чистого золота и серебра приписывают царствованию Креза. Мастерские, найденные за городскими стенами, дают древнейшее в мире свидетельство разделения электра на золото и серебро.</p>
-        <p class="text-slateink leading-relaxed ">Когда персидский царь Кир около 547/546 г. до н. э. взял город, Лидийское царство пало, но Сарды сохранили значение как резиденция персидской сатрапии и западный конец Царской дороги. В эллинистический период был возведён колоссальный храм Артемиды; после великого землетрясения 17 г. н. э. римский город, отстроенный при помощи императора Тиберия, получил мраморные бани и синагогу. Один из семи храмов, упомянутых в Книге Откровения, Сарды продолжали существовать как епископская кафедра в византийское время.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Сарды выросли у подножия отвесного акрополя, где Пактол (нынешний Сарт-Чайы) стекает с Бозьдага на равнину Гедиза. В VII и VI веках до н. э. город был столицей лидийских царей — Гигеса, Алиатта и Креза, — правивших государством от побережья Эгейского моря до реки Галис. Золото-самородок, которое несёт Пактол, принесло городу славу самого богатого места древнего мира.</p>
+        <p class="text-slateink leading-relaxed  ">Это богатство лидийцы пустили в оборот благодаря новому изобретению: монетам, стоимость которых гарантировалась государственным клеймом. Первые монеты чеканили из электра — природного сплава золота и серебра; монеты из чистого золота и серебра приписывают царствованию Креза. Мастерские, найденные за городскими стенами, дают древнейшее в мире свидетельство разделения электра на золото и серебро.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Когда персидский царь Кир около 547/546 г. до н. э. взял город, Лидийское царство пало, но Сарды сохранили значение как резиденция персидской сатрапии и западный конец Царской дороги. В эллинистический период был возведён колоссальный храм Артемиды; после великого землетрясения 17 г. н. э. римский город, отстроенный при помощи императора Тиберия, получил мраморные бани и синагогу. Один из семи храмов, упомянутых в Книге Откровения, Сарды продолжали существовать как епископская кафедра в византийское время.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="lydian" class="filter-btn">Лидийский период</button><button type="button" data-val="persian" class="filter-btn">Персидский и эллинистический периоды</button><button type="button" data-val="roman" class="filter-btn">Римский и византийский периоды</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lydian" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">VII век до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Возвышение Лидии</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилище</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="lydian" class="filter-btn">Лидийское наследие</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-artemis" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Artemis_Sardis_Turkey4.jpg?width=1920" data-cap="Храм Артемиды" aria-label="Увеличить фото: Храм Артемиды"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Artemis_Sardis_Turkey4.jpg?width=800" alt="Храм Артемиды" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -379,6 +397,8 @@
           <a href="#m-artemis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (5)</button>
+      </div>
     </div>
   </section>
 
@@ -390,7 +410,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Город, где родились деньги</h2>
         <p class="text-stone-300 leading-relaxed">По словам Геродота, лидийцы первыми стали чеканить и использовать монеты из золота и серебра. Золотой песок, сносимый Пактолом с горы, в природе встречался вперемешку с серебром в виде электра. Лидийские цари отливали этот металл в клеймёные слитки фиксированного веса, создав первую монету, стоимость которой обеспечивалась государством.</p><p class="text-stone-300 leading-relaxed">При Крезе был сделан следующий шаг: электр стали очищать до чистого золота и чистого серебра, и монеты чеканили из двух отдельных металлов. Очистительные печи, найденные Гарвард-Корнельской экспедицией рядом с Пактолом, хранят следы этой технологии. Выражение «богат, как Крез» — память о богатстве, которое текло из этих мастерских.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Электр</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Природный сплав золота и серебра, который несёт Пактол; первые лидийские монеты чеканили из этого бледно-жёлтого металла, и на них был оттиск львиной головы.</p>
@@ -410,11 +430,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Царь, чьё прикосновение обращало всё в золото</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Мидас, царь Фригии, оказал добро Силену, старому наставнику бога Диониса. В благодарность бог пообещал исполнить одно его желание. Не раздумывая, Мидас сказал: «Пусть всё, к чему я прикоснусь, превратится в золото».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Сначала это казалось чудесным, пока он не захотел есть. Хлеб превращался в золото, вода превращалась в золото. В более поздних версиях сказания даже любимая дочь превратилась в золото, когда он её обнял. Рыдая, Мидас умолял Диониса о помощи, и бог велел ему омыться в истоке Пактола, реки, что течёт мимо Сард. Едва царь вошёл в воду, он освободился от проклятия, а золотое прикосновение перешло в реку. Этим рассказом в древности объясняли золото в песках Пактола.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Мидас был реальным царём: его отождествляют с фригийским правителем, которого ассирийские источники называют «Мита». Но настоящее золото Лидии происходило не из легенды, а из золотого песка, который Пактол нёс с Бозьдага.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Мидас, царь Фригии, оказал добро Силену, старому наставнику бога Диониса. В благодарность бог пообещал исполнить одно его желание. Не раздумывая, Мидас сказал: «Пусть всё, к чему я прикоснусь, превратится в золото».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Сначала это казалось чудесным, пока он не захотел есть. Хлеб превращался в золото, вода превращалась в золото. В более поздних версиях сказания даже любимая дочь превратилась в золото, когда он её обнял. Рыдая, Мидас умолял Диониса о помощи, и бог велел ему омыться в истоке Пактола, реки, что течёт мимо Сард. Едва царь вошёл в воду, он освободился от проклятия, а золотое прикосновение перешло в реку. Этим рассказом в древности объясняли золото в песках Пактола.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Мидас был реальным царём: его отождествляют с фригийским правителем, которого ассирийские источники называют «Мита». Но настоящее золото Лидии происходило не из легенды, а из золотого песка, который Пактол нёс с Бозьдага.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Крез</h3>
@@ -431,7 +452,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка документов ЮНЕСКО, публикаций о раскопках, музейных материалов и античных текстов о Сардах.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1731/documents/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Всемирное наследие</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sardis and the Lydian Tumuli of Bin Tepe</h3>
@@ -536,10 +557,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Салихли</td><td class="px-5 py-2.5 text-slateink">~9 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Курганы Бинтепе</td><td class="px-5 py-2.5 text-slateink">~10 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Алашехир (Филадельфия)</td><td class="px-5 py-2.5 text-slateink">~40 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Манисы</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира (Конак)</td><td class="px-5 py-2.5 text-slateink">~90 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~105 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 20 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Сарды + Бинтепе</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утро проведите в гимнасии, синагоге и храме Артемиды. После обеда пересеките Гедиз и отправьтесь к курганам Бинтепе у озера Мармара, включая крупнейший — курган Алиатта.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Сарды + Кула + Алашехир</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из Сард поезжайте на восток, в вулканический геопарк Кула и город Кула, известный османскими домами. На обратном пути остановитесь у остатков церкви св. Иоанна в Филадельфии (Алашехир), ещё одной из Семи церквей.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Региональные поезда от станции Измир-Басмане в сторону Алашехира и Ушака останавливаются на станции Сарт, в пешей доступности от памятника. Автобусы и маршрутки между Измиром и Салихли тоже проходят через Сарт по шоссе.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">В полдень летом очень жарко, поэтому планируйте визит на утро или поздний вечер. Акрополь и красноватые склоны за храмом Артемиды лучше всего выглядят в предвечернем свете.</p></div>
         </div>
@@ -624,6 +645,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -631,7 +656,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

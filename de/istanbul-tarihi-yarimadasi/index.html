@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Historische Halbinsel Istanbul", "description": "Die historischen Stätten Istanbuls: Hagia Sophia, Blaue Moschee, Topkapı-Palast, Zisterne, Süleymaniye und Landmauern – mit Tickets und Tipps.", "url": "https://anatoliaguides.com/de/istanbul-tarihi-yarimadasi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_Mars_2013.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.0082, "longitude": 28.9784}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist die Historische Halbinsel ein Museum mit einem einzigen Ticket?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Das von der UNESCO als „Historische Stätten Istanbuls“ geschützte Gebiet besteht aus vielen Bauten, die von verschiedenen Stellen verwaltet werden. Topkapı-Palast, Hagia Sophia und Zisterne haben jeweils eigene Tickets; Moscheen und Mauern sind kostenlos."}}, {"@type": "Question", "name": "Muss ich für den Eintritt in die Hagia Sophia bezahlen?", "acceptedAnswer": {"@type": "Answer", "text": "Die Hagia Sophia ist eine aktive Moschee. Seit 2024 nutzen ausländische Besucher einen separaten Eingang und zahlen 25 € für die oberen Emporen. Türkische Staatsbürger können den Gebetsraum kostenlos betreten und zahlen denselben Preis, wenn sie die Emporen besichtigen möchten."}}, {"@type": "Question", "name": "An welchem Tag ist der Topkapı-Palast geschlossen?", "acceptedAnswer": {"@type": "Answer", "text": "Der Topkapı-Palast ist dienstags sowie am Neujahrstag und am ersten Tag des Ramadanfestes geschlossen. Die Kasse ist von 09:00 bis 17:00 Uhr geöffnet."}}, {"@type": "Question", "name": "Gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Die MüzeKart wird für den Harem und die Hagia Eirene des Topkapı nicht akzeptiert; für den Hauptpalast fragen Sie bitte an der Kasse nach. Die Emporen der Hagia Sophia und die Zisterne sind keine Museen des Ministeriums, daher gelten andere Regeln; erkundigen Sie sich vor dem Besuch."}}, {"@type": "Question", "name": "Was sollte ich beim Besuch von Moscheen beachten?", "acceptedAnswer": {"@type": "Answer", "text": "Zu den Gebetszeiten ruhen die Besichtigungen, meiden Sie also besonders den Freitagmittag. Schultern und Knie müssen bedeckt sein, Frauen sollten ihr Haar bedecken, und die Schuhe werden an der Tür ausgezogen."}}, {"@type": "Question", "name": "Wie viele Tage brauche ich?", "acceptedAnswer": {"@type": "Answer", "text": "Planen Sie einen vollen Tag für Topkapı, Hagia Sophia, Blaue Moschee und Zisterne und einen zweiten für die Süleymaniye und die Landmauern. Ein dritter Tag für Chora, Zeyrek und den Großen Basar lohnt sich sehr."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DER STADTTEIL</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Sieben Hügel, sechzehn Jahrhunderte Hauptstadt</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Der Überlieferung nach gründeten Siedler aus Megara Byzantion im 7. Jahrhundert v. Chr. an der Serailspitze. Das Schicksal der Stadt wendete sich, als der römische Kaiser Konstantin I. sie zu seiner neuen Hauptstadt erwählte und sie im Jahr 330 n. Chr. als Konstantinopel einweihte. In den folgenden tausend und mehr Jahren erhielt sie als politisches und religiöses Herz des Oströmischen Reiches Bauwerke von der Hagia Sophia bis zu den Landmauern.</p>
-        <p class="text-slateink leading-relaxed ">Als Mehmed II. die Stadt 1453 einnahm, wurde Istanbul Hauptstadt des Osmanischen Reiches. Mehmed ließ auf dem Hügel den Topkapı-Palast errichten; im 16. Jahrhundert zeichnete der Architekt Sinan mit der Süleymaniye die Silhouette neu, und im frühen 17. Jahrhundert erhob sich die Sultan-Ahmed-Moschee unmittelbar gegenüber der Hagia Sophia. Byzantinische und osmanische Schichten leben hier nebeneinander, oft sogar ineinander.</p>
-        <p class="text-slateink leading-relaxed ">1985 schrieb die UNESCO das Gebiet in vier Teilen in die Welterbeliste ein: den Archäologischen Park Sultanahmet, das Viertel Süleymaniye, Zeyrek und den Streifen entlang der Landmauern. Diese Seite behandelt sechs Höhepunkte, doch der eigentliche Zauber der Halbinsel zeigt sich erst, wenn man durch die Basare, Karawansereien und Viertel zwischen ihnen geht.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Der Überlieferung nach gründeten Siedler aus Megara Byzantion im 7. Jahrhundert v. Chr. an der Serailspitze. Das Schicksal der Stadt wendete sich, als der römische Kaiser Konstantin I. sie zu seiner neuen Hauptstadt erwählte und sie im Jahr 330 n. Chr. als Konstantinopel einweihte. In den folgenden tausend und mehr Jahren erhielt sie als politisches und religiöses Herz des Oströmischen Reiches Bauwerke von der Hagia Sophia bis zu den Landmauern.</p>
+        <p class="text-slateink leading-relaxed  ">Als Mehmed II. die Stadt 1453 einnahm, wurde Istanbul Hauptstadt des Osmanischen Reiches. Mehmed ließ auf dem Hügel den Topkapı-Palast errichten; im 16. Jahrhundert zeichnete der Architekt Sinan mit der Süleymaniye die Silhouette neu, und im frühen 17. Jahrhundert erhob sich die Sultan-Ahmed-Moschee unmittelbar gegenüber der Hagia Sophia. Byzantinische und osmanische Schichten leben hier nebeneinander, oft sogar ineinander.</p>
+        <p class="text-slateink leading-relaxed  m-ek">1985 schrieb die UNESCO das Gebiet in vier Teilen in die Welterbeliste ein: den Archäologischen Park Sultanahmet, das Viertel Süleymaniye, Zeyrek und den Streifen entlang der Landmauern. Diese Seite behandelt sechs Höhepunkte, doch der eigentliche Zauber der Halbinsel zeigt sich erst, wenn man durch die Basare, Karawansereien und Viertel zwischen ihnen geht.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="bizans" class="filter-btn">Antike &amp; Byzanz</button><button type="button" data-val="osmanli" class="filter-btn">Osmanische Zeit</button><button type="button" data-val="cumhuriyet" class="filter-btn">Republik &amp; Gegenwart</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bizans" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ca. 660 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die Gründung von Byzantion</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="ibadet" class="filter-btn">Moscheen &amp; Kuppeln</button><button type="button" data-val="saray" class="filter-btn">Palast</button><button type="button" data-val="altyapi" class="filter-btn">Wasser &amp; Verteidigung</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ayasofya" data-group="ibadet" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_-_Apsis_01.jpg?width=1920" data-cap="Hagia Sophia" aria-label="Foto vergrößern: Hagia Sophia"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_-_Apsis_01.jpg?width=800" alt="Hagia Sophia" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           <a href="#m-sultanahmet" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Von der Hagia Sophia zur Süleymaniye: ein tausendjähriges Gespräch in Kuppeln</h2>
         <p class="text-stone-300 leading-relaxed">Die kolossale Kuppel, die die Hagia Sophia im 6. Jahrhundert erhielt, wurde zum Maßstab für jedes große Bauwerk, das nach ihr auf der Halbinsel entstand. Tausend Jahre später traten osmanische Architekten in eine Art Dialog mit ihr: Das Schema einer von Halbkuppeln gestützten Zentralkuppel wurde in Sinans Süleymaniye neu gedeutet und in Sedefkâr Mehmed Agas Sultan-Ahmed-Moschee mit vier Halbkuppeln zu einem symmetrischen Ganzen.</p><p class="text-stone-300 leading-relaxed">Wer heute in Sultanahmet steht, die Hagia Sophia auf der einen und die Blaue Moschee auf der anderen Seite, sieht beide Enden dieses Gesprächs zugleich. Vom Goldenen Horn aus gesehen ist die Süleymaniye die stärkste Handschrift, die diese Tradition der Stadt hinterlassen hat.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Die Kuppel der Hagia Sophia</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die erste, 537 vollendete Kuppel stürzte 558 ein; 562 mit höherem Profil wiederaufgebaut, hat sie dank Reparaturen nach späteren Erdbeben bis heute überdauert.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die im Traum gegründete Stadt</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Eine Erzählung berichtet, Kaiser Konstantin habe auf der Suche nach einer neuen Hauptstadt einen Traum gehabt: Eine müde alte Frau verwandelte sich vor seinen Augen in ein schönes junges Mädchen. Der Kaiser deutete es als Zeichen, dass das alte Byzantion als neue Hauptstadt wiedergeboren würde, erweiterte die Stadt und gründete sie unter seinem eigenen Namen neu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Jahrhundertelang war Konstantinopel eine der größten und reichsten Städte der Mittelmeerwelt. Tausend Jahre lang ließen die Landmauern des Theodosius keinen Angreifer von der Landseite durch; 1453 konnte Mehmed der Eroberer sie nur mit riesigen Kanonen durchbrechen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Eine andere Legende erzählt, als die osmanischen Soldaten in die Hagia Sophia eindrangen, hätten sich die Priester, die am Altar die Liturgie feierten, mit den heiligen Gefäßen in der Hand in die Wand zurückgezogen und seien verschwunden. Eines Tages, so heißt es, werde sich die Wand wieder öffnen und die unvollendete Liturgie zu Ende geführt.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Eine Erzählung berichtet, Kaiser Konstantin habe auf der Suche nach einer neuen Hauptstadt einen Traum gehabt: Eine müde alte Frau verwandelte sich vor seinen Augen in ein schönes junges Mädchen. Der Kaiser deutete es als Zeichen, dass das alte Byzantion als neue Hauptstadt wiedergeboren würde, erweiterte die Stadt und gründete sie unter seinem eigenen Namen neu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Jahrhundertelang war Konstantinopel eine der größten und reichsten Städte der Mittelmeerwelt. Tausend Jahre lang ließen die Landmauern des Theodosius keinen Angreifer von der Landseite durch; 1453 konnte Mehmed der Eroberer sie nur mit riesigen Kanonen durchbrechen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Eine andere Legende erzählt, als die osmanischen Soldaten in die Hagia Sophia eindrangen, hätten sich die Priester, die am Altar die Liturgie feierten, mit den heiligen Gefäßen in der Hand in die Wand zurückgezogen und seien verschwunden. Eines Tages, so heißt es, werde sich die Wand wieder öffnen und die unvollendete Liturgie zu Ende geführt.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_fatih_tvekr7" alt="Mehmed der Eroberer" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Mehmed der Eroberer</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl wichtiger Publikationen und amtlicher Unterlagen zu den Bauten der Historischen Halbinsel; die Zusammenfassungen sind als Einstieg gedacht.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/356/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Historic Areas of Istanbul</h3>
@@ -549,10 +570,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eminönü / Galatabrücke</td><td class="px-5 py-2.5 text-slateink">~1.5 km</td><td class="px-5 py-2.5 text-slateink">~20 Min. zu Fuß</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Taksim</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kadıköy (Fähre nach Eminönü)</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Edirnekapı (Landmauern)</td><td class="px-5 py-2.5 text-slateink">~6 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Istanbul</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Sabiha Gökçen</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ein Tag in Sultanahmet</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Beginnen Sie zur Öffnungszeit mit dem Topkapı-Palast und dem Harem und gehen Sie am Nachmittag weiter zur Hagia Sophia und zur Zisterne. Beschließen Sie den Tag mit einem Gang an den Obelisken des Hippodroms vorbei und dem Sonnenuntergang im Hof der Blauen Moschee.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Süleymaniye und die Mauern</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Steigen Sie am Vormittag vom Großen Basar zur Süleymaniye hinauf, um die Anlage und Sinans Grab zu sehen. Am Nachmittag fahren Sie nach Edirnekapı, besuchen den Tekfur-Palast und gehen die Landmauern nach Süden entlang.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Die Straßenbahn T1 Kabataş–Bağcılar fährt durch die Halbinsel und hält in Gülhane, Sultanahmet und Beyazıt–Kapalıçarşı; die Marmaray-Züge halten in Sirkeci. Zu den Landmauern fahren Sie mit der T1 bis zur Haltestelle Topkapı oder mit dem Bus nach Edirnekapı.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In Moscheen müssen Schultern und Knie bedeckt sein, und Frauen sollten ihr Haar bedecken; am Eingang werden Tücher bereitgehalten. Die Schlangen am Topkapı und an der Hagia Sophia sind früh am Morgen und werktags kürzer; denken Sie daran, dass der Topkapı dienstags geschlossen ist.</p></div>
         </div>
@@ -637,6 +658,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -644,7 +669,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

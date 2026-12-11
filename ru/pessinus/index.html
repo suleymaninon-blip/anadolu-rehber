@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Пессинунт", "description": "Путеводитель по Пессинунту: центр культа Кибелы, священный камень, увезённый в Рим, храм эпохи Тиберия, театр и канал. Вход свободный, часы работы, как добраться.", "url": "https://anatoliaguides.com/ru/pessinus/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pessinus_Ancient_City_-_2.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Eskişehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.3314, "longitude": 31.5833}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний город Пессинунт?", "acceptedAnswer": {"@type": "Answer", "text": "В микрорайоне Баллыхисар района Сиврихисар провинции Эскишехир, примерно в 13 км от центра района. До Анкары около 120 км, до центра Эскишехира около 95 км."}}, {"@type": "Question", "name": "Нужно ли платить за вход в Пессинунт?", "acceptedAnswer": {"@type": "Answer", "text": "По данным портала музеев министерства, вход бесплатный для всех категорий посетителей. Перед поездкой проверьте актуальную информацию на turkishmuseums.com."}}, {"@type": "Question", "name": "Можно ли увидеть в Пессинунте храм Кибелы?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, настоящее святилище Кибелы пока не найдено. Мраморный храм на территории построен для императорского культа при Тиберии, и его долго принимали за храм Кибелы."}}, {"@type": "Question", "name": "Что за священный камень увезли в Рим?", "acceptedAnswer": {"@type": "Answer", "text": "Античные авторы говорят о камне, который почитали в Пессинунте как Мать богов. Мысль о метеорите — более позднее толкование; камень увезли в Рим в 205/204 году до н. э., и сегодня его местонахождение неизвестно."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Пессинунта?", "acceptedAnswer": {"@type": "Answer", "text": "Одного-двух часов хватает, чтобы увидеть храм, театр и канал. В сочетании с Археологическим музеем Эти в Эскишехире получится программа на полдня или целый день."}}, {"@type": "Question", "name": "Ведутся ли в Пессинунте раскопки сейчас?", "acceptedAnswer": {"@type": "Answer", "text": "Гентский университет работал здесь с 1967 по 2008 год, а Мельбурнский университет — с 2009 года. Поскольку значительная часть города всё ещё лежит под деревней Баллыхисар, работы сложны и ведутся с перерывами; о текущей ситуации спрашивайте в Археологическом музее Эти или в провинциальном управлении культуры в Эскишехире."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город камня и его жрецов</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Пессинунт возник в высокой долине Анатолийского плато, у ручья, впадающего в Сакарью. Предание связывает город с фригийским царём Мидасом, но раскопки показывают, что городская застройка сложилась не ранее примерно 400 года до н. э., а фригийское прошлое города всё ещё неясно. Древнейшая находка на месте города — единственный хеттский черепок XVI–XV веков до н. э.</p>
-        <p class="text-slateink leading-relaxed ">В эллинистическую эпоху Пессинунт был храмовым государством под властью жрецов, галлов — евнухов-служителей Кибелы. В III веке до н. э. окрестные земли заселили толистобоги, одно из галатских племён, пришедших в Анатолию, а пергамские цари украсили святилище белыми мраморными портиками. Страбон называет город крупнейшим торговым центром области.</p>
-        <p class="text-slateink leading-relaxed ">В 205/204 году до н. э. Рим по велению Сивиллиного оракула увёз камень богини отсюда в столицу, и с тех пор между Римом и Пессинунтом установились давние связи. После Августа город стал административным центром толистобогов в провинции Галатия, получил главную улицу с мраморным мощением, систему каналов, театр и храм императорского культа. В поздней античности он был центром епископства, после VII–IX веков утратил значение и уступил место нынешней деревне Баллыхисар.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Пессинунт возник в высокой долине Анатолийского плато, у ручья, впадающего в Сакарью. Предание связывает город с фригийским царём Мидасом, но раскопки показывают, что городская застройка сложилась не ранее примерно 400 года до н. э., а фригийское прошлое города всё ещё неясно. Древнейшая находка на месте города — единственный хеттский черепок XVI–XV веков до н. э.</p>
+        <p class="text-slateink leading-relaxed  ">В эллинистическую эпоху Пессинунт был храмовым государством под властью жрецов, галлов — евнухов-служителей Кибелы. В III веке до н. э. окрестные земли заселили толистобоги, одно из галатских племён, пришедших в Анатолию, а пергамские цари украсили святилище белыми мраморными портиками. Страбон называет город крупнейшим торговым центром области.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В 205/204 году до н. э. Рим по велению Сивиллиного оракула увёз камень богини отсюда в столицу, и с тех пор между Римом и Пессинунтом установились давние связи. После Августа город стал административным центром толистобогов в провинции Галатия, получил главную улицу с мраморным мощением, систему каналов, театр и храм императорского культа. В поздней античности он был центром епископства, после VII–IX веков утратил значение и уступил место нынешней деревне Баллыхисар.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">Ранний период</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Римская эпоха</button><button type="button" data-val="late" class="filter-btn">Поздняя античность и Византия</button><button type="button" data-val="modern" class="filter-btn">Исследования</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">VIII в. до н. э. (по преданию) / ок. 400 г. до н. э. (по данным раскопок)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Город Мидаса?</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилище</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="water" class="filter-btn">Водные сооружения</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinak" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -375,6 +393,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -386,7 +406,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Богиня, отправившаяся в Рим: путь Великой Матери</h2>
         <p class="text-stone-300 leading-relaxed">Событие, связавшее Пессинунт с мировой историей, — путешествие 205/204 года до н. э. В самые тяжёлые годы Второй Пунической войны Рим последовал совету Сивиллиных книг: чужеземного врага можно изгнать из Италии, только если привезти в Рим Идейскую Мать. Этой «матерью» был священный камень, почитавшийся в Пессинунте, — местные жители считали его Матерью богов; по рассказу Ливия, камень выдали римским послам при содействии пергамского царя Аттала.</p><p class="text-stone-300 leading-relaxed">Камень отправили морем в Италию, а затем в Рим, где для него построили храм на Палатинском холме и ежегодно устраивали в её честь Мегалесийские игры. Так фригийская Богиня-Мать Кибела стала римской Великой Матерью. Пессинунт оставался для Рима священным источником, и даже в императорскую эпоху его жрецы могли обращаться к римскому сенату.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Совет Сивиллы</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Религиозное решение, принятое в самые тяжёлые военные годы Рима, почти мгновенно превратило небольшой храмовый городок в Анатолии в международный центр.</p>
@@ -406,7 +426,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Где родилась Богиня-Мать</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Пессинунт считался земным домом Кибелы. Здесь почитали Богиню-Мать, богиню природы и плодородия, а главной её святыней был камень, как считалось, упавший с неба.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">В 204 году до н. э. оракул сказал римлянам, что изгнать из Италии чужеземного врага, Ганнибала, они смогут лишь с помощью Богини-Матери. Камень торжественно перевезли в Рим, и Рим действительно выиграл войну.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Сегодня в Пессинунте можно увидеть мраморный фундамент храма, ступени театра и канал. Как гласит предание, силу богини в этой долине можно ощутить до сих пор.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Пессинунт считался земным домом Кибелы. Здесь почитали Богиню-Мать, богиню природы и плодородия, а главной её святыней был камень, как считалось, упавший с неба.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">В 204 году до н. э. оракул сказал римлянам, что изгнать из Италии чужеземного врага, Ганнибала, они смогут лишь с помощью Богини-Матери. Камень торжественно перевезли в Рим, и Рим действительно выиграл войну.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Сегодня в Пессинунте можно увидеть мраморный фундамент храма, ступени театра и канал. Как гласит предание, силу богини в этой долине можно ощутить до сих пор.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       
     </div>
@@ -417,7 +438,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Обзорная статья о Пессинунте, монография команды раскопок, один античный источник и сведения для посетителей от министерства; большинство публикаций на английском языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/katman/article/1716884" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Обзор</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ana Tanrıça ve Kutsal Kent Pessinus</h3>
@@ -516,10 +537,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Сиврихисара</td><td class="px-5 py-2.5 text-slateink">~13 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Эскишехира</td><td class="px-5 py-2.5 text-slateink">~95 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Анкара</td><td class="px-5 py-2.5 text-slateink">~120 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Эскишехир Хасан Полаткан</td><td class="px-5 py-2.5 text-slateink">~100 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Анкара Эсенбога</td><td class="px-5 py-2.5 text-slateink">~170 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Пессинунт + Сиврихисар</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Осмотрите памятник утром, а вторую половину дня проведите в историческом центре Сиврихисара. Это хорошая полудневная остановка между Анкарой и Эскишехиром.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Эскишехирский археологический музей Эти + Пессинунт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">По данным министерства, значительная часть находок раскопок хранится в Археологическом музее Эти в Эскишехире и в экспозиции под открытым небом в Баллыхисаре. Если сначала посетить музей, а затем поехать на памятник, руины легче понять.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">До Сиврихисара, стоящего на шоссе Анкара — Эскишехир, можно доехать на автобусе; оттуда общественный транспорт до Баллыхисара ограничен, так что понадобится такси или своя машина. Удобнее всего приехать на автомобиле.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Это высокое плато: зимой там холодно, летом солнечно и нет тени; одевайтесь по принципу «капусты», берите воду и головной убор. Памятник и деревня тесно переплетены, поэтому не заходите на частную территорию и держитесь размеченных троп.</p></div>
         </div>
@@ -604,6 +625,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -611,7 +636,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

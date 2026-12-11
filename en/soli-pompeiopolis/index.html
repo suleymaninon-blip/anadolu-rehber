@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Soli-Pompeiopolis", "description": "Soli-Pompeiopolis in Mezitli, Mersin: its colonnaded street, ancient harbour, Soli Mound and the story behind \"solecism\", with history, excavations and visiting tips.", "url": "https://anatoliaguides.com/en/soli-pompeiopolis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pompeiopolis_Vue_g%C3%A9n%C3%A9rale_de_la_colonnade_-_Laborde_L%C3%A9on_Emmanuel_Simon_Joseph_-_1838.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.72, "longitude": 34.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Soli-Pompeiopolis in Mersin?", "acceptedAnswer": {"@type": "Answer", "text": "It lies in the Viranşehir neighbourhood of Mezitli district, about 10–11 km from central Mersin, close to the coast and surrounded by residential areas."}}, {"@type": "Question", "name": "When was the colonnaded street built?", "acceptedAnswer": {"@type": "Answer", "text": "The main phase took shape in the 2nd century AD, most likely under Hadrian, with later phases continuing into the 3rd century. It has also been suggested that its earliest phase goes back to the 1st century BC, to Pompey's time."}}, {"@type": "Question", "name": "How many columns are still standing?", "acceptedAnswer": {"@type": "Answer", "text": "The original layout is estimated to have had around 200 columns. The number still standing is given as between 33 and 42 depending on the source; Beaufort counted 44 in the 19th century."}}, {"@type": "Question", "name": "Is there an entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "We found no current fee or hours in official sources. We recommend asking Mezitli Municipality or the Mersin Provincial Directorate of Culture and Tourism before you visit."}}, {"@type": "Question", "name": "Why is the city called Pompeiopolis?", "acceptedAnswer": {"@type": "Answer", "text": "After defeating the Cilician pirates in 67 BC, the Roman commander Pompey settled some of those who surrendered in Soli. The city was then called Pompeiopolis, \"Pompey's city\"."}}, {"@type": "Question", "name": "Does the word \"solecism\" really come from Soli?", "acceptedAnswer": {"@type": "Answer", "text": "Ancient tradition says so: the Greeks of Soli were said to have corrupted the Attic dialect. Modern linguists do not treat the explanation as certain, but the city's name is still linked with the word."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The harbour that gave us a word for bad grammar</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Tradition dates Soli&#39;s founding to the 8th–7th centuries BC and credits colonists from Lindos on Rhodes and from Argos. The city grew from what is now called Soli Mound, where excavations reveal settlement layers far older than the traditional founding date. Soli survived under the Persians, then under Macedonian and Seleucid rule, and began minting coins in its own name in the 5th century BC.</p>
-        <p class="text-slateink leading-relaxed ">In the 1st century BC the plundering of Tigranes, King of Armenia, left the city weakened. After defeating the Cilician pirates, the Roman commander Pompey settled some of those who surrendered in Soli, and the city was renamed Pompeiopolis in his honour. Hadrian is recorded as funding the harbour on a visit around AD 130, and the street and harbour layout we see today largely reflects this Roman revival.</p>
-        <p class="text-slateink leading-relaxed ">Also a bishopric, the city was badly damaged by a major earthquake in the 6th century and struck by Arab raids in the 7th. It was never permanently resettled; as Mersin grew in the 19th century, Soli&#39;s stones were reused in new buildings. The site&#39;s modern name, Viranşehir, means &#34;ruined city&#34;.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Tradition dates Soli&#39;s founding to the 8th–7th centuries BC and credits colonists from Lindos on Rhodes and from Argos. The city grew from what is now called Soli Mound, where excavations reveal settlement layers far older than the traditional founding date. Soli survived under the Persians, then under Macedonian and Seleucid rule, and began minting coins in its own name in the 5th century BC.</p>
+        <p class="text-slateink leading-relaxed  ">In the 1st century BC the plundering of Tigranes, King of Armenia, left the city weakened. After defeating the Cilician pirates, the Roman commander Pompey settled some of those who surrendered in Soli, and the city was renamed Pompeiopolis in his honour. Hadrian is recorded as funding the harbour on a visit around AD 130, and the street and harbour layout we see today largely reflects this Roman revival.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Also a bishopric, the city was badly damaged by a major earthquake in the 6th century and struck by Arab raids in the 7th. It was never permanently resettled; as Mersin grew in the 19th century, Soli&#39;s stones were reused in new buildings. The site&#39;s modern name, Viranşehir, means &#34;ruined city&#34;.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="early" class="filter-btn">Early and Classical</button><button type="button" data-val="roman" class="filter-btn">Hellenistic and Roman</button><button type="button" data-val="later" class="filter-btn">Late Antiquity and Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">8th–7th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Colonists on the mound</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="civic" class="filter-btn">Urban Structures</button><button type="button" data-val="harbour" class="filter-btn">Harbour</button><button type="button" data-val="early" class="filter-btn">Early Layers and Tombs</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sutunlu-cadde" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -292,7 +310,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Columns that carried statues</h2>
         <p class="text-stone-300 leading-relaxed">What sets Soli&#39;s colonnade apart is the detail on its Corinthian capitals. Some carry figures of gods and goddesses, and the shafts were fitted with projecting brackets, or consoles, on which statues stood.</p><p class="text-stone-300 leading-relaxed">The console inscriptions name emperors, senior officials and the city&#39;s wealthy citizens. The street was therefore more than a thoroughfare: it was an open-air gallery in which the city displayed itself.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Figural capitals</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Of some 70 capitals, 17 bear figures of gods such as Athena, Herakles, Serapis and the Dioscuri.</p>
@@ -312,11 +330,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City Where Language Went Astray</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to ancient accounts, the Greeks who settled at Soli drifted so far from their homeland that their Greek turned corrupt. Speaking badly came to be called &#34;talking like a Solian&#34;, and the word &#34;solecism&#34;, meaning a mistake in speech, was said to derive from the city&#39;s name.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Later Pompey refounded the city and gave it his own name. In the Roman period the buildings lining the colonnaded street leading down to the harbour made it one of Cilicia&#39;s favoured ports.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The irony is plain: from a city remembered for faulty speech, the name for such faults travelled into many languages.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to ancient accounts, the Greeks who settled at Soli drifted so far from their homeland that their Greek turned corrupt. Speaking badly came to be called &#34;talking like a Solian&#34;, and the word &#34;solecism&#34;, meaning a mistake in speech, was said to derive from the city&#39;s name.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Later Pompey refounded the city and gave it his own name. In the Roman period the buildings lining the colonnaded street leading down to the harbour made it one of Cilicia&#39;s favoured ports.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The irony is plain: from a city remembered for faulty speech, the name for such faults travelled into many languages.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_aratos_nk0qbc" alt="Aratus" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Aratus</h3>
@@ -333,7 +352,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of academic articles and press reports on Soli-Pompeiopolis; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/316007" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Colonnade and Harbour</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Yeni Araştırmaların Işığında Soloi-Pompeiopolis Liman Caddesi</h3>
@@ -444,10 +463,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mersin (city centre)</td><td class="px-5 py-2.5 text-slateink">~10–11 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mezitli (centre)</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tarsus</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kızkalesi (Korykos)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adana Şakirpaşa Airport</td><td class="px-5 py-2.5 text-slateink">~80 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Soli + Mersin city</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See the colonnaded street in the morning, then move on to the Mersin Museum and the historic quarter in the afternoon. Finish with a stroll along the seafront.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Soli + the Cilician coast</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After Soli, follow the coast road to Kızkalesi and Korykos. On the way back you can stop at other Cilician cities such as Elaiussa Sebaste.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">City buses and dolmuş minibuses run from central Mersin towards Viranşehir. Routes and timetables change often, so check current lines with Mersin Metropolitan Municipality.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The site is open and offers little shade, so in summer go early in the morning or late in the afternoon. During the excavation season, stay out of areas where teams are at work.</p></div>
         </div>
@@ -532,6 +551,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -539,7 +562,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

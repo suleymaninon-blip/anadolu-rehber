@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Midas City", "description": "Midas City near Han, Eskişehir: the Midas Monument, Little Yazılıkaya, altars, cisterns, rock tombs, free entry, opening hours and the Phrygian Way.", "url": "https://anatoliaguides.com/en/midas-sehri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Midas_Monument%2C_Yaz%C4%B1l%C4%B1kaya.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Eskişehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.2003, "longitude": 30.7138}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an entrance fee for Midas City?", "acceptedAnswer": {"@type": "Answer", "text": "turkishmuseums.com lists it as free for all visitor categories. Still, confirm on the official site before going."}}, {"@type": "Question", "name": "Is the Midas Monument really Midas's tomb?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no burial chamber behind the façade; the door-shaped niche is a cult niche made for a statue of the Mother Goddess Matar (Cybele). The word \"Midai\" in the inscription is usually read as King Midas, but dating and reading are debated."}}, {"@type": "Question", "name": "How old is the monument?", "acceptedAnswer": {"@type": "Answer", "text": "Recent publications date it to the first half or second quarter of the 6th century BC; older literature proposes the 8th–7th century BC. The date should therefore be read as approximate."}}, {"@type": "Question", "name": "How much time should I allow?", "acceptedAnswer": {"@type": "Answer", "text": "Allow at least two hours for the monument, altars, cisterns and tombs; the walk around the plateau is about 2.5 km."}}, {"@type": "Question", "name": "How does it relate to the Phrygian Way?", "acceptedAnswer": {"@type": "Answer", "text": "The Phrygian Way is a 506 km waymarked hiking and cycling route. Its branches from Seydiler (Afyonkarahisar), Yenice Çiftliği (Kütahya) and Gordion (Ankara) converge at Yazılıkaya."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The Phrygians&#39; sacred plateau</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Midas City stands on a plateau of volcanic tuff roughly 650 metres long and 320 metres wide, rising 60–70 metres above the valley floor and ringed by natural rock walls. On the northern and eastern hills the fortresses of Akpara, Pişmiş, Gökgöz and Kocabaş watched over the approach roads.</p>
-        <p class="text-slateink leading-relaxed ">The political capital of the Phrygian kingdom was Gordion, while Midas City is regarded as one of its most important religious centres from the start. There are traces of early settlement reaching back to around the 3rd millennium BC, but without continuity; the earliest Phrygian settlement begins in the last quarter of the 8th century BC. The excavated buildings belong to a settlement of the Persian period, 6th–4th centuries BC.</p>
-        <p class="text-slateink leading-relaxed ">Rock-cut façades, niches, stepped altars, idols and tombs show how many religious monuments the site holds. After the Phrygian kingdom fell politically the city was not abandoned; it remained in use through the Persian, Hellenistic, Roman and Byzantine periods.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Midas City stands on a plateau of volcanic tuff roughly 650 metres long and 320 metres wide, rising 60–70 metres above the valley floor and ringed by natural rock walls. On the northern and eastern hills the fortresses of Akpara, Pişmiş, Gökgöz and Kocabaş watched over the approach roads.</p>
+        <p class="text-slateink leading-relaxed  ">The political capital of the Phrygian kingdom was Gordion, while Midas City is regarded as one of its most important religious centres from the start. There are traces of early settlement reaching back to around the 3rd millennium BC, but without continuity; the earliest Phrygian settlement begins in the last quarter of the 8th century BC. The excavated buildings belong to a settlement of the Persian period, 6th–4th centuries BC.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Rock-cut façades, niches, stepped altars, idols and tombs show how many religious monuments the site holds. After the Phrygian kingdom fell politically the city was not abandoned; it remained in use through the Persian, Hellenistic, Roman and Byzantine periods.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="phrygia" class="filter-btn">Phrygian Period</button><button type="button" data-val="later" class="filter-btn">Later Periods</button><button type="button" data-val="research" class="filter-btn">Research</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="phrygia" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Last quarter of the 8th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first Phrygian settlement</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="facade" class="filter-btn">Façades and Sacred Monuments</button><button type="button" data-val="city" class="filter-btn">City and Daily Life</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-midas-aniti" data-group="facade" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-sarnic-tunel" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Not a tomb, but a door to the Mother Goddess&#39;s house</h2>
         <p class="text-stone-300 leading-relaxed">Calling the Midas Monument &#34;Midas&#39;s Tomb&#34; is a 19th-century misunderstanding: there is no burial chamber behind the façade. The central door-shaped niche was made to house a statue of the Phrygian Mother Goddess Matar (Cybele); in later graffiti on the niche walls the word MATAR (&#34;Mother&#34;) can be read. The Ministry&#39;s brochure likewise presents Midas City as &#34;the door to the Mother Goddess&#39;s house&#34;.</p><p class="text-stone-300 leading-relaxed">The Old Phrygian inscription above the façade is generally read &#34;Ates [made this] for Midas, leader and king&#34;; that is, &#34;Midai&#34; is the king&#39;s name in the inscription. The dating of the structure is debated, and some scholars place it after the death of the historical Midas. The monument is therefore interpreted less as a tomb than as a cult structure dedicated to the king.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">A megaron in stone</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The façade imitates a Phrygian megaron; its geometric patterns recall timber and terracotta cladding.</p>
@@ -416,7 +436,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official descriptions, museum publications and online resources devoted to Phrygian rock monuments; the summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/2044-eskisehir-midas-yazilikaya/2044/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Information</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Eskişehir Midas Yazılıkaya Archaeological Site</h3>
@@ -527,10 +547,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Seyitgazi</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Afyonkarahisar</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eskişehir city centre</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 h 5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eskişehir Hasan Polatkan Airport</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 h 10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~250 km</td><td class="px-5 py-2.5 text-slateink">~3 h</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day in the Phrygian Valley</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Midas City in the morning, then continue to other rock monuments in the valley; toward Afyonkarahisar, Phrygian monuments such as Aslankaya near Döğer can be added. Public transport is limited here, so a car or local guide helps.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A walk on the Phrygian Way</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The three branches of the Phrygian Way meet at Yazılıkaya, and the roughly 2.5 km trail around the plateau is a small taste of it. Long-distance hikers can join the Seydiler, Yenice Çiftliği or Gordion branch.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is no public transport to the site; a taxi can be hired from the nearest centre, Seyitgazi, or you can drive. From Eskişehir take the D665 south and turn onto the secondary road near Seyitgazi.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Most of the plateau has no shade; spring and autumn are the most comfortable seasons. Stairs and cisterns can be steep and slippery, so wear sturdy shoes and do not damage the rock.</p></div>
         </div>
@@ -612,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "シノップ城", "description": "シノップ城:ミレトス人の植民市シノペの城壁、セルジューク朝の内城、「アナトリアのアルカトラズ」シノップ歴史的刑務所博物館。歴史と見学ガイド。", "url": "https://anatoliaguides.com/ja/sinop-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinop-Castle.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Sinop", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 42.0258, "longitude": 35.1536}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "シノップ城とシノップ歴史的刑務所は同じ場所ですか", "acceptedAnswer": {"@type": "Answer", "text": "刑務所はシノップ城の内城の中にあり、二つは同じ城壁を共有しています。博物館のチケットで刑務所を見学でき、外側の城壁は無料で歩けます。"}}, {"@type": "Question", "name": "シノップ城は誰が建てたのですか", "acceptedAnswer": {"@type": "Answer", "text": "一人の支配者の作ではありません。ヘレニズム時代の城壁線は古代シノペのもので、内城の現在の姿は、主に1214年のセルジューク朝の征服後の修復に基づいています。さらに、ローマ、ビザンツ、オスマンの各時代に増築が行われました。"}}, {"@type": "Question", "name": "刑務所博物館の料金はいくらですか", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省のページによれば、トルコ国民の大人は200トルコリラ、外国人の大人は6ユーロです。ミュージアムカードが使えます。料金は変わることがあるので、訪れる前にご確認ください。"}}, {"@type": "Question", "name": "シノップ城は何曜日が休みですか", "acceptedAnswer": {"@type": "Answer", "text": "歴史的刑務所博物館は月曜が休みで、シノップ博物館は火曜が休みです。"}}, {"@type": "Question", "name": "ディオゲネスはシノップに埋葬されていますか", "acceptedAnswer": {"@type": "Answer", "text": "ディオゲネスはシノペに生まれましたが、古代の史料は彼がコリントスで死んだと伝えています。シノップは今も、彼を自分たちの哲学者だと主張しています。"}}, {"@type": "Question", "name": "城の見学にはどのくらいかかりますか", "acceptedAnswer": {"@type": "Answer", "text": "刑務所博物館に最低1時間半、城壁と周辺をあわせるなら半日を見てください。シノップ博物館を加えれば、一日の計画になります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">城</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">ほぼ海に囲まれた半島の都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">シノップは、本土とボズテペ半島をつなぐ細い地峡にあり、両側に天然の港があります。アナトリアの黒海沿岸で最も守られた停泊地として、ミレトス人の植民市シノペに発展し、後にポントス王たちの首都の一つとなりました。オーウェン・ドゥーナンとそのチームがシノップ・カレで行った発掘では、城壁のすぐ外から、前期青銅器時代と鉄器時代の季節的な漁村の痕跡が見つかりました。</p>
-        <p class="text-slateink leading-relaxed ">現在の城は、一つの時代の作ではありません。発掘によりヘレニズム時代の城壁線が確認され、城壁はローマ時代とビザンツ時代に修復・拡張されました。1214年にセルジューク朝のスルタン、1世イゼッディン・ケイカーヴスがこの都市を奪うと、内城が強化され、城壁にアラビア語の碑文がはめ込まれました。彼の名による1215年のアラビア語・ギリシア語碑文は、この時代で最もよく知られた文書の一つです。</p>
-        <p class="text-slateink leading-relaxed ">オスマン時代にも城は造船所と駐屯地として続き、1887年に内城の中に刑務所が建てられて、約1世紀にわたりトルコで最もよく知られた刑務所の一つとなりました。1997年に空になり、2025年に新しい博物館として再開されました。同じ城壁の中に、古代、セルジューク朝の時代、近い過去が積み重なっています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">シノップは、本土とボズテペ半島をつなぐ細い地峡にあり、両側に天然の港があります。アナトリアの黒海沿岸で最も守られた停泊地として、ミレトス人の植民市シノペに発展し、後にポントス王たちの首都の一つとなりました。オーウェン・ドゥーナンとそのチームがシノップ・カレで行った発掘では、城壁のすぐ外から、前期青銅器時代と鉄器時代の季節的な漁村の痕跡が見つかりました。</p>
+        <p class="text-slateink leading-relaxed  ">現在の城は、一つの時代の作ではありません。発掘によりヘレニズム時代の城壁線が確認され、城壁はローマ時代とビザンツ時代に修復・拡張されました。1214年にセルジューク朝のスルタン、1世イゼッディン・ケイカーヴスがこの都市を奪うと、内城が強化され、城壁にアラビア語の碑文がはめ込まれました。彼の名による1215年のアラビア語・ギリシア語碑文は、この時代で最もよく知られた文書の一つです。</p>
+        <p class="text-slateink leading-relaxed  m-ek">オスマン時代にも城は造船所と駐屯地として続き、1887年に内城の中に刑務所が建てられて、約1世紀にわたりトルコで最もよく知られた刑務所の一つとなりました。1997年に空になり、2025年に新しい博物館として再開されました。同じ城壁の中に、古代、セルジューク朝の時代、近い過去が積み重なっています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="antik" class="filter-btn">古代</button><button type="button" data-val="ortacag" class="filter-btn">中世</button><button type="button" data-val="yakin" class="filter-btn">オスマン時代以降</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前約2300~700年</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">城壁の外の漁の野営地</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="kale" class="filter-btn">城と城壁</button><button type="button" data-val="cezaevi" class="filter-btn">刑務所</button><button type="button" data-val="muze" class="filter-btn">博物館</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="kale" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Sinop_Overview_2009.JPG?width=1920" data-cap="内城と市壁" aria-label="写真を拡大: 内城と市壁"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sinop_Overview_2009.JPG?width=800" alt="内城と市壁" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -353,6 +371,8 @@
           <a href="#m-muze" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（5）</button>
+      </div>
     </div>
   </section>
 
@@ -364,7 +384,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">アナトリアのアルカトラズ:城壁の中の刑務所</h2>
         <p class="text-stone-300 leading-relaxed">シノップ城をトルコ中に知らしめた建造物の一つが、内城の刑務所です。1887年に開設されて1997年まで使われ、多くの作家や思想家が収監されました。この建物は城の一部であるだけでなく、トルコの近い過去の記憶の場所でもあります。</p><p class="text-stone-300 leading-relaxed">新しくなった博物館は、収監者と看守の物語、工房、監房を、現代的な手法で伝えています。修復中に城壁から見つかった新たなセルジューク朝の碑文は、刑務所の建物の下にもう一つの歴史が眠っていることを示しました。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">2021年に見つかったセルジューク朝の碑文</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">修復中に、南の城壁の構造物から2点の新たなセルジューク朝の碑文が見つかりました。そこには、それまで知られていなかったセルジューク朝の司令官も記されていました。</p>
@@ -384,11 +404,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">樽の中の哲学者</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">シノペのディオゲネスには財産も家もなく、気にもしませんでした。樽に住み、人々をあざ笑ったと伝えられています。昼間はランタンを手に歩き回り、「正直な人間を探している」と言いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ある日、アレクサンドロス大王が彼に会いにきました。「ディオゲネスよ、望むものは何でもかなえよう」と王は言いました。ディオゲネスは見上げて答えました。「私の日向から退いてくれ、それだけだ」。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">立ち去るアレクサンドロスは、「私がアレクサンドロスでなければ、ディオゲネスになりたい」と言ったといわれます。古代の史料は哲学者がコリントスで死んだと伝えていますが、シノップは昔から彼を自分たちの人と数えてきました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">シノペのディオゲネスには財産も家もなく、気にもしませんでした。樽に住み、人々をあざ笑ったと伝えられています。昼間はランタンを手に歩き回り、「正直な人間を探している」と言いました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ある日、アレクサンドロス大王が彼に会いにきました。「ディオゲネスよ、望むものは何でもかなえよう」と王は言いました。ディオゲネスは見上げて答えました。「私の日向から退いてくれ、それだけだ」。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">立ち去るアレクサンドロスは、「私がアレクサンドロスでなければ、ディオゲネスになりたい」と言ったといわれます。古代の史料は哲学者がコリントスで死んだと伝えていますが、シノップは昔から彼を自分たちの人と数えてきました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_diyojen_lxrjgn" alt="ディオゲネス" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">ディオゲネス</h3>
@@ -405,7 +426,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">このページの情報は、以下の学術的資料と公式資料に基づいています。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://antiquity.ac.uk/projgall/doonan351" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">発掘報告</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sinope ancient Kale excavations 2015: towards a new model of mobile fishing communities and incipient trade in the Black Sea</h3>
@@ -510,10 +531,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">シノップ空港</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ハムシロス・フィヨルド</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">サムスン</td><td class="px-5 py-2.5 text-slateink">~170 km</td><td class="px-5 py-2.5 text-slateink">~3時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カスタモヌ</td><td class="px-5 py-2.5 text-slateink">~170 km</td><td class="px-5 py-2.5 text-slateink">~3時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンカラ</td><td class="px-5 py-2.5 text-slateink">~450 km</td><td class="px-5 py-2.5 text-slateink">~6時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">半日:城と博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中に歴史的刑務所博物館を見学し、その後、城壁と海沿いを歩きます。午後はシノップ博物館で締めくくります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">一日:シノップとボズテペ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">城と博物館の後、旧市街の路地と港を散策します。夕方はボズテペ半島の斜面から夕日を眺めます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">シノップ空港には定期便があり、町から約10分です。長距離バスは、サムスン、カスタモヌ、アンカラからシノップへ向かいます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏の終わりと週末は博物館が混み合うので、早めの訪問がおすすめです。城壁の上を歩く場合は、手すりのない区間にご注意ください。</p></div>
         </div>
@@ -598,6 +619,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -605,7 +630,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "オルバ", "description": "オルバ（ウラ）ガイド。テウクロス朝の司祭王、悪魔の谷の水道橋、劇場、アクロポリス、ウズンジャブルチュ経由のシリフケからの行き方。", "url": "https://anatoliaguides.com/ja/olba/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_double_tier_aqueduct_of_Olba%2C_commissioned_by_Septimius_Severus_in_199_AD%2C_it_underwent_repairs_during_the_reign_of_Byzantine_Emperor_Justinian_I_in_566_AD%2C_Cilicia_%2836021080505%29.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.47, "longitude": 33.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市オルバはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "メルシン県シリフケ郡、エレン村（旧ウラ）の周辺で、ウズンジャブルチュの東約4 kmにあります。シリフケから約32 km、車で45分ほどです。"}}, {"@type": "Question", "name": "オルバとウズンジャブルチュは同じ場所ですか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ゼウス・オルビオスの聖域はウズンジャブルチュ（ディオカイサレイア）にあり、オルバ神殿国家の中心集落は、東へ約4 kmのエレン村にあります。多くの資料は、両者をまとめて「オルバ＝ディオカイサレイア」と呼んでいます。"}}, {"@type": "Question", "name": "入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "公式の料金は確認できませんでした。発掘が行われているため、遺跡は門も切符売り場もない開放された場所と説明されています。確かな情報はシリフケ博物館にお問い合わせください。"}}, {"@type": "Question", "name": "オルバでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "最もよく知られた建造物は、シェイタン・デレシの谷に架かる2層のローマ水道橋です。ほかにも、劇場、ニンフェウム、アクロポリスの城壁と塔、教会と修道院の遺構、谷沿いの岩窟墓と石棺を見ることができます。"}}, {"@type": "Question", "name": "オルバへは公共交通で行けますか。", "acceptedAnswer": {"@type": "Answer", "text": "シリフケからウズンジャブルチュへはバスかドルムシュがありますが、オルバ（エレン）へはありません。残りの道は、歩くか、タクシーに乗るか、自分で運転します。"}}, {"@type": "Question", "name": "クズカレスィからオルバまで歩けますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。シェイタン・デレシの谷に沿って約1,000 m登る、約25 kmのきついルートがあります。経験豊富なハイカー向けで、十分な水と地図を携行してください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">神の司祭が治めた国家</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ストラボンは、オルバを山岳地帯の都市で、ゼウス神殿で有名だったと記しています。彼の記述では、神殿の司祭がやがて山岳キリキアの支配者となり、司祭の多くはテウクロスまたはアイアスという名でした。研究者は、このテウクロス朝の支配を紀元前3世紀末から1世紀末のおおよそ間と見ており、この時期に聖域は、カリュカドノス川とラモス川の谷の間の広い土地を治める神殿国家へと成長しました。</p>
-        <p class="text-slateink leading-relaxed ">オルバと隣のウズンジャブルチュの役割を切り分けるのは簡単ではありません。ゼウス・オルビオスの聖域はウズンジャブルチュにあり、オルバは、アクロポリス、城壁、日々の暮らしが営まれた家々を備えた、国家の中心集落でした。ローマ時代にはウズンジャブルチュの聖域の周りにディオカイサレイアという新しい都市が築かれ、オルバは政治的な重みを失いましたが、水道橋などの建造物を加えながら発展を続けました。</p>
-        <p class="text-slateink leading-relaxed ">初期キリスト教の時代には、オルバは司教座でした。アクロポリスとその周辺には教会と修道院の遺構があり、修道院の北の教会の発掘では、オプス・セクティレの床とモザイクが見つかっています。中世以降、都市は小さな村になりましたが、19世紀末にセオドア・ベントが山岳キリキアの旅でここを特定し、研究者の関心に戻りました。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ストラボンは、オルバを山岳地帯の都市で、ゼウス神殿で有名だったと記しています。彼の記述では、神殿の司祭がやがて山岳キリキアの支配者となり、司祭の多くはテウクロスまたはアイアスという名でした。研究者は、このテウクロス朝の支配を紀元前3世紀末から1世紀末のおおよそ間と見ており、この時期に聖域は、カリュカドノス川とラモス川の谷の間の広い土地を治める神殿国家へと成長しました。</p>
+        <p class="text-slateink leading-relaxed  ">オルバと隣のウズンジャブルチュの役割を切り分けるのは簡単ではありません。ゼウス・オルビオスの聖域はウズンジャブルチュにあり、オルバは、アクロポリス、城壁、日々の暮らしが営まれた家々を備えた、国家の中心集落でした。ローマ時代にはウズンジャブルチュの聖域の周りにディオカイサレイアという新しい都市が築かれ、オルバは政治的な重みを失いましたが、水道橋などの建造物を加えながら発展を続けました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">初期キリスト教の時代には、オルバは司教座でした。アクロポリスとその周辺には教会と修道院の遺構があり、修道院の北の教会の発掘では、オプス・セクティレの床とモザイクが見つかっています。中世以降、都市は小さな村になりましたが、19世紀末にセオドア・ベントが山岳キリキアの旅でここを特定し、研究者の関心に戻りました。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">初期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="modern" class="filter-btn">研究の歴史</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前6世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ピリンドゥの首都</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="civic" class="filter-btn">公共建築</button><button type="button" data-val="sacred" class="filter-btn">アクロポリスと教会</button><button type="button" data-val="funerary" class="filter-btn">墓地</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-aqueduct" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_double_tier_aqueduct_of_Olba%2C_commissioned_by_Septimius_Severus_in_199_AD%2C_it_underwent_repairs_during_the_reign_of_Byzantine_Emperor_Justinian_I_in_566_AD%2C_Cilicia_%2836021080505%29.jpg?width=1920" data-cap="オルバの水道橋" aria-label="写真を拡大: オルバの水道橋"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_double_tier_aqueduct_of_Olba%2C_commissioned_by_Septimius_Severus_in_199_AD%2C_it_underwent_repairs_during_the_reign_of_Byzantine_Emperor_Justinian_I_in_566_AD%2C_Cilicia_%2836021080505%29.jpg?width=800" alt="オルバの水道橋" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -375,6 +393,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -386,7 +406,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">聖域と集落：オルバとウズンジャブルチュ</h2>
         <p class="text-stone-300 leading-relaxed">神殿国家は、古代世界では珍しい存在でした。オルバでは、統治は神自身に結びついた司祭の家系の手にあり、政治と宗教の権威が一つの血統に握られていました。神殿はウズンジャブルチュにありましたが、城壁、家々、水道橋を備えた国家の日々の運営はオルバで行われていました。</p><p class="text-stone-300 leading-relaxed">この二つの部分からなる構造は、ディディマとミレトスなど、アナトリアのほかの組み合わせを思い起こさせます。二つの場所は合わせて読むのが最適です。ウズンジャブルチュで神殿を見て、そのあとオルバでそれを取り巻いていた暮らしを思い描くのが、この地域を理解する最良の方法です。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">二つの聖地、一つの国家</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">ゼウス・オルビオスの聖域はウズンジャブルチュにあり、中心集落は、東へ約4 kmのオルバにありました。</p>
@@ -406,7 +426,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">司祭王の都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">オルバには王がおらず、司祭がいました。何世紀もの間、この都市は宗教者たちによって治められ、神殿は国家の建物であり、礼拝の場であり、宝物庫でもありました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">司祭王という伝統は、テウクロス朝として知られる珍しい家系を生みました。宗教的な権威と政治的な権力は世代から世代へと受け継がれ、司祭の多くはテウクロスまたはアイアスという名でした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">神の神殿は、オルバから約4 kmのウズンジャブルチュに、今も堂々と立っています。司祭たちがこの山の景色を見つめ、神と語り合っていたと想像すると、心を奪われます。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">オルバには王がおらず、司祭がいました。何世紀もの間、この都市は宗教者たちによって治められ、神殿は国家の建物であり、礼拝の場であり、宝物庫でもありました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">司祭王という伝統は、テウクロス朝として知られる珍しい家系を生みました。宗教的な権威と政治的な権力は世代から世代へと受け継がれ、司祭の多くはテウクロスまたはアイアスという名でした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">神の神殿は、オルバから約4 kmのウズンジャブルチュに、今も堂々と立っています。司祭たちがこの山の景色を見つめ、神と語り合っていたと想像すると、心を奪われます。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -417,7 +438,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">オルバに関する学術論文、古代の文献、発掘ニュースから選んだ資料です。多くはトルコ語または英語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/pub/seleucia/article/751463" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">都市の歴史</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Olba: Tapınak Devletinden Şehir Devletine</h3>
@@ -528,10 +549,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ウズンジャブルチュ</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">シリフケ</td><td class="px-5 py-2.5 text-slateink">~32 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">クズカレスィ</td><td class="px-5 py-2.5 text-slateink">約25 km（ハイキングルート）</td><td class="px-5 py-2.5 text-slateink">1日</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">メルシン中心部</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アダナ・シャクルパシャ空港</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">約2.5〜3時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ウズンジャブルチュ＋オルバ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前はウズンジャブルチュでゼウス神殿とテュケ神殿を見て、午後はエレンへ下り、水道橋とネクロポリスを訪れます。二つの間の道は短いです。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">シリフケ周遊</h3><p class="text-sm text-slateink mt-2 leading-relaxed">シリフケ城と博物館から始めて、ウズンジャブルチュとオルバへ上り、帰りにデミルチリのローマ時代の記念墓に立ち寄ります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">シリフケからウズンジャブルチュ村へは、毎日数本のバスまたはドルムシュが出ていますが、オルバ（エレン）への公共交通はなく、最後の区間は徒歩かタクシーになります。車ならシリフケから約32 kmの良い道です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏の暑さの中では日陰が少ないため、午前に訪れ、丈夫な靴、水、帽子を持参してください。アクロポリスの開いた貯水槽にご注意いただき、谷へ下る小道には子どもを連れて行かないでください。標高が高いため、冬は涼しく、湿っています。</p></div>
         </div>
@@ -616,6 +637,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -623,7 +648,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Aşıklı Höyük", "description": "Aşıklı Höyük bei Aksaray: ein 10.000 Jahre altes Lehmziegeldorf, frühe Schaf- und Ziegenhaltung, rekonstruierte Häuser, freier Eintritt und Anreise.", "url": "https://anatoliaguides.com/de/asikli-hoyuk/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Asikli_Hoyuk_sarah_c_murray_6176.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Aksaray", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3489, "longitude": 34.2297}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie alt ist Aşıklı Höyük?", "acceptedAnswer": {"@type": "Answer", "text": "Die Siedlung wurde um 8200 v. Chr. gegründet, nach einigen Veröffentlichungen schon gegen 8400 v. Chr., und bestand etwa tausend Jahre. Damit gehört sie zu den ältesten bekannten Dörfern Zentralanatoliens."}}, {"@type": "Question", "name": "Gibt es Eintritt?", "acceptedAnswer": {"@type": "Answer", "text": "turkishmuseums.com führt den Eintritt für alle Kategorien als frei. Bitte bestätigen Sie dies dennoch vorab auf der offiziellen Seite oder beim Museum von Aksaray."}}, {"@type": "Question", "name": "Wurde hier die erste Gehirnoperation der Welt durchgeführt?", "acceptedAnswer": {"@type": "Answer", "text": "Am im Museum von Aksaray ausgestellten Schädel einer jungen Frau soll eine Trepanation festgestellt worden sein; er gilt als eines der frühesten Beispiele. „Die erste Gehirnoperation der Welt“ ist eine populäre Deutung; für die Behauptung eines gesicherten „Ersten“ braucht man begutachtete Quellen."}}, {"@type": "Question", "name": "Was ist hier zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Am Eingang sieht man halb eingetiefte und rechteckige Lehmziegelhäuser, die nach Grabungsbefunden rekonstruiert wurden, ein Versuchsfeld und die Grabungsfläche."}}, {"@type": "Question", "name": "Wie nah liegt es am Ihlara-Tal?", "acceptedAnswer": {"@type": "Answer", "text": "Der Melendiz fließt von der Nähe Aşıklıs ins Ihlara-Tal. Die Wanderrouten Selime–Aşıklı–Kızılkaya nutzen diese Nähe; mit dem Auto ist es ebenfalls nur eine kurze Fahrt."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DORF</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Ein Dorf aus Lehmziegeln, nicht aus Stein</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Aşıklı Höyük erhebt sich etwa einen Kilometer südlich des Dorfes Kızılkaya im Landkreis Gülağaç am Ufer des Melendiz. Das mit vulkanischem Tuff bedeckte Tal bot den ersten Siedlern nahe Obsidianvorkommen und verlässlich Wasser.</p>
-        <p class="text-slateink leading-relaxed ">Die Häuser bestanden aus Lehmziegeln, also aus Lehm, der mit Pflanzenmaterial und Tiermist vermischt und an der Sonne getrocknet wurde. Die ältesten Häuser waren halb eingetieft und oval; in den folgenden Jahrhunderten setzten sich ebenerdige, rechteckige Häuser mit einem oder mehreren Räumen durch. In den Außenwänden wurden keine Türöffnungen gefunden; man nimmt an, dass die Eingänge hoch oben oder auf dem Dach lagen.</p>
-        <p class="text-slateink leading-relaxed ">Über Jahrhunderte wurden die Häuser an derselben Stelle erneuert, die Herde wieder in derselben Ecke errichtet, und die Toten wurden meist unter den Hausböden bestattet. Warum es diese Kontinuität gab (Traditionsbewusstsein, Bindung an die Vergangenheit, Gebäude nicht als Privateigentum), wird diskutiert.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Aşıklı Höyük erhebt sich etwa einen Kilometer südlich des Dorfes Kızılkaya im Landkreis Gülağaç am Ufer des Melendiz. Das mit vulkanischem Tuff bedeckte Tal bot den ersten Siedlern nahe Obsidianvorkommen und verlässlich Wasser.</p>
+        <p class="text-slateink leading-relaxed  ">Die Häuser bestanden aus Lehmziegeln, also aus Lehm, der mit Pflanzenmaterial und Tiermist vermischt und an der Sonne getrocknet wurde. Die ältesten Häuser waren halb eingetieft und oval; in den folgenden Jahrhunderten setzten sich ebenerdige, rechteckige Häuser mit einem oder mehreren Räumen durch. In den Außenwänden wurden keine Türöffnungen gefunden; man nimmt an, dass die Eingänge hoch oben oder auf dem Dach lagen.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Über Jahrhunderte wurden die Häuser an derselben Stelle erneuert, die Herde wieder in derselben Ecke errichtet, und die Toten wurden meist unter den Hausböden bestattet. Warum es diese Kontinuität gab (Traditionsbewusstsein, Bindung an die Vergangenheit, Gebäude nicht als Privateigentum), wird diskutiert.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="village" class="filter-btn">Dorfleben</button><button type="button" data-val="research" class="filter-btn">Forschung</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="village" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ca. 8400–8200 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die ersten Siedler</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="build" class="filter-btn">Bauten</button><button type="button" data-val="life" class="filter-btn">Leben und Funde</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yari-gomulu-evler" data-group="build" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative ">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -352,6 +370,8 @@
           <a href="#m-kazi-alani" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      
+      </div>
     </div>
   </section>
 
@@ -363,7 +383,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Die ersten tausend Jahre eines Dorfes</h2>
         <p class="text-stone-300 leading-relaxed">Aşıklı Höyük ist einzigartig, weil sich seine ersten tausend Jahre nahezu lückenlos verfolgen lassen. Diese lange Überlieferung zeigt, dass sich das sesshafte Leben nicht plötzlich, sondern durch langsame, sich anhäufende Veränderungen entwickelte.</p><p class="text-stone-300 leading-relaxed">Die Forschung legt nahe, dass sich Veränderungen in Architektur, Siedlungsstruktur und Schaf- und Ziegenhaltung überwiegend unter lokalen Bedingungen entwickelten. Das stärkt die Sicht, dass das anatolische Neolithikum nicht bloß ein fertiges Paket aus dem Nahen Osten war.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Immer an derselben Stelle neu gebaut</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Häuser wurden etwa alle 30–60 Jahre auf den alten Mauern und in gleicher Ausrichtung erneuert; die Herde blieben in derselben Ecke.</p>
@@ -385,7 +405,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl aus den begutachteten Veröffentlichungen des Grabungsteams und offiziellen Besucherseiten; die Zusammenfassungen dienen der Einführung.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://doi.org/10.1007/s10814-021-09167-z" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Begutachteter Aufsatz</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aşıklı Höyük: The Generative Evolution of a Central Anatolian PPN Settlement in Regional Context</h3>
@@ -496,10 +516,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Aksaray</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kloster Selime und Nordende des Ihlara-Tals</td><td class="px-5 py-2.5 text-slateink">~10–15 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Güzelyurt</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nevşehir (Kappadokien)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Nevşehir Kappadokien</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 30 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aşıklı + Selime + Ihlara</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie Aşıklı in der Kühle des Morgens und fahren Sie dann weiter zum Kloster Selime und ins vom Melendiz geformte Ihlara-Tal. So sehen Sie an einem Tag das zehntausend Jahre alte Dorf und die byzantinischen Kirchen am selben Bach.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aşıklı + Museum von Aksaray</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Fahren Sie nach dem Hügel zurück nach Aksaray und sehen Sie im Museum die Aşıklı-Funde und den Schädel. Das Museum ergänzt die kleinen Funde, die man am Platz selbst nicht sieht.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Öffentliche Verkehrsmittel sind begrenzt: Von Aksaray fahren Stadt- und Kreisbusse Richtung Güzelyurt und Ihlara, eine direkte Verbindung zum Hügel gibt es aber nicht. Am praktischsten sind Auto oder Taxi.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Im Sommer am besten früh am Morgen kommen; es gibt wenig Schatten, daher Wasser und Hut mitnehmen. Bleiben Sie auf den Wegen und betreten Sie die Lehmziegelmauern nicht.</p></div>
         </div>
@@ -581,6 +601,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -588,7 +612,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

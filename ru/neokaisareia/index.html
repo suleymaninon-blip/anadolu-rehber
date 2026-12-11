@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Неокесария (Никсар)", "description": "Древняя Кабейра-Неокесария в Никсаре, Токат: понтийская царская крепость, римский Диоспол, город Григория Чудотворца и столица Даншмендов. Путеводитель.", "url": "https://anatoliaguides.com/ru/neokaisareia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Niksar%2CKaleSW.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Tokat", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.52, "longitude": 36.95}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Неокесария и Никсар — это одно и то же место?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Древняя Неокесария — это современный Никсар; город также известен под именами Кабейра, Диоспол и Себаста."}}, {"@type": "Question", "name": "Какие античные остатки можно увидеть в Неокесарии?", "acceptedAnswer": {"@type": "Answer", "text": "Видимое наследие города в основном относится к даншмендскому и более поздним периодам; следы древней Кабейры ищут на холме крепости и под ним. Организованного археологического парка римского времени нет."}}, {"@type": "Question", "name": "Можно ли посетить крепость Никсар?", "acceptedAnswer": {"@type": "Answer", "text": "Крепость стоит на холме в центре города, и её можно посетить, но некоторые участки могут быть закрыты из-за раскопок и реставрации. Актуальную ситуацию уточните в муниципалитете."}}, {"@type": "Question", "name": "Кто такой Григорий Чудотворец?", "acceptedAnswer": {"@type": "Answer", "text": "Родившийся около 213 года в Неокесарии, он был учеником Оригена и, как епископ города, способствовал распространению христианства в регионе в III веке. Его называют Чудотворцем (Тавматургом) за совершённые чудеса."}}, {"@type": "Question", "name": "Какие даншмендские здания стоит увидеть в Никсаре?", "acceptedAnswer": {"@type": "Answer", "text": "Главные остановки — медресе Ягыбасан внутри крепости, Большая мечеть 1145 года и гробница Мелик-гази с кладбищем."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город с четырьмя именами</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Самое раннее известное название города — Кабейра (Кабира). Понтийские цари, прежде всего Митридат VI, любили этот холм над долиной Келькит, где держали крепость, дворец, охотничьи угодья и сокровищницу. Античный автор Страбон описывает водяную мельницу, зверинцы и охотничьи заповедники, устроенные здесь царём.</p>
-        <p class="text-slateink leading-relaxed ">Эпизод Третьей Митридатовой войны между Римом и Понтом — битва при Кабейре — произошёл здесь в 72 или 71 году до н. э., и город перешёл к Риму. Помпей заново основал его как Диоспол, понтийская царица Пифодорида переименовала в Себасту, а начиная с Плиния в источниках появляется название Неокесария («Новая Кесария»). При Адриане употреблялось также имя Адрианополь.</p>
-        <p class="text-slateink leading-relaxed ">В поздней античности город оставался центром провинции Понт Полемониакский и сохранял значение в византийском тылу Чёрного моря. В конце XI века Даншменд Гази взял его и сделал столицей Даншмендов; большинство видимых сегодня зданий относится к тому времени и более поздним.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Самое раннее известное название города — Кабейра (Кабира). Понтийские цари, прежде всего Митридат VI, любили этот холм над долиной Келькит, где держали крепость, дворец, охотничьи угодья и сокровищницу. Античный автор Страбон описывает водяную мельницу, зверинцы и охотничьи заповедники, устроенные здесь царём.</p>
+        <p class="text-slateink leading-relaxed  ">Эпизод Третьей Митридатовой войны между Римом и Понтом — битва при Кабейре — произошёл здесь в 72 или 71 году до н. э., и город перешёл к Риму. Помпей заново основал его как Диоспол, понтийская царица Пифодорида переименовала в Себасту, а начиная с Плиния в источниках появляется название Неокесария («Новая Кесария»). При Адриане употреблялось также имя Адрианополь.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В поздней античности город оставался центром провинции Понт Полемониакский и сохранял значение в византийском тылу Чёрного моря. В конце XI века Даншменд Гази взял его и сделал столицей Даншмендов; большинство видимых сегодня зданий относится к тому времени и более поздним.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="antik" class="filter-btn">Понт и Рим</button><button type="button" data-val="bizans" class="filter-btn">Раннее христианство и Византия</button><button type="button" data-val="turk" class="filter-btn">Даншмендские времена и после</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">III век до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Понтийская крепость Кабейра</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="kale" class="filter-btn">Крепость</button><button type="button" data-val="dini" class="filter-btn">Религиозные и учебные здания</button><button type="button" data-val="mezar" class="filter-btn">Монументальные гробницы</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kale" data-group="kale" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Niksar%2CKaleSW.jpg?width=1920" data-cap="Крепость Никсар (Кабейра)" aria-label="Увеличить фото: Крепость Никсар (Кабейра)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Niksar%2CKaleSW.jpg?width=800" alt="Крепость Никсар (Кабейра)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -301,7 +319,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative ">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -340,6 +358,8 @@
           <a href="#m-ulu-cami" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      
+      </div>
     </div>
   </section>
 
@@ -351,7 +371,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Город Григория Чудотворца</h2>
         <p class="text-stone-300 leading-relaxed">Григорий, один из самых известных епископов Анатолии III века, родился в Неокесарии и, изучив право и философию, стал учеником александрийского мыслителя Оригена. По преданию, когда он вернулся домой и был избран епископом, в городе жили всего семнадцать христиан.</p><p class="text-stone-300 leading-relaxed">Слава о его чудесах принесла ему имя «Чудотворец» (Тавматург). Его жизнь и чудеса спустя века записал Григорий Нисский; эти рассказы дают важные сведения об исторической личности и о распространении христианства в тылу Чёрного моря.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Ученик Оригена</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">«Панегирическое слово Оригену» (Oratio Panegyrica) Григория — ценный текст для понимания образовательного мира раннего христианства.</p>
@@ -371,11 +391,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город Григория Великого</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Григорий Великий стал епископом в Неокесарии. Согласно легенде, когда он пришёл в город, там было лишь 17 христиан. Когда он умер, язычников осталось всего 17.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Самое известное его чудо: два брата спорили из-за одного и того же озера. Григорий помолился, и за ночь озеро высохло. Ссора закончилась.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Чудо или легенда? В Никсаре грань между ними никогда не проводили.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Григорий Великий стал епископом в Неокесарии. Согласно легенде, когда он пришёл в город, там было лишь 17 христиан. Когда он умер, язычников осталось всего 17.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Самое известное его чудо: два брата спорили из-за одного и того же озера. Григорий помолился, и за ночь озеро высохло. Ссора закончилась.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Чудо или легенда? В Никсаре грань между ними никогда не проводили.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Григорий Чудотворец</h3>
@@ -392,7 +413,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Об истории города см. работы по античности и крепости; для даншмендского слоя полезны турецкие энциклопедические статьи и публикации.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://doi.org/10.47702/sema.2022.24" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">История раскопок</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Niksar Kalesi 2021 Yılı Kazısı</h3>
@@ -497,10 +518,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Эрбаа</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Токата</td><td class="px-5 py-2.5 text-slateink">~60 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Токата</td><td class="px-5 py-2.5 text-slateink">~75 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Амасья</td><td class="px-5 py-2.5 text-slateink">~130 км</td><td class="px-5 py-2.5 text-slateink">~2 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Полдня: крепость и наследие Даншмендов</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Сначала поднимитесь в крепость, чтобы увидеть медресе Ягыбасан и зону раскопок, затем спуститесь на кладбище Мелик-гази. Во второй половине дня завершите прогулку Большой мечетью и базаром.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Однодневная поездка Токат — Никсар</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Осмотрев в Токате медресе Гёк, Ташхан и Сулусокак, можно продолжить путь в Никсар, чтобы увидеть крепость и мечети.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">В Никсар регулярно ходят маршрутки и автобусы из Токата и Эрбаа. От аэропорта Токата до города нужен частный автомобиль или такси.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Подъём к крепости может быть крутым, поэтому надевайте удобную обувь. В сезоны раскопок и реставрации некоторые зоны закрыты, поэтому перед выходом позвоните в муниципалитет.</p></div>
         </div>
@@ -582,6 +603,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -589,7 +614,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

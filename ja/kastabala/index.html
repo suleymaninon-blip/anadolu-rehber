@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "カスタバラ", "description": "オスマニエのカスタバラ=ヒエラポリス。列柱道路、ローマ劇場、ボドルム城、アルテミス・ペラシア信仰、アルカイック期の神殿。開館時間と行き方。", "url": "https://anatoliaguides.com/ja/kastabala/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kastabala_Hierapolis%2C_Turkey_%2827559329219%29.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Osmaniye", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.23, "longitude": 36.27}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "カスタバラはどこにありますか?", "acceptedAnswer": {"@type": "Answer", "text": "オスマニエの北北西約12km、ジェヴデティエ=カラテペ道路沿いのケスメブルン村の近くです。"}}, {"@type": "Question", "name": "カスタバラの入場料はかかりますか?", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。文化観光省の2027年遺跡料金表ではカスタバラは無料で、ミュゼカードも不要です。開館時間は、4月15日〜10月1日が10:00〜19:00、10月1日〜4月15日が09:00〜17:00です。"}}, {"@type": "Question", "name": "カスタバラとヒエラポリスは同じ場所ですか?", "acceptedAnswer": {"@type": "Answer", "text": "はい。この都市はアンティオコス4世エピファネスの時代に、「聖なる都」を意味するヒエラポリスの名を得ました。パムッカレのヒエラポリスと区別するため、カスタバラまたはヒエラポリス・カスタバラと呼ばれます。"}}, {"@type": "Question", "name": "アルテミス・ペラシアとはどんな女神ですか?", "acceptedAnswer": {"@type": "Answer", "text": "カスタバラで崇拝された女神です。古代の著述家ストラボンは、巫女たちが素足で熱い燠の上を歩いたと伝えており、現代の研究はペラシアをヒッタイト時代のクババの地方的な姿と見ています。"}}, {"@type": "Question", "name": "カスタバラでは最近どんな発見がありましたか?", "acceptedAnswer": {"@type": "Answer", "text": "2023年に紀元前540年頃とされるアルカイック期の神殿が、2024年にはその隣で野外の岩の聖域と2つの貯水槽が見つかりました。劇場では、最近さらに5点の仮面のレリーフが出土しています。"}}, {"@type": "Question", "name": "カスタバラを発掘しているのは誰ですか?", "acceptedAnswer": {"@type": "Answer", "text": "2009〜2019年にはカラデニズ工科大学のトゥルグト・ハジュ・ゼイレク教授が発掘しました。2020年からはオスマニエ博物館とファリス・デミル准教授(オスマニエ・コルクト・アタ大学)が発掘を担当し、「未来のための遺産」プロジェクトのもとで続いています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">この都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">岩山のふもとの聖なる都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">カスタバラは、オスマニエの北北西約12km、ジェヴデティエとカラテペを結ぶ道路沿いにあり、ケスメブルン、バフチェ、カズマジャの各村の間に位置します。ジェイハン(ピラモス)川に近い小さな平野を見下ろす岩山の中世の城を中心に発展しました。城壁の内側の建物群は、城の丘を望む小さな谷の北斜面と東斜面に広がっています。</p>
-        <p class="text-slateink leading-relaxed ">その名はアナトリアの諸言語に由来し、最古の記録は1961年にバハドゥルル村付近で見つかったアラム語の境界碑文です。この都市は、セレウコス朝の王アンティオコス4世エピファネス(紀元前175〜164年)の時代の貨幣に、「聖なる都」を意味するヒエラポリスとして初めて登場します。この名は、数世紀にわたってここで崇拝された女神アルテミス・ペラシアに由来します。イギリスの旅行家J・テオドア・ベントは、1890年に碑文から都市の名を特定しました。</p>
-        <p class="text-slateink leading-relaxed ">現在見られる遺構はすべてローマ帝政期のもので、紀元後4世紀には城壁が築かれました。発掘調査から、紀元後1〜6世紀と13〜15世紀に盛んに利用されたことがわかっています。水は、デュズィチのカラゲディクから開渠で引かれていました。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">カスタバラは、オスマニエの北北西約12km、ジェヴデティエとカラテペを結ぶ道路沿いにあり、ケスメブルン、バフチェ、カズマジャの各村の間に位置します。ジェイハン(ピラモス)川に近い小さな平野を見下ろす岩山の中世の城を中心に発展しました。城壁の内側の建物群は、城の丘を望む小さな谷の北斜面と東斜面に広がっています。</p>
+        <p class="text-slateink leading-relaxed  ">その名はアナトリアの諸言語に由来し、最古の記録は1961年にバハドゥルル村付近で見つかったアラム語の境界碑文です。この都市は、セレウコス朝の王アンティオコス4世エピファネス(紀元前175〜164年)の時代の貨幣に、「聖なる都」を意味するヒエラポリスとして初めて登場します。この名は、数世紀にわたってここで崇拝された女神アルテミス・ペラシアに由来します。イギリスの旅行家J・テオドア・ベントは、1890年に碑文から都市の名を特定しました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">現在見られる遺構はすべてローマ帝政期のもので、紀元後4世紀には城壁が築かれました。発掘調査から、紀元後1〜6世紀と13〜15世紀に盛んに利用されたことがわかっています。水は、デュズィチのカラゲディクから開渠で引かれていました。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="ancient" class="filter-btn">アルカイック期とヘレニズム期</button><button type="button" data-val="roman" class="filter-btn">ローマ時代以降</button><button type="button" data-val="research" class="filter-btn">発見と発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前6世紀(前540年頃)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アルカイック期の神殿</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="city" class="filter-btn">都市の建物</button><button type="button" data-val="hill" class="filter-btn">城と聖域</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="city" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-tapinak" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">アルテミス・ペラシア:火の上を歩いた巫女たち</h2>
         <p class="text-stone-300 leading-relaxed">カスタバラの名声は、古代の地理学者ストラボンが記した儀式にあります。アルテミス・ペラシアの巫女たちは、素足で熱い燠の上を歩いても無傷だったというのです。ストラボンは、同じ話を繰り返し語る人々がいるとも付け加えています。</p><p class="text-stone-300 leading-relaxed">ペラシアを単なるアルテミスの添え名と見るべきではありません。研究者は、この女神をヒッタイトや後期ヒッタイト世界の神クババの地方的な姿と考えています。アルカイック期の神殿がクババに捧げられていた可能性があるという見方は、この解釈を裏づけます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">火の儀式</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">燃える炭の上を歩くというストラボンの記述は、この都市の信仰として最もよく知られています。</p>
@@ -415,7 +435,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">アルテミスの山の住まい</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">カスタバラのもう一つの名は、「聖なる都」を意味するヒエラポリスでした。この地方で最も古い聖地の一つで、アルテミス・ペラシアの信仰の中心地でした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">最も不思議な儀式は、古代の著述家ストラボンが記した火の儀式です。神殿の巫女たちは素足で熱い燠の上を歩き、火傷を負わなかったといいます。人々はそれを女神の加護と信じました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ペラシアという名は、しばしば「向こう側から来た者」と説明されます。一方、現代の研究は、この女神をアナトリアでさらに古い母神クババの地方的な姿と見ています。どちらの説にせよ、女神は何千年もの間、この谷にとどまり続けました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">カスタバラのもう一つの名は、「聖なる都」を意味するヒエラポリスでした。この地方で最も古い聖地の一つで、アルテミス・ペラシアの信仰の中心地でした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">最も不思議な儀式は、古代の著述家ストラボンが記した火の儀式です。神殿の巫女たちは素足で熱い燠の上を歩き、火傷を負わなかったといいます。人々はそれを女神の加護と信じました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ペラシアという名は、しばしば「向こう側から来た者」と説明されます。一方、現代の研究は、この女神をアナトリアでさらに古い母神クババの地方的な姿と見ています。どちらの説にせよ、女神は何千年もの間、この谷にとどまり続けました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -426,7 +447,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">文化観光省の資料、学術研究、発掘ニュースに基づく選りすぐりの文献です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://muze.gov.tr/s3/MysFileLibrary/75fdaf5e-10ee-4bb1-abc6-321607297ea9.pdf" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式ガイド</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kastabala Antik Kenti</h3>
@@ -531,10 +552,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">オスマニエ中心部</td><td class="px-5 py-2.5 text-slateink">約12km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カラテペ=アスランタシュ野外博物館</td><td class="px-5 py-2.5 text-slateink">約25km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アナヴァルザ(アナザルボス)</td><td class="px-5 py-2.5 text-slateink">約55km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アダナ</td><td class="px-5 py-2.5 text-slateink">約105km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ガズィアンテプ</td><td class="px-5 py-2.5 text-slateink">約125km</td><td class="px-5 py-2.5 text-slateink">約1時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イスケンデルン</td><td class="px-5 py-2.5 text-slateink">約75km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">カスタバラ+カラテペ=アスランタシュ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にカスタバラを訪れ、そのままカラテペ=アスランタシュ野外博物館へ向かいます。同じ日に後期ヒッタイトの門のレリーフとローマ時代の列柱道路を見ることで、キリキアの歴史の両端がつながります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">チュクロヴァの都市めぐり</h3><p class="text-sm text-slateink mt-2 leading-relaxed">カスタバラのあとはオスマニエでアラ・モスクとトプラッカレ城に立ち寄り、翌日はアナヴァルザへ足を延ばします。キリキア平原のローマ時代と中世の遺産を並べて見ることができます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡へ直通の公共交通機関はありません。オスマニエのバスターミナルからタクシーで20〜25分ほどです。ジェヴデティエ=カラテペ道路を車で走るのが最も現実的で、オスマニエからカスタバラの標識に従います。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">チュクロヴァの夏はとても暑いため、早朝か夕方に訪れましょう。列柱道路と劇場の周辺は日陰が少ないので、帽子と水を持参してください。発掘期間中は立入できない区域があることもあります。作業区域には入らないでください。</p></div>
         </div>
@@ -619,6 +640,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -626,7 +651,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

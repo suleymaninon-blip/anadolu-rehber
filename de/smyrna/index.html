@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Smyrna", "description": "Führer zu Smyrna: die Agora von İzmir, Faustina-Tor, Basilika und Kadifekale; Alexanders Traum, der Wiederaufbau unter Mark Aurel, Eintrittspreis, Öffnungszeiten und Anreise.", "url": "https://anatoliaguides.com/de/smyrna/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Agora_of_Smyrna%2C_built_during_the_Hellenistic_era_at_the_base_of_Pagos_Hill_and_totally_rebuilt_under_Marcus_Aurelius_after_the_destructive_178_AD_earthquake%2C_Izmir%2C_Turkey_%2818702047681%29.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.4192, "longitude": 27.1287}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt die Agora von Smyrna?", "acceptedAnswer": {"@type": "Answer", "text": "Im Landkreis Konak in İzmir, im Viertel Namazgah, nahe dem Kemeraltı-Basar."}}, {"@type": "Question", "name": "Wie hoch ist der Eintritt?", "acceptedAnswer": {"@type": "Answer", "text": "6 € für ausländische Besucher; türkische Staatsbürger kommen mit der MüzeKart herein. Prüfen Sie den aktuellen Tarif im Portal Turkish Museums."}}, {"@type": "Question", "name": "Wie sind die Öffnungszeiten?", "acceptedAnswer": {"@type": "Answer", "text": "Im Sommer (1. April – 1. Oktober) ist von 08:30 bis 19:00 geöffnet, im Winter (1. Oktober – 1. April) von 08:30 bis 17:30."}}, {"@type": "Question", "name": "Wann wurde die Agora gebaut?", "acceptedAnswer": {"@type": "Answer", "text": "Die Grabungen zeigen, dass die Agora im späten 4. Jahrhundert v. Chr. geplant wurde, bald nach Alexander. Die heutigen Reste gehören größtenteils zur römischen Agora, die nach dem Erdbeben von 178 n. Chr. wiederaufgebaut wurde."}}, {"@type": "Question", "name": "Sind Alt-Smyrna und die Agora derselbe Ort?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Alt-Smyrna ist der Hügel Tepekule in Bayraklı und stammt aus dem 11.–4. Jahrhundert v. Chr.; die Agora ist das Zentrum der neuen Stadt, die an den Fuß des Pagos zog."}}, {"@type": "Question", "name": "Wird noch gegraben?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Die Grabungen an der Agora begannen 1933; seit Juli 2007 werden die Arbeiten unter Leitung von Doz. Dr. Akın Ersoy an Orten wie der Agora, Kadifekale und dem Theater von Smyrna fortgesetzt."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Zwei Smyrnas an zwei Ufern der Bucht</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Smyrnas Geschichte beginnt auf einer kleinen Halbinsel im heutigen Bayraklı. Eine von Äolern um das 11. Jahrhundert v. Chr. gegründete Siedlung wurde von Ioniern aus Kolophon übernommen; im 7. Jahrhundert v. Chr. wurde Smyrna zu einer der starken Handelsstädte der Region, mit rasterförmigem Straßennetz und einem großen Athenatempel. Um 600 v. Chr. zerstörten die Lyder die Stadt, und nach Strabon lebten die Menschen die folgenden vier Jahrhunderte in Dörfern.</p>
-        <p class="text-slateink leading-relaxed ">Das zweite Leben der Stadt begann an den Hängen des Pagos, des heutigen Kadifekale. Pausanias erzählt, wie Alexander hier im Schlaf von den Nemesen im Traum aufgesucht wurde, die ihm auftrugen, eine Stadt zu gründen und die Smyrnäer dorthin zu versetzen; Antigonos und Lysimachos bauten die Stadt dann, erweiterten sie und umgaben sie mit Mauern. Die Agora wurde bald nach Alexander als Handels- und Verwaltungszentrum der neuen Stadt geplant.</p>
-        <p class="text-slateink leading-relaxed ">Als das große Erdbeben von 178 n. Chr. die Agora zerstörte, wurde die Stadt mit Unterstützung Mark Aurels und seiner Frau Faustina wiederaufgebaut; das meiste, was wir heute sehen, gehört zu diesem römischen Wiederaufbau. Die Nutzung des Geländes als Friedhof in byzantinischer und osmanischer Zeit trug dazu bei, die Reste unter späterer Besiedlung zu bewahren.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Smyrnas Geschichte beginnt auf einer kleinen Halbinsel im heutigen Bayraklı. Eine von Äolern um das 11. Jahrhundert v. Chr. gegründete Siedlung wurde von Ioniern aus Kolophon übernommen; im 7. Jahrhundert v. Chr. wurde Smyrna zu einer der starken Handelsstädte der Region, mit rasterförmigem Straßennetz und einem großen Athenatempel. Um 600 v. Chr. zerstörten die Lyder die Stadt, und nach Strabon lebten die Menschen die folgenden vier Jahrhunderte in Dörfern.</p>
+        <p class="text-slateink leading-relaxed  ">Das zweite Leben der Stadt begann an den Hängen des Pagos, des heutigen Kadifekale. Pausanias erzählt, wie Alexander hier im Schlaf von den Nemesen im Traum aufgesucht wurde, die ihm auftrugen, eine Stadt zu gründen und die Smyrnäer dorthin zu versetzen; Antigonos und Lysimachos bauten die Stadt dann, erweiterten sie und umgaben sie mit Mauern. Die Agora wurde bald nach Alexander als Handels- und Verwaltungszentrum der neuen Stadt geplant.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Als das große Erdbeben von 178 n. Chr. die Agora zerstörte, wurde die Stadt mit Unterstützung Mark Aurels und seiner Frau Faustina wiederaufgebaut; das meiste, was wir heute sehen, gehört zu diesem römischen Wiederaufbau. Die Nutzung des Geländes als Friedhof in byzantinischer und osmanischer Zeit trug dazu bei, die Reste unter späterer Besiedlung zu bewahren.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Alt-Smyrna</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistisch</button><button type="button" data-val="roman" class="filter-btn">Römisch</button><button type="button" data-val="later" class="filter-btn">Später und Ausgrabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">um das 11. Jh. v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Äolische Siedlung, dann Ionier</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="agora" class="filter-btn">Agora</button><button type="button" data-val="city" class="filter-btn">Stadt und Umgebung</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bazilika" data-group="agora" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Izmir_agora_substructure_6258.jpg?width=1920" data-cap="Nordbasilika und Galerien des Unterbaus" aria-label="Foto vergrößern: Nordbasilika und Galerien des Unterbaus"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Izmir_agora_substructure_6258.jpg?width=800" alt="Nordbasilika und Galerien des Unterbaus" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -365,6 +383,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (5)</button>
+      </div>
     </div>
   </section>
 
@@ -376,7 +396,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Die Agora neu geboren: Mark Aurel und Faustina</h2>
         <p class="text-stone-300 leading-relaxed">Die Agora wurde zuerst Ende des 4. Jahrhunderts v. Chr. als Verwaltungs-, Gerichts- und Handelszentrum der Stadt geplant. Das abschüssige Gelände wurde durch den Bau von Galerien des Unterbaus eingeebnet, über denen eine Säulenterrasse entstand.</p><p class="text-stone-300 leading-relaxed">Als das Erdbeben von 178 n. Chr. diese Bauten zum Einsturz brachte, wurden sie mit römischer Unterstützung wiederaufgebaut. Die heute sichtbare Architektur ist die jener Zeit: kräftige gewölbte Galerien im Untergeschoss und darüber die Säulenhallen korinthischer Ordnung.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Faustina-Tor</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Das Porträt der Faustina am Schlussstein spricht von der Dankbarkeit der Smyrnäer gegenüber dem Kaiser. 2004 wurde das Tor auf seine ursprünglichen Maße zurückgeführt.</p>
@@ -396,11 +416,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Stadt der tausend Jahre</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">İzmir, das antike Smyrna, war eine der Städte, die für sich beanspruchten, Homers Geburtsort zu sein. Homer soll als „der Mann, geboren an den Ufern des Flusses Meles“ bezeichnet worden sein; der Meles fließt noch immer.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Um 600 v. Chr. zerstörten die Lyder die Stadt, und jahrhundertelang lebten ihre Menschen in Dörfern.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Dann erschienen Alexander im Traum zwei Göttinnen und baten ihn, Smyrna am Fuß des Pagos neu zu gründen. Alexander ließ die Stadt wiederaufbauen, und sie wurde neu geboren. Sie hatte gelernt, zu sterben und wieder aufzustehen.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">İzmir, das antike Smyrna, war eine der Städte, die für sich beanspruchten, Homers Geburtsort zu sein. Homer soll als „der Mann, geboren an den Ufern des Flusses Meles“ bezeichnet worden sein; der Meles fließt noch immer.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Um 600 v. Chr. zerstörten die Lyder die Stadt, und jahrhundertelang lebten ihre Menschen in Dörfern.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Dann erschienen Alexander im Traum zwei Göttinnen und baten ihn, Smyrna am Fuß des Pagos neu zu gründen. Alexander ließ die Stadt wiederaufbauen, und sie wurde neu geboren. Sie hatte gelernt, zu sterben und wieder aufzustehen.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_homeros_szjoed" alt="Homer" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Homer</h3>
@@ -427,7 +448,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl von Ministeriumsunterlagen, Grabungszusammenfassungen und antiken Texten zur Agora von Smyrna, zu Alt-Smyrna und zur Gründungslegende der Stadt.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://izmir.ktb.gov.tr/EN-240781/izmir-agora.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Ministry Record</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">İzmir Agora (Agora of Smyrna)</h3>
@@ -538,10 +559,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kemeraltı-Basar</td><td class="px-5 py-2.5 text-slateink">~0,5 km</td><td class="px-5 py-2.5 text-slateink">~7 Min. zu Fuß</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Konak-Platz</td><td class="px-5 py-2.5 text-slateink">~1,5 km</td><td class="px-5 py-2.5 text-slateink">~20 Min. zu Fuß</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kadifekale</td><td class="px-5 py-2.5 text-slateink">~1,5 km</td><td class="px-5 py-2.5 text-slateink">~5 Min. mit dem Auto</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alt-Smyrna (Bayraklı)</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen İzmir Adnan Menderes</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ephesos (Selçuk)</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Agora + Kemeraltı + Kadifekale</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie die Agora am Vormittag und essen und bummeln Sie mittags im Kemeraltı-Basar. Gegen Sonnenuntergang fahren Sie hinauf nach Kadifekale, um den Blick über die Bucht zu genießen.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Agora + Archäologisches Museum İzmir</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie die Agora und sehen Sie dann die Funde der Stadt im Archäologischen Museum İzmir. Zum Abschluss besuchen Sie Alt-Smyrna in Bayraklı, um die beiden Epochen Smyrnas an einem einzigen Tag zu vergleichen.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sie können von Konak oder Basmane zu Fuß gehen oder ein Taxi nehmen; der Fußweg durch Kemeraltı dauert etwa 15–20 Minuten. Wer mit dem Auto kommt, findet in der Nähe nur begrenzt Parkplätze.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Im Sommer gibt es wenig Schatten, also kommen Sie früh und bringen Sie Wasser mit. Die Galerien im Untergeschoss sind kühl; tragen Sie bequeme Schuhe wegen des rutschigen Bodens.</p></div>
         </div>
@@ -626,6 +647,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -633,7 +658,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

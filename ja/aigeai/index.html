@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アイゲアイ", "description": "アダナ県ユムルタルクのアイゲアイ。アスクレピオス信仰、マケドニア時代の墓地、アヤス城と中世のラヤッツォを、歴史、発掘、見学のヒントとともに紹介します。", "url": "https://anatoliaguides.com/ja/aigeai/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_1840.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Adana", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.05, "longitude": 35.98}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "アイゲアイは現在どこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "古代都市は、アダナ県ユムルタルク郡の中心の下にあり、アダナから約82 km、ジェイハンから約35 kmです。"}}, {"@type": "Question", "name": "アイゲアイでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "見られるもののほとんどは中世のもので、港のそばのアヤス城と沖の海の城です。古代の神殿などの建物は、町の下にあるか、場所が特定されていません。"}}, {"@type": "Question", "name": "入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "公式資料では、現在の料金も開場時間も確認できませんでした。訪れる前に、アダナ県文化観光局にお尋ねになることをおすすめします。"}}, {"@type": "Question", "name": "アスクレピオス神殿はどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "貨幣と文献が神殿の存在を裏づけていますが、その場所はまだ特定されていません。"}}, {"@type": "Question", "name": "2026年の発掘では何が見つかりましたか。", "acceptedAnswer": {"@type": "Answer", "text": "アダナ博物館局が行った緊急発掘で、約33デカールの墓地に30基の墓が確認され、ヘレニズム時代の墓10基が完全に発掘されました。学術顧問は、一部がマケドニア兵の墓かもしれないと述べていますが、今のところ仮説にすぎません。"}}, {"@type": "Question", "name": "アヤスという名前はどこから来たのですか。", "acceptedAnswer": {"@type": "Answer", "text": "中世には、この都市はラヤッツォと呼ばれていました。1337年にマムルーク朝が占領するとアヤスとなり、ユムルタルクという名はのちに付けられました。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">山羊の都市からアヤスへ</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">アイゲアイの名は、ギリシア語で「山羊」を意味する語に由来すると考えられています。都市はヘレニズム時代に、おそらくセレウコス朝の支配下で、イッソス湾を押さえる海軍基地として創建されました。アレクサンドロス大王のマケドニア兵が、大王を記念して建てたとする伝承もあり、貨幣はこの都市をアレクサンドロスとマケドニアに結びつけています。</p>
-        <p class="text-slateink leading-relaxed ">紀元前2世紀から独自の貨幣を発行したアイゲアイは、紀元前47年にカエサルから自由都市の地位を与えられ、貨幣に「カエサル紀元」を用いました。紀元後2世紀半ばからは、海軍基地、交易港、癒しの中心地として際立つ存在になりました。3世紀には、セプティミウス・セウェルスとカラカララの来訪、セウェルス・アレクサンデルの時代のネオコロスの称号に支えられ、アスクレピオス信仰が都市の象徴となりました。</p>
-        <p class="text-slateink leading-relaxed ">中世には、ラヤッツォとしてジェノヴァとヴェネツィアの商人の主要な港の一つとなりました。1337年にマムルーク朝が占領するとアヤスと呼ばれ、1517年にオスマン朝が到来すると、商業上の役割は薄れました。19世紀には小さな町となり、現在はユムルタルク郡の中心です。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">アイゲアイの名は、ギリシア語で「山羊」を意味する語に由来すると考えられています。都市はヘレニズム時代に、おそらくセレウコス朝の支配下で、イッソス湾を押さえる海軍基地として創建されました。アレクサンドロス大王のマケドニア兵が、大王を記念して建てたとする伝承もあり、貨幣はこの都市をアレクサンドロスとマケドニアに結びつけています。</p>
+        <p class="text-slateink leading-relaxed  ">紀元前2世紀から独自の貨幣を発行したアイゲアイは、紀元前47年にカエサルから自由都市の地位を与えられ、貨幣に「カエサル紀元」を用いました。紀元後2世紀半ばからは、海軍基地、交易港、癒しの中心地として際立つ存在になりました。3世紀には、セプティミウス・セウェルスとカラカララの来訪、セウェルス・アレクサンデルの時代のネオコロスの称号に支えられ、アスクレピオス信仰が都市の象徴となりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">中世には、ラヤッツォとしてジェノヴァとヴェネツィアの商人の主要な港の一つとなりました。1337年にマムルーク朝が占領するとアヤスと呼ばれ、1517年にオスマン朝が到来すると、商業上の役割は薄れました。19世紀には小さな町となり、現在はユムルタルク郡の中心です。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="ancient" class="filter-btn">ヘレニズム・ローマ時代</button><button type="button" data-val="late" class="filter-btn">古代末期</button><button type="button" data-val="medieval" class="filter-btn">中世以降</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ヘレニズム時代</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">海軍基地としての創建</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="medieval" class="filter-btn">中世の建造物</button><button type="button" data-val="ancient" class="filter-btn">古代の遺構</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ayas-kalesi" data-group="medieval" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_2444.jpg?width=1920" data-cap="アヤス城（陸の城）" aria-label="写真を拡大: アヤス城（陸の城）"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_2444.jpg?width=800" alt="アヤス城（陸の城）" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -293,7 +311,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">癒しの神と皇帝たち</h2>
         <p class="text-stone-300 leading-relaxed">アイゲアイのアスクレピオス信仰は、単なる医療の中心ではありませんでした。紀元後3世紀には、皇帝たちが貨幣の上で、この都市と神への帰依を表明しました。215年のカラカラの病の回復や、セウェルス・アレクサンデルが神殿の大祭司とみなされたことは、その絆を示す例です。</p><p class="text-stone-300 leading-relaxed">キリスト教が台頭しても、この信仰は簡単には消えませんでした。史料によれば、コンスタンティヌスは神殿を破壊させ、ユリアヌスはその再建を命じました。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">貨幣に刻まれた神殿</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">コンモドゥス時代の貨幣には、アスクレピオスが4本柱の神殿の中に表されています。</p>
@@ -313,11 +331,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">キリキアの港の謎</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">アイゲアイは、キリキア平野が海へ開く玄関口でした。平野で採れた穀物とオリーブ油が、ここで船に積まれ、ほかの港へ運ばれました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">地元の言い伝えでは、この都市の聖域で口にした言葉は、数年後にすべて現実になるといいます。そのため、詩人や癒しを求める人々は、言葉を慎重に選びました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">今日、古代の港の跡は地中海を見つめています。船はもういませんが、水平線は今も変わりません。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">アイゲアイは、キリキア平野が海へ開く玄関口でした。平野で採れた穀物とオリーブ油が、ここで船に積まれ、ほかの港へ運ばれました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">地元の言い伝えでは、この都市の聖域で口にした言葉は、数年後にすべて現実になるといいます。そのため、詩人や癒しを求める人々は、言葉を慎重に選びました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">今日、古代の港の跡は地中海を見つめています。船はもういませんが、水平線は今も変わりません。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">テュアナのアポロニオス</h3>
@@ -334,7 +353,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">アイゲアイに関する学術研究と報道から選んだ資料です。要約は概要を知るためのものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://arastirmax.com/en/system/files/dergiler/260436/makaleler/2/2/arastirmax-kilikyadaki-aigeai-kenti-tarihi.pdf" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">都市の歴史</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kilikya&#39;daki Aigeai Kenti ve Tarihi</h3>
@@ -439,10 +458,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ジェイハン (Ceyhan)</td><td class="px-5 py-2.5 text-slateink">約35 km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アダナ中心部</td><td class="px-5 py-2.5 text-slateink">約82 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アダナ・シャクルパシャ空港</td><td class="px-5 py-2.5 text-slateink">約90 km</td><td class="px-5 py-2.5 text-slateink">約1時間20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ユムルタルク潟国立公園</td><td class="px-5 py-2.5 text-slateink">約10 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アイゲアイ＋ユムルタルクの海岸</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前はアヤス城と港を見学し、そのあと海岸を散策します。昼食は海辺のレストランでどうぞ。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アイゲアイ＋アダナ博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アダナ考古学博物館でこの地方の出土品を見たあと、ユムルタルクへ向かい、現地で都市を知ってください。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アダナからユムルタルクへは、ジェイハン経由のドルムシュ（ミニバス）が出ています。時刻表は季節によって変わるため、事前にご確認ください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">城は一部が廃墟となっており、地面が不整地なので、丈夫な靴をお履きください。夏は、昼の暑さを避けて午前中に訪れるのがおすすめです。</p></div>
         </div>
@@ -527,6 +546,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -534,7 +557,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

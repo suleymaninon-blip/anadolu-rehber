@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Sardes", "description": "Sardes rehberi: Lidya'nın başkenti, Kroisos'un altını, Artemis Tapınağı, gymnasium ve antik dünyanın en büyük sinagogu; güncel ücret, saatler ve ulaşım.", "url": "https://anatoliaguides.com/sardes/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_%2816391012853%29.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Manisa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.48, "longitude": 28.05}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sardes nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Manisa'nın Salihli ilçesine bağlı Sart Mahallesi'nde, İzmir–Ankara karayolunun kenarındadır. Salihli'ye yaklaşık 10 dakika, İzmir'e yaklaşık 1 saat 15 dakikalık yoldadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, MüzeKart geçerlidir. T.C. vatandaşları için yetişkin bilet 200 TL'dir; yabancı ziyaretçiler 3 € öder (1 Nisan 2027'den itibaren 5 €)."}}, {"@type": "Question", "name": "İlk madeni para gerçekten Sardes'te mi basıldı?", "acceptedAnswer": {"@type": "Answer", "text": "İlk sikkeler Lidya'da, MÖ 7. yüzyıl sonu ile 6. yüzyıl başında elektrondan basıldı ve Sardes bu krallığın başkentiydi. Saf altın ve gümüş sikkeler ise Kroisos dönemine atfedilir; Sardes'teki arıtma atölyeleri bu işin en eski kanıtıdır."}}, {"@type": "Question", "name": "Sardes UNESCO Dünya Mirası mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. 'Sardes ve Bin Tepe Lidya Tümülüsleri' adıyla 2025'te UNESCO Dünya Mirası Listesi'ne alındı."}}, {"@type": "Question", "name": "Sardes'i gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Gymnasium, sinagog ve Artemis Tapınağı için 2–3 saat yeterlidir. Bin Tepe tümülüslerini de görmek isterseniz yarım gün ayırın."}}, {"@type": "Question", "name": "Sardes Yedi Kilise'den biri mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Yeni Ahit'teki Vahiy Kitabı'nda mektup gönderilen Asya'nın yedi kilisesinden biri Sardes'tedir. Artemis Tapınağı'nın köşesindeki küçük Bizans şapeli bu dönemin izlerinden biridir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Altının ve paranın başkenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Sardes, Bozdağ&#39;dan inen Paktolos (bugünkü Sart Çayı) ile Gediz ovasının buluştuğu yerde, sarp bir akropolün eteğinde kuruldu. MÖ 7. ve 6. yüzyıllarda Gyges, Alyattes ve Kroisos gibi Lidya krallarının başkenti olarak Ege kıyısından Kızılırmak&#39;a uzanan bir krallığı yönetti. Paktolos&#39;un taşıdığı alüvyal altın, kente antik dünyanın en zengin yeri ünü kazandırdı.</p>
-        <p class="text-slateink leading-relaxed ">Lidyalılar bu zenginliği yeni bir icatla dolaşıma soktular: değeri devlet damgasıyla güvence altına alınan madeni para. İlk sikkeler doğal altın-gümüş alaşımı olan elektrondan basıldı; Kroisos dönemine ise saf altın ve gümüş sikkeler atfedilir. Kazılarda surların dışında bulunan atölyeler, elektronun altın ve gümüşe ayrıştırıldığına dair dünyadaki en eski kanıtı sunar.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 547/546 dolayında Pers kralı Kyros&#39;un kenti almasıyla Lidya Krallığı sona erdi, ama Sardes önemini yitirmedi: Pers satraplığının merkezi ve Kral Yolu&#39;nun batı ucu oldu. Hellenistik dönemde dev Artemis Tapınağı yükseldi; MS 17&#39;deki büyük depremden sonra İmparator Tiberius&#39;un desteğiyle yeniden kurulan Roma kenti mermer hamamlar ve bir sinagogla donandı. Vahiy Kitabı&#39;nda adı geçen yedi kiliseden biri olan Sardes, Bizans döneminde de piskoposluk merkezi olarak yaşadı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Sardes, Bozdağ&#39;dan inen Paktolos (bugünkü Sart Çayı) ile Gediz ovasının buluştuğu yerde, sarp bir akropolün eteğinde kuruldu. MÖ 7. ve 6. yüzyıllarda Gyges, Alyattes ve Kroisos gibi Lidya krallarının başkenti olarak Ege kıyısından Kızılırmak&#39;a uzanan bir krallığı yönetti. Paktolos&#39;un taşıdığı alüvyal altın, kente antik dünyanın en zengin yeri ünü kazandırdı.</p>
+        <p class="text-slateink leading-relaxed  ">Lidyalılar bu zenginliği yeni bir icatla dolaşıma soktular: değeri devlet damgasıyla güvence altına alınan madeni para. İlk sikkeler doğal altın-gümüş alaşımı olan elektrondan basıldı; Kroisos dönemine ise saf altın ve gümüş sikkeler atfedilir. Kazılarda surların dışında bulunan atölyeler, elektronun altın ve gümüşe ayrıştırıldığına dair dünyadaki en eski kanıtı sunar.</p>
+        <p class="text-slateink leading-relaxed  m-ek">MÖ 547/546 dolayında Pers kralı Kyros&#39;un kenti almasıyla Lidya Krallığı sona erdi, ama Sardes önemini yitirmedi: Pers satraplığının merkezi ve Kral Yolu&#39;nun batı ucu oldu. Hellenistik dönemde dev Artemis Tapınağı yükseldi; MS 17&#39;deki büyük depremden sonra İmparator Tiberius&#39;un desteğiyle yeniden kurulan Roma kenti mermer hamamlar ve bir sinagogla donandı. Vahiy Kitabı&#39;nda adı geçen yedi kiliseden biri olan Sardes, Bizans döneminde de piskoposluk merkezi olarak yaşadı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="lydian" class="filter-btn">Lidya</button><button type="button" data-val="persian" class="filter-btn">Pers &amp; Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma &amp; Bizans</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lydian" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 7. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Lidya&#39;nın yükselişi</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="lydian" class="filter-btn">Lidya Mirası</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-artemis" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Artemis_Sardis_Turkey4.jpg?width=1920" data-cap="Artemis Tapınağı" aria-label="Fotoğrafı büyüt: Artemis Tapınağı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Artemis_Sardis_Turkey4.jpg?width=800" alt="Artemis Tapınağı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -378,6 +396,8 @@
           <a href="#m-artemis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (5)</button>
+      </div>
     </div>
   </section>
 
@@ -389,7 +409,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Paranın doğduğu kent</h2>
         <p class="text-stone-300 leading-relaxed">Herodot&#39;a göre Lidyalılar altın ve gümüş sikke basan ve kullanan ilk insanlardı. Paktolos&#39;un dağdan sürüklediği altın tozu, doğada gümüşle karışık halde, elektron olarak bulunuyordu. Lidyalı krallar bu metali belirli ağırlıklarda dökülmüş ve damgalanmış parçalara dönüştürerek, değerini devletin güvencesine bağlayan ilk madeni parayı yarattılar.</p><p class="text-stone-300 leading-relaxed">Kroisos döneminde bir adım daha atıldı: elektron arıtılarak saf altın ve saf gümüş elde edildi ve iki ayrı metalden sikkeler basıldı. Harvard–Cornell kazılarının Paktolos kıyısında bulduğu arıtma ocakları bu teknolojinin izlerini taşır. &#39;Kroisos kadar zengin&#39; deyimi, bu atölyelerden çıkan servetin hatırasıdır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Elektron</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Paktolos&#39;un taşıdığı doğal altın-gümüş alaşımı; ilk Lidya sikkeleri bu soluk sarı metalden basıldı ve aslan başı damgası taşıdı.</p>
@@ -409,11 +429,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Altına Dokunan Kral</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Frigya kralı Midas, tanrı Dionysos&#39;un yaşlı hocası Silenos&#39;u konuk edip ona iyilik yapmıştı. Tanrı teşekkür olarak ona bir dilek hakkı tanıdı. Midas düşünmeden &#39;Dokunduğum her şey altına dönsün&#39; dedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">İlk başta harika görünüyordu; ta ki yemek yemek isteyene kadar. Ekmek altına döndü, su altına döndü. Anlatının sonraki biçimlerine göre sevgili kızını kucakladığında o da altına döndü. Midas ağlayarak Dionysos&#39;a yalvardı; tanrı ona Sardes&#39;in yanından akan Paktolos ırmağının kaynağında yıkanmasını söyledi. Kral suya girince lanetten kurtuldu, altın gücü ise ırmağa geçti. Antik çağ insanları Paktolos&#39;un kumlarındaki altını bu öyküyle açıkladı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Midas gerçek bir kraldı: Asur kayıtlarında &#39;Mita&#39; adıyla geçen Frig hükümdarıyla özdeşleştirilir. Ama Lidya&#39;nın gerçek altını efsaneden değil, Paktolos&#39;un Bozdağ&#39;dan sürüklediği altın tozundan geliyordu.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Frigya kralı Midas, tanrı Dionysos&#39;un yaşlı hocası Silenos&#39;u konuk edip ona iyilik yapmıştı. Tanrı teşekkür olarak ona bir dilek hakkı tanıdı. Midas düşünmeden &#39;Dokunduğum her şey altına dönsün&#39; dedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">İlk başta harika görünüyordu; ta ki yemek yemek isteyene kadar. Ekmek altına döndü, su altına döndü. Anlatının sonraki biçimlerine göre sevgili kızını kucakladığında o da altına döndü. Midas ağlayarak Dionysos&#39;a yalvardı; tanrı ona Sardes&#39;in yanından akan Paktolos ırmağının kaynağında yıkanmasını söyledi. Kral suya girince lanetten kurtuldu, altın gücü ise ırmağa geçti. Antik çağ insanları Paktolos&#39;un kumlarındaki altını bu öyküyle açıkladı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Midas gerçek bir kraldı: Asur kayıtlarında &#39;Mita&#39; adıyla geçen Frig hükümdarıyla özdeşleştirilir. Ama Lidya&#39;nın gerçek altını efsaneden değil, Paktolos&#39;un Bozdağ&#39;dan sürüklediği altın tozundan geliyordu.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Kroisos</h3>
@@ -430,7 +451,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Sardes üzerine UNESCO belgeleri, kazı yayınları, müze kaynakları ve antik metinlerden bir seçki; yayınların çoğu İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1731/documents/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sardis and the Lydian Tumuli of Bin Tepe</h3>
@@ -535,10 +556,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Salihli merkezi</td><td class="px-5 py-2.5 text-slateink">~9 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bin Tepe tümülüsleri</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alaşehir (Philadelphia)</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manisa merkezi</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir merkez (Konak)</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Havalimanı</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 20 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sardes + Bin Tepe</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah gymnasium, sinagog ve Artemis Tapınağı&#39;nı gezin. Öğleden sonra Gediz&#39;i geçip Marmara Gölü kıyısındaki Bin Tepe tümülüslerine, en büyüğü olan Alyattes tümülüsüne uzanın.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sardes + Kula + Alaşehir</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sardes&#39;ten sonra doğuya, volkanik Kula Jeoparkı&#39;na ve Osmanlı evleriyle ünlü Kula&#39;ya geçin. Dönüşte Yedi Kilise&#39;den biri olan Philadelphia&#39;nın (Alaşehir) Aziz Yuhanna Kilisesi kalıntılarına uğrayabilirsiniz.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">İzmir Basmane&#39;den kalkan Alaşehir ve Uşak yönlü bölgesel trenler Sart istasyonunda durur; istasyon ören yerine yürüme mesafesindedir. Karayoluyla İzmir–Salihli arası otobüs ve dolmuşlar da Sart&#39;tan geçer.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yazın öğle saatleri çok sıcaktır; ziyareti sabaha ya da akşamüstüne planlayın. Artemis Tapınağı&#39;nın arkasındaki akropol ve kırmızımsı yamaçlar, öğleden sonra ışığında en güzel görünümüne kavuşur.</p></div>
         </div>
@@ -623,6 +644,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -630,7 +655,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

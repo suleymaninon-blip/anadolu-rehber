@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ゼウグマ・モザイク博物館", "description": "ガズィアンテプのゼウグマ・モザイク博物館。ジプシーの少女、オーケアノスとテーテュースのモザイク、青銅のマルス像、ベルキスの古代ゼウグマと最新の見学情報。", "url": "https://anatoliaguides.com/ja/zeugma-mozaik-muzesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ZeugmaMuseum3.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Gaziantep", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.06, "longitude": 37.38}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ゼウグマ・モザイク博物館と古代都市ゼウグマは同じ場所ですか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。モザイク博物館はガズィアンテプ中心部にあり、古代都市は約55 km離れたニジプ郡のベルキス村にあります。博物館ではモザイクとマルス像を、遺跡では発掘された建物を見ます。"}}, {"@type": "Question", "name": "入場料はいくらですか。", "acceptedAnswer": {"@type": "Answer", "text": "トルコ博物館のサイトによれば、トルコ国民の大人は200トルコリラ、外国人観光客は12ユーロです。0〜18歳と65歳以上のトルコ国民、0〜8歳の外国人の子どもは無料です。料金は毎年改定されるため、訪問前に公式ページでご確認ください。"}}, {"@type": "Question", "name": "ジプシーの少女のモザイクは博物館のどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "モザイクは、博物館の2階の専用の部屋に展示されています。2018年にアメリカから返還された12点の断片も、同じ区画で、モザイクの周囲にあります。"}}, {"@type": "Question", "name": "見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "主な作品を見るには1時間半から2時間で十分です。モザイクを詳しく見るなら、2〜3時間を見込んでください。"}}, {"@type": "Question", "name": "古代都市ゼウグマも訪れられますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。ベルキスの遺跡は、独自の入場券と開場時間で公開されています。ガズィアンテプから自家用車かタクシーで約1時間です。最新の料金と開場時間は、トルコ博物館のサイトでご確認ください。"}}, {"@type": "Question", "name": "博物館を訪れるのに最適な時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "博物館は一年を通して開いています。夏の昼間はとても暑くなることがあるため、混雑を避けるには、平日の午前か夕方がおすすめです。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">博物館</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">ダムの水から都市を救う</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ゼウグマの名は、「橋」や「渡河点」を意味するギリシア語に由来します。ユーフラテス川で最も渡りやすい場所の一つに築かれた都市は、ローマ時代に交易と軍の移動の要衝となりました。遺跡は現在のニジプ近くのベルキス村にあり、モザイクはガズィアンテプ中心部の博物館に展示されています。</p>
-        <p class="text-slateink leading-relaxed ">2000年のビレジク・ダムの建設は、都市を水没させる危険がありました。ガズィアンテプ博物館が1987年から続けてきた調査に加えて、集中的な緊急発掘が行われ、水位が上がる前に、数百平方メートルのモザイク、壁画、噴水、柱が運び出されました。それらのために旧テケル工場の敷地に2008年から2010年に建てられた博物館は、2011年9月9日に開館しました。</p>
-        <p class="text-slateink leading-relaxed ">この博物館は、単なるモザイクの保管庫ではありません。見学はユーフラテス川にいちばん近い都市の最下段から始まって上へ登り、邸宅の部屋、中庭、噴水、通りが実物大で再現されています。そのため、どのモザイクも、食堂や水盤の床という本来の場所で読み解くことができます。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ゼウグマの名は、「橋」や「渡河点」を意味するギリシア語に由来します。ユーフラテス川で最も渡りやすい場所の一つに築かれた都市は、ローマ時代に交易と軍の移動の要衝となりました。遺跡は現在のニジプ近くのベルキス村にあり、モザイクはガズィアンテプ中心部の博物館に展示されています。</p>
+        <p class="text-slateink leading-relaxed  ">2000年のビレジク・ダムの建設は、都市を水没させる危険がありました。ガズィアンテプ博物館が1987年から続けてきた調査に加えて、集中的な緊急発掘が行われ、水位が上がる前に、数百平方メートルのモザイク、壁画、噴水、柱が運び出されました。それらのために旧テケル工場の敷地に2008年から2010年に建てられた博物館は、2011年9月9日に開館しました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">この博物館は、単なるモザイクの保管庫ではありません。見学はユーフラテス川にいちばん近い都市の最下段から始まって上へ登り、邸宅の部屋、中庭、噴水、通りが実物大で再現されています。そのため、どのモザイクも、食堂や水盤の床という本来の場所で読み解くことができます。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="ancient" class="filter-btn">古代のゼウグマ</button><button type="button" data-val="rescue" class="filter-btn">緊急発掘</button><button type="button" data-val="museum" class="filter-btn">博物館の時代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前300年頃</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ユーフラテス川のセレウケイア建設</h3>
@@ -220,7 +238,7 @@
         <button type="button" data-val="mosaic" class="filter-btn">モザイク</button><button type="button" data-val="sculpture" class="filter-btn">彫刻</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-cingene-kizi" data-group="mosaic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Gypsy_Girl_Mosaic_of_Zeugma_1250575.gif?width=1920" data-cap="ジプシーの少女のモザイク" aria-label="写真を拡大: ジプシーの少女のモザイク"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Gypsy_Girl_Mosaic_of_Zeugma_1250575.gif?width=800" alt="ジプシーの少女のモザイク" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -319,7 +337,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -385,6 +403,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -396,7 +416,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">モザイクを、もとの邸宅のなかで見る</h2>
         <p class="text-stone-300 leading-relaxed">博物館の設計は一つの筋書きに沿っています。来館者は、ユーフラテス川から都市へ上ってくる旅人のようにゼウグマを巡ります。省の説明によれば、モザイクはできるかぎり本来の文脈のなかで、邸宅の中庭、食堂、水盤とともに展示されています。</p><p class="text-stone-300 leading-relaxed">博物館には、全部で2,448平方メートルのモザイク、140平方メートルの壁画、4基のローマ時代の噴水、20本の柱、4体の石灰岩の像が展示されています。これらはすべて、ダムの水から救い出された都市の姿の一部にすぎません。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">文脈のなかでの展示</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">邸宅の部屋、噴水、通りが実物大で再現されているため、どのモザイクも、もとの場所にあるかのように見られます。</p>
@@ -416,11 +436,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">モザイクの下の都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝えによれば、紀元後253年にペルシア人がゼウグマを焼き払い、破壊しました。住民たちは、逃げるときに、家のモザイクを土とがれきで覆ったといいます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">およそ1800年後、考古学者が土を取り除くと、モザイクは驚くほどよい状態で現れました。ジプシーの少女のまなざしは、それほどの歳月を経ても、人々を魅了し続けています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">今日、博物館で見られるのは、救うことができたものです。ゼウグマの一部は、ビレジク・ダムの水の下に眠っています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">伝えによれば、紀元後253年にペルシア人がゼウグマを焼き払い、破壊しました。住民たちは、逃げるときに、家のモザイクを土とがれきで覆ったといいます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">およそ1800年後、考古学者が土を取り除くと、モザイクは驚くほどよい状態で現れました。ジプシーの少女のまなざしは、それほどの歳月を経ても、人々を魅了し続けています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">今日、博物館で見られるのは、救うことができたものです。ゼウグマの一部は、ビレジク・ダムの水の下に眠っています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">セレウコス1世ニカトル</h3>
@@ -437,7 +458,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ゼウグマの発掘、博物館、ジプシーの少女の返還に関する公的記録と学術刊行物から選んだ資料です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://commons.library.stonybrook.edu/amar/249" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">発掘報告</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Zeugma: Interim Reports</h3>
@@ -548,10 +569,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ガズィアンテプ城と銅細工師のバザール</td><td class="px-5 py-2.5 text-slateink">約3 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ガズィアンテプ空港</td><td class="px-5 py-2.5 text-slateink">約20 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">古代都市ゼウグマ（ベルキス）</td><td class="px-5 py-2.5 text-slateink">約55 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">キリス</td><td class="px-5 py-2.5 text-slateink">約65 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">シャンルウルファ</td><td class="px-5 py-2.5 text-slateink">約145 km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">博物館＋ガズィアンテプのバザール</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前に博物館を見学し、午後はガズィアンテプ城と銅細工師のバザールへ移動します。夜は、伝統的なバクラヴァとケバブで締めくくります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">博物館＋古代都市ゼウグマ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まず博物館でモザイクを見て、そのあと車でニジプ近郊のベルキスへ向かい、ゼウグマの遺跡とコルガン博物館を訪れます。遺跡では、ムーサの家など、発掘された建物を見学できます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ガズィアンテプ空港からは、タクシーか空港シャトルで市内へ行きます。市内にはトラムとバスの路線があります。ベルキスの遺跡へはニジプから別の交通手段が必要で、自家用車かタクシーが最も実用的です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">博物館は夏と祝日にとても混雑します。開場時間に着くと、ジプシーの少女の部屋をゆったり見て回れます。オーディオガイドは、ジプシーの少女と邸宅の中庭を理解するのに役立ちます。</p></div>
         </div>
@@ -636,6 +657,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -643,7 +668,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

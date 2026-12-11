@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Nemrut Dağı", "description": "Nemrut Dağı, der Grabhügel König Antiochos' I. mit kolossalen Göttern auf 2.150 m: Geschichte, Terrassen, Sonnenaufgang, Eintrittspreise, Zeiten, Anreise.", "url": "https://anatoliaguides.com/de/nemrut-dagi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_da%C4%9F%C4%B1_1.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Adıyaman", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.981, "longitude": 38.7411}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sonnenaufgang oder Sonnenuntergang?", "acceptedAnswer": {"@type": "Answer", "text": "Der Sonnenaufgang wird von der Ostterrasse aus beobachtet, der Sonnenuntergang von der Westterrasse. Der Sonnenaufgang ist kälter und ruhiger; der Sonnenuntergang ist logistisch einfacher und lässt sich auf dem Rückweg gut mit der Kommagene-Route verbinden."}}, {"@type": "Question", "name": "Ist der Nemrut im Winter geöffnet?", "acceptedAnswer": {"@type": "Answer", "text": "Die Gipfelstraße ist von Dezember bis März meist durch Schnee gesperrt, und die Stätte ist in diesen Monaten vorübergehend für Besucher geschlossen. In Übergangsmonaten wie Ende März und November erkundigen Sie sich vor dem Besuch bei der Museumsdirektion Adıyaman."}}, {"@type": "Question", "name": "Wie hoch ist der Eintritt, und gilt die Müzekart?", "acceptedAnswer": {"@type": "Answer", "text": "Der Eintritt für ausländische Besucher beträgt 10 €; ab 1. April 2027 sind es 11 € einschließlich Audioguide. Türkische Staatsbürger kommen mit der Müzekart hinein, und türkische Staatsbürger unter 18 und über 65 Jahren haben freien Eintritt."}}, {"@type": "Question", "name": "Wurde das Grab des Antiochos gefunden?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Trotz aller Forschung, auch der Grabungen von Theresa Goell, wurde die Grabkammer unter dem Hügel nie erreicht. Es ist sogar umstritten, ob das Grab überhaupt unter dem Hügel liegt."}}, {"@type": "Question", "name": "Ist der Aufstieg zum Gipfel schwierig?", "acceptedAnswer": {"@type": "Answer", "text": "Ein ansteigender Pfad von etwa 600–800 Metern führt vom Parkplatz zu den Terrassen; in gemächlichem Tempo dauert er 20–30 Minuten. Höhe und Wind können Atemnot verursachen, nehmen Sie sich also Zeit."}}, {"@type": "Question", "name": "Wie lange sollte ich bleiben?", "acceptedAnswer": {"@type": "Answer", "text": "Ein ganzer Tag genügt für den Gipfel und die Denkmäler des Nationalparks. Wer den Sonnenaufgang erleben möchte, macht es sich mit einer Übernachtung in Karadut oder Kâhta viel leichter."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DAS HEILIGTUM</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Das Grab, das dem Himmel am nächsten liegt</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kommagene war ein kleines, aber reiches Königreich zwischen Taurus und Euphrat mit der Hauptstadt Samosata (heute unter den Wassern des Atatürk-Staudamms). Im 2. Jahrhundert v. Chr. vom Seleukidenreich losgelöst, behauptete es sich durch einen Balanceakt zwischen Rom und den Parthern. Seine Blüte erlebte es unter Antiochos I., der etwa von 69 bis 36 v. Chr. regierte.</p>
-        <p class="text-slateink leading-relaxed ">Antiochos verkündete, väterlicherseits vom Perserkönig Dareios I. und mütterlicherseits von der Dynastie der Seleukiden abzustammen, die einer der Generäle Alexanders des Großen begründet hatte. Dieses doppelte Erbe machte er zu einem neuen Königskult, der ihn unter die Götter stellte, und auf dem höchsten Berg seines Reiches ließ er sein eigenes heiliges Grabheiligtum errichten, ein Hierothesion. In seinen Inschriften verfügte er, sein Leib solle hier auf ewig ruhen, und sein Volk solle sich an seinem Geburtstag und am Tag seiner Thronbesteigung hier zum Opfer versammeln.</p>
-        <p class="text-slateink leading-relaxed ">Der Gipfelhügel wurde aus faustgroßen Schotterstücken aufgeschüttet; heute ist er etwa 50 Meter hoch und 145 Meter breit. Terrassen im Osten, Westen und Norden wurden für Zeremonien angelegt. Die Grabkammer des Antiochos ist nie gefunden worden, und was unter dem Hügel liegt, bleibt das größte Rätsel des Nemrut.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kommagene war ein kleines, aber reiches Königreich zwischen Taurus und Euphrat mit der Hauptstadt Samosata (heute unter den Wassern des Atatürk-Staudamms). Im 2. Jahrhundert v. Chr. vom Seleukidenreich losgelöst, behauptete es sich durch einen Balanceakt zwischen Rom und den Parthern. Seine Blüte erlebte es unter Antiochos I., der etwa von 69 bis 36 v. Chr. regierte.</p>
+        <p class="text-slateink leading-relaxed  ">Antiochos verkündete, väterlicherseits vom Perserkönig Dareios I. und mütterlicherseits von der Dynastie der Seleukiden abzustammen, die einer der Generäle Alexanders des Großen begründet hatte. Dieses doppelte Erbe machte er zu einem neuen Königskult, der ihn unter die Götter stellte, und auf dem höchsten Berg seines Reiches ließ er sein eigenes heiliges Grabheiligtum errichten, ein Hierothesion. In seinen Inschriften verfügte er, sein Leib solle hier auf ewig ruhen, und sein Volk solle sich an seinem Geburtstag und am Tag seiner Thronbesteigung hier zum Opfer versammeln.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Der Gipfelhügel wurde aus faustgroßen Schotterstücken aufgeschüttet; heute ist er etwa 50 Meter hoch und 145 Meter breit. Terrassen im Osten, Westen und Norden wurden für Zeremonien angelegt. Die Grabkammer des Antiochos ist nie gefunden worden, und was unter dem Hügel liegt, bleibt das größte Rätsel des Nemrut.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="kommagene" class="filter-btn">Königreich Kommagene</button><button type="button" data-val="roma" class="filter-btn">Römische Zeit</button><button type="button" data-val="kesif" class="filter-btn">Entdeckung &amp; Gegenwart</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kommagene" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">2. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Ein unabhängiges Königreich</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="summit" class="filter-btn">Gipfel</button><button type="button" data-val="park" class="filter-btn">Nationalpark</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dogu-terasi" data-group="summit" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_Dagi_1.JPG?width=1920" data-cap="Der Hügel und die Ostterrasse" aria-label="Foto vergrößern: Der Hügel und die Ostterrasse"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nemrut_Dagi_1.JPG?width=800" alt="Der Hügel und die Ostterrasse" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -388,6 +406,8 @@
           <a href="#m-cendere" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (8)</button>
+      </div>
     </div>
   </section>
 
@@ -399,7 +419,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Götter dort, wo sich Ost und West begegnen</h2>
         <p class="text-stone-300 leading-relaxed">Einzigartig am Nemrut ist das hybride Pantheon, das Antiochos schuf. Jeder Gott trägt einen griechischen und einen persischen Namen: Zeus verschmilzt mit Oromasdes, dem persischen Ahura Mazda; Apollon mit dem Sonnengott Mithras, Helios und Hermes; Herakles mit Artagnes und Ares. Die Gesichter der Statuen folgen der griechischen Bildhauertradition, während Kopfbedeckungen und Gewänder an den persischen Hof erinnern.</p><p class="text-stone-300 leading-relaxed">Der König stellte sich unter diese Götter, im selben Maßstab wie sie. Die Handschlagreliefs zeigen, wie die Götter ihn als Gleichen empfangen, und die Stelen der Ahnengalerie untermauern den Anspruch mit einem Stammbaum. Es ist einer der kühnsten Königskulte des Hellenismus.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Götter mit zwei Namen</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Inschriften nennen jeden Gott sowohl griechisch als auch persisch und verschmelzen die Glaubenswelten zweier Kulturen zu einem einzigen Pantheon.</p>
@@ -419,11 +439,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Der Thron der Götter</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Antiochos I. war ein König mit griechischem und persischem Blut. Er hielt sich für einen Nachkommen der Götter und wollte nach seinem Tod verehrt werden. Deshalb ließ er auf dem 2.150 Meter hohen Gipfel des Nemrut einen riesigen Grabhügel aufschütten.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Rund um ihn stellte er kolossale Steinstatuen des Zeus, des Apollon, des Herakles und seiner selbst auf. Man erzählt, bei jedem Sonnenaufgang und Sonnenuntergang hätten sich ihre Silhouetten purpurrot gefärbt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Heute sind die Köpfe der Statuen von den Körpern gefallen und liegen am Boden, die Gesichter dem Wind der Jahrtausende zugewandt. Doch jeden Tag steigen Hunderte von Menschen auf den Berg, um diesen Sonnenaufgang zu erleben; in gewisser Weise ging Antiochos&#39; Traum in Erfüllung.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Antiochos I. war ein König mit griechischem und persischem Blut. Er hielt sich für einen Nachkommen der Götter und wollte nach seinem Tod verehrt werden. Deshalb ließ er auf dem 2.150 Meter hohen Gipfel des Nemrut einen riesigen Grabhügel aufschütten.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Rund um ihn stellte er kolossale Steinstatuen des Zeus, des Apollon, des Herakles und seiner selbst auf. Man erzählt, bei jedem Sonnenaufgang und Sonnenuntergang hätten sich ihre Silhouetten purpurrot gefärbt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Heute sind die Köpfe der Statuen von den Körpern gefallen und liegen am Boden, die Gesichter dem Wind der Jahrtausende zugewandt. Doch jeden Tag steigen Hunderte von Menschen auf den Berg, um diesen Sonnenaufgang zu erleben; in gewisser Weise ging Antiochos&#39; Traum in Erfüllung.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Antiochos I. Theos</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl wichtiger Publikationen und amtlicher Quellen zum Nemrut Dağı und zu Kommagene; die Zusammenfassungen sind als Einstieg gedacht.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/448/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Nemrut Dağ</h3>
@@ -545,10 +566,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karadut</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kâhta</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman (Zentrum)</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Adıyaman (ADF)</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Malatya (Nordzugang)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~2 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2 Std. 45 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Die Kommagene-Route</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie ab Kâhta den Grabhügel Karakuş, die Cendere-Brücke und Arsameia und steigen Sie dann zum Sonnenuntergang auf den Nemrut. Übernachten können Sie in Karadut oder Kâhta.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sonnenaufgang und Şanlıurfa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Brechen Sie nach Mitternacht auf, um den Sonnenaufgang von der Ostterrasse zu erleben, und halten Sie beim Abstieg in Arsameia. Am Nachmittag überqueren Sie den Atatürk-Staudamm und fahren weiter nach Şanlıurfa und Göbeklitepe.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Zum Gipfel gibt es keinen öffentlichen Verkehr. Minibustouren ab Kâhta und Karadut, auf Sonnenaufgang und Sonnenuntergang abgestimmt, sind die praktischste Möglichkeit; auch ab Malatya fahren Touren zum Nordhang.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Nehmen Sie auch im Sommer eine warme Jacke, eine Windjacke und eine Taschenlampe mit; zum Sonnenaufgang steigen Sie im Dunkeln hinauf. Das Besteigen der Statuen oder der Steine des Hügels ist verboten und verursacht bleibende Schäden.</p></div>
         </div>
@@ -633,6 +654,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -640,7 +665,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

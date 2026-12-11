@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Пергам (Бергама)", "description": "Путеводитель по акрополю Пергама: крутой театр, алтарь Зевса, Траянеум и Красная базилика, история столицы Атталидов, билеты, часы работы, дорога.", "url": "https://anatoliaguides.com/ru/bergama/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pergamon_Acropolis.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.1317, "longitude": 27.184}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится акрополь Пергама?", "acceptedAnswer": {"@type": "Answer", "text": "На холме к северу от центра Бергамы, в провинции Измир. До Измира примерно 1,5 часа пути, до Айвалыка около 50 минут."}}, {"@type": "Question", "name": "Сколько стоит билет, и действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Билет стоит 15 € для иностранных посетителей и 200 TL для граждан Турции, которые могут пройти и по MüzeKart. Канатная дорога оплачивается отдельно, и MüzeKart на ней не принимается."}}, {"@type": "Question", "name": "Обязательно ли ехать на канатной дороге?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Канатная дорога — удобный и живописный способ, но можно также подняться на машине или такси по шоссе до верхней парковки."}}, {"@type": "Question", "name": "Где находится Пергамский алтарь?", "acceptedAnswer": {"@type": "Answer", "text": "Фризы алтаря и воссозданный фасад находятся в Пергамском музее (Pergamonmuseum) в Берлине; на акрополе остался только фундамент. Зал алтаря в музее вновь откроется 4 июня 2027 года."}}, {"@type": "Question", "name": "Асклепион находится на одной территории с акрополем?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Асклепион — отдельный объект со своим билетом, он расположен к юго-западу от города, в нескольких километрах от акрополя. Осмотреть оба можно за один день."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Бергамы?", "acceptedAnswer": {"@type": "Answer", "text": "На акрополь отведите не менее 2 часов. Если вы хотите увидеть ещё Асклепион, Красную базилику и Музей Бергамы, планируйте целый день."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Царство, выросшее из сокровищницы</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Возвышение Пергама началось с вещи, оставленной на хранение. Лисимах, один из полководцев Александра, поместил военную казну в крепость на этом крутом холме и доверил её офицеру по имени Филетер. Когда в 281 году до н. э. Лисимах погиб, Филетер сохранил сокровища и основал собственную династию; она известна как династия Атталидов по имени его племянника и преемника, и её представители полтора века правили самым могущественным царством западной Анатолии.</p>
-        <p class="text-slateink leading-relaxed ">Аттал I принял царский титул после победы над галатами, совершавшими набеги на Анатолию, а его сын Эвмен II превратил город в витрину. Театр, алтарь, библиотека, дворцы и гимнасии разместились на террасах, веером расходящихся по склонам. Замысел был очевиден: Пергам хотел, чтобы в нём видели нового хранителя культурного наследия Афин.</p>
-        <p class="text-slateink leading-relaxed ">В 133 году до н. э. последний царь Аттал III завещал своё царство Риму. При римлянах город разросся с вершины холма на равнину: акрополь увенчал храм Траяна, в нижнем городе поднялась Красная базилика, а Асклепион стал знаменитым центром врачевания. В византийское время сжавшийся город укрылся за стенами; в XIV веке его захватили сначала карасиды, затем османы, и Бергама до сих пор живёт у подножия древнего города.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Возвышение Пергама началось с вещи, оставленной на хранение. Лисимах, один из полководцев Александра, поместил военную казну в крепость на этом крутом холме и доверил её офицеру по имени Филетер. Когда в 281 году до н. э. Лисимах погиб, Филетер сохранил сокровища и основал собственную династию; она известна как династия Атталидов по имени его племянника и преемника, и её представители полтора века правили самым могущественным царством западной Анатолии.</p>
+        <p class="text-slateink leading-relaxed  ">Аттал I принял царский титул после победы над галатами, совершавшими набеги на Анатолию, а его сын Эвмен II превратил город в витрину. Театр, алтарь, библиотека, дворцы и гимнасии разместились на террасах, веером расходящихся по склонам. Замысел был очевиден: Пергам хотел, чтобы в нём видели нового хранителя культурного наследия Афин.</p>
+        <p class="text-slateink leading-relaxed  m-ek">В 133 году до н. э. последний царь Аттал III завещал своё царство Риму. При римлянах город разросся с вершины холма на равнину: акрополь увенчал храм Траяна, в нижнем городе поднялась Красная базилика, а Асклепион стал знаменитым центром врачевания. В византийское время сжавшийся город укрылся за стенами; в XIV веке его захватили сначала карасиды, затем османы, и Бергама до сих пор живёт у подножия древнего города.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Римский период</button><button type="button" data-val="later" class="filter-btn">Византийский и турецкий периоды</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">281 г. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Филетер сохраняет сокровища</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилища</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="lower" class="filter-btn">Нижний город</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Theatre_of_Pergamon.jpg?width=1920" data-cap="Театр на акрополе" aria-label="Увеличить фото: Театр на акрополе"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Theatre_of_Pergamon.jpg?width=800" alt="Театр на акрополе" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Город пергамента: библиотека Пергама</h2>
         <p class="text-stone-300 leading-relaxed">Цари Атталиды хотели показать свою силу не только армиями, но и книгами. Библиотека, основанная Эвменом II на акрополе, стала после Александрийской одной из крупнейших в эллинистическом мире и привлекла в город филологов, грамматиков и художников. Цари приглашали учёных ко двору, делали подарки афинским философам и заказывали копии знаменитых старых статуй.</p><p class="text-stone-300 leading-relaxed">По рассказу, который римский писатель Плиний передаёт со ссылкой на Варрона, когда египетские цари, опасаясь соперничества Пергама, запретили вывоз папируса, пергамцы разработали новые способы обработки шкур для письма. Насколько это правда, остаётся предметом споров, но слово «пергамент» в европейских языках до сих пор несёт в себе имя города.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Charta pergamena</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Это латинское название, означающее «пергамская бумага», — корень русского слова «пергамент», английского parchment и немецкого Pergament.</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Телеф и возвышение Пергама</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Предание возводит род Пергама к Телефу, сыну Геракла. Его мать Авга была жрицей Афины; дитя запретной любви, он был брошен в горах сразу после рождения. Его вскормила лань, а вырастили пастухи.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Когда Телеф вырос, он обратился к оракулу в Дельфах, чтобы узнать, откуда он родом. Оракул отправил его за море, в Мисию. Там при дворе царя Тевтранта он нашёл мать, завоевал доверие царя и в конце концов сам стал царём мисийцев; пророчество сбылось на земле Бергамы. Цари Атталиды возводили свой род к Телефу и велели высечь его историю на внутреннем фризе алтаря Зевса.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Однако в римское время подлинная легенда Бергамы была написана в медицине. В целебном святилище бога Асклепия больные спали, чтобы увидеть священные сны, купались в священных водах и отдыхали под звуки музыки. В этом мире вырос пергамский врач Гален, чьи медицинские труды служили руководством для врачей около тысячи четырёхсот лет.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Предание возводит род Пергама к Телефу, сыну Геракла. Его мать Авга была жрицей Афины; дитя запретной любви, он был брошен в горах сразу после рождения. Его вскормила лань, а вырастили пастухи.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Когда Телеф вырос, он обратился к оракулу в Дельфах, чтобы узнать, откуда он родом. Оракул отправил его за море, в Мисию. Там при дворе царя Тевтранта он нашёл мать, завоевал доверие царя и в конце концов сам стал царём мисийцев; пророчество сбылось на земле Бергамы. Цари Атталиды возводили свой род к Телефу и велели высечь его историю на внутреннем фризе алтаря Зевса.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Однако в римское время подлинная легенда Бергамы была написана в медицине. В целебном святилище бога Асклепия больные спали, чтобы увидеть священные сны, купались в священных водах и отдыхали под звуки музыки. В этом мире вырос пергамский врач Гален, чьи медицинские труды служили руководством для врачей около тысячи четырёхсот лет.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_galenos_hs6p5q" alt="Гален" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Гален</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных документов, публикаций о раскопках и античных текстов о Пергаме; часть на немецком или турецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1457" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Всемирное наследие</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Pergamon and its Multi-Layered Cultural Landscape</h3>
@@ -547,10 +568,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Бергамы (станция канатной дороги)</td><td class="px-5 py-2.5 text-slateink">~2 км</td><td class="px-5 py-2.5 text-slateink">~5 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Асклепион</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Дикили</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Айвалык</td><td class="px-5 py-2.5 text-slateink">~60 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира (Конак)</td><td class="px-5 py-2.5 text-slateink">~110 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~125 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 40 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Акрополь + Красная базилика + Музей Бергамы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Поднимитесь на канатной дороге в утренней прохладе, осмотрите театр и террасу алтаря, затем спуститесь пешком или на канатной дороге. После обеда посетите Красную базилику, старый базар Бергамы и Музей Бергамы, где выставлены находки с места раскопок.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Акрополь + Асклепион</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После акрополя отправляйтесь на другую сторону города, чтобы увидеть Асклепион, знаменитое целебное святилище древности. Ближе к вечеру можно продолжить путь в Айвалык или Дикили и закончить день у моря.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из главного автовокзала Измира в Бергаму регулярно ходят автобусы, дорога занимает около 2 часов. Автовокзал Бергамы находится за городом; на шаттле или долмуше доезжайте до центра, затем идите пешком или возьмите такси до станции канатной дороги.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">На вершине холма мало тени, а ветер может быть сильным; летом приходите к открытию и возьмите воду, головной убор и обувь с хорошим сцеплением. Ступени театра очень крутые, поэтому спускайтесь осторожно.</p></div>
         </div>
@@ -635,6 +656,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -642,7 +667,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

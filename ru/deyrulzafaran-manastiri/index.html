@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Монастырь Дейрульзафаран (Мор Хананьо)", "description": "Монастырь Дейрульзафаран (Мор Хананьо) в Мардине: действующий сирийский православный монастырь, до 1932 года резиденция патриарха. История, постройки, правила посещения.", "url": "https://anatoliaguides.com/ru/deyrulzafaran-manastiri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deyrul_Zafaran_-_Ancient_Syriac_Monastery_-_Outside_Mardin_-_Turkey_-_02_%285789013289%29.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.2995, "longitude": 40.7929}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Дейрульзафаран всё ещё действующий монастырь?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сирийская православная община и сегодня использует монастырь для богослужений и монашеской жизни; это действующий монастырь, а не музей. Посещение проходит в рамках экскурсий, организуемых монастырём."}}, {"@type": "Question", "name": "Почему он называется «Дейрульзафаран» (шафрановый монастырь)?", "acceptedAnswer": {"@type": "Answer", "text": "Название используется с XV века. Источники дают разные объяснения: шафран, якобы добавленный в стенной раствор, шафрановые поля вокруг или желтоватый цвет камня. Официальное название — монастырь Мор Хананьо."}}, {"@type": "Question", "name": "Когда патриархия покинула монастырь?", "acceptedAnswer": {"@type": "Answer", "text": "Сирийская православная патриархия переехала в 1932 году, сначала в Хомс, затем в Дамаск. По данным источников, монастырь был резиденцией патриарха, с перерывами, со второй половины XII века; в источниках начало указывается по-разному, от 1160-х годов до 1293 года."}}, {"@type": "Question", "name": "Был ли «Храм Солнца» действительно храмом?", "acceptedAnswer": {"@type": "Answer", "text": "Полуподземное помещение под монастырём называют «Храмом Солнца», но нет подтверждённых раскопками свидетельств того, что там стоял храм Солнца или римский пост. Эту трактовку следует рассматривать как предание и предположение."}}, {"@type": "Question", "name": "Как он связан с монастырём Мор Габриэль?", "acceptedAnswer": {"@type": "Answer", "text": "Мор Габриэль (Дейрулумур) находится близ Мидьята в самом сердце Тур-Абдина и, по преданию, основан в 397 году. Дейрульзафаран расположен близ Мардина, и эти два монастыря считаются главными центрами сирийской православной культуры региона."}}, {"@type": "Question", "name": "Есть ли плата за вход и обязателен ли экскурсовод?", "acceptedAnswer": {"@type": "Answer", "text": "Вход платный, экскурсия включена; актуальную сумму узнайте в монастыре. Посещение проходит с экскурсией, поэтому не рассчитывайте на свободное хождение."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">МОНАСТЫРЬ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Дом из шафранового камня</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">По сирийскому преданию, монастырь основал Мор Шлемун после того, как римляне покинули крепость; письменная традиция относит основание примерно к 493 году, а древнейшие сохранившиеся постройки датируются началом VI века. Говорят, что в 607 году его разрушили персы, а при монголах и Тимуре он пострадал. В 793 году его восстановил Мор Хананьо, митрополит Мардина и Кфартуты, и монастырь носит своё нынешнее официальное имя в его честь.</p>
-        <p class="text-slateink leading-relaxed ">Название Дейрульзафаран означает «шафрановый монастырь» и используется с XV века. Объяснений несколько: шафран, якобы добавленный в стенной раствор, шафрановые поля вокруг или желтоватый оттенок камня. С XII века до 1932 года, с перерывами, монастырь был резиденцией Сирийской православной патриархии; Михаил Великий вступил здесь в должность патриарха в 1166 году. В 1932 году патриархия перебралась сначала в Хомс, а затем в Дамаск.</p>
-        <p class="text-slateink leading-relaxed ">История монастыря неотделима от истории региона: нападения конца XIX века, а также убийства и депортации сирийского народа во время Первой мировой войны (Сайфо, «меч», в сирийской памяти) превратили его в убежище, и он оказался в осаде. Сегодня община бережёт это наследие, а посетители — гости в месте молитвы.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">По сирийскому преданию, монастырь основал Мор Шлемун после того, как римляне покинули крепость; письменная традиция относит основание примерно к 493 году, а древнейшие сохранившиеся постройки датируются началом VI века. Говорят, что в 607 году его разрушили персы, а при монголах и Тимуре он пострадал. В 793 году его восстановил Мор Хананьо, митрополит Мардина и Кфартуты, и монастырь носит своё нынешнее официальное имя в его честь.</p>
+        <p class="text-slateink leading-relaxed  ">Название Дейрульзафаран означает «шафрановый монастырь» и используется с XV века. Объяснений несколько: шафран, якобы добавленный в стенной раствор, шафрановые поля вокруг или желтоватый оттенок камня. С XII века до 1932 года, с перерывами, монастырь был резиденцией Сирийской православной патриархии; Михаил Великий вступил здесь в должность патриарха в 1166 году. В 1932 году патриархия перебралась сначала в Хомс, а затем в Дамаск.</p>
+        <p class="text-slateink leading-relaxed  m-ek">История монастыря неотделима от истории региона: нападения конца XIX века, а также убийства и депортации сирийского народа во время Первой мировой войны (Сайфо, «меч», в сирийской памяти) превратили его в убежище, и он оказался в осаде. Сегодня община бережёт это наследие, а посетители — гости в месте молитвы.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="kurulus" class="filter-btn">Основание</button><button type="button" data-val="patrikhane" class="filter-btn">Эпоха патриархии</button><button type="button" data-val="yakin" class="filter-btn">Новейшее время</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kurulus" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Конец V – начало VI века</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Основание</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Места богослужения</button><button type="button" data-val="complex" class="filter-btn">Монастырские постройки</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-kilise" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -306,7 +324,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Быть гостем в действующем монастыре</h2>
         <p class="text-stone-300 leading-relaxed">Главная особенность Дейрульзафарана в том, что это не памятник прошлого: его здания и сегодня служат богослужению и монашеской жизни общины. Поэтому посещение больше похоже не на поход в музей, а на визит в дом общины.</p><p class="text-stone-300 leading-relaxed">Посещение проходит в рамках экскурсии, которая защищает места богослужения и передаёт смысл зданий. Помните, что с июня 2026 года монастырь объявлен зоной без курения и что ожидаются скромная одежда и тихие голоса.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Сирийская литургия</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Богослужение в церкви и сегодня совершается на сирийском (арамейском) языке; здесь можно услышать язык как живой литургический.</p>
@@ -328,7 +346,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка научных и институциональных источников и свежих новостей о Дейрульзафаране; краткие описания носят ознакомительный характер.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://origenesdeeuropa.eu/patrimonio/turquia/the-monastery-of-mor-hananyo/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Постройки и сохранение</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">The Monastery of Mor Hananyo</h3>
@@ -433,10 +451,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Мардин (центр города)</td><td class="px-5 py-2.5 text-slateink">~6–8 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Мардина</td><td class="px-5 py-2.5 text-slateink">~25 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Древний город Дара</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Мидьят</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Монастырь Мор Габриэль</td><td class="px-5 py-2.5 text-slateink">~85 км</td><td class="px-5 py-2.5 text-slateink">~1,5 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Диярбакыр</td><td class="px-5 py-2.5 text-slateink">~100 км</td><td class="px-5 py-2.5 text-slateink">~1,5 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">День в Мардине и окрестностях</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром поезжайте в Дейрульзафаран, а во второй половине дня перейдите в старый город Мардина. Ближе к вечеру можно осмотреть медресе Касымие и окрестности Большой мечети.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Маршрут по сирийскому наследию</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Объедините Дейрульзафаран с древним городом Дара и монастырём Мор Габриэль на дороге в Мидьят, чтобы составить маршрут по сирийскому православному наследию. У Мор Габриэль свой порядок посещения, поэтому уточняйте отдельно.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Регулярного общественного транспорта прямо до монастыря найти не удалось (в старых путеводителях сказано, что его нет); можно доехать на такси из Мардина или в составе организованных туров.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Выбирайте простую одежду, закрывающую плечи и колени; курение запрещено на всей территории. При фотографировании следуйте указаниям экскурсовода и не снимайте во время богослужения. Правила, которые объяснит экскурсовод, имеют приоритет над общими советами на этой странице.</p></div>
         </div>
@@ -521,6 +539,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -528,7 +550,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

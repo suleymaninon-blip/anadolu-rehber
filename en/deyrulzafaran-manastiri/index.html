@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Deyrulzafaran (Mor Hananyo) Monastery", "description": "Deyrulzafaran (Mor Hananyo) Monastery in Mardin: a living Syriac Orthodox monastery, patriarchal seat until 1932. History, buildings and visiting etiquette.", "url": "https://anatoliaguides.com/en/deyrulzafaran-manastiri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deyrul_Zafaran_-_Ancient_Syriac_Monastery_-_Outside_Mardin_-_Turkey_-_02_%285789013289%29.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.2995, "longitude": 40.7929}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Deyrulzafaran still a working monastery?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Syriac Orthodox community still uses the monastery for worship and monastic life; it is a living monastery, not a museum. Visits are made with the guided tours the monastery arranges."}}, {"@type": "Question", "name": "Why is it called “Deyrulzafaran” (saffron monastery)?", "acceptedAnswer": {"@type": "Answer", "text": "The name has been used since the 15th century. Sources give different explanations: saffron said to have been mixed into the wall mortar, the saffron fields around it, or the yellowish colour of the stone. Its official name is the Mor Hananyo Monastery."}}, {"@type": "Question", "name": "When did the patriarchate leave?", "acceptedAnswer": {"@type": "Answer", "text": "The Syriac Orthodox Patriarchate moved in 1932, first to Homs and then to Damascus. According to sources the monastery had been the patriarchal seat, with interruptions, since the second half of the 12th century; sources give a starting date ranging from the 1160s to 1293."}}, {"@type": "Question", "name": "Was the “Temple of the Sun” really a temple?", "acceptedAnswer": {"@type": "Answer", "text": "A semi-underground room below the monastery is called the “Temple of the Sun”, but no archaeologically verified evidence shows that a sun temple or Roman outpost stood there. The interpretation should be treated as tradition and assumption."}}, {"@type": "Question", "name": "How is it related to Mor Gabriel Monastery?", "acceptedAnswer": {"@type": "Answer", "text": "Mor Gabriel (Deyrulumur) lies near Midyat at the heart of Tur Abdin and, according to tradition, was founded in 397. Deyrulzafaran lies near Mardin, and the two monasteries are regarded as the main centres of the region's Syriac Orthodox culture."}}, {"@type": "Question", "name": "Is there an entrance fee, and is a guide compulsory?", "acceptedAnswer": {"@type": "Answer", "text": "There is an entrance fee and the guided tour is included; ask the monastery for the current amount. Visits are made with the guided tour, so do not expect to wander freely."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE MONASTERY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The home of the saffron-coloured stone</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">According to Syriac tradition, the monastery was founded by Mor Shlemun after the Romans abandoned the fort; written tradition puts the founding around 493, while the oldest surviving architecture is dated to the early 6th century. It is said to have been destroyed by the Persians in 607 and to have suffered under the Mongols and Timur. In 793 Mor Hananyo, Metropolitan of Mardin and Kfartuta, restored it, and the monastery takes its present official name from him.</p>
-        <p class="text-slateink leading-relaxed ">The name Deyrulzafaran means “saffron monastery” and has been in use since the 15th century. Several explanations are given: saffron said to have been mixed into the wall mortar, the saffron fields around the site, or the yellowish tone of the stone. From the 12th century until 1932, with interruptions, the monastery was the seat of the Syriac Orthodox Patriarchate; Michael the Great took office here as patriarch in 1166. In 1932 the patriarchate moved first to Homs and then to Damascus.</p>
-        <p class="text-slateink leading-relaxed ">The monastery&#39;s story cannot be separated from the region&#39;s history: the attacks of the late 19th century and the massacres and deportations suffered by the Syriac people during the First World War (Sayfo, “the sword”, in Syriac memory) turned it into a refuge, and it came under siege. Today the community cares for this heritage, and visitors are guests in a place of worship.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">According to Syriac tradition, the monastery was founded by Mor Shlemun after the Romans abandoned the fort; written tradition puts the founding around 493, while the oldest surviving architecture is dated to the early 6th century. It is said to have been destroyed by the Persians in 607 and to have suffered under the Mongols and Timur. In 793 Mor Hananyo, Metropolitan of Mardin and Kfartuta, restored it, and the monastery takes its present official name from him.</p>
+        <p class="text-slateink leading-relaxed  ">The name Deyrulzafaran means “saffron monastery” and has been in use since the 15th century. Several explanations are given: saffron said to have been mixed into the wall mortar, the saffron fields around the site, or the yellowish tone of the stone. From the 12th century until 1932, with interruptions, the monastery was the seat of the Syriac Orthodox Patriarchate; Michael the Great took office here as patriarch in 1166. In 1932 the patriarchate moved first to Homs and then to Damascus.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The monastery&#39;s story cannot be separated from the region&#39;s history: the attacks of the late 19th century and the massacres and deportations suffered by the Syriac people during the First World War (Sayfo, “the sword”, in Syriac memory) turned it into a refuge, and it came under siege. Today the community cares for this heritage, and visitors are guests in a place of worship.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="kurulus" class="filter-btn">Foundation</button><button type="button" data-val="patrikhane" class="filter-btn">Patriarchal Era</button><button type="button" data-val="yakin" class="filter-btn">Recent Times</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kurulus" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Late 5th – early 6th century</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Foundation</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Places of Worship</button><button type="button" data-val="complex" class="filter-btn">Monastery Buildings</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-kilise" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Being a guest in a living monastery</h2>
         <p class="text-stone-300 leading-relaxed">Deyrulzafaran&#39;s most important feature is that it is not a monument of the past: its buildings still serve the community&#39;s worship and monastic life. A visit is therefore less like a museum trip than like being a guest in a community&#39;s home.</p><p class="text-stone-300 leading-relaxed">Visits are made with a guided tour, which protects the places of worship and also conveys the meaning of the buildings. Remember that since June 2026 the monastery has been declared a smoke-free area, and that modest dress and quiet voices are expected.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Syriac liturgy</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Worship in the church is still conducted in Syriac (Aramaic); here you can hear the language as a living liturgical tongue.</p>
@@ -327,7 +345,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of academic and institutional sources and current news on Deyrulzafaran; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://origenesdeeuropa.eu/patrimonio/turquia/the-monastery-of-mor-hananyo/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Buildings and Conservation</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">The Monastery of Mor Hananyo</h3>
@@ -432,10 +450,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mardin (city centre)</td><td class="px-5 py-2.5 text-slateink">~6–8 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mardin Airport</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dara ancient city</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Midyat</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mor Gabriel Monastery</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day in and around Mardin</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Go to Deyrulzafaran in the morning, then move to Mardin Old Town in the afternoon. In the late afternoon you can explore the Kasımiye Madrasa and the Great Mosque area.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A Syriac heritage tour</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Combine Deyrulzafaran with the ancient city of Dara and Mor Gabriel Monastery on the road to Midyat to build a Syriac Orthodox heritage route. Mor Gabriel has its own visiting arrangements, so ask separately.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">No regular public transport directly to the monastery could be found (older guidebooks say there is none); you can go by taxi from Mardin or on organised tours.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Wear simple clothing that covers shoulders and knees; smoking is forbidden everywhere on site. Follow your guide&#39;s instructions when taking photographs and do not photograph during worship. The rules your guide explains take precedence over the general suggestions on this page.</p></div>
         </div>
@@ -520,6 +538,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -527,7 +549,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

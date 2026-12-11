@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Stratonikeia", "description": "Guide to Stratonikeia, the city of gladiators and eternal love in Yatağan: gymnasium, bouleuterion, the living village of Eskihisar, tickets, hours and travel.", "url": "https://anatoliaguides.com/en/stratonikeia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stratonicea_Gymnasium_Elaeothesium_in_2015_4052.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.33, "longitude": 28.06}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Stratonikeia?", "acceptedAnswer": {"@type": "Answer", "text": "In the village of Eskihisar in Muğla's Yatağan district, about 6–7 km west of central Yatağan on the Yatağan–Milas road. It is roughly 30 km from Milas and about 49 km from Muğla."}}, {"@type": "Question", "name": "What are the entrance fee and opening hours?", "acceptedAnswer": {"@type": "Answer", "text": "The Ministry's turkishmuseums.com page lists 200 TL for adult Turkish citizens and €3 for adult foreign visitors. The site is open 08:30–20:00 in the summer period and 08:30–18:30 in winter; prices and hours may change, so check the official site before visiting."}}, {"@type": "Question", "name": "Why is Stratonikeia called the city of gladiators and eternal love?", "acceptedAnswer": {"@type": "Answer", "text": "The story of Queen Stratonike, who gave the city its name, and of Seleucus and his son Antiochus is one of the most retold love stories of the ancient world. Many inscriptions and grave stelae of gladiators have also been found, so the city is known by both."}}, {"@type": "Question", "name": "Does anyone still live inside the site?", "acceptedAnswer": {"@type": "Answer", "text": "Most of Eskihisar's inhabitants moved to a nearby new settlement from the late 1950s on, and only a few families remain in the old village. The village café, mosque and houses are on the visitor route and open to visitors."}}, {"@type": "Question", "name": "Is Stratonikeia a UNESCO World Heritage Site?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Türkiye proposed it for UNESCO's Tentative List in 2015; entering the full World Heritage List requires a separate nomination process."}}, {"@type": "Question", "name": "Can you visit Stratonikeia and Lagina on the same day?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Lagina is the sanctuary of Hekate to the north of Stratonikeia and was joined to the city by a sacred road in antiquity. Their tickets and hours are separate, so check the official site."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Life that carried on above an ancient city</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Stratonikeia lies right inside the village of Eskihisar in Muğla&#39;s Yatağan district, at the foot of Kadıkule Hill. The Ministry&#39;s visitor page says the area has been settled since the Bronze Age, while the city took its name in the Hellenistic period, in the 3rd century BC, from Stratonike, wife of the Seleucid king Antiochus I.</p>
-        <p class="text-slateink leading-relaxed ">Founded in the interior of Caria, the city grew fast in Hellenistic and Roman times; excavation director Bilal Söğüt notes that its population exceeded 70,000 at its height. Two rural sanctuaries nearby, the temple of Hekate at Lagina and that of Zeus at Panamara, were absorbed into the city&#39;s territory, and the Stratonikeians processed to them every year. The Temple of Zeus Chrysaoreus, the common meeting place of the Carians, is also sought nearby, but its exact location has not yet been found.</p>
-        <p class="text-slateink leading-relaxed ">The city was never abandoned after Roman times: a Byzantine church, a Turkish bath dated to the 15th century, the Şaban Ağa Mosque rebuilt in 1876 and village houses all stand side by side along the same streets. Most of Eskihisar&#39;s inhabitants moved to a new settlement to the west after the earthquake of the late 1950s and to make room for a nearby lignite mine; only a few families remain in the old village.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Stratonikeia lies right inside the village of Eskihisar in Muğla&#39;s Yatağan district, at the foot of Kadıkule Hill. The Ministry&#39;s visitor page says the area has been settled since the Bronze Age, while the city took its name in the Hellenistic period, in the 3rd century BC, from Stratonike, wife of the Seleucid king Antiochus I.</p>
+        <p class="text-slateink leading-relaxed  ">Founded in the interior of Caria, the city grew fast in Hellenistic and Roman times; excavation director Bilal Söğüt notes that its population exceeded 70,000 at its height. Two rural sanctuaries nearby, the temple of Hekate at Lagina and that of Zeus at Panamara, were absorbed into the city&#39;s territory, and the Stratonikeians processed to them every year. The Temple of Zeus Chrysaoreus, the common meeting place of the Carians, is also sought nearby, but its exact location has not yet been found.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The city was never abandoned after Roman times: a Byzantine church, a Turkish bath dated to the 15th century, the Şaban Ağa Mosque rebuilt in 1876 and village houses all stand side by side along the same streets. Most of Eskihisar&#39;s inhabitants moved to a new settlement to the west after the earthquake of the late 1950s and to make room for a nearby lignite mine; only a few families remain in the old village.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="turkish" class="filter-btn">Turkish Period</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">3rd century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The city that bears Stratonike&#39;s name</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="civic" class="filter-btn">Civic Buildings</button><button type="button" data-val="sacred" class="filter-btn">Sacred Way</button><button type="button" data-val="later" class="filter-btn">Later Periods</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-gymnasion" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-gymnasion" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Ancient, Ottoman and Republican side by side</h2>
         <p class="text-stone-300 leading-relaxed">What sets Stratonikeia apart from similar sites is that the city&#39;s later life has been preserved alongside its ruins. Walking the cobbled Ottoman streets you see ancient column capitals on one side and a village café and mosque on the other. The excavation team does not separate periods in its work; about a third of the finds belong to the Turkish period.</p><p class="text-stone-300 leading-relaxed">This continuity offers a rare chance to understand how Anatolian cities lived in layers. Events held on summer evenings and the revival of traditional crafts in the restored entrance buildings make the site feel more like a living neighbourhood than a museum.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Three sacred centres</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The city&#39;s territory took in the sanctuaries of Hekate at Lagina and Zeus at Panamara, and the temple of Zeus Chrysaoreus, the shared centre of the Carians, is still being sought nearby.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Price of Love: The Story of Stratonike</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The city takes its name from Stratonike, wife of the Seleucid king Antiochus I. According to ancient writers, Stratonike was first the wife of Antiochus&#39; father, Seleucus. Young Antiochus could tell no one of the love he felt for his stepmother, and he wasted away with illness day by day.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The physician realised what ailed the prince from the way his pulse quickened whenever Stratonike entered the room. To keep his son alive, Seleucus agreed to give up his wife and made Antiochus both his co-ruler and Stratonike&#39;s husband. The story became one of the most retold court tales of the ancient world.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The tale of eternal love worked its way so deeply into the city&#39;s identity that Stratonikeia is still called the city of gladiators and eternal love.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The city takes its name from Stratonike, wife of the Seleucid king Antiochus I. According to ancient writers, Stratonike was first the wife of Antiochus&#39; father, Seleucus. Young Antiochus could tell no one of the love he felt for his stepmother, and he wasted away with illness day by day.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The physician realised what ailed the prince from the way his pulse quickened whenever Stratonike entered the room. To keep his son alive, Seleucus agreed to give up his wife and made Antiochus both his co-ruler and Stratonike&#39;s husband. The story became one of the most retold court tales of the ancient world.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The tale of eternal love worked its way so deeply into the city&#39;s identity that Stratonikeia is still called the city of gladiators and eternal love.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Queen Stratonike</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection from UNESCO&#39;s nomination file, the excavation director&#39;s articles and the Ministry&#39;s visitor page.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/fr/listesindicatives/6041" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient City of Stratonikeia</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Yatağan</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Muğla</td><td class="px-5 py-2.5 text-slateink">~49 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bodrum</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas–Bodrum Airport</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Airport</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Stratonikeia + Lagina</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at Eskihisar visiting the gymnasium, bouleuterion and village, with a break at the village café. In the afternoon go on to Hekate&#39;s sanctuary at Lagina, which was linked to the city by a sacred road in antiquity.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Stratonikeia + Milas</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at Stratonikeia and head down to Milas in the afternoon. The Milas Museum displays examples of gladiator grave stelae, and Euromos lies in the same area.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Buses and minibuses run to Yatağan from Muğla, Milas and Bodrum, and from Yatağan you can reach Eskihisar by taxi or your own vehicle. A rental car is the easiest option; check current services with local operators.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is little shade in summer, so visit early in the morning or in the late afternoon and bring water and a hat. Some sections may be temporarily closed because of ongoing excavation; follow the route signs.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

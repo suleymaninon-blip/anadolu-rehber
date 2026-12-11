@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Side", "description": "Side ancient city guide: the temples of Apollo and Athena, the theatre, Side Museum, the history of a Pamphylian port, current fees, opening hours, transport.", "url": "https://anatoliaguides.com/en/side/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Apollo_Side_Wide.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.77, "longitude": 31.39}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is ancient Side?", "acceptedAnswer": {"@type": "Answer", "text": "On a peninsula about 7 km south of the centre of Manavgat, in Antalya province. It is roughly 50 minutes by car from Antalya Airport."}}, {"@type": "Question", "name": "How much is the ticket, and is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Turkish citizens can enter with a MüzeKart. Foreign visitors pay €7 for the archaeological site and €5 for Side Museum; from 1 April 2027 these rise to €8 and €6."}}, {"@type": "Question", "name": "Is the Theatre of Side open?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Ministry, the theatre has been closed to visitors for restoration since 29 November 2024. Check turkishmuseums.com for the reopening date."}}, {"@type": "Question", "name": "Do I need a ticket to see the Temple of Apollo?", "acceptedAnswer": {"@type": "Answer", "text": "The temples stand at the tip of the peninsula near the seafront path and can easily be seen from outside. Because the boundaries of the ticketed area change with excavation and landscaping work, ask at the entrance which sections are included."}}, {"@type": "Question", "name": "Can I visit Side at night?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Under the night museum scheme the site stays open until 21:30 in the summer season, with the monuments lit up. Side Museum is also open until 21:00 in summer."}}, {"@type": "Question", "name": "Did Antony and Cleopatra really meet in Side?", "acceptedAnswer": {"@type": "Answer", "text": "It is a popular story, but no ancient source says they met in Side. The city's documented history is about pirates, Hannibal's sea battle and its prosperity under Rome."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">PORT CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city with a language of its own</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">According to ancient writers, Side was founded in the seventh century BC by settlers from Kyme in Aeolis, on the Aegean coast. Yet the city&#39;s name is not Greek: in a local Anatolian language it means &#39;pomegranate&#39;, which is why the fruit became the emblem on Side&#39;s coins. Arrian records a curious tradition that the settlers forgot Greek the moment they landed and began speaking a tongue of their own; this language, now called Sidetic, survives only in a handful of inscriptions and coins and has still not been fully deciphered.</p>
-        <p class="text-slateink leading-relaxed ">Side opened its gates to Alexander the Great in 333 BC and in the Hellenistic period passed back and forth between the Ptolemies and the Seleucids. In 190 BC a Seleucid fleet clashed with the Rhodian navy off the city; one wing of the Seleucid ships was commanded by the exiled Carthaginian general Hannibal. In the second and first centuries BC Cilician pirates used Side&#39;s harbour as a base, and Strabo tells us they auctioned their captives here.</p>
-        <p class="text-slateink leading-relaxed ">Under the Roman Empire, above all in the second century AD, the city reached its peak: the theatre, baths, agoras and the temples at the tip of the peninsula took shape. Side shrank and drew in its walls in late antiquity, and was abandoned around the tenth century when its people moved to Antalya. In the 1890s Muslim settlers from Crete founded the village of Selimiye among the ruins, and in 1947 excavations began under Arif Müfid Mansel.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">According to ancient writers, Side was founded in the seventh century BC by settlers from Kyme in Aeolis, on the Aegean coast. Yet the city&#39;s name is not Greek: in a local Anatolian language it means &#39;pomegranate&#39;, which is why the fruit became the emblem on Side&#39;s coins. Arrian records a curious tradition that the settlers forgot Greek the moment they landed and began speaking a tongue of their own; this language, now called Sidetic, survives only in a handful of inscriptions and coins and has still not been fully deciphered.</p>
+        <p class="text-slateink leading-relaxed  ">Side opened its gates to Alexander the Great in 333 BC and in the Hellenistic period passed back and forth between the Ptolemies and the Seleucids. In 190 BC a Seleucid fleet clashed with the Rhodian navy off the city; one wing of the Seleucid ships was commanded by the exiled Carthaginian general Hannibal. In the second and first centuries BC Cilician pirates used Side&#39;s harbour as a base, and Strabo tells us they auctioned their captives here.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Under the Roman Empire, above all in the second century AD, the city reached its peak: the theatre, baths, agoras and the temples at the tip of the peninsula took shape. Side shrank and drew in its walls in late antiquity, and was abandoned around the tenth century when its people moved to Antalya. In the 1890s Muslim settlers from Crete founded the village of Selimiye among the ruins, and in 1947 excavations began under Arif Müfid Mansel.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Foundation</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="late" class="filter-btn">Late Antiquity &amp; Abandonment</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Settlers from Kyme</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="civic" class="filter-btn">Civic</button><button type="button" data-val="show" class="filter-btn">Performance</button><button type="button" data-val="sacred" class="filter-btn">Sanctuary</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-anitsal-cesme" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/An%C4%B1tsal_%C3%87e%C5%9Fme_%28Side%29.jpg?width=1920" data-cap="Monumental Fountain (Nymphaeum)" aria-label="Enlarge photo: Monumental Fountain (Nymphaeum)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/An%C4%B1tsal_%C3%87e%C5%9Fme_%28Side%29.jpg?width=800" alt="Monumental Fountain (Nymphaeum)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           <a href="#m-tapinaklar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Athena, Apollo and the pomegranate: the identity of Side</h2>
         <p class="text-stone-300 leading-relaxed">Two deities stood at the centre of Side&#39;s religious life. Athena was the city&#39;s protector: a festival in her name marked the opening of the sailing season, and the safety of sea trade was entrusted to her. Apollo, worshipped as &#39;Apollo of Side&#39;, had taken on a character all the city&#39;s own. Placing their temples side by side at the harbour mouth turned this double protection into stone.</p><p class="text-stone-300 leading-relaxed">The pomegranate that gave the city its name was part of the same identity. Side&#39;s coins show the pomegranate together with the image of Athena; a fruit symbolising fertility and abundance was a fitting emblem for a city grown rich on seaborne trade. Watching the sunset in front of the temples today, you are looking at much the same view ancient sailors saw as they entered the harbour.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The pomegranate emblem</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The name Side means &#39;pomegranate&#39; in a local language, and the fruit appears as a symbol on the city&#39;s coins.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Gods Appear at Sunset</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">It is said that the Temple of Apollo was built facing the sea, exactly where the sun goes down. As the sun touched the horizon, light filtered between the columns, as though the god himself were looking out from inside the temple.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">People came from distant lands to see this sight; poets, travellers and merchants all wanted to witness it with their own eyes.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today hundreds of visitors share the same scene every evening. Some kinds of beauty have not changed in two thousand years.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">It is said that the Temple of Apollo was built facing the sea, exactly where the sun goes down. As the sun touched the horizon, light filtered between the columns, as though the god himself were looking out from inside the temple.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">People came from distant lands to see this sight; poets, travellers and merchants all wanted to witness it with their own eyes.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today hundreds of visitors share the same scene every evening. Some kinds of beauty have not changed in two thousand years.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Hannibal</h3>
@@ -439,7 +460,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of ancient authors, publications by the excavation team and official sources on Side.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.gutenberg.org/files/46976/46976-h/46976-h.htm" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Ancient Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">The Anabasis of Alexander, I.26</h3>
@@ -544,10 +565,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manavgat centre</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manavgat Waterfall</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aspendos</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alanya</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Airport</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Antalya</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day in Side</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Enter in the morning at the Monumental Fountain and explore the colonnaded street, the agora and Side Museum. Rest in town in the afternoon, then walk to the temples of Apollo and Athena for the sunset.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Side + Aspendos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the theatre and aqueduct of Aspendos early in the morning. In the afternoon drive on to Side and explore the illuminated ruins during the night opening hours.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Buses run frequently from Antalya to Manavgat, and minibuses (dolmuş) leave Manavgat bus station for Side. From the car park at the entrance to the ancient city you can walk into the old town or take the small in-town shuttle vehicles.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is little shade among the ruins at midday in summer, so visit early in the morning or during night opening hours. Get to the temples early for the sunset, as summer evenings are very crowded.</p></div>
         </div>
@@ -632,6 +653,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -639,7 +664,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Hattuşa", "description": "Çorum Boğazkale'deki Hattuşa: Hitit başkentinin tarihi, Aslanlı Kapı, Yerkapı tüneli, Büyük Tapınak, Yazılıkaya, giriş ücreti, ziyaret saatleri ve ulaşım.", "url": "https://anatoliaguides.com/hattusa/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_10.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Çorum", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.0197, "longitude": 34.6154}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hattuşa nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Çorum'un Boğazkale ilçesinde, il merkezinin yaklaşık 85 km güneybatısında, Ankara'nın ise yaklaşık 200 km doğusundadır. İlçenin eski adı Boğazköy olduğu için alan Boğazköy-Hattuşa olarak da anılır."}}, {"@type": "Question", "name": "Giriş ücretli mi, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, giriş ücretlidir ve MüzeKart geçerlidir. Yabancı ziyaretçi ücreti 1 Nisan 2027'den itibaren 5 € olacaktır; güncel tarifeyi gitmeden önce Bakanlığın müze sitelerinden kontrol edin."}}, {"@type": "Question", "name": "Hattuşa'yı gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Araçla tur yolunu izleyerek başlıca yapıları 2–3 saatte görebilirsiniz. Yazılıkaya ve Boğazköy Müzesi'ni de eklerseniz yarım günden fazlasını, yürüyerek gezecekseniz tam bir günü ayırın."}}, {"@type": "Question", "name": "Yazılıkaya nedir, nerededir?", "acceptedAnswer": {"@type": "Answer", "text": "Yazılıkaya, Hattuşa'nın yaklaşık 2 km kuzeydoğusundaki kaya yarıklarına işlenmiş tanrı kabartmalarıyla Hititlerin açık hava kutsal alanıdır. UNESCO kaydının bir parçasıdır ve Hattuşa ziyaretiyle birlikte gezilir."}}, {"@type": "Question", "name": "Kadeş Antlaşması tableti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Hattuşa'da bulunan Akadca kil tablet İstanbul Arkeoloji Müzeleri'nde korunur. New York'taki Birleşmiş Milletler binasında bunun büyütülmüş bir kopyası sergilenir."}}, {"@type": "Question", "name": "Sfenkslerin özgünleri nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Yerkapı'yı süsleyen iki sfenksin özgünleri Boğazkale'deki Boğazköy Müzesi'ndedir. Biri Berlin'den, diğeri İstanbul'dan 2011'de buraya getirilmiştir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Kızılırmak yayının ortasında bir imparatorluk merkezi</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Hattuşa, Çorum&#39;un Boğazkale ilçesinde, Kızılırmak&#39;ın büyük yayının içinde kalan engebeli bir arazide yer alır. Kentin adı, burada Hititlerden önce yaşayan Hattilerin &#34;Hattuş&#34; yerleşiminden gelir. MÖ 17. yüzyılda I. Hattuşili kenti başkent yaptığında, sarp kayalıklar ve derin vadilerle çevrili bu yer doğal bir kaleye dönüşmüştü.</p>
-        <p class="text-slateink leading-relaxed ">Kent, kral sarayının bulunduğu Büyükkale ile Büyük Tapınak&#39;ın yer aldığı Aşağı Şehir&#39;den, imparatorluk döneminde ise surlarla çevrilen ve onlarca tapınakla dolan Yukarı Şehir&#39;den oluşur. Kuleli surlar, anıtsal kapılar, tahıl ambarları ve su göletleri, iyi örgütlenmiş bir devletin başkentini yansıtır. Yakındaki Yazılıkaya ise kentin kayalara oyulmuş açık hava kutsal alanıydı.</p>
-        <p class="text-slateink leading-relaxed ">Hattuşa&#39;nın asıl hazinesi kil tabletlerdir. Saray ve tapınak arşivlerinden çıkan on binlerce çivi yazılı belge; antlaşmalardan kanunlara, mektuplardan ritüellere kadar bir imparatorluğun gündelik işleyişini anlatır. MÖ 1200 dolaylarında imparatorluk çözülünce başkent terk edildi; adı ise ancak 20. yüzyılın başında bu tabletler sayesinde yeniden okunabildi.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Hattuşa, Çorum&#39;un Boğazkale ilçesinde, Kızılırmak&#39;ın büyük yayının içinde kalan engebeli bir arazide yer alır. Kentin adı, burada Hititlerden önce yaşayan Hattilerin &#34;Hattuş&#34; yerleşiminden gelir. MÖ 17. yüzyılda I. Hattuşili kenti başkent yaptığında, sarp kayalıklar ve derin vadilerle çevrili bu yer doğal bir kaleye dönüşmüştü.</p>
+        <p class="text-slateink leading-relaxed  ">Kent, kral sarayının bulunduğu Büyükkale ile Büyük Tapınak&#39;ın yer aldığı Aşağı Şehir&#39;den, imparatorluk döneminde ise surlarla çevrilen ve onlarca tapınakla dolan Yukarı Şehir&#39;den oluşur. Kuleli surlar, anıtsal kapılar, tahıl ambarları ve su göletleri, iyi örgütlenmiş bir devletin başkentini yansıtır. Yakındaki Yazılıkaya ise kentin kayalara oyulmuş açık hava kutsal alanıydı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Hattuşa&#39;nın asıl hazinesi kil tabletlerdir. Saray ve tapınak arşivlerinden çıkan on binlerce çivi yazılı belge; antlaşmalardan kanunlara, mektuplardan ritüellere kadar bir imparatorluğun gündelik işleyişini anlatır. MÖ 1200 dolaylarında imparatorluk çözülünce başkent terk edildi; adı ise ancak 20. yüzyılın başında bu tabletler sayesinde yeniden okunabildi.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="bronze" class="filter-btn">Tunç Çağı</button><button type="button" data-val="research" class="filter-btn">Keşif ve Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bronze" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 2. binyıl başı</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Hattiler ve Asurlu tüccarlar</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="gates" class="filter-btn">Kapılar ve Surlar</button><button type="button" data-val="sacred" class="filter-btn">Tapınaklar ve Kutsal Alanlar</button><button type="button" data-val="royal" class="filter-btn">Kraliyet Anıtları</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-aslanli-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_09.jpg?width=1920" data-cap="Aslanlı Kapı" aria-label="Fotoğrafı büyüt: Aslanlı Kapı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_09.jpg?width=800" alt="Aslanlı Kapı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-yazilikaya" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Kil tabletlerin imparatorluğu</h2>
         <p class="text-stone-300 leading-relaxed">Hattuşa&#39;yı benzersiz kılan, taşın yanı sıra kildir. Saray, tapınak ve depo arşivlerinde bulunan on binlerce çivi yazılı tablet; devlet antlaşmalarını, kanunları, kral yıllıklarını, falları, bayram ritüellerini ve yabancı saraylarla yazışmaları içerir. Bu arşiv, 2001&#39;de UNESCO&#39;nun Dünyanın Belleği listesine alınmıştır.</p><p class="text-stone-300 leading-relaxed">Tabletlerin çoğu Hititçe yazılmış olsa da arşiv çok dillidir: diplomasi dili Akadcanın yanında Hattice, Luvice, Palaca ve Hurrice metinler de vardır. Kazılar hâlâ sürpriz çıkarıyor; 2023&#39;te bulunan bir ritüel tablette, o güne dek bilinmeyen bir Anadolu dilinde söylenmiş sözler tespit edildi.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Kadeş Antlaşması</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">III. Hattuşili ile II. Ramses arasındaki barış antlaşmasının Akadca nüshası Hattuşa&#39;da bulundu; Mısır nüshası ise tapınak duvarlarına kazınmıştır.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Tarihin İlk Barış Antlaşması</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">MÖ 1274&#39;te Mısır Firavunu II. Ramses ile Hitit Kralı II. Muvatalli&#39;nin orduları, bugünkü Suriye&#39;deki Kadeş&#39;te karşı karşıya geldi. Ramses tapınak duvarlarına büyük bir zafer kazandığını yazdırdı; oysa iki güç de birbirini yenemedi ve sınır neredeyse yerinde kaldı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Yaklaşık on beş yıl sonra, Muvatalli&#39;nin kardeşi III. Hattuşili ile Ramses kalıcı bir barış üzerinde anlaştı. Antlaşma, iki tarafın birbirine saldırmamasını, ortak düşmana karşı yardımlaşmayı ve kaçakların iadesini öngörüyordu. Hattuşa&#39;da Akadca yazılmış kil tablet nüshası bulundu; Mısır nüshası ise hiyerogliflerle tapınak duvarlarına kazındı. Hattuşa tabletinin büyütülmüş bir kopyası bugün New York&#39;taki Birleşmiş Milletler binasında sergileniyor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Yaklaşık bir yüzyıl sonra, MÖ 1200 dolaylarında imparatorluk çöktü ve başkent terk edildi. Kentte yangın izleri var; ancak kazılar, yangınlardan önce kentin büyük ölçüde boşaltıldığını gösteriyor. Hattuşa&#39;yı kimin, neden yaktığı hâlâ yanıt bekliyor.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">MÖ 1274&#39;te Mısır Firavunu II. Ramses ile Hitit Kralı II. Muvatalli&#39;nin orduları, bugünkü Suriye&#39;deki Kadeş&#39;te karşı karşıya geldi. Ramses tapınak duvarlarına büyük bir zafer kazandığını yazdırdı; oysa iki güç de birbirini yenemedi ve sınır neredeyse yerinde kaldı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Yaklaşık on beş yıl sonra, Muvatalli&#39;nin kardeşi III. Hattuşili ile Ramses kalıcı bir barış üzerinde anlaştı. Antlaşma, iki tarafın birbirine saldırmamasını, ortak düşmana karşı yardımlaşmayı ve kaçakların iadesini öngörüyordu. Hattuşa&#39;da Akadca yazılmış kil tablet nüshası bulundu; Mısır nüshası ise hiyerogliflerle tapınak duvarlarına kazındı. Hattuşa tabletinin büyütülmüş bir kopyası bugün New York&#39;taki Birleşmiş Milletler binasında sergileniyor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Yaklaşık bir yüzyıl sonra, MÖ 1200 dolaylarında imparatorluk çöktü ve başkent terk edildi. Kentte yangın izleri var; ancak kazılar, yangınlardan önce kentin büyük ölçüde boşaltıldığını gösteriyor. Hattuşa&#39;yı kimin, neden yaktığı hâlâ yanıt bekliyor.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">III. Hattuşili</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Hattuşa üzerine uluslararası kurumların ve kazı ekibinin yayınlarından bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/377/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Hattusha: the Hittite Capital</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Boğazkale merkez</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~5 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sungurlu</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alacahöyük</td><td class="px-5 py-2.5 text-slateink">~36 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çorum merkez</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~200 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara Esenboğa Havalimanı</td><td class="px-5 py-2.5 text-slateink">~210 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 30 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Hattuşa + Yazılıkaya + Boğazköy Müzesi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Büyük Tapınak&#39;tan başlayıp tur yolu boyunca Aslanlı Kapı, Yerkapı ve Kral Kapısı&#39;nı gezin. Öğleden sonra yan ışıkta Yazılıkaya kabartmalarını görün, günü özgün sfenkslerin sergilendiği Boğazköy Müzesi&#39;nde bitirin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Hitit Üçgeni</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Hattuşa&#39;nın ertesi günü kuzeydeki Alacahöyük&#39;te sfenksli kapıyı ve müzeyi ziyaret edin. Vaktiniz varsa Ortaköy yakınındaki Hitit kenti Şapinuva&#39;yı da rotaya ekleyerek Çorum&#39;a geçin.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ankara veya Çorum&#39;dan otobüsle Sungurlu&#39;ya gelip oradan dolmuş ya da taksiyle yaklaşık 30 km&#39;lik yolu tamamlayabilirsiniz; dolmuş seferleri seyrektir. En rahat yol, özel araç ya da Ankara&#39;dan düzenlenen günübirlik turlardır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Alan geniş ve yokuşludur; rahat ayakkabı, şapka ve su bulundurun. Bölge yüksek rakımda olduğu için ilkbahar ve sonbahar sabahları serin, yaz öğleden sonraları ise sıcak geçer.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

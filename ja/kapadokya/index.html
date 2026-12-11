@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "カッパドキア", "description": "ギョレメ野外博物館、妖精の煙突、ウチヒサル、ゼルヴェと渓谷の歴史・見どころ、最新の料金と開場時間を紹介します。", "url": "https://anatoliaguides.com/ja/kapadokya/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6reme%2C_Love_Valley%2C_fairy_chimneys_%2811894167096%29.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Nevşehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.6431, "longitude": 34.8289}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "カッパドキア全体で使える共通券はありますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ギョレメ野外博物館、暗闇教会、ゼルヴェ・パシャバー、ウチヒサル城、地下都市は、それぞれ別料金です。外国人観光客は、ネヴシェヒルとアクサライにある文化観光省管轄の遺跡に3日間入場できるカッパドキア・ミュージアムパス（65ユーロ）を購入できます。トルコ国民は、省管轄の遺跡でミュゼカルトを使えます。"}}, {"@type": "Question", "name": "暗闇教会はギョレメの入場券に含まれますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。暗闇教会はギョレメ野外博物館の中にありますが、料金は別で、ミュゼカルト保持者は割引価格になります。トカル教会は通常の入場券に含まれます。"}}, {"@type": "Question", "name": "カッパドキアには何日必要ですか。", "acceptedAnswer": {"@type": "Answer", "text": "主な遺跡と渓谷のハイキングには、最低でも丸2日が必要です。気球、地下都市、イフララ渓谷などの見どころも加えるなら、3〜4日が理想的です。"}}, {"@type": "Question", "name": "気球に乗るのに最適な季節はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "運航は一年中ですが、風や視界によって中止になることが多くあります。春と秋は比較的安定しており、冬は雪景色が楽しめる一方、中止になる可能性が高くなります。"}}, {"@type": "Question", "name": "このページでは地下都市も扱っていますか。", "acceptedAnswer": {"@type": "Answer", "text": "カイマクルとデリンクユの地下都市はユネスコ遺産の一部です。デリンクユは別のページで詳しく紹介しており、どちらの地下都市も入場券は別です。"}}, {"@type": "Question", "name": "渓谷を歩くのに料金はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "赤の谷、バラの谷、鳩の谷、愛の谷などのハイキングコースは自然のままの野外で、入場券は不要です。標識のない区間もあるため、水、歩きやすい靴、オフライン地図をお持ちください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">この地域について</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">岩の中に広がる世界</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">カッパドキアは一つの町ではなく、ネヴシェヒル、カイセリ、アクサライ、ニーデのあいだに広がる中央アナトリアの歴史的な地域名です。名はペルシアの王碑文に記されたカトパトゥカに由来し、「美しい馬の国」の意味とよく言われますが、言語学者のあいだでは異論があります。ユネスコ遺産の中心は、ギョレメ、ユルギュップ、アヴァノス、ウチヒサルのあいだに連なる渓谷群で、カイマクルとデリンクユの地下都市、カライン、カルルク、イェシルオズ、ソアンルの岩窟集落も構成資産に含まれます。</p>
-        <p class="text-slateink leading-relaxed ">この地域の現在の姿をつくったのはビザンツ時代です。4世紀にはカイセリア（現カイセリ）の主教であった大バシレイオスとその周辺の教えが修道生活に方向を与え、その後の数世紀、修道士や村人、地主たちが凝灰岩に教会、食堂、ワイン蔵、住居を刻みました。聖像破壊運動の時代（726〜842年）には、教会は十字架などの象徴だけで飾られましたが、その後、壁は豊かな人物画で埋められていきました。</p>
-        <p class="text-slateink leading-relaxed ">1071年以降、この地域はセルジューク朝、のちにオスマン帝国の支配下に入り、ムスリムとギリシア正教徒が何世紀も同じ渓谷で暮らしました。1924年の住民交換でギリシア系住民が去り、侵食で危険になった一部の岩窟集落も20世紀半ばに放棄されました。現在は、入場券が別々の遺跡、自由に歩ける渓谷、洞窟ホテルがそろい、カッパドキアはトルコ屈指の人気地域となっています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">カッパドキアは一つの町ではなく、ネヴシェヒル、カイセリ、アクサライ、ニーデのあいだに広がる中央アナトリアの歴史的な地域名です。名はペルシアの王碑文に記されたカトパトゥカに由来し、「美しい馬の国」の意味とよく言われますが、言語学者のあいだでは異論があります。ユネスコ遺産の中心は、ギョレメ、ユルギュップ、アヴァノス、ウチヒサルのあいだに連なる渓谷群で、カイマクルとデリンクユの地下都市、カライン、カルルク、イェシルオズ、ソアンルの岩窟集落も構成資産に含まれます。</p>
+        <p class="text-slateink leading-relaxed  ">この地域の現在の姿をつくったのはビザンツ時代です。4世紀にはカイセリア（現カイセリ）の主教であった大バシレイオスとその周辺の教えが修道生活に方向を与え、その後の数世紀、修道士や村人、地主たちが凝灰岩に教会、食堂、ワイン蔵、住居を刻みました。聖像破壊運動の時代（726〜842年）には、教会は十字架などの象徴だけで飾られましたが、その後、壁は豊かな人物画で埋められていきました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">1071年以降、この地域はセルジューク朝、のちにオスマン帝国の支配下に入り、ムスリムとギリシア正教徒が何世紀も同じ渓谷で暮らしました。1924年の住民交換でギリシア系住民が去り、侵食で危険になった一部の岩窟集落も20世紀半ばに放棄されました。現在は、入場券が別々の遺跡、自由に歩ける渓谷、洞窟ホテルがそろい、カッパドキアはトルコ屈指の人気地域となっています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="antik" class="filter-btn">古代</button><button type="button" data-val="bizans" class="filter-btn">ビザンツ時代</button><button type="button" data-val="turk" class="filter-btn">セルジュークとオスマン</button><button type="button" data-val="modern" class="filter-btn">共和国時代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前2千年紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ヒッタイト世界の周縁で</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">岩窟教会</button><button type="button" data-val="settlement" class="filter-btn">岩窟集落</button><button type="button" data-val="landscape" class="filter-btn">自然の景観</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-goreme-acik-hava" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.G%C3%B6reme038.jpg?width=1920" data-cap="ギョレメ野外博物館" aria-label="写真を拡大: ギョレメ野外博物館"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.G%C3%B6reme038.jpg?width=800" alt="ギョレメ野外博物館" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-uchisar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">妖精の煙突はどのようにできたのですか</h2>
         <p class="text-stone-300 leading-relaxed">数百万年前、エルジェス山（3,916 m）、ハサン山（3,253 m）などの火山が、この地域を厚い火山灰と凝灰岩の層で覆いました。柔らかい堆積物の上には、ところどころに溶岩や溶結凝灰岩の硬い層が残りました。雨、雪解け水、霜、風が柔らかい凝灰岩を削るにつれ、硬い帽子が下の岩を守り、現在見られる「帽子をかぶった」妖精の煙突ができました。</p><p class="text-stone-300 leading-relaxed">その柔らかさは、人々にとっても好機でした。凝灰岩は簡単な道具で掘ることができ、掘った空間は夏は涼しく冬は穏やかに保たれます。けれども侵食は止まりません。帽子を失った煙突は少しずつ細くなり、やがて崩れます。だからこそ、ここでは自然遺産と文化遺産を一体として守る必要があります。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">帽子をかぶった塔</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">硬い岩の帽子が柔らかい凝灰岩を雨から守っています。帽子が落ちると、塔は急速に侵食されます。</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">妖精の煙突の秘密</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">土地の人々はこう語ります。昔々、二つの村がいつまでも争っていました。ついに神が怒り、住民をすべて石に変えてしまいました。谷にそびえる妖精の煙突は、石になった人々の姿だといいます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">初期のキリスト教徒は、この景観を別の目で見ました。伝承によれば、迫害を逃れた信者たちは煙突や断崖に教会や修道院を刻み、危険が迫ると身を隠すためにデリンクユのような地下都市を掘りました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">彼らにとってカッパドキアは、単なる避難所ではなく、信仰を生き続けさせることができる聖なる故郷でした。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">土地の人々はこう語ります。昔々、二つの村がいつまでも争っていました。ついに神が怒り、住民をすべて石に変えてしまいました。谷にそびえる妖精の煙突は、石になった人々の姿だといいます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">初期のキリスト教徒は、この景観を別の目で見ました。伝承によれば、迫害を逃れた信者たちは煙突や断崖に教会や修道院を刻み、危険が迫ると身を隠すためにデリンクユのような地下都市を掘りました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">彼らにとってカッパドキアは、単なる避難所ではなく、信仰を生き続けさせることができる聖なる故郷でした。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">大バシレイオス（聖バシレイオス）</h3>
@@ -441,7 +462,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">カッパドキアに関する学術研究と公的資料の選集です。要約は入門的なものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/357/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">ユネスコ</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Göreme National Park and the Rock Sites of Cappadocia</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ギョレメ中心部</td><td class="px-5 py-2.5 text-slateink">約2 km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ネヴシェヒル中心部</td><td class="px-5 py-2.5 text-slateink">約12 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ユルギュップ</td><td class="px-5 py-2.5 text-slateink">約8 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アヴァノス</td><td class="px-5 py-2.5 text-slateink">約10 km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カッパドキア空港（NAV）</td><td class="px-5 py-2.5 text-slateink">約40 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カイセリ空港（ASR）</td><td class="px-5 py-2.5 text-slateink">約75 km</td><td class="px-5 py-2.5 text-slateink">約1時間10分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">カッパドキア北部の一日</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にギョレメ野外博物館と暗闇教会を見学し、パシャバーとゼルヴェへ進みます。午後はアヴァノスの陶器工房に立ち寄り、ウチヒサル城の夕日で一日を締めくくります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">渓谷と地下世界</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まだ涼しい時間に、赤の谷か鳩の谷の散策から一日を始めます。午後は南へ向かい、カイマクルかデリンクユの地下都市を訪れます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アンカラ、イスタンブールなどの主要都市からネヴシェヒルとギョレメへ定期バスが走り、両空港からはホテルまでシャトルが運行しています。ギョレメ、ユルギュップ、アヴァノス、ネヴシェヒルのあいだは市営バスやミニバスで結ばれていますが、遺跡間の移動はレンタカーかツアーのほうが時間を節約できます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">気球は日の出とともに飛び立ち、天候で中止になることも多いため、滞在中に予備の朝を確保しておきましょう。ギョレメ野外博物館は開場直後か夕方に訪れるのがおすすめです。教会内は撮影禁止です。</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

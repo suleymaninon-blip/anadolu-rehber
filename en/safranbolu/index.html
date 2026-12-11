@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Safranbolu", "description": "Safranbolu: a UNESCO World Heritage Ottoman town. History and visiting guide to its mansions, Old Bazaar, Cinci Han, clock tower and museums.", "url": "https://anatoliaguides.com/en/safranbolu/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Safranbolu_traditional_houses.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Karabük", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.25, "longitude": 32.6939}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is Safranbolu a UNESCO World Heritage Site?", "acceptedAnswer": {"@type": "Answer", "text": "According to UNESCO it is a typical Ottoman city that developed with the wealth of the caravan trade. Its street pattern and buildings still show that growth; it was inscribed in 1994 under criteria (ii), (iv) and (v)."}}, {"@type": "Question", "name": "Where does the name Safranbolu come from?", "acceptedAnswer": {"@type": "Answer", "text": "The name comes from the saffron grown in the area. The town was formerly called Borlu or Taraklıborlu and later took the name Za'feranborlu."}}, {"@type": "Question", "name": "Do the museums charge admission?", "acceptedAnswer": {"@type": "Answer", "text": "The Safranbolu Museum is free until 31 December 2026. For the Kaymakamlar Museum House, it is best to ask the Safranbolu Tourism Information Office for the current fee."}}, {"@type": "Question", "name": "How many days should I allow?", "acceptedAnswer": {"@type": "Answer", "text": "The historic town can be seen in a day. If you also want nearby places such as the İncekaya Aqueduct, Tokatlı Canyon and the cave, two days is ideal."}}, {"@type": "Question", "name": "When is the best time to go?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn are comfortable for walking. The saffron crocuses bloom in September and October."}}, {"@type": "Question", "name": "Can I drive around Safranbolu?", "acceptedAnswer": {"@type": "Answer", "text": "The streets of the Old Bazaar are narrow, so walking is best; leaving the car in a car park outside the bazaar is advised."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">TOWN</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Time settled into the houses</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Safranbolu grew as a trading center after the Turkish conquest in the 11th century and by the 13th century had become an important caravan station. After 1304 the first complexes were founded under the Candaroğulları; the Old Mosque, Old Bath and Süleyman Pasha Medrese of 1322 are among the oldest. Ottoman rule was firmly established in the early 15th century, and the town&#39;s real rise came after the 17th century.</p>
-        <p class="text-slateink leading-relaxed ">The town takes its name from the saffron (za&#39;feran) grown in the area. Known in older sources as Borlu or Taraklıborlu, it gradually became Za&#39;feranborlu. Saffron is still harvested in nearby villages from the crocus that blooms in September and October; a kilogram takes about 100,000 flowers.</p>
-        <p class="text-slateink leading-relaxed ">According to UNESCO, the town is a typical Ottoman city that shows the interplay between its topography and its historic settlement. The caravan trade gave the town its wealth, and that wealth set a standard in public and domestic architecture. When railways made many similar towns obsolete, Safranbolu kept its original form and buildings.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Safranbolu grew as a trading center after the Turkish conquest in the 11th century and by the 13th century had become an important caravan station. After 1304 the first complexes were founded under the Candaroğulları; the Old Mosque, Old Bath and Süleyman Pasha Medrese of 1322 are among the oldest. Ottoman rule was firmly established in the early 15th century, and the town&#39;s real rise came after the 17th century.</p>
+        <p class="text-slateink leading-relaxed  ">The town takes its name from the saffron (za&#39;feran) grown in the area. Known in older sources as Borlu or Taraklıborlu, it gradually became Za&#39;feranborlu. Saffron is still harvested in nearby villages from the crocus that blooms in September and October; a kilogram takes about 100,000 flowers.</p>
+        <p class="text-slateink leading-relaxed  m-ek">According to UNESCO, the town is a typical Ottoman city that shows the interplay between its topography and its historic settlement. The caravan trade gave the town its wealth, and that wealth set a standard in public and domestic architecture. When railways made many similar towns obsolete, Safranbolu kept its original form and buildings.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="erken" class="filter-btn">Principalities and Early Ottoman</button><button type="button" data-val="altin" class="filter-btn">Ottoman Rise</button><button type="button" data-val="bugun" class="filter-btn">Conservation and Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="erken" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1196</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Capture of the Dadibra fortress</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="evler" class="filter-btn">Houses</button><button type="button" data-val="carsi" class="filter-btn">Bazaar and Inn</button><button type="button" data-val="kamu" class="filter-btn">Mosque and Clock Tower</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-konaklar" data-group="evler" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Eski_Safranbolu_Evi.jpg?width=1920" data-cap="Safranbolu houses and mansions" aria-label="Enlarge photo: Safranbolu houses and mansions"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Eski_Safranbolu_Evi.jpg?width=800" alt="Safranbolu houses and mansions" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Summer house and winter house: a two-season town</h2>
         <p class="text-stone-300 leading-relaxed">Safranbolu families spent winter in the stone-floored houses of Çarşı and summer in the garden houses of Bağlar. The town therefore has two faces: tight streets tied to the bazaar and spacious mansions with gardens spread over the slopes.</p><p class="text-stone-300 leading-relaxed">This arrangement shaped the buildings themselves. Houses in Çarşı were equipped for winter provisions, those in Bağlar for summer production, and their interiors were planned around the separation of selamlık and harem.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Çarşı and Bağlar</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Each family had two houses: one in the bazaar for winter and one in the vineyards for summer. Kıranköy is the former non-Muslim district of stone houses.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City Where Time Stood Still</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">It is told that in Safranbolu nobody was once allowed to demolish an old house and build a new one. &#34;The spirit of our ancestors is in these walls,&#34; people said.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">When the Ottoman merchants grew rich, they wished to move to Istanbul. But each time they left something behind: a room, a window, a bay. As if they meant to come back.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Those rooms still stand today. The town is known as the place where time stood still.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">It is told that in Safranbolu nobody was once allowed to demolish an old house and build a new one. &#34;The spirit of our ancestors is in these walls,&#34; people said.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">When the Ottoman merchants grew rich, they wished to move to Istanbul. But each time they left something behind: a room, a window, a bay. As if they meant to come back.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Those rooms still stand today. The town is known as the place where time stood still.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">İzzet Mehmet Pasha</h3>
@@ -427,7 +448,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">The information on this page rests on the following academic and official sources.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/614/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">City of Safranbolu</h3>
@@ -532,10 +553,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karabük center</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Amasra</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1.5 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kastamonu</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~2 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~220 km</td><td class="px-5 py-2.5 text-slateink">~3 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Istanbul</td><td class="px-5 py-2.5 text-slateink">~400 km</td><td class="px-5 py-2.5 text-slateink">~5.5 h</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Day trip: bazaar and mansions</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Safranbolu Museum and the clock tower in the morning, then go down to the Old Bazaar and Cinci Han. In the afternoon see the Kaymakamlar Museum House and climb to Bağlar.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Two days: town and surroundings</h3><p class="text-sm text-slateink mt-2 leading-relaxed">On the second day add the İncekaya Aqueduct, Tokatlı Canyon and the Bulak Mencilis Cave. Yörük Village fits the same route.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The nearest large airport is Ankara Esenboğa. Buses run to Safranbolu from Ankara and Istanbul; from Karabük a minibus brings you in.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The bazaar is crowded at weekends, so come early. By staying in a mansion hotel you can enjoy the quiet evening and morning hours.</p></div>
         </div>
@@ -620,6 +641,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -627,7 +652,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

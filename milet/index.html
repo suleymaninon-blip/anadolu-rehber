@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Milet", "description": "Milet antik kenti rehberi: Thales'in kenti, dev Roma tiyatrosu, Bouleuterion ve İlyas Bey Camii; Didim yakınındaki ören yerinin ücreti, saatleri ve ulaşımı.", "url": "https://anatoliaguides.com/milet/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_01.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.53, "longitude": 27.27}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Milet antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Aydın'ın Didim ilçesine bağlı Balat Mahallesi'nde, Didim merkezine yaklaşık 20 km, Söke'ye yaklaşık 35 km uzaklıktadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Yabancı ziyaretçiler için bilet 6 €'dur (1 Nisan 2027'den itibaren 7 €). T.C. vatandaşları için 200 TL'dir ve MüzeKart geçerlidir. Bilet Milet Müzesi'ni de kapsar."}}, {"@type": "Question", "name": "Milet'i gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Tiyatro, kent merkezi, Faustina Hamamları ve İlyas Bey Camii için 2–2,5 saat yeterlidir. Müzeyi de görmek isterseniz yarım gün planlayın."}}, {"@type": "Question", "name": "Thales gerçekten Miletli miydi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Antik kaynakların hemen hepsi Thales'i, öğrencisi Anaksimandros'u ve Anaksimenes'i Miletli olarak anar; bu üç düşünür birlikte 'Milet Okulu' olarak bilinir."}}, {"@type": "Question", "name": "Milet neden artık deniz kıyısında değil?", "acceptedAnswer": {"@type": "Answer", "text": "Büyük Menderes Nehri'nin yüzyıllar boyunca taşıdığı alüvyon, kentin bulunduğu Latmos Körfezi'ni doldurdu. Bu yüzden bir zamanların liman kenti bugün kıyıdan kilometrelerce içeride, ovanın ortasında kalmıştır."}}, {"@type": "Question", "name": "Milet, Priene ve Didyma aynı günde gezilebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Üçü birbirine yarım saatten kısa mesafededir ve araçla ya da günübirlik turlarla aynı günde rahatça gezilebilir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">İyonya&#39;nın başkenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Milet&#39;in hikâyesi Tunç Çağı&#39;na uzanır: Minos ve Miken izleri taşıyan yerleşim, Hitit metinlerindeki Milawanda ile özdeşleştirilir. Arkaik çağda kent, dört limanı ve güçlü donanmasıyla Ege&#39;nin en zengin İyon kenti oldu. Miletli kolonistler Karadeniz kıyılarından Mısır&#39;daki Naukratis&#39;e kadar uzanan geniş bir ağ kurdu; Sinop ve Amisos (Samsun) da bu kolonilerdendir.</p>
-        <p class="text-slateink leading-relaxed ">Bu zenginlik ve açıklık, düşünce tarihinin en önemli adımlarından birine zemin hazırladı. MÖ 6. yüzyılda Thales, Anaksimandros ve Anaksimenes her şeyin kaynağını mitlerde değil doğada aradı; Batı felsefesi ve bilimi bu sorularla başladı. Ardından gelen İyon İsyanı ise kentin sonu oldu: MÖ 494&#39;te Lade deniz savaşının ardından Persler Milet&#39;i yerle bir etti.</p>
-        <p class="text-slateink leading-relaxed ">Kent yeniden kurulduğunda, adı Miletli Hippodamos&#39;la anılan ızgara planla, dik açılı caddeler üzerine yayıldı. Hellenistik krallar ve Roma imparatorları Milet&#39;i Bouleuterion, hamamlar ve dev bir tiyatroyla donattı. Ancak Büyük Menderes&#39;in taşıdığı alüvyon limanları birer birer doldurdu; Bizans&#39;ta Palatia, Menteşe Beyliği döneminde Balat adını alan yerleşim sonunda denizden kilometrelerce uzakta kaldı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Milet&#39;in hikâyesi Tunç Çağı&#39;na uzanır: Minos ve Miken izleri taşıyan yerleşim, Hitit metinlerindeki Milawanda ile özdeşleştirilir. Arkaik çağda kent, dört limanı ve güçlü donanmasıyla Ege&#39;nin en zengin İyon kenti oldu. Miletli kolonistler Karadeniz kıyılarından Mısır&#39;daki Naukratis&#39;e kadar uzanan geniş bir ağ kurdu; Sinop ve Amisos (Samsun) da bu kolonilerdendir.</p>
+        <p class="text-slateink leading-relaxed  ">Bu zenginlik ve açıklık, düşünce tarihinin en önemli adımlarından birine zemin hazırladı. MÖ 6. yüzyılda Thales, Anaksimandros ve Anaksimenes her şeyin kaynağını mitlerde değil doğada aradı; Batı felsefesi ve bilimi bu sorularla başladı. Ardından gelen İyon İsyanı ise kentin sonu oldu: MÖ 494&#39;te Lade deniz savaşının ardından Persler Milet&#39;i yerle bir etti.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Kent yeniden kurulduğunda, adı Miletli Hippodamos&#39;la anılan ızgara planla, dik açılı caddeler üzerine yayıldı. Hellenistik krallar ve Roma imparatorları Milet&#39;i Bouleuterion, hamamlar ve dev bir tiyatroyla donattı. Ancak Büyük Menderes&#39;in taşıdığı alüvyon limanları birer birer doldurdu; Bizans&#39;ta Palatia, Menteşe Beyliği döneminde Balat adını alan yerleşim sonunda denizden kilometrelerce uzakta kaldı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Tunç Çağı &amp; Arkaik</button><button type="button" data-val="classical" class="filter-btn">Klasik &amp; Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma &amp; Bizans</button><button type="button" data-val="turkish" class="filter-btn">Beylikler</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 2. binyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Milawanda</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="life" class="filter-btn">Gösteri &amp; Yaşam</button><button type="button" data-val="islamic" class="filter-btn">Beylikler Dönemi</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-theatre" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_04.jpg?width=1920" data-cap="Milet Tiyatrosu" aria-label="Fotoğrafı büyüt: Milet Tiyatrosu"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Miletus_-_Ancient_Greek_theatre_04.jpg?width=800" alt="Milet Tiyatrosu" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -405,6 +423,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (8)</button>
+      </div>
     </div>
   </section>
 
@@ -416,7 +436,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Evrenin ilk maddesini arayanlar</h2>
         <p class="text-stone-300 leading-relaxed">MÖ 6. yüzyılda Milet&#39;te üç düşünür, dünyayı tanrıların keyfine bağlı bir sahne olarak değil, kendi yasalarıyla işleyen bir bütün olarak görmeye başladı. Thales her şeyin kaynağının su olduğunu öne sürdü; öğrencisi Anaksimandros sınırsız ve belirsiz bir ilk madde (apeiron) düşündü; Anaksimenes ise havayı temel aldı. Cevaplar farklıydı ama soru aynıydı ve bu soru Batı felsefesinin ve biliminin başlangıcı kabul edilir.</p><p class="text-stone-300 leading-relaxed">Bu düşüncelerin bir liman kentinde doğması tesadüf değildi. Mısır&#39;dan Babil&#39;e uzanan ticaret yolları Milet&#39;e yalnızca mal değil, gökbilim ve geometri bilgisi de taşıyordu. Hippodamos&#39;un düzenli kent planı da, Hekataios&#39;un coğrafya yazıları da aynı merakın ürünleriydi.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Thales ve tutulma</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Herodot&#39;a göre Thales, Lidyalılarla Medler arasındaki savaşı durduran güneş tutulmasının yılını önceden bildirmişti. Bu tutulma genellikle MÖ 585&#39;e tarihlenir.</p>
@@ -436,11 +456,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Felsefenin Doğduğu Kıyı</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">MÖ 6. yüzyılda Milet&#39;te günlerini gökyüzünü izleyerek, yıldızların hareketini hesaplayarak geçiren bir adam yaşardı: Thales. Anlatılana göre bir gece yıldızlara dalmış yürürken bir çukura düştü; onu gören bir hizmetçi kız, gökte olanı bilmek isteyip ayağının dibindekini görmediği için onunla alay etti.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Ama Thales&#39;in gökyüzüne bakması boşuna değildi. Herodot&#39;un anlattığına göre, Lidyalılarla Medler arasındaki savaşın ortasında gündüz birden geceye döndüğünde, iki ordu bunu tanrıların bir işareti sayıp silahlarını bırakarak barış yaptı; Thales bu tutulmanın yılını önceden haber vermişti.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Thales&#39;in ve ondan sonra gelen Miletli düşünürlerin sorduğu soru, Batı felsefesinin ilk sorusu oldu: Her şeyin temelindeki madde nedir? Bu soru burada, bu kıyıda doğdu.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">MÖ 6. yüzyılda Milet&#39;te günlerini gökyüzünü izleyerek, yıldızların hareketini hesaplayarak geçiren bir adam yaşardı: Thales. Anlatılana göre bir gece yıldızlara dalmış yürürken bir çukura düştü; onu gören bir hizmetçi kız, gökte olanı bilmek isteyip ayağının dibindekini görmediği için onunla alay etti.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Ama Thales&#39;in gökyüzüne bakması boşuna değildi. Herodot&#39;un anlattığına göre, Lidyalılarla Medler arasındaki savaşın ortasında gündüz birden geceye döndüğünde, iki ordu bunu tanrıların bir işareti sayıp silahlarını bırakarak barış yaptı; Thales bu tutulmanın yılını önceden haber vermişti.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Thales&#39;in ve ondan sonra gelen Miletli düşünürlerin sorduğu soru, Batı felsefesinin ilk sorusu oldu: Her şeyin temelindeki madde nedir? Bu soru burada, bu kıyıda doğdu.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_thales_bperop" alt="Thales" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Thales</h3>
@@ -467,7 +488,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Milet üzerine kazı ekibinin yayınları, Bakanlık kaynakları ve antik metinlerden bir seçki; yayınların bir kısmı İngilizce ya da Almancadır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.miletgrabung.uni-hamburg.de/en/milet/forschungsgeschichte.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kazı Tarihi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Overview of the history of research on Miletus</h3>
@@ -578,10 +599,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Didim merkezi</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Didyma Apollon Tapınağı</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Priene (Güllübahçe)</td><td class="px-5 py-2.5 text-slateink">~22 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Söke</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kuşadası</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas-Bodrum Havalimanı</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 20 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Priene – Milet – Didyma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Klasik &#39;İyonya üçlüsü&#39; rotası: sabah Priene&#39;nin tepedeki Athena Tapınağı, öğlen Milet&#39;in tiyatrosu ve müzesi, akşamüstü Didyma&#39;daki Apollon Tapınağı. Didyma&#39;da yazın uygulanan gece ziyaretleriyle gün güzel kapanır.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Milet + Bafa Gölü</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Milet&#39;i sabah serinliğinde gezdikten sonra doğuya, Bafa Gölü kıyısındaki Herakleia&#39;ya (Kapıkırı) geçin. Latmos dağlarının kayalıkları arasında göl kenarında gün batımı izlenebilir.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Toplu taşıma sınırlıdır: Söke ile Didim arasında çalışan minibüsler Akköy&#39;de durur, oradan Balat&#39;a taksiyle gidilebilir. En pratik yol araçla ya da Priene–Milet–Didyma günübirlik turlarıyla gitmektir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ören yeri düzlükte ve gölgesizdir; yazın sabah erken gidin, su ve şapka alın. Kış ve bahar aylarında kent merkezinin alçak kesimleri su altında kalabilir; Bouleuterion çevresinde kurbağa ve kaplumbağalara rastlamak sürpriz değildir.</p></div>
         </div>
@@ -666,6 +687,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -673,7 +698,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

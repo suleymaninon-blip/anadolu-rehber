@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Iasos", "description": "Iasos antik kenti rehberi: Güllük Körfezi'nde balıkçı kenti, bouleuterion, Artemis kutsal alanı, Hermias ve yunus efsanesi, ziyaret bilgileri ve ulaşım.", "url": "https://anatoliaguides.com/iassos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_bouleuterion_in_Iasos_AvL.JPG?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.28, "longitude": 27.62}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Iasos antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Muğla'nın Milas ilçesine bağlı Kıyıkışlacık köyündedir. Milas merkezine yaklaşık 30 km, Bodrum'a yaklaşık 59 km uzaklıktadır."}}, {"@type": "Question", "name": "Iasos'un giriş ücreti var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın turkishmuseums.com sayfasında tüm kategoriler için giriş ücretsiz görünüyor. Yine de gitmeden muze.gov.tr'den ya da Milas Müzesi'nden güncel durumu teyit edin."}}, {"@type": "Question", "name": "Iasos'ta neler görülür?", "acceptedAnswer": {"@type": "Answer", "text": "Agora ve bouleuterion, Artemis ve Zeus alanları, kayaya oyulmuş tiyatro, akropoldeki ortaçağ kalesi ve Hristiyan bazilikası, liman kalıntıları ve köy girişindeki Roma dönemi anıt mezarı."}}, {"@type": "Question", "name": "Iasos'ta ne kadar zaman ayırmalıyım?", "acceptedAnswer": {"@type": "Answer", "text": "Ören yeri ve köy için 2–3 saat yeterlidir. Balık yemek ve denizin tadını çıkarmak isterseniz yarım gün planlayın."}}, {"@type": "Question", "name": "Hermias ve yunus efsanesi nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Iasos'ta yetim bir delikanlı olan Hermias'ın bir yunusla dostluğunu anlatan yerel efsanedir. Hermias boğulunca yunus cesedi kıyıya taşır ve yanında ölür; hikâye Hellenistik sikkelere bile işlenmiştir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Yarımadaya sığınan bir balıkçı kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Iasos, antik çağda kentin adını taşıyan körfezin (bugünkü Güllük Körfezi) kıyısında, bir zamanlar ada olan bir yarımada üzerindedir; adayı karaya bağlayan şey, akarsuların biriktirdiği tortudur. Strabon, kentin geçimini büyük ölçüde denizden sağladığını, denizin balıkla dolu olduğunu ama toprağın çok verimsiz olduğunu yazar. Kazılar, yerleşimin bundan çok daha eskiye, MÖ 3. binyıla uzandığını ve Bronz Çağı&#39;nda Girit ile Miken dünyasının etkisini taşıdığını gösteriyor.</p>
-        <p class="text-slateink leading-relaxed ">Antik kaynaklara göre Iasos, Argos&#39;tan gelen kolonistlerin kentiydi. Yerli Karyalılar karşısında zor durumda kalan Argoslular, Miletos&#39;un kurucusu Neleus&#39;un oğlunu yardıma çağırmış ve kent yeni yerleşimcilerle güçlenmiş. Iasos Attika-Delos Deniz Birliği&#39;ne üye oldu, Peloponnesos Savaşı sırasında, Pers&#39;e karşı ayaklanan Amorges&#39;in elindeyken Spartalılar tarafından alınıp yağmalandı; MÖ 4. yüzyılda Hekatomnidler&#39;in, ardından Büyük İskender&#39;in egemenliğine girdi.</p>
-        <p class="text-slateink leading-relaxed ">Roma ve Bizans dönemlerinde de önemli bir kıyı kenti olarak yaşamaya devam etti. Akropolde bir Hristiyan bazilikası ve ortaçağ kalesi yükseldi, liman mendirekleri ve anıt mezarlar yapıldı. Yerleşim sonunda zayıflayıp terk edildi; bugün antik kentin üzerinde Kıyıkışlacık balıkçı köyü yer alıyor. Kentin kazıları 1960&#39;tan itibaren İtalyan heyetince yürütüldü, bugün çalışmalar Türk ekiple sürüyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Iasos, antik çağda kentin adını taşıyan körfezin (bugünkü Güllük Körfezi) kıyısında, bir zamanlar ada olan bir yarımada üzerindedir; adayı karaya bağlayan şey, akarsuların biriktirdiği tortudur. Strabon, kentin geçimini büyük ölçüde denizden sağladığını, denizin balıkla dolu olduğunu ama toprağın çok verimsiz olduğunu yazar. Kazılar, yerleşimin bundan çok daha eskiye, MÖ 3. binyıla uzandığını ve Bronz Çağı&#39;nda Girit ile Miken dünyasının etkisini taşıdığını gösteriyor.</p>
+        <p class="text-slateink leading-relaxed  ">Antik kaynaklara göre Iasos, Argos&#39;tan gelen kolonistlerin kentiydi. Yerli Karyalılar karşısında zor durumda kalan Argoslular, Miletos&#39;un kurucusu Neleus&#39;un oğlunu yardıma çağırmış ve kent yeni yerleşimcilerle güçlenmiş. Iasos Attika-Delos Deniz Birliği&#39;ne üye oldu, Peloponnesos Savaşı sırasında, Pers&#39;e karşı ayaklanan Amorges&#39;in elindeyken Spartalılar tarafından alınıp yağmalandı; MÖ 4. yüzyılda Hekatomnidler&#39;in, ardından Büyük İskender&#39;in egemenliğine girdi.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Roma ve Bizans dönemlerinde de önemli bir kıyı kenti olarak yaşamaya devam etti. Akropolde bir Hristiyan bazilikası ve ortaçağ kalesi yükseldi, liman mendirekleri ve anıt mezarlar yapıldı. Yerleşim sonunda zayıflayıp terk edildi; bugün antik kentin üzerinde Kıyıkışlacık balıkçı köyü yer alıyor. Kentin kazıları 1960&#39;tan itibaren İtalyan heyetince yürütüldü, bugün çalışmalar Türk ekiple sürüyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Bronz Çağı</button><button type="button" data-val="classical" class="filter-btn">Arkaik &amp; Klasik</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma &amp; Bizans</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 3. binyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">İlk yerleşim</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="other" class="filter-btn">Tiyatro, Kale &amp; Mezar</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bouleuterion" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_bouleuterion_in_Iasos_AvL.JPG?width=1920" data-cap="Bouleuterion" aria-label="Fotoğrafı büyüt: Bouleuterion"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_bouleuterion_in_Iasos_AvL.JPG?width=800" alt="Bouleuterion" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Balığın, yunusun ve limanın kenti</h2>
         <p class="text-stone-300 leading-relaxed">Iasos&#39;un bütün hikâyesi denizle yazılmıştır. Kent, ekilebilir toprağı az olduğu için geçimini balıkçılıktan ve deniz ticaretinden sağladı; bu gelenek bugün Kıyıkışlacık&#39;ın balıkçılarıyla ve sahildeki balık restoranlarıyla sürüyor.</p><p class="text-stone-300 leading-relaxed">Kentin kimliğini anlatan iki öykü de denizle ilgilidir: Strabon&#39;un aktardığı balık pazarının çanı hikâyesi ve Hellenistik sikkelere kadar yansıyan Hermias ile yunus efsanesi. Bu öyküler, Iasos&#39;un kendi kendini nasıl tanımladığını gösterir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Hermias ve yunus</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Hellenistik sikkelerde bir delikanlı yunusla birlikte yüzerken betimlenir; kaynaklar bu figürü yerel efsanenin kahramanı Hermias olarak yorumlar.</p>
@@ -405,7 +425,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Balık Pazarının Çanı</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Strabon&#39;un anlattığına göre Iasos&#39;ta bir gün bir kithara sanatçısı halka açık bir konser veriyordu. Dinleyicilerin hepsi onu büyülenmiş gibi dinliyordu; ta ki balık pazarının çanı çalana kadar. Çan sesini duyan herkes sanatçıyı bırakıp pazara koştu. Salonda yalnızca ağır işiten bir adam kaldı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Sanatçı adama yaklaşıp teşekkür etti: Müziğe duyduğu sevgiyi takdir ettiğini, çünkü herkesin çanı duyunca kendisini terk ettiğini söyledi. Adam şaşırıp sordu: &#39;Ne dedin, çan mı çaldı?&#39; Sanatçı &#39;Evet&#39; deyince adam &#39;Hoşça kal o halde&#39; diyerek o da pazara gitti.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Iasos&#39;ta anlatılan bir başka hikâye ise yetim bir delikanlı olan Hermias&#39;ın yunusla dostluğudur. Efsaneye göre Hermias her gün gymnasiondan çıkıp denize giderdi ve bir yunusla oynardı. Bir gün boğuldu; yunus cesedi kıyıya taşıdı ve yanında can verdi. Bu hikâye Hellenistik sikkelere bile işlenmiştir.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Strabon&#39;un anlattığına göre Iasos&#39;ta bir gün bir kithara sanatçısı halka açık bir konser veriyordu. Dinleyicilerin hepsi onu büyülenmiş gibi dinliyordu; ta ki balık pazarının çanı çalana kadar. Çan sesini duyan herkes sanatçıyı bırakıp pazara koştu. Salonda yalnızca ağır işiten bir adam kaldı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Sanatçı adama yaklaşıp teşekkür etti: Müziğe duyduğu sevgiyi takdir ettiğini, çünkü herkesin çanı duyunca kendisini terk ettiğini söyledi. Adam şaşırıp sordu: &#39;Ne dedin, çan mı çaldı?&#39; Sanatçı &#39;Evet&#39; deyince adam &#39;Hoşça kal o halde&#39; diyerek o da pazara gitti.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Iasos&#39;ta anlatılan bir başka hikâye ise yetim bir delikanlı olan Hermias&#39;ın yunusla dostluğudur. Efsaneye göre Hermias her gün gymnasiondan çıkıp denize giderdi ve bir yunusla oynardı. Bir gün boğuldu; yunus cesedi kıyıya taşıdı ve yanında can verdi. Bu hikâye Hellenistik sikkelere bile işlenmiştir.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -416,7 +437,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Iasos üzerine resmî kayıtlar, antik metinler ve kazı tarihçesine ışık tutan akademik yayınlardan bir seçki; çoğu İngilizce ya da İtalyancadır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2184-mugla-the-archaeological-site-of-iassos/2184/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî Kaynak</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Muğla The Archaeological Site of Iassos</h3>
@@ -527,10 +548,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Euromos Antik Kenti</td><td class="px-5 py-2.5 text-slateink">~22 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas merkezi</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas–Bodrum Havalimanı</td><td class="px-5 py-2.5 text-slateink">~34 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bodrum merkezi</td><td class="px-5 py-2.5 text-slateink">~59 km</td><td class="px-5 py-2.5 text-slateink">~55 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Euromos + Iasos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Milas yolu üzerindeki Euromos&#39;taki Zeus Tapınağı&#39;nı gezin, öğleden sonra Iasos&#39;a inip akropol ve bouleuterionu görün. Akşamı Kıyıkışlacık&#39;ın sahilinde balık yiyerek bitirin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Iasos + Milas</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce Iasos&#39;u, ardından Milas&#39;taki Uzunyuva Mezar Anıtı ve Milas Müzesi&#39;ni gezin. Müzede kentten çıkan eserlerin bir kısmı sergilenir.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">En kolayı araçla gelmektir. Milas otogarından köye zaman zaman minibüs kalkar, ancak seferler seyrek ve mevsime bağlıdır. Güllük&#39;ten tekne bağlantısı olduğu belirtiliyor; güncel sefer saatlerini yerinde sorun.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında sabah erken ya da akşamüstü gelin; su ve şapka alın. Akropole çıkarken sağlam ayakkabı giyin. Köye girerken yolun kenarındaki anıt mezarı da görmeyi unutmayın.</p></div>
         </div>
@@ -612,6 +633,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +644,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Antioch of Pisidia", "description": "Antioch of Pisidia in Yalvaç: Temple of Augustus, Great Basilica, nymphaeum, theatre, the footsteps of St Paul, ticket prices, opening hours and how to get there.", "url": "https://anatoliaguides.com/en/antiocheia-pisidya/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Antioch_in_Pisidia_Augustus_Temple_2951.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Isparta", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.31, "longitude": 31.19}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Antioch of Pisidia?", "acceptedAnswer": {"@type": "Answer", "text": "It lies right beside the town of Yalvaç in Isparta Province, on a west-facing hill that is an extension of the Sultan Mountains."}}, {"@type": "Question", "name": "What is its connection with St Paul?", "acceptedAnswer": {"@type": "Answer", "text": "According to Acts, Paul came to the city on his first missionary journey and spoke in the synagogue. The excavation team also notes that he visited the city three times, which is why it is a pilgrimage site."}}, {"@type": "Question", "name": "How much is the entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "The Turkish Museums page lists 200 TL for Turkish adults and €3 for foreign adults (December 2026). Prices can change, so check before you go."}}, {"@type": "Question", "name": "When is it open?", "acceptedAnswer": {"@type": "Answer", "text": "It is open 08:30–19:00 in summer and 08:30–17:30 in winter. Sources differ on weekends, so it is wise to phone the Yalvaç Museum."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "Two to three hours are enough for the site. With the Men sanctuary and the Yalvaç Museum you can plan a full day."}}, {"@type": "Question", "name": "How much of the city has been excavated?", "acceptedAnswer": {"@type": "Answer", "text": "According to the excavation page, only about five percent of the roughly 67-hectare city centre has been uncovered. Excavations have continued since 2008."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The gateway to the Lake District</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">According to written sources, the Seleucid dynasty founded the city at the start of the 3rd century BC. Because Anatolia had several cities named Antioch, ancient writers called this one &#34;Antioch of Pisidia&#34;. It was laid out on a grid plan on a west-facing hill, an extension of the Sultan Mountains, at a strategic point controlling the roads that linked the Mediterranean with Central Anatolia.</p>
-        <p class="text-slateink leading-relaxed ">In 25 BC Augustus turned the city into a Roman colony under the name Colonia Caesarea, naming its districts after the seven districts of Rome, and granted it Ius Italicum. Settled with veterans, the colony soon became a city of the imperial cult, monumental buildings and an orderly water system. The rock-cut Temple of Augustus, the Propylon, the Tiberia Platea and the nymphaeum are the most striking remains of this &#34;new Rome&#34;.</p>
-        <p class="text-slateink leading-relaxed ">According to the Acts of the Apostles, St Paul spoke in the city&#39;s synagogue on his first missionary journey; that sermon, one of the notable stops in Christian history, still makes the city a pilgrimage destination. In Late Antiquity it developed as a Christian centre and, under Justinian (527–565), enjoyed one of its most prosperous periods. Weakened by raids in later centuries, the settlement took the name Yalvaç under the Anatolian Seljuks.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">According to written sources, the Seleucid dynasty founded the city at the start of the 3rd century BC. Because Anatolia had several cities named Antioch, ancient writers called this one &#34;Antioch of Pisidia&#34;. It was laid out on a grid plan on a west-facing hill, an extension of the Sultan Mountains, at a strategic point controlling the roads that linked the Mediterranean with Central Anatolia.</p>
+        <p class="text-slateink leading-relaxed  ">In 25 BC Augustus turned the city into a Roman colony under the name Colonia Caesarea, naming its districts after the seven districts of Rome, and granted it Ius Italicum. Settled with veterans, the colony soon became a city of the imperial cult, monumental buildings and an orderly water system. The rock-cut Temple of Augustus, the Propylon, the Tiberia Platea and the nymphaeum are the most striking remains of this &#34;new Rome&#34;.</p>
+        <p class="text-slateink leading-relaxed  m-ek">According to the Acts of the Apostles, St Paul spoke in the city&#39;s synagogue on his first missionary journey; that sermon, one of the notable stops in Christian history, still makes the city a pilgrimage destination. In Late Antiquity it developed as a Christian centre and, under Justinian (527–565), enjoyed one of its most prosperous periods. Weakened by raids in later centuries, the settlement took the name Yalvaç under the Anatolian Seljuks.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic Period</button><button type="button" data-val="roman" class="filter-btn">Roman Period</button><button type="button" data-val="late" class="filter-btn">Late Antiquity</button><button type="button" data-val="research" class="filter-btn">Research</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">3rd century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">A Seleucid city</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Temple and Church</button><button type="button" data-val="civic" class="filter-btn">Public Buildings</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-augustus-tapinagi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Antioch_in_Pisidia_Augustus_Temple_Panorama.jpg?width=1920" data-cap="Temple of Augustus" aria-label="Enlarge photo: Temple of Augustus"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Antioch_in_Pisidia_Augustus_Temple_Panorama.jpg?width=800" alt="Temple of Augustus" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -379,6 +397,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -390,7 +410,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The sanctuary of the moon god Men</h2>
         <p class="text-stone-300 leading-relaxed">About 5 km east of the city, at roughly 1,600 m altitude, on a hill known as Gemen Grove, lies the sanctuary of the moon god Men Askaenos. It has a temple dedicated to Men and a processional way; the crescent-shaped votive stelae are its best-known finds.</p><p class="text-stone-300 leading-relaxed">The sanctuary was a shared pilgrimage centre for the surrounding regions, in use before the city was founded. Towards the end of the 4th century AD, when Christianity became the state religion, a church was built next to the temple and the site became a Christian holy place. The 214 coins found there show the sanctuary was used from the 2nd century BC until the late 4th century AD.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Crescent-shaped votive stelae</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Stelae dedicated to Men often carry a crescent motif. Together with the inscriptions, they shed light on the region&#39;s cult history.</p>
@@ -410,11 +430,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">St Paul&#39;s Sermon</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the Acts of the Apostles, St Paul crossed the mountains to reach Antioch of Pisidia, and on the Sabbath he entered the synagogue and addressed the congregation. The sermon is remembered as one of the moments when the Christian message reached a wider audience beyond the synagogue.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The account says that some accepted the message, while others drove Paul and his companion out of the city. Yet this brief visit made the city one of the remembered stops in Christian history, and centuries later churches rose here.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today a traveller standing before the apse of the Great Basilica, listening to the quiet of the old city, can think of the journey that lies behind that sermon.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to the Acts of the Apostles, St Paul crossed the mountains to reach Antioch of Pisidia, and on the Sabbath he entered the synagogue and addressed the congregation. The sermon is remembered as one of the moments when the Christian message reached a wider audience beyond the synagogue.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The account says that some accepted the message, while others drove Paul and his companion out of the city. Yet this brief visit made the city one of the remembered stops in Christian history, and centuries later churches rose here.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today a traveller standing before the apse of the Great Basilica, listening to the quiet of the old city, can think of the journey that lies behind that sermon.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_pavlus_tpndbm" alt="St Paul" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">St Paul</h3>
@@ -431,7 +452,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">The information on this page rests on the following books, articles and official pages.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://oeaw.ac.at/resources/Record/990002751290504498" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">City Monograph</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Pisidian Antioch: The Site and its Monuments</h3>
@@ -536,10 +557,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Yalvaç town centre</td><td class="px-5 py-2.5 text-slateink">~1–2 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Akşehir</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eğirdir</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Isparta</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Isparta Süleyman Demirel Airport</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Half day: site and museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Temple of Augustus and the Great Basilica in the morning, then see the city&#39;s finds at the Yalvaç Museum in the afternoon. This is ideal for anyone following in St Paul&#39;s footsteps.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Full day: with the Men sanctuary</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the site, head to the Men sanctuary about 5 km to the east. The mountain road is scenic; ask about its condition before you go.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibuses and buses run to Yalvaç from Isparta, Eğirdir and Akşehir. The site can be reached on foot from the town centre or by a short taxi ride.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Bring a hat and comfortable shoes, as it can be hot in summer. The stones are some 2,000 years old and uneven, so watch your step.</p></div>
         </div>
@@ -624,6 +645,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -631,7 +656,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

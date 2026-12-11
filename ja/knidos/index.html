@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "クニドス", "description": "クニドスのガイド:プラクシテレスのアフロディテ、二つの港、ダトチャ半島の先端の円形神殿。歴史、遺構、料金、開館時間、行き方。", "url": "https://anatoliaguides.com/ja/knidos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Knidos-H%C3%A4fen.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.69, "longitude": 27.37}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "クニドスはどこにありますか?", "acceptedAnswer": {"@type": "Answer", "text": "ムーラ県ダトチャ郡、ダトチャ半島の西端にあるテキル岬で、ヤズ地区の域内です。ダトチャ中心部から約35kmで、最後の8kmは砂利道です。"}}, {"@type": "Question", "name": "入場料と開館時間を教えてください。", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省のturkishmuseums.comのページでは、トルコ国民の大人は200リラ、外国人の大人は5ユーロとされています。開館時間は、夏季は08:30〜20:00、冬季は08:30〜17:30です。料金と時間は変更されることがあるため、訪れる前に公式サイトで確認してください。"}}, {"@type": "Question", "name": "クニドスのアフロディテは今どこにありますか?", "acceptedAnswer": {"@type": "Answer", "text": "原作は失われています。残っているのはローマ時代の模刻だけで、そのひとつはミュンヘンのグリュプトテークに展示されています。クニドスの円形神殿では、像の台座と断片が見つかりました。"}}, {"@type": "Question", "name": "クニドスのライオンはどこにありますか?", "acceptedAnswer": {"@type": "Answer", "text": "クニドスのライオン像は、現在ロンドンの大英博物館のグレートコートに展示されています。都市から出た座像のデメテルも、同じ博物館にあります。"}}, {"@type": "Question", "name": "クニドスへはどう行きますか?", "acceptedAnswer": {"@type": "Answer", "text": "ダトチャから35kmの道をレンタカーで行くか、夏にダトチャのバスターミナルから出るミニバス、またはボートツアーで行きます。最後の8kmは砂利道です。"}}, {"@type": "Question", "name": "クニドスにはどのくらい時間を見ておけばよいですか?", "acceptedAnswer": {"@type": "Answer", "text": "ゆっくり見るには、少なくとも2〜3時間は見ておきましょう。ダトチャ半島の先端にあるため、夕日まで滞在したい場合は、開館時間を事前に確認してください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">この都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">二つの海が出会う港</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">クニドスはドーリス人の六都市の同盟であるドーリス六市同盟の一員で、古代の伝承はこの都市をスパルタからの入植者と結びつけています。都市が二つの異なる場所にあったかどうかは議論があります。1950年代のビーンとクックの調査に基づく仮説では、古いクニドスは半島の別の場所にあり、紀元前4世紀に現在の場所へ移ったとされます。この見方は長く支配的でしたが、遺跡から幾何学様式期とアルカイック期の出土品が見つかり、議論が再燃しています。</p>
-        <p class="text-slateink leading-relaxed ">岬の都市は、ヒッポダモスの都市計画の考え方に基づく碁盤目状に設計され、城壁で囲まれていました。小さな島が土手道で本土とつながれ、二つの港ができました。一つは軍艦用、もう一つは商船用です。ヘレニズム期には、ワインとオリーブ油を運ぶアンフォラの交易が、都市を豊かにしました。</p>
-        <p class="text-slateink leading-relaxed ">クニドスは科学と芸術でも際立っていました。天文学者で数学者のエウドクソスはここで生まれ、都市には有名な医学校があり、アレクサンドリアのファロス灯台の建築家ソストラトスもクニドスと結びつけられています。しかし、この都市を真に有名にしたのは、神殿の中心に立っていたアフロディテ像でした。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">クニドスはドーリス人の六都市の同盟であるドーリス六市同盟の一員で、古代の伝承はこの都市をスパルタからの入植者と結びつけています。都市が二つの異なる場所にあったかどうかは議論があります。1950年代のビーンとクックの調査に基づく仮説では、古いクニドスは半島の別の場所にあり、紀元前4世紀に現在の場所へ移ったとされます。この見方は長く支配的でしたが、遺跡から幾何学様式期とアルカイック期の出土品が見つかり、議論が再燃しています。</p>
+        <p class="text-slateink leading-relaxed  ">岬の都市は、ヒッポダモスの都市計画の考え方に基づく碁盤目状に設計され、城壁で囲まれていました。小さな島が土手道で本土とつながれ、二つの港ができました。一つは軍艦用、もう一つは商船用です。ヘレニズム期には、ワインとオリーブ油を運ぶアンフォラの交易が、都市を豊かにしました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">クニドスは科学と芸術でも際立っていました。天文学者で数学者のエウドクソスはここで生まれ、都市には有名な医学校があり、アレクサンドリアのファロス灯台の建築家ソストラトスもクニドスと結びつけられています。しかし、この都市を真に有名にしたのは、神殿の中心に立っていたアフロディテ像でした。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="archaic" class="filter-btn">アルカイック期</button><button type="button" data-val="classical" class="filter-btn">古典期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム期・ローマ時代</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="excavation" class="filter-btn">発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">アルカイック期</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ドーリス六市同盟</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="civic" class="filter-btn">都市の暮らし</button><button type="button" data-val="harbor" class="filter-btn">港と防御</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-afrodit" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Knidos_Temple_of_Aphrodite_95_014.jpg?width=1920" data-cap="アフロディテ神殿" aria-label="写真を拡大: アフロディテ神殿"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Knidos_Temple_of_Aphrodite_95_014.jpg?width=800" alt="アフロディテ神殿" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -402,6 +420,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（8）</button>
+      </div>
     </div>
   </section>
 
@@ -413,7 +433,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">アフロディテ像と、あらゆる方向から見える神殿</h2>
         <p class="text-stone-300 leading-relaxed">プラクシテレスは、コスの人々の依頼でアフロディテ像を裸体で制作し、コスの人々が受け取りを拒むと、クニドスの人々がそれを買い取りました。こうしてクニドスは、女神を裸体で表した最初の崇拝像の故郷となりました。この像は古代世界で最も有名な作品のひとつに数えられ、無数の模刻が作られました。</p><p class="text-stone-300 leading-relaxed">像は、あらゆる方向から見られるよう円形神殿の中央に立っていました。神殿の背面にも扉があり、訪問者のために周囲の茂みの間に座席が置かれました。今日残っているのは神殿の基礎と台座だけで、原作は失われています。ローマ時代の模刻は、ミュンヘンのグリュプトテークなどの博物館で見られます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">四方から見える像</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">像はケッラの奥ではなく中央に立っており、背面の扉から訪問者は像の周りを歩くことができました。</p>
@@ -433,11 +453,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">美の代償</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">クニドスの最大の宝はアフロディテでした。古代世界で初めての女神の裸体像とされています。プラクシテレスの作品は、まさに入浴しようとする女神の姿を示していました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝承によれば、ある夜、何者かが神殿に忍び込み、像に恋をして口づけをし、朝になると像に跡が見つかったといいます。この噂は古代世界中に広まり、クニドスはいっそう有名になりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">また別の話では、ある船乗りが像をあまりに長く見つめ続け、ついに海に身を投げたといいます。これが美の代償だったのでしょうか。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">クニドスの最大の宝はアフロディテでした。古代世界で初めての女神の裸体像とされています。プラクシテレスの作品は、まさに入浴しようとする女神の姿を示していました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">伝承によれば、ある夜、何者かが神殿に忍び込み、像に恋をして口づけをし、朝になると像に跡が見つかったといいます。この噂は古代世界中に広まり、クニドスはいっそう有名になりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">また別の話では、ある船乗りが像をあまりに長く見つめ続け、ついに海に身を投げたといいます。これが美の代償だったのでしょうか。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_praksiteles_b1vwwh" alt="プラクシテレス" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">プラクシテレス</h3>
@@ -469,7 +490,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">百科事典の項目、発掘報告、学術論文、文化観光省の見学ページからの抜粋です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.britannica.com/place/Cnidus" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">一般的な参考文献</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Cnidus</h3>
@@ -574,10 +595,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダトチャ中心部</td><td class="px-5 py-2.5 text-slateink">約35km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マルマリス</td><td class="px-5 py-2.5 text-slateink">約110km</td><td class="px-5 py-2.5 text-slateink">約2時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ムーラ中心部</td><td class="px-5 py-2.5 text-slateink">約180km</td><td class="px-5 py-2.5 text-slateink">約3時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダラマン空港</td><td class="px-5 py-2.5 text-slateink">約190km</td><td class="px-5 py-2.5 text-slateink">約3時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">クニドス+ダトチャ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">昼の暑さの前にクニドスに着き、二つの港とアフロディテ神殿を見ましょう。帰りは、旧ダトチャかダトチャ中心部に立ち寄ります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">船で行くクニドス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏には、ダトチャ港からの日帰りボートがクニドスに寄港します。古代の船乗りたちのように海から都市を眺めるのは、また違った体験です。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">ダトチャからクニドスへは、レンタカーか、夏にダトチャのバスターミナルから出るミニバスで行けます。出発時刻は事前に確認してください。シーズン中はボートツアーでも行けます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">日陰が少ないので、夏の暑い時期は午前か夕方に訪れ、水、帽子、丈夫な靴を持参してください。最後の8kmの砂利道は、ゆっくり運転してください。</p></div>
         </div>
@@ -662,6 +683,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -669,7 +694,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

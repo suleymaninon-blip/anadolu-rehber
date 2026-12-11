@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Alacahöyük", "description": "Alacahöyük bei Alaca, Çorum: das hethitische Sphinxtor, die hattischen Königsgräber, Grabungsgeschichte, Museum, Öffnungszeiten und Tipps für die Verbindung mit Hattusa.", "url": "https://anatoliaguides.com/de/alacahoyuk/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sphinx_Gate%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Çorum", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.2333, "longitude": 34.6833}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sind die Sphingen von Alacahöyük original?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Sphingen am Tor und die meisten Reliefs sind Nachbildungen; die Originale sind im Museum für Anatolische Zivilisationen in Ankara ausgestellt."}}, {"@type": "Question", "name": "Gehören die Königsgräber von Alacahöyük den Hethitern?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Königsgräber gehören den Hattiern, die Jahrhunderte vor den Hethitern lebten, und stammen aus der zweiten Hälfte des 3. Jahrtausends v. Chr. Die Hethiter behielten den Hügel später als heilige Stadt."}}, {"@type": "Question", "name": "Wie weit ist Alacahöyük von Hattusa entfernt?", "acceptedAnswer": {"@type": "Answer", "text": "Etwa 35 Kilometer, mit dem Auto rund 40 Minuten. Die beiden Stätten werden meist am selben Tag oder an zwei aufeinanderfolgenden Tagen besucht."}}, {"@type": "Question", "name": "Was ist im Museum von Alacahöyük zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Das Museum zeigt chalkolithische, frühbronzezeitliche, hethitische und phrygische Funde vom Hügel. Die wertvollsten Gold- und Silberstücke befinden sich in Ankara."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch von Alacahöyük?", "acceptedAnswer": {"@type": "Answer", "text": "Planen Sie 1,5–2 Stunden für die Stätte und das Museum ein. Wenn Sie ihn mit Hattusa verbinden, rechnen Sie mit dem größten Teil eines Tages."}}, {"@type": "Question", "name": "Kann man in Alacahöyük die Sonnenscheiben sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Die originalen Sonnenscheiben befinden sich im Museum für Anatolische Zivilisationen in Ankara, nicht in Alacahöyük. Vor Ort sieht man die Reste der Gräber, und im Museum von Çorum ist die Nachbildung eines Grabes ausgestellt."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Ein Hügel, vier Kulturen</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Alacahöyük liegt etwa 45 Kilometer südwestlich von Çorum, im gleichnamigen Dorf im Landkreis Alaca. Nach Angaben des Kultur- und Tourismusministeriums enthält der Hügel vier Kulturschichten: das Chalkolithikum (4000–3000 v. Chr.), die Frühe Bronzezeit (3000–2000 v. Chr.), die hethitische Zeit (etwa 1800–1200 v. Chr.) und eine phrygische Siedlung nach etwa 750 v. Chr.</p>
-        <p class="text-slateink leading-relaxed ">In der Frühen Bronzezeit wurden hier Gräber mit Gold-, Silber- und Bronzegegenständen angelegt; die Hethiter behielten den Hügel später als heilige Stadt und Tempel-Palast-Zentrum bei. Das Sphinxtor und die Reliefs am Eingang sind die eindrucksvollsten Reste dieser hethitischen Phase. Die meisten Forscher bringen die Stadt mit Arinna, der Stadt der hethitischen Sonnengöttin, in Verbindung, doch sicher ist das nicht.</p>
-        <p class="text-slateink leading-relaxed ">Der britische Reisende Hamilton machte die Forschung 1835 auf den Hügel aufmerksam, und 1907 führte Theodor Makridi für die Istanbuler Museen eine kurze Grabung durch. Die erste systematische Grabung begannen 1935 auf Wunsch Atatürks Remzi Oğuz Arık und Hamit Zübeyr Koşay für die Türkische Historische Gesellschaft; sie wurde mit Koşay und Mahmut Akok bis 1983 fortgesetzt und in späteren Jahren unter Aykut Çınaroğlu wieder aufgenommen.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Alacahöyük liegt etwa 45 Kilometer südwestlich von Çorum, im gleichnamigen Dorf im Landkreis Alaca. Nach Angaben des Kultur- und Tourismusministeriums enthält der Hügel vier Kulturschichten: das Chalkolithikum (4000–3000 v. Chr.), die Frühe Bronzezeit (3000–2000 v. Chr.), die hethitische Zeit (etwa 1800–1200 v. Chr.) und eine phrygische Siedlung nach etwa 750 v. Chr.</p>
+        <p class="text-slateink leading-relaxed  ">In der Frühen Bronzezeit wurden hier Gräber mit Gold-, Silber- und Bronzegegenständen angelegt; die Hethiter behielten den Hügel später als heilige Stadt und Tempel-Palast-Zentrum bei. Das Sphinxtor und die Reliefs am Eingang sind die eindrucksvollsten Reste dieser hethitischen Phase. Die meisten Forscher bringen die Stadt mit Arinna, der Stadt der hethitischen Sonnengöttin, in Verbindung, doch sicher ist das nicht.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Der britische Reisende Hamilton machte die Forschung 1835 auf den Hügel aufmerksam, und 1907 führte Theodor Makridi für die Istanbuler Museen eine kurze Grabung durch. Die erste systematische Grabung begannen 1935 auf Wunsch Atatürks Remzi Oğuz Arık und Hamit Zübeyr Koşay für die Türkische Historische Gesellschaft; sie wurde mit Koşay und Mahmut Akok bis 1983 fortgesetzt und in späteren Jahren unter Aykut Çınaroğlu wieder aufgenommen.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="erken" class="filter-btn">Vorgeschichte und Bronzezeit</button><button type="button" data-val="hitit" class="filter-btn">Die Hethiterzeit</button><button type="button" data-val="sonrasi" class="filter-btn">Danach und Entdeckung</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="erken" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">4000–3000 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Eine chalkolithische Siedlung</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="kapi" class="filter-btn">Tor und Reliefs</button><button type="button" data-val="mezar" class="filter-btn">Königsgräber</button><button type="button" data-val="muze" class="filter-btn">Museum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sfenksli-kapi" data-group="kapi" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2825533882333%29.jpg?width=1920" data-cap="Das Sphinxtor" aria-label="Foto vergrößern: Das Sphinxtor"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2825533882333%29.jpg?width=800" alt="Das Sphinxtor" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           <a href="#m-muze" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Die hattischen Königsgräber und die Sonnenscheiben</h2>
         <p class="text-stone-300 leading-relaxed">Die berühmtesten Funde von Alacahöyük stammen aus Königsgräbern der Hattier, die Jahrhunderte vor den Hethitern lebten. Für ihre Zeit enthalten diese Gräber die reichsten Beigaben Zentralanatoliens.</p><p class="text-stone-300 leading-relaxed">In den Gräbern liegen nur erwachsene Männer und Frauen, alle in dieselbe Richtung ausgerichtet. Da die Identität der Bestatteten unbekannt ist, ist die Bezeichnung als Königsgräber ein Rückschluss; der Reichtum der Beigaben legt dennoch nahe, dass diese Menschen einer Elitedynastie angehörten.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Nur Erwachsene</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">In den Gräbern gibt es keine Kinder oder Säuglinge; die Bestattungen haben dieselbe Ausrichtung, was auf eine sorgfältig geordnete Bestattungstradition hinweist.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Das Tor der Sphingen</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Wer Alacahöyük betreten wollte, musste zuerst am Blick zweier steinerner Sphingen vorbei. Die Menschen der Stadt glaubten, das Tor sei eine Grenze: die Grenze zwischen dem heiligen Ort und der Welt. Die Sphingen waren mehr als Wächter; sie waren ein unsichtbarer Posten, der über das Tor der Götter wachte.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Unter dem Hügel liegen Gräber aus der Zeit lange vor dem Tor. Dort ruhen nur Erwachsene, alle in dieselbe Richtung gewandt. Neben ihnen lagen Sonnenscheiben, Hirsch- und Stierfiguren sowie Gegenstände aus Gold und Silber. Wer sie waren, weiß man nicht.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Diese bronzenen Sonnenscheiben und Kultstandarten warteten Jahrtausende unter der Erde. Heute ist eine von ihnen zum Wahrzeichen Ankaras geworden. Die Besitzer der Gräber und die Geheimnisse des Tores sprechen noch immer nicht; die Sphingen schweigen.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Wer Alacahöyük betreten wollte, musste zuerst am Blick zweier steinerner Sphingen vorbei. Die Menschen der Stadt glaubten, das Tor sei eine Grenze: die Grenze zwischen dem heiligen Ort und der Welt. Die Sphingen waren mehr als Wächter; sie waren ein unsichtbarer Posten, der über das Tor der Götter wachte.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Unter dem Hügel liegen Gräber aus der Zeit lange vor dem Tor. Dort ruhen nur Erwachsene, alle in dieselbe Richtung gewandt. Neben ihnen lagen Sonnenscheiben, Hirsch- und Stierfiguren sowie Gegenstände aus Gold und Silber. Wer sie waren, weiß man nicht.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Diese bronzenen Sonnenscheiben und Kultstandarten warteten Jahrtausende unter der Erde. Heute ist eine von ihnen zum Wahrzeichen Ankaras geworden. Die Besitzer der Gräber und die Geheimnisse des Tores sprechen noch immer nicht; die Sphingen schweigen.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Hamit Zübeyr Koşay</h3>
@@ -422,7 +443,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Diese Seite stützt sich auf Dokumente des Kultur- und Tourismusministeriums, Veröffentlichungen der Türkischen Historischen Gesellschaft und wissenschaftliche Aufsätze.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.ktb.gov.tr/EN-114132/alacahoyuk.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Überblick</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Alacahöyük</h3>
@@ -533,10 +554,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Alaca</td><td class="px-5 py-2.5 text-slateink">~17 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Hattusa (Boğazkale)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Çorum</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~200 km</td><td class="px-5 py-2.5 text-slateink">~2 Std. 30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Ankara Esenboğa</td><td class="px-5 py-2.5 text-slateink">~210 km</td><td class="px-5 py-2.5 text-slateink">~2 Std. 30 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Das hethitische Dreieck: Alacahöyük + Hattusa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbringen Sie den Vormittag in Alacahöyük mit Sphinxtor und Königsgräbern und fahren Sie am Nachmittag weiter nach Hattusa zum Löwentor und nach Yazılıkaya. Übernachten können Sie in Sungurlu.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ein Tag in Çorum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sehen Sie zuerst die Nachbildung eines Grabes aus Alacahöyük und weitere Funde im Museum von Çorum und fahren Sie dann weiter nach Alacahöyük. Auf dem Rückweg können Sie den historischen Basar von Çorum erkunden.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Von Çorum oder Sungurlu fahren Minibusse Richtung Alaca, das letzte Stück legt man per Taxi zurück; die Verbindungen sind selten. Um Alacahöyük und Hattusa an einem Tag zu sehen, ist ein Privatwagen oder eine Tagestour am bequemsten.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Der Hügel ist hoch und windig; nehmen Sie im Sommer Hut und Wasser mit und kleiden Sie sich im Frühling und Herbst nach dem Zwiebelprinzip. Die Sphingen und Reliefs am Eingang sind Nachbildungen; die Originale sehen Sie im Museum für Anatolische Zivilisationen in Ankara.</p></div>
         </div>
@@ -621,6 +642,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -628,7 +653,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

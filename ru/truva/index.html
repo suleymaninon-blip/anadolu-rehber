@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Троя", "description": "Троя близ Чанаккале: девятислойный холм, «Илиада» Гомера, Музей Трои, а также актуальная стоимость входа, часы работы и как добраться.", "url": "https://anatoliaguides.com/ru/truva/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Legendary_walls_of_Troy_%288708672267%29.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.9573, "longitude": 26.2388}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Одно ли и то же место — Truva, Troya и Троя?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Турки обычно говорят Truva, тогда как в научном и официальном употреблении предпочитают Troya или Troia; в греческое и римское время город назывался Илион. Все названия относятся к холму Гиссарлык близ Чанаккале."}}, {"@type": "Question", "name": "Происходила ли Троянская война на самом деле?", "acceptedAnswer": {"@type": "Answer", "text": "Окончательных доказательств нет, но крепкие стены, большой нижний город и слои разрушения Трои позднего бронзового века показывают, что эпос построен вокруг реального города и эпохи. Археологи по-прежнему ищут следы войны."}}, {"@type": "Question", "name": "Настоящий ли деревянный конь?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Кони у входа на памятник и на набережной Чанаккале современные; конь на набережной — декорация из фильма «Троя» 2004 года. Деревянный конь принадлежит эпосу и не имеет археологического соответствия."}}, {"@type": "Question", "name": "Сколько стоит билет и продаётся ли музей отдельно?", "acceptedAnswer": {"@type": "Answer", "text": "На памятник и в Музей Трои действует один билет; для иностранных посетителей он стоит 27 €. Граждане Турции могут пользоваться MüzeKart; дети до 18 лет и люди старше 65 лет проходят бесплатно."}}, {"@type": "Question", "name": "Где сокровище Шлимана?", "acceptedAnswer": {"@type": "Answer", "text": "Большая часть сокровища, найденного Шлиманом в 1873 году и приписанного Приаму, была вывезена из Берлина в Москву в конце Второй мировой войны и сейчас находится в Музее Пушкина. На самом деле оно примерно на тысячу лет старше эпохи, описанной Гомером."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "Тропа вокруг памятника занимает 1,5–2 часа неспешным шагом. Добавьте Музей Трои и планируйте полдня; если сначала посетить музей, руины будет легче «читать»."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ХОЛМ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Где эпос встречается с землёй</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Троя находится на гребне Гиссарлык рядом с деревней Тевфикие, примерно в 30 километрах к юго-западу от Чанаккале. В древности море подходило гораздо ближе; бухта, с тех пор превратившаяся в пашни, ставила город прямо на морской путь между Эгейским и Чёрным морями. Это положение делало Трою одновременно богатой и желанной для многих.</p>
-        <p class="text-slateink leading-relaxed ">Археологи различают в холме девять основных слоёв поселений: от небольшой крепости Трои I в начале III тысячелетия до н. э. до римского Илиона. Каждый новый город вырастал на руинах предыдущего, разрушенного землетрясением, пожаром или войной. Эта непрерывная последовательность делает Трою эталоном для археологии Эгеиды и Анатолии.</p>
-        <p class="text-slateink leading-relaxed ">Но настоящая слава Трои связана с «Илиадой» Гомера. В поздний бронзовый век, в фазах, известных как Троя VI и VIIa, цитадель с нижним городом и оборонительными рвами была одним из сильнейших центров региона. Название Вилуса в хеттских текстах считают соответствующим Трое (греч. Вилиос/Илиос) — знак того, что за эпосом стоит реальный исторический мир.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Троя находится на гребне Гиссарлык рядом с деревней Тевфикие, примерно в 30 километрах к юго-западу от Чанаккале. В древности море подходило гораздо ближе; бухта, с тех пор превратившаяся в пашни, ставила город прямо на морской путь между Эгейским и Чёрным морями. Это положение делало Трою одновременно богатой и желанной для многих.</p>
+        <p class="text-slateink leading-relaxed  ">Археологи различают в холме девять основных слоёв поселений: от небольшой крепости Трои I в начале III тысячелетия до н. э. до римского Илиона. Каждый новый город вырастал на руинах предыдущего, разрушенного землетрясением, пожаром или войной. Эта непрерывная последовательность делает Трою эталоном для археологии Эгеиды и Анатолии.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Но настоящая слава Трои связана с «Илиадой» Гомера. В поздний бронзовый век, в фазах, известных как Троя VI и VIIa, цитадель с нижним городом и оборонительными рвами была одним из сильнейших центров региона. Название Вилуса в хеттских текстах считают соответствующим Трое (греч. Вилиос/Илиос) — знак того, что за эпосом стоит реальный исторический мир.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="tunc" class="filter-btn">Бронзовый век</button><button type="button" data-val="ilion" class="filter-btn">Греческий и римский Илион</button><button type="button" data-val="kazi" class="filter-btn">Раскопки и наше время</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="tunc" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ок. 2920 г. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Троя I: первая цитадель</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="tunc" class="filter-btn">Бронзовый век</button><button type="button" data-val="ilion" class="filter-btn">Греческий и римский периоды</button><button type="button" data-val="kazi" class="filter-btn">Раскопки и музей</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-troya6-surlari" data-group="tunc" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Troy_%281%29.jpg?width=1920" data-cap="Стены Трои VI и Восточные ворота" aria-label="Увеличить фото: Стены Трои VI и Восточные ворота"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Troy_%281%29.jpg?width=800" alt="Стены Трои VI и Восточные ворота" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -406,6 +424,8 @@
           <a href="#m-odeion-bouleuterion" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (8)</button>
+      </div>
     </div>
   </section>
 
@@ -417,7 +437,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Была ли Троя Гомера настоящей?</h2>
         <p class="text-stone-300 leading-relaxed">Происходила ли Троянская война на самом деле, спорят уже полтора века. Шлиман искал город эпоса в самых нижних слоях и ошибся: его «сокровище» примерно на тысячу лет старше гомеровского Приама. Сегодня большинство учёных относят мир, стоящий за «Илиадой», к XIII–XII векам до н. э., то есть к концу Трои VI и к Трое VIIa.</p><p class="text-stone-300 leading-relaxed">Раскопки с 1988 года заметно изменили картину: за пределами цитадели нашли большой нижний город, защищённый вырубленными в скале рвами, что показывает: Троя была гораздо более крупным региональным центром, чем считалось. Упоминания Вилусы в хеттских архивах также указывают на тесные связи с анатолийским миром. Не каждая деталь эпоса — история, но его место действия реально.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Связь с Вилусой</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Вилуса, названная в хеттских текстах, считается тем же местом, что греческий Вилиос/Илиос, что помещает Трою на политическую карту Анатолии бронзового века.</p>
@@ -437,11 +457,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Падение Трои</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Десять лет осады ахейцы не могли пробить стены Трои, а троянцы не могли согнать их с берега. Наконец Одиссей, славный хитростью, придумал план: огромного деревянного коня, чрево которого набили отборными воинами.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Однажды утром троянцы увидели, что ахейцы уплыли, оставив на берегу огромного деревянного коня. Убеждённые, что это дар богине Афине, они втащили его за свои стены. Той ночью воины выбрались из коня и открыли ворота; вернувшееся войско хлынуло в город, и Трою предали огню.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Археология показала, что город, описанный Гомером, не был вымыслом. В Гиссарлыке нашли девять основных городских слоёв, каждый из которых вырастал из пепла предыдущего, а некоторые несут следы огня и разрушения. Деревянного коня, возможно, и не существовало, но Троя с её стенами, воротами и падением была реальной.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Десять лет осады ахейцы не могли пробить стены Трои, а троянцы не могли согнать их с берега. Наконец Одиссей, славный хитростью, придумал план: огромного деревянного коня, чрево которого набили отборными воинами.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Однажды утром троянцы увидели, что ахейцы уплыли, оставив на берегу огромного деревянного коня. Убеждённые, что это дар богине Афине, они втащили его за свои стены. Той ночью воины выбрались из коня и открыли ворота; вернувшееся войско хлынуло в город, и Трою предали огню.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Археология показала, что город, описанный Гомером, не был вымыслом. В Гиссарлыке нашли девять основных городских слоёв, каждый из которых вырастал из пепла предыдущего, а некоторые несут следы огня и разрушения. Деревянного коня, возможно, и не существовало, но Троя с её стенами, воротами и падением была реальной.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_homeros_szjoed" alt="Гомер" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Гомер</h3>
@@ -458,7 +479,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка основных публикаций и официальных документов о Трое; аннотации носят вводный характер.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://zenon.dainst.org/Record/000158887" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Классическое исследование</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Troy and the Trojans</h3>
@@ -569,10 +590,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Деревня Тевфикие</td><td class="px-5 py-2.5 text-slateink">~1 км</td><td class="px-5 py-2.5 text-slateink">~3 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Чанаккале</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Чанаккале</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Гейикли (паром на Бозджааду)</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ассос (Берамкале)</td><td class="px-5 py-2.5 text-slateink">~75 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Стамбул</td><td class="px-5 py-2.5 text-slateink">~330 км</td><td class="px-5 py-2.5 text-slateink">~4 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Троя + Музей Трои</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Пройдите по тропе вокруг руин в утренней прохладе, а затем пусть музей расскажет историю стен и находок, которые вы только что увидели. Завершите день у киношного коня на набережной Чанаккале.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Троя + Александрия Троадская + Ассос</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После Трои поезжайте по побережью на юг, к руинам Александрии Троадской. Закончите день на закате у храма Афины в Берамкале; комбинированный билет включает Ассос.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Минибусы регулярно ходят из центра Чанаккале в сторону Тевфикие/Трои; расписание меняется в зависимости от сезона, поэтому заранее уточняйте последний обратный рейс. Из Стамбула дорога пересекает мост Чанаккале 1915.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">На холме мало тени: летом приезжайте рано или ближе к вечеру и берите шляпу и воду. Если по порядку следовать пронумерованным информационным стендам вдоль тропы, запутанную картину слоёв понять гораздо легче.</p></div>
         </div>
@@ -657,6 +678,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -664,7 +689,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

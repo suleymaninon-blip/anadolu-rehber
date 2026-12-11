@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "クラロス", "description": "クラロスのガイド:イオニア唯一のドーリア式神殿、地下の神託室、聖なる道と顕彰碑、発掘の歴史、開館時間、行き方。", "url": "https://anatoliaguides.com/ja/klaros/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Klaros01.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38, "longitude": 27.08}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "クラロスはどこにありますか?", "acceptedAnswer": {"@type": "Answer", "text": "イズミル県メンデレス郡のアフメトベイリ、ジュマオヴァスの南の谷にあります。イズミル中心部から約50km、エフェソスから約30kmです。"}}, {"@type": "Question", "name": "クラロスに入場料はありますか?", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省のポータルでは、すべての来訪者区分で入場無料とされていますが、出発前にturkishmuseums.comで確認してください。エーゲ博物館パスは、地域の40以上の博物館・遺跡で利用できます。"}}, {"@type": "Question", "name": "クラロスの見学にはどのくらい時間がかかりますか?", "acceptedAnswer": {"@type": "Answer", "text": "遺跡は小規模で、アルケオパークと地下の部屋を含めて1〜1.5時間ほどです。近くのノティオンと組み合わせて、半日を見込むとよいでしょう。"}}, {"@type": "Question", "name": "なぜクラロスは重要だったのですか?", "acceptedAnswer": {"@type": "Answer", "text": "デルフォイやディディマとともに、古代世界におけるアポロンの三大神託所のひとつでした。神託所のあらゆる要素がそのまま見つかったため、神託がどう行われたかを最もよく理解できる中心地とされています。"}}, {"@type": "Question", "name": "予言者とは誰で、託宣はどのように与えられたのですか?", "acceptedAnswer": {"@type": "Answer", "text": "デルフォイと違い、クラロスの予言者は男性でした。地下の部屋で聖水を飲み、アポロンの答えを、たいていは詩の形で伝えました。"}}, {"@type": "Question", "name": "発掘は今も行われていますか?", "acceptedAnswer": {"@type": "Answer", "text": "はい。エーゲ大学が2001年から聖域の発掘を続けています。それ以前には、ルイとジャンヌ・ロベール(1950〜1961年)とジュリエット・ド・ラ・ジェニエール(1988〜1997年)が調査を行いました。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">この聖域</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">アナトリアのデルフォイのライバル</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">クラロスは現在、内陸約1.6kmにありますが、もとは湿地の入り江の縁に築かれました。アフメトベイリの小川(古代のアレス川)が運ぶ土砂が入り江を埋め、海岸線が後退し、聖域は泥の下に消えました。そのため、洪水と地下水が発掘者にとって最大の問題となってきました。コロポン人はこの場所の起源を紀元前13世紀にさかのぼらせていましたが、考古学が示すのは、後期青銅器時代から初期鉄器時代の円形のアポロン祭壇です。</p>
-        <p class="text-slateink leading-relaxed ">古代の伝承によれば、神託所はテーバイの予言者テイレシアスの娘マントによって創設されました。アポロンの命に従い、マントはクレタ人ラキオスと結婚し、その子モプソスが最初の神官にして王となりました。聖なる泉は、マントの涙から湧き出たといわれます。実際の歴史はより詳しく、アルカイック期にアポロン、アルテミス、レトの最初の神殿が建てられ、ヘレニズム期に大きなドーリア式神殿、プロピュロン、顕彰碑が加わり、ローマ時代には皇帝、総督、都市が奉納した彫像の台座で聖なる道が埋まりました。</p>
-        <p class="text-slateink leading-relaxed ">クラロスが特別なのは、神託所の運営のあらゆる要素を、今も現地で読み取れることです。予言者は、二つのヴォールトを持つ地下の部屋で聖水を飲み、神の言葉を、たいていは詩の形で伝えました。託宣を求めて訪れた使節団や、アポロンに賛歌を歌った少年合唱団の名は、プロピュロンなどの石に刻まれており、神託所がどれほど広い地域に役立っていたかを示しています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">クラロスは現在、内陸約1.6kmにありますが、もとは湿地の入り江の縁に築かれました。アフメトベイリの小川(古代のアレス川)が運ぶ土砂が入り江を埋め、海岸線が後退し、聖域は泥の下に消えました。そのため、洪水と地下水が発掘者にとって最大の問題となってきました。コロポン人はこの場所の起源を紀元前13世紀にさかのぼらせていましたが、考古学が示すのは、後期青銅器時代から初期鉄器時代の円形のアポロン祭壇です。</p>
+        <p class="text-slateink leading-relaxed  ">古代の伝承によれば、神託所はテーバイの予言者テイレシアスの娘マントによって創設されました。アポロンの命に従い、マントはクレタ人ラキオスと結婚し、その子モプソスが最初の神官にして王となりました。聖なる泉は、マントの涙から湧き出たといわれます。実際の歴史はより詳しく、アルカイック期にアポロン、アルテミス、レトの最初の神殿が建てられ、ヘレニズム期に大きなドーリア式神殿、プロピュロン、顕彰碑が加わり、ローマ時代には皇帝、総督、都市が奉納した彫像の台座で聖なる道が埋まりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">クラロスが特別なのは、神託所の運営のあらゆる要素を、今も現地で読み取れることです。予言者は、二つのヴォールトを持つ地下の部屋で聖水を飲み、神の言葉を、たいていは詩の形で伝えました。託宣を求めて訪れた使節団や、アポロンに賛歌を歌った少年合唱団の名は、プロピュロンなどの石に刻まれており、神託所がどれほど広い地域に役立っていたかを示しています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">創設とアルカイック期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム期</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="late" class="filter-btn">放棄</button><button type="button" data-val="modern" class="filter-btn">発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前13世紀(伝承)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">マントとモプソス</h3>
@@ -220,7 +238,7 @@
         <button type="button" data-val="sacred" class="filter-btn">神殿</button><button type="button" data-val="ritual" class="filter-btn">儀式と供犠</button><button type="button" data-val="memorial" class="filter-btn">碑と入口</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-temple" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Claros_temple_2004-11-14.jpg?width=1920" data-cap="アポロン神殿" aria-label="写真を拡大: アポロン神殿"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claros_temple_2004-11-14.jpg?width=800" alt="アポロン神殿" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -332,7 +350,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -398,6 +416,8 @@
           <a href="#m-artemis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -409,7 +429,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">デルフォイとの違い:男性の予言者と暗い部屋</h2>
         <p class="text-stone-300 leading-relaxed">クラロスで最も印象的なのは、神託所の運営の仕方を今も地面から読み取れることです。デルフォイでは女性の予言者ピュティアが務めましたが、クラロスの予言者は男性で、聖水を飲んだあと、地下の部屋でアポロンの言葉を伝えました。</p><p class="text-stone-300 leading-relaxed">神殿のケッラの下にある二つのヴォールトの部屋が、この儀式の舞台でした。東の待合の広間、井戸のある西の部屋、そして両者をつなぐ狭い青い大理石の通路です。この配置は、少しずつ近づき、閉じ込められていく儀式を思わせます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">男性の予言者</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">クラロスではアポロンの声は女性ではなく男性のもので、答えはたいてい詩の形で伝えられました。</p>
@@ -429,11 +449,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">アポロンの聖なる森</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">クラロスではアポロンが語りました。予言者は地下の部屋に降り、聖水を飲み、その口から神の声が響いたのです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝説によれば、この聖水は冥界の川ステュクスから来たもので、それを飲んだ予言者は片足を死者の世界に踏み入れたといいます。別の伝承では、泉は神託所を創設したマントの涙から生まれたとされます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">皇帝、将軍、都市国家。誰もが未来を知るためにクラロスを訪れました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">クラロスではアポロンが語りました。予言者は地下の部屋に降り、聖水を飲み、その口から神の声が響いたのです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">伝説によれば、この聖水は冥界の川ステュクスから来たもので、それを飲んだ予言者は片足を死者の世界に踏み入れたといいます。別の伝承では、泉は神託所を創設したマントの涙から生まれたとされます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">皇帝、将軍、都市国家。誰もが未来を知るためにクラロスを訪れました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_apollon_vgzdrc" alt="アポロン" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">アポロン</h3>
@@ -460,7 +481,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">クラロスに関する、文化観光省の資料、発掘報告、研究論文の抜粋です。一部はトルコ語またはフランス語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.ktb.gov.tr/EN-114131/claros.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式資料</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Claros</h3>
@@ -571,10 +592,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">古代ノティオン</td><td class="px-5 py-2.5 text-slateink">約2km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">コロポン(デイルメンデレ)</td><td class="px-5 py-2.5 text-slateink">約13km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">エフェソス/セルチュク</td><td class="px-5 py-2.5 text-slateink">約30km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">クシャダス</td><td class="px-5 py-2.5 text-slateink">約30km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">約35km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル中心部(コナック)</td><td class="px-5 py-2.5 text-slateink">約50km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">クラロス+ノティオン</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にクラロスを訪れ、近くのノティオンまで短いドライブをして、城壁、アテナ神殿、劇場を見ます。この二つで、神託所とそれに付属した港湾都市の物語を1日でたどれます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">三つの神託所</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前にクラロス、午後にエフェソスを見学し、翌日はディディムのディディマへ進んで、古代世界のアポロン神託所を並べて見ましょう。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">公共交通は限られています。メンデレスとオズデレからアフメトベイリへドルムシュやバス(775番)が運行しているとされますが、遺跡までの最後の数kmは歩くかタクシーを使う必要があるかもしれません。自分の車で行くのが最も簡単です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">聖域は湿地の谷にあるため、雨のあとは地面がぬかるむことがあります。丈夫な靴を履いてください。地下の部屋が見学できるかどうかは、出発前に確認してください。</p></div>
         </div>
@@ -659,6 +680,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -666,7 +691,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

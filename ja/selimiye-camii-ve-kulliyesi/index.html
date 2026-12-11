@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "セリミエ・モスクと複合施設", "description": "エディルネのシナン作セリミエ・モスクと複合施設：一つのドーム、四本のミナレット、ユネスコ世界遺産。2026年に完了した修復と見学の案内。", "url": "https://anatoliaguides.com/ja/selimiye-camii-ve-kulliyesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Selimiye_Mosque.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Edirne", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.6781, "longitude": 26.5594}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "セリミエ・モスクは修復のため閉鎖されていますか？", "acceptedAnswer": {"@type": "Answer", "text": "2021年11月に始まった修復を経て、モスクは2026年2月18日、ラマダン初日に全面的に礼拝のため再開され、公式式典は2026年6月に行われました。閉鎖区域のお知らせは見つかりませんでしたが、訪問前に公式の情報源で最新の状況を確認することをおすすめします。"}}, {"@type": "Question", "name": "セリミエ・モスクの入場料はかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。モスクは現役の礼拝の場で、入場は無料です。複合施設内のトルコ・イスラム美術博物館は有料で、MüzeKartが使えます。"}}, {"@type": "Question", "name": "モスクではどんな服装をすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "肩と膝を覆い、女性は髪を覆うことが求められ、靴は脱ぎます。礼拝の時間帯は礼拝者が優先されるため、その時間を避けて訪れるほうが楽です。"}}, {"@type": "Question", "name": "セリミエのドームは本当にアヤソフィアより大きいのですか？", "acceptedAnswer": {"@type": "Answer", "text": "それはシナン自身の言い分です。実際には二つのドームの直径は非常に近く（セリミエは約31.3 m）、数字は測定方法によって変わります。この言葉は、シナンの自負と同時代人の称賛として読むべきです。"}}, {"@type": "Question", "name": "セリミエはなぜユネスコ世界遺産リストに載っているのですか？", "acceptedAnswer": {"@type": "Answer", "text": "2011年にユネスコは基準(i)と(iv)で登録し、この複合施設をオスマンのキュリエの最も調和のとれた表現と評価しました。モスク、メドレセ、アラスタ、中庭が一体となって保護対象を構成しています。"}}, {"@type": "Question", "name": "複合施設内の博物館はどこにありますか？", "acceptedAnswer": {"@type": "Answer", "text": "トルコ・イスラム美術博物館は南東のダルル・ハディス・メドレセにあり、セリミエ財団博物館は南西のダルル・クッラ・メドレセにあって、財団総局が運営しています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">モスクと複合施設</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">アヤソフィアに挑んだドーム</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">セリミエは、スルタン・セリム2世の命によりミマール・シナンがエディルネに建てました。工事は1568年または1569年に始まり、資料によって1574年または1575年に完成しました。スルタンは1574年12月、完成を見ることなく亡くなりました。費用の一部は、1571年のキプロス征服に関わる収入でまかなわれました。</p>
-        <p class="text-slateink leading-relaxed ">シナンの伝記作者サーイ・ムスタファ・チェレビによれば、シナンはこのドームがアヤソフィアのドームを上回ると語り、セリミエを自らの最高傑作とみなしていました。これはシナン自身の主張です。直径およそ31メートルの単一のドームは、長方形の躯体の内側で八本の大きな支柱に載り、控え壁が荷重の大部分を外側で受け止めるため、内部はほぼ途切れのない一つの空間として感じられます。</p>
-        <p class="text-slateink leading-relaxed ">モスクは単独で建っているわけではありません。周囲には二つのメドレセ（ダルル・クッラとダルル・ハディス）、初等学校、時計室があり、南には124の店が並ぶアラスタ（屋根付きバザール）があります。ユネスコは、この一群の建物をオスマン朝のキュリエ（モスク複合施設）の最も調和のとれた表現とみなしています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">セリミエは、スルタン・セリム2世の命によりミマール・シナンがエディルネに建てました。工事は1568年または1569年に始まり、資料によって1574年または1575年に完成しました。スルタンは1574年12月、完成を見ることなく亡くなりました。費用の一部は、1571年のキプロス征服に関わる収入でまかなわれました。</p>
+        <p class="text-slateink leading-relaxed  ">シナンの伝記作者サーイ・ムスタファ・チェレビによれば、シナンはこのドームがアヤソフィアのドームを上回ると語り、セリミエを自らの最高傑作とみなしていました。これはシナン自身の主張です。直径およそ31メートルの単一のドームは、長方形の躯体の内側で八本の大きな支柱に載り、控え壁が荷重の大部分を外側で受け止めるため、内部はほぼ途切れのない一つの空間として感じられます。</p>
+        <p class="text-slateink leading-relaxed  m-ek">モスクは単独で建っているわけではありません。周囲には二つのメドレセ（ダルル・クッラとダルル・ハディス）、初等学校、時計室があり、南には124の店が並ぶアラスタ（屋根付きバザール）があります。ユネスコは、この一群の建物をオスマン朝のキュリエ（モスク複合施設）の最も調和のとれた表現とみなしています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="founding" class="filter-btn">創建</button><button type="button" data-val="ottoman" class="filter-btn">オスマン朝時代</button><button type="button" data-val="modern" class="filter-btn">近現代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="founding" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1568–1569</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">スルタンと建築家のエディルネ計画</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="mosque" class="filter-btn">モスク</button><button type="button" data-val="complex" class="filter-btn">複合施設</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kubbe" data-group="mosque" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Edirne_Selimiye_mosque_Central_dome_in_2017_3296.jpg?width=1920" data-cap="ドームとその支え" aria-label="写真を拡大: ドームとその支え"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Edirne_Selimiye_mosque_Central_dome_in_2017_3296.jpg?width=800" alt="ドームとその支え" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -393,6 +411,8 @@
           <a href="#m-medreseler-muzeler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -404,7 +424,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">シナンとアヤソフィアの競い合い</h2>
         <p class="text-stone-300 leading-relaxed">アヤソフィアは、オスマンの建築家たちが何世紀にもわたって自らを測る基準としてきた建物でした。シナンはスレイマニエで、半ドームを用いて一度これを再解釈しました。セリミエでは別の解決を試み、ドームを支柱と控え壁に直接結びつけ、内部を一つの量塊として形づくりました。サーイ・ムスタファ・チェレビによれば、シナンは自分のドームがアヤソフィアのドームを上回ると語ったとされます。</p><p class="text-stone-300 leading-relaxed">この主張を確かめるには、ドームの下に立ってマフフィルとミフラーブを眺めるのが一番です。ただし二つのドームの直径は非常に近く、数字は測り方によって変わります。そのため「上回った」という言葉は、シナン自身の見積もりと同時代人の称賛として読むのが適切です。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">八本の支柱による八角形</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">ドームは八角形に並んだ八本の支柱に載り、控え壁が荷重の大部分を外側で受け止めます。</p>
@@ -426,7 +446,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">セリミエに関する、ユネスコの文書、修復の発表、博物館のページからの抜粋です。要約は入門的なものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1366" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">ユネスコ</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Selimiye Mosque and its Social Complex</h3>
@@ -537,10 +557,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">旧モスク（エスキ・ジャーミィ）</td><td class="px-5 py-2.5 text-slateink">約0.6 km</td><td class="px-5 py-2.5 text-slateink">徒歩約8分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ウチ・シェレフェリ・モスク</td><td class="px-5 py-2.5 text-slateink">約0.7 km</td><td class="px-5 py-2.5 text-slateink">徒歩約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">バヤジト2世複合施設</td><td class="px-5 py-2.5 text-slateink">約3 km</td><td class="px-5 py-2.5 text-slateink">車で約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カプクレ国境検問所</td><td class="px-5 py-2.5 text-slateink">約18 km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イスタンブール</td><td class="px-5 py-2.5 text-slateink">約240 km</td><td class="px-5 py-2.5 text-slateink">約2.5〜3時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">セリミエとエディルネ中心部</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前にセリミエと博物館を見学し、アラスタから旧モスクとウチ・シェレフェリ・モスクまで歩きます。午後はメリチ川とトゥンジャ川の橋のあたりで締めくくれます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">オスマンの都としてのエディルネ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">セリミエのあと、エディルネ宮殿跡とバヤジト2世複合施設へ向かいます。このルートは、15〜16世紀のオスマンの都としてエディルネが残した建造物を一日にまとめたものです。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">複合施設は市中心部のバザールから徒歩で行けます。エディルネへはイスタンブールから高速道路や長距離バスで行きます。市内は歩くのが最も簡単です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">肩と膝を覆い、女性は髪を覆うことが求められ、靴は脱ぎます。入口では係員の案内に従ってください。金曜正午の礼拝、宗教上の祝日、ラマダンには混雑します。修復後の現状（閉鎖区域、特別な日）は、訪問前にエディルネ県ムフティ事務所やエディルネ県文化観光局などの公式の情報源でご確認ください。</p></div>
         </div>
@@ -625,6 +645,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -632,7 +656,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

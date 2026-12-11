@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Керамос", "description": "Путеводитель по Керамосу в Ёрене на Гёкововском заливе: карийский город, культ Зевса Хрисаорея, эллинистические стены, римский мост и виадук, как добраться.", "url": "https://anatoliaguides.com/ru/keramos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96ren_%28Milas%29%2C_r%C3%B6m._Ruinen_von_Keramos.JPG?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.19, "longitude": 28}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний город Керамос?", "acceptedAnswer": {"@type": "Answer", "text": "В посёлке Ёрен района Милас провинции Мугла, на северном берегу Гёкововского залива. Он находится примерно в 40 км от центра Миласа."}}, {"@type": "Question", "name": "Нужно ли платить за вход в Керамос?", "acceptedAnswer": {"@type": "Answer", "text": "Плата в официальных источниках не найдена. Поскольку остатки лежат в деревне и вокруг неё, уточните актуальную ситуацию на muze.gov.tr или в Музее Миласа."}}, {"@type": "Question", "name": "Что можно увидеть в Керамосе?", "acceptedAnswer": {"@type": "Answer", "text": "Участки стен в деревне, террасу храма Зевса Хрисаорея в Бакыджаке и римский мост с виадуком. Поскольку город не раскапывали систематически, остатки «читаются» по поверхности."}}, {"@type": "Question", "name": "Что означает название Керамос?", "acceptedAnswer": {"@type": "Answer", "text": "Греческое «керамос» означает гончарную глину и является корнем слова «керамика». По легенде, город получил имя от Керамоса, сына Диониса и Ариадны, а в древности Гёкововский залив носил имя города."}}, {"@type": "Question", "name": "Откуда происходит название Ёрен?", "acceptedAnswer": {"@type": "Answer", "text": "Ёрен означает «руины». Ещё недавно местность называли Гереме или Герме, а поскольку деревня построена над древними остатками, позднее она получила имя Ёрен."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город, давший имя заливу</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Время основания Керамоса точно не известно, хотя считается, что поселение имеет анатолийское происхождение. Город располагался на карийском побережье, к северу от Гёкововского залива, на террасе крутой скалы в нескольких километрах от моря, а позднее распространился на небольшую плодородную равнину. В древности залив назывался Керамейским (Kerameikos kolpos) по этому городу.</p>
-        <p class="text-slateink leading-relaxed ">С VI века до н. э. Керамос был карийским поселением, проходившим через эллинизацию, и стал одним из плательщиков дани в Делосском союзе, возглавляемом Афинами. По Апамейскому договору 188 года до н. э. он, как и вся Кария, остался под властью Родоса; надпись позволяет предположить, что он заключил соглашение о симполитии (общем гражданстве) с соседней Стратоникеей. Во II веке до н. э. он чеканил собственную монету, а в 129 году до н. э. вошёл в римскую провинцию Азия.</p>
-        <p class="text-slateink leading-relaxed ">Страбон в конце I века до н. э. перечисляет Керамос среди небольших городов, не бывших независимыми и включавших много деревень. Главным божеством был Зевс Хрисаорей, который председательствовал и в Хрисаорейском союзе, объединявшем соседние города. В римское время город был связан с окрестными дорогами мостами и виадуками; в византийский период он был епископской кафедрой, и этот статус сохранял до XII или XIII века.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Время основания Керамоса точно не известно, хотя считается, что поселение имеет анатолийское происхождение. Город располагался на карийском побережье, к северу от Гёкововского залива, на террасе крутой скалы в нескольких километрах от моря, а позднее распространился на небольшую плодородную равнину. В древности залив назывался Керамейским (Kerameikos kolpos) по этому городу.</p>
+        <p class="text-slateink leading-relaxed  ">С VI века до н. э. Керамос был карийским поселением, проходившим через эллинизацию, и стал одним из плательщиков дани в Делосском союзе, возглавляемом Афинами. По Апамейскому договору 188 года до н. э. он, как и вся Кария, остался под властью Родоса; надпись позволяет предположить, что он заключил соглашение о симполитии (общем гражданстве) с соседней Стратоникеей. Во II веке до н. э. он чеканил собственную монету, а в 129 году до н. э. вошёл в римскую провинцию Азия.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Страбон в конце I века до н. э. перечисляет Керамос среди небольших городов, не бывших независимыми и включавших много деревень. Главным божеством был Зевс Хрисаорей, который председательствовал и в Хрисаорейском союзе, объединявшем соседние города. В римское время город был связан с окрестными дорогами мостами и виадуками; в византийский период он был епископской кафедрой, и этот статус сохранял до XII или XIII века.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="early" class="filter-btn">Архаика и классика</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Рим</button><button type="button" data-val="late" class="filter-btn">Византия</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">VI век до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Карийский город эллинизируется</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="defense" class="filter-btn">Оборона</button><button type="button" data-val="sacred" class="filter-btn">Святилище</button><button type="button" data-val="infra" class="filter-btn">Дороги и водные сооружения</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="defense" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96ren_%28Milas%29%2C_r%C3%B6m._Ruinen_von_Keramos.JPG?width=1920" data-cap="Городские стены" aria-label="Увеличить фото: Городские стены"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96ren_%28Milas%29%2C_r%C3%B6m._Ruinen_von_Keramos.JPG?width=800" alt="Городские стены" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -280,7 +298,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">От Гереме до Ёрена: деревня, построенная поверх руин</h2>
         <p class="text-stone-300 leading-relaxed">Самое интересное в Керамосе — то, что античный город лежит внутри современного поселения. Ещё недавно место было известно как Гереме или Герме, а позднее получило название Ёрен, что значит «руины». Дома, сады и дороги деревни построены среди древних остатков и поверх них.</p><p class="text-stone-300 leading-relaxed">По этой причине в Керамосе не велось систематических раскопок, и город известен в основном по разведкам. Обнаружить участки стен, храмовую террасу и римские сооружения в тихой приморской деревне на побережье Гёкова — значит превратить сам визит в маленькое открытие.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Имя залива</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">В древности Гёкововский залив назывался Керамейским; название происходит прямо от Керамоса.</p>
@@ -300,7 +318,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город глины</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Название Керамос по-гречески означает «гончарная глина», и английское слово «ceramic» происходит от того же корня. По местному преданию, город основал герой по имени Керамос, считавшийся изобретателем гончарного искусства, и город получил его имя.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">В этом рассказе Керамос был сыном Диониса, бога вина, и Ариадны. Легенды об основании часто связывают имя города с героем; здесь имя указывает на глину и огонь, определившие облик города.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Идя сегодня по Ёрену, помните, что город дал имя и заливу: древнее название Гёкова происходит от этого небольшого города.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Название Керамос по-гречески означает «гончарная глина», и английское слово «ceramic» происходит от того же корня. По местному преданию, город основал герой по имени Керамос, считавшийся изобретателем гончарного искусства, и город получил его имя.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">В этом рассказе Керамос был сыном Диониса, бога вина, и Ариадны. Легенды об основании часто связывают имя города с героем; здесь имя указывает на глину и огонь, определившие облик города.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Идя сегодня по Ёрену, помните, что город дал имя и заливу: древнее название Гёкова происходит от этого небольшого города.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       
     </div>
@@ -311,7 +330,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Поскольку Керамос никогда не раскапывали систематически, источники — в основном разведки, исследования монет и надписей; большинство на турецком или английском языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://pleiades.stoa.org/places/599707" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Географическая справка</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Keramos</h3>
@@ -422,10 +441,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Миласа</td><td class="px-5 py-2.5 text-slateink">~40 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Милас–Бодрум</td><td class="px-5 py-2.5 text-slateink">~56 км</td><td class="px-5 py-2.5 text-slateink">~55 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Даламан</td><td class="px-5 py-2.5 text-slateink">~80 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Керамос + пляж Ёрена</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром осмотрите участки стен в деревне и террасу в Бакыджаке, затем искупайтесь и пообедайте на пляже Ёрена.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Керамос + Милас</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Сначала осмотрите Керамос, затем вернитесь в Милас, чтобы посетить Музей Миласа и мавзолей Узунюва. В музее выставлены находки из античных городов региона.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">От автовокзала Миласа в Ёрен с интервалами ходят маршрутки; в летние выходные они могут быть очень переполнены. На машине до деревни около 45 минут от Миласа.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом приходите рано утром или ближе к вечеру; поскольку остатки лежат в деревне, не заходите на частную территорию. Возьмите воду и удобную обувь.</p></div>
         </div>
@@ -507,6 +526,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -514,7 +537,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

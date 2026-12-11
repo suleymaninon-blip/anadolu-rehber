@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Гераклея (Латмос)", "description": "Путеводитель по Гераклее (Латмос) на озере Бафа: эллинистические стены, храм Афины, легенда об Эндимионе, деревня Капыкыры, сведения для посетителей и дорога.", "url": "https://anatoliaguides.com/ru/herakleia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Heraclea_Latmus_Temple_of_Athena.JPG?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.49, "longitude": 27.56}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древняя Гераклея?", "acceptedAnswer": {"@type": "Answer", "text": "В Капыкыры, входящем в район Милас провинции Мугла, на северо-восточном берегу озера Бафа, у подножия горы Латмос (Бешпармак)."}}, {"@type": "Question", "name": "Гераклея или Латмос?", "acceptedAnswer": {"@type": "Answer", "text": "Латмос — название горы и первого, архаико-классического поселения города. Эллинистический город примерно в 1 км к западу назывался Гераклеей."}}, {"@type": "Question", "name": "В чём состоит легенда об Эндимионе?", "acceptedAnswer": {"@type": "Answer", "text": "Это сказание о юноше Эндимионе, которого любила богиня Луны Селена: его погрузили в вечный сон, чтобы красота никогда не увядала, и он спит на горе Латмос."}}, {"@type": "Question", "name": "Нужно ли платить за вход?", "acceptedAnswer": {"@type": "Answer", "text": "Надёжного официального источника найти не удалось; один туристический источник сообщает, что вход бесплатный. Актуальную информацию уточняйте в Музее Миласа."}}, {"@type": "Question", "name": "Продолжаются ли раскопки?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Работы, начатые в 2021 году, продолжаются в святилище Эндимиона и в Озёрной крепости, поэтому некоторые участки могут быть закрыты."}}, {"@type": "Question", "name": "Когда лучше всего приезжать?", "acceptedAnswer": {"@type": "Answer", "text": "Весной и осенью. Летом выбирайте раннее утро или конец дня, так как тени очень мало."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Гавань, потерявшая море, и залив, ставший озером</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">История Гераклеи — это история залива, превратившегося в озеро. Ил, приносимый Большим Меандром, постепенно закрыл Латмийский залив, отрезал гавань города от моря и создал нынешнее озеро Бафа. Первым поселением здесь был архаический и классический городок Латмос, примерно в 1 км к востоку от позднейшего города. В эллинистическую эпоху его жители переселились в новый планомерно заложенный город чуть западнее.</p>
-        <p class="text-slateink leading-relaxed ">Согласно Принстонской энциклопедии классических памятников, Мавзол Галикарнасский захватил город и укрепил его оборонительной стеной. В начале III века до н. э., когда персидское влияние закончилось, новый город был разбит по гипподамовой сетке и обнесён стенами длиной более 6 км, которые шли от гавани на берегу вверх по горным склонам. Основа, которую вы видите сегодня, относится к этому времени: агора, булевтерий, храм Афины, театр и святилище на берегу озера.</p>
-        <p class="text-slateink leading-relaxed ">Латмос был и горой мифов. Античные источники сообщают, что здесь спал вечным сном Эндимион, юноша, которого любила богиня Луны Селена, а жители Гераклеи утверждали, что его гробница находится на их земле. Город оставался важным религиозным центром и в византийское время: на островах и склонах Латмоса основывались монастыри, а крепость на берегу использовалась до середины XV века.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">История Гераклеи — это история залива, превратившегося в озеро. Ил, приносимый Большим Меандром, постепенно закрыл Латмийский залив, отрезал гавань города от моря и создал нынешнее озеро Бафа. Первым поселением здесь был архаический и классический городок Латмос, примерно в 1 км к востоку от позднейшего города. В эллинистическую эпоху его жители переселились в новый планомерно заложенный город чуть западнее.</p>
+        <p class="text-slateink leading-relaxed  ">Согласно Принстонской энциклопедии классических памятников, Мавзол Галикарнасский захватил город и укрепил его оборонительной стеной. В начале III века до н. э., когда персидское влияние закончилось, новый город был разбит по гипподамовой сетке и обнесён стенами длиной более 6 км, которые шли от гавани на берегу вверх по горным склонам. Основа, которую вы видите сегодня, относится к этому времени: агора, булевтерий, храм Афины, театр и святилище на берегу озера.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Латмос был и горой мифов. Античные источники сообщают, что здесь спал вечным сном Эндимион, юноша, которого любила богиня Луны Селена, а жители Гераклеи утверждали, что его гробница находится на их земле. Город оставался важным религиозным центром и в византийское время: на островах и склонах Латмоса основывались монастыри, а крепость на берегу использовалась до середины XV века.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">Латмос и классическая эпоха</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="late" class="filter-btn">Византийский период и позже</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Архаика – классика</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Городок Латмос</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Храмы и святилища</button><button type="button" data-val="civic" class="filter-btn">Город и оборона</button><button type="button" data-val="necropolis" class="filter-btn">Крепость и гробницы</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-athena" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Heraclea_Latmus_Temple_of_Athena.JPG?width=1920" data-cap="Храм Афины" aria-label="Увеличить фото: Храм Афины"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Heraclea_Latmus_Temple_of_Athena.JPG?width=800" alt="Храм Афины" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Гора Эндимиона и её наскальные рисунки</h2>
         <p class="text-stone-300 leading-relaxed">Гора Латмос (Бешпармак), стоящая за Гераклеей, в древности связывалась с легендой об Эндимионе. Павсаний упоминает святилище Эндимиона в Гераклее, а Страбон помещает его гробницу недалеко от города, за небольшим ручьём.</p><p class="text-stone-300 leading-relaxed">Гора известна не только мифом, но и гораздо более глубоким прошлым: на склонах Латмоса есть наскальные рисунки, которые местная пресса называет возрастом около восьми тысяч лет. Вместе с византийскими монастырями они образуют отдельные пешие маршруты вокруг города.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Город, оставшийся в озере</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Озеро Бафа когда-то было частью моря; когда ил Меандра закрыл залив, гавань Гераклеи превратилась в берег озера.</p>
@@ -402,7 +422,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Сон Эндимиона</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно легенде, юный пастух Эндимион был так прекрасен, что в него влюбилась Селена, богиня Луны. Она одарила его вечным сном, чтобы его красота никогда не увядала.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Эндимион спит на склонах этих гор. Каждую ночь Селена спускается с неба навестить его. Её отражение можно увидеть на спокойной глади озера Бафа.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Гераклея была основана в тени этой легенды. Отражения на воде и сегодня завораживают.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Согласно легенде, юный пастух Эндимион был так прекрасен, что в него влюбилась Селена, богиня Луны. Она одарила его вечным сном, чтобы его красота никогда не увядала.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Эндимион спит на склонах этих гор. Каждую ночь Селена спускается с неба навестить его. Её отражение можно увидеть на спокойной глади озера Бафа.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Гераклея была основана в тени этой легенды. Отражения на воде и сегодня завораживают.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       
     </div>
@@ -413,7 +434,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка энциклопедических статей, научных публикаций и свежих новостей о раскопках в Гераклее; часть из них на немецком или английском языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.gtp.gr/destinations/herakliaonlatmos" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Энциклопедия</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Herakleia under Latmos</h3>
@@ -518,10 +539,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Бафа (развилка дорог Сёке – Милас)</td><td class="px-5 py-2.5 text-slateink">~10 км</td><td class="px-5 py-2.5 text-slateink">~15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Милас</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Лабранда</td><td class="px-5 py-2.5 text-slateink">~50 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Дидим</td><td class="px-5 py-2.5 text-slateink">~50 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Милас – Бодрум</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Гераклея + озеро Бафа</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Пройдите по агоре, храму Афины и святилищу Эндимиона внутри деревни, затем спуститесь к берегу озера и отдохните среди валунов у воды.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Гераклея + Лабранда</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром Гераклея, а во второй половине дня — святилище Зевса в Лабранде по пути к Миласу. Сравните два карийских святилища: одно у озера, другое на горном склоне.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">В Капыкыры сворачивают с шоссе Сёке – Милас; последний отрезок занимает около получаса езды. Регулярный общественный транспорт ограничен, поэтому проще добираться на своей машине или такси.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом тени мало; приходите рано или ближе к вечеру и берите воду и крепкую обувь для ходьбы. Скалы и старые камни могут быть скользкими.</p></div>
         </div>
@@ -606,6 +627,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -613,7 +638,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

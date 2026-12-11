@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Теос", "description": "Путеводитель по Теосу: храм Диониса работы Гермогена, театр, булевтерий и гавань, история города, цена билета, часы работы и как добраться.", "url": "https://anatoliaguides.com/ru/teos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Teos%2C_S%C4%B1%C4%9Fac%C4%B1k.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.18, "longitude": 26.79}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится древний город Теос?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Сеферихисар провинции Измир, примерно в 1 км к югу от села Сыгаджик. От центра Измира около 50 минут на машине."}}, {"@type": "Question", "name": "Сколько стоит вход и действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "MüzeKart действует. Иностранные посетители платят 3 €, дети до 8 лет проходят бесплатно. Граждане Турции младше 18 и старше 65 лет проходят бесплатно."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Теоса?", "acceptedAnswer": {"@type": "Answer", "text": "Отведите 1,5–2 часа на храм Диониса, театр, булевтерий и гавань. Стены и некрополь могут занять больше времени."}}, {"@type": "Question", "name": "Кто и когда построил храм Диониса?", "acceptedAnswer": {"@type": "Answer", "text": "Витрувий называет архитектором Гермогена. Новые раскопки показывают, что строительство целлы началось в последней четверти III в. до н. э., тогда как Акургал предлагал II в. до н. э."}}, {"@type": "Question", "name": "Что такое Объединение дионисийских артистов?", "acceptedAnswer": {"@type": "Answer", "text": "Это профессиональное и религиозное объединение актёров, музыкантов и поэтов Ионии и Геллеспонта. Оно было основано в Теосе в конце III в. до н. э. и позднее перебралось в Эфес, Мионнес и Лебедос."}}, {"@type": "Question", "name": "Раскопки ещё продолжаются?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Раскопки Анкарского университета под руководством проф. Мусы Кадыоглу ведутся с 2010 г. от имени Министерства культуры и туризма; работы идут на театре, булевтерии и святилище Диониса."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город двух гаваней, вина и сцены</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Об основании Теоса античные авторы Страбон и Павсаний называют Афаманта Беотийского, а поэт Анакреонт именует город «Афамантидой». Археология показывает, что поселение существует с протогеометрического периода, примерно с XI в. до н. э. Благодаря гаваням по обе стороны узкой полосы земли, известной как Истм, город рано разбогател на торговле; говорят, что около 600 г. до н. э. Фалес Милетский предлагал сделать Теос общим центром двенадцати ионийских городов, но эту идею не приняли.</p>
-        <p class="text-slateink leading-relaxed ">Когда в 545 г. до н. э. город взяли персы, большинство теосцев, по Геродоту, отплыли к фракийскому берегу и основали Абдеры; некоторые позднее вернулись. Теос выставил 17 кораблей в морском сражении при Ладе (494 г. до н. э.), платил Делосскому союзу шесть талантов в год и обрёл свободу, когда в 334 г. до н. э. Александр Македонский отнял Анатолию у персов. В последующие века город входил в Пергамское царство; в 133 г. до н. э. он перешёл к Риму, а с 129 г. до н. э. принадлежал провинции Азия.</p>
-        <p class="text-slateink leading-relaxed ">Сегодня сохранились главным образом эллинистические и римские постройки: большая городская стена, храм Диониса, булевтерий, театр и южная гавань. Дорога от Сыгаджика петляет среди мандариновых садов и многовековых олив к священному участку храма. Посещение Теоса меньше похоже на осмотр многолюдных руин и больше — на открытие древнего города, раскинувшегося среди полей.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Об основании Теоса античные авторы Страбон и Павсаний называют Афаманта Беотийского, а поэт Анакреонт именует город «Афамантидой». Археология показывает, что поселение существует с протогеометрического периода, примерно с XI в. до н. э. Благодаря гаваням по обе стороны узкой полосы земли, известной как Истм, город рано разбогател на торговле; говорят, что около 600 г. до н. э. Фалес Милетский предлагал сделать Теос общим центром двенадцати ионийских городов, но эту идею не приняли.</p>
+        <p class="text-slateink leading-relaxed  ">Когда в 545 г. до н. э. город взяли персы, большинство теосцев, по Геродоту, отплыли к фракийскому берегу и основали Абдеры; некоторые позднее вернулись. Теос выставил 17 кораблей в морском сражении при Ладе (494 г. до н. э.), платил Делосскому союзу шесть талантов в год и обрёл свободу, когда в 334 г. до н. э. Александр Македонский отнял Анатолию у персов. В последующие века город входил в Пергамское царство; в 133 г. до н. э. он перешёл к Риму, а с 129 г. до н. э. принадлежал провинции Азия.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Сегодня сохранились главным образом эллинистические и римские постройки: большая городская стена, храм Диониса, булевтерий, театр и южная гавань. Дорога от Сыгаджика петляет среди мандариновых садов и многовековых олив к священному участку храма. Посещение Теоса меньше похоже на осмотр многолюдных руин и больше — на открытие древнего города, раскинувшегося среди полей.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">Ранний период</button><button type="button" data-val="classical" class="filter-btn">Персидское и классическое время</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Рим</button><button type="button" data-val="modern" class="filter-btn">Исследования</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">XI в. до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Первое поселение и легенда об Афаманте</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилище</button><button type="button" data-val="civic" class="filter-btn">Гражданские здания</button><button type="button" data-val="coast" class="filter-btn">Стена и гавань</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dionysos" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-liman" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Актёры и музыканты Диониса собирались в Теосе</h2>
         <p class="text-stone-300 leading-relaxed">Теос отличается от Эфеса или Пергама тем, что был домом профессионального объединения деятелей исполнительских искусств античного мира. В конце III в. до н. э. здесь основали Объединение дионисийских артистов Ионии и Геллеспонта; актёры, музыканты и поэты собирались под покровительством Диониса и получили общие привилегии. Позднее союз перебрался в Эфес, Мионнес и Лебедос, но его имя осталось связано с Теосом.</p><p class="text-stone-300 leading-relaxed">Эта предыстория делает храм Диониса больше чем местом богослужения: здание — это значение, которое город придавал исполнительским искусствам, воплощённое в камне. Надписи, найденные при раскопках, также дают редкие подробности об управлении Теосом, образовании и повседневной жизни.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Союз артистов</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Объединение дионисийских артистов Ионии и Геллеспонта было основано в Теосе в конце III в. до н. э., а позднее перебралось в Эфес, Мионнес и Лебедос.</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город, посвящённый богу вина</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Дионис был богом вина и покровителем поэтов. Теос так почитал его, что город прославился великолепным храмом бога и его праздниками, а на монетах города чеканили мифического грифона.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Здесь родился поэт Анакреонт. Говорят, он призывал жить, пока живётся; «анакреонтическая» стихотворная форма, носящая его имя, используется и сегодня.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Теос был также центром союза актёров и музыкантов — одним из редких городов, где праздник считался священным.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Дионис был богом вина и покровителем поэтов. Теос так почитал его, что город прославился великолепным храмом бога и его праздниками, а на монетах города чеканили мифического грифона.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Здесь родился поэт Анакреонт. Говорят, он призывал жить, пока живётся; «анакреонтическая» стихотворная форма, носящая его имя, используется и сегодня.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Теос был также центром союза актёров и музыкантов — одним из редких городов, где праздник считался священным.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_anakreon_jigp50" alt="Анакреонт" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Анакреонт</h3>
@@ -441,7 +462,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка публикаций археологической экспедиции, официальных страниц и античных текстов о Теосе; большинство на турецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://teos.ankara.edu.tr/wp-content/uploads/sites/295/2025/05/Teos_Rehber_Kitap_II_2018_pdf-1.pdf" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Путеводитель по раскопкам</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Teos Rehber Kitap II</h3>
@@ -552,10 +573,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Сыгаджик</td><td class="px-5 py-2.5 text-slateink">~1 км</td><td class="px-5 py-2.5 text-slateink">~3 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Сеферихисара</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~8 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Урла</td><td class="px-5 py-2.5 text-slateink">~27 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира (Конак)</td><td class="px-5 py-2.5 text-slateink">~55 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Теос + Сыгаджик</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Осмотрите памятник в утренней прохладе, затем отправляйтесь в рыбные рестораны на набережной Сыгаджика или прогуляйтесь по стенам крепости Сыгаджик. Завершите день прогулкой вдоль берега.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Теос + Сеферихисар + Урла</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После Теоса загляните в тихий центр Сеферихисара. Если останется время, продолжите путь на север в Урлу, чьи виноградники и дороги находятся рядом с раскопками Клазомен.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из Измира в Сеферихисар регулярно ходят долмуши и автобусы, а от Сеферихисара в сторону Сыгаджика и Теоса курсирует местный транспорт (номера маршрутов и время могут меняться). На машине от Измира примерно 50 минут.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом тени почти нет, поэтому приезжайте рано утром или ближе к вечеру и возьмите воду и шляпу. Указателей на территории может быть мало, так что удобнее начать с храма и пройти мимо театра и булевтерия вниз к гавани.</p></div>
         </div>
@@ -640,6 +661,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -647,7 +672,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Хаттуса", "description": "Хаттуса близ Богазкале (Чорум): история хеттской столицы, Львиные ворота, туннель Йеркапы, Великий храм, Язылыкая, цены, часы работы и как добраться.", "url": "https://anatoliaguides.com/ru/hattusa/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_10.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Çorum", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.0197, "longitude": 34.6154}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Хаттуса?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Богазкале провинции Чорум, примерно в 85 км к юго-западу от Чорума и около 200 км к востоку от Анкары. Поскольку городок раньше назывался Богазкёй, объект также известен как Богазкёй-Хаттуса."}}, {"@type": "Question", "name": "Платный ли вход и действует ли Музейная карта?", "acceptedAnswer": {"@type": "Answer", "text": "Да, вход платный, и Музейная карта принимается. С 1 апреля 2027 года билет для иностранных посетителей будет стоить 5 €; актуальные цены перед поездкой проверьте на сайтах музеев министерства."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "Если ехать по кольцевой дороге, главные памятники можно осмотреть за 2–3 часа. Если добавить Язылыкаю и музей Богазкёй, понадобится больше половины дня; пешком отведите целый день."}}, {"@type": "Question", "name": "Что такое Язылыкая и где она находится?", "acceptedAnswer": {"@type": "Answer", "text": "Язылыкая — святилище хеттов под открытым небом с рельефами богов, высеченными в расселинах скалы, примерно в 2 км к северо-востоку от Хаттусы. Она входит в список ЮНЕСКО и обычно осматривается вместе с городом."}}, {"@type": "Question", "name": "Где находится табличка с Кадешским договором?", "acceptedAnswer": {"@type": "Answer", "text": "Аккадская глиняная табличка, найденная в Хаттусе, хранится в Стамбульских археологических музеях. Её увеличенная копия выставлена в штаб-квартире ООН в Нью-Йорке."}}, {"@type": "Question", "name": "Где находятся подлинные сфинксы?", "acceptedAnswer": {"@type": "Answer", "text": "Два подлинных сфинкса из Йеркапы находятся в музее Богазкёй в Богазкале. Один вернулся из Берлина, другой — из Стамбула в 2011 году."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Имперская резиденция в излучине Кызылырмака</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Хаттуса лежит в районе Богазкале провинции Чорум, на изрезанной холмистой местности внутри большой излучины реки Кызылырмак. Её название восходит к Хаттушу, городу хаттов, которые жили здесь до хеттов. Когда в XVII веке до н. э. Хаттусили I сделал её своей столицей, скалы и глубокие ущелья превратили её в природную крепость.</p>
-        <p class="text-slateink leading-relaxed ">Город состоит из Бююккале — царской цитадели, Нижнего города с Великим храмом и, в имперскую эпоху, обнесённого стенами Верхнего города, где тесно стояли десятки храмов. Стены с башнями, монументальные ворота, зернохранилища и водоёмы говорят о столице хорошо организованного государства. Расположенная неподалёку Язылыкая служила городу святилищем под открытым небом, высеченным в живой скале.</p>
-        <p class="text-slateink leading-relaxed ">Но подлинное сокровище Хаттусы — это глина. Десятки тысяч клинописных документов из дворцовых и храмовых архивов, от договоров и законов до писем и ритуалов, описывают повседневное управление империей. Когда около 1200 года до н. э. империя распалась, столицу покинули, и её имя удалось прочесть вновь лишь в начале XX века — благодаря этим самым табличкам.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Хаттуса лежит в районе Богазкале провинции Чорум, на изрезанной холмистой местности внутри большой излучины реки Кызылырмак. Её название восходит к Хаттушу, городу хаттов, которые жили здесь до хеттов. Когда в XVII веке до н. э. Хаттусили I сделал её своей столицей, скалы и глубокие ущелья превратили её в природную крепость.</p>
+        <p class="text-slateink leading-relaxed  ">Город состоит из Бююккале — царской цитадели, Нижнего города с Великим храмом и, в имперскую эпоху, обнесённого стенами Верхнего города, где тесно стояли десятки храмов. Стены с башнями, монументальные ворота, зернохранилища и водоёмы говорят о столице хорошо организованного государства. Расположенная неподалёку Язылыкая служила городу святилищем под открытым небом, высеченным в живой скале.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Но подлинное сокровище Хаттусы — это глина. Десятки тысяч клинописных документов из дворцовых и храмовых архивов, от договоров и законов до писем и ритуалов, описывают повседневное управление империей. Когда около 1200 года до н. э. империя распалась, столицу покинули, и её имя удалось прочесть вновь лишь в начале XX века — благодаря этим самым табличкам.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="bronze" class="filter-btn">Бронзовый век</button><button type="button" data-val="research" class="filter-btn">Открытие и раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bronze" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Начало II тысячелетия до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Хатты и ассирийские купцы</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="gates" class="filter-btn">Ворота и стены</button><button type="button" data-val="sacred" class="filter-btn">Храмы и святилища</button><button type="button" data-val="royal" class="filter-btn">Царские памятники</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-aslanli-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_09.jpg?width=1920" data-cap="Львиные ворота" aria-label="Увеличить фото: Львиные ворота"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_09.jpg?width=800" alt="Львиные ворота" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-yazilikaya" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (6)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Империя, записанная на глине</h2>
         <p class="text-stone-300 leading-relaxed">Уникальность Хаттусы определяет не только камень, но и глина. Десятки тысяч клинописных табличек из дворцовых, храмовых и складских архивов сохранили государственные договоры, законы, царские анналы, оракулы, праздничные ритуалы и письма, которыми обменивались с иностранными дворами. В 2001 году архив был внесён в реестр ЮНЕСКО «Память мира».</p><p class="text-stone-300 leading-relaxed">Большинство табличек написано на хеттском, но архив многоязычен: наряду с аккадским — языком дипломатии — есть тексты на хаттском, лувийском, палайском и хурритском. Раскопки до сих пор приносят сюрпризы: в 2023 году выяснилось, что на одной из ритуальных табличек есть фрагменты на ранее неизвестном анатолийском языке.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Кадешский договор</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Аккадский экземпляр мирного договора между Хаттусили III и Рамсесом II найден в Хаттусе; египетская версия была высечена на стенах храмов.</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Первый в истории мирный договор</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">В 1274 году до н. э. войска фараона Египта Рамсеса II и хеттского царя Муваталли II сошлись при Кадеше, на территории нынешней Сирии. Рамсес повелел высечь на стенах своих храмов рассказ о великой победе, но ни одна из сторон не смогла одолеть другую, и граница почти не сдвинулась.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Около пятнадцати лет спустя брат Муваталли Хаттусили III и Рамсес договорились о прочном мире. Договор обязывал обе стороны не нападать друг на друга, помогать друг другу против общих врагов и выдавать беглецов. Глиняный экземпляр на аккадском языке найден в Хаттусе, а египетская версия высечена иероглифами на стенах храмов. Увеличенная копия хаттусской таблички сегодня выставлена в штаб-квартире ООН в Нью-Йорке.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Примерно век спустя, около 1200 года до н. э., империя рухнула, а столицу покинули. На городе видны следы огня, но раскопки показывают, что он был в основном опустошён ещё до пожара. Кто и почему сжёг Хаттусу, остаётся открытым вопросом.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">В 1274 году до н. э. войска фараона Египта Рамсеса II и хеттского царя Муваталли II сошлись при Кадеше, на территории нынешней Сирии. Рамсес повелел высечь на стенах своих храмов рассказ о великой победе, но ни одна из сторон не смогла одолеть другую, и граница почти не сдвинулась.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Около пятнадцати лет спустя брат Муваталли Хаттусили III и Рамсес договорились о прочном мире. Договор обязывал обе стороны не нападать друг на друга, помогать друг другу против общих врагов и выдавать беглецов. Глиняный экземпляр на аккадском языке найден в Хаттусе, а египетская версия высечена иероглифами на стенах храмов. Увеличенная копия хаттусской таблички сегодня выставлена в штаб-квартире ООН в Нью-Йорке.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Примерно век спустя, около 1200 года до н. э., империя рухнула, а столицу покинули. На городе видны следы огня, но раскопки показывают, что он был в основном опустошён ещё до пожара. Кто и почему сжёг Хаттусу, остаётся открытым вопросом.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Хаттусили III</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка публикаций о Хаттусе, выпущенных международными организациями и группой раскопок; краткие описания даны лишь для ориентации.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/377/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Всемирное наследие</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Hattusha: the Hittite Capital</h3>
@@ -547,10 +568,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Город Богазкале</td><td class="px-5 py-2.5 text-slateink">~1 км</td><td class="px-5 py-2.5 text-slateink">~5 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Сунгурлу</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~35 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аладжа-Хёюк</td><td class="px-5 py-2.5 text-slateink">~36 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Чорума</td><td class="px-5 py-2.5 text-slateink">~85 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Анкара</td><td class="px-5 py-2.5 text-slateink">~200 км</td><td class="px-5 py-2.5 text-slateink">~2 ч 30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Анкары Эсенбога</td><td class="px-5 py-2.5 text-slateink">~210 км</td><td class="px-5 py-2.5 text-slateink">~2 ч 30 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Хаттуса + Язылыкая + музей Богазкёй</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Начните утром с Великого храма и по кольцевой дороге доезжайте до Львиных ворот, Йеркапы и Царских ворот. Рельефы Язылыкаи осматривайте в послеполуденном свете, а закончите музеем Богазкёй с подлинными сфинксами.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Хеттский треугольник</h3><p class="text-sm text-slateink mt-2 leading-relaxed">На следующий день после Хаттусы отправляйтесь на север, в Аладжа-Хёюк, ради Сфинксовых ворот и музея. Если останется время, добавьте хеттский город Шапинува близ Ортакёя, а затем продолжайте путь в Чорум.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Доезжайте междугородним автобусом из Анкары или Чорума до Сунгурлу, а оттуда на маршрутке или такси преодолейте последние 30 км; маршрутки ходят нечасто. Проще всего приехать на машине или в однодневной поездке из Анкары.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Территория большая и холмистая, поэтому возьмите удобную обувь, головной убор и воду. Здесь высокогорье: весенние и осенние утра прохладны, а летом днём бывает жарко.</p></div>
         </div>
@@ -635,6 +656,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -642,7 +667,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

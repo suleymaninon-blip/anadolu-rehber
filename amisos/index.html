@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Amisos (Samsun)", "description": "Samsun'daki Amisos: Miletli kolonistlerin kurduğu Karadeniz limanı, Pontus dönemi tümülüsleri, Amisos Hazinesi ve Samsun Müzesi ziyaret rehberi.", "url": "https://anatoliaguides.com/amisos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amisos_Tepesi_kuzey_t%C3%BCm%C3%BCl%C3%BCs%C3%BC_giri%C5%9Fi.JPG?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Samsun", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.28, "longitude": 36.33}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Amisos nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Amisos, bugünkü Samsun'un antik adıdır. Kentin yerleşim alanı büyük ölçüde modern şehrin altında kalmıştır; ziyaret edilebilen en önemli alan şehrin kuzeybatısındaki Amisos Tepesi'dir."}}, {"@type": "Question", "name": "Amisos Hazinesi nerede sergileniyor?", "acceptedAnswer": {"@type": "Answer", "text": "Amisos Hazinesi, 13 Mart 2024'te ziyarete açılan Samsun Müzesi'nde sergilenir. Müze, Samsun'un İlkadım ilçesinde Liman Mahallesi'ndedir."}}, {"@type": "Question", "name": "Amisos kim tarafından kuruldu?", "acceptedAnswer": {"@type": "Answer", "text": "Amisos, Miletos kökenli Yunan kolonistlerce kuruldu. Arkeolojik bulgular MÖ 6. yüzyılın ortalarına uzanır; kesin kuruluş tarihi kaynaklara göre değişir."}}, {"@type": "Question", "name": "Amisos Tepesi'ne nasıl çıkılır?", "acceptedAnswer": {"@type": "Answer", "text": "Tepeye araçla ya da Batıpark'tan teleferikle ulaşılabilir. Tepede tümülüslerin bulunduğu açık hava alanı ve geniş bir deniz manzarası vardır."}}, {"@type": "Question", "name": "Samsun Müzesi hangi saatlerde açık?", "acceptedAnswer": {"@type": "Answer", "text": "Müze her gün açıktır: 1 Nisan–1 Ekim arası 08.30–21.00, 2 Ekim–nisan sonu arası 08.30–17.00. Dinî bayramların ilk günü saat 13.00'te açılır; güncel bilgiler için resmî siteyi kontrol edin."}}, {"@type": "Question", "name": "Amisos ile Pontus Krallığı arasındaki bağ nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Helenistik dönemde Amisos, Pontus Krallığı'nın önemli bir Karadeniz limanı ve ticaret kentiydi. Tepedeki tümülüsler ve Amisos Hazinesi bu dönemin zenginliğini yansıtır."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Samsun&#39;un antik adı</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Amisos, Karadeniz&#39;in güney kıyısında Miletos kolonizasyonuyla kurulan limanlardan biridir. Arkeolojik izler Samsun&#39;un Atakum ilçesindeki Çakalca-Karadoğan Höyüğü&#39;nde MÖ 6. yüzyılın ortalarına gider; antik yazarlar ise kentin bundan daha eski bir geleneği olduğunu ve eski adının Enete olduğunu aktarır. Kent, deniz ticaretinden güç alarak zamanla Karadeniz&#39;in önemli limanlarından biri oldu.</p>
-        <p class="text-slateink leading-relaxed ">Helenistik dönemde Amisos, Pontus Krallığı&#39;nın önemli kentlerinden biri olarak kralların egemenliği altına girdi. Roma, MÖ 71&#39;de Üçüncü Mithridates Savaşı sırasında kenti ele geçirdi; kent Roma döneminde Pontus bölgesinin önemli merkezlerinden biri olarak yaşadı ve bir süre Pompeiopolis adıyla da anıldı. Bizans döneminde Hristiyan bir merkez olarak varlığını sürdürdü.</p>
-        <p class="text-slateink leading-relaxed ">Bugün Amisos&#39;un yerleşim alanı büyük ölçüde modern kentin altında kaldığı için antik izleri en iyi iki yerde görürsünüz: şehrin yakınındaki Amisos Tepesi&#39;ndeki Helenistik dönem tümülüsleri ve Samsun Müzesi&#39;ndeki Amisos buluntuları. Samsun adının kendisi de Amisos&#39;tan evrilen bir isim olarak kabul edilir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Amisos, Karadeniz&#39;in güney kıyısında Miletos kolonizasyonuyla kurulan limanlardan biridir. Arkeolojik izler Samsun&#39;un Atakum ilçesindeki Çakalca-Karadoğan Höyüğü&#39;nde MÖ 6. yüzyılın ortalarına gider; antik yazarlar ise kentin bundan daha eski bir geleneği olduğunu ve eski adının Enete olduğunu aktarır. Kent, deniz ticaretinden güç alarak zamanla Karadeniz&#39;in önemli limanlarından biri oldu.</p>
+        <p class="text-slateink leading-relaxed  ">Helenistik dönemde Amisos, Pontus Krallığı&#39;nın önemli kentlerinden biri olarak kralların egemenliği altına girdi. Roma, MÖ 71&#39;de Üçüncü Mithridates Savaşı sırasında kenti ele geçirdi; kent Roma döneminde Pontus bölgesinin önemli merkezlerinden biri olarak yaşadı ve bir süre Pompeiopolis adıyla da anıldı. Bizans döneminde Hristiyan bir merkez olarak varlığını sürdürdü.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Bugün Amisos&#39;un yerleşim alanı büyük ölçüde modern kentin altında kaldığı için antik izleri en iyi iki yerde görürsünüz: şehrin yakınındaki Amisos Tepesi&#39;ndeki Helenistik dönem tümülüsleri ve Samsun Müzesi&#39;ndeki Amisos buluntuları. Samsun adının kendisi de Amisos&#39;tan evrilen bir isim olarak kabul edilir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="antik" class="filter-btn">Kolonizasyon &amp; Pontus</button><button type="button" data-val="roma" class="filter-btn">Roma &amp; Bizans</button><button type="button" data-val="bugun" class="filter-btn">Araştırma &amp; Müze</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 6. yüzyıl ortası</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Miletli kolonistlerin limanı</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="alan" class="filter-btn">Arkeolojik Alan</button><button type="button" data-val="muze" class="filter-btn">Müze Eserleri</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-amisos-tepesi" data-group="alan" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -279,7 +297,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Yol çalışmasında bulunan krallık serveti</h2>
         <p class="text-stone-300 leading-relaxed">28 Kasım 1995&#39;te Samsun&#39;un Cedit Mahallesi&#39;nde Ebusuud Efendi Caddesi&#39;nin çıkmaz sokağında yol çalışması sırasında bir yeraltı oygu oda mezar ortaya çıktı. Mezardaki buluntular, kurtarma kazısıyla toplandı ve bugün Amisos Hazinesi adıyla anılıyor.</p><p class="text-stone-300 leading-relaxed">Daha önceki yayınlar çoğunlukla altın takılara odaklanmıştı; Serdar Ünan&#39;ın 2016 tarihli makalesi ise mezarın özgün durumunu, buluntuların yerini ve tarihlendirmesini ilk kez bütüncül biçimde ele alır. Bu çalışmalar, Karadeniz kıyısındaki Yunan kolonileri arasındaki ticari ve toplumsal bağlara da ışık tutuyor.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Altı kategori</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Altın, gümüş, cam, madeni, pişmiş toprak ve mermer eserler Amisos Hazinesi&#39;ni oluşturur.</p>
@@ -299,11 +317,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Demir Yürekli Kral</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anlatıya göre Pontus Kralı VI. Mithridates, zehire karşı bağışıklık kazanmak için her gün az miktarda zehir içermiş. Düşmanları onu zehirlemeye çalışınca hiç etkilenmemiş.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Sonunda yenik düştüğünde kendi canına kıymak istemiş. Ama zehir tutmamış. Bir askere kılıcıyla öldürtmek zorunda kalmış.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bu anlatı &#34;mithridatism&#34; adıyla tıp literatürüne girdi. Aşıların mantığı da benzer bir düşünceye dayanır: vücudu azar azar tanıdığı tehlikeye alıştırmak.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anlatıya göre Pontus Kralı VI. Mithridates, zehire karşı bağışıklık kazanmak için her gün az miktarda zehir içermiş. Düşmanları onu zehirlemeye çalışınca hiç etkilenmemiş.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Sonunda yenik düştüğünde kendi canına kıymak istemiş. Ama zehir tutmamış. Bir askere kılıcıyla öldürtmek zorunda kalmış.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bu anlatı &#34;mithridatism&#34; adıyla tıp literatürüne girdi. Aşıların mantığı da benzer bir düşünceye dayanır: vücudu azar azar tanıdığı tehlikeye alıştırmak.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_mithridates6_eemkfy" alt="VI. Mithridates" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">VI. Mithridates</h3>
@@ -320,7 +339,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Amisos üzerine akademik makalelerden, resmî müze yayınlarından ve antik kaynaklardan bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/tubaar/article/925522" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Hazine Çalışması</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Amisos&#39;da Sıradışı Bir Yeraltı Oygu Oda Mezar</h3>
@@ -431,10 +450,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Samsun (şehir merkezi)</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Samsun Müzesi</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Samsun-Çarşamba Havalimanı</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bafra</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Amasya</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Müze + Amisos Tepesi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce Samsun Müzesi&#39;nde Amisos Hazinesi ve mozaiği görün, ardından tepeye çıkıp tümülüslerin bulunduğu alanı ve deniz manzarasını gezin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Amisos + Amasya</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Samsun&#39;da Amisos&#39;un izlerini gördükten sonra Pontus krallarının başkenti Amasya&#39;ya geçin. Kral Kaya Mezarları ile Amisos tümülüsleri birbirini tamamlayan bir Pontus rotası oluşturur.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Samsun şehir merkezinden Amisos Tepesi&#39;ne araçla ve toplu taşımayla ulaşılır; Batıpark&#39;tan teleferik seferleri de vardır. Güncel hat ve sefer bilgisi için yerel ulaşım duyurularına bakın.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Tepede ahşap patikalar ve açık alan vardır; rahat ayakkabı giyin. Antik kentin büyük kısmı şehrin altında kaldığı için buluntuları görmek için müzeyi de programınıza ekleyin.</p></div>
         </div>
@@ -519,6 +538,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -526,7 +549,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

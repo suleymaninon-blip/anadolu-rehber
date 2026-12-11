@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Pessinus", "description": "Your guide to Pessinus: the centre of the Cybele cult, the sacred stone taken to Rome, the Tiberian temple, theatre and canal. Free entry, hours and travel.", "url": "https://anatoliaguides.com/en/pessinus/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pessinus_Ancient_City_-_2.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Eskişehir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.3314, "longitude": 31.5833}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Pessinus?", "acceptedAnswer": {"@type": "Answer", "text": "In the Ballıhisar neighbourhood of Eskişehir's Sivrihisar district, about 13 km from the district centre. It is roughly 120 km from Ankara and about 95 km from central Eskişehir."}}, {"@type": "Question", "name": "Is there an entrance fee for Pessinus?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Ministry's museums portal, entry is free for all categories of visitor. Check the current information on turkishmuseums.com before you go."}}, {"@type": "Question", "name": "Can you see the Temple of Cybele at Pessinus?", "acceptedAnswer": {"@type": "Answer", "text": "No, the real sanctuary of Cybele has not yet been found. The marble temple on the site was built for the imperial cult under Tiberius, and was long mistaken for the temple of Cybele."}}, {"@type": "Question", "name": "What was the sacred stone taken to Rome?", "acceptedAnswer": {"@type": "Answer", "text": "Ancient writers speak of a stone venerated at Pessinus as the Mother of the Gods. The idea that it was a meteorite is a later interpretation; the stone was taken to Rome in 205/204 BC and its present whereabouts are unknown."}}, {"@type": "Question", "name": "How long does a visit to Pessinus take?", "acceptedAnswer": {"@type": "Answer", "text": "One to two hours is enough to see the temple, theatre and canal areas. Combined with the Eti Archaeology Museum in Eskişehir it makes a half-day or full-day programme."}}, {"@type": "Question", "name": "Are excavations still going on at Pessinus?", "acceptedAnswer": {"@type": "Answer", "text": "Ghent University worked here from 1967 to 2008 and the University of Melbourne from 2009. Because much of the city still lies under the village of Ballıhisar, work is difficult and intermittent; for the current situation, ask the Eti Archaeology Museum or the provincial culture directorate in Eskişehir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city of a stone and its priests</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Pessinus was founded in a high valley of the Anatolian plateau, beside a stream that joins the Sakarya. Tradition ties the city to the Phrygian King Midas, but excavations suggest that its urban fabric took shape no earlier than around 400 BC, and its Phrygian past is still hazy. The oldest trace found on the site is a single Hittite potsherd from the 16th–15th century BC.</p>
-        <p class="text-slateink leading-relaxed ">In the Hellenistic period Pessinus was a temple state governed by a priesthood, the Galli, eunuch priests of Cybele. In the 3rd century BC the Tolistobogii, one of the Galatian tribes that had crossed into Anatolia, settled the surrounding land, while the kings of Pergamon endowed the sanctuary with white marble porticoes. Strabo calls the city the greatest trading centre of the region.</p>
-        <p class="text-slateink leading-relaxed ">In 205/204 BC Rome, following a Sibylline oracle, took the goddess&#39;s stone from here to the capital and began a long relationship with Pessinus. After Augustus the city became the administrative centre of the Tolistobogii in the province of Galatia, and it gained a marble-paved main street, a canal system, a theatre and a temple devoted to the imperial cult. A bishopric in Late Antiquity, it lost its importance after the 7th–9th centuries and gave way to the present-day village of Ballıhisar.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Pessinus was founded in a high valley of the Anatolian plateau, beside a stream that joins the Sakarya. Tradition ties the city to the Phrygian King Midas, but excavations suggest that its urban fabric took shape no earlier than around 400 BC, and its Phrygian past is still hazy. The oldest trace found on the site is a single Hittite potsherd from the 16th–15th century BC.</p>
+        <p class="text-slateink leading-relaxed  ">In the Hellenistic period Pessinus was a temple state governed by a priesthood, the Galli, eunuch priests of Cybele. In the 3rd century BC the Tolistobogii, one of the Galatian tribes that had crossed into Anatolia, settled the surrounding land, while the kings of Pergamon endowed the sanctuary with white marble porticoes. Strabo calls the city the greatest trading centre of the region.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In 205/204 BC Rome, following a Sibylline oracle, took the goddess&#39;s stone from here to the capital and began a long relationship with Pessinus. After Augustus the city became the administrative centre of the Tolistobogii in the province of Galatia, and it gained a marble-paved main street, a canal system, a theatre and a temple devoted to the imperial cult. A bishopric in Late Antiquity, it lost its importance after the 7th–9th centuries and gave way to the present-day village of Ballıhisar.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="early" class="filter-btn">Early Period</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="late" class="filter-btn">Late Antique &amp; Byzantine</button><button type="button" data-val="modern" class="filter-btn">Research</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">8th c. BC (tradition) / c. 400 BC (evidence)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The city of Midas?</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sanctuary</button><button type="button" data-val="civic" class="filter-btn">Civic Buildings</button><button type="button" data-val="water" class="filter-btn">Water Engineering</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinak" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -317,7 +335,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The goddess who went to Rome: the journey of the Magna Mater</h2>
         <p class="text-stone-300 leading-relaxed">The event that ties Pessinus to world history is a journey of 205/204 BC. In the tightest years of the Second Punic War, Rome acted on advice found in the Sibylline Books: a foreign enemy could be driven out of Italy only if the Idaean Mother were brought to Rome. This &#39;mother&#39; was a sacred stone worshipped at Pessinus, which the locals held to be the Mother of the Gods; in Livy&#39;s account the stone was handed over to the Roman envoys with the help of King Attalus of Pergamon.</p><p class="text-stone-300 leading-relaxed">The stone was shipped to Italy and then to Rome, where a temple was built for it on the Palatine Hill and the Megalesia games were held in her honour every year. In this way the Phrygian Mother Goddess Cybele became Rome&#39;s Magna Mater. Pessinus remained a sacred source for Rome, and even in the imperial period its priests could approach the Roman Senate.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The Sibyl&#39;s advice</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">A religious decision taken in Rome&#39;s hardest war years turned a small temple town in Anatolia into an international centre almost overnight.</p>
@@ -405,7 +425,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Where the Mother Goddess Was Born</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Pessinus was regarded as the earthly home of Cybele. The Mother Goddess, the goddess of nature and fertility, was worshipped here, and her most sacred object was a stone believed to have fallen from the sky.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In 204 BC an oracle told the Romans that they could drive the foreign enemy, Hannibal, out of Italy only with the Mother Goddess&#39;s help. The stone was carried to Rome in a great ceremony, and Rome did indeed win the war.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today at Pessinus you can see the marble foundations of the temple, the steps of the theatre and a canal. As the story goes, the goddess&#39;s power can still be felt in this valley.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Pessinus was regarded as the earthly home of Cybele. The Mother Goddess, the goddess of nature and fertility, was worshipped here, and her most sacred object was a stone believed to have fallen from the sky.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">In 204 BC an oracle told the Romans that they could drive the foreign enemy, Hannibal, out of Italy only with the Mother Goddess&#39;s help. The stone was carried to Rome in a great ceremony, and Rome did indeed win the war.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today at Pessinus you can see the marble foundations of the temple, the steps of the theatre and a canal. As the story goes, the goddess&#39;s power can still be felt in this valley.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -416,7 +437,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A survey article on Pessinus, a monograph from the excavation team, one ancient source and the Ministry&#39;s visitor information; most publications are in English.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/katman/article/1716884" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Survey</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ana Tanrıça ve Kutsal Kent Pessinus</h3>
@@ -515,10 +536,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Sivrihisar</td><td class="px-5 py-2.5 text-slateink">~13 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Eskişehir</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~120 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Eskişehir Hasan Polatkan Airport</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara Esenboğa Airport</td><td class="px-5 py-2.5 text-slateink">~170 km</td><td class="px-5 py-2.5 text-slateink">~2 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Pessinus + Sivrihisar</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the site in the morning and spend the afternoon in the historic centre of Sivrihisar. It makes a good half-day stop between Ankara and Eskişehir.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Eskişehir Eti Archaeology Museum + Pessinus</h3><p class="text-sm text-slateink mt-2 leading-relaxed">According to the Ministry, a good part of the excavation finds is kept in the Eti Archaeology Museum in Eskişehir and in the open-air display at Ballıhisar. Seeing the museum first and then driving down to the site makes the ruins easier to read.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sivrihisar, on the Ankara–Eskişehir highway, can be reached by bus; from there public transport to Ballıhisar is limited, so you will need a taxi or your own car. Coming by car is the most comfortable option.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">It is a high plateau, cold in winter and sunny and shadeless in summer; dress in layers and bring water and a hat. The site and the village are intertwined, so avoid private property and keep to the marked paths.</p></div>
         </div>
@@ -603,6 +624,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -610,7 +635,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

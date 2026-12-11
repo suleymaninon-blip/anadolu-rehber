@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Kastamonu Castle", "description": "Kastamonu Castle guide: history of the Komnenos fortress, the legend of Moni, bastions, cisterns, Bayrakli Sultan tomb, the best city viewpoint and visiting notes.", "url": "https://anatoliaguides.com/en/kastamonu-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kastamonu1.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Kastamonu", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.38, "longitude": 33.78}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who built Kastamonu Castle?", "acceptedAnswer": {"@type": "Answer", "text": "The castle is associated with the Byzantine Komnenos dynasty. Sources date its construction either to the 10th century (the commander Manuel Erotikos Komnenos) or to the 12th century; the exact date is disputed."}}, {"@type": "Question", "name": "Where does the name Kastamonu come from?", "acceptedAnswer": {"@type": "Answer", "text": "The scholarly origin is Kastra Komnenon, 'the castle of the Komnenoi'. Folk tradition says it comes from the cry 'Kastın ne idi Moni'ye'."}}, {"@type": "Question", "name": "How much is the entrance fee to Kastamonu Castle?", "acceptedAnswer": {"@type": "Answer", "text": "We could not find a reliable official fee, so we do not give a figure. Please check with Kastamonu Municipality or the Provincial Directorate of Culture and Tourism."}}, {"@type": "Question", "name": "How far is the castle from the city centre?", "acceptedAnswer": {"@type": "Answer", "text": "It is about 1 km from Republic Square, roughly a 15-minute walk. The road is uphill and you can also take a taxi."}}, {"@type": "Question", "name": "What can you see at the castle?", "acceptedAnswer": {"@type": "Answer", "text": "The inner castle and bastions, cisterns, a dungeon and escape tunnels, the Bayraklı Sultan Tomb and viewpoints over the city. Access to some parts may change over time."}}, {"@type": "Question", "name": "Was the castle damaged by an earthquake?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Part of it collapsed in the Tosya–Ladik earthquake of 27 November 1943, and rock falling from the hill damaged the town. In recent years the rock faces have been reinforced with steel nets and barriers."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">CASTLE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The fortress that named the city</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">The castle sits on top of a single rock mass west of Kastamonu. At about 120 metres above the town, the position was valuable for defence and is today the best viewpoint in the city. Sources link the fortress to the Byzantine Komnenos dynasty, but they do not agree on a date: some date its construction to the 10th century under the commander Manuel Erotikos Komnenos, others to the 12th. The city&#39;s name comes from the same dynasty, as &#39;Kastra Komnenon&#39; turned into Kastamoni and finally Kastamonu.</p>
-        <p class="text-slateink leading-relaxed ">The castle kept changing hands after the Byzantines. Sources describe the city passing to the Danishmendids in the 12th century and then coming under the Çobanoğulları principality, founded by Hüsameddin Çoban, a frontier lord of the Anatolian Seljuks. In the early 14th century the Candarids took the region and made Kastamonu their capital; the inner castle was repaired under them. When Sultan Mehmed II ended the Candarid principality in 1461, the castle passed to the Ottomans.</p>
-        <p class="text-slateink leading-relaxed ">The outer walls were lost over time; sources date their demolition to the late 18th century, so what stands today is mainly the inner castle. In the Tosya–Ladik earthquake of 27 November 1943 part of the castle collapsed, and rock falling from the hill caused casualties and damage in the town. The municipality&#39;s restoration reopened the castle to visitors in 2005, and in recent years the rock faces have been secured with steel nets and barriers.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">The castle sits on top of a single rock mass west of Kastamonu. At about 120 metres above the town, the position was valuable for defence and is today the best viewpoint in the city. Sources link the fortress to the Byzantine Komnenos dynasty, but they do not agree on a date: some date its construction to the 10th century under the commander Manuel Erotikos Komnenos, others to the 12th. The city&#39;s name comes from the same dynasty, as &#39;Kastra Komnenon&#39; turned into Kastamoni and finally Kastamonu.</p>
+        <p class="text-slateink leading-relaxed  ">The castle kept changing hands after the Byzantines. Sources describe the city passing to the Danishmendids in the 12th century and then coming under the Çobanoğulları principality, founded by Hüsameddin Çoban, a frontier lord of the Anatolian Seljuks. In the early 14th century the Candarids took the region and made Kastamonu their capital; the inner castle was repaired under them. When Sultan Mehmed II ended the Candarid principality in 1461, the castle passed to the Ottomans.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The outer walls were lost over time; sources date their demolition to the late 18th century, so what stands today is mainly the inner castle. In the Tosya–Ladik earthquake of 27 November 1943 part of the castle collapsed, and rock falling from the hill caused casualties and damage in the town. The municipality&#39;s restoration reopened the castle to visitors in 2005, and in recent years the rock faces have been secured with steel nets and barriers.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="beylik" class="filter-btn">Turkish Principalities</button><button type="button" data-val="ottoman" class="filter-btn">Ottoman</button><button type="button" data-val="republic" class="filter-btn">Republic</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="byzantine" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">10th–12th century</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Kastra Komnenon</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="fort" class="filter-btn">Fortifications</button><button type="button" data-val="legend" class="filter-btn">Legend &amp; Memory</button><button type="button" data-val="view" class="filter-btn">Viewpoint</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ickale" data-group="fort" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -361,6 +379,8 @@
           <a href="#m-manzara" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (5)</button>
+      </div>
     </div>
   </section>
 
@@ -372,7 +392,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">From the castle of the Komnenoi to Kastamonu</h2>
         <p class="text-stone-300 leading-relaxed">The name of Kastamonu has two layers, both rooted in this castle. The historians&#39; explanation is simple: the fortress of the Komnenos dynasty was called &#39;Kastra Komnenon&#39;, the name became Kastamoni and finally Kastamonu.</p><p class="text-stone-300 leading-relaxed">The people&#39;s version is far more dramatic. Moni, the daughter of the Byzantine governor, hands the gate keys to a Turkish commander and is thrown from the tower by her father; the cry &#39;Kastın ne idi Moni&#39;ye&#39; is said to have given the city its name. The two accounts do not cancel each other out: one rests on documents, the other on memory.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Kastra Komnenon</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The city&#39;s name goes back to &#39;the castle of the Komnenoi&#39;, after the Byzantine Komnenos dynasty.</p>
@@ -392,11 +412,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Key to the Black Sea</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Of Kastamonu Castle people say: &#39;Whoever tries to take this castle either loses his mind or turns back.&#39; According to the tale, the castle was never taken in the Byzantine period.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Legend has it that the castle&#39;s well was connected to the sea; the water was not sweet but it was drinkable, so sieges never succeeded. The path up to the castle is still narrow and steep, and no one could approach unless the sentry fell asleep.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">A second legend explains the city&#39;s name: Moni, the daughter of the Byzantine governor, hands the keys of the castle gate to a Turkish commander. When her father realises, he throws her from the tower, and the place where she fell is known as Kırk Kızlar.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Of Kastamonu Castle people say: &#39;Whoever tries to take this castle either loses his mind or turns back.&#39; According to the tale, the castle was never taken in the Byzantine period.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Legend has it that the castle&#39;s well was connected to the sea; the water was not sweet but it was drinkable, so sieges never succeeded. The path up to the castle is still narrow and steep, and no one could approach unless the sentry fell asleep.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">A second legend explains the city&#39;s name: Moni, the daughter of the Byzantine governor, hands the keys of the castle gate to a Turkish commander. When her father realises, he throws her from the tower, and the place where she fell is known as Kırk Kızlar.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Şeyh Şaban-ı Veli</h3>
@@ -413,7 +434,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Official tourism texts, an encyclopaedia entry and online publications on Kastamonu Castle; most are in Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://kastamonu.ktb.gov.tr/Eklenti/112738,kastamonu-e-brosurpdf.pdf?0" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kastamonu E-Broşür</h3>
@@ -524,10 +545,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Republic Square</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~15 min on foot</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kastamonu Airport</td><td class="px-5 py-2.5 text-slateink">~12.5 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Taşköprü (Pompeiopolis)</td><td class="px-5 py-2.5 text-slateink">~42 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kastamonu Archaeology Museum</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~15 min on foot</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Castle + Old Town</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Climb to the castle first for the panorama, then wander between Republic Square, the clock tower and the historic mansions. In the afternoon go down to Nasrullah Bridge and its surroundings.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Castle + Taşköprü</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the castle in the morning and head to Pompeiopolis and the rock tombs at Taşköprü in the afternoon. The two stops combine easily in a day.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">You can walk or take a taxi from the city centre to the castle; drivers know the Kale Yolu. The airport is about 12.5 km from the city centre.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Try the evening light for photographs; in winter the snow-covered castle silhouette is also worth seeing. There are many steps, so wear comfortable shoes.</p></div>
         </div>
@@ -612,6 +633,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +644,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

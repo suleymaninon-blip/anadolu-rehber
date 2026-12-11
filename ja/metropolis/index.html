@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "メトロポリス", "description": "イズミル近郊メトロポリスの見学ガイド。ペルガモン時代の劇場、評議会場、ローマ浴場、モザイクの家。入場無料、開館時間、イズミルからのアクセス。", "url": "https://anatoliaguides.com/ja/metropolis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.125, "longitude": 27.3225}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市メトロポリスはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "イズミル県トルバル郡、イェニキョイ村とエズベイ村の間の丘にあります。イズミル中心部から約45km、トルバル中心部から約5kmです。"}}, {"@type": "Question", "name": "メトロポリスに入場料はかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省の博物館ポータルによると、すべての区分で入場無料です。訪問前にturkishmuseums.comで最新の情報をご確認ください。"}}, {"@type": "Question", "name": "メトロポリスでは何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "大理石の古代劇場、評議会場のテラスとストア、アクロポリスの城壁、大規模な下の浴場・パライストラ複合施設、劇場脇のモザイクの家を見ることができます。"}}, {"@type": "Question", "name": "メトロポリスという名前はどういう意味ですか。", "acceptedAnswer": {"@type": "Answer", "text": "「母神の都市」という意味です。この都市は母神メテル・ガッレシアと結びつけられており、トルバルという名もメトロポリスに由来します。"}}, {"@type": "Question", "name": "メトロポリスの見学にはどのくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "主な区域は1時間半から2時間ほどで見られます。エフェソスやイズミル考古学博物館と組み合わせれば、半日から1日のプランになります。"}}, {"@type": "Question", "name": "メトロポリスでは今も発掘が行われていますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。組織的な発掘は1989年に始まり、2007年からセルダル・アイベキが指揮しています。文化観光省の許可とサバンジュ財団の支援のもと、作業は一年を通じて続いています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">丘の上から谷へ広がったイオニアの都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">メトロポリスの物語は、都市が成立する前から始まります。アクロポリスのあるバデムゲディー丘には、新石器時代にさかのぼる居住の痕跡があります。この丘は、後期青銅器時代のヒッタイト文書に見えるプランダと同一視されており、紀元前14〜12世紀のミケーネ式土器も出土しています。アクロポリスでの生活は紀元前7世紀半ばから確認でき、紀元前3世紀には丘が堅固な城壁で囲まれ、計画都市となりました。</p>
-        <p class="text-slateink leading-relaxed ">紀元前2世紀には、ペルガモン王国の支援で都市が豊かになり、劇場、ストア、評議会場などの公共建築が整いました。都市はペルガモン、次いでローマの側に立ち、アウグストゥスとティベリウスの時代にも発展を続けます。紀元後17年の地震のあとは修復が行われ、新たな公共建築も加わりました。古代の地理学者は、メトロポリスをエフェソスからスミュルナへ向かう街道上、エフェソスから120スタディオンの地点に位置づけています。</p>
-        <p class="text-slateink leading-relaxed ">紀元後3世紀の地震や襲撃のあと、建築の規模は縮小しましたが、6世紀には司教座が置かれ、ビザンツ時代の教会がその役割を果たしていたと考えられます。戦乱や経済的な困難で都市は衰え、14世紀にアイドゥン侯国の支配下に入ってからも往時の重要性を取り戻すことはなく、集落はトルバルへ移りました。トルバルという名は、メトロポリスが変化した形です。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">メトロポリスの物語は、都市が成立する前から始まります。アクロポリスのあるバデムゲディー丘には、新石器時代にさかのぼる居住の痕跡があります。この丘は、後期青銅器時代のヒッタイト文書に見えるプランダと同一視されており、紀元前14〜12世紀のミケーネ式土器も出土しています。アクロポリスでの生活は紀元前7世紀半ばから確認でき、紀元前3世紀には丘が堅固な城壁で囲まれ、計画都市となりました。</p>
+        <p class="text-slateink leading-relaxed  ">紀元前2世紀には、ペルガモン王国の支援で都市が豊かになり、劇場、ストア、評議会場などの公共建築が整いました。都市はペルガモン、次いでローマの側に立ち、アウグストゥスとティベリウスの時代にも発展を続けます。紀元後17年の地震のあとは修復が行われ、新たな公共建築も加わりました。古代の地理学者は、メトロポリスをエフェソスからスミュルナへ向かう街道上、エフェソスから120スタディオンの地点に位置づけています。</p>
+        <p class="text-slateink leading-relaxed  m-ek">紀元後3世紀の地震や襲撃のあと、建築の規模は縮小しましたが、6世紀には司教座が置かれ、ビザンツ時代の教会がその役割を果たしていたと考えられます。戦乱や経済的な困難で都市は衰え、14世紀にアイドゥン侯国の支配下に入ってからも往時の重要性を取り戻すことはなく、集落はトルバルへ移りました。トルバルという名は、メトロポリスが変化した形です。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="early" class="filter-btn">初期</button><button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="late" class="filter-btn">古代末期・ビザンツ時代</button><button type="button" data-val="modern" class="filter-btn">発掘調査</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">新石器時代〜紀元前7世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">バデムゲディー丘からアクロポリスへ</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="civic" class="filter-btn">公共建築</button><button type="button" data-val="life" class="filter-btn">娯楽と日常生活</button><button type="button" data-val="defence" class="filter-btn">防御と聖域</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="life" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=1920" data-cap="古代劇場" aria-label="写真を拡大: 古代劇場"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amph_theatre_Metropolis.JPG?width=800" alt="古代劇場" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           <a href="#m-akropolis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">カタパルトを備えたアクロポリス：守りを固めたイオニアの都市</h2>
         <p class="text-stone-300 leading-relaxed">小さなイオニアの都市であるメトロポリスは、自らの防衛にも気を配っていました。アイベキとドライヤーが2011年に発表した論文によると、ヘレニズム後期からローマ時代にかけて、この都市にはカタパルトの武器庫と石弾の貯蔵庫があり、「自衛する都市」でした。この点で、劇場や浴場で知られる平和なイオニアの都市とは一線を画しています。</p><p class="text-stone-300 leading-relaxed">防衛の伝統は聖域にも及びます。ヘレニズム時代のアクロポリスにあるアレス神殿は、この神に捧げられた確認済みの神殿二つのうちの一つとされています。新たな作業では、アクロポリスを見学者向けに整備し、東門を修復し、見学ルートに展望所を加えることを目指しています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">カタパルトの武器庫</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">アクロポリスで見つかった石弾は、ヘレニズム後期からローマ時代にかけての都市の防衛体制を示しています。</p>
@@ -402,7 +422,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">隠れた古代都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">メトロポリスを訪れる人は、たいてい驚きます。これほど大きな都市が、なぜこれほど知られていないのか分からないからです。イズミルからわずか40キロほどなのに、別の時間が流れているように感じられます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">土地の言い伝えでは、この都市のある店には「最高のワインはここで売っています」と書かれた看板が出ていたそうです。2000年前の広告看板です。実際、この都市はワインで名高い地域にありました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">民間の伝承では、都市の地下にはトンネルが張りめぐらされているといいます。地震が起きると、トンネルが音を吸い込んで都市を守ると言われています。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">メトロポリスを訪れる人は、たいてい驚きます。これほど大きな都市が、なぜこれほど知られていないのか分からないからです。イズミルからわずか40キロほどなのに、別の時間が流れているように感じられます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">土地の言い伝えでは、この都市のある店には「最高のワインはここで売っています」と書かれた看板が出ていたそうです。2000年前の広告看板です。実際、この都市はワインで名高い地域にありました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">民間の伝承では、都市の地下にはトンネルが張りめぐらされているといいます。地震が起きると、トンネルが音を吸い込んで都市を守ると言われています。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       
     </div>
@@ -413,7 +434,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">発掘調査チームによる論文2本、古代の史料1点、文化観光省の見学情報です。刊行物の多くはトルコ語またはドイツ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/1297123" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">都市の歴史</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Metropolis&#39;te Bulunan Mezarlar ve Kentin Nekropolis Lokalizasyonu Üzerine Düşünceler</h3>
@@ -524,10 +545,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">トルバル中心部</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル中心部（コナック）</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">約45分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">セルチュク／エフェソス</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">メトロポリス＋イズミル考古学博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まず現地で劇場と浴場を見学し、そのあとイズミル考古学博物館でグリフォンの貴賓席の実物を見ます。この順序なら、都市の出土品を現地と博物館の両方で見ることができます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">メトロポリス＋エフェソス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">メトロポリスは、古代にスミュルナとエフェソスを結んでいた街道沿いにあります。午前にメトロポリス、午後にセルチュクのエフェソスを訪れれば、その古い街道を逆にたどることができます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">イズミルからトルバルへは、バス、ドルムシュ、近郊列車で行けます。トルバルからイェニキョイ方面へはタクシーか自家用車が必要です。最新の路線情報は各運行会社にお問い合わせください。車で行くのが最も快適です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は日陰が少ないため、早めに到着し、水と帽子を持参してください。古代の石の表面は滑りやすいので、グリップの良い靴をおすすめします。</p></div>
         </div>
@@ -612,6 +633,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +644,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

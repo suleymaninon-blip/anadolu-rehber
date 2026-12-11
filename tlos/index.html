@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Tlos", "description": "Seydikemer'deki Tlos: Likya'nın en eski kentlerinden, Bellerophon Mezarı, stadyumu, tiyatrosu ve Osmanlı kalesiyle. Tarihçe, ücret, saatler ve ulaşım.", "url": "https://anatoliaguides.com/tlos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_ruins_Turkey.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.55, "longitude": 29.45}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Tlos'un giriş ücreti ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "Türkiye Müzeleri sayfasına göre yabancı ziyaretçiler için 3 €, T.C. vatandaşı yetişkinler için 200 TL'dir. Çocuklar, 65 yaş üstü T.C. vatandaşları ve ilgili bölüm öğrencileri ücretsiz girer. Fiyatlar değişebildiği için gitmeden resmî sayfaya bakın."}}, {"@type": "Question", "name": "Bellerophon Mezarı gerçekten kahramanın mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Mezar, girişindeki kanatlı atlı kabartma yüzünden bu adla anılır. Yazıt mezarın sahipleri olarak Hrixttibili ve eşini belirtir. MÖ 5. yüzyılın ilk yarısına tarihlenir."}}, {"@type": "Question", "name": "Tlos ne kadar sürede gezilir?", "acceptedAnswer": {"@type": "Answer", "text": "Tiyatro, stadyum ve Roma kent merkezi için yaklaşık bir saat, akropol ve mezarlar için bir saat daha ayırın. Fotoğraf ve manzara için süre uzayabilir."}}, {"@type": "Question", "name": "Akropole çıkmak zor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Yukarı çıkış aşınmış basamaklardan ve dik patikalardan geçer; orta zorlukta bir yürüyüştür. Tekerlekli sandalye ve bebek arabası için elverişli değildir."}}, {"@type": "Question", "name": "Tlos'ta tiyatro ziyarete açık mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Tiyatro, orijinal parçalarıyla onarıldı ve 2026'da güneş enerjisiyle aydınlatma sistemi kuruldu. Kazı ve onarım sürdüğü için bazı alanlar zaman zaman kapatılabilir."}}, {"@type": "Question", "name": "Ne zaman gitmek en iyisi?", "acceptedAnswer": {"@type": "Answer", "text": "İlkbahar ve sonbahar en keyiflisidir. Yazın akropolde gölge az olduğundan sabahın erken ya da akşamüstü saatlerini seçin."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Akdağlar&#39;ın yamacında bir başkent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Tlos, Likçe yazıtlarda Tlawa, Hitit metinlerinde ise Dalawa olarak anılır; yani adı, Likya adı bile henüz yerleşmeden yazılı kayıtlara girmiş bir kenttir. Kazılar yerleşmenin daha da eskiye gittiğini gösteriyor: stadyum alanındaki araştırmalarda Orta Kalkolitik Çağ&#39;a, yani MÖ 5. binyılın başına tarihlenen buluntular ortaya çıktı. Yaklaşık 4.000 yılı aşan bu süreklilik, Tlos&#39;u bölgenin en uzun yaşayan kentlerinden biri yapar.</p>
-        <p class="text-slateink leading-relaxed ">Kent, Xanthos Vadisi&#39;nin kuzey ucunda, kıyı ile iç bölgeleri bağlayan yolların kavşağında kuruldu. Strabon&#39;a göre MÖ 100 dolaylarında Tlos, Likya Birliği&#39;nin üç oy hakkı olan altı büyük kentinden biriydi. Roma döneminde kentin merkezi akropolden aşağıdaki düzlüğe kaydı; tiyatro genişletildi, stadyum, hamamlar ve agora çevresinde yeni bir kent dokusu kuruldu.</p>
-        <p class="text-slateink leading-relaxed ">Tlos hiçbir zaman tümüyle terk edilmedi. Hıristiyanlık döneminde piskoposluk merkeziydi; Osmanlı döneminde ise akropolün tepesindeki eski surların üzerine yerel derebeyi Kanlı Ali Ağa&#39;nın kalesi yapıldı. Bugün kentte tarihin her katmanı aynı yamaçta üst üste görülür.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Tlos, Likçe yazıtlarda Tlawa, Hitit metinlerinde ise Dalawa olarak anılır; yani adı, Likya adı bile henüz yerleşmeden yazılı kayıtlara girmiş bir kenttir. Kazılar yerleşmenin daha da eskiye gittiğini gösteriyor: stadyum alanındaki araştırmalarda Orta Kalkolitik Çağ&#39;a, yani MÖ 5. binyılın başına tarihlenen buluntular ortaya çıktı. Yaklaşık 4.000 yılı aşan bu süreklilik, Tlos&#39;u bölgenin en uzun yaşayan kentlerinden biri yapar.</p>
+        <p class="text-slateink leading-relaxed  ">Kent, Xanthos Vadisi&#39;nin kuzey ucunda, kıyı ile iç bölgeleri bağlayan yolların kavşağında kuruldu. Strabon&#39;a göre MÖ 100 dolaylarında Tlos, Likya Birliği&#39;nin üç oy hakkı olan altı büyük kentinden biriydi. Roma döneminde kentin merkezi akropolden aşağıdaki düzlüğe kaydı; tiyatro genişletildi, stadyum, hamamlar ve agora çevresinde yeni bir kent dokusu kuruldu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Tlos hiçbir zaman tümüyle terk edilmedi. Hıristiyanlık döneminde piskoposluk merkeziydi; Osmanlı döneminde ise akropolün tepesindeki eski surların üzerine yerel derebeyi Kanlı Ali Ağa&#39;nın kalesi yapıldı. Bugün kentte tarihin her katmanı aynı yamaçta üst üste görülür.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Erken Dönem &amp; Likya</button><button type="button" data-val="roman" class="filter-btn">Hellenistik &amp; Roma</button><button type="button" data-val="late" class="filter-btn">Bizans &amp; Sonrası</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 5. binyıl başı</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">İlk yerleşmeler</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="tomb" class="filter-btn">Mezarlar &amp; Akropol</button><button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bellerophon-mezari" data-group="tomb" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_Bellerophon_grave_5615.jpg?width=1920" data-cap="Bellerophon Mezarı" aria-label="Fotoğrafı büyüt: Bellerophon Mezarı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tlos_Bellerophon_grave_5615.jpg?width=800" alt="Bellerophon Mezarı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           <a href="#m-tiyatro-stadyum" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Bellerophon ve Pegasos&#39;un kenti</h2>
         <p class="text-stone-300 leading-relaxed">Yunan söylencesinde Likya kralı Iobates&#39;in sınavından geçen kahraman Bellerophon, kanatlı at Pegasos&#39;la ateş soluyan Khimaira&#39;yı öldürür. Tlos&#39;ta bu hikâye yalnızca bir anlatı değil, kentin kimliğidir: kent halkı kendilerini Bellerophon, Iobates ve Sarpedon adlı demlere ayırmıştı.</p><p class="text-stone-300 leading-relaxed">Akropolün yamacındaki tapınak cepheli kaya mezarının girişinde bu söylence taşa işlenmiştir. Kabartma bitirilmemiş, kaya yer yer pürüzlü bırakılmıştır; ama atlı figürün hareketi hâlâ okunur.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Taşa işlenmiş efsane</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Mezarın ön odasındaki kabartmada Bellerophon, Pegasos&#39;a binmiş ve Khimaira&#39;yla savaşırken gösterilir.</p>
@@ -401,7 +421,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Bellerophon&#39;un Yurdu</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Efsaneler Tlos&#39;u Bellerophon&#39;a bağlar. Kanatlı at Pegasos&#39;a binen bu kahraman, ateş püskürten Khimaira canavarını öldürdü. Sonra Olympos&#39;a tırmanmaya kalkıştı. Anlatıya göre Zeus bir at sineği gönderip Pegasos&#39;u çıldırttı ve Bellerophon yere düştü.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Yıllarca sakat ve kör bir hâlde dolaştı. Likya&#39;ya döndüğü ve izinin burada kaldığı anlatılır; bugün Tlos&#39;ta gösterilen kaya mezarı ise kahramanın değil, Pegasos&#39;lu bir kabartma taşıyan başka birinin mezarıdır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Tlos&#39;un en güzel yanı, Roma stadyumunun, Likya mezarlarının ve Osmanlı kalesinin aynı yamaçta iç içe durmasıdır: tarih burada katmanlaşmayı bırakıp birleşmiş gibidir.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Efsaneler Tlos&#39;u Bellerophon&#39;a bağlar. Kanatlı at Pegasos&#39;a binen bu kahraman, ateş püskürten Khimaira canavarını öldürdü. Sonra Olympos&#39;a tırmanmaya kalkıştı. Anlatıya göre Zeus bir at sineği gönderip Pegasos&#39;u çıldırttı ve Bellerophon yere düştü.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Yıllarca sakat ve kör bir hâlde dolaştı. Likya&#39;ya döndüğü ve izinin burada kaldığı anlatılır; bugün Tlos&#39;ta gösterilen kaya mezarı ise kahramanın değil, Pegasos&#39;lu bir kabartma taşıyan başka birinin mezarıdır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Tlos&#39;un en güzel yanı, Roma stadyumunun, Likya mezarlarının ve Osmanlı kalesinin aynı yamaçta iç içe durmasıdır: tarih burada katmanlaşmayı bırakıp birleşmiş gibidir.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -412,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Tlos üzerine kazı raporlarından, akademik makalelerden ve resmî kayıtlardan bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://avesis.akdeniz.edu.tr/yayin/11987421-32f0-4751-8310-c3d1223a837c/excavations-at-the-ancient-city-of-tlos-2005-2017" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kazı Raporu</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Excavations at the Ancient City of Tlos (2005–2017)</h3>
@@ -523,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Seydikemer (Kemer)</td><td class="px-5 py-2.5 text-slateink">~17 km</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye (merkez)</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Saklıkent Kanyonu</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Pınara</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Havalimanı</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 10 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Tlos + Saklıkent Kanyonu</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah serinliğinde Tlos&#39;un akropolünü gezin, öğleden sonra Saklıkent&#39;in soğuk sularında yürüyüş yapın. İkisi birbirine çok yakındır.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Tlos + Pınara + Xanthos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Xanthos Vadisi&#39;nin kuzeyinden güneyine uzanan bir Likya günü: Tlos&#39;un kale ve mezarları, Pınara&#39;nın kaya mezarları, akşama doğru Xanthos.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Fethiye&#39;den Seydikemer ve Yaka yönüne dolmuş vardır, ancak ören yerine kadar düzenli toplu taşıma beklemeyin; en rahat ulaşım kendi aracınız ya da Fethiye çıkışlı turlardır. Otoparkta küçük bir park alanı bulunur.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Akropole çıkan merdivenler aşınmış ve diktir; sağlam ayakkabı giyin. Gölge çok azdır, yazın erken saatleri seçin. Kazılar sürdüğü için bazı bölümler dönem dönem kapalı olabilir.</p></div>
         </div>
@@ -611,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -618,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

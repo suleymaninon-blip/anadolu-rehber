@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Afrodisyas", "description": "Afrodisyas rehberi: Tetrapylon, Sebasteion kabartmaları, stadyum ve Afrodit Tapınağı; heykeltıraşlar kentinin tarihi, güncel giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/afrodisyas/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/APHRODISIAS_Ancient_City_-_The_monumental_gateway_or_tetrapylon.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.7086, "longitude": 28.7228}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Afrodisyas nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Aydın'ın Karacasu ilçesine bağlı Geyre Mahallesi'ndedir. Karacasu'ya yaklaşık 15, Pamukkale'ye yaklaşık 1 saat 45 dakikalık yoldadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "T.C. vatandaşları MüzeKart ile girebilir; 18 yaş altı ve 65 yaş üstü T.C. vatandaşları ücretsizdir. Yabancı ziyaretçiler için bilet 12 €'dur (1 Nisan 2027'den itibaren 13 €) ve müzeyi de kapsar."}}, {"@type": "Question", "name": "Afrodisyas'ı gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Ören yerinin halka rotası için 2–3 saat, müze için ayrıca yaklaşık 1 saat ayırmak gerekir. Yarım gün rahat bir ziyaret için yeterlidir."}}, {"@type": "Question", "name": "Afrodisyas neden heykelleriyle ünlü?", "acceptedAnswer": {"@type": "Answer", "text": "Kentin hemen yakınındaki mermer ocakları yüzyıllar boyunca usta heykeltıraşların yetişmesini sağladı. Afrodisyaslı ustaların eserleri Roma'ya kadar ulaştı; kazılardan çıkan zengin heykel koleksiyonu bugün müzede sergileniyor."}}, {"@type": "Question", "name": "Kenan Erim kimdir?", "acceptedAnswer": {"@type": "Answer", "text": "Afrodisyas'ta 1961'de sistemli kazıları başlatan ve 1990'daki ölümüne kadar yöneten Türk arkeologdur. Mezarı, yeniden ayağa kaldırılmasına önderlik ettiği Tetrapylon'un yanındadır."}}, {"@type": "Question", "name": "Toplu taşımayla gidilebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Mümkün ama zahmetlidir: Aydın ya da Nazilli'den Karacasu'ya otobüsle, oradan taksi ya da dolmuşla Geyre'ye ulaşılır. Özel araç ya da günübirlik turlar çok daha pratiktir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Tanrıçanın ve mermerin kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Afrodisyas&#39;ın iki büyük talihi vardı: tanrıçası ve taşı. Kentin kalbinde, yerel bir Anadolu bereket tanrıçasıyla Yunan Afrodit&#39;ini birleştiren, başka hiçbir yerde benzeri olmayan bir kült heykeline sahip kutsal alan yükseliyordu. Kentin yalnızca iki-üç kilometre kuzeydoğusundaki ocaklardan ise saf beyaz ve gri mermer çıkıyordu; bu yakınlık Afrodisyas&#39;ı birkaç yüzyıl boyunca imparatorluğun en aranan heykeltıraşlarının yurdu yaptı.</p>
-        <p class="text-slateink leading-relaxed ">Kent, Karia bölgesinin iç kesiminde, MÖ 2. yüzyılda Afrodit kutsal alanının çevresinde düzenli bir planla kuruldu. Asıl yükselişi Roma iç savaşları sırasında geldi: Afrodisyas, MÖ 40&#39;ta Anadolu&#39;yu yağmalayan Labienus&#39;a karşı direndi ve ödülünü Octavianus&#39;tan aldı. Octavianus&#39;un azatlısı olan Afrodisyaslı Gaius Iulius Zoilos&#39;un desteğiyle kent vergi muafiyeti ve özerklik kazandı; Zoilos&#39;un cömertliği tapınağı, tiyatroyu ve kent merkezini yeniden biçimlendirdi.</p>
-        <p class="text-slateink leading-relaxed ">Roma barışı içinde Afrodisyas&#39;ın atölyelerinden çıkan heykeller Roma&#39;ya kadar ulaştı; kent aynı zamanda felsefe okullarıyla da tanınıyordu. 5. yüzyılın sonuna kadar pagan kültürün güçlü bir merkezi olarak kalan Afrodisyas&#39;ta tapınak MS 500 dolayında kiliseye çevrildi, kentin adı da &#39;Haç Kenti&#39; anlamına gelen Stauropolis oldu. 7. yüzyıl başındaki deprem refahını sona erdirdi; harabelerin üzerinde yüzyıllarca yaşayan Geyre köyü ise sonradan kazılar için bugünkü yerine taşındı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Afrodisyas&#39;ın iki büyük talihi vardı: tanrıçası ve taşı. Kentin kalbinde, yerel bir Anadolu bereket tanrıçasıyla Yunan Afrodit&#39;ini birleştiren, başka hiçbir yerde benzeri olmayan bir kült heykeline sahip kutsal alan yükseliyordu. Kentin yalnızca iki-üç kilometre kuzeydoğusundaki ocaklardan ise saf beyaz ve gri mermer çıkıyordu; bu yakınlık Afrodisyas&#39;ı birkaç yüzyıl boyunca imparatorluğun en aranan heykeltıraşlarının yurdu yaptı.</p>
+        <p class="text-slateink leading-relaxed  ">Kent, Karia bölgesinin iç kesiminde, MÖ 2. yüzyılda Afrodit kutsal alanının çevresinde düzenli bir planla kuruldu. Asıl yükselişi Roma iç savaşları sırasında geldi: Afrodisyas, MÖ 40&#39;ta Anadolu&#39;yu yağmalayan Labienus&#39;a karşı direndi ve ödülünü Octavianus&#39;tan aldı. Octavianus&#39;un azatlısı olan Afrodisyaslı Gaius Iulius Zoilos&#39;un desteğiyle kent vergi muafiyeti ve özerklik kazandı; Zoilos&#39;un cömertliği tapınağı, tiyatroyu ve kent merkezini yeniden biçimlendirdi.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Roma barışı içinde Afrodisyas&#39;ın atölyelerinden çıkan heykeller Roma&#39;ya kadar ulaştı; kent aynı zamanda felsefe okullarıyla da tanınıyordu. 5. yüzyılın sonuna kadar pagan kültürün güçlü bir merkezi olarak kalan Afrodisyas&#39;ta tapınak MS 500 dolayında kiliseye çevrildi, kentin adı da &#39;Haç Kenti&#39; anlamına gelen Stauropolis oldu. 7. yüzyıl başındaki deprem refahını sona erdirdi; harabelerin üzerinde yüzyıllarca yaşayan Geyre köyü ise sonradan kazılar için bugünkü yerine taşındı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Tarihöncesi &amp; Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="late" class="filter-btn">Geç Antik Çağ</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Geç Kalkolitik – MÖ 3. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Höyükler ve kutsal alan</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="spectacle" class="filter-btn">Gösteri</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tetrapylon" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Aphrodisias_Tetrapylon_4593.jpg?width=1920" data-cap="Tetrapylon" aria-label="Fotoğrafı büyüt: Tetrapylon"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aphrodisias_Tetrapylon_4593.jpg?width=800" alt="Tetrapylon" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Mermerin efendileri: Afrodisyas heykeltıraşları</h2>
         <p class="text-stone-300 leading-relaxed">Afrodisyas&#39;ı benzersiz kılan, mermer ocaklarının kentin kapısında olmasıydı. Kuşaktan kuşağa ustalaşan heykeltıraşlar MS 1. yüzyıldan 5. yüzyıla kadar imparatorluğun sanat piyasasında başrol oynadı; Roma&#39;da ve başka kentlerde Afrodisyaslı ustaların imzasını taşıyan eserler bulunmuştur. Kentin kendisi de bu ustalığın açık hava sergisine dönüştü.</p><p class="text-stone-300 leading-relaxed">Kazılarda ortaya çıkan heykel, kabartma ve portre sayısı o kadar fazladır ki Afrodisyas bugün Roma heykel sanatının en önemli başvuru kaynaklarından biridir. Müzede ve ören yerinde, yarım bırakılmış eserlerden imparator portrelerine kadar bir heykel atölyesinin bütün aşamaları izlenebilir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Mermer ocakları</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Kentin 2–3 km kuzeydoğusundaki ocaklar UNESCO alanının ikinci bileşenidir; buradan çıkan beyaz ve gri mermer, heykellerin hem malzemesi hem de ününün kaynağıydı.</p>
@@ -423,11 +443,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Afrodit&#39;in Kenti</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anlatılana göre güzellik tanrıçası Afrodit, Anadolu&#39;yu baştan başa dolaştıktan sonra Babadağ&#39;ın eteğindeki bu verimli ovayı gördü ve &#39;İşte benim kentim bu olsun&#39; dedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Afrodisyas&#39;ın en büyük hazinesi, tapınağında duran tanrıçanın heykeliydi. Önü kabartmalarla bezeli, sütun gibi dik duran bu kült heykeli başka hiçbir kentte görülmeyen bir Afrodit&#39;ti; kopyaları uzak diyarlara kadar yayıldı ve hacılar onu görmek için yollara düştü.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Afrodisyas&#39;ın heykeltıraşları zamanla dünyanın en iyileri arasına girdi. Bir kentin tamamı sanata adanmıştı; taş yontmak burada ibadet kadar kutsaldı.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anlatılana göre güzellik tanrıçası Afrodit, Anadolu&#39;yu baştan başa dolaştıktan sonra Babadağ&#39;ın eteğindeki bu verimli ovayı gördü ve &#39;İşte benim kentim bu olsun&#39; dedi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Afrodisyas&#39;ın en büyük hazinesi, tapınağında duran tanrıçanın heykeliydi. Önü kabartmalarla bezeli, sütun gibi dik duran bu kült heykeli başka hiçbir kentte görülmeyen bir Afrodit&#39;ti; kopyaları uzak diyarlara kadar yayıldı ve hacılar onu görmek için yollara düştü.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Afrodisyas&#39;ın heykeltıraşları zamanla dünyanın en iyileri arasına girdi. Bir kentin tamamı sanata adanmıştı; taş yontmak burada ibadet kadar kutsaldı.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_aleksandros_af_ccmzk0" alt="Aleksandros Afrodisyaslı" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Aleksandros Afrodisyaslı</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Afrodisyas üzerine resmî kayıtlar, kazı yayınları ve yazıt derlemelerinden bir seçki; yayınların çoğu İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1519" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Aphrodisias</h3>
@@ -555,10 +576,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karacasu</td><td class="px-5 py-2.5 text-slateink">~13 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nazilli</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aydın merkez</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Pamukkale</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Denizli Çardak Havalimanı</td><td class="px-5 py-2.5 text-slateink">~150 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Havalimanı</td><td class="px-5 py-2.5 text-slateink">~230 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 45 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Afrodisyas + Pamukkale</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Afrodisyas&#39;ı ve müzesini gezip öğleden sonra Tavas üzerinden Pamukkale&#39;ye geçin. Günü travertenlerde gün batımıyla kapatıp geceyi Pamukkale&#39;de geçirebilirsiniz.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Karia iç bölgesi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Afrodisyas&#39;ı Nysa (Sultanhisar) ve Karacasu&#39;nun geleneksel çömlekçi atölyeleriyle birleştirin. Menderes vadisi boyunca Aydın&#39;a dönerken yol üstündeki Tralleis&#39;e de uğrayabilirsiniz.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Toplu taşımayla ulaşım sınırlıdır: Aydın ya da Nazilli&#39;den Karacasu&#39;ya otobüs, oradan taksi ya da yerel dolmuşla Geyre&#39;ye gidilir. En rahat seçenek özel araç ya da Pamukkale çıkışlı günübirlik turlardır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Halka yürüyüşü saat yönünde yaparak kalabalık gruplardan ayrı kalabilirsiniz; stadyum ile tiyatro arasında gölge azdır, yaz aylarında su ve şapka alın. Müzenin Sebasteion salonunu sona bırakmayın, kapanıştan önce mutlaka görün.</p></div>
         </div>
@@ -643,6 +664,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -650,7 +675,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

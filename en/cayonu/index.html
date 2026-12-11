@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Çayönü", "description": "Çayönü in Ergani, Diyarbakır: round, grill-plan and cell-plan Neolithic houses, the skull building, early copper, excavation history and visit information.", "url": "https://anatoliaguides.com/en/cayonu/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cay%C3%B6n%C3%BC_-_Zellplangeb%C3%A4ude.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Diyarbakır", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.2167, "longitude": 39.7264}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Çayönü?", "acceptedAnswer": {"@type": "Answer", "text": "It is in Diyarbakır's Ergani district, north of Hilar (Sesverenpınar) Village. It is about 6–7 km from the centre of Ergani and about 60–70 km from Diyarbakır city centre."}}, {"@type": "Question", "name": "How old is Çayönü?", "acceptedAnswer": {"@type": "Answer", "text": "The settlement was used through the Pre-Pottery Neolithic from roughly 9500 to 7000 BC, with traces of later periods as well. Phase dates are given differently in the publications, and uncalibrated dates look younger."}}, {"@type": "Question", "name": "What is a grill-plan building?", "acceptedAnswer": {"@type": "Answer", "text": "It is a building type whose foundation consists of parallel stone walls with gaps between them. At Çayönü it shows a triple arrangement of inner court, cellular divisions and grill; its function is explained by damp, flooding or ventilation, and is not settled."}}, {"@type": "Question", "name": "What is the skull building?", "acceptedAnswer": {"@type": "Answer", "text": "It is a rectangular building at Çayönü whose deep inner cells held skulls and bones of about 400–420 individuals. The gathering of bones in this way is interpreted as ancestor veneration or ceremony; the exact function is not known."}}, {"@type": "Question", "name": "Who has excavated at Çayönü?", "acceptedAnswer": {"@type": "Answer", "text": "Excavation began in 1964 with the Joint Istanbul–Chicago Prehistoric Project directed by Halet Çambel and Robert Braidwood, and was continued by Mehmet Özdoğan and Aslı Erim Özdoğan. After the break in 1991 it resumed about ten years ago and is now directed by Savaş Sarıaltun."}}, {"@type": "Question", "name": "Is Çayönü open to visitors?", "acceptedAnswer": {"@type": "Answer", "text": "No official, current visiting hours or fee for Çayönü could be verified. The hours of the Hilar Caves site are published on the Ministry's website; before going to the mound, ask the Diyarbakır Museum Directorate or the provincial culture and tourism directorate about the current situation."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SETTLEMENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The evolution of houses inside a mound</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Çayönü rises in the Ergani plain at the foot of the Taurus, beside the Boğazçay, a tributary of the Tigris. The mound lies about 6–7 km southwest of the centre of Ergani, north of Hilar village, and was noticed in a surface survey in 1963. In 1964 the Joint Istanbul–Chicago Prehistoric Project, directed by Halet Çambel and Robert Braidwood, began excavation, and the universities of Karlsruhe and Rome also took part.</p>
-        <p class="text-slateink leading-relaxed ">What makes Çayönü exceptional is that the village was rebuilt in the same place, layer upon layer, with the house plan changing in each phase. A standard plan was usually applied in one architectural phase and replaced in the next, which creates a record of how one community transformed over a long time. Cultivated wheats (emmer and einkorn) are found from the start, followed by changes involving sheep, goats, cattle and possibly pigs, which places the site at the centre of discussions of domestication.</p>
-        <p class="text-slateink leading-relaxed ">The site still raises new questions. Calibrated dates show the settlement was in use through the Pre-Pottery Neolithic, roughly from 9500 to 7000 BC; there are also Pottery Neolithic and later traces. Phase boundaries differ from source to source, so the dates on this page should be read as approximate.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Çayönü rises in the Ergani plain at the foot of the Taurus, beside the Boğazçay, a tributary of the Tigris. The mound lies about 6–7 km southwest of the centre of Ergani, north of Hilar village, and was noticed in a surface survey in 1963. In 1964 the Joint Istanbul–Chicago Prehistoric Project, directed by Halet Çambel and Robert Braidwood, began excavation, and the universities of Karlsruhe and Rome also took part.</p>
+        <p class="text-slateink leading-relaxed  ">What makes Çayönü exceptional is that the village was rebuilt in the same place, layer upon layer, with the house plan changing in each phase. A standard plan was usually applied in one architectural phase and replaced in the next, which creates a record of how one community transformed over a long time. Cultivated wheats (emmer and einkorn) are found from the start, followed by changes involving sheep, goats, cattle and possibly pigs, which places the site at the centre of discussions of domestication.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The site still raises new questions. Calibrated dates show the settlement was in use through the Pre-Pottery Neolithic, roughly from 9500 to 7000 BC; there are also Pottery Neolithic and later traces. Phase boundaries differ from source to source, so the dates on this page should be read as approximate.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="neolithic" class="filter-btn">Neolithic Phases</button><button type="button" data-val="research" class="filter-btn">Discovery &amp; Excavation</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="neolithic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">c. 9500 BC (calibrated)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Round houses and the first grill-plan buildings</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="architecture" class="filter-btn">Architectural Phases</button><button type="button" data-val="ritual" class="filter-btn">Ritual &amp; Craft</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yuvarlak-yapilar" data-group="architecture" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Copper in the Stone Age: first steps toward metal</h2>
         <p class="text-stone-300 leading-relaxed">Çayönü offers one of the earliest examples in the Near East of copper and malachite being worked into small objects. A genomic study mentions beads and inlays made of copper and malachite here, and in 2025 the excavation team reported that malachite samples and 14 copper objects had been found so far, with more expected. Most of these objects are thought to have been shaped from native copper by simple methods such as hammering and heating; when evidence of smelting copper from ore first appears is a separate question under debate.</p><p class="text-stone-300 leading-relaxed">The settlement&#39;s early acquaintance with metal is linked to copper deposits in the region; the deposits around Ergani are cited as a nearby source. In this way Çayönü can be read as a place where knowledge of materials took shape early, alongside farming and herding.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Malachite and copper beads</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Small ornaments suggest that metal may first have been worked as a stone-like material; the excavation team says it expects more examples.</p>
@@ -327,7 +345,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection from the publications of the excavation teams and independent researchers on Çayönü; summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC388049/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation History</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Beginnings of Village-Farming Communities in Southeastern Turkey−1972</h3>
@@ -444,10 +462,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ergani centre</td><td class="px-5 py-2.5 text-slateink">~6–7 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Hilar Caves</td><td class="px-5 py-2.5 text-slateink">~0.5 km</td><td class="px-5 py-2.5 text-slateink">~2 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır city centre</td><td class="px-5 py-2.5 text-slateink">~60–70 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır Airport</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Çayönü + the Hilar Caves</h3><p class="text-sm text-slateink mt-2 leading-relaxed">First see the mound&#39;s excavation area and house plans, then continue about 500 m south to the Roman-period rock tombs of the Hilar Caves. The two together take half a day.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day trip from Diyarbakır</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Set out from Diyarbakır to Ergani in the morning and visit Çayönü and Hilar; on the way back look at the Çayönü finds in the Diyarbakır Archaeological Museum (check the current display beforehand).</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">No regular public transport information could be found. There are intercity services from Diyarbakır to Ergani; from the town, going to Hilar village and the mound by taxi or private car is the most practical option.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Summers in Southeastern Anatolia are very hot and there is little shade on the mound; choose early morning or spring and autumn. Take water, a hat and sturdy shoes, and do not enter excavation and conservation areas without permission.</p></div>
         </div>
@@ -532,6 +550,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -539,7 +561,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

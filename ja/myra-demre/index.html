@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ミラと聖ニコラオス教会", "description": "デムレにあるミラのリュキア式岩窟墓とローマ劇場、本物のサンタクロースの聖ニコラオス教会を紹介。歴史、別々の入場券、料金、開場時間、アクセス。", "url": "https://anatoliaguides.com/ja/myra-demre/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra_theatre.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.25, "longitude": 29.98}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ミラと聖ニコラオス教会は同じ場所にありますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ミラの遺跡（岩窟墓と劇場）はデムレの北にあり、教会は町の中心にあります。約2 km離れており、入場券は別々です。"}}, {"@type": "Question", "name": "入場券はいくらですか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "外国人観光客は、ミラが13ユーロ、聖ニコラオス教会が17ユーロです（2027年4月1日からそれぞれ15ユーロと19ユーロ）。トルコ国民はミュゼカルトで両方に入場でき、ミュージアム・パス「地中海」も使えます。"}}, {"@type": "Question", "name": "サンタクロースは本当にデムレに住んでいたのですか。", "acceptedAnswer": {"@type": "Answer", "text": "サンタクロースの伝統の源となった聖ニコラオスは、4世紀のミラの司教で、この地で亡くなりました。彼にまつわる話の多くは伝説ですが、ミラとの結びつきは史実として受け入れられています。"}}, {"@type": "Question", "name": "聖人の墓は今も教会にありますか。", "acceptedAnswer": {"@type": "Answer", "text": "墓とされる石棺は見られますが、遺骨は1087年にバーリの船乗りたちによってイタリアへ運ばれ、現在はバーリにあります。"}}, {"@type": "Question", "name": "デムレの見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "ミラと教会なら半日で十分です。アンドリアケとリュキア文明博物館を加えるなら、丸一日を見込んでください。"}}, {"@type": "Question", "name": "岩窟墓に登ることはできますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。墓は保護されており、登ることは禁止されています。最も見やすいのは、劇場の上の席と見学路からの眺めです。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市について</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">リュキアの中心にあった司教の都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ミラは、内陸に数キロメートル入ったデムレ川の肥沃な平野のはずれに発展しました。断崖に刻まれた墓の大半は紀元前5〜4世紀のもので、古典期に地方の支配者のもとで豊かな中心地であったことを示しています。ローマの庇護のもとで形成されたリュキア連邦では、ミラは各3票をもつ六大都市の一つでした。</p>
-        <p class="text-slateink leading-relaxed ">ローマの支配下では、アンドリアケの港によって、ミラは地中海交易路の重要な寄港地となりました。ハドリアヌス帝はここに巨大な穀物倉庫を建て、使徒行伝によれば、パウロはローマへ向かう途中でミラで船を乗り換えました。紀元後141年の大地震後に再建された劇場は、この地方で最大です。5世紀には、テオドシウス2世がミラをリュキアの州都としました。</p>
-        <p class="text-slateink leading-relaxed ">しかし、ミラを世界的に有名にしたのは、4世紀にこの都市の司教であったニコラオスです。貧しい人々や子どもたちへの密かな贈り物の物語は、何世紀もかけてヨーロッパのサンタクロースの伝統へと育ちました。彼の墓の上に建つ教会は、1087年にイタリアの船乗りたちが遺骨をバーリへ持ち去るまで、巡礼地でした。デムレ川の土砂が都市の大部分を何メートルもの土の下に埋めたため、発掘責任者はミラを「アナトリアのポンペイ」と呼んでいます。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ミラは、内陸に数キロメートル入ったデムレ川の肥沃な平野のはずれに発展しました。断崖に刻まれた墓の大半は紀元前5〜4世紀のもので、古典期に地方の支配者のもとで豊かな中心地であったことを示しています。ローマの庇護のもとで形成されたリュキア連邦では、ミラは各3票をもつ六大都市の一つでした。</p>
+        <p class="text-slateink leading-relaxed  ">ローマの支配下では、アンドリアケの港によって、ミラは地中海交易路の重要な寄港地となりました。ハドリアヌス帝はここに巨大な穀物倉庫を建て、使徒行伝によれば、パウロはローマへ向かう途中でミラで船を乗り換えました。紀元後141年の大地震後に再建された劇場は、この地方で最大です。5世紀には、テオドシウス2世がミラをリュキアの州都としました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">しかし、ミラを世界的に有名にしたのは、4世紀にこの都市の司教であったニコラオスです。貧しい人々や子どもたちへの密かな贈り物の物語は、何世紀もかけてヨーロッパのサンタクロースの伝統へと育ちました。彼の墓の上に建つ教会は、1087年にイタリアの船乗りたちが遺骨をバーリへ持ち去るまで、巡礼地でした。デムレ川の土砂が都市の大部分を何メートルもの土の下に埋めたため、発掘責任者はミラを「アナトリアのポンペイ」と呼んでいます。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="lycian" class="filter-btn">リュキア時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="byzantine" class="filter-btn">ビザンツ時代</button><button type="button" data-val="modern" class="filter-btn">近現代</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lycian" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前5〜4世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">岩窟墓</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="city" class="filter-btn">ミラの遺跡</button><button type="button" data-val="church" class="filter-btn">聖ニコラオス</button><button type="button" data-val="harbour" class="filter-btn">アンドリアケ</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="city" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Demre_Myra_06.JPG?width=1920" data-cap="ミラの劇場" aria-label="写真を拡大: ミラの劇場"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Demre_Myra_06.JPG?width=800" alt="ミラの劇場" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -375,6 +393,8 @@
           <a href="#m-andriake" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -386,7 +406,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">ミラの司教からサンタクロースへ</h2>
         <p class="text-stone-300 leading-relaxed">歴史家たちは、ニコラオスについて確かな事実は乏しいと認めていますが、4世紀にミラの司教を務め、この地で亡くなったという点では、おおむね意見が一致しています。死後、その墓は船乗りや巡礼者を引きつけ、彼にまつわる奇跡の話はビザンツからロシア、さらに西ヨーロッパへと広がりました。</p><p class="text-stone-300 leading-relaxed">最も有名な話では、ニコラオスは持参金のない三人の若い女性の家に、夜、こっそり金貨の袋を置いていきました。密かに贈り物を届けるこの優しい人物は、オランダではシンタクラース、そこからアメリカでサンタクロースになりました。デムレの教会には今も、毎年12月6日に聖人をたたえるために訪れる人々が集まります。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">バーリへ向かった遺骨</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">1087年、バーリの船乗りたちが墓を開いて遺骨をイタリアへ運びました。遺骨は現在、バーリのサン・ニコラ大聖堂に安置されています。</p>
@@ -406,11 +426,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">サンタクロースの奇跡</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ニコラオスの最も有名な奇跡は、海で起こりました。嵐で沈みかけた船の船乗りたちが「ニコラオスを呼べ！」と叫ぶと、まさにそのとき、ニコラオスが海岸へ駆けつけ、海は静まり、全員が助かりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">大飢饉のとき、小麦を積んだ船が港に入りました。ニコラオスは船長に人々のための穀物を頼み、「アレクサンドリアに着けば、積み荷はそろっているはずだ」と告げました。船長が小麦を渡すと、積み荷は本当に減っていませんでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">死後、ニコラオスは聖人とされました。ミラの人々は、その魂がこの都市を離れることはなかったと信じています。サンタクロースとして知られる、贈り物を届ける老人の物語は、ここから始まります。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ニコラオスの最も有名な奇跡は、海で起こりました。嵐で沈みかけた船の船乗りたちが「ニコラオスを呼べ！」と叫ぶと、まさにそのとき、ニコラオスが海岸へ駆けつけ、海は静まり、全員が助かりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">大飢饉のとき、小麦を積んだ船が港に入りました。ニコラオスは船長に人々のための穀物を頼み、「アレクサンドリアに着けば、積み荷はそろっているはずだ」と告げました。船長が小麦を渡すと、積み荷は本当に減っていませんでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">死後、ニコラオスは聖人とされました。ミラの人々は、その魂がこの都市を離れることはなかったと信じています。サンタクロースとして知られる、贈り物を届ける老人の物語は、ここから始まります。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_nikolaos_etspex" alt="聖ニコラオス" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">聖ニコラオス</h3>
@@ -427,7 +448,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ミラ、アンドリアケ、聖ニコラオス教会に関する公的記録、発掘報告、古代の文献から選んだ資料です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5408" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient Cities of Lycian Civilization</h3>
@@ -538,10 +559,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デムレ中心部（教会からミラまで）</td><td class="px-5 py-2.5 text-slateink">約2 km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンドリアケ／チャヤーズ (Çayağzı)</td><td class="px-5 py-2.5 text-slateink">約5 km</td><td class="px-5 py-2.5 text-slateink">約10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ユチャーウズ (Üçağız)（ケコヴァ）</td><td class="px-5 py-2.5 text-slateink">約25 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カシュ (Kaş)</td><td class="px-5 py-2.5 text-slateink">約45 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンタルヤ中心部</td><td class="px-5 py-2.5 text-slateink">約145 km</td><td class="px-5 py-2.5 text-slateink">約2時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンタルヤ空港</td><td class="px-5 py-2.5 text-slateink">約155 km</td><td class="px-5 py-2.5 text-slateink">約2時間40分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">デムレの一日：ミラ＋教会＋アンドリアケ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">開場と同時にミラの劇場と岩窟墓を見学し、続いて町の聖ニコラオス教会へ向かいます。午後は、アンドリアケのリュキア文明博物館を見学し、チャヤーズのビーチでくつろぎます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ミラ＋ケコヴァ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前にミラと教会を見学し、車でユチャーウズへ向かいます。沈んだ都市とシメナ（カレキョイ）の沖を通るボートの旅で、リュキア海岸の一日を締めくくります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アンタルヤのメインバスターミナルから、カシュやフェティエ方面へのバスがデムレに停まり、所要時間は約3時間です。デムレ中心部からは、教会へは徒歩、ミラへは徒歩かタクシー、アンドリアケへはミニバスで行けます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏のミラは日陰が少ないため、早朝か夕方がおすすめです。教会は、昼にツアーバスが着くととても混雑します。開場時間に訪れ、礼拝の場であることを忘れないでください。</p></div>
         </div>
@@ -626,6 +647,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -633,7 +658,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

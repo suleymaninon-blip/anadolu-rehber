@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Hattusa", "description": "Hattusa near Boğazkale, Çorum: history of the Hittite capital, the Lion Gate, Yerkapı tunnel, Great Temple, Yazılıkaya, admission, opening hours, directions.", "url": "https://anatoliaguides.com/en/hattusa/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_10.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Çorum", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.0197, "longitude": 34.6154}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Hattusa?", "acceptedAnswer": {"@type": "Answer", "text": "In the Boğazkale district of Çorum Province, about 85 km south-west of Çorum and roughly 200 km east of Ankara. Because the town used to be called Boğazköy, the site is also known as Boğazköy-Hattusa."}}, {"@type": "Question", "name": "Is there an entrance fee, and is the Museum Pass valid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, admission is charged and the Museum Pass is accepted. From 1 April 2027 the foreign-visitor ticket will be €5; check the ministry's museum websites for current prices before you go."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "Driving the circuit road, you can see the main monuments in 2–3 hours. Add Yazılıkaya and the Boğazköy Museum and you will need more than half a day; on foot, allow a full day."}}, {"@type": "Question", "name": "What is Yazılıkaya and where is it?", "acceptedAnswer": {"@type": "Answer", "text": "Yazılıkaya is the Hittites' open-air sanctuary, with reliefs of gods carved into rock clefts about 2 km north-east of Hattusa. It is part of the UNESCO listing and is usually visited together with the city."}}, {"@type": "Question", "name": "Where is the Treaty of Kadesh tablet?", "acceptedAnswer": {"@type": "Answer", "text": "The Akkadian clay tablet found at Hattusa is kept in the Istanbul Archaeology Museums. An enlarged replica is displayed at United Nations headquarters in New York."}}, {"@type": "Question", "name": "Where are the original sphinxes?", "acceptedAnswer": {"@type": "Answer", "text": "The two original sphinxes from Yerkapı are in the Boğazköy Museum in Boğazkale. One came back from Berlin and the other from Istanbul in 2011."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">An imperial seat inside the bend of the Kızılırmak</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Hattusa lies in the Boğazkale district of Çorum, on broken, hilly ground inside the great bend of the Kızılırmak River. Its name goes back to Hattush, the town of the Hattians who lived here before the Hittites. When Hattusili I made it his capital in the 17th century BC, its crags and deep gorges turned it into a natural fortress.</p>
-        <p class="text-slateink leading-relaxed ">The city is made up of Büyükkale, the royal citadel; the Lower City with its Great Temple; and, in the imperial period, the walled Upper City, crowded with dozens of temples. Towered walls, monumental gates, granaries and reservoirs reveal the capital of a well-organised state. Nearby Yazılıkaya served as the city&#39;s open-air sanctuary, carved into the living rock.</p>
-        <p class="text-slateink leading-relaxed ">Hattusa&#39;s real treasure, though, is clay. Tens of thousands of cuneiform documents from palace and temple archives, from treaties and laws to letters and rituals, describe the day-to-day running of an empire. When the empire broke apart around 1200 BC the capital was abandoned, and its name could only be read again in the early 20th century, thanks to those very tablets.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Hattusa lies in the Boğazkale district of Çorum, on broken, hilly ground inside the great bend of the Kızılırmak River. Its name goes back to Hattush, the town of the Hattians who lived here before the Hittites. When Hattusili I made it his capital in the 17th century BC, its crags and deep gorges turned it into a natural fortress.</p>
+        <p class="text-slateink leading-relaxed  ">The city is made up of Büyükkale, the royal citadel; the Lower City with its Great Temple; and, in the imperial period, the walled Upper City, crowded with dozens of temples. Towered walls, monumental gates, granaries and reservoirs reveal the capital of a well-organised state. Nearby Yazılıkaya served as the city&#39;s open-air sanctuary, carved into the living rock.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Hattusa&#39;s real treasure, though, is clay. Tens of thousands of cuneiform documents from palace and temple archives, from treaties and laws to letters and rituals, describe the day-to-day running of an empire. When the empire broke apart around 1200 BC the capital was abandoned, and its name could only be read again in the early 20th century, thanks to those very tablets.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="bronze" class="filter-btn">Bronze Age</button><button type="button" data-val="research" class="filter-btn">Discovery &amp; Excavation</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bronze" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Early 2nd millennium BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Hattians and Assyrian merchants</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="gates" class="filter-btn">Gates &amp; Walls</button><button type="button" data-val="sacred" class="filter-btn">Temples &amp; Sanctuaries</button><button type="button" data-val="royal" class="filter-btn">Royal Monuments</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-aslanli-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_09.jpg?width=1920" data-cap="Lion Gate" aria-label="Enlarge photo: Lion Gate"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Gate%2C_Hattusa_09.jpg?width=800" alt="Lion Gate" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-yazilikaya" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">An empire written in clay</h2>
         <p class="text-stone-300 leading-relaxed">What makes Hattusa unique is clay as much as stone. Tens of thousands of cuneiform tablets from palace, temple and storeroom archives preserve state treaties, laws, royal annals, oracles, festival rituals and letters exchanged with foreign courts. In 2001 the archive was inscribed on UNESCO&#39;s Memory of the World Register.</p><p class="text-stone-300 leading-relaxed">Most tablets are in Hittite, but the archive is multilingual: alongside Akkadian, the language of diplomacy, there are texts in Hattic, Luwian, Palaic and Hurrian. Excavations still produce surprises; in 2023 a ritual tablet was found to contain passages in a previously unknown Anatolian language.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The Treaty of Kadesh</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The Akkadian copy of the peace treaty between Hattusili III and Ramesses II was found at Hattusa; the Egyptian version was carved on temple walls.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">History&#39;s First Peace Treaty</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In 1274 BC the armies of Pharaoh Ramesses II of Egypt and the Hittite king Muwatalli II clashed at Kadesh, in today&#39;s Syria. Ramesses had a great victory carved on his temple walls, yet neither side could defeat the other and the border barely moved.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">About fifteen years later, Muwatalli&#39;s brother Hattusili III and Ramesses agreed on a lasting peace. The treaty bound both sides not to attack each other, to help one another against common enemies and to return fugitives. A clay copy in Akkadian was found at Hattusa, while the Egyptian version was carved in hieroglyphs on temple walls. An enlarged replica of the Hattusa tablet is on display today at United Nations headquarters in New York.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Roughly a century later, around 1200 BC, the empire collapsed and the capital was abandoned. The city bears traces of fire, but excavations show it had largely been emptied before the flames. Who burned Hattusa, and why, remains an open question.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">In 1274 BC the armies of Pharaoh Ramesses II of Egypt and the Hittite king Muwatalli II clashed at Kadesh, in today&#39;s Syria. Ramesses had a great victory carved on his temple walls, yet neither side could defeat the other and the border barely moved.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">About fifteen years later, Muwatalli&#39;s brother Hattusili III and Ramesses agreed on a lasting peace. The treaty bound both sides not to attack each other, to help one another against common enemies and to return fugitives. A clay copy in Akkadian was found at Hattusa, while the Egyptian version was carved in hieroglyphs on temple walls. An enlarged replica of the Hattusa tablet is on display today at United Nations headquarters in New York.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Roughly a century later, around 1200 BC, the empire collapsed and the capital was abandoned. The city bears traces of fire, but excavations show it had largely been emptied before the flames. Who burned Hattusa, and why, remains an open question.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Hattusili III</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of publications on Hattusa by international bodies and the excavation team; summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/377/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Hattusha: the Hittite Capital</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Boğazkale town</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~5 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sungurlu</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alacahöyük</td><td class="px-5 py-2.5 text-slateink">~36 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çorum city centre</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~200 km</td><td class="px-5 py-2.5 text-slateink">~2 hr 30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara Esenboğa Airport</td><td class="px-5 py-2.5 text-slateink">~210 km</td><td class="px-5 py-2.5 text-slateink">~2 hr 30 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Hattusa + Yazılıkaya + Boğazköy Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start in the morning at the Great Temple and follow the circuit road to the Lion Gate, Yerkapı and the King&#39;s Gate. See the Yazılıkaya reliefs in the afternoon light, then finish at the Boğazköy Museum with the original sphinxes.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">The Hittite Triangle</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The day after Hattusa, head north to Alacahöyük for its Sphinx Gate and museum. With time to spare, add the Hittite city of Şapinuva near Ortaköy before continuing to Çorum.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Take an intercity bus from Ankara or Çorum to Sungurlu, then a minibus or taxi for the last 30 km; minibuses are infrequent. The easiest options are a car or a day tour from Ankara.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The site is large and hilly, so bring comfortable shoes, a hat and water. It sits at high altitude: spring and autumn mornings are cool, while summer afternoons get hot.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Daskyleion", "description": "Daskyleion near Bandırma: the Persian satrapal capital of Hellespontine Phrygia. Hisartepe, excavations, finds, visiting tips and directions.", "url": "https://anatoliaguides.com/en/daskyleion/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Manyas_Ku%C5%9F_Cenneti.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Balıkesir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.15, "longitude": 27.95}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Daskyleion?", "acceptedAnswer": {"@type": "Answer", "text": "In the Bandırma district of Balıkesir, on Hisartepe near the village of Ergili, on the southeastern shore of Lake Manyas (Kuş Gölü)."}}, {"@type": "Question", "name": "Why is Daskyleion important?", "acceptedAnswer": {"@type": "Answer", "text": "It was the centre of the Persian satrapy of Hellespontine Phrygia, one of the few places in Anatolia where Persian rule can be studied through excavation."}}, {"@type": "Question", "name": "Who found and excavated Daskyleion?", "acceptedAnswer": {"@type": "Answer", "text": "The site was identified in 1952 by Kurt Bittel. Ekrem Akurgal excavated from 1954 to 1960 and Tomris Bakır from 1988 for many years; today work continues under Kaan İren."}}, {"@type": "Question", "name": "Is there an admission fee?", "acceptedAnswer": {"@type": "Answer", "text": "No official tariff was found, and some sources say entry is free. Confirm with the Bandırma Museum before going."}}, {"@type": "Question", "name": "Where are the most important finds displayed?", "acceptedAnswer": {"@type": "Answer", "text": "Some are in the Bandırma Museum. The grave stelae with Persian priests are in the Istanbul Archaeology Museums."}}, {"@type": "Question", "name": "Can it be combined with the Bird Paradise?", "acceptedAnswer": {"@type": "Answer", "text": "Yes; Manyas Bird Paradise National Park is very close and can be visited on the same day."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A satrapal capital on the lakeshore</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Daskyleion lies south of Bandırma, near the village of Ergili, on the low mound of Hisartepe on the southeastern shore of Lake Manyas. Ancient writers say the city took its name from the Lydian king Daskylos. Settlement here reaches back to the Bronze Age; later the Phrygians and then the Lydians held the site. What makes it valuable is its position, on a fertile, well-watered plain close to the port of Kyzikos and on routes that connected the Marmara coast with inland Anatolia.</p>
-        <p class="text-slateink leading-relaxed ">The Persian conquest of Lydia in the mid-6th century BC changed everything. Daskyleion became the administrative centre of the satrapy of Hellespontine Phrygia, covering the lands around the Dardanelles up to Bithynia. The satraps collected tribute for the Great King and organised the army and communications. Xenophon describes the satrap Pharnabazos&#39; palace and hunting park (paradeisos) here, and for about two centuries the city bore the stamp of that order.</p>
-        <p class="text-slateink leading-relaxed ">After the defeat at the Granicus in 334 BC the city fell to Alexander&#39;s army and the Persian era ended. It was apparently attached to Kyzikos in Hellenistic times and little lived in under Rome. Daskyleion was identified as Hisartepe only in 1952, by Kurt Bittel, and today ranks among the most important places in Anatolia where Persian rule can be read directly from the ground.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Daskyleion lies south of Bandırma, near the village of Ergili, on the low mound of Hisartepe on the southeastern shore of Lake Manyas. Ancient writers say the city took its name from the Lydian king Daskylos. Settlement here reaches back to the Bronze Age; later the Phrygians and then the Lydians held the site. What makes it valuable is its position, on a fertile, well-watered plain close to the port of Kyzikos and on routes that connected the Marmara coast with inland Anatolia.</p>
+        <p class="text-slateink leading-relaxed  ">The Persian conquest of Lydia in the mid-6th century BC changed everything. Daskyleion became the administrative centre of the satrapy of Hellespontine Phrygia, covering the lands around the Dardanelles up to Bithynia. The satraps collected tribute for the Great King and organised the army and communications. Xenophon describes the satrap Pharnabazos&#39; palace and hunting park (paradeisos) here, and for about two centuries the city bore the stamp of that order.</p>
+        <p class="text-slateink leading-relaxed  m-ek">After the defeat at the Granicus in 334 BC the city fell to Alexander&#39;s army and the Persian era ended. It was apparently attached to Kyzikos in Hellenistic times and little lived in under Rome. Daskyleion was identified as Hisartepe only in 1952, by Kurt Bittel, and today ranks among the most important places in Anatolia where Persian rule can be read directly from the ground.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -157,7 +175,7 @@
           <button type="button" data-val="early" class="filter-btn">Phrygian and Lydian</button><button type="button" data-val="persian" class="filter-btn">Persian Period</button><button type="button" data-val="later" class="filter-btn">Afterwards</button><button type="button" data-val="research" class="filter-btn">Excavation History</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Before the 8th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">A mound settlement</h3>
@@ -210,7 +228,7 @@
         <button type="button" data-val="city" class="filter-btn">City and Walls</button><button type="button" data-val="necropolis" class="filter-btn">Necropolis and Finds</button><button type="button" data-val="museum" class="filter-btn">Museums</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-hisartepe" data-group="city" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -303,7 +321,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A satrapy in three languages</h2>
         <p class="text-stone-300 leading-relaxed">What makes Daskyleion exceptional is that writing and culture here did not speak in one language. The excavations yielded seal impressions (bullae) with Aramaic inscriptions, the official administrative language of Persia. At the same place a tumulus produced a Phrygian inscription, and grave stelae show Greek artistic influence. The satrap&#39;s court sat where these three worlds met.</p><p class="text-stone-300 leading-relaxed">This mix suggests a city open to trade and intermarriage as much as to armed conflict. Today&#39;s interdisciplinary team also tries to reconstruct everyday life from kitchen finds and seeds.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Aramaic bullae</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Seal impressions that carry the mark of Persian bureaucracy in Anatolia show the city was an administrative centre.</p>
@@ -323,11 +341,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Eye of the Persians</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Daskyleion was the window through which the Persians looked at Anatolia. It is said that the Great King&#39;s eye, ear and hand were here; the satrap carried the word of a distant capital to this plain.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The seal impressions in Aramaic found in the excavations show how developed the bureaucracy was: taxes, letters and documents were confirmed with these seals.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The tale is part legend, but it is an established fact, confirmed by excavation, that this lakeside mound really was the Great King&#39;s administrative centre in Anatolia.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Daskyleion was the window through which the Persians looked at Anatolia. It is said that the Great King&#39;s eye, ear and hand were here; the satrap carried the word of a distant capital to this plain.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The seal impressions in Aramaic found in the excavations show how developed the bureaucracy was: taxes, letters and documents were confirmed with these seals.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The tale is part legend, but it is an established fact, confirmed by excavation, that this lakeside mound really was the Great King&#39;s administrative centre in Anatolia.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Pharnabazos II</h3>
@@ -344,7 +363,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">The information on this page is drawn from excavation reports and academic articles.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/779358" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Satrapy</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Daskyleion (Tyaiy Drayahya): Hellespontine Phrygia Bölgesi Akhaemenid Satraplığı</h3>
@@ -449,10 +468,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bandırma</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manyas</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bird Paradise National Park</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Balıkesir</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kyzikos</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Daskyleion + Bird Paradise</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the dig in the morning, then move on to the lake&#39;s bird-watching towers in the afternoon. In the migration season you can see thousands of birds.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Daskyleion + Bandırma Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See the Daskyleion display in the Bandırma Museum first, then drive to the site and compare the finds with the place where they were found.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regular public transport from Bandırma to Ergili is limited; your own car or a taxi is the easiest way. The turn-off near Aksakal leads to a village road about 4 km long.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The site is open and shadeless; bring a hat and water in summer. During the dig season some areas may be closed, so get information beforehand.</p></div>
         </div>
@@ -537,6 +556,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -544,7 +567,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

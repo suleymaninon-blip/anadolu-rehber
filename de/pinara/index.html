@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Pinara", "description": "Pinara bei Fethiye: Stadt mit drei Stimmen im Lykischen Bund, Hunderte Felsgräber, ein Theater und stille Terrassen. Geschichte, Öffnungszeiten, Anreise.", "url": "https://anatoliaguides.com/de/pinara/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinara_Ancient_Lycian_City_Fethiye_Turkey_Rock_Tombs.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.45, "longitude": 29.27}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wird in Pinara Eintritt erhoben?", "acceptedAnswer": {"@type": "Answer", "text": "Die Preistabelle auf der Seite von Turkish Museums führt derzeit alle Kategorien als frei auf. Das kann sich ändern, wir empfehlen daher, vor der Fahrt die offizielle Seite zu prüfen."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch in Pinara?", "acceptedAnswer": {"@type": "Answer", "text": "Ein gemütlicher Besuch mit Gräbern, Theater und unterer Akropolis dauert etwa 1,5–2 Stunden. Planen Sie mehr ein, wenn Sie gern fotografieren und die Hänge erklimmen."}}, {"@type": "Question", "name": "Pinara oder Tlos: Was soll ich wählen?", "acceptedAnswer": {"@type": "Answer", "text": "Beide lassen sich an einem Tag verbinden. Tlos ist besser erhalten und hat mehr Einrichtungen, Pinara dagegen ist ruhiger und beeindruckt mehr durch seine Felsgräber."}}, {"@type": "Question", "name": "Wie ist die Straße, und schafft es mein Auto?", "acceptedAnswer": {"@type": "Answer", "text": "Nach dem Verlassen der D400 führt vom Dorf Minare eine befestigte Straße zur Stätte. Ein normales Auto schafft sie; bei Nässe ist Vorsicht geboten."}}, {"@type": "Question", "name": "Welche Epochen sind in der Stadt vertreten?", "acceptedAnswer": {"@type": "Answer", "text": "Die meisten Gräber gehören in die lykische Zeit. Theater, Agora, Tempel und Bäder stammen aus hellenistischer, römischer und byzantinischer Zeit."}}, {"@type": "Question", "name": "Wann ist die beste Zeit für einen Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Frühling und Herbst sind am besten. In der Mittagshitze des Sommers können die schattenlosen Hänge anstrengend sein, gehen Sie daher früh am Morgen oder am Nachmittag."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Stadt des runden Felsens</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Pinaras lykischer Name wird als Pinale oder Pilleñni gelesen. Nach einer auf den antiken Autor Menekrates zurückgehenden Überlieferung stammt der Name von dem runden Felsmassiv, auf dem die Stadt steht; dieselbe Quelle nennt die Stadt eine Kolonie von Xanthos. Antike Autoren erwähnen die Stadt nur selten, weshalb das meiste, was wir heute wissen, aus den Steinen selbst abgelesen wird.</p>
-        <p class="text-slateink leading-relaxed ">Die Stadt breitet sich über Terrassen an den Osthängen des Babadağ aus, in Höhen von 330 bis 715 Metern. Ganz oben liegt eine kleine, von steilen Hängen umgebene obere Akropolis; darunter befinden sich die untere Akropolis mit ihren Bauten aus römischer Zeit und die sanfteren Hänge ringsum. Abgesehen von den Gräbern stammen die meisten sichtbaren Überreste aus römischer und byzantinischer Zeit, darunter ein Bouleuterion, ein Tempel, eine Agora und Bäder.</p>
-        <p class="text-slateink leading-relaxed ">Pinara wurde von Charles Fellows auf seiner Expedition von 1840 in Europa bekannt gemacht. Es wurde nie systematisch ausgegraben und meist durch Surveys erforscht, was dem Gang über die Steinstufen über dem Tal das Gefühl eines Ortes verleiht, der noch auf seine Entdeckung wartet.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Pinaras lykischer Name wird als Pinale oder Pilleñni gelesen. Nach einer auf den antiken Autor Menekrates zurückgehenden Überlieferung stammt der Name von dem runden Felsmassiv, auf dem die Stadt steht; dieselbe Quelle nennt die Stadt eine Kolonie von Xanthos. Antike Autoren erwähnen die Stadt nur selten, weshalb das meiste, was wir heute wissen, aus den Steinen selbst abgelesen wird.</p>
+        <p class="text-slateink leading-relaxed  ">Die Stadt breitet sich über Terrassen an den Osthängen des Babadağ aus, in Höhen von 330 bis 715 Metern. Ganz oben liegt eine kleine, von steilen Hängen umgebene obere Akropolis; darunter befinden sich die untere Akropolis mit ihren Bauten aus römischer Zeit und die sanfteren Hänge ringsum. Abgesehen von den Gräbern stammen die meisten sichtbaren Überreste aus römischer und byzantinischer Zeit, darunter ein Bouleuterion, ein Tempel, eine Agora und Bäder.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Pinara wurde von Charles Fellows auf seiner Expedition von 1840 in Europa bekannt gemacht. Es wurde nie systematisch ausgegraben und meist durch Surveys erforscht, was dem Gang über die Steinstufen über dem Tal das Gefühl eines Ortes verleiht, der noch auf seine Entdeckung wartet.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="lycia" class="filter-btn">Lykische Zeit</button><button type="button" data-val="roman" class="filter-btn">Hellenistisch &amp; Römisch</button><button type="button" data-val="later" class="filter-btn">Byzantinisch &amp; Wiederentdeckung</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lycia" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">5. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Aufstieg als lykische Stadt</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="tomb" class="filter-btn">Gräber</button><button type="button" data-val="civic" class="filter-btn">Öffentliche Bauten</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-likya-cepheli-mezarlar" data-group="tomb" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Lykische_Felsengr%C3%A4ber_der_antiken_Stadt_Pinara%2C_T%C3%BCrkei.JPG?width=1920" data-cap="Felsgräber mit lykischer Fassade" aria-label="Foto vergrößern: Felsgräber mit lykischer Fassade"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lykische_Felsengr%C3%A4ber_der_antiken_Stadt_Pinara%2C_T%C3%BCrkei.JPG?width=800" alt="Felsgräber mit lykischer Fassade" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -300,7 +318,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -357,6 +375,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -368,7 +388,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Eine Totenstadt, weit dichter bevölkert als die der Lebenden</h2>
         <p class="text-stone-300 leading-relaxed">Was Pinara von anderen lykischen Städten unterscheidet, ist eine Felswand, die wie eine Wabe von Löchern durchsetzt ist. Fast jeder lykische Grabtyp ist hier zu finden: in den Fels gehauene Taubenschlaggräber, hausförmige Gräber mit lykischer Fassade, Pfeilergräber der Dynastenzeit und Sarkophage späterer Jahrhunderte.</p><p class="text-stone-300 leading-relaxed">Die Gräber sind zugleich Zeugnisse der Lebenden. Lykische Inschriften, hausförmige Fassaden und das Stadtrelief überliefern uns die Architektur der Lykier und ihr Bild einer Stadt.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Hausförmige Gräber</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Felsfassaden, die Holzbauten nachahmen, sind seltene erhaltene Zeugnisse lykischer Wohnarchitektur.</p>
@@ -388,7 +408,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die Stadt der Hunderte Felsgräber</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Das Erste, was an Pinaras Felswänden auffällt, sind die Hunderte Löcher: Felsgräber. Die Lykier bestatteten ihre Toten im Herzen des Berges.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Einer Erzählung zufolge leben die Toten noch in diesen Gräbern, sitzen und sprechen im Dunkeln. Jedes Jahr in der Nacht des Schwarzen Mondes wird für sie eine Tür angelehnt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Heute steht die Stadt auf der Tentativliste des UNESCO-Welterbes. Doch was sie hat bestehen lassen, ist vielleicht der in diese Felsen gemeißelte Glaube: Der Tod war hier kein Ende, nur eine andere Art des Lebens.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Das Erste, was an Pinaras Felswänden auffällt, sind die Hunderte Löcher: Felsgräber. Die Lykier bestatteten ihre Toten im Herzen des Berges.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Einer Erzählung zufolge leben die Toten noch in diesen Gräbern, sitzen und sprechen im Dunkeln. Jedes Jahr in der Nacht des Schwarzen Mondes wird für sie eine Tür angelehnt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Heute steht die Stadt auf der Tentativliste des UNESCO-Welterbes. Doch was sie hat bestehen lassen, ist vielleicht der in diese Felsen gemeißelte Glaube: Der Tod war hier kein Ende, nur eine andere Art des Lebens.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       
     </div>
@@ -399,7 +420,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl wissenschaftlicher Studien und amtlicher Unterlagen zu Pinara; die Zusammenfassungen dienen nur der Orientierung.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.lycianmonuments.com/pinara/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Stadtmonographie</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Die Stadt Pinara</h3>
@@ -510,10 +531,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Abzweig Eşen / D400</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye (Zentrum)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Xanthos (Kınık)</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~35 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tlos</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~50 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Dalaman</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Pinara + Tlos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie die Felsgräber von Pinara am frühen Morgen und fahren Sie dann weiter nach Tlos zur Akropolis und zum Grab des Bellerophon. Die beiden Städte liegen am nördlichen und südlichen Ende desselben Tals.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Pinara + Xanthos + Letoon</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Folgen Sie nach Pinara dem Tal nach Süden zu Xanthos und dem zum UNESCO-Welterbe zählenden Letoon. Den Tag können Sie am Strand von Patara ausklingen lassen.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Zur Stätte gibt es keinen regulären öffentlichen Verkehr. Ein Dolmuş von Fethiye Richtung Kaş kann Sie in Minare oder Eşen absetzen, von wo ein Taxi weiterfährt; am einfachsten sind das eigene Auto oder eine Tour.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Gräber und Akropolis sind steil und felsig, tragen Sie daher festes Schuhwerk. Schatten ist knapp, kommen Sie im Sommer also früh. Die Gegend ist ländlich: Erwarten Sie keine Einrichtungen über eine Toilette und etwas Schatten hinaus.</p></div>
         </div>
@@ -598,6 +619,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -605,7 +630,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

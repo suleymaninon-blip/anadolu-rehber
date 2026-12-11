@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Anemurium", "description": "Your guide to Anemurium: the Roman-Byzantine city at Cape Anamur, its odeon, baths and necropolis, plus current ticket prices, hours and travel information.", "url": "https://anatoliaguides.com/en/anemurium/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anemurium_8773.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Mersin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.04, "longitude": 32.83}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Anemurium?", "acceptedAnswer": {"@type": "Answer", "text": "In Ören neighbourhood of Anamur district in Mersin, about 10 km from Anamur centre and right beside Cape Anamur, the southernmost cape of Anatolia."}}, {"@type": "Question", "name": "How much does it cost to enter?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Ministry's museum portal, 200 TL for Turkish adults and €3 for foreign adults. Exemptions apply for children and seniors; check the official site for current details."}}, {"@type": "Question", "name": "How long does a visit to Anemurium take?", "acceptedAnswer": {"@type": "Answer", "text": "Allow at least 2 hours for the city itself, and 3 if you also want to see the necropolis."}}, {"@type": "Question", "name": "Why is Anemurium important?", "acceptedAnswer": {"@type": "Answer", "text": "Because it shows everyday Roman and Byzantine urban life with unusual completeness: baths, an odeon, a theatre, churches and a necropolis of about 350 buildings can be seen together."}}, {"@type": "Question", "name": "Why was the city abandoned?", "acceptedAnswer": {"@type": "Answer", "text": "An earthquake in the late 6th century and later raids weakened it, and life ended after the mid-7th century. Because it was never rebuilt, its buildings still stand."}}, {"@type": "Question", "name": "Can you swim at Anemurium?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, there is a pebble beach beside the site. Take care not to damage the ruins on the shore."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A harbour town on the cape that faces Cyprus</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Anemurium lies just north of Cape Anamur, the southern tip of Anatolia, on a narrow strip squeezed between the sea and the hillside. The cape is roughly 64 kilometres from Cyprus and, as Strabo notes, is the point of Cilicia nearest to the island. That position made the city both a landmark for sailors and a valuable place for trade and defence. Subordinate to nearby Nagidos in its early days, from the Hellenistic period it became the market and administrative centre of the Anamur plain.</p>
-        <p class="text-slateink leading-relaxed ">Under Rome, Anemurium grew into one of the most important cities of Western Rough Cilicia. It was equipped with an agora and a colonnaded street, a theatre and an odeon, several large baths and a plentiful water system. The necropolis spreading over the slope behind the city, with about 350 buildings from the 1st century to the early 4th, is among the largest and best-preserved burial grounds in the region. Shaken by the crises of the 3rd century, the city revived in Late Antiquity and gained several churches and baths.</p>
-        <p class="text-slateink leading-relaxed ">An earthquake in the late 6th century damaged many of its buildings; after the mid-7th century the settlement was abandoned and its people withdrew to nearby coastal settlements and a new fortress. Because the city was never rebuilt, its streets, bath vaults and tombs survive with unusual completeness, making it an exceptional place to see ordinary Roman urban life.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Anemurium lies just north of Cape Anamur, the southern tip of Anatolia, on a narrow strip squeezed between the sea and the hillside. The cape is roughly 64 kilometres from Cyprus and, as Strabo notes, is the point of Cilicia nearest to the island. That position made the city both a landmark for sailors and a valuable place for trade and defence. Subordinate to nearby Nagidos in its early days, from the Hellenistic period it became the market and administrative centre of the Anamur plain.</p>
+        <p class="text-slateink leading-relaxed  ">Under Rome, Anemurium grew into one of the most important cities of Western Rough Cilicia. It was equipped with an agora and a colonnaded street, a theatre and an odeon, several large baths and a plentiful water system. The necropolis spreading over the slope behind the city, with about 350 buildings from the 1st century to the early 4th, is among the largest and best-preserved burial grounds in the region. Shaken by the crises of the 3rd century, the city revived in Late Antiquity and gained several churches and baths.</p>
+        <p class="text-slateink leading-relaxed  m-ek">An earthquake in the late 6th century damaged many of its buildings; after the mid-7th century the settlement was abandoned and its people withdrew to nearby coastal settlements and a new fortress. Because the city was never rebuilt, its streets, bath vaults and tombs survive with unusual completeness, making it an exceptional place to see ordinary Roman urban life.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="late" class="filter-btn">Late Antique &amp; Byzantine</button><button type="button" data-val="modern" class="filter-btn">Research</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">4th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">First settlement</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="civic" class="filter-btn">Public Buildings</button><button type="button" data-val="life" class="filter-btn">Daily Life &amp; Baths</button><button type="button" data-val="death" class="filter-btn">Necropolis</button><button type="button" data-val="sea" class="filter-btn">Cape &amp; Coast</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-odeon" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Anemurium_Odeon_8859.jpg?width=1920" data-cap="Odeon" aria-label="Enlarge photo: Odeon"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Anemurium_Odeon_8859.jpg?width=800" alt="Odeon" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -375,6 +393,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -386,7 +406,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The city of the dead on the hillside</h2>
         <p class="text-stone-300 leading-relaxed">Anemurium&#39;s necropolis is as fascinating as the city itself. Its roughly 350 buildings run from the 1st century to the early 4th and show the funerary culture of a developed city in sharp detail. Many tombs are designed like small houses that could hold several generations of one family.</p><p class="text-stone-300 leading-relaxed">Walking among them is a good way to see how narrow paths wind across the slope and how the room in front of each tomb served as a place where families made offerings. Research on the necropolis began in the 1960s, and Rosenbaum&#39;s work published a detailed record of the area.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Barrel-vaulted tombs</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Most tombs are simple two-room buildings under barrel vaults: a front room for family offerings and a burial chamber with arched benches behind.</p>
@@ -406,7 +426,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Time Frozen on the Shore</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The last person to come to Anemurium was a Byzantine fleeing Arab raids in the 7th century AD. He locked his door, was forced to leave, and never came back.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today the door he locked is still there. The streets, the church and the cemetery are still there. The city was never rebuilt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The legend says that a candle is seen burning here every night. The last inhabitant forgot to put out the flame.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The last person to come to Anemurium was a Byzantine fleeing Arab raids in the 7th century AD. He locked his door, was forced to leave, and never came back.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today the door he locked is still there. The streets, the church and the cemetery are still there. The city was never rebuilt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The legend says that a candle is seen burning here every night. The last inhabitant forgot to put out the flame.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -417,7 +438,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Official museum information, excavation reports and selected articles on Anemurium; most are in English.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2158-mersin-anamorium-archaeological-site/2158/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Source</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mersin Anemurium Archaeological Site</h3>
@@ -522,10 +543,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Anamur centre</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Mamure Castle</td><td class="px-5 py-2.5 text-slateink">~12 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gazipaşa-Alanya Airport</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alanya</td><td class="px-5 py-2.5 text-slateink">~120 km</td><td class="px-5 py-2.5 text-slateink">~2 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Silifke</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Anemurium + Mamure Castle</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Anemurium early, then continue to Mamure Castle and the Anamur Museum in the afternoon. End the day with dinner on the seafront.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Anemurium + a swim</h3><p class="text-sm text-slateink mt-2 leading-relaxed">A pebble beach lies right beside the site; after exploring the ruins it is a good place to cool off.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibuses and taxis from Anamur heading towards Ören reach the access road. With your own car, turn off the Antalya–Mersin highway and follow the roughly 1.5 km road.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">It is very hot with no shade in summer; arrive early and bring a hat, water and sturdy shoes. The site is large, so follow the signs at the entrance, and take care when stepping into tomb structures.</p></div>
         </div>
@@ -610,6 +631,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -617,7 +642,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

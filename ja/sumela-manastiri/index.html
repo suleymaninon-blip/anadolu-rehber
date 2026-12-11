@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "スメラ修道院", "description": "トラブゾン近郊のスメラ修道院。岩窟聖堂、重なるフレスコ画、長い歴史、最新の入場料、開場時間、アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/sumela-manastiri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumela_From_Across_Valley.JPG?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Trabzon", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.6921, "longitude": 39.6583}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "スメラ修道院は今、見学できますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。落石に対する最初の段階の保守・安全工事が完了し、修道院は2026年6月25日に再開しました。より広い範囲の修復が予定どおり続いているため、一部の区域が随時閉鎖されることがあります。訪れる前に公式の発表をご確認ください。"}}, {"@type": "Question", "name": "入場料はいくらですか。ミュゼカルトは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "外国人観光客は20ユーロで、2027年4月1日から22ユーロになります。トルコ国民はミュゼカルトが使え、18歳未満と65歳以上は無料です。国立公園、駐車場、シャトルの料金は入場券に含まれません。"}}, {"@type": "Question", "name": "修道院までの登りは大変ですか。", "acceptedAnswer": {"@type": "Answer", "text": "駐車場から約300〜400メートルの、ところどころ急な道を歩き、そのあと狭い階段を上ります。中程度の歩きですが、車椅子やベビーカーには向きません。"}}, {"@type": "Question", "name": "フレスコ画はどれくらい古いのですか。", "acceptedAnswer": {"@type": "Answer", "text": "見られる絵画の大半は18〜19世紀のもので、より古い層の上に描かれています。修復中に発見された隠された礼拝堂のフレスコ画は14世紀のもので、この修道院で知られる最古の絵画です。"}}, {"@type": "Question", "name": "聖母のイコンは今どこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "1923年に修道士たちが埋めたイコンは、1930年代初めに掘り出されてギリシアへ運ばれました。1952年8月以来、ギリシア北部のヴェルミオ山にある新しいパナギア・スメラ修道院に安置されています。"}}, {"@type": "Question", "name": "訪れるのに最適な時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "修道院は一年中開いています。夏と週末は非常に混み合い、早朝は比較的静かです。冬の雪に覆われた谷は幻想的ですが、道が凍ることがあります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">修道院の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">黒い山の聖母</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">地元では単に「メリエム・アナ」（聖母マリア）と呼ばれるこの修道院の名は、「スー・メラ」に由来し、ギリシア語で「黒」を意味するメラ山、つまり現在のカラダーを指しています。一部の研究者は、かつてここで崇められた、黒ずんだ色調の聖母のイコンを反映した名でもあるのではないかと考えています。修道院は、トラブゾン県マチカ郡のアルトゥンデレ渓谷にあり、この渓谷は1987年に国立公園に指定されました。マチカから約17 km、トラブゾンから約47 kmです。</p>
-        <p class="text-slateink leading-relaxed ">伝承では、創建は紀元後386年頃、テオドシウス1世の時代で、アテネから来た二人の修道士、バルナバと甥のソフロニオスの功績とされています。しかし、これほど早い年代を裏づける文書はなく、確かな記録が増えるのは13世紀以降です。修道院の真の黄金時代は、トレビゾンド皇帝アレクシオス3世コムネノス（在位1349〜1390年）の時代で、1365年の金印勅書が修道院の収入と特権を保証しました。</p>
-        <p class="text-slateink leading-relaxed ">1461年にトレビゾンドを征服したメフメト2世は、修道院を自らの保護下に置き、のちのスルタンたちも特権を更新し、贈り物を送りました。今日見られるもののほとんどは、18〜19世紀の修理と増築の成果です。1923年の住民交換で無人となったスメラは、数十年にわたり沈黙しましたが、現在はトルコ文化観光省が運営する博物館となっています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">地元では単に「メリエム・アナ」（聖母マリア）と呼ばれるこの修道院の名は、「スー・メラ」に由来し、ギリシア語で「黒」を意味するメラ山、つまり現在のカラダーを指しています。一部の研究者は、かつてここで崇められた、黒ずんだ色調の聖母のイコンを反映した名でもあるのではないかと考えています。修道院は、トラブゾン県マチカ郡のアルトゥンデレ渓谷にあり、この渓谷は1987年に国立公園に指定されました。マチカから約17 km、トラブゾンから約47 kmです。</p>
+        <p class="text-slateink leading-relaxed  ">伝承では、創建は紀元後386年頃、テオドシウス1世の時代で、アテネから来た二人の修道士、バルナバと甥のソフロニオスの功績とされています。しかし、これほど早い年代を裏づける文書はなく、確かな記録が増えるのは13世紀以降です。修道院の真の黄金時代は、トレビゾンド皇帝アレクシオス3世コムネノス（在位1349〜1390年）の時代で、1365年の金印勅書が修道院の収入と特権を保証しました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">1461年にトレビゾンドを征服したメフメト2世は、修道院を自らの保護下に置き、のちのスルタンたちも特権を更新し、贈り物を送りました。今日見られるもののほとんどは、18〜19世紀の修理と増築の成果です。1923年の住民交換で無人となったスメラは、数十年にわたり沈黙しましたが、現在はトルコ文化観光省が運営する博物館となっています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="byzantine" class="filter-btn">ビザンツ・トレビゾンド時代</button><button type="button" data-val="ottoman" class="filter-btn">オスマン時代</button><button type="button" data-val="modern" class="filter-btn">共和国時代と現在</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="byzantine" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元後386年（伝承）</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">洞窟とイコン</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖なる空間</button><button type="button" data-val="life" class="filter-btn">修道生活</button><button type="button" data-val="water" class="filter-btn">水利施設</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kaya-kilisesi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Church%2C_Sumela.JPG?width=1920" data-cap="岩窟聖堂" aria-label="写真を拡大: 岩窟聖堂"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Church%2C_Sumela.JPG?width=800" alt="岩窟聖堂" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -380,6 +398,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -391,7 +411,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">岩に描かれた絵本</h2>
         <p class="text-stone-300 leading-relaxed">スメラの真の宝は、岩窟聖堂と礼拝堂を埋め尽くす壁画です。壁画は一度に描かれたのではなく、何世代にもわたって重ねられました。1960年代にセマヴィ・エイチェが調査したとき、碑文から1710年と1732年の年代を読み取り、壁によっては三つの層を見分けることができました。下の層のほうが古く、質も高いと考えられています。</p><p class="text-stone-300 leading-relaxed">長い放棄の歳月のあいだ、フレスコ画は湿気や霜、さらには引っかき傷や落書きによって傷みました。2015年以降の工事で表面は洗浄・補強され、その過程で、これまで知られていなかった絵画も姿を現しました。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">幾重にも重なる層</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">18〜19世紀のフレスコ画は、より古い絵の上に描かれており、漆喰がはがれた場所では、下の層が透けて見えます。</p>
@@ -411,11 +431,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">岩にかけられた信仰</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝承によれば、4世紀末、アテネに住んでいた二人の修道士、バルナバと甥のソフロニオスは、夢の中で聖母マリアを見ました。聖母は、聖ルカが描いたと信じられる奇跡のイコンが、黒海の彼方のメラ山へ運ばれたので、そこで探すように告げました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">長く険しい旅の末に、修道士たちはアルトゥンデレ渓谷の上の切り立った断崖にある洞窟にたどり着きました。そしてそこに、イコンがあったのです。二人は洞窟を最初の聖堂とし、岩に最初の庵室を刻みました。何世紀ものあいだに、壁は絵画で覆われ、庵室は増え、修道院は断崖に沿って広がりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">今日スメラに登る人は誰もが、同じ疑問を抱きます。これほど急な岩壁に、どうしてこんなに大きなものを建てられたのだろう、と。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">伝承によれば、4世紀末、アテネに住んでいた二人の修道士、バルナバと甥のソフロニオスは、夢の中で聖母マリアを見ました。聖母は、聖ルカが描いたと信じられる奇跡のイコンが、黒海の彼方のメラ山へ運ばれたので、そこで探すように告げました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">長く険しい旅の末に、修道士たちはアルトゥンデレ渓谷の上の切り立った断崖にある洞窟にたどり着きました。そしてそこに、イコンがあったのです。二人は洞窟を最初の聖堂とし、岩に最初の庵室を刻みました。何世紀ものあいだに、壁は絵画で覆われ、庵室は増え、修道院は断崖に沿って広がりました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">今日スメラに登る人は誰もが、同じ疑問を抱きます。これほど急な岩壁に、どうしてこんなに大きなものを建てられたのだろう、と。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">ソフロニオス</h3>
@@ -432,7 +453,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">スメラに関する学術研究と公的記録から選んだ資料です。要約はあくまで目安としてご覧ください。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.belleten.gov.tr/tam-metin/3260/tur" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">主要な研究</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Trabzon Yakınında Meryem Ana (Sumela) Manastırı – Arkeolojik ve Tarihî Değer ile Bugünkü Durumu Hakkında Bir Araştırma</h3>
@@ -543,10 +564,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マチカ (Maçka)</td><td class="px-5 py-2.5 text-slateink">約17 km</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">トラブゾン中心部</td><td class="px-5 py-2.5 text-slateink">約47 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">トラブゾン空港</td><td class="px-5 py-2.5 text-slateink">約52 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ハムシキョイ (Hamsiköy)</td><td class="px-5 py-2.5 text-slateink">約40 km</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ウズンギョル (Uzungöl)</td><td class="px-5 py-2.5 text-slateink">約145 km</td><td class="px-5 py-2.5 text-slateink">約2時間30分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">スメラ＋マチカ周辺</h3><p class="text-sm text-slateink mt-2 leading-relaxed">早朝にスメラを訪れ、向かいの斜面の展望所から修道院の全景を眺めます。午後はライスプディングで有名なハムシキョイへ向かい、帰りにマチカに立ち寄ります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">スメラ＋トラブゾン市内</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中をスメラで過ごし、昼食後にトラブゾンへ戻ります。13世紀のアヤソフィア、アタテュルク・キョシュキュ、ボズテペからの眺めで一日を締めくくります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">トラブゾン中心部からマチカへは、ドルムシュ（ミニバス）が定期的に走っています。シーズン中は、トラブゾンのメイダン広場やマチカから、修道院行きのツアー用ミニバスも出ます。時刻表は季節によって変わるため、出発前に最終の帰りの便をご確認ください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">駐車場から300〜400メートルの道と、最後の階段は急で、雨の日は滑りやすくなるため、しっかりした靴を履いてください。谷はよく霧に包まれます。眺めがよいのは午前中です。訪れる前に、文化観光省の最新の発表をご確認ください。</p></div>
         </div>
@@ -631,6 +652,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -638,7 +663,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

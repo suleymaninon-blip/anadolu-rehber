@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ラブランダ", "description": "ミラス上方のラブランダのガイド。ヘカトムノス朝のゼウス・ラブラウンドス聖域、神殿、アンドロン、聖なる道、見学情報、行き方を紹介します。", "url": "https://anatoliaguides.com/ja/labranda/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sanctuary_of_Zeus_Labraundos%2C_Labraunda%2C_Caria%2C_Turkey.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.42, "longitude": 27.81}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ラブランダはどこにありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ムーラ県ミラスの北約14 km、カルグジャク村の近くの山の斜面にあり、標高は約650〜700 mです。"}}, {"@type": "Question", "name": "ラブランダはなぜ重要なのですか？", "acceptedAnswer": {"@type": "Answer", "text": "カリアで最も神聖な場所である、ゼウス・ラブラウンドスの聖域だからです。紀元前4世紀に、ヘカトムノス朝が神殿、饗宴の間、テラスで聖域を壮大なものにしました。"}}, {"@type": "Question", "name": "入場料はかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "turkishmuseums.comの文化観光省のページでは、入場料はすべての来訪者で無料と記載されています。訪問前にミラス博物館で確認しておくとよいでしょう。"}}, {"@type": "Question", "name": "公共交通機関でラブランダに行けますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ、定期的な運行はありません。ミラスからタクシーを利用するか、自分の車が必要です。"}}, {"@type": "Question", "name": "見学にはどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "約1.5〜2時間です。エウロモスと組み合わせれば、半日のコースになります。"}}, {"@type": "Question", "name": "「ラブランダ」という名前はどこから来たのですか？", "acceptedAnswer": {"@type": "Answer", "text": "双頭の斧を意味する「ラブリュス」に由来します。この地方では、ゼウスは肩に双頭の斧をかついだ姿で表されました。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">聖域</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">都市ではなく、神の山の隠れ家</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ラブランダは都市ではなく、カリア人がゼウス・ラブラウンドス（ゼウス・ストラティオスとも）に捧げた、郊外の聖域でした。名は、双頭の斧「ラブリュス」に由来します。この地方では、ゼウスは片手に蓮の飾りのついた笏を持ち、肩に双頭の斧をかついだ姿で表されました。この場所はアルカイック期から祭祀の中心で、聖なるプラタナスの林と、のちの建造物を予告するような小さな神殿がありました。</p>
-        <p class="text-slateink leading-relaxed ">ヘロドトスによれば、カリア人はペルシアに大敗した後、生き残った者たちがこの聖なる林に逃れました。また、この名でゼウスに犠牲を捧げたのはカリア人だけだとも記しています。聖域の政治的な重みは、ペルシアの太守としてカリアを治めたヘカトムノス朝のもと、紀元前4世紀に頂点に達しました。マウソロスは擁壁、テラス、ミュラサからの舗装道路、ストア、アンドロンを造り、その弟イドリエウスは新しいゼウス神殿、第二のアンドロン、その他の建物を加えました。</p>
-        <p class="text-slateink leading-relaxed ">ヘカトムノス朝の滅亡後、ラブランダは紀元前3世紀にミュラサの支配下に入りましたが、集落はローマ時代、ビザンツ時代を通じて続き、教会や浴場が後の層として加わりました。遺跡は1948年から発掘・研究され、現在は問題なく見学できるほど解明されています。体験全体を形づくっているのは斜面です。建物は岩の多い丘の斜面にテラス状に並び、階段で結ばれています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ラブランダは都市ではなく、カリア人がゼウス・ラブラウンドス（ゼウス・ストラティオスとも）に捧げた、郊外の聖域でした。名は、双頭の斧「ラブリュス」に由来します。この地方では、ゼウスは片手に蓮の飾りのついた笏を持ち、肩に双頭の斧をかついだ姿で表されました。この場所はアルカイック期から祭祀の中心で、聖なるプラタナスの林と、のちの建造物を予告するような小さな神殿がありました。</p>
+        <p class="text-slateink leading-relaxed  ">ヘロドトスによれば、カリア人はペルシアに大敗した後、生き残った者たちがこの聖なる林に逃れました。また、この名でゼウスに犠牲を捧げたのはカリア人だけだとも記しています。聖域の政治的な重みは、ペルシアの太守としてカリアを治めたヘカトムノス朝のもと、紀元前4世紀に頂点に達しました。マウソロスは擁壁、テラス、ミュラサからの舗装道路、ストア、アンドロンを造り、その弟イドリエウスは新しいゼウス神殿、第二のアンドロン、その他の建物を加えました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ヘカトムノス朝の滅亡後、ラブランダは紀元前3世紀にミュラサの支配下に入りましたが、集落はローマ時代、ビザンツ時代を通じて続き、教会や浴場が後の層として加わりました。遺跡は1948年から発掘・研究され、現在は問題なく見学できるほど解明されています。体験全体を形づくっているのは斜面です。建物は岩の多い丘の斜面にテラス状に並び、階段で結ばれています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">アルカイック期・古典期</button><button type="button" data-val="hekatomnid" class="filter-btn">ヘカトムノス朝</button><button type="button" data-val="later" class="filter-btn">ヘレニズム〜ビザンツ期</button><button type="button" data-val="modern" class="filter-btn">発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">アルカイック期</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">プラタナスの林の祭祀</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">聖域</button><button type="button" data-val="hekatomnid" class="filter-btn">ヘカトムノス朝の建物</button><button type="button" data-val="landscape" class="filter-btn">道と墓</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tapinak" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -406,6 +424,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（8）</button>
+      </div>
     </div>
   </section>
 
@@ -417,7 +437,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">神の住まい、王朝のショーケース</h2>
         <p class="text-stone-300 leading-relaxed">ラブランダを特別なものにしているのは、宗教的な場所が政治的な誇示の舞台となった過程です。ヘカトムノス朝はペルシアの太守としてカリアを治めましたが、民衆が最も崇敬する神の聖域を、自らの権力のための華やかな舞台に変える術を心得ていました。</p><p class="text-stone-300 leading-relaxed">饗宴の間、大理石のファサード、儀礼の道は、ゼウスと王朝の両方の輝きを訪れる人々に感じさせるよう設計されました。研究者の間では、この配置に宮殿のような機能があったかどうかも論じられています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">テラスの言語</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">傾斜地では、建物が擁壁と階段で結ばれたテラスに並んでおり、見学は儀礼的な登攀のように展開します。</p>
@@ -437,11 +457,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">ヘカトムノス朝の聖なる山</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ラブランダは、カリア王国で最も神聖な場所でした。山の頂には、ゼウス・ラブラウンドスに捧げられた神殿が立っていました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">「ラブリュス」とは、双頭の斧のことです。伝説によれば、この聖なる斧はラブランダに保管されていました。その斧を見た者は、神々から正統な支配者とみなされたといいます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ヘカトムノス朝は、毎年ここで大祭を催しました。今日、丘の斜面には半ば崩れた円柱が立っていますが、聖なる斧は失われました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ラブランダは、カリア王国で最も神聖な場所でした。山の頂には、ゼウス・ラブラウンドスに捧げられた神殿が立っていました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">「ラブリュス」とは、双頭の斧のことです。伝説によれば、この聖なる斧はラブランダに保管されていました。その斧を見た者は、神々から正統な支配者とみなされたといいます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ヘカトムノス朝は、毎年ここで大祭を催しました。今日、丘の斜面には半ば崩れた円柱が立っていますが、聖なる斧は失われました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">マウソロス</h3>
@@ -463,7 +484,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ラブランダに関する公的記録、発掘報告、古代の文献の一部です。多くは英語またはトルコ語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2188-mugla-labraunda-archeological-site/2188/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公式資料</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Muğla Labraunda Archaeological Site</h3>
@@ -568,10 +589,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ミラス</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">エウロモス</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ミラス・ボドルム空港</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ボドルム中心部</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ヘラクレイア（バフェ湖）</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ラブランダ＋エウロモス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中にラブランダを訪れ、午後に幹線道路沿いのエウロモスのゼウス神殿に立ち寄ります。1日で、二つの異なるゼウス信仰を比べることができます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ラブランダ＋ヘラクレイア＋バフェ湖</h3><p class="text-sm text-slateink mt-2 leading-relaxed">山の聖域の後は、バフェ湖畔のヘラクレイアへ向かいます。ラトモス山の丸い巨石の間で、湖のほとりで1日を締めくくります。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡への定期的な公共交通機関はありません。ミラスからタクシーを利用するか、車で向かいます。最後の区間は狭い田舎道です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は日陰が少ないため、早めに出かけ、歩きやすい靴をお履きください。湿った天候では、石の表面が滑りやすくなります。</p></div>
         </div>
@@ -656,6 +677,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -663,7 +688,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

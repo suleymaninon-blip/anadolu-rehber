@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アルスランテペ", "description": "マラティヤのアルスランテペ。国家と官僚制の最古の痕跡、前4千年紀の宮殿、メリドの獅子、世界遺産、入場料、開館時間、アクセスを紹介します。", "url": "https://anatoliaguides.com/ja/arslantepe/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arslantepe1.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Malatya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3822, "longitude": 38.3612}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "アルスランテペはどこにありますか？", "acceptedAnswer": {"@type": "Answer", "text": "マラティヤのバッタルガジ郡オルドゥズにあり、市の中心部から東へ約7kmです。"}}, {"@type": "Question", "name": "なぜ世界遺産に登録されているのですか？", "acceptedAnswer": {"@type": "Answer", "text": "前4千年紀末に、文字以前の国家組織と高度な官僚制がどう生まれたかを、現地で非常に良い保存状態で示すからです。宮殿複合体、印章の押印、最古の剣がその評価を支えています。"}}, {"@type": "Question", "name": "現在は見学できますか？", "acceptedAnswer": {"@type": "Answer", "text": "マラティヤ県庁によると、はい。通路と屋根の整備のため2025年9月1日に閉鎖されていた遺跡は、2026年8月8日に再開しました。訪問前にturkishmuseums.comで最新の状況をご確認ください。"}}, {"@type": "Question", "name": "入場料はいくらですか？MüzeKartは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "公式サイトにはトルコ国民200 TL、外国人5 €とあり、MüzeKartが使えます。料金は変わることがあります。"}}, {"@type": "Question", "name": "どのくらい時間をみればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "丘だけなら1.5〜2時間で足ります。マラティヤ博物館も訪れるなら、半日を見込んでください。"}}, {"@type": "Question", "name": "獅子の門の像は本物ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。入口の王の像と獅子像はレプリカで、原品はアンカラのアナトリア文明博物館に展示されています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">丘</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">ユーフラテス川の近くで重なる、いくつもの層</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">アルスランテペは、マラティヤ中心部の東約7kmにあるオルドゥズの果樹園の間にそびえる人工の丘です。テル（遺丘）の面積は約4.5ヘクタールで、ユーフラテス川の右岸から約15km離れた、肥沃なマラティヤ平野の中央に位置します。ユネスコによると、ここには少なくとも前6千年紀から後期ローマ時代まで人が住んでいました。</p>
-        <p class="text-slateink leading-relaxed ">この丘を有名にしたのは、前4千年紀末の層です。この時代、倉庫、儀礼の広間、彩色された壁を備えた宮殿複合体が建てられました。何千もの粘土の印章押印は、物資や人が記録によって管理されていたことを示します。つまり、文字が現れる前に高度な官僚制がすでに機能していたのです。</p>
-        <p class="text-slateink leading-relaxed ">物語はここで終わりません。ヒッタイトの文献でマリティヤと呼ばれたこの都市は、帝国の崩壊後にメリド（マリジ）として後期ヒッタイト王国の中心となり、獅子が守る門で知られました。前712年にアッシリア王サルゴン2世が都市を破壊し、丘は以前の重要性を取り戻すことはありませんでした。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">アルスランテペは、マラティヤ中心部の東約7kmにあるオルドゥズの果樹園の間にそびえる人工の丘です。テル（遺丘）の面積は約4.5ヘクタールで、ユーフラテス川の右岸から約15km離れた、肥沃なマラティヤ平野の中央に位置します。ユネスコによると、ここには少なくとも前6千年紀から後期ローマ時代まで人が住んでいました。</p>
+        <p class="text-slateink leading-relaxed  ">この丘を有名にしたのは、前4千年紀末の層です。この時代、倉庫、儀礼の広間、彩色された壁を備えた宮殿複合体が建てられました。何千もの粘土の印章押印は、物資や人が記録によって管理されていたことを示します。つまり、文字が現れる前に高度な官僚制がすでに機能していたのです。</p>
+        <p class="text-slateink leading-relaxed  m-ek">物語はここで終わりません。ヒッタイトの文献でマリティヤと呼ばれたこの都市は、帝国の崩壊後にメリド（マリジ）として後期ヒッタイト王国の中心となり、獅子が守る門で知られました。前712年にアッシリア王サルゴン2世が都市を破壊し、丘は以前の重要性を取り戻すことはありませんでした。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="chalco" class="filter-btn">銅石器時代</button><button type="button" data-val="bronze" class="filter-btn">青銅器・鉄器時代</button><button type="button" data-val="research" class="filter-btn">発見と保護</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="chalco" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">前4300〜3900年ごろ</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">最初の日干しレンガの家</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="state" class="filter-btn">4千年紀の国家の痕跡</button><button type="button" data-val="later" class="filter-btn">後の時代と博物館</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-saray" data-group="state" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-malatya-muzesi" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">文字以前の記録：国家の静かな文書庫</h2>
         <p class="text-stone-300 leading-relaxed">アルスランテペの独自性は、文字以前の国家と官僚制の誕生を現地で示せることです。印章の押印は、物資と人の流れが記録で管理されていたことを示唆し、宮殿の配置はその管理に空間的な形を与えているように見えます。</p><p class="text-stone-300 leading-relaxed">南メソポタミアのウルク世界との関係は、長く議論されてきました。長年発掘を率いたマルチェッラ・フランジパーネによると、アルスランテペの発展は地元で生まれたもので、宮殿はそれ以前の儀礼建築の自然な延長です。この見方は広く受け入れられていますが、細部はすべて議論の余地があります。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">文字のない行政</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">何千もの印章押印は、記録の管理が文字よりずっと前に始まっていたことを示します。</p>
@@ -417,7 +437,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ユネスコの文書と発掘隊の出版物から選んだ一覧です。要約は入門的なものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1622/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Arslantepe Mound</h3>
@@ -522,10 +542,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マラティヤ中心部</td><td class="px-5 py-2.5 text-slateink">約7km</td><td class="px-5 py-2.5 text-slateink">約15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マラティヤ博物館</td><td class="px-5 py-2.5 text-slateink">約10km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マラティヤ空港（MLX）</td><td class="px-5 py-2.5 text-slateink">約28km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">バッタルガジ（旧マラティヤ）</td><td class="px-5 py-2.5 text-slateink">約15km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ダレンデ</td><td class="px-5 py-2.5 text-slateink">約100km</td><td class="px-5 py-2.5 text-slateink">約1時間30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">エラズー</td><td class="px-5 py-2.5 text-slateink">約110km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アルスランテペ＋マラティヤ博物館</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まず丘を見学し、そのあとマラティヤ博物館で丘から出た武器、印章、レリーフを見ます。現地で見た構造物と展示品を結びつけられます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アルスランテペ＋バッタルガジ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午後はバッタルガジ（旧マラティヤ）に移動し、歴史ある街並みを歩きます。丘の先史時代の層から、地域のその後の時代まで一日でたどれます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">公共交通の路線や時刻は変わることがあるため、マラティヤで最新の情報を尋ねてください。タクシーか自家用車が最も便利です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏の平野はとても暑くなるため、早めに到着し、帽子と水を持参してください。通路は2026年に改修されました。車いすやベビーカーでの利用は、事前に博物館（+90 422 337 24 82）にご相談ください。</p></div>
         </div>
@@ -610,6 +630,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -617,7 +641,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

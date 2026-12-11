@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Arslantepe", "description": "Arslantepe bei Malatya: früheste Spuren von Staat und Bürokratie, ein Palast des 4. Jahrtausends v. Chr., Melids Löwen, UNESCO-Status, Eintritt und Anreise.", "url": "https://anatoliaguides.com/de/arslantepe/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arslantepe1.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Malatya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3822, "longitude": 38.3612}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Arslantepe?", "acceptedAnswer": {"@type": "Answer", "text": "In Orduzu im Bezirk Battalgazi von Malatya, etwa 7 km östlich des Stadtzentrums."}}, {"@type": "Question", "name": "Warum steht Arslantepe auf der UNESCO-Liste?", "acceptedAnswer": {"@type": "Answer", "text": "Weil es vor Ort und in hervorragendem Erhaltungszustand zeigt, wie sich am Ende des 4. Jahrtausends v. Chr. vor der Schrift staatliche Organisation und eine ausgefeilte Bürokratie herausbildeten; Palastkomplex, Siegelabdrücke und die ältesten Schwerter stützen diese Bewertung."}}, {"@type": "Question", "name": "Ist die Stätte derzeit geöffnet?", "acceptedAnswer": {"@type": "Answer", "text": "Laut der Gouverneursverwaltung von Malatya ja: Die Stätte, die am 1. September 2025 wegen Wartung von Wegen und Dach schloss, öffnete am 8. August 2026 wieder. Prüfen Sie vor dem Besuch den aktuellen Stand auf turkishmuseums.com."}}, {"@type": "Question", "name": "Wie hoch ist der Eintritt, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Die offizielle Website nennt 200 TL für türkische Staatsbürger und 5 € für ausländische Besucher; die MüzeKart gilt. Die Preise können sich ändern."}}, {"@type": "Question", "name": "Wie viel Zeit sollte ich einplanen?", "acceptedAnswer": {"@type": "Answer", "text": "Für den Hügel genügen 1,5–2 Stunden. Wenn Sie auch das Museum von Malatya besuchen, planen Sie einen halben Tag ein."}}, {"@type": "Question", "name": "Sind die Statuen am Löwentor original?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Königsstatue und die Löwenfiguren am Eingang sind Kopien; die Originale stehen im Museum für anatolische Zivilisationen in Ankara."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DER HÜGEL</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Schicht um Schicht, nicht weit vom Euphrat</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Arslantepe ist ein künstlicher Hügel etwa 7 km östlich von Malatya, der zwischen den Gärten von Orduzu aufragt. Der Tell misst rund 4,5 Hektar und liegt mitten in der fruchtbaren Ebene von Malatya, etwa 15 km vom rechten Ufer des Euphrat entfernt. Laut UNESCO war der Ort mindestens vom 6. Jahrtausend v. Chr. bis in die spätrömische Zeit besiedelt.</p>
-        <p class="text-slateink leading-relaxed ">Berühmt macht den Hügel seine Schicht vom Ende des 4. Jahrtausends v. Chr. Damals entstand hier ein Palastkomplex mit Magazinen, Zeremonialräumen und bemalten Wänden. Tausende Siegelabdrücke auf Ton belegen, dass Waren und Menschen über Aufzeichnungen verwaltet wurden, dass also schon vor der Schrift eine ausgefeilte Bürokratie arbeitete.</p>
-        <p class="text-slateink leading-relaxed ">Die Geschichte geht weiter. In hethitischen Quellen heißt die Stadt Malitiya; nach dem Ende des Reiches wurde sie als Melid (Malizi) zum Zentrum eines späthethitischen Königreichs und war für ihr von Löwen bewachtes Tor bekannt. 712 v. Chr. zerstörte der assyrische König Sargon II. die Stadt, und der Hügel erlangte seine frühere Bedeutung nie zurück.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Arslantepe ist ein künstlicher Hügel etwa 7 km östlich von Malatya, der zwischen den Gärten von Orduzu aufragt. Der Tell misst rund 4,5 Hektar und liegt mitten in der fruchtbaren Ebene von Malatya, etwa 15 km vom rechten Ufer des Euphrat entfernt. Laut UNESCO war der Ort mindestens vom 6. Jahrtausend v. Chr. bis in die spätrömische Zeit besiedelt.</p>
+        <p class="text-slateink leading-relaxed  ">Berühmt macht den Hügel seine Schicht vom Ende des 4. Jahrtausends v. Chr. Damals entstand hier ein Palastkomplex mit Magazinen, Zeremonialräumen und bemalten Wänden. Tausende Siegelabdrücke auf Ton belegen, dass Waren und Menschen über Aufzeichnungen verwaltet wurden, dass also schon vor der Schrift eine ausgefeilte Bürokratie arbeitete.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Die Geschichte geht weiter. In hethitischen Quellen heißt die Stadt Malitiya; nach dem Ende des Reiches wurde sie als Melid (Malizi) zum Zentrum eines späthethitischen Königreichs und war für ihr von Löwen bewachtes Tor bekannt. 712 v. Chr. zerstörte der assyrische König Sargon II. die Stadt, und der Hügel erlangte seine frühere Bedeutung nie zurück.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="chalco" class="filter-btn">Chalkolithikum</button><button type="button" data-val="bronze" class="filter-btn">Bronze- und Eisenzeit</button><button type="button" data-val="research" class="filter-btn">Entdeckung und Schutz</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="chalco" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">um 4300–3900 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die ersten Lehmziegelhäuser</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="state" class="filter-btn">Spuren des Staates im 4. Jahrtausend</button><button type="button" data-val="later" class="filter-btn">Spätere Epochen und das Museum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-saray" data-group="state" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-malatya-muzesi" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Aufzeichnung vor der Schrift: das stille Archiv des Staates</h2>
         <p class="text-stone-300 leading-relaxed">Das Besondere an Arslantepe ist, dass es das Entstehen von Staat und Bürokratie vor der Schrift vor Ort zeigen kann. Die Siegelabdrücke legen nahe, dass der Fluss von Waren und Menschen über Aufzeichnungen kontrolliert wurde, und der Palastgrundriss scheint dieser Kontrolle eine räumliche Gestalt zu geben.</p><p class="text-stone-300 leading-relaxed">Das Verhältnis zur Uruk-Welt Südmesopotamiens ist lange diskutiert worden. Nach Marcella Frangipane, die die Grabungen viele Jahre leitete, war die Entwicklung in Arslantepe lokalen Ursprungs und der Palast eine natürliche Fortsetzung früherer Zeremonialbauten; diese Sicht ist weit akzeptiert, doch jedes Detail bleibt diskutierbar.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Verwaltung ohne Schrift</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Tausende Siegelabdrücke zeigen, dass die Buchführung lange vor der Schrift begann.</p>
@@ -416,7 +436,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl an UNESCO-Dokumenten und Veröffentlichungen des Grabungsteams; die Zusammenfassungen sind nur einführend.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1622/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Welterbe</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Arslantepe Mound</h3>
@@ -521,10 +541,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Malatya</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Museum von Malatya</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Malatya (MLX)</td><td class="px-5 py-2.5 text-slateink">~28 km</td><td class="px-5 py-2.5 text-slateink">~30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Battalgazi (Alt-Malatya)</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Darende</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Elazığ</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 45 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Arslantepe + Museum von Malatya</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie zuerst den Hügel und sehen Sie danach im Museum von Malatya die Waffen, Siegel und Reliefs, die von dort stammen. So verbinden Sie die vor Ort gesehenen Bauten mit den Objekten in den Vitrinen.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Arslantepe + Battalgazi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Fahren Sie am Nachmittag weiter nach Battalgazi (Alt-Malatya) und spazieren Sie durch die historische Bausubstanz. So reicht der Tag von den vorgeschichtlichen Schichten des Hügels bis zu den späteren Epochen der Region.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Linien und Fahrpläne des öffentlichen Nahverkehrs ändern sich; fragen Sie in Malatya nach den aktuellen Möglichkeiten. Mit Taxi oder eigenem Auto gelangt man am praktischsten hin.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Im Sommer wird es in der Ebene sehr heiß; kommen Sie früh und nehmen Sie Hut und Wasser mit. Die Wege wurden 2026 erneuert; für Rollstuhl- und Kinderwagenzugang wenden Sie sich vorab ans Museum (+90 422 337 24 82).</p></div>
         </div>
@@ -609,6 +629,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -616,7 +640,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

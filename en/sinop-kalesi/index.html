@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Sinop Castle", "description": "Sinop Castle: walls of the Milesian colony Sinope, the Seljuk inner citadel and the Sinop Historical Prison Museum, Anatolia's Alcatraz. History and visiting guide.", "url": "https://anatoliaguides.com/en/sinop-kalesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinop-Castle.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Sinop", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 42.0258, "longitude": 35.1536}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are Sinop Castle and the Sinop Historical Prison the same place?", "acceptedAnswer": {"@type": "Answer", "text": "The prison stands inside the inner citadel of Sinop Castle, so the two share the same walls. The museum ticket covers the prison; the outer walls can be walked for free."}}, {"@type": "Question", "name": "Who built Sinop Castle?", "acceptedAnswer": {"@type": "Answer", "text": "It is not the work of a single ruler. The Hellenistic wall line belongs to ancient Sinope, while the inner citadel's present form rests largely on repairs after the Seljuk conquest of 1214. Further additions were made in Roman, Byzantine and Ottoman times."}}, {"@type": "Question", "name": "How much does the prison museum cost?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Ministry's page it costs 200 TL for adult Turkish citizens and €6 for foreign adults. Museum Card is valid. Check before you go, since prices can change."}}, {"@type": "Question", "name": "Which day is Sinop Castle closed?", "acceptedAnswer": {"@type": "Answer", "text": "The Historical Prison Museum is closed on Mondays. The Sinop Museum is closed on Tuesdays."}}, {"@type": "Question", "name": "Is Diogenes buried in Sinop?", "acceptedAnswer": {"@type": "Answer", "text": "Diogenes was born in Sinope, but ancient sources say he died in Corinth. Sinop still claims him as its own philosopher."}}, {"@type": "Question", "name": "How much time do I need at the castle?", "acceptedAnswer": {"@type": "Answer", "text": "Allow at least an hour and a half for the prison museum and half a day with the walls and surroundings. Add the Sinop Museum and you can plan a full day."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">CASTLE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A peninsula city almost surrounded by sea</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Sinop sits on a narrow isthmus joining the mainland to the Boztepe Peninsula, with a natural harbor on each side. As the most sheltered anchorage on the Anatolian Black Sea coast it grew into the Milesian colony of Sinope and later became a capital of the kings of Pontus. Excavating at Sinop Kale, Owen Doonan and his team found traces of seasonal fishing settlements from the Early Bronze and Iron Ages just outside the walls.</p>
-        <p class="text-slateink leading-relaxed ">The present castle is not the work of a single age. Excavations documented the Hellenistic wall line, and the walls were repaired and extended in Roman and Byzantine times. When Seljuk Sultan I. Izzeddin Keykavus took the city in 1214, the inner citadel was strengthened and Arabic inscriptions were set into the walls. The Arabic and Greek inscription of 1215 in his name is among the best known documents of that period.</p>
-        <p class="text-slateink leading-relaxed ">In Ottoman times the castle continued as a shipyard and garrison; in 1887 a prison was built in the inner citadel and for about a century made it one of Turkey&#39;s best known jails. It was emptied in 1997 and reopened in 2025 as a renewed museum. Within the same walls, antiquity, the Seljuk age and recent history sit one above the other.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Sinop sits on a narrow isthmus joining the mainland to the Boztepe Peninsula, with a natural harbor on each side. As the most sheltered anchorage on the Anatolian Black Sea coast it grew into the Milesian colony of Sinope and later became a capital of the kings of Pontus. Excavating at Sinop Kale, Owen Doonan and his team found traces of seasonal fishing settlements from the Early Bronze and Iron Ages just outside the walls.</p>
+        <p class="text-slateink leading-relaxed  ">The present castle is not the work of a single age. Excavations documented the Hellenistic wall line, and the walls were repaired and extended in Roman and Byzantine times. When Seljuk Sultan I. Izzeddin Keykavus took the city in 1214, the inner citadel was strengthened and Arabic inscriptions were set into the walls. The Arabic and Greek inscription of 1215 in his name is among the best known documents of that period.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In Ottoman times the castle continued as a shipyard and garrison; in 1887 a prison was built in the inner citadel and for about a century made it one of Turkey&#39;s best known jails. It was emptied in 1997 and reopened in 2025 as a renewed museum. Within the same walls, antiquity, the Seljuk age and recent history sit one above the other.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="antik" class="filter-btn">Antiquity</button><button type="button" data-val="ortacag" class="filter-btn">Middle Ages</button><button type="button" data-val="yakin" class="filter-btn">Ottoman and After</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">c. 2300–700 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Fishing camp outside the wall</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="kale" class="filter-btn">Castle and Walls</button><button type="button" data-val="cezaevi" class="filter-btn">Prison</button><button type="button" data-val="muze" class="filter-btn">Museum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="kale" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Sinop_Overview_2009.JPG?width=1920" data-cap="Inner citadel and city walls" aria-label="Enlarge photo: Inner citadel and city walls"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sinop_Overview_2009.JPG?width=800" alt="Inner citadel and city walls" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -304,7 +322,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -352,6 +370,8 @@
           <a href="#m-muze" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (5)</button>
+      </div>
     </div>
   </section>
 
@@ -363,7 +383,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Anatolia&#39;s Alcatraz: the prison within the walls</h2>
         <p class="text-stone-300 leading-relaxed">One of the structures that made Sinop Castle famous across Turkey is the prison in the inner citadel. It opened in 1887 and was used until 1997, and many writers and thinkers were held here; the building is not just part of a castle but a place in Turkey&#39;s recent memory.</p><p class="text-stone-300 leading-relaxed">The renewed museum tells the stories of prisoners and guards, the workshops and the cells with a modern approach. New Seljuk inscriptions found in the castle walls during the restoration showed that another history lies beneath the prison building.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Seljuk inscriptions found in 2021</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">During restoration two new Seljuk inscriptions were uncovered in a structure on the south walls. They also recorded a Seljuk commander previously unknown.</p>
@@ -383,11 +403,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Philosopher in the Barrel</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Diogenes of Sinope had no fortune and no house, and he did not care. The story goes that he lived in a barrel and mocked people. By day he wandered with a lantern in his hand, saying, &#34;I am looking for an honest man.&#34;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">One day Alexander the Great came to see him. &#34;Diogenes, I will grant you whatever you ask,&#34; he said. Diogenes looked up: &#34;Just step out of my sunlight.&#34;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">As Alexander walked away he is said to have remarked, &#34;If I were not Alexander, I would wish to be Diogenes.&#34; Though ancient sources say the philosopher died in Corinth, Sinop has always counted him as its own.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Diogenes of Sinope had no fortune and no house, and he did not care. The story goes that he lived in a barrel and mocked people. By day he wandered with a lantern in his hand, saying, &#34;I am looking for an honest man.&#34;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">One day Alexander the Great came to see him. &#34;Diogenes, I will grant you whatever you ask,&#34; he said. Diogenes looked up: &#34;Just step out of my sunlight.&#34;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">As Alexander walked away he is said to have remarked, &#34;If I were not Alexander, I would wish to be Diogenes.&#34; Though ancient sources say the philosopher died in Corinth, Sinop has always counted him as its own.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_diyojen_lxrjgn" alt="Diogenes" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Diogenes</h3>
@@ -404,7 +425,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">The information on this page rests on the following academic and official sources.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://antiquity.ac.uk/projgall/doonan351" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation Report</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sinope ancient Kale excavations 2015: towards a new model of mobile fishing communities and incipient trade in the Black Sea</h3>
@@ -509,10 +530,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sinop Airport</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Hamsilos Fjord</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Samsun</td><td class="px-5 py-2.5 text-slateink">~170 km</td><td class="px-5 py-2.5 text-slateink">~3 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kastamonu</td><td class="px-5 py-2.5 text-slateink">~170 km</td><td class="px-5 py-2.5 text-slateink">~3 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~450 km</td><td class="px-5 py-2.5 text-slateink">~6 h</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Half day: castle and museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Historical Prison Museum in the morning, then walk the walls and the seafront. Finish with the Sinop Museum in the afternoon.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Full day: Sinop and Boztepe</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the castle and museum, explore the old streets and the harbor. In the evening watch the sunset from the slopes of the Boztepe Peninsula.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sinop Airport has scheduled flights, about ten minutes from town. Intercity buses reach Sinop from Samsun, Kastamonu and Ankara.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The museum is crowded at the end of summer and on weekends; going early helps. Watch for sections without railings if you walk on top of the walls.</p></div>
         </div>
@@ -597,6 +618,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -604,7 +629,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

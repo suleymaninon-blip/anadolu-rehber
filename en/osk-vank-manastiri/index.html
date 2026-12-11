@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Öşk Vank Monastery", "description": "Öşk Vank in Uzundere, Erzurum: the Georgian cathedral built in 963–973 by the Bagratid princes David and Bagrat. Architecture, reliefs and current visiting status.", "url": "https://anatoliaguides.com/en/osk-vank-manastiri/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96sk_Vank_12_06_1988_georgische_Klosterkirche.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Erzurum", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.6137, "longitude": 41.5421}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Öşk Vank open to visitors right now?", "acceptedAnswer": {"@type": "Answer", "text": "According to June 2026 reports the interior can no longer be entered, but the building can be seen from outside. Because the structure is at risk of collapse this may change, so confirm with the authorities."}}, {"@type": "Question", "name": "Who built Öşk Vank, and when?", "acceptedAnswer": {"@type": "Answer", "text": "The Georgian Bagratid princes Bagrat Eristavt-Eristavi and David Magistros (later Kuropalates David III), between 963 and 973. The architect is named as Grigol in the inscriptions."}}, {"@type": "Question", "name": "Which tradition does the building belong to?", "acceptedAnswer": {"@type": "Answer", "text": "It was built by Georgian Bagratid princes, its inscriptions are in Georgian, and the church belongs to the Georgian Orthodox tradition. “Vank” is the word used in the region for a monastery."}}, {"@type": "Question", "name": "Was the building used as a mosque?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. According to sources the monastery closed around the 17th century; from the 19th century only its south arm was used as a mosque, and worship continued into the second half of the 20th century."}}, {"@type": "Question", "name": "Why has restoration not begun?", "acceptedAnswer": {"@type": "Answer", "text": "The Ministry opened a tender in 2018 and survey and restitution projects have been prepared, yet as of June 2026 restoration had not started. The district mayor says repair is being discussed together with the repair of a Muslim place of worship in Georgia. Follow official announcements."}}, {"@type": "Question", "name": "What else is nearby?", "acceptedAnswer": {"@type": "Answer", "text": "Uzundere district has Lake Tortum and Tortum Waterfall as well as Engüzekkapı Castle. On the Artvin side, Georgian monuments such as İşhan and Dörtkilise are also close."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CHURCH</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">The brothers&#39; cathedral</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Öşk Vank is the work of the Bagratid dynasty, who ruled Tao before the Georgian kingdom was united. According to its inscriptions, the church was built in the names of the sons of Kuropalates Adarnase: Bagrat, “duke of dukes”, and the magistros David, later Kuropalates David III. The architect was named Grigol. Sources place the laying of the foundations in 963 and completion around 973, though some studies extend the end date into the mid-970s. The church was dedicated to St John the Baptist and was also conceived as the burial church of the Bagrationi of Tao.</p>
-        <p class="text-slateink leading-relaxed ">The plan is a triconch inscribed in a cross, with two-storey side chambers flanking the apses. The tall dome, resting on four free-standing piers, is 24-sided inside and has twelve windows outside. A square, domed porch on the south arm forms the main entrance, while blind arches on engaged columns give the façades their rhythm. Scholars of the region describe it as one of the largest and architecturally most complex buildings of the Eastern Christian world.</p>
-        <p class="text-slateink leading-relaxed ">After the death of David III in 1001 the region passed to Byzantine rule; the roof was renewed in the 1020s with the support of Basil II and Constantine VIII, and the interior was painted in 1036 on the order of Jojik Patrikios. In the Middle Ages the monastery was an important centre of manuscript production. Once it ceased to function as a Georgian Orthodox monastery, the building stood largely alone for centuries; from the 19th century its south arm was used as a mosque, and in 1985 the building was placed under protection.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Öşk Vank is the work of the Bagratid dynasty, who ruled Tao before the Georgian kingdom was united. According to its inscriptions, the church was built in the names of the sons of Kuropalates Adarnase: Bagrat, “duke of dukes”, and the magistros David, later Kuropalates David III. The architect was named Grigol. Sources place the laying of the foundations in 963 and completion around 973, though some studies extend the end date into the mid-970s. The church was dedicated to St John the Baptist and was also conceived as the burial church of the Bagrationi of Tao.</p>
+        <p class="text-slateink leading-relaxed  ">The plan is a triconch inscribed in a cross, with two-storey side chambers flanking the apses. The tall dome, resting on four free-standing piers, is 24-sided inside and has twelve windows outside. A square, domed porch on the south arm forms the main entrance, while blind arches on engaged columns give the façades their rhythm. Scholars of the region describe it as one of the largest and architecturally most complex buildings of the Eastern Christian world.</p>
+        <p class="text-slateink leading-relaxed  m-ek">After the death of David III in 1001 the region passed to Byzantine rule; the roof was renewed in the 1020s with the support of Basil II and Constantine VIII, and the interior was painted in 1036 on the order of Jojik Patrikios. In the Middle Ages the monastery was an important centre of manuscript production. Once it ceased to function as a Georgian Orthodox monastery, the building stood largely alone for centuries; from the 19th century its south arm was used as a mosque, and in 1985 the building was placed under protection.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="bagrati" class="filter-btn">Bagratid Tao</button><button type="button" data-val="bizans" class="filter-btn">Byzantine Era and After</button><button type="button" data-val="bugun" class="filter-btn">Recent Times</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="bagrati" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">963</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Foundations are laid</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="church" class="filter-btn">Church</button><button type="button" data-val="decor" class="filter-btn">Reliefs and Inscriptions</button><button type="button" data-val="complex" class="filter-btn">Monastery Buildings</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-kilise" data-group="church" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A building site ledger written in stone</h2>
         <p class="text-stone-300 leading-relaxed">What makes Öşk Vank special is not only its size but the writing carved into its façades. The inscriptions commemorate the donors, pray for them, and record the architect&#39;s name, the construction supervisor, the workforce and the expenses. This offers a rare chance to see how a medieval building was planned and financed.</p><p class="text-stone-300 leading-relaxed">The same façades are full of donor portraits, in which the patrons are shown holding models of the church. The building should therefore be read not only as an architectural monument but also as a dynasty&#39;s way of writing itself into stone.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The architect&#39;s name</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The inscriptions state that a master named Grigol built the church; an art historian speaking to the Anadolu Agency calls him “Grigol of Öşk”.</p>
@@ -327,7 +345,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of scholarly and institutional publications and current news on Öşk Vank; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://sites.courtauld.ac.uk/crossingfrontiers/crossing-frontiers/turkey/georgian-valleys/oshki/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">History and Architecture</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Oshki</h3>
@@ -438,10 +456,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Uzundere</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tortum</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Erzurum (city centre)</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Erzurum Airport</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A day in the Uzundere valley</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Öşk Vank from outside in the morning, then continue to Lake Tortum and Tortum Waterfall. Engüzekkapı Castle is also in Uzundere, but ask about the condition of its approach road beforehand.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">A Tao-Klarjeti tour</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Combine Öşk Vank with other Georgian monuments on the Yusufeli and Artvin side, such as İşhan and Dörtkilise, in a two-day route. The roads are mountainous, so drive in daylight.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">No direct public transport to Çamlıyamaç could be found; going by your own vehicle, or a rental car or taxi from Erzurum, is recommended.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The building is at risk of collapse; do not go beyond barriers and warning signs, and do not touch walls or reliefs. At this altitude roads can close in winter; late summer and autumn are the most comfortable seasons.</p></div>
         </div>
@@ -526,6 +544,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -533,7 +555,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

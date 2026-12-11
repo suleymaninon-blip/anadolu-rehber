@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Sardis", "description": "Guide to Sardis: the Lydian capital, Croesus's gold, the Temple of Artemis, the gymnasium and the ancient world's largest synagogue; current fees, hours and transport.", "url": "https://anatoliaguides.com/en/sardes/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_%2816391012853%29.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Manisa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.48, "longitude": 28.05}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Sardis?", "acceptedAnswer": {"@type": "Answer", "text": "In the Sart neighbourhood of the Salihli district of Manisa, beside the İzmir–Ankara highway. It is about 10 minutes from Salihli and about 1 hour 15 minutes from İzmir."}}, {"@type": "Question", "name": "How much is the entrance fee, and is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the MüzeKart is valid. The adult ticket for Turkish citizens is 200 TL; foreign visitors pay €3 (€5 from 1 April 2027)."}}, {"@type": "Question", "name": "Were the first coins really struck at Sardis?", "acceptedAnswer": {"@type": "Answer", "text": "The first coins were struck in Lydia, in electrum, in the late 7th or early 6th century BC, and Sardis was the capital of that kingdom. Pure gold and silver coins are attributed to the reign of Croesus, and the refining workshops at Sardis are the oldest evidence of the process."}}, {"@type": "Question", "name": "Is Sardis a UNESCO World Heritage Site?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It was inscribed on the UNESCO World Heritage List in 2025 as 'Sardis and the Lydian Tumuli of Bin Tepe'."}}, {"@type": "Question", "name": "How long does a visit take?", "acceptedAnswer": {"@type": "Answer", "text": "2–3 hours is enough for the gymnasium, synagogue and Temple of Artemis. Allow half a day if you also want to see the Bin Tepe tumuli."}}, {"@type": "Question", "name": "Is Sardis one of the Seven Churches?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Sardis is one of the seven churches of Asia addressed in the Book of Revelation in the New Testament. The small Byzantine chapel at the corner of the Temple of Artemis is one of the traces of this era."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Capital of gold and money</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Sardis grew up at the foot of a sheer acropolis, where the Pactolus (today&#39;s Sart Çayı) runs down from Bozdağ into the Gediz plain. In the 7th and 6th centuries BC it was the capital of Lydian kings such as Gyges, Alyattes and Croesus, ruling a kingdom that reached from the Aegean coast to the Halys. The alluvial gold carried by the Pactolus earned the city a reputation as the richest place in the ancient world.</p>
-        <p class="text-slateink leading-relaxed ">The Lydians put this wealth into circulation through a new invention: coins whose value was guaranteed by a state stamp. The earliest coins were struck in electrum, a natural alloy of gold and silver; pure gold and silver coins are attributed to the reign of Croesus. Workshops found outside the city walls provide the oldest evidence in the world for separating electrum into gold and silver.</p>
-        <p class="text-slateink leading-relaxed ">When the Persian king Cyrus took the city around 547/546 BC, the Lydian kingdom came to an end, but Sardis remained important as the seat of a Persian satrapy and the western end of the Royal Road. In the Hellenistic period the colossal Temple of Artemis rose; after the great earthquake of AD 17 the Roman city, rebuilt with Emperor Tiberius&#39;s help, gained marble baths and a synagogue. One of the seven churches named in the Book of Revelation, Sardis lived on as a bishopric in Byzantine times.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Sardis grew up at the foot of a sheer acropolis, where the Pactolus (today&#39;s Sart Çayı) runs down from Bozdağ into the Gediz plain. In the 7th and 6th centuries BC it was the capital of Lydian kings such as Gyges, Alyattes and Croesus, ruling a kingdom that reached from the Aegean coast to the Halys. The alluvial gold carried by the Pactolus earned the city a reputation as the richest place in the ancient world.</p>
+        <p class="text-slateink leading-relaxed  ">The Lydians put this wealth into circulation through a new invention: coins whose value was guaranteed by a state stamp. The earliest coins were struck in electrum, a natural alloy of gold and silver; pure gold and silver coins are attributed to the reign of Croesus. Workshops found outside the city walls provide the oldest evidence in the world for separating electrum into gold and silver.</p>
+        <p class="text-slateink leading-relaxed  m-ek">When the Persian king Cyrus took the city around 547/546 BC, the Lydian kingdom came to an end, but Sardis remained important as the seat of a Persian satrapy and the western end of the Royal Road. In the Hellenistic period the colossal Temple of Artemis rose; after the great earthquake of AD 17 the Roman city, rebuilt with Emperor Tiberius&#39;s help, gained marble baths and a synagogue. One of the seven churches named in the Book of Revelation, Sardis lived on as a bishopric in Byzantine times.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="lydian" class="filter-btn">Lydian</button><button type="button" data-val="persian" class="filter-btn">Persian &amp; Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman &amp; Byzantine</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lydian" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The rise of Lydia</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sanctuary</button><button type="button" data-val="civic" class="filter-btn">Civic</button><button type="button" data-val="lydian" class="filter-btn">Lydian Legacy</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-artemis" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Artemis_Sardis_Turkey4.jpg?width=1920" data-cap="Temple of Artemis" aria-label="Enlarge photo: Temple of Artemis"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Artemis_Sardis_Turkey4.jpg?width=800" alt="Temple of Artemis" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -378,6 +396,8 @@
           <a href="#m-artemis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (5)</button>
+      </div>
     </div>
   </section>
 
@@ -389,7 +409,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The city where money was born</h2>
         <p class="text-stone-300 leading-relaxed">According to Herodotus, the Lydians were the first people to strike and use coins of gold and silver. The gold dust swept down from the mountain by the Pactolus occurred naturally mixed with silver, as electrum. Lydian kings cast this metal into stamped pieces of fixed weight, creating the first coinage whose value was backed by the state.</p><p class="text-stone-300 leading-relaxed">Under Croesus a further step was taken: electrum was refined into pure gold and pure silver, and coins were struck in two separate metals. The refining furnaces found by the Harvard–Cornell excavations beside the Pactolus bear the traces of this technology. The expression &#39;as rich as Croesus&#39; is a memory of the wealth that flowed from these workshops.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Electrum</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The natural gold-silver alloy carried by the Pactolus; the first Lydian coins were struck in this pale yellow metal and bore a lion&#39;s head stamp.</p>
@@ -409,11 +429,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The King Whose Touch Turned to Gold</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Midas, king of Phrygia, had shown kindness to Silenus, the old tutor of the god Dionysus. In gratitude, the god granted him a single wish. Without thinking, Midas said: &#39;Let everything I touch turn to gold.&#39;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">At first it seemed wonderful, until he wanted to eat. Bread turned to gold, water turned to gold. In later versions of the tale, even his beloved daughter turned to gold when he embraced her. Weeping, Midas begged Dionysus for help, and the god told him to bathe at the source of the Pactolus, the river that flows past Sardis. As soon as the king entered the water he was freed from the curse, and the golden touch passed into the river. People in antiquity explained the gold in the sands of the Pactolus with this story.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Midas was a real king: he is identified with the Phrygian ruler called &#39;Mita&#39; in Assyrian records. But Lydia&#39;s real gold came not from legend but from the gold dust the Pactolus carried down from Bozdağ.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Midas, king of Phrygia, had shown kindness to Silenus, the old tutor of the god Dionysus. In gratitude, the god granted him a single wish. Without thinking, Midas said: &#39;Let everything I touch turn to gold.&#39;</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">At first it seemed wonderful, until he wanted to eat. Bread turned to gold, water turned to gold. In later versions of the tale, even his beloved daughter turned to gold when he embraced her. Weeping, Midas begged Dionysus for help, and the god told him to bathe at the source of the Pactolus, the river that flows past Sardis. As soon as the king entered the water he was freed from the curse, and the golden touch passed into the river. People in antiquity explained the gold in the sands of the Pactolus with this story.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Midas was a real king: he is identified with the Phrygian ruler called &#39;Mita&#39; in Assyrian records. But Lydia&#39;s real gold came not from legend but from the gold dust the Pactolus carried down from Bozdağ.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Croesus</h3>
@@ -430,7 +451,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of UNESCO documents, excavation publications, museum resources and ancient texts on Sardis.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1731/documents/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sardis and the Lydian Tumuli of Bin Tepe</h3>
@@ -535,10 +556,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Salihli</td><td class="px-5 py-2.5 text-slateink">~9 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bin Tepe tumuli</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alaşehir (Philadelphia)</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Manisa</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central İzmir (Konak)</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 20 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sardis + Bin Tepe</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at the gymnasium, synagogue and Temple of Artemis. In the afternoon cross the Gediz to the Bin Tepe tumuli by Lake Marmara, including the largest, the tumulus of Alyattes.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sardis + Kula + Alaşehir</h3><p class="text-sm text-slateink mt-2 leading-relaxed">From Sardis head east to the volcanic Kula Geopark and the town of Kula, known for its Ottoman houses. On the way back, stop at the remains of the Church of St John in Philadelphia (Alaşehir), another of the Seven Churches.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regional trains from İzmir Basmane towards Alaşehir and Uşak stop at Sart station, within walking distance of the site. Buses and minibuses between İzmir and Salihli also pass through Sart on the highway.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Midday in summer is very hot, so plan your visit for the morning or late afternoon. The acropolis and reddish slopes behind the Temple of Artemis look their best in the afternoon light.</p></div>
         </div>
@@ -623,6 +644,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -630,7 +655,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

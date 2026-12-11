@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Termessos", "description": "Termessos near Antalya: the Pisidian mountain city Alexander never took. Theatre, necropolis, first excavation season, tickets, hours and how to get there.", "url": "https://anatoliaguides.com/en/termessos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Termessos_-_Theater.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.06, "longitude": 30.47}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How hard is the walk at Termessos?", "acceptedAnswer": {"@type": "Answer", "text": "The city stands on a steep slope, so the walk is a moderate to demanding footpath. The climb to the theatre takes about half an hour; allow at least three hours to explore the ruins."}}, {"@type": "Question", "name": "What is the entrance fee, and is the MuseumCard valid?", "acceptedAnswer": {"@type": "Answer", "text": "Turkish adults pay 200 TL, and MuseumCard is valid. For the foreign visitor fee check the Turkish Museums site; the 1 April 2027 tariff shows €5. A separate national park fee may apply."}}, {"@type": "Question", "name": "Did Alexander the Great really fail to take Termessos?", "acceptedAnswer": {"@type": "Answer", "text": "Ancient sources say Alexander besieged the city in 333 BC and left without capturing it. That is why Termessos is called the city that was never conquered."}}, {"@type": "Question", "name": "Is there an excavation at Termessos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In 2025 a team from Antalya Bilim University began the first systematic excavation under the Ministry of Culture and Tourism's Legacy for the Future project; work continues around the necropolis, water structures and Hadrian's Gate."}}, {"@type": "Question", "name": "Why was the city abandoned?", "acceptedAnswer": {"@type": "Answer", "text": "The exact cause is unknown. A commonly told view is that a fifth-century earthquake broke its aqueduct and the city emptied, but researchers do not treat this as certain."}}, {"@type": "Question", "name": "When is the best time to visit?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn are the most comfortable. In summer go early and carry plenty of water; in winter the path can be wet and slippery and hours are shorter."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eagle&#39;s nest of the Taurus</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Termessos was founded on a natural platform on the slopes of Mount Solymos, today Güllük Dağı, in the south-west of the Taurus range. Its people were the Solymi, native to Pisidia; ancient writers say the Anatolian god Solymeus, who gave the city its identity, was later identified with Zeus, and Zeus Solymeus became the patron deity. Steep slopes, sheer cliffs and successive walls made the city a fortress.</p>
-        <p class="text-slateink leading-relaxed ">The most famous episode in its history dates to 333 BC, when Alexander the Great entered Pisidia, tried to take Termessos and gave up the siege. In the wars of Alexander&#39;s successors the city sheltered the general Alcetas. Under Rome, Termessos won autonomy and privileges through a treaty in 71 BC, and in this period it was adorned with a monumental gate dedicated to Hadrian and temples.</p>
-        <p class="text-slateink leading-relaxed ">Today most of Termessos lies among the trees, just as it was left. It was probably abandoned around the fifth century; a quake that cut the aqueduct is the explanation most often told. Because nobody resettled the site afterwards, its buildings survived. Mount Güllük-Termessos National Park was declared in 1970, and the site joined the UNESCO World Heritage Tentative List in 2000.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Termessos was founded on a natural platform on the slopes of Mount Solymos, today Güllük Dağı, in the south-west of the Taurus range. Its people were the Solymi, native to Pisidia; ancient writers say the Anatolian god Solymeus, who gave the city its identity, was later identified with Zeus, and Zeus Solymeus became the patron deity. Steep slopes, sheer cliffs and successive walls made the city a fortress.</p>
+        <p class="text-slateink leading-relaxed  ">The most famous episode in its history dates to 333 BC, when Alexander the Great entered Pisidia, tried to take Termessos and gave up the siege. In the wars of Alexander&#39;s successors the city sheltered the general Alcetas. Under Rome, Termessos won autonomy and privileges through a treaty in 71 BC, and in this period it was adorned with a monumental gate dedicated to Hadrian and temples.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Today most of Termessos lies among the trees, just as it was left. It was probably abandoned around the fifth century; a quake that cut the aqueduct is the explanation most often told. Because nobody resettled the site afterwards, its buildings survived. Mount Güllük-Termessos National Park was declared in 1970, and the site joined the UNESCO World Heritage Tentative List in 2000.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic Period</button><button type="button" data-val="roman" class="filter-btn">Roman Period</button><button type="button" data-val="modern" class="filter-btn">Abandonment and Rediscovery</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">333 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Alexander turns away</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="civic" class="filter-btn">Public Buildings</button><button type="button" data-val="sacred" class="filter-btn">Temples</button><button type="button" data-val="tombs" class="filter-btn">Tombs</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tiyatro" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Termessos_Ancient_City_Theatre.jpg?width=1920" data-cap="Theatre" aria-label="Enlarge photo: Theatre"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Termessos_Ancient_City_Theatre.jpg?width=800" alt="Theatre" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -401,6 +419,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (8)</button>
+      </div>
     </div>
   </section>
 
@@ -412,7 +432,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The city Alexander did not take</h2>
         <p class="text-stone-300 leading-relaxed">Termessos made its name through defence. Its height, steep slopes and narrow passes meant that even a large army could not easily besiege it. Ancient sources say Alexander gave up the siege, and Termessos became known for its freedom afterwards.</p><p class="text-stone-300 leading-relaxed">The same spirit of independence shaped its later policy: Termessos made a treaty with Rome as an equal ally and gained free-city status. The warrior reliefs on its tombs echo that identity.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">A natural fortress</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Its position on Mount Güllük meant the city was never taken by a hard siege.</p>
@@ -432,11 +452,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City Nobody Could Take</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In 333 BC Alexander the Great was conquering Anatolia. Every city either surrendered or fell quickly, until he reached Termessos.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Built on the slopes of Mount Güllük, this Pisidian city trusted its walls and its mountain. In the story, Alexander led his army into a narrow pass and the Termessians rained rocks and arrows down from above. Losses were heavy, and Alexander lifted the siege and left.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Called the &#34;eagle&#39;s nest&#34;, the city was never taken by any enemy. Walking among its ruins buried in forest today, you can still feel the pride of this mountain town.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">In 333 BC Alexander the Great was conquering Anatolia. Every city either surrendered or fell quickly, until he reached Termessos.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Built on the slopes of Mount Güllük, this Pisidian city trusted its walls and its mountain. In the story, Alexander led his army into a narrow pass and the Termessians rained rocks and arrows down from above. Losses were heavy, and Alexander lifted the siege and left.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Called the &#34;eagle&#39;s nest&#34;, the city was never taken by any enemy. Walking among its ruins buried in forest today, you can still feel the pride of this mountain town.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_alketas_gzyslr" alt="Alcetas" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Alcetas</h3>
@@ -453,7 +474,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of academic publications and official records on Termessos; summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/cedrus/issue/50420/682447" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Regional History</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Lykia, Pisidia ve Pamphylia Kavşağında Termessos&#39;un Uç Kalesi: Neapolis</h3>
@@ -558,10 +579,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya (centre)</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Airport</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Korkuteli</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Perge</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Termessos + Antalya Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit Termessos early in the morning, then go to the Antalya Museum in the afternoon to see finds from the site such as the Sarcophagus of the Dog.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Termessos + Perge</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See the mountain city in the morning and cross to the Pamphylian city of Perge on the plain in the afternoon, contrasting two kinds of ancient setting in one day.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Public transport from Antalya towards Termessos is limited; your own car, a taxi or a tour is the easiest way. The whole route inside the site is on foot.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The path is steep and unshaded; wear good shoes, a hat and carry plenty of water. Mornings are cooler and quieter; avoid midday on hot summer days.</p></div>
         </div>
@@ -646,6 +667,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -653,7 +678,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

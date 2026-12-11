@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Phaselis", "description": "Ihr Führer zu Phaselis: drei Häfen, Hadrianstor, Theater und Aquädukt; Geschichte der lykischen Stadt bei Kemer sowie Tickets, Zeiten und Anreise.", "url": "https://anatoliaguides.com/de/phaselis/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phaselis.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.53, "longitude": 30.55}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt die antike Stadt Phaselis?", "acceptedAnswer": {"@type": "Answer", "text": "Im Landkreis Kemer der Provinz Antalya, knapp nördlich von Tekirova. Sie liegt etwa 15 km von Kemer und etwa 55 km vom Zentrum Antalyas entfernt."}}, {"@type": "Question", "name": "Wie viel kostet der Eintritt in Phaselis?", "acceptedAnswer": {"@type": "Answer", "text": "Laut dem Museumsportal des Ministeriums 200 TL für türkische und 10 € für ausländische Erwachsene. Für Kinder und Senioren gelten Ermäßigungen bzw. freier Eintritt; aktuelle Einzelheiten finden Sie auf der offiziellen Seite."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch in Phaselis?", "acceptedAnswer": {"@type": "Answer", "text": "Rechnen Sie für die Ruinen mit mindestens 2–2,5 Stunden. Wenn Sie baden und picknicken möchten, planen Sie einen halben Tag ein."}}, {"@type": "Question", "name": "Kann man in Phaselis baden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, in den Buchten rund um den Südhafen. Zum Schutz der Stätte klettern Sie bitte nicht auf die Ruinen und hinterlassen Sie keinen Müll."}}, {"@type": "Question", "name": "Warum war Phaselis wichtig?", "acceptedAnswer": {"@type": "Answer", "text": "Seine drei natürlichen Häfen machten es zu einem sicheren Halt auf dem Seeweg zwischen Ägäis, Ägypten und Phönizien. Der Winteraufenthalt Alexanders des Großen steigerte seinen Ruhm."}}, {"@type": "Question", "name": "Kann man Phaselis mit dem Boot erreichen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Viele tägliche Bootstouren ab Kemer und Antalya legen in der Bucht von Phaselis an; die Ankunft vom Meer folgt der Route der antiken Kaufleute."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Stadt, die ihren Hafen nach dem Wind wählte</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Der Überlieferung nach wurde Phaselis im späten 7. Jahrhundert v. Chr., um 690, von Siedlern aus Rhodos gegründet. Es lag auf einer Halbinsel im Schatten des Tahtalı Dağı, auf einer Landenge mit einem natürlichen Hafen auf jeder Seite; ein dritter Hafen und ein sumpfiger See vervollständigten die Anlage. Strabon beschreibt es als bedeutende Stadt mit drei Häfen und einem See.</p>
-        <p class="text-slateink leading-relaxed ">Diese Lage machte Phaselis zu einem natürlichen Halt auf dem Seeweg zwischen Ägypten, Phönizien, der Ägäis und Griechenland. Die Stadt gehörte nie ganz zu Lykien oder zu Pamphylien; antike Autoren zählen sie bald zu dem einen, bald zu dem anderen. Nach der persischen Herrschaft nahm sie 334 v. Chr. Alexander den Großen auf, der hier überwinterte, ehe er ins Landesinnere zog. Später wechselte sie zwischen den Ptolemäern, Rhodos und Rom und war im frühen 1. Jahrhundert v. Chr. in der Hand von Piraten.</p>
-        <p class="text-slateink leading-relaxed ">Unter dem Römischen Reich erholte sich Phaselis: Die Hauptstraße wurde zur Säulenallee, Agoren und Bäder entstanden, und am Ende des Südhafens erhob sich zum Besuch Kaiser Hadrians ein monumentales Tor. In byzantinischer Zeit war es Bischofssitz. Als die Häfen versandeten und Überfälle an der Küste Tribut forderten, schrumpfte die Stadt und wurde irgendwann im Mittelalter aufgegeben. Heute umhüllen Pinien und Olivenbäume ihre Ruinen.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Der Überlieferung nach wurde Phaselis im späten 7. Jahrhundert v. Chr., um 690, von Siedlern aus Rhodos gegründet. Es lag auf einer Halbinsel im Schatten des Tahtalı Dağı, auf einer Landenge mit einem natürlichen Hafen auf jeder Seite; ein dritter Hafen und ein sumpfiger See vervollständigten die Anlage. Strabon beschreibt es als bedeutende Stadt mit drei Häfen und einem See.</p>
+        <p class="text-slateink leading-relaxed  ">Diese Lage machte Phaselis zu einem natürlichen Halt auf dem Seeweg zwischen Ägypten, Phönizien, der Ägäis und Griechenland. Die Stadt gehörte nie ganz zu Lykien oder zu Pamphylien; antike Autoren zählen sie bald zu dem einen, bald zu dem anderen. Nach der persischen Herrschaft nahm sie 334 v. Chr. Alexander den Großen auf, der hier überwinterte, ehe er ins Landesinnere zog. Später wechselte sie zwischen den Ptolemäern, Rhodos und Rom und war im frühen 1. Jahrhundert v. Chr. in der Hand von Piraten.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Unter dem Römischen Reich erholte sich Phaselis: Die Hauptstraße wurde zur Säulenallee, Agoren und Bäder entstanden, und am Ende des Südhafens erhob sich zum Besuch Kaiser Hadrians ein monumentales Tor. In byzantinischer Zeit war es Bischofssitz. Als die Häfen versandeten und Überfälle an der Küste Tribut forderten, schrumpfte die Stadt und wurde irgendwann im Mittelalter aufgegeben. Heute umhüllen Pinien und Olivenbäume ihre Ruinen.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Archaisch &amp; Klassisch</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistisch</button><button type="button" data-val="roman" class="filter-btn">Römisch</button><button type="button" data-val="byzantine" class="filter-btn">Byzantinisch</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Spätes 7. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Eine rhodische Kolonie</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="street" class="filter-btn">Straße &amp; Agoren</button><button type="button" data-val="life" class="filter-btn">Alltag &amp; Wasser</button><button type="button" data-val="sea" class="filter-btn">Häfen</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-hadrian" data-group="street" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Phaselis_Hadrian%27s_Gate_in_2012_5316.jpg?width=1920" data-cap="Hadrianstor &amp; Hauptstraße" aria-label="Foto vergrößern: Hadrianstor &amp; Hauptstraße"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Phaselis_Hadrian%27s_Gate_in_2012_5316.jpg?width=800" alt="Hadrianstor &amp; Hauptstraße" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           <a href="#m-limanlar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (6)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Die Stadt, die ihren Hafen mit dem Wind wechselte</h2>
         <p class="text-stone-300 leading-relaxed">Um Phaselis zu verstehen, genügt ein Blick auf die Karte: Die Stadt liegt dort, wo der Tahtalı Dağı endet, auf einer Landenge, die ins Meer ragt. Die natürlichen Buchten zu beiden Seiten dieser Landenge öffnen sich in verschiedene Richtungen, sodass Schiffe bei jeder Windrichtung in einen geschützten Hafen einlaufen konnten.</p><p class="text-stone-300 leading-relaxed">Dieser Vorteil machte die Stadt zu einem wertvollen Halt zwischen Lykien und Pamphylien auf der Route, die die Ägäis mit Ägypten und Phönizien verband. Sie war ein sicherer Zufluchtsort für Kaufleute und Flotten gleichermaßen, was sowohl ihren Reichtum als auch das stetige Interesse an ihr erklärt.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Drei getrennte Häfen</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Nordhafen, Kriegshafen und Südhafen liegen rings um die Stadt in verschiedene Richtungen. Der Südhafen ist heute am besten sichtbar und am besten geschützt.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Alexanders Winterquartier</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">334 v. Chr., mitten im Winter. Alexander der Große erreichte Phaselis. Die Stadttore wurden geöffnet und reiche Geschenke überreicht. Alexander beschloss, dort zu überwintern.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Phaselis hatte drei Häfen: einen nach Norden, einen nach Süden, einen nach Osten gerichtet. Je nach Wind wechselte man den Hafen. Diese kluge Anlage machte die Stadt zu einem der wichtigsten Handelsplätze der Antike.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In diesem stillen Winter plante Alexander seinen Feldzug in Asien. Im Frühling brach er auf und veränderte die Geschichte.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">334 v. Chr., mitten im Winter. Alexander der Große erreichte Phaselis. Die Stadttore wurden geöffnet und reiche Geschenke überreicht. Alexander beschloss, dort zu überwintern.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Phaselis hatte drei Häfen: einen nach Norden, einen nach Süden, einen nach Osten gerichtet. Je nach Wind wechselte man den Hafen. Diese kluge Anlage machte die Stadt zu einem der wichtigsten Handelsplätze der Antike.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">In diesem stillen Winter plante Alexander seinen Feldzug in Asien. Im Frühling brach er auf und veränderte die Geschichte.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_iskender_cvfsar" alt="Alexander der Große" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Alexander der Große</h3>
@@ -439,7 +460,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Offizielle Museumsinformationen, Vorstellungen der Stätte und ausgewählte Artikel zu Phaselis; die meisten sind auf Englisch.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/1970-antalya-phaselis-archaeological-site/1970/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Offizielle Quelle</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Antalya Phaselis Archaeological Site</h3>
@@ -544,10 +565,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tekirova</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~8 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kemer</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Olympos / Çıralı</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Zentrum</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Antalya</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 10 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Phaselis + Kemer</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kommen Sie früh, um die Ruinen in der Kühle zu sehen, und baden Sie nachmittags in der Bucht des Südhafens. Zum Abendessen geht es zurück nach Kemer an die Marina.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Phaselis + Olympos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie zuerst Phaselis und fahren Sie dann weiter nach Süden zur antiken Stadt Olympos und zum Strand von Çıralı. Beide Stätten lassen sich gut an einem Tag verbinden.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibusse aus Antalya und Kemer in Richtung Tekirova setzen Sie an der Zufahrtsstraße ab. Am einfachsten ist die Fahrt mit dem Auto auf der Straße Kemer–Kumluca; täglich erreichen auch Bootstouren ab Kemer und Antalya die Bucht auf dem Seeweg.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Im Sommer ist es heiß und voll, kommen Sie daher früh oder spät am Tag. Tragen Sie bequeme Wanderschuhe und nehmen Sie Wasser mit. Zum Schutz der endemischen Pflanzen und der Ruinen bleiben Sie bitte auf den Wegen.</p></div>
         </div>
@@ -632,6 +653,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -639,7 +664,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Приена", "description": "Путеводитель по древней Приене: храм Афины, булевтерий и театр, история эллинистического города с регулярной планировкой, цены, часы работы и дорога.", "url": "https://anatoliaguides.com/ru/priene/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Temple_of_Athena_Polias%2C_Priene%2C_Turkey_%288395514280%29.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.66, "longitude": 27.29}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Приена?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Сёке провинции Айдын, чуть выше деревни Гюллюбахче на южном склоне гор Дилек. До Сёке около 20 минут езды, до Кушадасы около 45 минут."}}, {"@type": "Question", "name": "Сколько стоит вход и действует ли MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Да, MüzeKart действует. Билет для взрослых граждан Турции стоит 200 TL; иностранные посетители платят 4 € (5 € с 1 апреля 2027 года)."}}, {"@type": "Question", "name": "Почему Приену называют «Помпеями Анатолии»?", "acceptedAnswer": {"@type": "Answer", "text": "Потому что после того, как город покинули, на его месте не построили нового, и эллинистический план, улицы и здания Приены сохранились на редкость полно. Как и Помпеи, она позволяет прочесть повседневную планировку античного города."}}, {"@type": "Question", "name": "Проектировал ли Приену Гипподам?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Сетка Приены следует традиции планировки, связываемой с Гипподамом Милетским, но Гипподам жил в V веке до н. э., а новая Приена основана в середине IV века до н. э."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "Для главных зданий достаточно 1,5–2 часов. Отведите полдня, если хотите ещё подняться к святилищу Деметры и осмотреть жилые кварталы; Милет и Дидимы можно добавить в тот же день."}}, {"@type": "Question", "name": "Входит ли Приена в список ЮНЕСКО?", "acceptedAnswer": {"@type": "Answer", "text": "Приена с 2018 года входит в Предварительный список Всемирного наследия ЮНЕСКО, но в основной список пока не внесена."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">План, начертанный у подножия скалы</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Античное предание называет основателями Приены Эпита, сына царя Нелея из Пилоса, и Филота, пришедшего из Фив. Город был одним из двенадцати ионийских городов, собиравшихся в Панионии, и жреца Посейдона в этом общем святилище выбирали из приенцев. Но место первой Приены до сих пор неизвестно: когда ил Меандра выдвигал береговую линию вперёд, старый город был либо покинут, либо погребён.</p>
-        <p class="text-slateink leading-relaxed ">Город, по которому мы ходим сегодня, основали заново в середине IV века до н. э. у подножия отвесной скалы, поднимающейся примерно на 380 метров над равниной. Не смутившись крутым склоном, его проектировщики начертили сеть улиц, пересекающихся под прямым углом; главные улицы с востока на запад идут ровно по террасам, а переулки с севера на юг нередко превращаются в лестницы. Агора, храмы, театр и дома — всё было вписано в кварталы этой сетки.</p>
-        <p class="text-slateink leading-relaxed ">Александр Македонский пришёл сюда в 334 году до н. э. и посвятил храм Афины, ещё строившийся, повелев высечь своё имя на его стене. Поскольку город так и не подвергся крупной перестройке, он сохранил эллинистический облик; римляне добавили несколько зданий, а в византийское время Приена стала епископской кафедрой. Следов поселения после конца XIII века нет, и покинутый город тихо ждал среди сосен, пока его не открыли заново в XIX веке.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Античное предание называет основателями Приены Эпита, сына царя Нелея из Пилоса, и Филота, пришедшего из Фив. Город был одним из двенадцати ионийских городов, собиравшихся в Панионии, и жреца Посейдона в этом общем святилище выбирали из приенцев. Но место первой Приены до сих пор неизвестно: когда ил Меандра выдвигал береговую линию вперёд, старый город был либо покинут, либо погребён.</p>
+        <p class="text-slateink leading-relaxed  ">Город, по которому мы ходим сегодня, основали заново в середине IV века до н. э. у подножия отвесной скалы, поднимающейся примерно на 380 метров над равниной. Не смутившись крутым склоном, его проектировщики начертили сеть улиц, пересекающихся под прямым углом; главные улицы с востока на запад идут ровно по террасам, а переулки с севера на юг нередко превращаются в лестницы. Агора, храмы, театр и дома — всё было вписано в кварталы этой сетки.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Александр Македонский пришёл сюда в 334 году до н. э. и посвятил храм Афины, ещё строившийся, повелев высечь своё имя на его стене. Поскольку город так и не подвергся крупной перестройке, он сохранил эллинистический облик; римляне добавили несколько зданий, а в византийское время Приена стала епископской кафедрой. Следов поселения после конца XIII века нет, и покинутый город тихо ждал среди сосен, пока его не открыли заново в XIX веке.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">Архаика и классика</button><button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Рим и Византия</button><button type="button" data-val="modern" class="filter-btn">Открытие и раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Начало I тысячелетия до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Один из ионийских городов</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Святилище</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="life" class="filter-btn">Зрелища и повседневная жизнь</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-athena" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Athena_temple_at_Priene.jpg?width=1920" data-cap="Храм Афины Полиады" aria-label="Увеличить фото: Храм Афины Полиады"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Athena_temple_at_Priene.jpg?width=800" alt="Храм Афины Полиады" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Город прямых углов на крутом склоне</h2>
         <p class="text-stone-300 leading-relaxed">Уникальность Приены в том, что план города читается так, как был начерчен. Несмотря на крутой склон, основатели разметили улицы по строгой сетке: улицы с востока на запад идут ровно по террасам, а пересекающие их переулки поднимаются по склону, местами лестницами. Общественные здания и дома вписаны в кварталы этой сетки.</p><p class="text-stone-300 leading-relaxed">Такая планировка относится к традиции регулярной застройки, связываемой с Гипподамом Милетским; но поскольку Гипподам жил на столетие раньше, он не мог сам проектировать новую Приену. Так как город никогда существенно не перестраивали, германские раскопки конца XIX века смогли вскрыть этот план почти полностью, и с тех пор Приена входит в историю градостроительства.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Террасы и лестничные улицы</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Главные улицы следуют горизонталям, а поперечные превращаются в лестницы, так что на ходу собственными ногами чувствуешь, как город строили ярус за ярусом.</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Помпеи Анатолии</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Согласно народному сказанию, рассказываемому в этих краях, первый камень Приены заложила царица амазонок: отважная воительница выбрала это защищённое место с горами за спиной и видом на равнину. Античные авторы рассказывают другую историю основания, называя основателями города Эпита, сына Нелея, и Филота из Фив.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">На самом деле нынешнюю Приену, которую мы посещаем, спланировали заново в IV веке до н. э.: с улицами под прямым углом, центральной агорой и правильными кварталами. Эта сетчатая планировка восходит к традиции, связываемой с Гипподамом Милетским, и до сих пор применяется во многих современных городах мира.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Поэтому Приену называют «Помпеями Анатолии»: поскольку после того, как её покинули, на её месте не построили нового города, она словно застыла во времени.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Согласно народному сказанию, рассказываемому в этих краях, первый камень Приены заложила царица амазонок: отважная воительница выбрала это защищённое место с горами за спиной и видом на равнину. Античные авторы рассказывают другую историю основания, называя основателями города Эпита, сына Нелея, и Филота из Фив.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">На самом деле нынешнюю Приену, которую мы посещаем, спланировали заново в IV веке до н. э.: с улицами под прямым углом, центральной агорой и правильными кварталами. Эта сетчатая планировка восходит к традиции, связываемой с Гипподамом Милетским, и до сих пор применяется во многих современных городах мира.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Поэтому Приену называют «Помпеями Анатолии»: поскольку после того, как её покинули, на её месте не построили нового города, она словно застыла во времени.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_bias_on8npj" alt="Биант" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Биант</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка публикаций о раскопках, музейных записей и античных текстов о Приене; некоторые работы на немецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://digi.ub.uni-heidelberg.de/diglit/wiegand1904" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Отчёт о раскопках</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Priene: Ergebnisse der Ausgrabungen und Untersuchungen in den Jahren 1895–1898</h3>
@@ -541,10 +562,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Сёке</td><td class="px-5 py-2.5 text-slateink">~15 км</td><td class="px-5 py-2.5 text-slateink">~20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Археологический комплекс Милет</td><td class="px-5 py-2.5 text-slateink">~25 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кушадасы</td><td class="px-5 py-2.5 text-slateink">~40 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Дидим (Дидимы)</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Бодрум–Милас</td><td class="px-5 py-2.5 text-slateink">~110 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~120 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 30 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Приена + Милет + Дидимы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Осмотрите Приену в утренней прохладе, а затем пересеките равнину к огромному театру и музею Милета. Завершите день у храма Аполлона в Дидимах на закате.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Приена + полуостров Дилек</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После Приены направляйтесь к Гюзельчамлы и в национальный парк «Полуостров Дилек – дельта Большого Мендереса». Вторую половину дня проведите, купаясь в его бухтах или прохлаждаясь в пещере Зевса.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">От автовокзала Сёке в Гюллюбахче регулярно ходят маршрутки (долмуши) и останавливаются на деревенской площади в нескольких минутах ходьбы от входа. До самого Сёке можно доехать автобусом из Измира, Кушадасы и Айдына.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Город расположен на склоне, поэтому наденьте удобную обувь и возьмите воду. Храм Афины лучше всего выглядит в свете второй половины дня; летом раннее утро прохладнее.</p></div>
         </div>
@@ -629,6 +650,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -636,7 +661,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

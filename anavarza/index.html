@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Anavarza (Anazarbos)", "description": "Adana Kozan'daki Anavarza (Anazarbos): zafer takı, sütunlu cadde, kaya üstü kalesi ve Dioskorides'in izleri; güncel saatler ve ulaşım rehberi.", "url": "https://anatoliaguides.com/anavarza/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anazarbe_vue_g%C3%A9n%C3%A9rale_1.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Adana", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.26, "longitude": 35.9}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Anavarza'ya giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Türkiye Müzeleri sayfasında giriş ücreti tüm gruplar için \"ücretsiz\" olarak listeleniyor. Ancak uygulama değişebilir; gitmeden önce resmî siteden ya da Adana Müzesi'nden teyit edin."}}, {"@type": "Question", "name": "Anavarza'nın açılış saatleri nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Türkiye Müzeleri sayfasına göre alan yaz ve kış 08.30–16.30 arasında ziyarete açıktır. Kazı dönemlerinde bazı kısımlar kapalı olabilir."}}, {"@type": "Question", "name": "Anavarza hangi çağa aittir?", "acceptedAnswer": {"@type": "Answer", "text": "Kent, Augustus döneminde Kaisareia adıyla yeniden kurulmuş, Roma ve Bizans dönemlerinde gelişmiştir. Çevresindeki daha eski izler de bulunmaktadır; kent 14. yüzyılın son çeyreğinde Memlük akınlarıyla terk edilmiştir."}}, {"@type": "Question", "name": "Anavarza nerededir, oraya nasıl giderim?", "acceptedAnswer": {"@type": "Answer", "text": "Adana'nın Kozan ilçesine bağlı Dilekkaya Köyü'ndedir. Adana'dan yaklaşık 68 km, Kozan'dan ~28 km uzaklıktadır; en pratik ulaşım kendi aracınızladır."}}, {"@type": "Question", "name": "Anavarza UNESCO Dünya Mirası mı?", "acceptedAnswer": {"@type": "Answer", "text": "Henüz değil. Kent, 2014 yılında UNESCO Dünya Mirası Geçici Listesi'ne alındı; asıl listeye girmesi için yeni bir başvuru ve değerlendirme gerekir."}}, {"@type": "Question", "name": "Dioskorides ile Anavarza'nın bağlantısı nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Antik dünyanın ünlü hekimi ve botanikçisi Dioskorides'in Anazarbos'ta doğduğu kabul edilir. \"De Materia Medica\" adlı eseri yüzyıllarca ilaç bilgisinin temel kaynağı olmuştur."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Yenilmez Kent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Anazarbos adının, Eski Farsça &#34;yenilmez&#34; anlamına gelen bir sözcükten türediği düşünülür; kent, Kozan, Kadirli ve Ceyhan arasındaki geniş ovanın tam ortasında, doğal bir savunma kalesi gibi duran kayanın eteğinde kuruldu. Bereketli toprak, bol su ve ovayı çevreleyen yolların kesişim noktasında olmak kentin kaderini belirledi. Buradaki kazılarda çok daha eski yerleşim izlerine rastlanmış olsa da kent, Roma İmparatoru Augustus döneminde Kaisareia adıyla yeniden kuruldu.</p>
-        <p class="text-slateink leading-relaxed ">Roma İmparatorluk döneminde hızla büyüyen Anazarbos, 2. yüzyılın sonlarında bölgenin büyük kenti Tarsus&#39;la boy ölçüşecek kadar güçlendi; &#34;metropolis&#34; ve imparatorluk kültü merkezi anlamına gelen &#34;neokoros&#34; unvanlarını aldı. 5. yüzyılın başında Kilikya Secunda eyaletinin başkenti oldu. 6. yüzyılın ilk yarısında deprem yıkımının ardından İmparator I. Iustinos tarafından yeniden inşa edilen kent, bir süre onun adıyla Iustinopolis diye de anıldı.</p>
-        <p class="text-slateink leading-relaxed ">Orta Çağ&#39;da kale ve çevresi Bizans, Ermeni ve Haçlı güçleri arasında el değiştirdi; kent sonunda 14. yüzyılın son çeyreğinde Memlük orduları tarafından yıkıldı ve terk edildi. 2013&#39;ten beri Adana Müzesi ve Çukurova Üniversitesi&#39;nin yürüttüğü, 2020&#39;den itibaren de Cumhurbaşkanı kararıyla Kültür ve Turizm Bakanlığı adına sürdürülen kazılar, kentin sokaklarını, yapılarını ve surlarını adım adım gün ışığına çıkarıyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Anazarbos adının, Eski Farsça &#34;yenilmez&#34; anlamına gelen bir sözcükten türediği düşünülür; kent, Kozan, Kadirli ve Ceyhan arasındaki geniş ovanın tam ortasında, doğal bir savunma kalesi gibi duran kayanın eteğinde kuruldu. Bereketli toprak, bol su ve ovayı çevreleyen yolların kesişim noktasında olmak kentin kaderini belirledi. Buradaki kazılarda çok daha eski yerleşim izlerine rastlanmış olsa da kent, Roma İmparatoru Augustus döneminde Kaisareia adıyla yeniden kuruldu.</p>
+        <p class="text-slateink leading-relaxed  ">Roma İmparatorluk döneminde hızla büyüyen Anazarbos, 2. yüzyılın sonlarında bölgenin büyük kenti Tarsus&#39;la boy ölçüşecek kadar güçlendi; &#34;metropolis&#34; ve imparatorluk kültü merkezi anlamına gelen &#34;neokoros&#34; unvanlarını aldı. 5. yüzyılın başında Kilikya Secunda eyaletinin başkenti oldu. 6. yüzyılın ilk yarısında deprem yıkımının ardından İmparator I. Iustinos tarafından yeniden inşa edilen kent, bir süre onun adıyla Iustinopolis diye de anıldı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Orta Çağ&#39;da kale ve çevresi Bizans, Ermeni ve Haçlı güçleri arasında el değiştirdi; kent sonunda 14. yüzyılın son çeyreğinde Memlük orduları tarafından yıkıldı ve terk edildi. 2013&#39;ten beri Adana Müzesi ve Çukurova Üniversitesi&#39;nin yürüttüğü, 2020&#39;den itibaren de Cumhurbaşkanı kararıyla Kültür ve Turizm Bakanlığı adına sürdürülen kazılar, kentin sokaklarını, yapılarını ve surlarını adım adım gün ışığına çıkarıyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="antik" class="filter-btn">Antik Çağ</button><button type="button" data-val="bizans" class="filter-btn">Geç Antik ve Bizans</button><button type="button" data-val="ortacag" class="filter-btn">Orta Çağ ve Bugün</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="antik" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 1. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Kaisareia doğuyor</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="kamusal" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="savunma" class="filter-btn">Savunma</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-zafer-taki" data-group="kamusal" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Anazarbus_klikya_city_south_gate.jpg?width=1920" data-cap="Zafer Takı" aria-label="Fotoğrafı büyüt: Zafer Takı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Anazarbus_klikya_city_south_gate.jpg?width=800" alt="Zafer Takı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Dioskorides&#39;in Doğduğu Kent</h2>
         <p class="text-stone-300 leading-relaxed">Anazarbos&#39;un en ünlü evladı, MS 1. yüzyılda yaşayan hekim ve botanikçi Pedanios Dioskorides&#39;tir. Roma ordusunda hekim olarak görev yapan Dioskorides, seyahatleri sırasında topladığı gözlemleri &#34;De Materia Medica&#34; adlı eserinde bir araya getirdi.</p><p class="text-stone-300 leading-relaxed">Bu kitap yüzyıllar boyunca ilaç bilgisinin başvuru kaynağı oldu; Orta Çağ&#39;da Arapçaya ve Latinceye çevrildi, resimli kopyalarıyla çoğaltıldı. Anavarza&#39;nın kaya silueti bu yüzden yalnızca askerî ve siyasi değil, bilim tarihi açısından da önemlidir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Roma ordusunun hekimi</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Dioskorides, Roma ordusuyla birlikte dolaşarak çok sayıda bitkiyi ve ilacı yerinde gözlemledi.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Surların Sırrı</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anlatılır ki Anavarza&#39;nın surları o kadar uzundur ki bir insan sabah kapıdan girse akşama kadar kentin öteki ucuna ulaşamazdı. Bu surların içinde yüz binlerce kişinin yaşadığı dev bir şehir saklıymış.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Halk efsanesine göre bu şehri devler kurmuştur; çünkü surların temelinde insan elinin kaldıramayacağı kadar büyük taşlar vardır. Bu hikâyeler, bölgedeki halk anlatılarında kentin görkemini ve yıkımın ardından bıraktığı şaşkınlığı yansıtır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bir başka anlatıya göre Haçlılar kenti aşamayıp çevresinden dolaşmış, kızıl renkli taşları ise &#34;kan rengi&#34; olarak hatırlanmıştır. Bunlar tarihî belgelere değil, sözlü geleneğe dayanan hikâyelerdir.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anlatılır ki Anavarza&#39;nın surları o kadar uzundur ki bir insan sabah kapıdan girse akşama kadar kentin öteki ucuna ulaşamazdı. Bu surların içinde yüz binlerce kişinin yaşadığı dev bir şehir saklıymış.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Halk efsanesine göre bu şehri devler kurmuştur; çünkü surların temelinde insan elinin kaldıramayacağı kadar büyük taşlar vardır. Bu hikâyeler, bölgedeki halk anlatılarında kentin görkemini ve yıkımın ardından bıraktığı şaşkınlığı yansıtır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bir başka anlatıya göre Haçlılar kenti aşamayıp çevresinden dolaşmış, kızıl renkli taşları ise &#34;kan rengi&#34; olarak hatırlanmıştır. Bunlar tarihî belgelere değil, sözlü geleneğe dayanan hikâyelerdir.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Pedanios Dioskorides</h3>
@@ -422,7 +443,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Bu sayfadaki bilgiler aşağıdaki yayın ve resmî kaynaklara dayanır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5910" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient City of Anazarbos (Geçici Liste, 2014)</h3>
@@ -533,10 +554,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kozan</td><td class="px-5 py-2.5 text-slateink">~28 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adana (merkez)</td><td class="px-5 py-2.5 text-slateink">~68 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adana Şakirpaşa Havalimanı</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ceyhan</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Osmaniye</td><td class="px-5 py-2.5 text-slateink">~60 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Anavarza ve Kozan günübirlik</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah erken saatte Anavarza&#39;yı gezip kale kayasına çıkın, öğleden sonra Kozan&#39;a inerek kent merkezinde yemek molası verin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Adana&#39;dan Anavarza ve Çukurova turu</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Adana&#39;dan sabah yola çıkıp Anavarza&#39;yı gezin; dönüşte ovadaki diğer tarihî noktalara uğrayarak günü Adana&#39;da kapatın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kozan&#39;a Adana&#39;dan düzenli otobüs ve minibüs seferleri vardır; Kozan&#39;dan Dilekkaya&#39;ya ise toplu taşıma sınırlıdır. En rahat ulaşım kendi aracınızla ya da Adana&#39;dan taksiyle veya tur organizasyonuyla sağlanır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında Çukurova&#39;nın sıcağı bunaltıcı olabilir; ziyareti sabaha ya da ilkbahar-sonbahara planlayın. Kazı çalışmaları nedeniyle bazı bölümler kapalı olabilir.</p></div>
         </div>
@@ -621,6 +642,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -628,7 +653,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

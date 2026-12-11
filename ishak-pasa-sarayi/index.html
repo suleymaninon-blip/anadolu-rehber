@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "İshak Paşa Sarayı", "description": "Ağrı Doğubayazıt'taki İshak Paşa Sarayı: taçkapıları, haremi, camisi ve türbesiyle tarihçesi; güncel giriş ücreti, ziyaret saatleri ve ulaşım rehberi.", "url": "https://anatoliaguides.com/ishak-pasa-sarayi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishakpa%C5%9Fa_sarayiii.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Ağrı", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.7167, "longitude": 44.4833}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "İshak Paşa Sarayı'na giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Yabancı ziyaretçiler için ücret 3 € olup 1 Nisan 2027'den itibaren 5 € olacak. T.C. vatandaşları için yetişkin bileti 200 TL'dir ve MüzeKart geçerlidir; 18 yaş altı ve 65 yaş üstü T.C. vatandaşları ücretsiz girer."}}, {"@type": "Question", "name": "Sarayın yapımı gerçekten 99 yıl mı sürdü?", "acceptedAnswer": {"@type": "Answer", "text": "Bu yaygın bir anlatıdır: Yapıya 1685'te Çolak Abdi Paşa'nın başladığı, torunu İshak Paşa'nın 1784'te bitirdiği söylenir. Ancak sarayın kendisindeki tek tarihli kitabe harem kapısındaki 1784/85 tarihidir ve erken başlangıç tarihi belgelerle doğrulanamaz."}}, {"@type": "Question", "name": "Sarayı gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Avlular, selamlık, harem, cami ve türbe için 1–1,5 saat yeterlidir. Fotoğraf çekmek ve çevredeki eski kent kalıntılarına yürümek isterseniz yarım gün ayırın."}}, {"@type": "Question", "name": "Ne zaman gitmek en iyisi?", "acceptedAnswer": {"@type": "Answer", "text": "Mayıs ile ekim arası ulaşım ve gezi için en rahat dönemdir. Kışın saray karla kaplandığında masalsı bir görüntü sunar, ama yollar ve hava koşulları zorlayıcı olabilir."}}, {"@type": "Question", "name": "Saraydan Ağrı Dağı görünüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, açık havada sarayın avlularından ve önündeki seyir alanından Ağrı Dağı'nın karlı zirvesi görülür. Öğleden sonra dağın çevresinde bulut toplanması sık olduğundan sabah saatleri daha şanslıdır."}}, {"@type": "Question", "name": "Saray kime ait ve neden bu kadar uzakta yapıldı?", "acceptedAnswer": {"@type": "Answer", "text": "Saray, 18. yüzyılda Bayezid sancağını yöneten Çıldıroğulları ailesine aittir. İran'a ve Kafkasya'ya uzanan kervan yolunu denetleyen stratejik konumu, sarayın bu sınır bölgesine kurulmasının başlıca nedenidir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SARAY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Sınırdaki paşanın sarayı</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Doğubayazıt, İran&#39;a ve Kafkasya&#39;ya açılan kervan yolunun Anadolu&#39;ya giriş kapılarından biriydi. 18. yüzyılda Bayezid sancağını yöneten Çıldıroğulları ailesi, bu stratejik ovayı tepeden gören kayalık bir yamaçta hem yönetim merkezi hem konut hem de kale işlevi gören bir saray kurdurdu. Yapı, kale gibi dışa kapalı kütlesi ve süslü taçkapılarıyla bir paşanın gücünü ve zenginliğini gösterir.</p>
-        <p class="text-slateink leading-relaxed ">Harem taçkapısı üzerindeki kitabe, sarayın H. 1199 (M. 1784/85) yılında İshak Paşa tarafından tamamlandığını bildirir. Yaygın anlatıya göre yapıya 1685&#39;te Çolak Abdi Paşa başlamış ve inşaat torunu İshak Paşa döneminde bitmiştir; ancak bu erken tarih belgelerle doğrulanamaz ve araştırmacılar yapının büyük bölümünü 18. yüzyıla tarihler.</p>
-        <p class="text-slateink leading-relaxed ">İshak Paşa, Çıldır ve Ahıska valiliği yapmış vezir rütbeli bir yöneticiydi; sonradan gözden düşerek sürgüne gönderildi. 19. yüzyılda sarayda yaşam sürdü, ancak 1877–78 savaşı ve I. Dünya Savaşı sırasındaki Rus işgalleri yapıya ağır zarar verdi. 1960&#39;lardaki rölöve çalışmalarının ardından başlayan restorasyonlar bugün de sürüyor; saray Ağrı Müzesi Müdürlüğü&#39;ne bağlı olarak ziyarete açıktır.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Doğubayazıt, İran&#39;a ve Kafkasya&#39;ya açılan kervan yolunun Anadolu&#39;ya giriş kapılarından biriydi. 18. yüzyılda Bayezid sancağını yöneten Çıldıroğulları ailesi, bu stratejik ovayı tepeden gören kayalık bir yamaçta hem yönetim merkezi hem konut hem de kale işlevi gören bir saray kurdurdu. Yapı, kale gibi dışa kapalı kütlesi ve süslü taçkapılarıyla bir paşanın gücünü ve zenginliğini gösterir.</p>
+        <p class="text-slateink leading-relaxed  ">Harem taçkapısı üzerindeki kitabe, sarayın H. 1199 (M. 1784/85) yılında İshak Paşa tarafından tamamlandığını bildirir. Yaygın anlatıya göre yapıya 1685&#39;te Çolak Abdi Paşa başlamış ve inşaat torunu İshak Paşa döneminde bitmiştir; ancak bu erken tarih belgelerle doğrulanamaz ve araştırmacılar yapının büyük bölümünü 18. yüzyıla tarihler.</p>
+        <p class="text-slateink leading-relaxed  m-ek">İshak Paşa, Çıldır ve Ahıska valiliği yapmış vezir rütbeli bir yöneticiydi; sonradan gözden düşerek sürgüne gönderildi. 19. yüzyılda sarayda yaşam sürdü, ancak 1877–78 savaşı ve I. Dünya Savaşı sırasındaki Rus işgalleri yapıya ağır zarar verdi. 1960&#39;lardaki rölöve çalışmalarının ardından başlayan restorasyonlar bugün de sürüyor; saray Ağrı Müzesi Müdürlüğü&#39;ne bağlı olarak ziyarete açıktır.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="build" class="filter-btn">Yapım</button><button type="button" data-val="ottoman" class="filter-btn">Osmanlı Dönemi</button><button type="button" data-val="modern" class="filter-btn">Cumhuriyet &amp; Bugün</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="build" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1685 (gelenek)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Çolak Abdi Paşa&#39;nın temeli</h3>
@@ -209,7 +227,7 @@
         <button type="button" data-val="gates" class="filter-btn">Kapılar &amp; Avlular</button><button type="button" data-val="palace" class="filter-btn">Saray Daireleri</button><button type="button" data-val="sacred" class="filter-btn">Cami &amp; Türbe</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -321,7 +339,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -387,6 +405,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -398,7 +418,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Taçkapılarda buluşan üsluplar</h2>
         <p class="text-stone-300 leading-relaxed">İshak Paşa Sarayı&#39;nı benzersiz kılan, her biri farklı tasarlanmış taçkapıları ve yüzeyleri saran taş kabartmalarıdır. Selçuklu kümbet ve kapı geleneği, Osmanlı saray planı, İran ve Kafkas süsleme dağarcığı ile 18. yüzyılda İstanbul&#39;dan yayılan Batı etkili motifler burada bir arada görülür.</p><p class="text-stone-300 leading-relaxed">UNESCO&#39;nun geçici liste kaydı da bu karışımı vurgular: Saray, klasik sonrası Osmanlı mimarisinde Batı etkisinin taşraya nasıl ulaştığını gösteren seçkin bir örnek olarak tanımlanır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Selvi ağaçları</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Ana kapıdaki selvi kabartmaları, sonsuzluk ve cennet imgesiyle Anadolu taş işçiliğinin sevilen motiflerindendir.</p>
@@ -418,11 +438,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Bulutların Üzerindeki Saray</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anlatılara göre İshak Paşa Sarayı&#39;nın yapımı tam 99 yıl sürdü. Başladığında genç olan ustalar, saray tamamlandığında yaşlanmıştı; her kuşak bir bölümünü yaptı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Halk arasında, sarayın altın kaplı kapılarının işgal yıllarında Rus askerlerince söküldüğü ve bugün Hermitage Müzesi&#39;nde bulunduğu anlatılır. Yaşlılar “kapılar gidince sarayın ruhu da gitti” der.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Her kış tipi sarayı örter; baharın ilk günlerinde karlar eriyince saray yeniden belirir. Bu yüzden kimileri ona “Kayıp Saray” der.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Anlatılara göre İshak Paşa Sarayı&#39;nın yapımı tam 99 yıl sürdü. Başladığında genç olan ustalar, saray tamamlandığında yaşlanmıştı; her kuşak bir bölümünü yaptı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Halk arasında, sarayın altın kaplı kapılarının işgal yıllarında Rus askerlerince söküldüğü ve bugün Hermitage Müzesi&#39;nde bulunduğu anlatılır. Yaşlılar “kapılar gidince sarayın ruhu da gitti” der.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Her kış tipi sarayı örter; baharın ilk günlerinde karlar eriyince saray yeniden belirir. Bu yüzden kimileri ona “Kayıp Saray” der.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_ishakpasa_nr8dbv" alt="İshak Paşa" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">İshak Paşa</h3>
@@ -439,7 +460,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">İshak Paşa Sarayı üzerine ansiklopedi maddeleri, akademik çalışmalar ve resmî kayıtlardan bir seçki.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://islamansiklopedisi.org.tr/ishak-pasa-sarayi" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Ansiklopedi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">İshak Paşa Sarayı</h3>
@@ -550,10 +571,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Doğubayazıt (merkez)</td><td class="px-5 py-2.5 text-slateink">~6 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Iğdır</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Iğdır Şehit Bülent Aydın Havalimanı</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ağrı (merkez)</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ağrı Ahmed-i Hani Havalimanı</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van</td><td class="px-5 py-2.5 text-slateink">~180 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 30 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Saray + Doğubayazıt eski kenti</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sarayı gezdikten sonra hemen arkasındaki yamaçlarda uzanan eski Doğubayazıt kentine, Eski Bayezid Camii&#39;ne ve kaleye yürüyün. Ahmed-i Hani Türbesi de saraya birkaç dakikalık mesafededir.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Saray + Ağrı Dağı çevresi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah erken saatte, Ağrı Dağı&#39;nın en net göründüğü saatlerde sarayı ziyaret edin. Öğleden sonra Doğubayazıt çevresindeki göktaşı çukuru ve Nuh&#39;un Gemisi izi olarak anılan alan gibi doğal duraklarla günü tamamlayın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Doğubayazıt&#39;a Ağrı, Iğdır ve Van&#39;dan düzenli otobüs ve minibüs seferleri vardır. İlçe merkezinden saraya taksiyle gidilebilir; yaz aylarında dolmuş seçenekleri de bulunur.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Saray yüksek ve rüzgâra açık bir yamaçtadır; yazın bile akşamları serinler, kışın kar ve tipi ulaşımı zorlaştırabilir. Ağrı Dağı&#39;nı bulutsuz görmek için sabah saatlerini tercih edin.</p></div>
         </div>
@@ -638,6 +659,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -645,7 +670,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

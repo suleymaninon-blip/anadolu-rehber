@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Sardes", "description": "Führer zu Sardes: die lydische Hauptstadt, das Gold des Krösus, der Artemistempel, das Gymnasium und die größte Synagoge der antiken Welt; aktuelle Preise, Zeiten und Anreise.", "url": "https://anatoliaguides.com/de/sardes/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_%2816391012853%29.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Manisa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.48, "longitude": 28.05}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wo liegt Sardes?", "acceptedAnswer": {"@type": "Answer", "text": "Im Ortsteil Sart des Landkreises Salihli in Manisa, neben der Fernstraße İzmir–Ankara. Es sind etwa 10 Minuten bis Salihli und etwa 1 Stunde 15 Minuten bis İzmir."}}, {"@type": "Question", "name": "Wie hoch ist der Eintritt, und gilt die MüzeKart?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, die MüzeKart gilt. Das Erwachsenenticket für türkische Staatsbürger kostet 200 TL; ausländische Besucher zahlen 3 € (5 € ab 1. April 2027)."}}, {"@type": "Question", "name": "Wurden die ersten Münzen wirklich in Sardes geprägt?", "acceptedAnswer": {"@type": "Answer", "text": "Die ersten Münzen wurden in Lydien aus Elektron geprägt, im späten 7. oder frühen 6. Jahrhundert v. Chr., und Sardes war die Hauptstadt dieses Königreichs. Reine Gold- und Silbermünzen werden der Regierungszeit des Krösus zugeschrieben, und die Scheidewerkstätten von Sardes sind der älteste Beleg für das Verfahren."}}, {"@type": "Question", "name": "Ist Sardes ein UNESCO-Welterbe?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Es wurde 2025 als „Sardes und die lydischen Tumuli von Bin Tepe“ in die UNESCO-Welterbeliste aufgenommen."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "2–3 Stunden genügen für Gymnasium, Synagoge und Artemistempel. Rechnen Sie mit einem halben Tag, wenn Sie auch die Tumuli von Bin Tepe sehen möchten."}}, {"@type": "Question", "name": "Gehört Sardes zu den Sieben Gemeinden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Sardes ist eine der sieben Gemeinden Asiens, an die sich die Offenbarung des Johannes im Neuen Testament richtet. Die kleine byzantinische Kapelle an der Ecke des Artemistempels ist eine der Spuren dieser Zeit."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Hauptstadt des Goldes und des Geldes</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Sardes entstand am Fuß einer steil abfallenden Akropolis, wo der Paktolos (heute Sart Çayı) vom Bozdağ in die Gediz-Ebene fließt. Im 7. und 6. Jahrhundert v. Chr. war es die Hauptstadt lydischer Könige wie Gyges, Alyattes und Krösus, die über ein Reich von der Ägäisküste bis zum Halys herrschten. Das Seifengold, das der Paktolos mit sich führte, trug der Stadt den Ruf ein, der reichste Ort der antiken Welt zu sein.</p>
-        <p class="text-slateink leading-relaxed ">Die Lyder brachten diesen Reichtum durch eine neue Erfindung in Umlauf: Münzen, deren Wert ein staatlicher Stempel garantierte. Die ältesten Münzen wurden aus Elektron geprägt, einer natürlichen Legierung aus Gold und Silber; reine Gold- und Silbermünzen werden der Regierungszeit des Krösus zugeschrieben. Werkstätten außerhalb der Stadtmauern liefern den weltweit ältesten Beleg für die Scheidung von Elektron in Gold und Silber.</p>
-        <p class="text-slateink leading-relaxed ">Als der Perserkönig Kyros die Stadt um 547/546 v. Chr. einnahm, endete das lydische Königreich, doch Sardes blieb als Sitz einer persischen Satrapie und westlicher Endpunkt der Königsstraße bedeutend. In hellenistischer Zeit entstand der gewaltige Artemistempel; nach dem großen Erdbeben von 17 n. Chr. erhielt die mit Hilfe Kaiser Tiberius&#39; wiederaufgebaute römische Stadt marmorne Bäder und eine Synagoge. Als eine der sieben Gemeinden der Offenbarung des Johannes lebte Sardes in byzantinischer Zeit als Bischofssitz weiter.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Sardes entstand am Fuß einer steil abfallenden Akropolis, wo der Paktolos (heute Sart Çayı) vom Bozdağ in die Gediz-Ebene fließt. Im 7. und 6. Jahrhundert v. Chr. war es die Hauptstadt lydischer Könige wie Gyges, Alyattes und Krösus, die über ein Reich von der Ägäisküste bis zum Halys herrschten. Das Seifengold, das der Paktolos mit sich führte, trug der Stadt den Ruf ein, der reichste Ort der antiken Welt zu sein.</p>
+        <p class="text-slateink leading-relaxed  ">Die Lyder brachten diesen Reichtum durch eine neue Erfindung in Umlauf: Münzen, deren Wert ein staatlicher Stempel garantierte. Die ältesten Münzen wurden aus Elektron geprägt, einer natürlichen Legierung aus Gold und Silber; reine Gold- und Silbermünzen werden der Regierungszeit des Krösus zugeschrieben. Werkstätten außerhalb der Stadtmauern liefern den weltweit ältesten Beleg für die Scheidung von Elektron in Gold und Silber.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Als der Perserkönig Kyros die Stadt um 547/546 v. Chr. einnahm, endete das lydische Königreich, doch Sardes blieb als Sitz einer persischen Satrapie und westlicher Endpunkt der Königsstraße bedeutend. In hellenistischer Zeit entstand der gewaltige Artemistempel; nach dem großen Erdbeben von 17 n. Chr. erhielt die mit Hilfe Kaiser Tiberius&#39; wiederaufgebaute römische Stadt marmorne Bäder und eine Synagoge. Als eine der sieben Gemeinden der Offenbarung des Johannes lebte Sardes in byzantinischer Zeit als Bischofssitz weiter.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="lydian" class="filter-btn">Lydisch</button><button type="button" data-val="persian" class="filter-btn">Persisch und hellenistisch</button><button type="button" data-val="roman" class="filter-btn">Römisch und byzantinisch</button><button type="button" data-val="modern" class="filter-btn">Ausgrabungen</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="lydian" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">7. Jahrhundert v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Der Aufstieg Lydiens</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Heiligtum</button><button type="button" data-val="civic" class="filter-btn">Städtisch</button><button type="button" data-val="lydian" class="filter-btn">Lydisches Erbe</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-artemis" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Artemis_Sardis_Turkey4.jpg?width=1920" data-cap="Artemistempel" aria-label="Foto vergrößern: Artemistempel"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Artemis_Sardis_Turkey4.jpg?width=800" alt="Artemistempel" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -378,6 +396,8 @@
           <a href="#m-artemis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (5)</button>
+      </div>
     </div>
   </section>
 
@@ -389,7 +409,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Die Stadt, in der das Geld geboren wurde</h2>
         <p class="text-stone-300 leading-relaxed">Nach Herodot waren die Lyder das erste Volk, das Münzen aus Gold und Silber prägte und verwendete. Der Goldstaub, den der Paktolos vom Berg herabspülte, kam natürlicherweise mit Silber vermischt vor, als Elektron. Lydische Könige gossen dieses Metall zu gestempelten Stücken von festem Gewicht und schufen so die erste Münze, deren Wert der Staat verbürgte.</p><p class="text-stone-300 leading-relaxed">Unter Krösus kam ein weiterer Schritt hinzu: Elektron wurde zu reinem Gold und reinem Silber geschieden, und Münzen wurden aus zwei getrennten Metallen geprägt. Die Scheideöfen, die die Harvard-Cornell-Grabungen am Paktolos fanden, tragen die Spuren dieser Technik. Die Redewendung „reich wie Krösus“ erinnert an den Reichtum, der aus diesen Werkstätten floss.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Elektron</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die natürliche Gold-Silber-Legierung, die der Paktolos mit sich führte; die ersten lydischen Münzen wurden aus diesem blassgelben Metall geprägt und trugen einen Löwenkopf als Stempel.</p>
@@ -409,11 +429,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Der König, dessen Berührung zu Gold wurde</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Midas, König von Phrygien, hatte Silenos, dem alten Erzieher des Gottes Dionysos, Güte erwiesen. Aus Dankbarkeit gewährte ihm der Gott einen Wunsch. Ohne nachzudenken, sagte Midas: „Alles, was ich berühre, soll zu Gold werden.“</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Zunächst schien das wunderbar, bis er essen wollte. Brot wurde zu Gold, Wasser wurde zu Gold. In späteren Fassungen der Erzählung verwandelte sich sogar seine geliebte Tochter in Gold, als er sie umarmte. Weinend bat Midas Dionysos um Hilfe, und der Gott hieß ihn, an der Quelle des Paktolos zu baden, des Flusses, der an Sardes vorbeifließt. Kaum war der König ins Wasser gestiegen, war er vom Fluch befreit, und die goldene Berührung ging auf den Fluss über. Die Antike erklärte das Gold im Sand des Paktolos mit dieser Geschichte.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Midas war ein wirklicher König: Er wird mit dem phrygischen Herrscher gleichgesetzt, der in assyrischen Quellen „Mita“ heißt. Doch das wirkliche Gold Lydiens stammte nicht aus der Legende, sondern aus dem Goldstaub, den der Paktolos vom Bozdağ herabtrug.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Midas, König von Phrygien, hatte Silenos, dem alten Erzieher des Gottes Dionysos, Güte erwiesen. Aus Dankbarkeit gewährte ihm der Gott einen Wunsch. Ohne nachzudenken, sagte Midas: „Alles, was ich berühre, soll zu Gold werden.“</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Zunächst schien das wunderbar, bis er essen wollte. Brot wurde zu Gold, Wasser wurde zu Gold. In späteren Fassungen der Erzählung verwandelte sich sogar seine geliebte Tochter in Gold, als er sie umarmte. Weinend bat Midas Dionysos um Hilfe, und der Gott hieß ihn, an der Quelle des Paktolos zu baden, des Flusses, der an Sardes vorbeifließt. Kaum war der König ins Wasser gestiegen, war er vom Fluch befreit, und die goldene Berührung ging auf den Fluss über. Die Antike erklärte das Gold im Sand des Paktolos mit dieser Geschichte.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Midas war ein wirklicher König: Er wird mit dem phrygischen Herrscher gleichgesetzt, der in assyrischen Quellen „Mita“ heißt. Doch das wirkliche Gold Lydiens stammte nicht aus der Legende, sondern aus dem Goldstaub, den der Paktolos vom Bozdağ herabtrug.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Krösus</h3>
@@ -430,7 +451,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl von UNESCO-Dokumenten, Grabungspublikationen, Museumsmaterial und antiken Texten zu Sardes.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1731/documents/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sardis and the Lydian Tumuli of Bin Tepe</h3>
@@ -535,10 +556,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Salihli</td><td class="px-5 py-2.5 text-slateink">~9 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tumuli von Bin Tepe</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~20 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Alaşehir (Philadelphia)</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Manisa</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von İzmir (Konak)</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen İzmir Adnan Menderes</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 20 Min.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sardes + Bin Tepe</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Verbringen Sie den Vormittag am Gymnasium, an der Synagoge und am Artemistempel. Am Nachmittag überqueren Sie den Gediz zu den Tumuli von Bin Tepe am Marmara-See, darunter der größte, der Tumulus des Alyattes.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Sardes + Kula + Alaşehir</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Von Sardes aus fahren Sie nach Osten in den vulkanischen Kula-Geopark und in die Stadt Kula, bekannt für ihre osmanischen Häuser. Auf dem Rückweg halten Sie an den Resten der Johanneskirche in Philadelphia (Alaşehir), einer weiteren der Sieben Gemeinden.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Regionalzüge von İzmir Basmane Richtung Alaşehir und Uşak halten am Bahnhof Sart, in Gehweite der Stätte. Auch Busse und Minibusse zwischen İzmir und Salihli kommen an der Fernstraße durch Sart.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Mittags ist es im Sommer sehr heiß; planen Sie den Besuch daher für den Vormittag oder späten Nachmittag. Die Akropolis und die rötlichen Hänge hinter dem Artemistempel wirken im Licht des Nachmittags am schönsten.</p></div>
         </div>
@@ -623,6 +644,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -630,7 +655,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

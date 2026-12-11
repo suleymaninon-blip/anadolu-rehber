@@ -41,6 +41,21 @@
     #atlas-map { z-index: 10; }
     #atlas-map.zaman-acik .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.62) saturate(.35) contrast(1.05); transition: filter .6s; }
     #atlas-map.zaman-acik { background: #0d0f12; }
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1.25rem; margin-right: -1.25rem; padding: 2px 1.25rem 10px; scroll-padding-left: 1.25rem;
+        -ms-overflow-style: none; scrollbar-width: none; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 82%; scroll-snap-align: start; }
+      .m-kaydir.m-dar > * { flex-basis: 62%; }
+      #visual-grid.m-kaydir .h-56 { height: 12rem; }
+      body > section.py-20, body > section.py-16 { padding-top: 3.25rem; padding-bottom: 3.25rem; }
+      body > section.pb-20 { padding-bottom: 3.25rem; }
+      body > section .mb-10 { margin-bottom: 1.5rem; }
+      .m-feat.m-feat { min-height: 0; height: 15rem; }
+      #atlas-map { height: 380px; }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-terracotta/20 selection:text-olive">
@@ -137,7 +152,7 @@
       <button onclick="resetFilters()" class="text-xs tracking-[0.16em] uppercase text-terracotta hover:underline self-start sm:self-auto" data-i18n="reset_all">View All 128 Sites →</button>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+    <div class="m-kaydir m-dar grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
       <button onclick="filterByAtmosphere('quiet')" class="group text-left p-6 rounded-2xl bg-sand/70 hover:bg-olive hover:text-travertine border border-olive/10 transition duration-300">
         <span class="text-[10px] tracking-[0.2em] uppercase opacity-65">01</span>
         <h3 class="font-serif-display text-2xl mt-2 mb-1" data-i18n="atm_1">Quiet & Uncrowded</h3>
@@ -297,7 +312,7 @@
     </div>
 
     <!-- Visual Cards Grid -->
-    <div id="visual-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    <div id="visual-grid" class="m-kaydir grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
 
     <!-- Full 128 Directory List -->
     <div id="full-index-list" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3"></div>
@@ -326,7 +341,7 @@
   <!-- FLAGSHIP MONOGRAPH SHOWCASE: MAGNESIA (ON ANATOLIAGUIDES.COM) -->
   <section class="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
     <div class="grid lg:grid-cols-12 gap-10 items-center bg-white rounded-3xl overflow-hidden border border-olive/10 shadow-sm">
-      <div class="lg:col-span-6 h-80 lg:h-full min-h-[420px]">
+      <div class="lg:col-span-6 h-80 lg:h-full min-h-[420px] m-feat">
         <img id="feat-img" src="" alt="" class="w-full h-full object-cover" />
       </div>
       <div class="lg:col-span-6 p-8 sm:p-12">
@@ -357,7 +372,7 @@
           <a href="/uygulama.html" class="px-6 py-3 rounded-full border border-travertine/30 hover:bg-white/10 text-xs tracking-[0.16em] uppercase transition" data-i18n="gd_btn_app">Open the App</a>
         </div>
       </div>
-      <div class="grid sm:grid-cols-3 gap-4">
+      <div class="m-kaydir m-dar grid sm:grid-cols-3 gap-4">
         <div class="rounded-2xl border border-travertine/15 p-5"><div class="font-serif-display text-3xl text-bronze">01</div><h3 class="font-serif-display text-xl mt-2" data-i18n="gd_1_t">Certified guides</h3><p class="text-xs opacity-70 mt-1 leading-relaxed" data-i18n="gd_1_d">Licensed guides by region, with languages, experience and visitor reviews.</p></div>
         <div class="rounded-2xl border border-travertine/15 p-5"><div class="font-serif-display text-3xl text-bronze">02</div><h3 class="font-serif-display text-xl mt-2" data-i18n="gd_2_t">Easy booking</h3><p class="text-xs opacity-70 mt-1 leading-relaxed" data-i18n="gd_2_d">Choose a date and send your request; you are notified by e-mail once it is confirmed.</p></div>
         <div class="rounded-2xl border border-travertine/15 p-5"><div class="font-serif-display text-3xl text-bronze">03</div><h3 class="font-serif-display text-xl mt-2" data-i18n="gd_3_t">In your pocket</h3><p class="text-xs opacity-70 mt-1 leading-relaxed" data-i18n="gd_3_d">The app works in the browser on any phone — no download needed.</p></div>
@@ -369,7 +384,7 @@
   <section class="max-w-7xl mx-auto px-5 sm:px-8 pb-20">
     <p class="text-[11px] tracking-[0.22em] uppercase text-bronze mb-2" data-i18n="sea_kicker">SEASONAL CURATION</p>
     <h2 class="font-serif-display text-3xl sm:text-5xl text-olive mb-10" data-i18n="sea_title">When to Walk Anatolia</h2>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <div class="m-kaydir m-dar grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
       <div class="p-6 rounded-2xl bg-sand/60 border border-olive/10">
         <span class="text-[10px] tracking-[0.2em] uppercase text-terracotta" data-i18n="sea_1_k">SPRING · APR–MAY</span>
         <h3 class="font-serif-display text-2xl mt-2 mb-2" data-i18n="sea_1_t">Meander Valley in Bloom</h3>

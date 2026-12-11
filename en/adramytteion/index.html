@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Adramytteion", "description": "Adramytteion guide: the harbour city at Ören in Burhaniye, its Roman villa and bath, St Paul's ship, excavation history and what to know before you visit.", "url": "https://anatoliaguides.com/en/adramytteion/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Burhaniye_Tarihi.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Balıkesir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.58, "longitude": 27.02}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Adramytteion, is it in Edremit?", "acceptedAnswer": {"@type": "Answer", "text": "No. The ruins of the ancient city are in the Ören neighbourhood of Burhaniye in Balıkesir, about 25 km southwest of Edremit. Modern Edremit is the town to which the settlement later moved, and it takes its name from Adramytteion."}}, {"@type": "Question", "name": "Can you visit Adramytteion?", "acceptedAnswer": {"@type": "Answer", "text": "It is not a regular archaeological park. The dig site is fenced, and a visit depends on arranging it in advance with the excavation team or the museum. You can, however, freely see the architectural fragments displayed in the centre of Ören and the shore."}}, {"@type": "Question", "name": "What is Adramytteion's connection with St Paul?", "acceptedAnswer": {"@type": "Answer", "text": "According to Acts 27:2, the prisoner Paul was put aboard a ship belonging to Adramytteion at Caesarea on his way to Rome. The ship sailed as far as Myra, where Paul was transferred to another ship."}}, {"@type": "Question", "name": "When was the city founded?", "acceptedAnswer": {"@type": "Answer", "text": "The most commonly given date is the 6th century BC; Aristotle reports that the city was founded by Adramys, son of the Lydian king Alyattes. Other traditions trace its origins to an earlier period, to the Pelasgians."}}, {"@type": "Question", "name": "What has been found in the excavations?", "acceptedAnswer": {"@type": "Answer", "text": "A Roman-period bath with underfloor heating, a Roman villa with mosaics and frescoes, an ancient harbour and storehouses, and the remains of Byzantine churches dated to the 10th–11th centuries. The current excavations have been going on since 2012."}}, {"@type": "Question", "name": "Do you need a ticket for the dig site?", "acceptedAnswer": {"@type": "Answer", "text": "The site is not run as a ticketed archaeological park, and there is no official fee tariff. If you plan a visit, ask the Balıkesir Provincial Directorate of Culture and Tourism for current permission and conditions."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city whose name lives in Edremit and whose ruins lie in Ören</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">According to Aristotle, Adramytteion was founded by Adramys, a son of the Lydian king Alyattes; other traditions trace the city&#39;s origins to a far earlier age, to the Pelasgians. After Lydia fell to the Persians in 546 BC the city came under Persian rule, within the satrapy of Daskyleion. In 422 BC, with the permission of the Persian satrap, exiles driven from the island of Delos settled here, an episode that fixed the city in the memory of the Greek world. The city struck its own coins, and winged-horse designs appear on them.</p>
-        <p class="text-slateink leading-relaxed ">Passing to Rome in 133 BC along with the Pergamene inheritance, Adramytteion became the centre of one of the judicial districts of the province of Asia. An artificial harbour built in the early 3rd century BC lifted it above neighbouring ports, and trade brought wealth. The New Testament mentions the city through St Paul&#39;s journey to Rome: the Book of Acts says Paul was sent on a ship that belonged to Adramytteion.</p>
-        <p class="text-slateink leading-relaxed ">In Byzantine times the city was a bishopric and churches rose around Ören Hill. The harbour slowly lost its function, and the coastal settlement was badly damaged by raids by the Seljuk commander Çaka Bey in the late 11th century. The centre of settlement later shifted northeast to Edremit and the name went with it, which is why the ruins of Adramytteion are to be found not in Edremit but in Ören, in Burhaniye.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">According to Aristotle, Adramytteion was founded by Adramys, a son of the Lydian king Alyattes; other traditions trace the city&#39;s origins to a far earlier age, to the Pelasgians. After Lydia fell to the Persians in 546 BC the city came under Persian rule, within the satrapy of Daskyleion. In 422 BC, with the permission of the Persian satrap, exiles driven from the island of Delos settled here, an episode that fixed the city in the memory of the Greek world. The city struck its own coins, and winged-horse designs appear on them.</p>
+        <p class="text-slateink leading-relaxed  ">Passing to Rome in 133 BC along with the Pergamene inheritance, Adramytteion became the centre of one of the judicial districts of the province of Asia. An artificial harbour built in the early 3rd century BC lifted it above neighbouring ports, and trade brought wealth. The New Testament mentions the city through St Paul&#39;s journey to Rome: the Book of Acts says Paul was sent on a ship that belonged to Adramytteion.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In Byzantine times the city was a bishopric and churches rose around Ören Hill. The harbour slowly lost its function, and the coastal settlement was badly damaged by raids by the Seljuk commander Çaka Bey in the late 11th century. The centre of settlement later shifted northeast to Edremit and the name went with it, which is why the ruins of Adramytteion are to be found not in Edremit but in Ören, in Burhaniye.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -163,7 +181,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Archaic &amp; Persian</button><button type="button" data-val="classical" class="filter-btn">Classical &amp; Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">6th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The city of Adramys</h3>
@@ -216,7 +234,7 @@
         <button type="button" data-val="roman" class="filter-btn">Roman Period</button><button type="button" data-val="harbor" class="filter-btn">Harbour</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="visit" class="filter-btn">Visitor Stop</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-roma-villasi" data-group="roman" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -296,7 +314,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The owner of a villa that looked toward North Africa</h2>
         <p class="text-stone-300 leading-relaxed">The mosaic in the northern hall of the villa uncovered at Ören has been one of the finds that most intrigued the excavation team. Alongside birds, a fish and a peacock, a cat and a dog are shown by the entrance of the hall, each with a name beside it. The same panel includes the winged horse familiar from the city&#39;s 4th-century BC coins.</p><p class="text-stone-300 leading-relaxed">Excavation director Hüseyin Murat Özgen considers the fact that Adramytteion was a trading city open to the Eastern Mediterranean through two harbours, together with parallels for some of the mosaic&#39;s figures in North Africa, and suggests that the villa may have belonged to a merchant with North African or Egyptian connections. This reading is not yet settled; more evidence is needed.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The winged horse</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The winged horse seen on the city&#39;s 4th-century BC coins reappears centuries later as a mosaic in a Roman home, a sign of how long the city&#39;s identity endured.</p>
@@ -316,7 +334,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">St Paul&#39;s Ship</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the Book of Acts, the prisoner Paul was being taken to Rome for trial when he was put aboard a ship belonging to Adramytteion at the harbour of Caesarea. The ship was to call at ports along the coasts of Asia on its way west; it passed Sidon and sailed as far as Myra. At Myra the passengers were transferred to another ship, from Alexandria, and the long, storm-tossed voyage to Rome began there.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The detail that brings the ship into the story is the name of a harbour city: Adramytteion&#39;s ships sailed the Eastern Mediterranean routes, and the city&#39;s name was known even in distant ports. That is why, in the pages of the New Testament, the name of a trading city is woven into the fate of an apostle.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Stories of the city&#39;s foundation are also tied to the sea. Aristotle reports that the city was founded by Adramys, son of the Lydian king Alyattes, and ancient sources also record that people expelled from Delos found refuge here in 422 BC. A harbour city is sometimes where such stories meet: ships depart, exiles arrive and names set out on voyages.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to the Book of Acts, the prisoner Paul was being taken to Rome for trial when he was put aboard a ship belonging to Adramytteion at the harbour of Caesarea. The ship was to call at ports along the coasts of Asia on its way west; it passed Sidon and sailed as far as Myra. At Myra the passengers were transferred to another ship, from Alexandria, and the long, storm-tossed voyage to Rome began there.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The detail that brings the ship into the story is the name of a harbour city: Adramytteion&#39;s ships sailed the Eastern Mediterranean routes, and the city&#39;s name was known even in distant ports. That is why, in the pages of the New Testament, the name of a trading city is woven into the fate of an apostle.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Stories of the city&#39;s foundation are also tied to the sea. Aristotle reports that the city was founded by Adramys, son of the Lydian king Alyattes, and ancient sources also record that people expelled from Delos found refuge here in 422 BC. A harbour city is sometimes where such stories meet: ships depart, exiles arrive and names set out on voyages.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -327,7 +346,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of encyclopaedic summaries, official pages and excavation news on Adramytteion; most excavation results have not yet appeared in print.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://doi.org/10.1002/9781444338386.wbeah04006" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Encyclopaedia</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Adramyttion</h3>
@@ -438,10 +457,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Burhaniye centre</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~7 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Edremit</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ayvalık</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Edremit Koca Seyit Airport</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2 hr 15 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ören + Burhaniye</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at the architectural fragments in Ören square and on the shore, then move on to the market and museum in central Burhaniye. If you can arrange permission in advance during the dig season, you may also visit the site.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Adramytteion + the Gulf of Edremit</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Head through the olive groves of the gulf&#39;s southern shore towards Edremit, the town to which the name moved. End the day with dinner by the sea in Ayvalık or Altınoluk.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Burhaniye is reached by bus and dolmuş from Balıkesir, Edremit and Ayvalık; dolmuş services run frequently from Burhaniye to Ören in summer. By car you can arrive along the Edremit–Ayvalık road.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Do not enter the dig site without permission; photographing from outside the fence and looking at the fragments in the square is fine. The beach is very crowded in summer, and early morning is easier on both the heat and the crowds.</p></div>
         </div>
@@ -526,6 +545,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -533,7 +556,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

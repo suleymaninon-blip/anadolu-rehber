@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ニュサ", "description": "メアンドロス川流域のニュサ遺跡ガイド。スルタンヒサル近くの双子の都市、図書館、劇場、ゲロンティコン、ストラボン、最新の料金と開館時間、アクセス。", "url": "https://anatoliaguides.com/ja/nysa/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_gerontikon_%28Council_House_of_the_Elders%29%2C_originally_built_during_the_Hellenistic_and_adapted_as_an_odeon_in_the_2nd_century_AD%2C_the_capacity_was_700%2C_Nysa_on_the_Meander%2C_Turkey_%2820678728039%29.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.9, "longitude": 28.147}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "古代都市ニュサはどこにありますか。", "acceptedAnswer": {"@type": "Answer", "text": "アイドゥン県スルタンヒサル郡で、郡の中心から北へ約3 kmの斜面にあります。アイドゥン中心部から約40 km、ナズィッリから約20 kmです。"}}, {"@type": "Question", "name": "入場料はいくらですか。ミュゼカートは使えますか。", "acceptedAnswer": {"@type": "Answer", "text": "トルコ人の成人は200 TL、外国人は3ユーロです（2027年4月1日から5ユーロ）。ミュゼカートが使えます。18歳未満と65歳以上のトルコ国籍者は無料です。"}}, {"@type": "Question", "name": "ニュサの開館時間は何時ですか。", "acceptedAnswer": {"@type": "Answer", "text": "毎日開館しており、夏季はおおよそ9:00〜19:00、冬季は8:30〜17:00です（チケット売り場はやや早く閉まります）。季節の切り替えの日付は資料によって異なるため、訪問前にmuze.gov.trでご確認ください。"}}, {"@type": "Question", "name": "ニュサの見学にはどのくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "図書館、劇場、ゲロンティコン、アゴラ、橋の構造を見るには、2〜2.5時間で足ります。アカラカも加えたい場合は、半日を見込んでください。"}}, {"@type": "Question", "name": "ストラボンはニュサで何をしましたか。", "acceptedAnswer": {"@type": "Answer", "text": "アマセイアの地理学者ストラボンは、若い頃にニュサで学び、アリストデモスの講義に出席したと書いています。『地理誌』では、この都市を「双子の都市」と描いています。"}}, {"@type": "Question", "name": "今も発掘は行われていますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。アンカラ大学が運営するニュサ発掘局のもとで発掘が続いています。セルダル・ハカン・オズタネル教授が率いるチームが、列柱の通りと図書館の周辺で作業しています。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">二つの半分を橋でつないだ都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ストラボンは、ニュサを「ディポリス」、つまり双子の都市と記しています。洪水の流れが刻んだ峡谷が都市を二つに分け、橋が両岸をつなぎ、峡谷の別の場所には、洪水の水を通す隠れた水路を下に備えた競技場がありました。都市の創設には伝説が絡んでいます。ストラボンによれば、アテュンブロス、アテュンブラドス、ヒュドレロスの三兄弟がそれぞれ自分の名を冠した都市を創設し、ニュサはのちにそこに住んでいた人々が創設したとされます。一方、ニュサの人々自身は、真の創設者はアテュンブロスだと考えていました。</p>
-        <p class="text-slateink leading-relaxed ">アカラカにあるプルトンとコレの聖域と結びついた集落アテュンブラの上に築かれたこの都市は、紀元前281／280年の碑文でアンティオコスと結びつけられており、ニュサという名と青銅貨は紀元前2世紀初めに現れます。ローマ時代には、体育場、図書館、ゲロンティコン、劇場を備え、「教育と文化の都市」として知られ、メアンドロス渓谷の主要な中心地の一つでした。ストラボンは、若い頃にここで学び、アリストデモスの講義にすべて出席したと書いています。</p>
-        <p class="text-slateink leading-relaxed ">直交する街路網は斜面に合わせて配置され、街区は約58.8×115メートル、ローマ尺で200×400フィートでした。ローマ時代には、列柱の通り、フォルム、バシリカを備えて発展しましたが、6世紀には古い公共建築が使われなくなっていきました。最初の平面図は20世紀初めの発掘にもとづいて作られ、今日ではアンカラ大学による発掘が、都市を一歩ずつ読み解いています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ストラボンは、ニュサを「ディポリス」、つまり双子の都市と記しています。洪水の流れが刻んだ峡谷が都市を二つに分け、橋が両岸をつなぎ、峡谷の別の場所には、洪水の水を通す隠れた水路を下に備えた競技場がありました。都市の創設には伝説が絡んでいます。ストラボンによれば、アテュンブロス、アテュンブラドス、ヒュドレロスの三兄弟がそれぞれ自分の名を冠した都市を創設し、ニュサはのちにそこに住んでいた人々が創設したとされます。一方、ニュサの人々自身は、真の創設者はアテュンブロスだと考えていました。</p>
+        <p class="text-slateink leading-relaxed  ">アカラカにあるプルトンとコレの聖域と結びついた集落アテュンブラの上に築かれたこの都市は、紀元前281／280年の碑文でアンティオコスと結びつけられており、ニュサという名と青銅貨は紀元前2世紀初めに現れます。ローマ時代には、体育場、図書館、ゲロンティコン、劇場を備え、「教育と文化の都市」として知られ、メアンドロス渓谷の主要な中心地の一つでした。ストラボンは、若い頃にここで学び、アリストデモスの講義にすべて出席したと書いています。</p>
+        <p class="text-slateink leading-relaxed  m-ek">直交する街路網は斜面に合わせて配置され、街区は約58.8×115メートル、ローマ尺で200×400フィートでした。ローマ時代には、列柱の通り、フォルム、バシリカを備えて発展しましたが、6世紀には古い公共建築が使われなくなっていきました。最初の平面図は20世紀初めの発掘にもとづいて作られ、今日ではアンカラ大学による発掘が、都市を一歩ずつ読み解いています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">ヘレニズム時代</button><button type="button" data-val="roman" class="filter-btn">ローマ時代</button><button type="button" data-val="late" class="filter-btn">古代末期</button><button type="button" data-val="modern" class="filter-btn">発掘調査</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前281／280年</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アテュンブラの人々とアンティオコス</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="learning" class="filter-btn">教育と文化</button><button type="button" data-val="civic" class="filter-btn">公共施設</button><button type="button" data-val="show" class="filter-btn">娯楽と土木</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kutuphane" data-group="learning" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -384,6 +402,8 @@
           <a href="#m-kutuphane" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -395,7 +415,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">ストラボンが描いた谷：洪水の流路を中心に計画された都市</h2>
         <p class="text-stone-300 leading-relaxed">ニュサを理解するには、まず土地を見る必要があります。斜面にある二つの丘、その間を走る洪水の流路、それをまたぐ橋です。ストラボンが書いた場所は、今日の見学者が歩く場所とほぼ一致しています。劇場の脇の二つの丘の一方には体育場が、もう一方にはアゴラとゲロンティコンがありました。都市計画も、この地形に合わせて調整されました。直交する街路網は斜面に合わせて配置され、劇場は傾斜に沿うよう、格子から約6度ずらして向けられています。</p><p class="text-stone-300 leading-relaxed">このため、ニュサは一つの建造物ではなく、歩いて理解する都市です。図書館から体育場、アゴラから劇場、さらに川に架かる橋へと歩くルートは、古代の都市が自然とどのように折り合いをつけていたかを教えてくれます。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">ローマ尺で200×400フィート</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">街区は約58.8×115メートル、1対2の比率で配置されています。東西の主要な通り（1番通り）には列柱があり、東側には彫像の台座が並びます。</p>
@@ -415,11 +435,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">マイアンドロスの都市</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ニュサは、曲がりくねるマイアンドロス川の谷を見下ろす斜面に創建されました。「曲線」を意味する「メアンダー」という言葉はこの川に由来し、今日では多くの言語で使われています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">この都市の最大の特徴は、都市を二つに分けた洪水の流路でした。ストラボンは、両岸をつなぐ橋と、洪水の水が通れるように下に隠れた水路を備えた競技場に言及しています。これらの解決策は、古代の土木技術の優れた成果に数えられます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">古い伝承によれば、アテュンブロス、アテュンブラドス、ヒュドレロスという三兄弟のうち、都市を創設したのはアテュンブロスであり、ニュサの人々はそれを忘れませんでした。地理学者ストラボンは、若い頃に歩き、学んだ都市としてこの町を描き、谷の両側に広がるこの都市を「双子の都市」と呼んでいます。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ニュサは、曲がりくねるマイアンドロス川の谷を見下ろす斜面に創建されました。「曲線」を意味する「メアンダー」という言葉はこの川に由来し、今日では多くの言語で使われています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">この都市の最大の特徴は、都市を二つに分けた洪水の流路でした。ストラボンは、両岸をつなぐ橋と、洪水の水が通れるように下に隠れた水路を備えた競技場に言及しています。これらの解決策は、古代の土木技術の優れた成果に数えられます。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">古い伝承によれば、アテュンブロス、アテュンブラドス、ヒュドレロスという三兄弟のうち、都市を創設したのはアテュンブロスであり、ニュサの人々はそれを忘れませんでした。地理学者ストラボンは、若い頃に歩き、学んだ都市としてこの町を描き、谷の両側に広がるこの都市を「双子の都市」と呼んでいます。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_strabon_on92x8" alt="ストラボン" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">ストラボン</h3>
@@ -436,7 +457,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ニュサに関する公式記録、発掘責任者の論文、古代の文献から選んだ資料です。多くはトルコ語または英語です。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/lycus/article/1219100" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">都市の歴史</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Büyük Menderes Vadisinin Çift Yakalı Kenti: Nysa ad Maeandrum (A Dipolis on the Meander)</h3>
@@ -541,10 +562,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">スルタンヒサル中心部</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ナズィッリ</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アイドゥン中心部</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">約35分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アフロディシアス</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デニズリ／パムッカレ</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">イズミル・アドナン・メンデレス空港</td><td class="px-5 py-2.5 text-slateink">~150 km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ニュサ＋アカラカ（プルトニオン）</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まずニュサを見て、そのあとアカラカのプルトンとコレの聖域と墓地の道へ進みます。ニュサのヘレニズム時代のルーツを理解するのに適した組み合わせです。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ニュサ＋アフロディシアス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前はニュサの図書館と劇場で過ごし、午後はナズィッリ経由でアフロディシアスへ向かいます。メアンドロス渓谷の二つの大きなローマ都市を、1日で比べられます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アイドゥンのバスターミナルとナズィッリから、スルタンヒサルの町の中心へバスとミニバスが運行しています。そこからタクシーか徒歩で遺跡へ向かいます。車の場合は、駐車場を利用できます。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">斜面は夏にとても暑くなるため、午前か夕方に訪れ、水と帽子を持参してください。階段と石の多い地面に備えて、丈夫な靴を履いてください。石は雨のあとに滑りやすくなります。</p></div>
         </div>
@@ -629,6 +650,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -636,7 +661,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

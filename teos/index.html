@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Teos", "description": "Teos antik kenti rehberi: Hermogenes'e atfedilen Dionysos Tapınağı, tiyatro, bouleuterion ve liman, kentin tarihi, giriş ücreti, saatler ve Sığacık'a ulaşım.", "url": "https://anatoliaguides.com/teos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Teos%2C_S%C4%B1%C4%9Fac%C4%B1k.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.18, "longitude": 26.79}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Teos antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "İzmir'in Seferihisar ilçesinde, Sığacık köyünün yaklaşık 1 km güneyindedir. İzmir merkezden arabayla yaklaşık 50 dakikadır."}}, {"@type": "Question", "name": "Giriş ücreti ne kadar, Müzekart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Müzekart geçerlidir. Yabancı ziyaretçiler için bilet 3 €'dur; 8 yaş altı ücretsizdir. T.C. vatandaşlarında 18 yaş altı ve 65 yaş üstü ücretsizdir."}}, {"@type": "Question", "name": "Teos'u gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Dionysos Tapınağı, tiyatro, bouleuterion ve limanı kapsayan bir gezi için 1,5–2 saat yeterlidir. Surlar ve nekropol için daha fazla zaman gerekebilir."}}, {"@type": "Question", "name": "Dionysos Tapınağı'nı kim yaptı, ne zaman?", "acceptedAnswer": {"@type": "Answer", "text": "Vitruvius yapıyı Hermogenes'in eseri olarak anar. Yeni kazılar hücrenin MÖ 3. yüzyılın son çeyreğinde başladığına işaret ediyor; Akurgal ise MÖ 2. yüzyılı öneriyordu."}}, {"@type": "Question", "name": "Dionysos Sanatçılar Birliği neydi?", "acceptedAnswer": {"@type": "Answer", "text": "İonia ve Hellespontos'taki oyuncu, müzisyen ve şairlerin mesleki ve dinî örgütüydü. MÖ 3. yüzyıl sonlarında Teos'ta kuruldu, sonra Efes, Myonnessos ve Lebedos'a taşındı."}}, {"@type": "Question", "name": "Kazılar sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Ankara Üniversitesi'nin Prof. Dr. Musa Kadıoğlu başkanlığındaki kazısı 2010'dan beri Kültür ve Turizm Bakanlığı adına sürüyor; tiyatro, bouleuterion ve Dionysos Kutsal Alanı'nda çalışılıyor."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">İki limanlı, şarap ve sahne kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Teos&#39;un kuruluşu için antik yazarlar Strabon ve Pausanias, Boiotia kökenli Athamas&#39;ı anar; şair Anakreon da kente &#39;Athamantis&#39; der. Arkeolojik veriler yerleşimin Protogeometrik dönemden, yani MÖ 11. yüzyıldan beri sürdüğünü gösteriyor. Kent, Isthmos denilen dar kıstağın iki yanındaki limanlarıyla ticarette erken parladı; Miletli Thales&#39;in MÖ 600 dolayında on iki İon kentinin ortak merkezi olarak Teos&#39;u önerdiği, ama önerinin kabul görmediği aktarılır.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 545&#39;te Persler kenti alınca Teosluların büyük bölümü, Herodotos&#39;a göre, Trakya kıyısına göç edip Abdera&#39;yı kurdu; bir kısmı sonradan geri döndü. Teos, Lade deniz savaşına (MÖ 494) 17 gemi gönderdi, Attika-Delos Deniz Birliği&#39;ne yıllık altı talent vergi ödedi ve Büyük İskender&#39;in 334&#39;te Anadolu&#39;yu Perslerden almasıyla özgürlüğüne kavuştu. Sonraki yüzyıllarda Pergamon krallığının payesine girdi; MÖ 133&#39;te Roma&#39;ya geçip MÖ 129&#39;dan sonra Asia eyaletinin bir parçası oldu.</p>
-        <p class="text-slateink leading-relaxed ">Bugünkü Teos&#39;un görünümü çoğunlukla Hellenistik ve Roma dönemlerine aittir: kentin dev surları, Dionysos Tapınağı, bouleuterion, tiyatro ve güney limanı. Yolunuz Sığacık&#39;tan çıkıp mandalina bahçeleri ve yüzyıllık zeytin ağaçlarının arasından geçerek tapınağın temenosuna ulaşır. Bu yüzden Teos&#39;u gezmek, kalabalık bir ören yerinden çok, tarlaların içine dağılmış bir antik kenti keşfetmek gibidir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Teos&#39;un kuruluşu için antik yazarlar Strabon ve Pausanias, Boiotia kökenli Athamas&#39;ı anar; şair Anakreon da kente &#39;Athamantis&#39; der. Arkeolojik veriler yerleşimin Protogeometrik dönemden, yani MÖ 11. yüzyıldan beri sürdüğünü gösteriyor. Kent, Isthmos denilen dar kıstağın iki yanındaki limanlarıyla ticarette erken parladı; Miletli Thales&#39;in MÖ 600 dolayında on iki İon kentinin ortak merkezi olarak Teos&#39;u önerdiği, ama önerinin kabul görmediği aktarılır.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 545&#39;te Persler kenti alınca Teosluların büyük bölümü, Herodotos&#39;a göre, Trakya kıyısına göç edip Abdera&#39;yı kurdu; bir kısmı sonradan geri döndü. Teos, Lade deniz savaşına (MÖ 494) 17 gemi gönderdi, Attika-Delos Deniz Birliği&#39;ne yıllık altı talent vergi ödedi ve Büyük İskender&#39;in 334&#39;te Anadolu&#39;yu Perslerden almasıyla özgürlüğüne kavuştu. Sonraki yüzyıllarda Pergamon krallığının payesine girdi; MÖ 133&#39;te Roma&#39;ya geçip MÖ 129&#39;dan sonra Asia eyaletinin bir parçası oldu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Bugünkü Teos&#39;un görünümü çoğunlukla Hellenistik ve Roma dönemlerine aittir: kentin dev surları, Dionysos Tapınağı, bouleuterion, tiyatro ve güney limanı. Yolunuz Sığacık&#39;tan çıkıp mandalina bahçeleri ve yüzyıllık zeytin ağaçlarının arasından geçerek tapınağın temenosuna ulaşır. Bu yüzden Teos&#39;u gezmek, kalabalık bir ören yerinden çok, tarlaların içine dağılmış bir antik kenti keşfetmek gibidir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Erken Dönem</button><button type="button" data-val="classical" class="filter-btn">Pers ve Klasik</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="modern" class="filter-btn">Araştırma</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 11. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">İlk yerleşim ve Athamas efsanesi</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Alan</button><button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="coast" class="filter-btn">Sur ve Liman</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dionysos" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-liman" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Dionysos&#39;un oyuncuları ve müzisyenleri Teos&#39;ta toplandı</h2>
         <p class="text-stone-300 leading-relaxed">Teos&#39;u Efes ya da Bergama&#39;dan ayıran şey, antik dünyada sahne sanatlarının bir meslek örgütünün kenti olmasıdır. MÖ 3. yüzyılın sonlarında İonia ve Hellespontos Dionysos Sanatçıları Birliği burada kuruldu; oyuncular, müzisyenler ve şairler Dionysos&#39;un koruması altında toplanıp ortak ayrıcalıklar elde etti. Birlik sonradan Efes, Myonnessos ve Lebedos&#39;a taşındı, ama adı Teos&#39;la birlikte anılmaya devam etti.</p><p class="text-stone-300 leading-relaxed">Bu geçmiş Dionysos Tapınağı&#39;nı yalnızca bir ibadet yeri olmaktan çıkarır: yapı, kentin sahne sanatlarına verdiği önemin taşa dönüşmüş hâlidir. Kazılarda ele geçen yazıtlar, Teos&#39;un yönetimine, eğitimine ve gündelik hayatına dair de eşsiz ayrıntılar sunar.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Sanatçılar Birliği</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">İonia ve Hellespontos Dionysos Sanatçıları Birliği MÖ 3. yüzyıl sonlarında Teos&#39;ta kuruldu; sonradan Efes, Myonnessos ve Lebedos&#39;a taşındı.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Şarabın Tanrısına Adanmış Kent</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Dionysos şarap tanrısıydı, şairlerin hamisiydi. Teos ona o kadar bağlıydı ki kent, tanrının görkemli tapınağı ve şenlikleriyle ünlendi; kentin sikkelerinde ise efsanevi grifon yer alırdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Şair Anakreon burada doğdu. Derler ki &#39;yaşarken yaşa&#39; diyen bir şairdi; adını taşıyan &#39;anakreontik&#39; şiir türü bugün hâlâ kullanılır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Teos aynı zamanda oyuncu ve müzisyenlerin loncasının merkeziydi. Eğlencenin kutsal sayıldığı nadir kentlerden biriydi.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Dionysos şarap tanrısıydı, şairlerin hamisiydi. Teos ona o kadar bağlıydı ki kent, tanrının görkemli tapınağı ve şenlikleriyle ünlendi; kentin sikkelerinde ise efsanevi grifon yer alırdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Şair Anakreon burada doğdu. Derler ki &#39;yaşarken yaşa&#39; diyen bir şairdi; adını taşıyan &#39;anakreontik&#39; şiir türü bugün hâlâ kullanılır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Teos aynı zamanda oyuncu ve müzisyenlerin loncasının merkeziydi. Eğlencenin kutsal sayıldığı nadir kentlerden biriydi.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_anakreon_jigp50" alt="Anakreon" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Anakreon</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Teos üzerine kazı başkanlığının yayınları, resmî kurum sayfaları ve antik kaynaklardan bir seçki; çoğu Türkçedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://teos.ankara.edu.tr/wp-content/uploads/sites/295/2025/05/Teos_Rehber_Kitap_II_2018_pdf-1.pdf" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kazı Rehberi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Teos Rehber Kitap II</h3>
@@ -551,10 +572,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sığacık</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~3 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Seferihisar merkezi</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~8 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Urla</td><td class="px-5 py-2.5 text-slateink">~27 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Havalimanı</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir merkez (Konak)</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Teos + Sığacık</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah serinliğinde ören yerini gezin, öğle yemeği için Sığacık limanındaki balık lokantalarına ya da Sığacık Kalesi&#39;nin surlarına inin. Öğleden sonra deniz kıyısında yürüyüşle günü bitirin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Teos + Seferihisar + Urla</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Teos&#39;tan sonra Seferihisar&#39;ın sakin çarşısına uğrayın. Zamanınız varsa kuzeye, Klazomenai kazılarına yakın Urla&#39;nın bağ ve zeytinlik yollarına devam edin.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">İzmir&#39;den Seferihisar&#39;a düzenli dolmuş ve otobüs seferleri vardır; Seferihisar&#39;dan Sığacık ve Teos yönüne yerel hatlar çalışır (hat numaraları ve saatler değişebilir). Kendi aracınızla İzmir&#39;den yaklaşık 50 dakikalık yoldur.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında gölge neredeyse yoktur; sabah erken ya da öğleden sonra gidin, su ve şapka alın. Alandaki işaretlemeler sınırlı olabileceğinden, tapınaktan başlayıp tiyatro ve bouleuterion üzerinden limana inen bir sıra izlemek işinizi kolaylaştırır.</p></div>
         </div>
@@ -639,6 +660,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -646,7 +671,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

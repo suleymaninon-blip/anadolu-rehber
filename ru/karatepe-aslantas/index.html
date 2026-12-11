@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Каратепе-Асланташ", "description": "Каратепе-Асланташ в Кадирли (Османие): позднехеттская крепость Азативады, финикийско-лувийская билингва, рельефы ворот и сведения для посетителей.", "url": "https://anatoliaguides.com/ru/karatepe-aslantas/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karatepe_to_North_Gate_5285.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Osmaniye", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.297, "longitude": 36.2498}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Каратепе-Асланташ?", "acceptedAnswer": {"@type": "Answer", "text": "Он расположен на холме в национальном парке Каратепе-Асланташ, возле деревни Кызюсуфлу в районе Кадирли провинции Османие. До Кадирли около 22–24 км, до Османие около 30 км."}}, {"@type": "Question", "name": "Почему Каратепе важен для мировой истории?", "acceptedAnswer": {"@type": "Answer", "text": "Двуязычная надпись на его воротах передаёт один и тот же текст финикийским алфавитом и лувийскими иероглифами. Поскольку финикийский текст можно было прочесть, она стала основным ориентиром для понимания чтения иероглифических знаков и лувийского языка."}}, {"@type": "Question", "name": "Кто такой Азативада?", "acceptedAnswer": {"@type": "Answer", "text": "Это правитель, который в надписях Каратепе представляется слугой Баала и должностным лицом, возвеличенным Аварику, царём данунийцев. По его имени крепость называется Азативатайя. Точные даты его жизни неизвестны, а датировка спорна."}}, {"@type": "Question", "name": "Входит ли Каратепе в список ЮНЕСКО?", "acceptedAnswer": {"@type": "Answer", "text": "Археологическая зона Каратепе-Асланташ с 2020 года находится в Предварительном списке Всемирного наследия ЮНЕСКО; в сам Список Всемирного наследия она пока не включена. Надписи памятника в 2025 году внесены в Международный реестр ЮНЕСКО «Память мира»."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр Каратепе?", "acceptedAnswer": {"@type": "Answer", "text": "Чтобы увидеть ворота, надписи и стены, обычно хватает 1,5–2 часов. На мелкие находки в музее и прогулку по лесу можно заложить дополнительное время."}}, {"@type": "Question", "name": "Какова цена билета и часы работы?", "acceptedAnswer": {"@type": "Answer", "text": "По сайту музеев министерства культуры и туризма, взрослые граждане Турции платят 200 TL, иностранные посетители — 3 €; часы работы меняются в зависимости от сезона. Источники могут расходиться, поэтому перед поездкой проверьте сведения на официальном сайте."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">КРЕПОСТЬ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Пограничная крепость над равниной Аданы</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Каратепе находится примерно в 22–24 км к юго-востоку от Кадирли, в излучине реки Джейхан (античный Пирам), на полуострове, который сегодня вдаётся в водохранилище Асланташ. Своими двумя воротами, расположенными на оси северо-восток — юго-запад, крепость контролировала Акйол — древний караванный путь между равниной Чукурова и Центральной Анатолией. После постройки плотины холм превратился в полуостров, который иногда называют «Хеттским полуостровом».</p>
-        <p class="text-slateink leading-relaxed ">Основатель крепости — Азативада, говорящий в надписях от первого лица. Он представляется слугой Баала, которого сделал могущественным Аварику, царь данунийцев; по его имени крепость известна как Азативатайя. Тексты рассказывают, что Баал сделал его отцом и матерью данунийцев, а он расширил границы равнины Аданы на восток и на запад.</p>
-        <p class="text-slateink leading-relaxed ">Крепость защищена двойным рядом стен и башен; по данным министерства, стены тянутся примерно на 375 метров с севера на юг и на 195 метров с востока на запад. Внутрь ведут двое монументальных ворот, Южные и Северные, с башнями по бокам. Стены проходов выложены базальтовыми ортостатами с надписями и рельефами. На вершине холма находятся зерновые ямы и остатки двух построек со следами пожара, которые считают дворцами.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Каратепе находится примерно в 22–24 км к юго-востоку от Кадирли, в излучине реки Джейхан (античный Пирам), на полуострове, который сегодня вдаётся в водохранилище Асланташ. Своими двумя воротами, расположенными на оси северо-восток — юго-запад, крепость контролировала Акйол — древний караванный путь между равниной Чукурова и Центральной Анатолией. После постройки плотины холм превратился в полуостров, который иногда называют «Хеттским полуостровом».</p>
+        <p class="text-slateink leading-relaxed  ">Основатель крепости — Азативада, говорящий в надписях от первого лица. Он представляется слугой Баала, которого сделал могущественным Аварику, царь данунийцев; по его имени крепость известна как Азативатайя. Тексты рассказывают, что Баал сделал его отцом и матерью данунийцев, а он расширил границы равнины Аданы на восток и на запад.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Крепость защищена двойным рядом стен и башен; по данным министерства, стены тянутся примерно на 375 метров с севера на юг и на 195 метров с востока на запад. Внутрь ведут двое монументальных ворот, Южные и Северные, с башнями по бокам. Стены проходов выложены базальтовыми ортостатами с надписями и рельефами. На вершине холма находятся зерновые ямы и остатки двух построек со следами пожара, которые считают дворцами.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="ancient" class="filter-btn">Позднехеттская эпоха</button><button type="button" data-val="research" class="filter-btn">Открытие, сохранение и признание</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">VIII век до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Основана крепость Азативатайя</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="gates" class="filter-btn">Ворота</button><button type="button" data-val="writing" class="filter-btn">Надписи и рельефы</button><button type="button" data-val="defence" class="filter-btn">Укрепления</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-guney-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Karatepe_04_2004_Bilingue_von_Karatepe.jpg?width=1920" data-cap="Южные (юго-западные) ворота" aria-label="Увеличить фото: Южные (юго-западные) ворота"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Karatepe_04_2004_Bilingue_von_Karatepe.jpg?width=800" alt="Южные (юго-западные) ворота" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -380,6 +398,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -391,7 +411,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Халет Чамбел и идея сохранения на месте</h2>
         <p class="text-stone-300 leading-relaxed">Нынешний облик Каратепе сформирован не только раскопками, но и философией сохранения. Халет Чамбел (1916–2014) входила в группу, которая в 1946 году нашла этот холм, прославленный надписями, и после окончания раскопок ещё много лет работала здесь. В то время обычно вывозили самые важные предметы в музей, а само место оставляли на произвол судьбы; Чамбел настаивала, чтобы произведения не отрывали от их природной и исторической среды.</p><p class="text-stone-300 leading-relaxed">Примерно половина каменных памятников находилась в обломках; фрагменты сначала реставрировали и возвращали на те ворота, которым они принадлежали, а затем накрывали защитными навесами. В те же годы Чамбел положила начало в деревне школе, курсам плотников и кузнецов и кооперативу по производству килимов на натуральных красителях. Современные научные работы оценивают этот подход как новаторский пример, сочетающий управление наследием с сохранением силами общины.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Экспозиция на месте</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Рельефы и скульптуры не увозили в музей; они стоят в воротах, где были найдены.</p>
@@ -413,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка о Каратепе — от охранных документов до научных публикаций; краткие описания носят ознакомительный характер.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/6470" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Всемирное наследие</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Karatepe-Aslantaş Archaeological Site</h3>
@@ -524,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кадирли</td><td class="px-5 py-2.5 text-slateink">~22–24 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Османие</td><td class="px-5 py-2.5 text-slateink">~30–35 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Кастабала (Гиераполис)</td><td class="px-5 py-2.5 text-slateink">~25 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Аданы Шакирпаша</td><td class="px-5 py-2.5 text-slateink">~125 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 45 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Каратепе + Кастабала</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Выезжая из Османие, загляните по пути в Кастабалу (Гиераполис), а затем отправляйтесь в Каратепе. Эти два места расположены так близко, что их легко осмотреть за один день.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Каратепе и водохранилище Асланташ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После крепости сделайте остановку на площадках для пикников в лесу и полюбуйтесь видом на водохранилище. В прохладные послеполуденные часы можно вернуться в Кадирли или Османие.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Регулярного общественного транспорта до памятника найти не удалось; удобнее всего добраться на машине или такси из Кадирли или Османие. Указателей может быть мало, поэтому ищите музей по названию в картографическом приложении.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом на вершине холма мало тени; выбирайте раннее утро, весну или осень. Рельефы находятся под защитными навесами: не трогайте камни и соблюдайте правила пикников в окружающем лесу.</p></div>
         </div>
@@ -612,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

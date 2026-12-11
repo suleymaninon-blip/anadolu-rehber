@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Nysa", "description": "Nysa antik kenti rehberi: Sultanhisar'daki çift yakalı Karia kenti, kütüphane, tiyatro, gerontikon, Strabon, güncel giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/nysa/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_gerontikon_%28Council_House_of_the_Elders%29%2C_originally_built_during_the_Hellenistic_and_adapted_as_an_odeon_in_the_2nd_century_AD%2C_the_capacity_was_700%2C_Nysa_on_the_Meander%2C_Turkey_%2820678728039%29.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.9, "longitude": 28.147}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Nysa antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Aydın'ın Sultanhisar ilçesinde, ilçe merkezinin yaklaşık 3 km kuzeyindeki yamaçtadır. Aydın merkezden yaklaşık 40 km, Nazilli'den yaklaşık 20 km uzaklıktadır."}}, {"@type": "Question", "name": "Nysa giriş ücreti ne kadar, MüzeKart geçerli mi?", "acceptedAnswer": {"@type": "Answer", "text": "T.C. yetişkinler için 200 TL, yabancı ziyaretçiler için 3 €'dur (1 Nisan 2027'den itibaren 5 €). MüzeKart geçerlidir; 18 yaş altı ve 65 yaş üstü T.C. vatandaşları ücretsiz girer."}}, {"@type": "Question", "name": "Nysa ziyaret saatleri nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Her gün açıktır. Yaz aylarında 09.00–19.00, kış aylarında 08.30–17.00 civarındadır (gişe kapanışı bir süre öncedir). Mevsim geçiş tarihleri kaynaklarda farklı olduğu için gitmeden önce muze.gov.tr'den kontrol edin."}}, {"@type": "Question", "name": "Nysa'yı gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Kütüphane, tiyatro, gerontikon, agora ve köprü yapısını görmek için 2–2,5 saat yeterlidir. Akharaka'yı da eklemek isterseniz yarım gün planlayın."}}, {"@type": "Question", "name": "Strabon Nysa'da ne yaptı?", "acceptedAnswer": {"@type": "Answer", "text": "Amaseialı coğrafyacı Strabon gençliğinde Nysa'da öğrenim gördü ve Aristodemos'un derslerine devam ettiğini yazar. Geographika'da kenti 'çift yakalı kent' diye tarif eder."}}, {"@type": "Question", "name": "Kazılar hâlâ sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Kazılar Ankara Üniversitesi'nin yürüttüğü Nysa Kazı Başkanlığı çatısında sürüyor; Prof. Dr. Serdar Hakan Öztaner başkanlığındaki ekip Sütunlu Cadde ve kütüphane çevresinde çalışıyor."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">İki yakası bir köprüyle birleşen kent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Strabon, Nysa&#39;yı &#39;dipolis&#39;, yani çift kent olarak tanımlar: Bir sel yatağının oyduğu boğaz kenti ikiye böler; iki yakayı bir köprü birleştirir, boğazın başka bir yerinde ise sel sularının altından akması için gizli bir kanal bulunan bir stadyum yer alır. Kentin kuruluşu efsaneye karışmıştır. Strabon, Athymbros, Athymbrados ve Hydrelos adlı üç kardeşin kendi adlarını taşıyan kentler kurduğunu, Nysa&#39;nın ise sonradan buradaki halk tarafından kurulduğunu söyler; Nysalılar ise gerçek kurucunun Athymbros olduğunu savunurdu.</p>
-        <p class="text-slateink leading-relaxed ">Hellenistik dönemde Akharaka&#39;daki Pluton–Kore kutsal alanıyla bağlantılı bir yerleşim olan Athymbra&#39;nın üzerine kurulan kent, MÖ 281/280 tarihli bir yazıtta Antiokhos&#39;a bağlanır; Nysa adı ve bronz sikkeleri ise MÖ 2. yüzyılın başlarında görünür. Roma döneminde kent &#39;eğitim ve kültür kenti&#39; olarak ün kazandı: gymnasion, kütüphane, gerontikon ve tiyatrosuyla Menderes vadisinin ileri gelen merkezlerinden biri oldu. Strabon, gençliğinde burada okuduğunu ve Aristodemos&#39;un bütün derslerine devam ettiğini yazar.</p>
-        <p class="text-slateink leading-relaxed ">Ortogonal sokak düzeni yamaca uydurulmuş, insulalar yaklaşık 58,8 × 115 metre ölçüsünde, yani 200 × 400 Roma ayağı olarak planlanmıştı. Kent, Roma çağında sütunlu caddeleri, forumu ve bazilikasıyla büyüdü; 6. yüzyıla doğru eski kamusal yapılar kullanım dışı kaldı. 20. yüzyılın başındaki kazılarla ilk planı çıkarıldı; bugün Ankara Üniversitesi&#39;nin yürüttüğü kazılar kenti adım adım yeniden okuyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Strabon, Nysa&#39;yı &#39;dipolis&#39;, yani çift kent olarak tanımlar: Bir sel yatağının oyduğu boğaz kenti ikiye böler; iki yakayı bir köprü birleştirir, boğazın başka bir yerinde ise sel sularının altından akması için gizli bir kanal bulunan bir stadyum yer alır. Kentin kuruluşu efsaneye karışmıştır. Strabon, Athymbros, Athymbrados ve Hydrelos adlı üç kardeşin kendi adlarını taşıyan kentler kurduğunu, Nysa&#39;nın ise sonradan buradaki halk tarafından kurulduğunu söyler; Nysalılar ise gerçek kurucunun Athymbros olduğunu savunurdu.</p>
+        <p class="text-slateink leading-relaxed  ">Hellenistik dönemde Akharaka&#39;daki Pluton–Kore kutsal alanıyla bağlantılı bir yerleşim olan Athymbra&#39;nın üzerine kurulan kent, MÖ 281/280 tarihli bir yazıtta Antiokhos&#39;a bağlanır; Nysa adı ve bronz sikkeleri ise MÖ 2. yüzyılın başlarında görünür. Roma döneminde kent &#39;eğitim ve kültür kenti&#39; olarak ün kazandı: gymnasion, kütüphane, gerontikon ve tiyatrosuyla Menderes vadisinin ileri gelen merkezlerinden biri oldu. Strabon, gençliğinde burada okuduğunu ve Aristodemos&#39;un bütün derslerine devam ettiğini yazar.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Ortogonal sokak düzeni yamaca uydurulmuş, insulalar yaklaşık 58,8 × 115 metre ölçüsünde, yani 200 × 400 Roma ayağı olarak planlanmıştı. Kent, Roma çağında sütunlu caddeleri, forumu ve bazilikasıyla büyüdü; 6. yüzyıla doğru eski kamusal yapılar kullanım dışı kaldı. 20. yüzyılın başındaki kazılarla ilk planı çıkarıldı; bugün Ankara Üniversitesi&#39;nin yürüttüğü kazılar kenti adım adım yeniden okuyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="late" class="filter-btn">Geç Antik Çağ</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 281/280</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Athymbra&#39;lılar ve Antiokhos</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="learning" class="filter-btn">Eğitim &amp; Kültür</button><button type="button" data-val="civic" class="filter-btn">Kamusal</button><button type="button" data-val="show" class="filter-btn">Gösteri &amp; Mühendislik</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kutuphane" data-group="learning" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-kutuphane" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Strabon&#39;un tarif ettiği vadi: bir sel yatağında planlanan kent</h2>
         <p class="text-stone-300 leading-relaxed">Nysa&#39;yı anlamak için önce toprağa bakmak gerekir: yamaçtaki iki tepe, aralarından akan bir sel yatağı ve bu yatağı aşan köprüler. Strabon&#39;un yazdığı yerler, bugün gezilen yapılarla büyük ölçüde örtüşür; tiyatronun yanındaki iki tepeden birinde gymnasion, diğerinde agora ve gerontikon bulunur. Antik kent planlaması da bu topografyaya uydurulmuştur: ortogonal ızgara sokak düzeni yamaca uyarlanmış, tiyatro ise eğimin yönüne göre ızgaradan yaklaşık altı derece sapmıştır.</p><p class="text-stone-300 leading-relaxed">Bu yüzden Nysa bir tek anıtla değil, yürüyüşle anlaşılan bir kenttir. Kütüphaneden gymnasiona, agoradan tiyatroya ve dere üzerindeki köprüye uzanan rota, bir antik kentin doğayla nasıl pazarlık ettiğini gösterir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">200 × 400 Roma ayağı</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Insulalar yaklaşık 58,8 × 115 metre ölçüsünde, 1:2 oranında planlanmıştı; ana doğu–batı caddesi (Cadde 1) doğuda sütunlu ve heykel kaidelidir.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Maiandros&#39;un Şehri</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Nysa, kıvrıla kıvrıla akan Maiandros Nehri&#39;nin vadisine bakan yamaçta kurulmuştu. &#39;Kıvrımlar&#39; anlamına gelen &#39;meander&#39; sözcüğü bu nehirden gelir ve bugün dünyanın pek çok dilinde kullanılır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Şehrin en büyük sırrı, bir sel yatağının onu ikiye bölmesiydi. Strabon, bu yatağın üzerinden iki yakayı birleştiren bir köprüden ve altından sel sularının aktığı gizli bir kanalı olan bir stadyumdan söz eder. Bu çözümler antik mühendisliğin parlak örneklerinden biri sayılır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Antik efsaneye göre kenti, Athymbros, Athymbrados ve Hydrelos adlı üç kardeşten Athymbros kurmuştu; Nysalılar bunu hiç unutmadı. Coğrafyacı Strabon burayı gençliğinde dolaşıp ders aldığı bir şehir olarak anlatır ve vadinin iki yakasına yayılan bu kenti &#39;çift kent&#39; diye adlandırır.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Nysa, kıvrıla kıvrıla akan Maiandros Nehri&#39;nin vadisine bakan yamaçta kurulmuştu. &#39;Kıvrımlar&#39; anlamına gelen &#39;meander&#39; sözcüğü bu nehirden gelir ve bugün dünyanın pek çok dilinde kullanılır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Şehrin en büyük sırrı, bir sel yatağının onu ikiye bölmesiydi. Strabon, bu yatağın üzerinden iki yakayı birleştiren bir köprüden ve altından sel sularının aktığı gizli bir kanalı olan bir stadyumdan söz eder. Bu çözümler antik mühendisliğin parlak örneklerinden biri sayılır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Antik efsaneye göre kenti, Athymbros, Athymbrados ve Hydrelos adlı üç kardeşten Athymbros kurmuştu; Nysalılar bunu hiç unutmadı. Coğrafyacı Strabon burayı gençliğinde dolaşıp ders aldığı bir şehir olarak anlatır ve vadinin iki yakasına yayılan bu kenti &#39;çift kent&#39; diye adlandırır.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_strabon_on92x8" alt="Strabon" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Strabon</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Nysa üzerine resmî kayıtlar, kazı başkanının makalesi ve antik bir metin; çoğu Türkçe ya da İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/lycus/article/1219100" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kazı Başkanı Makalesi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Büyük Menderes Vadisinin Çift Yakalı Kenti: Nysa ad Maeandrum</h3>
@@ -540,10 +561,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sultanhisar merkezi</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~5 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Nazilli</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Aydın merkez</td><td class="px-5 py-2.5 text-slateink">~40 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Afrodisias</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Denizli / Pamukkale</td><td class="px-5 py-2.5 text-slateink">~105 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Havalimanı</td><td class="px-5 py-2.5 text-slateink">~150 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 45 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Nysa + Akharaka (Ploutonion)</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce Nysa&#39;yı gezin, ardından Akharaka&#39;daki Pluton–Kore kutsal alanına ve nekropol yoluna uzanın. Nysa&#39;nın Hellenistik kökenlerini anlamak için iyi bir tamamlayıcıdır.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Nysa + Afrodisias</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Nysa&#39;nın kütüphane ve tiyatrosunu gezin, öğleden sonra Nazilli üzerinden Afrodisias&#39;a geçin. Menderes vadisinin iki büyük Roma kenti bir günde karşılaştırılır.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Aydın otogarından ve Nazilli&#39;den Sultanhisar&#39;a giden otobüs ve minibüslerle ilçe merkezine ulaşılır; oradan taksiyle ya da yürüyerek ören yerine gidilir. Kendi aracınızla gelirseniz otopark alanını kullanabilirsiniz.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında yamaç çok sıcaktır; sabah ya da akşamüstü gelin, su ve şapka alın. Basamaklı ve taşlı zemin nedeniyle sağlam ayakkabı giyin; yağmurdan sonra taşlar kayganlaşır.</p></div>
         </div>
@@ -628,6 +649,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -635,7 +660,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

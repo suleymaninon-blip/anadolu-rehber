@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Çayönü", "description": "Diyarbakır Ergani'deki Çayönü: yuvarlak, ızgara ve hücre planlı Neolitik evler, kafatası binası, bakırın ilk izleri, kazı tarihi ve ziyaret bilgileri.", "url": "https://anatoliaguides.com/cayonu/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cay%C3%B6n%C3%BC_-_Zellplangeb%C3%A4ude.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Diyarbakır", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.2167, "longitude": 39.7264}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Çayönü nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Diyarbakır'ın Ergani ilçesinde, Hilar (Sesverenpınar) Köyü'nün kuzeyindedir. Ergani merkezine yaklaşık 6–7 km, Diyarbakır kent merkezine yaklaşık 60–70 km uzaklıktadır."}}, {"@type": "Question", "name": "Çayönü ne kadar eski?", "acceptedAnswer": {"@type": "Answer", "text": "Yerleşme yaklaşık MÖ 9500'ten MÖ 7000'e uzanan çanak çömleksiz Neolitik dönemde kullanıldı; daha sonraki dönemlere ait izler de vardır. Evre tarihleri yayınlarda farklı verilir ve kalibre edilmemiş tarihler daha genç görünür."}}, {"@type": "Question", "name": "Izgara planlı yapı nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Temelinde paralel taş duvarların uzandığı, aralarında boşluklar bulunan yapı türüdür. Çayönü'nde iç avlu, hücresel bölümler ve ızgaradan oluşan üçlü bir düzen gösterir; işlevi nem, taşkın ya da havalandırma gibi nedenlerle açıklanır, kesinleşmemiştir."}}, {"@type": "Question", "name": "Kafatası binası nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Çayönü'nde, iç kısmındaki derin hücrelerde yaklaşık 400–420 bireye ait kafatası ve kemiklerin bulunduğu dikdörtgen yapıdır. Kemiklerin bu biçimde toplanışı, ata kültü ya da tören gibi yollarla yorumlanır; kesin işlev bilinmemektedir."}}, {"@type": "Question", "name": "Çayönü'nde kim kazı yaptı?", "acceptedAnswer": {"@type": "Answer", "text": "Kazılara 1964'te Halet Çambel ve Robert Braidwood'un yönettiği İstanbul–Chicago Ortak Tarih Öncesi Projesi başladı; sonra Mehmet Özdoğan ve Aslı Erim Özdoğan sürdürdü. Çalışmalar 1991'deki ara verilmeden sonra yaklaşık on yıl önce yeniden başladı ve bugün Savaş Sarıaltun yönetimindedir."}}, {"@type": "Question", "name": "Çayönü ziyarete açık mı?", "acceptedAnswer": {"@type": "Answer", "text": "Çayönü için resmî ve güncel bir ziyaret saati ya da ücret bilgisi doğrulanamadı. Hilar Mağaraları ören yerinin saatleri Bakanlığın sitesinde yayımlanmıştır; höyüğe gitmeden Diyarbakır Müze Müdürlüğü'nden ya da il kültür ve turizm müdürlüğünden güncel durumu öğrenin."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">YERLEŞME</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Bir höyüğün içinde evlerin evrimi</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Çayönü, Ergani Ovası&#39;nda, Dicle&#39;nin kollarından Boğazçay&#39;ın kıyısında, Toros eteklerinde yükselir. Ergani ilçe merkezinin yaklaşık 6–7 km güneybatısında, Hilar köyünün kuzeyindeki höyük, 1963&#39;te yüzey araştırmasıyla fark edildi. 1964&#39;te Halet Çambel ve Robert Braidwood&#39;un yönettiği İstanbul–Chicago Ortak Tarih Öncesi Projesi kazılara başladı; çalışmalara Karlsruhe ve Roma üniversiteleri de katıldı.</p>
-        <p class="text-slateink leading-relaxed ">Çayönü&#39;nü eşsiz kılan, yerleşmenin hep aynı yerde, katman katman yeniden kurulması ve her evrede ev planının değişmesidir. Her mimari evrede genellikle standart bir plan uygulanıp bir sonrakinde değiştirilmiş; bu, aynı topluluğun uzun süre içinde nasıl dönüştüğünü gösteren bir kayıt oluşturmuştur. Başlangıçtan itibaren kültüre alınmış buğday türlerine (gernik ve siyez) rastlanması, ardından koyun, keçi, sığır ve olasılıkla domuzla ilişkili değişimlerin izlenmesi, alanı evcilleştirme tartışmalarının merkezine yerleştirir.</p>
-        <p class="text-slateink leading-relaxed ">Kalibre tarihler, alanın yaklaşık MÖ 9500&#39;ten MÖ 7000&#39;e uzanan çanak çömleksiz Neolitik dönemde kullanıldığını gösterir; sonrasına ait çanaklı Neolitik ve daha geç dönem izleri de vardır. Evre sınırları kaynaktan kaynağa farklı verilir, bu yüzden bu sayfadaki tarihler yaklaşık okunmalıdır.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Çayönü, Ergani Ovası&#39;nda, Dicle&#39;nin kollarından Boğazçay&#39;ın kıyısında, Toros eteklerinde yükselir. Ergani ilçe merkezinin yaklaşık 6–7 km güneybatısında, Hilar köyünün kuzeyindeki höyük, 1963&#39;te yüzey araştırmasıyla fark edildi. 1964&#39;te Halet Çambel ve Robert Braidwood&#39;un yönettiği İstanbul–Chicago Ortak Tarih Öncesi Projesi kazılara başladı; çalışmalara Karlsruhe ve Roma üniversiteleri de katıldı.</p>
+        <p class="text-slateink leading-relaxed  ">Çayönü&#39;nü eşsiz kılan, yerleşmenin hep aynı yerde, katman katman yeniden kurulması ve her evrede ev planının değişmesidir. Her mimari evrede genellikle standart bir plan uygulanıp bir sonrakinde değiştirilmiş; bu, aynı topluluğun uzun süre içinde nasıl dönüştüğünü gösteren bir kayıt oluşturmuştur. Başlangıçtan itibaren kültüre alınmış buğday türlerine (gernik ve siyez) rastlanması, ardından koyun, keçi, sığır ve olasılıkla domuzla ilişkili değişimlerin izlenmesi, alanı evcilleştirme tartışmalarının merkezine yerleştirir.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Kalibre tarihler, alanın yaklaşık MÖ 9500&#39;ten MÖ 7000&#39;e uzanan çanak çömleksiz Neolitik dönemde kullanıldığını gösterir; sonrasına ait çanaklı Neolitik ve daha geç dönem izleri de vardır. Evre sınırları kaynaktan kaynağa farklı verilir, bu yüzden bu sayfadaki tarihler yaklaşık okunmalıdır.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="neolithic" class="filter-btn">Neolitik Evreler</button><button type="button" data-val="research" class="filter-btn">Keşif ve Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="neolithic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 9500 dolayı (kalibre)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Yuvarlak evler ve ilk ızgara planlılar</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="architecture" class="filter-btn">Mimari Evreler</button><button type="button" data-val="ritual" class="filter-btn">Tören ve Zanaat</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yuvarlak-yapilar" data-group="architecture" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Taş çağında bakır: metale ilk adımlar</h2>
         <p class="text-stone-300 leading-relaxed">Çayönü, Yakın Doğu&#39;da bakırın ve malakitin küçük nesnelere işlendiği en erken örneklerden birini sunar. Genomik bir çalışma burada bakır ve malakitten boncuk ve kakma gibi nesnelerin yapıldığını anarken, kazı ekibi 2025&#39;te şimdiye dek malakit örnekleri ve 14 bakır nesne bulunduğunu, sayının artmasının beklendiğini bildirdi. Bu nesnelerin çoğunun doğal bakırdan, dövme ve ısıtma gibi basit yöntemlerle biçimlendirildiği düşünülür; cevherden bakır eritme kanıtının ne zaman ortaya çıktığı ise ayrı bir tartışma konusudur.</p><p class="text-stone-300 leading-relaxed">Yerleşmenin metalle bu kadar erken tanışması, bölgedeki bakır yataklarıyla ilişkilendirilir; Ergani çevresindeki yataklar yakın kaynak olarak anılır. Böylece Çayönü, tarımın ve hayvan yetiştiriciliğinin yanında, malzeme bilgisinin de erken şekillendiği bir yer olarak okunur.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Malakit ve bakır boncuklar</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Küçük süs nesneleri, metalin ilk olarak taş benzeri bir malzeme gibi işlenmiş olabileceğini düşündürür; kazı ekibi daha fazla örnek beklediğini söylüyor.</p>
@@ -327,7 +345,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Çayönü üzerine kazı ekiplerinin ve bağımsız araştırmacıların yayınlarından bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC388049/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kazı Tarihi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Beginnings of Village-Farming Communities in Southeastern Turkey−1972</h3>
@@ -444,10 +462,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ergani merkez</td><td class="px-5 py-2.5 text-slateink">~6–7 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Hilar Mağaraları</td><td class="px-5 py-2.5 text-slateink">~0,5 km</td><td class="px-5 py-2.5 text-slateink">~2 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır merkez</td><td class="px-5 py-2.5 text-slateink">~60–70 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır Havalimanı</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Çayönü + Hilar Mağaraları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce höyüğün kazı alanını ve ev planlarını görün, ardından yaklaşık 500 m güneydeki Hilar Mağaraları&#39;ndaki Roma dönemi kaya mezarlarına geçin. İki yer birlikte yarım gün sürer.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Diyarbakır&#39;dan günübirlik</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Diyarbakır&#39;dan Ergani&#39;ye yola çıkıp Çayönü ve Hilar&#39;ı gezin; dönüşte Diyarbakır Arkeoloji Müzesi&#39;ndeki Çayönü buluntularına bakın (güncel sergiyi önceden kontrol edin).</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Düzenli toplu taşıma bilgisi bulunamadı. Diyarbakır&#39;dan Ergani&#39;ye şehirlerarası seferler vardır; ilçeden Hilar köyüne ve höyüğe taksiyle ya da özel araçla gitmek en pratik seçenektir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Güneydoğu Anadolu yazları çok sıcaktır ve höyüğün üstünde gölge azdır; sabah erken ya da ilkbahar ve sonbahar aylarını seçin. Su, şapka ve sağlam ayakkabı alın; kazı ve koruma alanlarına izinsiz girmeyin.</p></div>
         </div>
@@ -532,6 +550,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -539,7 +561,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

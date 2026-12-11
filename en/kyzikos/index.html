@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Cyzicus (Kyzikos)", "description": "Cyzicus in Erdek, Balıkesir: the three-harbour ancient capital of the Marmara, the Temple of Hadrian called the eighth wonder, the amphitheatre and a visitor guide.", "url": "https://anatoliaguides.com/en/kyzikos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_remains_of_the_Temple_of_Hadrian%2C_Cyzicus_%28Kyzikos%29%2C_the_eighth_wonder_of_the_ancient_world%2C_Mysia%2C_Turkey_-_53075776374.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Balıkesir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.38, "longitude": 27.89}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Cyzicus?", "acceptedAnswer": {"@type": "Answer", "text": "It lies in the Erdek district of Balıkesir, near the southern end of the isthmus joining the Kapıdağ Peninsula to the mainland, right beside the Bandırma–Erdek road. Its local name is also given as Belkıs."}}, {"@type": "Question", "name": "Is there an entrance fee, and when is it open?", "acceptedAnswer": {"@type": "Answer", "text": "No official entrance fee or opening hours announcement was found; the site is visited as an open archaeological area. For current information we suggest asking the Erdek District Governor's office or the Ministry of Culture and Tourism."}}, {"@type": "Question", "name": "Is the Temple of Hadrian really one of the Seven Wonders?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is not on the classical list of the Seven Wonders; 'eighth wonder of the world' is a later nickname for its size. Its columns are thought to have exceeded 21 metres in height."}}, {"@type": "Question", "name": "What can be seen at Cyzicus?", "acceptedAnswer": {"@type": "Answer", "text": "The best-known part of the site is the Temple of Hadrian. The amphitheatre and theatre are also among the city's important buildings, but because much of the city lies underground and in private ownership, not everything is open to visitors."}}, {"@type": "Question", "name": "Are excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The first regular excavations took place in 1989–1997, and a second phase began in 2006 and continues at the Temple of Hadrian under a team from Bandırma Onyedi Eylül University. New column fragments were uncovered in the 2025 season."}}, {"@type": "Question", "name": "How much time should I allow for Cyzicus?", "acceptedAnswer": {"@type": "Answer", "text": "One to one and a half hours is enough to see the site. If you combine it with Erdek and the Kapıdağ Peninsula, allow a full day."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">An island city, a peninsula city</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Cyzicus lies near the southern end of the isthmus where the Kapıdağ Peninsula, anciently called Arktonnesos (Bear Island), joins the mainland, within today&#39;s Erdek district. Ancient writers note that Kapıdağ was first an island and became a peninsula as it joined the mainland over the following centuries. The city&#39;s three natural harbours let it control both the mainland and the sea routes of the Marmara (the Propontis).</p>
-        <p class="text-slateink leading-relaxed ">By tradition the city was founded by Miletus in 756 BC (some sources give 679 BC), and in its foundation myth the Argonauts accidentally kill King Kyzikos. In 410 BC the Athenian commander Alcibiades defeated the Spartan fleet off the city, and in 74 BC Mithridates VI besieged it until Lucullus lifted the siege. The city&#39;s electrum coins, an alloy of gold and silver, served as a standard in the region.</p>
-        <p class="text-slateink leading-relaxed ">Cyzicus enjoyed its golden age under Rome, especially in the 2nd and 3rd centuries AD, and became capital of the province of Hellespontus under Diocletian&#39;s provincial reorganisation. In later centuries frequent earthquakes weakened the city; its population gradually left and its buildings were used as quarries.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Cyzicus lies near the southern end of the isthmus where the Kapıdağ Peninsula, anciently called Arktonnesos (Bear Island), joins the mainland, within today&#39;s Erdek district. Ancient writers note that Kapıdağ was first an island and became a peninsula as it joined the mainland over the following centuries. The city&#39;s three natural harbours let it control both the mainland and the sea routes of the Marmara (the Propontis).</p>
+        <p class="text-slateink leading-relaxed  ">By tradition the city was founded by Miletus in 756 BC (some sources give 679 BC), and in its foundation myth the Argonauts accidentally kill King Kyzikos. In 410 BC the Athenian commander Alcibiades defeated the Spartan fleet off the city, and in 74 BC Mithridates VI besieged it until Lucullus lifted the siege. The city&#39;s electrum coins, an alloy of gold and silver, served as a standard in the region.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Cyzicus enjoyed its golden age under Rome, especially in the 2nd and 3rd centuries AD, and became capital of the province of Hellespontus under Diocletian&#39;s provincial reorganisation. In later centuries frequent earthquakes weakened the city; its population gradually left and its buildings were used as quarries.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="archaic" class="filter-btn">Archaic and Classical</button><button type="button" data-val="roman" class="filter-btn">Hellenistic and Roman</button><button type="button" data-val="late" class="filter-btn">Late Period and Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="archaic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">8th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">A Milesian colony</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sacred Buildings</button><button type="button" data-val="civic" class="filter-btn">Civic Buildings</button><button type="button" data-val="city" class="filter-btn">City, Harbours and Necropolis</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-hadrian-tapinagi" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Bandirma_Cyzicus_Zeus_temple_2842.jpg?width=1920" data-cap="The Temple of Hadrian" aria-label="Enlarge photo: The Temple of Hadrian"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bandirma_Cyzicus_Zeus_temple_2842.jpg?width=800" alt="The Temple of Hadrian" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -305,7 +323,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Cyzicene staters: a city&#39;s money</h2>
         <p class="text-stone-300 leading-relaxed">Cyzicus&#39; most famous export was not architecture but its money. From the 6th to the 4th century BC the city struck coins called staters from electrum, a natural alloy of gold and silver. These coins were accepted beyond the region, and in the 4th century BC neighbouring cities set their coin weights by the Cyzicene stater.</p><p class="text-stone-300 leading-relaxed">The coins carried Cyzicus&#39; commercial power far beyond the Marmara. Surviving examples in museums show scenes such as archers, satyr heads and portraits of goddesses, a variety that shows the city&#39;s freedom in coin design.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Electrum alloy</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The coins were struck from electrum, the natural mixture of gold and silver.</p>
@@ -325,11 +343,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Eighth Wonder of the World</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Antiquity knew seven wonders of the world, but for centuries the same thing was said of the temple at Cyzicus: it is a wonder. The Byzantine chronicler John Malalas calls the temple one of the wonders, and it is still known today as the eighth wonder of the world.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kapıdağ was once an island, and the city was an island city. In time it joined the mainland, and its people became both land and sea folk. The sea is part of the city&#39;s foundation myth too: the Argonauts accidentally kill King Kyzikos during the night.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today only foundations, base fragments and huge column pieces uncovered by excavation remain of the temple. One of the largest temples in the world vanished that quietly, but as the digs go on, the pieces are being fitted back together one by one.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Antiquity knew seven wonders of the world, but for centuries the same thing was said of the temple at Cyzicus: it is a wonder. The Byzantine chronicler John Malalas calls the temple one of the wonders, and it is still known today as the eighth wonder of the world.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Kapıdağ was once an island, and the city was an island city. In time it joined the mainland, and its people became both land and sea folk. The sea is part of the city&#39;s foundation myth too: the Argonauts accidentally kill King Kyzikos during the night.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today only foundations, base fragments and huge column pieces uncovered by excavation remain of the temple. One of the largest temples in the world vanished that quietly, but as the digs go on, the pieces are being fitted back together one by one.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_eudoksos_mqooex" alt="Eudoxus of Cnidus" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Eudoxus of Cnidus</h3>
@@ -356,7 +375,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of articles by excavation directors and standard reference works on Cyzicus; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/pub/ataunigsed/issue/2584/33252" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">City History</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kyzikos, Hellespontus&#39;da Bir Eyalet Merkezi</h3>
@@ -467,10 +486,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Erdek</td><td class="px-5 py-2.5 text-slateink">~7–9 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bandırma</td><td class="px-5 py-2.5 text-slateink">~13 km</td><td class="px-5 py-2.5 text-slateink">~15–20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Balıkesir</td><td class="px-5 py-2.5 text-slateink">~120 km</td><td class="px-5 py-2.5 text-slateink">~2 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bursa</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2–2.5 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bursa Yenişehir Airport</td><td class="px-5 py-2.5 text-slateink">~130 km</td><td class="px-5 py-2.5 text-slateink">~2 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Istanbul</td><td class="px-5 py-2.5 text-slateink">~350 km</td><td class="px-5 py-2.5 text-slateink">~4.5–5 h by road, or ferry to Bandırma</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Cyzicus + Erdek and Kapıdağ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Temple of Hadrian and the ancient city in the morning. In the afternoon have lunch on the Marmara shore in Erdek and drive the coastal road around the Kapıdağ Peninsula.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Cyzicus + Bandırma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the ancient city, return to Bandırma to see the town centre. For visitors from Istanbul, a sea bus or ferry to Bandırma can be a practical way to arrive.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Erdek is reached via Bandırma: minibuses to Erdek leave regularly from Bandırma bus station and pass by Cyzicus. If you drive, remember that the turn-off to the site on the Bandırma–Erdek road is signposted only once and is easy to miss.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Much of the site is mixed with private property and farmland; use only established paths. If excavation is under way at the temple, check with the team. Erdek is very crowded in summer, so choose early morning hours.</p></div>
         </div>
@@ -555,6 +574,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -562,7 +585,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

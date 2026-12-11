@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "アフラット・セルジューク方形墓地", "description": "トルコ最大の歴史的イスラム墓地、アフラット・セルジューク方形墓地。アフラット石の墓石と墓塔、開場時間、無料入場、行き方を紹介します。", "url": "https://anatoliaguides.com/ja/ahlat-selcuklu-mezarligi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlat_Gravestones_8597.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Bitlis", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.75, "longitude": 42.49}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "アフラット・セルジューク墓地は入場料がかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省のページによれば、外国人もトルコ人も、すべての来訪者が無料と記されています。料金は変わることがあるため、訪れる前に公式サイトをご確認ください。"}}, {"@type": "Question", "name": "墓地を夜に見学できますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。文化観光省の夜間博物館事業により、6月1日から10月1日まで、18:00から21:00にライトアップされた石を見学できます。"}}, {"@type": "Question", "name": "墓地には墓石がいくつありますか。", "acceptedAnswer": {"@type": "Answer", "text": "資料によって数字が異なります。文化観光省の配置図には6,000基以上の墓が記録されていますが、ほかの出版物では8,000基以上、あるいは9,000基を超える墓石に言及しています。いずれも12世紀から16世紀のものです。"}}, {"@type": "Question", "name": "墓塔は墓地の中にありますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ、大半は墓地のまわりに点在しています。ウル・キュンベトは南、エミール・バユンドゥル廟は北、ハサン・パディシャー廟はタフティ・スレイマン地区、双子廟は町の中心方面にあり、すべてを見るには車が必要です。"}}, {"@type": "Question", "name": "アフラットはユネスコ世界遺産に登録されていますか。", "acceptedAnswer": {"@type": "Answer", "text": "まだです。アフラットの墓石は、2000年2月25日からユネスコ世界遺産暫定リストに載っています。"}}, {"@type": "Question", "name": "訪れるのに最適な時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "5月から10月は気候がよく、夕方の光が石を印象的に見せます。冬は雪をかぶった墓石を撮影しに多くの写真家が訪れますが、道や地面が滑りやすくなります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">墓地</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">クッベトゥル・イスラームと呼ばれた石の都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ワン湖の西岸にあるアフラットは、青銅器時代にまでさかのぼる歴史をもつ町です。12世紀にはアフラットシャーフ朝（シャー・アルメン朝）の首都として栄え、バルフ、ブハラに次ぐ第三のイスラーム都市とされ、「クッベトゥル・イスラーム（イスラームのドーム）」と呼ばれました。町には歴史的な墓地が六か所あり、最大のものが約210デカール（21ヘクタール）の方形墓地です。</p>
-        <p class="text-slateink leading-relaxed ">墓石の大部分は、この地方に豊富な赤色や濃い茶色の火山性凝灰岩、アフラット石でできています。切り出した直後は柔らかく、空気にふれると硬くなります。職人たちは、削りや浮き彫りの技法を用いて、柱状碑付きの石棺、石棺、地下の「アクト（akıt）」といった型の墓を彫り上げ、中央アジアの記念碑的な葬送の伝統とイスラームの埋葬文化を融合させました。</p>
-        <p class="text-slateink leading-relaxed ">銘文には、スルス体やジェリー体の書体で、アラビア語の詩句やハディース、ペルシア語の詩が刻まれています。石には、裁判官、首長、ハーフィズ、ムフティー、シェイク、力士から、医師、会計係まで、さまざまな職業が記されています。現在、墓地は、周囲の墓塔、アフラット博物館、旧アフラットとともに、野外博物館として見学されています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ワン湖の西岸にあるアフラットは、青銅器時代にまでさかのぼる歴史をもつ町です。12世紀にはアフラットシャーフ朝（シャー・アルメン朝）の首都として栄え、バルフ、ブハラに次ぐ第三のイスラーム都市とされ、「クッベトゥル・イスラーム（イスラームのドーム）」と呼ばれました。町には歴史的な墓地が六か所あり、最大のものが約210デカール（21ヘクタール）の方形墓地です。</p>
+        <p class="text-slateink leading-relaxed  ">墓石の大部分は、この地方に豊富な赤色や濃い茶色の火山性凝灰岩、アフラット石でできています。切り出した直後は柔らかく、空気にふれると硬くなります。職人たちは、削りや浮き彫りの技法を用いて、柱状碑付きの石棺、石棺、地下の「アクト（akıt）」といった型の墓を彫り上げ、中央アジアの記念碑的な葬送の伝統とイスラームの埋葬文化を融合させました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">銘文には、スルス体やジェリー体の書体で、アラビア語の詩句やハディース、ペルシア語の詩が刻まれています。石には、裁判官、首長、ハーフィズ、ムフティー、シェイク、力士から、医師、会計係まで、さまざまな職業が記されています。現在、墓地は、周囲の墓塔、アフラット博物館、旧アフラットとともに、野外博物館として見学されています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="erken" class="filter-btn">初期</button><button type="button" data-val="ahlatsahlar" class="filter-btn">セルジューク朝と諸侯国</button><button type="button" data-val="sonrasi" class="filter-btn">オスマン朝時代と現在</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="erken" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">青銅器時代から</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">湖畔の古い集落</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="tas" class="filter-btn">墓石</button><button type="button" data-val="kumbet" class="filter-btn">墓塔</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sahideli-taslar" data-group="tas" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -327,7 +345,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -393,6 +411,8 @@
           <a href="#m-cifte-kumbet" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -404,7 +424,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">石に刻まれた文字と職人たち</h2>
         <p class="text-stone-300 leading-relaxed">方形墓地がアナトリアのほかの墓地と異なるのは、石に職人の名が残っていることです。約500の石に職人の銘文があり、これらの職人は親方と弟子の伝統のなかで仕事をしていました。銘文の定型は、13世紀後半、とくに14世紀に定まりました。</p><p class="text-stone-300 leading-relaxed">書体はスルス体とジェリー体で、詩句やハディースはアラビア語、詩はペルシア語です。石には、裁判官、首長、ハーフィズ、ムフティー、シェイク、力士、造幣職人、錠前職人、商人、医師、会計係など、実に多様な職業が記されており、この墓地は一つの都市の社会史への扉となっています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">アフラット石</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">赤色や濃い茶色の火山性凝灰岩で、切り出したときは柔らかく、空気にふれると硬くなります。</p>
@@ -424,11 +444,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">死者の都</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">アフラット・セルジューク墓地の石のなかには、名前がなく、手形だけが刻まれたものがあります。その手形を残したのが誰なのかは、今も人々の好奇心をかき立てています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">伝説によれば、墓塔の一つひとつには、不死の番人が眠っているといいます。墓がこれほど美しく造られているのは、安息の場所は美しくあるべきだからです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ある羊飼いは、こんな話を語りました。夜遅く墓地のそばを通ると、石の上でろうそくの明かりが揺れていました。朝になると、ろうそくの跡はどこにもありませんでした。あれは夢だったのか、それとも現実だったのか。誰にもわかりません。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">アフラット・セルジューク墓地の石のなかには、名前がなく、手形だけが刻まれたものがあります。その手形を残したのが誰なのかは、今も人々の好奇心をかき立てています。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">伝説によれば、墓塔の一つひとつには、不死の番人が眠っているといいます。墓がこれほど美しく造られているのは、安息の場所は美しくあるべきだからです。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">ある羊飼いは、こんな話を語りました。夜遅く墓地のそばを通ると、石の上でろうそくの明かりが揺れていました。朝になると、ろうそくの跡はどこにもありませんでした。あれは夢だったのか、それとも現実だったのか。誰にもわかりません。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_alparslan_ygk1ms" alt="アルプ・アルスラーン" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">アルプ・アルスラーン</h3>
@@ -445,7 +466,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">この墓地に関する公的記録と学術出版物から選んだ資料です。要約は入門用のものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/2004-bitlis-ahlat-seljuk-tombs/2004/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">公的情報</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Bitlis Ahlat Seljuk Tombs</h3>
@@ -556,10 +577,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アフラット博物館</td><td class="px-5 py-2.5 text-slateink">隣</td><td class="px-5 py-2.5 text-slateink">徒歩数分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アディルジェヴァズ (Adilcevaz)</td><td class="px-5 py-2.5 text-slateink">約25 km（概算）</td><td class="px-5 py-2.5 text-slateink">約25分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">タトヴァン (Tatvan)</td><td class="px-5 py-2.5 text-slateink">約40 km（概算）</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">マラズギルト (Malazgirt)</td><td class="px-5 py-2.5 text-slateink">約45 km（概算）</td><td class="px-5 py-2.5 text-slateink">約50分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ビトリス中心部</td><td class="px-5 py-2.5 text-slateink">約65 km（概算）</td><td class="px-5 py-2.5 text-slateink">約1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ワン・フェリト・メレン空港</td><td class="px-5 py-2.5 text-slateink">約190 km（概算）</td><td class="px-5 py-2.5 text-slateink">約2.5〜3時間</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アフラットで過ごす一日</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前はアフラット博物館と方形墓地、午後はウル・キュンベト、ハサン・パディシャー廟、双子廟を訪れ、夕暮れのエミール・バユンドゥル廟と湖畔で締めくくります。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">マラズギルト＋アフラット</h3><p class="text-sm text-slateink mt-2 leading-relaxed">マラズギルトの戦いをたどるなら、午前にマラズギルトを見学し、午後にアフラットへ移ってセルジューク朝の墓石を訪れます。近くのネムルト火口湖を加えることもできます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アフラットは、タトヴァンとアディルジェヴァズのあいだのワン湖西岸にあり、自家用車が最も自由に動けます。公共交通機関については、タトヴァンやビトリスで現在の運行状況をお尋ねください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アフラットは標高約1,650 mにあり、冬は寒くて雪が多く、夏はとても暑くなることがあります。石は地衣類に覆われてもろいため、踏んだり登ったりしないでください。</p></div>
         </div>
@@ -644,6 +665,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -651,7 +676,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

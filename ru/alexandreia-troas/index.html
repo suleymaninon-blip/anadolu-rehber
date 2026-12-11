@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Александрия Троадская", "description": "Александрия Троадская: гавань Антигона, бани Герода Аттика, остановка апостола Павла, раскопки, бесплатный вход, часы работы и как добраться.", "url": "https://anatoliaguides.com/ru/alexandreia-troas/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_alexandriatroas.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.75, "longitude": 26.17}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Александрия Троадская?", "acceptedAnswer": {"@type": "Answer", "text": "Близ села Далян в районе Эзине провинции Чанаккале, примерно в 7 км от пристани парома на Бозджааду в Гейикли и около 90 км от центра Чанаккале."}}, {"@type": "Question", "name": "Нужно ли платить за вход?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, вход на территорию бесплатный. Летом открыто с 08:30 до 20:00, зимой с 08:30 до 17:30; часы могут меняться."}}, {"@type": "Question", "name": "Александрия Троадская и Троя — это одно и то же место?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Троя — это холм близ Чанаккале. Александрия Троадская — отдельный портовый город, основанный в эллинистическую эпоху и расцветший в римское время; слово «Троадская» в названии указывает на область Трои."}}, {"@type": "Question", "name": "Насколько велики бани Герода Аттика?", "acceptedAnswer": {"@type": "Answer", "text": "Это одно из самых больших римских банных зданий, раскрытых в Анатолии; по источникам, его размеры составляют примерно 120 × 85 м. Здание в основном обрушилось при землетрясении 1809–1810 годов, но его гигантские арки уцелели."}}, {"@type": "Question", "name": "Что делал в этом городе Павел?", "acceptedAnswer": {"@type": "Answer", "text": "Согласно Деяниям, здесь ночью Павлу было видение, в результате которого он переправился в Европу (Македонию). На обратном пути он пробыл здесь семь дней и воскресил юношу по имени Евтих."}}, {"@type": "Question", "name": "Раскопки продолжаются?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Раскопки под руководством Эрхана Озтепе из Анкарского университета идут с 2011 года; работы продолжаются на одеоне, здании рынка, в гавани и вокруг бань."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Город Антигона с именем Александра</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">По словам Страбона, когда-то здесь была небольшая деревня Сигия. Около 310 года до н. э. Антигон, один из полководцев Александра, собрал сюда жителей окрестных поселений и основал новый город под названием Антигония; вскоре Лисимах переименовал его в Александрию в память об Александре Македонском. Объединив мелкие поселения в один центр, это основание сделало город столицей области к северу от Троянской равнины и важным портом напротив Бозджаады.</p>
-        <p class="text-slateink leading-relaxed ">Ранняя дружба с Римом дала городу привилегии: оставшись на стороне Рима в войнах против Антиоха, он считался свободным и самоуправляемым, а при Августе стал римской колонией под названием Colonia Augusta Troas. Благодаря дарам Адриана и его близкого друга афинянина Герода Аттика город получил мраморные здания, бани, гимнасий и акведуки. По некоторым оценкам, его население приближалось к ста тысячам.</p>
-        <p class="text-slateink leading-relaxed ">Павел останавливался здесь и до, и после переправы в Европу; в Деяниях апостолов рассказано, как он пробыл семь дней и воскресил юношу по имени Евтих. Христианская община города выросла до епископской кафедры. Древние источники сообщают, что Константин подумывал основать здесь новую столицу империи; в конце концов он выбрал Византий, и звезда Троады медленно угасла. Разрушенный в Средние века землетрясениями и грабежом камня, город веками служил каменоломней.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">По словам Страбона, когда-то здесь была небольшая деревня Сигия. Около 310 года до н. э. Антигон, один из полководцев Александра, собрал сюда жителей окрестных поселений и основал новый город под названием Антигония; вскоре Лисимах переименовал его в Александрию в память об Александре Македонском. Объединив мелкие поселения в один центр, это основание сделало город столицей области к северу от Троянской равнины и важным портом напротив Бозджаады.</p>
+        <p class="text-slateink leading-relaxed  ">Ранняя дружба с Римом дала городу привилегии: оставшись на стороне Рима в войнах против Антиоха, он считался свободным и самоуправляемым, а при Августе стал римской колонией под названием Colonia Augusta Troas. Благодаря дарам Адриана и его близкого друга афинянина Герода Аттика город получил мраморные здания, бани, гимнасий и акведуки. По некоторым оценкам, его население приближалось к ста тысячам.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Павел останавливался здесь и до, и после переправы в Европу; в Деяниях апостолов рассказано, как он пробыл семь дней и воскресил юношу по имени Евтих. Христианская община города выросла до епископской кафедры. Древние источники сообщают, что Константин подумывал основать здесь новую столицу империи; в конце концов он выбрал Византий, и звезда Троады медленно угасла. Разрушенный в Средние века землетрясениями и грабежом камня, город веками служил каменоломней.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Эллинизм</button><button type="button" data-val="roman" class="filter-btn">Римский период</button><button type="button" data-val="late" class="filter-btn">Поздняя античность и после</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ок. 310 до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Основание Антигонии</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="bath" class="filter-btn">Бани и гимнасий</button><button type="button" data-val="civic" class="filter-btn">Общественные здания</button><button type="button" data-val="harbor" class="filter-btn">Гавань и стены</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-hamam" data-group="bath" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Troas_Therme_2.JPG?width=1920" data-cap="Бани и гимнасий Герода Аттика" aria-label="Увеличить фото: Бани и гимнасий Герода Аттика"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Troas_Therme_2.JPG?width=800" alt="Бани и гимнасий Герода Аттика" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -318,7 +336,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -366,6 +384,8 @@
           <a href="#m-liman" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">К памятнику →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (5)</button>
+      </div>
     </div>
   </section>
 
@@ -377,7 +397,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Город, превратившийся в строительный камень для Стамбула</h2>
         <p class="text-stone-300 leading-relaxed">За нынешним разрушенным видом Александрии Троадской стоит не только время, но и человеческие руки. После того как город опустел, в османское время его стали называть Эски-Стамбул, то есть «Старый Стамбул», а его руины веками использовали как источник камня и колонн. По некоторым сведениям, Мехмед IV велел вывезти отсюда колонны для мечети Йени Валиде в Стамбуле.</p><p class="text-stone-300 leading-relaxed">Это разграбление объясняет, почему о городе с таким огромным количеством зданий сегодня напоминают арка бани и разбросанные фундаменты. Теперь группа раскопок собирает уцелевшие части заново с помощью консервации и документации.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Эски-Стамбул</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">В османское время город называли «Старым Стамбулом»: это название показывает, что руины были известны как источник камня для Стамбула.</p>
@@ -397,11 +417,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город полководца Александра</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">История Александрии Троадской начинается с войн, в которых полководцы Александра делили его империю. Один из них, Антигон, около 310 года до н. э. заменил небольшую деревню на эгейском побережье новым городом, собрав туда жителей окрестных поселений, и назвал его Антигонией. Когда его соперник Лисимах взял город, он сменил название и нарёк его именем Александра Македонского.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">В римское время город достиг такого расцвета, что древние источники сообщают: император Константин подумывал сделать его своей новой столицей. Гавань, господствующая над проливами, и широкая равнина были веским доводом; но в конце концов император выбрал Византий, и ход мировой истории прошёл через другой город.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Помнимый как «город, который почти стал столицей», Троада сегодня хранит следы этой «столицы, которой не было», в арках своих бань, в гавани и в улицах, открытых раскопками.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">История Александрии Троадской начинается с войн, в которых полководцы Александра делили его империю. Один из них, Антигон, около 310 года до н. э. заменил небольшую деревню на эгейском побережье новым городом, собрав туда жителей окрестных поселений, и назвал его Антигонией. Когда его соперник Лисимах взял город, он сменил название и нарёк его именем Александра Македонского.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">В римское время город достиг такого расцвета, что древние источники сообщают: император Константин подумывал сделать его своей новой столицей. Гавань, господствующая над проливами, и широкая равнина были веским доводом; но в конце концов император выбрал Византий, и ход мировой истории прошёл через другой город.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Помнимый как «город, который почти стал столицей», Троада сегодня хранит следы этой «столицы, которой не было», в арках своих бань, в гавани и в улицах, открытых раскопками.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Антигон I</h3>
@@ -418,7 +439,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка официальных страниц, отчётов о раскопках и публикаций в прессе об Александрии Троадской; большинство на турецком или английском языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/5574223" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Отчёт о раскопках</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Alexandria Troas Antik Kenti 2024 Yılı Çalışmaları</h3>
@@ -523,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Гейикли (паром на Бозджааду)</td><td class="px-5 py-2.5 text-slateink">~7 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Эзине</td><td class="px-5 py-2.5 text-slateink">~30 км</td><td class="px-5 py-2.5 text-slateink">~30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Гюльпынар (Сминтейон)</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Бехрамкале (Ассос)</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Чанаккале</td><td class="px-5 py-2.5 text-slateink">~90 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 15 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Чанаккале</td><td class="px-5 py-2.5 text-slateink">~90 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 10 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Троада + Бозджаада</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Проведите утро в Александрии Троадской; после обеда сядьте на паром из Гейикли на Бозджааду и встретьте закат на острове. Заранее проверьте расписание парома.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Троада + Сминтейон + Ассос</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После Троады посетите храм Аполлона Сминфея в Гюльпынаре и его небольшой музей. Завершите день в Бехрамкале (Ассос) у храма Афины.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">От Эзине до села Далян ходят маршрутки. На машине по трассе D550 из Чанаккале или Измира доезжайте до Эзине, затем сверните в сторону Гейикли и Даляна.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Летом днём очень жарко, поэтому приходите рано утром или ближе к вечеру. Территория большая; обувь должна хорошо держать сцепление. Не заходите на раскопы и в огороженные зоны.</p></div>
         </div>
@@ -611,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -618,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

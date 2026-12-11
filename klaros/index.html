@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Klaros", "description": "Klaros rehberi: Ionia'nın tek Dor tapınağı, yer altı kehanet odaları, Kutsal Yol ve onur anıtları; kazı tarihi, saatler, giriş bilgisi ve ulaşım.", "url": "https://anatoliaguides.com/klaros/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Klaros01.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38, "longitude": 27.08}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Klaros nerede?", "acceptedAnswer": {"@type": "Answer", "text": "İzmir'in Menderes ilçesine bağlı Ahmetbeyli'de, Cumaovası'nın güneyindeki vadidedir. İzmir merkezden yaklaşık 50 km, Efes'ten yaklaşık 30 km uzaklıktadır."}}, {"@type": "Question", "name": "Klaros'ta giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlık portalında tüm ziyaretçi kategorileri için giriş ücretsiz görünüyor; yine de gitmeden turkishmuseums.com'dan teyit edin. Ege Müze Kartı bölgedeki 40'tan fazla müze ve örenyerinde geçerlidir."}}, {"@type": "Question", "name": "Klaros ne kadar sürede gezilir?", "acceptedAnswer": {"@type": "Answer", "text": "Alan küçüktür; Archeopark ve yer altı odaları dâhil 1–1,5 saat yeterlidir. Yakındaki Notion ile birleştirirseniz yarım gün planlayın."}}, {"@type": "Question", "name": "Klaros neden önemliydi?", "acceptedAnswer": {"@type": "Answer", "text": "Delphoi ve Didyma ile birlikte antik dünyanın üç büyük Apollon kehanet merkezinden biriydi. Kehanetin tüm öğeleri yerinde bulunduğu için işleyişini en iyi anlayabildiğimiz merkez olarak kabul edilir."}}, {"@type": "Question", "name": "Kâhinler kimdi, kehanet nasıl veriliyordu?", "acceptedAnswer": {"@type": "Answer", "text": "Klaros'ta Delphoi'nin aksine kâhin erkekti. Yer altındaki odada kutsal sudan içer, ardından Apollon'un yanıtını çoğunlukla dizeler hâlinde iletirdi."}}, {"@type": "Question", "name": "Kazılar hâlâ sürüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Kutsal alanda 2001'den beri Ege Üniversitesi tarafından yürütülen kazılar devam ediyor; daha önce Louis ve Jeanne Robert (1950–1961) ve Juliette de La Genière (1988–1997) çalışmıştı."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KUTSAL ALAN</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Delphoi&#39;nin Anadolu&#39;daki rakibi</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Klaros, bugün kıyıdan yaklaşık 1,6 kilometre içeride görünse de başlangıçta bir koyun kıyısında, sulak bir zeminde kurulmuştu. Zamanla Ahmetbeyli (antik adıyla Ales) Çayı&#39;nın taşıdığı alüvyon koyu doldurdu, kıyı çizgisi uzaklaştı ve kutsal alan çamurun altında kaldı. Bu yüzden hem su baskınları hem de yeraltı suyu kazıcıların en büyük sorunu oldu. Kolophonlular alanı MÖ 13. yüzyıla kadar uzanan bir geçmişe bağlar; arkeolojik buluntular ise Geç Tunç ve Erken Demir Çağı&#39;ndan kalma dairesel bir Apollon sunağına işaret eder.</p>
-        <p class="text-slateink leading-relaxed ">Antik anlatıya göre kehanet merkezini Thebaili kâhin Teiresias&#39;ın kızı Manto kurdu. Apollon&#39;un buyruğuyla yola çıkan Manto, Giritli Rhakios ile evlendi; oğulları Mopsos ilk rahip ve kral oldu. Kutsal pınarın Manto&#39;nun gözyaşlarından doğduğu söylenirdi. Gerçek tarih ise daha ayrıntılıdır: Arkaik dönemde Apollon, Artemis ve Leto için ilk tapınaklar yapıldı; Helenistik dönemde bugün görülen büyük Dor tapınağı, Propylon ve onur anıtları eklendi; Roma döneminde kutsal yol imparatorlara, valilere ve kentlere ait heykel kaideleriyle doldu.</p>
-        <p class="text-slateink leading-relaxed ">Klaros&#39;u özel kılan şey, kehanetin yerinde kalmış bütün öğelerinin bugün hâlâ okunabilmesidir. Kâhin yer altındaki iki tonozlu odada kutsal sudan içer, sonra tanrının sözünü çoğunlukla manzum olarak aktarırdı. Danışmaya gelen heyetlerin ve Apollon&#39;a ilahi okuyan çocuk korolarının adları Propylon&#39;un ve diğer yapıların taşlarına kazınmıştır; sütunlardan kaidelere kadar her yerde okunan bu yazıtlar, kehanetin ne kadar geniş bir coğrafyaya hitap ettiğini gösterir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Klaros, bugün kıyıdan yaklaşık 1,6 kilometre içeride görünse de başlangıçta bir koyun kıyısında, sulak bir zeminde kurulmuştu. Zamanla Ahmetbeyli (antik adıyla Ales) Çayı&#39;nın taşıdığı alüvyon koyu doldurdu, kıyı çizgisi uzaklaştı ve kutsal alan çamurun altında kaldı. Bu yüzden hem su baskınları hem de yeraltı suyu kazıcıların en büyük sorunu oldu. Kolophonlular alanı MÖ 13. yüzyıla kadar uzanan bir geçmişe bağlar; arkeolojik buluntular ise Geç Tunç ve Erken Demir Çağı&#39;ndan kalma dairesel bir Apollon sunağına işaret eder.</p>
+        <p class="text-slateink leading-relaxed  ">Antik anlatıya göre kehanet merkezini Thebaili kâhin Teiresias&#39;ın kızı Manto kurdu. Apollon&#39;un buyruğuyla yola çıkan Manto, Giritli Rhakios ile evlendi; oğulları Mopsos ilk rahip ve kral oldu. Kutsal pınarın Manto&#39;nun gözyaşlarından doğduğu söylenirdi. Gerçek tarih ise daha ayrıntılıdır: Arkaik dönemde Apollon, Artemis ve Leto için ilk tapınaklar yapıldı; Helenistik dönemde bugün görülen büyük Dor tapınağı, Propylon ve onur anıtları eklendi; Roma döneminde kutsal yol imparatorlara, valilere ve kentlere ait heykel kaideleriyle doldu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Klaros&#39;u özel kılan şey, kehanetin yerinde kalmış bütün öğelerinin bugün hâlâ okunabilmesidir. Kâhin yer altındaki iki tonozlu odada kutsal sudan içer, sonra tanrının sözünü çoğunlukla manzum olarak aktarırdı. Danışmaya gelen heyetlerin ve Apollon&#39;a ilahi okuyan çocuk korolarının adları Propylon&#39;un ve diğer yapıların taşlarına kazınmıştır; sütunlardan kaidelere kadar her yerde okunan bu yazıtlar, kehanetin ne kadar geniş bir coğrafyaya hitap ettiğini gösterir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Kuruluş &amp; Arkaik</button><button type="button" data-val="hellenistic" class="filter-btn">Helenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="late" class="filter-btn">Terk</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 13. yüzyıl (gelenek)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Manto ve Mopsos</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Tapınaklar</button><button type="button" data-val="ritual" class="filter-btn">Tören &amp; Kurban</button><button type="button" data-val="memorial" class="filter-btn">Anıtlar &amp; Giriş</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-temple" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Claros_temple_2004-11-14.jpg?width=1920" data-cap="Apollon Tapınağı" aria-label="Fotoğrafı büyüt: Apollon Tapınağı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Claros_temple_2004-11-14.jpg?width=800" alt="Apollon Tapınağı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -397,6 +415,8 @@
           <a href="#m-artemis" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -408,7 +428,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Delphoi&#39;dan farklı: erkek kâhin ve karanlık oda</h2>
         <p class="text-stone-300 leading-relaxed">Klaros&#39;un en çarpıcı yanı, kehanetin düzenini yerinde okuyabilmemizdir. Delphoi&#39;de Pythia adlı bir kadın kâhin görev yaparken, Klaros&#39;ta kâhin erkekti ve Apollon&#39;un sözünü yer altındaki odada, kutsal sudan içtikten sonra dile getirirdi.</p><p class="text-stone-300 leading-relaxed">Tapınağın cellasının altındaki iki tonozlu oda, bu törenin sahnesiydi: doğudaki bekleme salonu, batıdaki kuyulu oda ve ikisini bağlayan, dar mavi mermer bir koridor. Bu düzen, kehanetin bir tür adım adım yaklaşma ve kapalılık töreni olduğunu düşündürür.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Erkek kâhin</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Klaros&#39;ta Apollon&#39;un sesi bir kadın tarafından değil, erkek bir kâhin tarafından duyuruldu; yanıtlar çoğunlukla dizelerle verilirdi.</p>
@@ -428,11 +448,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Apollon&#39;un Kutsal Korusu</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Klaros&#39;ta Apollon konuşurdu: kâhin yeraltındaki odaya iner, kutsal sudan içer ve tanrının sesi onun ağzından çıkardı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Efsaneye göre bu kutsal su ölüler diyarının nehri Styx&#39;ten gelirdi; suyu içen kâhin, bir ayağıyla ölüler dünyasına adım atardı. Bir başka anlatıda ise pınarın, kehanet merkezini kuran Manto&#39;nun gözyaşlarından doğduğu söylenir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">İmparatorlar, generaller, kent devletleri: hepsi geleceği öğrenmek için Klaros&#39;a geldi.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Klaros&#39;ta Apollon konuşurdu: kâhin yeraltındaki odaya iner, kutsal sudan içer ve tanrının sesi onun ağzından çıkardı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Efsaneye göre bu kutsal su ölüler diyarının nehri Styx&#39;ten gelirdi; suyu içen kâhin, bir ayağıyla ölüler dünyasına adım atardı. Bir başka anlatıda ise pınarın, kehanet merkezini kuran Manto&#39;nun gözyaşlarından doğduğu söylenir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">İmparatorlar, generaller, kent devletleri: hepsi geleceği öğrenmek için Klaros&#39;a geldi.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_apollon_vgzdrc" alt="Apollon" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Apollon</h3>
@@ -459,7 +480,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Klaros üzerine Bakanlık kaynakları, kazı raporları ve araştırma yazılarından bir seçki; yayınların bir kısmı İngilizce ya da Fransızcadır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.ktb.gov.tr/EN-114131/claros.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî Kaynak</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Claros</h3>
@@ -570,10 +591,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Notion antik kenti</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~5 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kolophon (Değirmendere)</td><td class="px-5 py-2.5 text-slateink">~13 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Efes / Selçuk</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kuşadası</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Havalimanı</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir merkez (Konak)</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Klaros + Notion</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Klaros&#39;u gezin, ardından kısa bir yolla Notion&#39;a geçip surları, Athena Tapınağı&#39;nı ve tiyatroyu görün. İki yer birlikte, kehanet merkeziyle ona bağlı liman kentini aynı günde anlatır.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Üç Kehanet Merkezi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Klaros&#39;u sabah, Efes&#39;i öğle sonrası gezip ertesi gün Didim&#39;deki Didyma&#39;ya geçerek antik dünyanın Apollon kehanet merkezlerini yan yana görün.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Toplu taşıma sınırlıdır: Menderes ve Özdere&#39;den Ahmetbeyli&#39;ye giden dolmuş/otobüs hatları (775) olduğu belirtilir, ancak ören yerine son birkaç kilometreyi yürümek ya da taksi tutmak gerekebilir. Kendi aracınızla gelmek en rahat seçenektir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kutsal alan sulak bir vadide olduğundan yağmurdan sonra zemin çamurlu olabilir, sağlam ayakkabı giyin. Yeraltı odalarının ziyarete açık olup olmadığını gitmeden öğrenin.</p></div>
         </div>
@@ -658,6 +679,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -665,7 +690,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

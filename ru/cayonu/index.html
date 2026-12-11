@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Çayönü", "description": "Чайоню в Эргани, Диярбакыр: неолитические круглые, решётчатые и ячеистые постройки, «Дом черепов», ранняя медь, история раскопок и сведения для посетителей.", "url": "https://anatoliaguides.com/ru/cayonu/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cay%C3%B6n%C3%BC_-_Zellplangeb%C3%A4ude.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Diyarbakır", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.2167, "longitude": 39.7264}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится Чайоню?", "acceptedAnswer": {"@type": "Answer", "text": "Он находится в районе Эргани провинции Диярбакыр, к северу от села Хилар (Сесверенпынар). До центра Эргани примерно 6–7 км, до центра Диярбакыра примерно 60–70 км."}}, {"@type": "Question", "name": "Сколько лет Чайоню?", "acceptedAnswer": {"@type": "Answer", "text": "Поселение использовалось в докерамическом неолите примерно с 9500 по 7000 год до н. э., есть и следы более поздних эпох. Даты фаз в публикациях указываются по-разному, а некалиброванные даты выглядят моложе."}}, {"@type": "Question", "name": "Что такое постройка решётчатого плана?", "acceptedAnswer": {"@type": "Answer", "text": "Это тип здания, фундамент которого состоит из параллельных каменных стен с промежутками. В Чайоню он показывает трёхчастное устройство: двор, ячеистые отсеки и решётка; назначение объясняют сыростью, паводками или вентиляцией, и оно не выяснено."}}, {"@type": "Question", "name": "Что такое «Дом черепов»?", "acceptedAnswer": {"@type": "Answer", "text": "Это прямоугольное здание в Чайоню, в глубоких внутренних ячейках которого лежали черепа и кости примерно 400–420 особей. Скопление костей в таком виде толкуют как почитание предков или церемонию; точное назначение неизвестно."}}, {"@type": "Question", "name": "Кто вёл раскопки в Чайоню?", "acceptedAnswer": {"@type": "Answer", "text": "Раскопки начались в 1964 году с Совместного стамбульско-чикагского проекта по доистории под руководством Халет Чамбел и Роберта Брейдвуда, их продолжили Мехмет Эздоган и Аслы Эрим Эздоган. После перерыва 1991 года они были возобновлены около десяти лет назад и ныне идут под руководством Саваша Сарыалтуна."}}, {"@type": "Question", "name": "Открыт ли Чайоню для посетителей?", "acceptedAnswer": {"@type": "Answer", "text": "Официальные нынешние часы и цены для Чайоню подтвердить не удалось. Часы памятника «Пещеры Хилар» опубликованы на сайте министерства; перед посещением холма уточните положение дел в дирекции музеев Диярбакыра или в провинциальном управлении культуры и туризма."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ПОСЕЛЕНИЕ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Развитие домов внутри одного холма</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Чайоню возвышается на равнине Эргани у подножия Тавра, на реке Бозгачай, притоке Тигра. Холм находится примерно в 6–7 км к юго-западу от центра Эргани, к северу от села Хилар, и был замечен при разведке в 1963 году. В 1964 году начались раскопки Совместного стамбульско-чикагского проекта по доистории под руководством Халет Чамбел и Роберта Брейдвуда; позднее участвовали также университеты Карлсруэ и Рима.</p>
-        <p class="text-slateink leading-relaxed ">Чайоню уникален тем, что деревню раз за разом заново строили на одном месте, и в каждой фазе менялся план дома. В одной фазе обычно применялся типовой план, в следующей он заменялся другим; так возникает свидетельство того, как одна и та же община менялась на протяжении долгого времени. С самого начала здесь находят культурные формы пшеницы (полба и однозернянка), позднее — изменения у овцы, козы, коровы и, возможно, свиньи, поэтому памятник стоит в центре споров об одомашнивании.</p>
-        <p class="text-slateink leading-relaxed ">Памятник и сегодня ставит новые вопросы. Калиброванные даты показывают, что поселение использовалось в докерамическом неолите примерно с 9500 по 7000 год до н. э.; есть также следы керамического неолита и более поздних эпох. Границы фаз в разных источниках указываются по-разному, поэтому даты на этой странице следует читать как приблизительные.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Чайоню возвышается на равнине Эргани у подножия Тавра, на реке Бозгачай, притоке Тигра. Холм находится примерно в 6–7 км к юго-западу от центра Эргани, к северу от села Хилар, и был замечен при разведке в 1963 году. В 1964 году начались раскопки Совместного стамбульско-чикагского проекта по доистории под руководством Халет Чамбел и Роберта Брейдвуда; позднее участвовали также университеты Карлсруэ и Рима.</p>
+        <p class="text-slateink leading-relaxed  ">Чайоню уникален тем, что деревню раз за разом заново строили на одном месте, и в каждой фазе менялся план дома. В одной фазе обычно применялся типовой план, в следующей он заменялся другим; так возникает свидетельство того, как одна и та же община менялась на протяжении долгого времени. С самого начала здесь находят культурные формы пшеницы (полба и однозернянка), позднее — изменения у овцы, козы, коровы и, возможно, свиньи, поэтому памятник стоит в центре споров об одомашнивании.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Памятник и сегодня ставит новые вопросы. Калиброванные даты показывают, что поселение использовалось в докерамическом неолите примерно с 9500 по 7000 год до н. э.; есть также следы керамического неолита и более поздних эпох. Границы фаз в разных источниках указываются по-разному, поэтому даты на этой странице следует читать как приблизительные.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -160,7 +178,7 @@
           <button type="button" data-val="neolithic" class="filter-btn">Неолитические фазы</button><button type="button" data-val="research" class="filter-btn">Открытие и раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="neolithic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">около 9500 до н. э. (калиброванно)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Круглые дома и первые решётчатые постройки</h3>
@@ -213,7 +231,7 @@
         <button type="button" data-val="architecture" class="filter-btn">Строительные фазы</button><button type="button" data-val="ritual" class="filter-btn">Ритуал и ремесло</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-yuvarlak-yapilar" data-group="architecture" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -306,7 +324,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Медь в каменном веке: первые шаги к металлу</h2>
         <p class="text-stone-300 leading-relaxed">Чайоню даёт один из древнейших на Ближнем Востоке примеров меди и малахита, обработанных в небольшие предметы. В одном геномном исследовании упоминаются бусины и вставки из меди и малахита, а команда раскопок сообщила в 2025 году, что пока найдены образцы малахита и 14 медных предметов и ожидаются новые. Большинство таких предметов, вероятно, сформировано из самородной меди простыми приёмами — ковкой и нагревом; когда появляются свидетельства выплавки меди из руды — отдельный и спорный вопрос.</p><p class="text-stone-300 leading-relaxed">Раннее знакомство поселения с металлом связывают с медными месторождениями региона; месторождения вокруг Эргани называют близким источником. Так Чайоню можно читать как место, где наряду с земледелием и скотоводством рано складывались и знания о материалах.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Бусины из малахита и меди</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Небольшие украшения говорят о том, что металл сначала обрабатывали как подобие камня; команда раскопок ожидает новых примеров.</p>
@@ -328,7 +346,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка публикаций команд раскопок и независимых исследователей о Чайоню; краткие изложения служат лишь ориентиром.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC388049/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">История раскопок</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Beginnings of Village-Farming Communities in Southeastern Turkey−1972</h3>
@@ -445,10 +463,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Эргани</td><td class="px-5 py-2.5 text-slateink">около 6–7 км</td><td class="px-5 py-2.5 text-slateink">около 10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Пещеры Хилар</td><td class="px-5 py-2.5 text-slateink">около 0,5 км</td><td class="px-5 py-2.5 text-slateink">около 2 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Диярбакыра</td><td class="px-5 py-2.5 text-slateink">около 60–70 км</td><td class="px-5 py-2.5 text-slateink">около 1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Диярбакыра</td><td class="px-5 py-2.5 text-slateink">около 75 км</td><td class="px-5 py-2.5 text-slateink">около 1 ч 15 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Чайоню + пещеры Хилар</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Сначала осмотрите раскопки на холме и планы домов, затем пройдите примерно 500 м на юг к скальным гробницам римской эпохи в пещерах Хилар. Всё вместе занимает полдня.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Однодневная поездка из Диярбакыра</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Утром поезжайте из Диярбакыра в Эргани и посетите Чайоню и Хилар; на обратном пути посмотрите находки из Чайоню в Археологическом музее Диярбакыра (заранее проверьте нынешнюю экспозицию).</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Сведений о регулярном общественном транспорте мы не нашли. Из Диярбакыра в Эргани ходят междугородние автобусы; от города удобнее всего добираться до села Хилар и холма на такси или личном автомобиле.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Лето в Юго-Восточной Анатолии очень жаркое, а на холме мало тени; выбирайте раннее утро, весну или осень. Возьмите воду, шляпу и крепкую обувь и не заходите на раскопки и охраняемые участки без разрешения.</p></div>
         </div>
@@ -533,6 +551,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -540,7 +562,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

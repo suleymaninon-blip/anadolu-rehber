@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Aigeai", "description": "Adana Yumurtalık'taki Aigeai: Asklepios kültü, Makedon nekropolü, Ayas Kalesi ve Lajazzo limanıyla kentin tarihi, kazıları ve ziyaret rehberi.", "url": "https://anatoliaguides.com/aigeai/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_1840.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Adana", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.05, "longitude": 35.98}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Aigeai bugün nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Antik kent, Adana'nın Yumurtalık ilçe merkezinin bulunduğu yerdedir. Adana'ya yaklaşık 82 km, Ceyhan'a yaklaşık 35 km uzaklıktadır."}}, {"@type": "Question", "name": "Aigeai'de neler görülebilir?", "acceptedAnswer": {"@type": "Answer", "text": "Görülebilen yapıların çoğu Orta Çağ'a aittir: liman yanındaki Ayas Kalesi ve açıkta Deniz Kalesi. Antik tapınaklar ve diğer yapılar ya yerleşimin altındadır ya da yerleri bilinmemektedir."}}, {"@type": "Question", "name": "Giriş ücreti var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Resmî kaynaklarda güncel bir ücret ya da saat bilgisi bulamadık. Gitmeden önce Adana İl Kültür ve Turizm Müdürlüğü'ne danışmanızı öneririz."}}, {"@type": "Question", "name": "Asklepios tapınağı nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Sikkeler ve yazılı kaynaklar tapınağın varlığını gösterir, ancak yeri bugüne kadar kesin olarak tespit edilememiştir."}}, {"@type": "Question", "name": "2026 kazısında ne bulundu?", "acceptedAnswer": {"@type": "Answer", "text": "Adana Müze Müdürlüğü'nün yürüttüğü kurtarma kazısında yaklaşık 33 dönümlük nekropolde 30 mezar saptandı, 10 Helenistik mezar tam olarak açıldı. Bilimsel danışman bazı mezarların Makedon askerlere ait olabileceğini söylüyor; bu henüz bir hipotezdir."}}, {"@type": "Question", "name": "Ayas adı nereden geliyor?", "acceptedAnswer": {"@type": "Answer", "text": "Kent Orta Çağ'da Lajazzo adıyla anılırdı. 1337'de Memlükler kenti alınca Ayas adını aldı; Yumurtalık adı ise sonradan yerleşti."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Keçi adlı kentten Ayas&#39;a</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Aigeai adının Yunanca &#34;keçi&#34; sözcüğünden türediği düşünülür. Kent, İssos Körfezi&#39;ne hâkim olmak için Helenistik dönemde, büyük olasılıkla Seleukos yönetiminde bir donanma üssü olarak kuruldu. Bir anlatı geleneği ise kenti, İskender&#39;in anısına onun Makedon askerlerinin kurduğunu söyler; sikkelerdeki tasvirler de kenti İskender ve Makedonya ile ilişkilendirir.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 2. yüzyıldan itibaren kendi sikkelerini basan Aigeai, MÖ 47&#39;de Caesar&#39;dan özgür kent statüsü aldı ve sikkelerinde &#34;Caesar çağı&#34; tarihlemesini kullandı. MS 2. yüzyılın ortasından sonra donanma üssü, ticaret limanı ve şifa merkezi olarak öne çıktı. 3. yüzyılda Asklepios kültü kentin kimliği haline geldi; Septimius Severus ve Caracalla&#39;nın ziyaretleri ve Severus Alexander döneminde verilen neokoros unvanı bunu pekiştirdi.</p>
-        <p class="text-slateink leading-relaxed ">Orta Çağ&#39;da kent Lajazzo adıyla Cenovalı ve Venedikli tüccarların başlıca limanlarından biri oldu. 1337&#39;de Memlüklerin eline geçince Ayas adını aldı; 1517&#39;de Osmanlı yönetimine girdikten sonra ticari rolü azaldı. 19. yüzyılda bir kasabaya dönüşen yerleşim bugün Yumurtalık adıyla ilçe merkezidir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Aigeai adının Yunanca &#34;keçi&#34; sözcüğünden türediği düşünülür. Kent, İssos Körfezi&#39;ne hâkim olmak için Helenistik dönemde, büyük olasılıkla Seleukos yönetiminde bir donanma üssü olarak kuruldu. Bir anlatı geleneği ise kenti, İskender&#39;in anısına onun Makedon askerlerinin kurduğunu söyler; sikkelerdeki tasvirler de kenti İskender ve Makedonya ile ilişkilendirir.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 2. yüzyıldan itibaren kendi sikkelerini basan Aigeai, MÖ 47&#39;de Caesar&#39;dan özgür kent statüsü aldı ve sikkelerinde &#34;Caesar çağı&#34; tarihlemesini kullandı. MS 2. yüzyılın ortasından sonra donanma üssü, ticaret limanı ve şifa merkezi olarak öne çıktı. 3. yüzyılda Asklepios kültü kentin kimliği haline geldi; Septimius Severus ve Caracalla&#39;nın ziyaretleri ve Severus Alexander döneminde verilen neokoros unvanı bunu pekiştirdi.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Orta Çağ&#39;da kent Lajazzo adıyla Cenovalı ve Venedikli tüccarların başlıca limanlarından biri oldu. 1337&#39;de Memlüklerin eline geçince Ayas adını aldı; 1517&#39;de Osmanlı yönetimine girdikten sonra ticari rolü azaldı. 19. yüzyılda bir kasabaya dönüşen yerleşim bugün Yumurtalık adıyla ilçe merkezidir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="ancient" class="filter-btn">Helenistik ve Roma</button><button type="button" data-val="late" class="filter-btn">Geç Antik Çağ</button><button type="button" data-val="medieval" class="filter-btn">Orta Çağ ve Sonrası</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Helenistik Dönem</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Donanma üssü olarak kuruluş</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="medieval" class="filter-btn">Ortaçağ Yapıları</button><button type="button" data-val="ancient" class="filter-btn">Antik Kalıntılar</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ayas-kalesi" data-group="medieval" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_2444.jpg?width=1920" data-cap="Ayas Kalesi (Kara Kalesi)" aria-label="Fotoğrafı büyüt: Ayas Kalesi (Kara Kalesi)"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yumurtalik_Ayas_Castle_2444.jpg?width=800" alt="Ayas Kalesi (Kara Kalesi)" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -292,7 +310,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Şifa tanrısının imparator kültü</h2>
         <p class="text-stone-300 leading-relaxed">Aigeai&#39;nin Asklepios kültü sıradan bir tıp merkezinden fazlasıydı. MS 3. yüzyılda imparatorlar, kente ve tanrıya olan bağlılıklarını sikkelerle ilan ettiler; Caracalla&#39;nın 215&#39;te hastalıktan iyileşmesi ve Severus Alexander&#39;ın tapınağın baş rahibi sayılması bu ilişkinin örnekleridir.</p><p class="text-stone-300 leading-relaxed">Hristiyanlığın yükselişinde bile kült kolay kolay sönmedi: kaynaklar Konstantin&#39;in tapınağı yıktırdığını, Julianus&#39;un ise yeniden yapılmasını istediğini aktarır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Sikkelerde tapınak</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Commodus dönemi sikkelerinde Asklepios, dört sütunlu bir tapınağın içinde gösterilir.</p>
@@ -312,11 +330,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Kilikyalı Limanın Gizemi</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Aigeai, Kilikya ovasının denize açılan kapısıydı. Ovadan gelen tahıl ve zeytinyağı buradan gemilere yüklenip başka limanlara taşınırdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Yerel anlatıya göre kentin kutsal alanında söylenen her söz yıllar sonra gerçeğe dönüşürmüş. Bu yüzden ozanlar ve şifa arayanlar kelimelerini dikkatle seçerdi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bugün antik limanın izleri Akdeniz&#39;e bakıyor. Gemiler artık yok, ama ufuk hâlâ aynı.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Aigeai, Kilikya ovasının denize açılan kapısıydı. Ovadan gelen tahıl ve zeytinyağı buradan gemilere yüklenip başka limanlara taşınırdı.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Yerel anlatıya göre kentin kutsal alanında söylenen her söz yıllar sonra gerçeğe dönüşürmüş. Bu yüzden ozanlar ve şifa arayanlar kelimelerini dikkatle seçerdi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bugün antik limanın izleri Akdeniz&#39;e bakıyor. Gemiler artık yok, ama ufuk hâlâ aynı.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Tyanalı Apollonios</h3>
@@ -333,7 +352,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Aigeai üzerine akademik çalışmalar ve basın haberlerinden bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://arastirmax.com/en/system/files/dergiler/260436/makaleler/2/2/arastirmax-kilikyadaki-aigeai-kenti-tarihi.pdf" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Kent Tarihi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Kilikya&#39;daki Aigeai Kenti ve Tarihi</h3>
@@ -438,10 +457,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ceyhan</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~35 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adana (merkez)</td><td class="px-5 py-2.5 text-slateink">~82 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adana Şakirpaşa Havalimanı</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Yumurtalık Lagünü Milli Parkı</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aigeai + Yumurtalık sahili</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Ayas Kalesi&#39;ni ve limanı gezin, ardından sahil boyunca yürüyün. Öğle yemeğini deniz kıyısındaki bir lokantada yiyebilirsiniz.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Aigeai + Adana Müzesi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Adana Arkeoloji Müzesi&#39;nde bölgenin buluntularını görün, ardından Yumurtalık&#39;a geçerek kenti yerinde tanıyın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Adana&#39;dan Ceyhan üzerinden Yumurtalık&#39;a dolmuş ve minibüs seferleri vardır; sefer saatleri mevsime göre değiştiğinden güncel bilgiyi önceden öğrenin.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kale yer yer yıkıktır ve zemin düzensizdir; sağlam ayakkabı giyin. Yaz aylarında öğle sıcağından kaçınmak için sabah saatlerini tercih edin.</p></div>
         </div>
@@ -526,6 +545,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -533,7 +556,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

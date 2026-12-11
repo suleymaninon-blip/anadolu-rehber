@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Akdamar Church", "description": "The 10th-century Holy Cross Church on Akdamar Island in Lake Van: its famed reliefs, history, ticket prices, opening hours and how to reach the island by boat.", "url": "https://anatoliaguides.com/en/akdamar-kilisesi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Insel_Akdamar_im_Vansee_und_die_Kirche_zum_Heiligen_Kreuz.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Van", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3489, "longitude": 43.3497}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is the entrance fee to Akdamar Church?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Turkish Museums page, it is 200 TL for Turkish adults and €12 for foreign adults. Turkish children and over-65s, and foreign children under 8, enter free. The boat fare is paid separately; check the official site for MüzeKart validity."}}, {"@type": "Question", "name": "How do I get to Akdamar?", "acceptedAnswer": {"@type": "Answer", "text": "Take a minibus from Van towards Gevaş to reach the pier, then a boat of about twenty-five minutes to the island. Boats leave from the Gevaş and Edremit piers."}}, {"@type": "Question", "name": "When and for whom was the church built?", "acceptedAnswer": {"@type": "Answer", "text": "It was built between 915 and 921 by the architect Manuel for Gagik I, king of Vaspurakan. It was part of a palace complex and later became the seat of the Catholicosate of Akdamar."}}, {"@type": "Question", "name": "Are services held in the church?", "acceptedAnswer": {"@type": "Answer", "text": "The church is a monument museum. With special permission from the Ministry of Culture and Tourism, a liturgy has been held once a year in September since 2010."}}, {"@type": "Question", "name": "What can I see in the reliefs?", "acceptedAnswer": {"@type": "Answer", "text": "Biblical scenes such as Adam and Eve, Jonah and the whale, and David and Goliath, along with hunting and animal figures, plant and geometric motifs, and the portrait of King Gagik."}}, {"@type": "Question", "name": "When is the best time to visit?", "acceptedAnswer": {"@type": "Answer", "text": "Almond blossom in spring and the lake views in summer are the most loved times. Winter snow and mountains are lovely too, but you should ask about boat services in advance."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CHURCH</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A palace church on the king&#39;s island</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">The church was built by the architect-bishop Manuel for Gagik I Artsruni, ruler of the kingdom of Vaspurakan, which governed the Lake Van region as a vassal of the Abbasids. Gagik chose the island as one of his residences and founded a settlement there with a palace, monastery and gardens; the church is the only structure from that period still standing. It is dedicated to the Holy Cross and, according to tradition, was built to house a fragment of the True Cross.</p>
-        <p class="text-slateink leading-relaxed ">Its plan resembles a four-leaf cross with a dome in the centre, known in Armenian architecture as the Hripsime type, and it is one of the richest examples of that scheme in the region. Built of volcanic tuff, the façades are enlivened by the rhythm of rectangular cut stones in varying shades. The interior measures about 14.8 × 11.5 metres, and the dome rises about 20.4 metres above ground.</p>
-        <p class="text-slateink leading-relaxed ">What makes Akdamar unique are the bands of relief running round its outer walls: biblical scenes such as the Garden of Eden, Jonah, and David and Goliath share the stonework with hunters, animals, vine scrolls and geometric motifs. On the west façade, King Gagik is shown offering a model of the church to Christ.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">The church was built by the architect-bishop Manuel for Gagik I Artsruni, ruler of the kingdom of Vaspurakan, which governed the Lake Van region as a vassal of the Abbasids. Gagik chose the island as one of his residences and founded a settlement there with a palace, monastery and gardens; the church is the only structure from that period still standing. It is dedicated to the Holy Cross and, according to tradition, was built to house a fragment of the True Cross.</p>
+        <p class="text-slateink leading-relaxed  ">Its plan resembles a four-leaf cross with a dome in the centre, known in Armenian architecture as the Hripsime type, and it is one of the richest examples of that scheme in the region. Built of volcanic tuff, the façades are enlivened by the rhythm of rectangular cut stones in varying shades. The interior measures about 14.8 × 11.5 metres, and the dome rises about 20.4 metres above ground.</p>
+        <p class="text-slateink leading-relaxed  m-ek">What makes Akdamar unique are the bands of relief running round its outer walls: biblical scenes such as the Garden of Eden, Jonah, and David and Goliath share the stonework with hunters, animals, vine scrolls and geometric motifs. On the west façade, King Gagik is shown offering a model of the church to Christ.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="kingdom" class="filter-btn">Kingdom of Vaspurakan</button><button type="button" data-val="catholicosate" class="filter-btn">Catholicosate and After</button><button type="button" data-val="modern" class="filter-btn">Republic Era</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kingdom" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">908–921</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The king&#39;s island</h3>
@@ -209,7 +227,7 @@
         <button type="button" data-val="building" class="filter-btn">The Building</button><button type="button" data-val="art" class="filter-btn">Reliefs and Paintings</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kutsal-hac-kilisesi" data-group="building" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_Church_of_the_Holy_Cross_on_Akhtamar_Island.JPG?width=1920" data-cap="The Church of the Holy Cross" aria-label="Enlarge photo: The Church of the Holy Cross"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Church_of_the_Holy_Cross_on_Akhtamar_Island.JPG?width=800" alt="The Church of the Holy Cross" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -308,7 +326,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -374,6 +392,8 @@
           <a href="#m-ic-freskler" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (7)</button>
+      </div>
     </div>
   </section>
 
@@ -385,7 +405,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A holy book spilling outdoors</h2>
         <p class="text-stone-300 leading-relaxed">Akdamar owes its worldwide fame to the programme of reliefs on its outer walls. Decorating the exterior of a medieval Armenian church so densely, with so many scenes, was not customary, and few buildings in the region compare with Akdamar in this respect.</p><p class="text-stone-300 leading-relaxed">The scenes are not only religious: hunting, animal combats and court life also enter the reliefs. The building can therefore be read both as a church and as a palace monument that tells of the power and taste of the kings of Vaspurakan.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Scenes from the Old Testament</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Adam and Eve, Jonah and the whale, and David and Goliath appear side by side on the walls.</p>
@@ -405,11 +425,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">A Prayer in the Middle of the Water</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to a local tale, the stones for Akdamar Church were carried across Lake Van. During construction, gold was poured into the lake. That night the architect had a dream: “The gold is not lost – it is the foundation of the church.” In the morning, work went on.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The biblical scenes on the church&#39;s outer walls are still clearly visible today: Adam and Eve, Jonah and the whale, David and Goliath.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Water and wind have not managed to wear these scenes away in eleven hundred years.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to a local tale, the stones for Akdamar Church were carried across Lake Van. During construction, gold was poured into the lake. That night the architect had a dream: “The gold is not lost – it is the foundation of the church.” In the morning, work went on.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The biblical scenes on the church&#39;s outer walls are still clearly visible today: Adam and Eve, Jonah and the whale, David and Goliath.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Water and wind have not managed to wear these scenes away in eleven hundred years.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_gagik_artsruni_cblbbm" alt="Gagik I Artsruni" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Gagik I Artsruni</h3>
@@ -426,7 +447,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of scholarly studies and official records on Akdamar; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/6035/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">UNESCO</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Akdamar Church (the Church of the Holy Cross)</h3>
@@ -537,10 +558,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gevaş pier (by boat)</td><td class="px-5 py-2.5 text-slateink">~3 km</td><td class="px-5 py-2.5 text-slateink">~25 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van (city centre)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van Ferit Melen Airport</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tatvan</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Akdamar + the Lake Van shore</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Cross to the island early in the morning, then spend the afternoon pausing along the lake shore around Gevaş. On clear days the view of lake and mountains is the best part of the day.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Akdamar + Van city</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Return to Van around midday to visit Van Fortress and Van Museum. In the evening you can sample the region&#39;s breakfast specialities by the lake.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibuses to Gevaş–Akdamar leave from Van&#39;s bus terminal; boats, which depart once full, cross to the island from the Gevaş and Edremit piers. Boat services vary with the season and the weather, so ask at the pier.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Go early in the morning to avoid the busiest hours. Spring, when the almond trees on the island are in blossom, is one of the most loved times for the views. The boat can rock in windy weather, so dress warmly.</p></div>
         </div>
@@ -625,6 +646,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -632,7 +657,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

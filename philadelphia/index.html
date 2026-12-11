@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Philadelphia", "description": "Alaşehir'deki Philadelphia rehberi: Vahiy'in yedi kilisesinden biri, St. Jean Kilisesi'nin payeleri, Toptepe, Bizans surları, ücret ve ziyaret bilgileri.", "url": "https://anatoliaguides.com/philadelphia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ala%C5%9Fehir_Church_of_St._John.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Manisa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.36, "longitude": 28.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Philadelphia antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Manisa'nın Alaşehir ilçesinde, modern ilçe merkezinin altındadır. Manisa merkezine yaklaşık 110 km, İzmir'e yaklaşık 145 km uzaklıktadır."}}, {"@type": "Question", "name": "Giriş ücreti var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın müze portalına göre St. Jean ören yerine giriş ücretsizdir. Saatlerde kaynaklar çeliştiği için gitmeden önce Manisa Müze Müdürlüğü'ne danışmanız iyi olur."}}, {"@type": "Question", "name": "Philadelphia neden önemli?", "acceptedAnswer": {"@type": "Answer", "text": "Vahiy kitabında anılan yedi kiliseden biri olan Philadelphia kilisesi, bu yedi kilise arasında yalnızca övgü alan iki kiliseden biridir. Kent aynı zamanda Bizans'ın Anadolu'da en geç düşen kalelerinden biridir."}}, {"@type": "Question", "name": "Alaşehir'de ne kadar vakit ayırmalıyım?", "acceptedAnswer": {"@type": "Answer", "text": "St. Jean alanı için 30–45 dakika yeter. Alaşehir çarşısını ve çevredeki Sardes'i de görecekseniz yarım gün ya da tam gün planlayın."}}, {"@type": "Question", "name": "Kilisenin büyük bölümü neden yok?", "acceptedAnswer": {"@type": "Answer", "text": "Yapıdan bugün yalnızca temel ve duvar kalıntıları ile kesme taştan üç anıtsal paye kalmıştır. Antik kentin büyük bölümü modern Alaşehir'in altında kaldığı için kazıları tamamlamak da güçtür."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Hermos vadisinin Küçük Atina&#39;sı</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Philadelphia, Sardes ile Laodikeia&#39;yı bağlayan yolun üzerinde, Hermos (Gediz) vadisinin kenarında yükselen bir yamaçta kuruldu. Kentin adı, kardeşi II. Eumenes&#39;e ömür boyu sadık kaldığı için &#39;Philadelphos&#39; (kardeşini seven) lakabını alan Bergama kralı II. Attalos&#39;tan gelir. MÖ 133&#39;te Attalos&#39;un mirasıyla birlikte kent de Roma&#39;ya geçti ve Asia eyaletinin içinde bağ ve tarım zenginliğiyle büyüdü.</p>
-        <p class="text-slateink leading-relaxed ">MS 17&#39;de bölgeyi vuran büyük deprem kenti ağır yıktı; İmparator Tiberius vergiyi kaldırarak yeniden inşasına yardım etti. Roma döneminde tapınakları ve şenlikleriyle ün yaptı, &#39;Küçük Atina&#39; diye anıldı. Erken Hristiyan dönemde de önemli bir toplulukları vardı ve Vahiy kitabındaki yedi mektuptan altıncısı Philadelphia kilisesine yazılmıştır.</p>
-        <p class="text-slateink leading-relaxed ">Philadelphia, Anadolu&#39;daki birçok antik kentin aksine geç antikçağda terk edilmedi; Doğu Roma&#39;nın sonlarına kadar yerleşim gördü ve Bizans&#39;ın Anadolu&#39;daki son metropolitlik merkezlerinden biri oldu. 11. yüzyılda Türk akınlarına karşı surlarla çevrildi, 1390&#39;da I. Bayezid&#39;in eline geçti. Bugün kentin kalıntıları Alaşehir&#39;in içinde, üç ayrı alana dağılmış durumdadır: Gavurtepe Höyüğü, Toptepe ve surla çevrili Suriçi.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Philadelphia, Sardes ile Laodikeia&#39;yı bağlayan yolun üzerinde, Hermos (Gediz) vadisinin kenarında yükselen bir yamaçta kuruldu. Kentin adı, kardeşi II. Eumenes&#39;e ömür boyu sadık kaldığı için &#39;Philadelphos&#39; (kardeşini seven) lakabını alan Bergama kralı II. Attalos&#39;tan gelir. MÖ 133&#39;te Attalos&#39;un mirasıyla birlikte kent de Roma&#39;ya geçti ve Asia eyaletinin içinde bağ ve tarım zenginliğiyle büyüdü.</p>
+        <p class="text-slateink leading-relaxed  ">MS 17&#39;de bölgeyi vuran büyük deprem kenti ağır yıktı; İmparator Tiberius vergiyi kaldırarak yeniden inşasına yardım etti. Roma döneminde tapınakları ve şenlikleriyle ün yaptı, &#39;Küçük Atina&#39; diye anıldı. Erken Hristiyan dönemde de önemli bir toplulukları vardı ve Vahiy kitabındaki yedi mektuptan altıncısı Philadelphia kilisesine yazılmıştır.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Philadelphia, Anadolu&#39;daki birçok antik kentin aksine geç antikçağda terk edilmedi; Doğu Roma&#39;nın sonlarına kadar yerleşim gördü ve Bizans&#39;ın Anadolu&#39;daki son metropolitlik merkezlerinden biri oldu. 11. yüzyılda Türk akınlarına karşı surlarla çevrildi, 1390&#39;da I. Bayezid&#39;in eline geçti. Bugün kentin kalıntıları Alaşehir&#39;in içinde, üç ayrı alana dağılmış durumdadır: Gavurtepe Höyüğü, Toptepe ve surla çevrili Suriçi.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -163,7 +181,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button><button type="button" data-val="ottoman" class="filter-btn">Osmanlı</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 2. yüzyılın ortası</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Attalos Philadelphos&#39;un kenti</h3>
@@ -211,7 +229,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal Yapı</button><button type="button" data-val="civic" class="filter-btn">Kent Dokusu</button><button type="button" data-val="defence" class="filter-btn">Savunma</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-stjean" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Biblical_Philadelphia%2C_Ala%C5%9Fehir%2C_Turkey_%28%E2%80%9CSeven_Churches_of_Revelation%E2%80%9D%29_%2851966166907%29.jpg?width=1920" data-cap="St. Jean Kilisesi" aria-label="Fotoğrafı büyüt: St. Jean Kilisesi"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Biblical_Philadelphia%2C_Ala%C5%9Fehir%2C_Turkey_%28%E2%80%9CSeven_Churches_of_Revelation%E2%80%9D%29_%2851966166907%29.jpg?width=800" alt="St. Jean Kilisesi" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -278,7 +296,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Apartmanların altındaki antik kent</h2>
         <p class="text-stone-300 leading-relaxed">Philadelphia, bir ören yeri olarak ayrı bir tepede durmaz; yaşayan bir ilçenin içinde, evlerin, caddelerin ve otogarın arasına dağılmıştır. Bu durum hem kazıyı zorlaştırmış hem de kentin hiç terk edilmemesinin bir göstergesi olmuştur: yerleşim Doğu Roma&#39;nın son yıllarına kadar sürmüştür.</p><p class="text-stone-300 leading-relaxed">Araştırmacılar kentin kalıntılarını bugün üç alanda izliyor. Gavurtepe Höyüğü&#39;nde geç antikçağa ait mezarlar bulunmuş, yerleşim katmanı ortaya çıkmamıştır; Toptepe&#39;de Roma yapılarının yanında yoğun bir geç antikçağ yerleşimi vardır; surla çevrili Suriçi ise Roma döneminden Bizans&#39;a kadar kentin merkezidir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Üç alanda bir kent</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Gavurtepe Höyüğü, Toptepe ve Suriçi: Philadelphia&#39;yı anlamak için bu üç noktayı birbirine bağlamak gerekir.</p>
@@ -298,11 +316,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Açık Kapının Kenti</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Vahiy kitabında Philadelphia&#39;ya şöyle yazılmıştır: &#34;Önüne açık bir kapı koydum, kimse kapatamaz.&#34; Bu söz kentin simgesi oldu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Philadelphia, kardeşine olan bağlılığıyla ünlü Bergama Kralı II. Attalos tarafından kuruldu; kente &#39;kardeş sevgisi&#39; anlamına gelen adı verdi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bugün Alaşehir&#39;in merkezinde St. Jean Kilisesi&#39;nin kemerlerini taşıyan payeler duruyor. O &#39;açık kapı&#39; imgesi, hâlâ ziyaretçilerin zihninde yaşıyor.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Vahiy kitabında Philadelphia&#39;ya şöyle yazılmıştır: &#34;Önüne açık bir kapı koydum, kimse kapatamaz.&#34; Bu söz kentin simgesi oldu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Philadelphia, kardeşine olan bağlılığıyla ünlü Bergama Kralı II. Attalos tarafından kuruldu; kente &#39;kardeş sevgisi&#39; anlamına gelen adı verdi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bugün Alaşehir&#39;in merkezinde St. Jean Kilisesi&#39;nin kemerlerini taşıyan payeler duruyor. O &#39;açık kapı&#39; imgesi, hâlâ ziyaretçilerin zihninde yaşıyor.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">II. Attalos Philadelphos</h3>
@@ -319,7 +338,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Philadelphia üzerine bakanlık kayıtları ve Türkçe akademik yayınlardan bir seçki.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2146-manisa-alasehir-archaeological-site/2146/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî Kayıt</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Manisa Alaşehir Archaeological Site</h3>
@@ -424,10 +443,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Salihli</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sardes (Sart) Antik Kenti</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manisa merkez</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir merkez</td><td class="px-5 py-2.5 text-slateink">~145 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Havalimanı</td><td class="px-5 py-2.5 text-slateink">~155 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 50 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Philadelphia + Sardes</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah St. Jean Kilisesi&#39;ni ve Alaşehir çarşısını gezin; öğleden sonra Salihli yakınındaki Sardes&#39;te Artemis Tapınağı ile Sinagog&#39;u görün. İki kent Vahiy&#39;in yedi kilisesinden ikisidir.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Yedi Kilise rotası</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Philadelphia&#39;yı Sardes, Akhisar&#39;daki Thyateira ve Bergama ile birleştirerek Lydia ve Misya&#39;daki kiliseleri tek bir güzergâhta gezebilirsiniz; Alaşehir&#39;de bir gece konaklamak rotayı rahatlatır.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">İzmir–Alaşehir arasında karayolu ve banliyö/bölgesel tren bağlantısı vardır; Alaşehir otogarı kalıntılara yakındır. Alanın içi yürüyerek gezilir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Güneş ve gölge yok denecek kadar azdır; yaz aylarında sabah erken gidin, şapka ve su alın. Yeraltı tünelleri ve mozaikleri de içeren Alaşehir&#39;in diğer görülecek yerleri için belediyenin tanıtım noktalarına sorabilirsiniz.</p></div>
         </div>
@@ -509,6 +528,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -516,7 +539,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

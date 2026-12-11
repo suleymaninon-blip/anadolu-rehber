@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Alt-Mardin", "description": "Das historische Mardin: Zinciriye- und Kasımiye-Medrese, Große Moschee, Kloster Deyrulzafaran und Steinhäuser, mit kurzer Geschichte und Besucherinformationen.", "url": "https://anatoliaguides.com/de/mardin-eski-sehir/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mardin%2C_Turkey.JPG?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Mardin", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.3125, "longitude": 40.7339}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Gibt es Eintritt für das alte Mardin?", "acceptedAnswer": {"@type": "Answer", "text": "Straßen und Basare sind kostenlos. Eintrittspreise und Öffnungszeiten der Medresen, des Klosters und der Museen variieren je nach Quelle, prüfen Sie daher den Aushang am Eingang oder die offizielle Seite."}}, {"@type": "Question", "name": "Ist Mardin UNESCO-Welterbe?", "acceptedAnswer": {"@type": "Answer", "text": "Noch nicht. Die „Mardin Cultural Landscape“ steht seit dem 25. Februar 2000 auf der Tentativliste der UNESCO. Die Kirchen und Klöster des Tur Abdin, zu denen Deyrulzafaran gehört, wurden 2021 gesondert auf die Tentativliste gesetzt."}}, {"@type": "Question", "name": "Wohin sollte ich in Mardin zuerst gehen?", "acceptedAnswer": {"@type": "Answer", "text": "Die Medresen Zinciriye und Kasımiye, die Große Moschee und die Basargassen liegen an einer kurzen Spazierroute. Das Kloster Deyrulzafaran kommt als eigener Ausflug hinzu."}}, {"@type": "Question", "name": "Was ist der Unterschied zwischen Zinciriye und Kasımiye?", "acceptedAnswer": {"@type": "Answer", "text": "Die Zinciriye wurde 1385 vom Artukidenherrscher Melik Necmeddin Isa erbaut. Die Kasımiye wurde vermutlich in artukidischer Zeit begonnen und unter dem Akkoyunlu-Sultan Kasım (1487–1502) vollendet. Beide ähneln sich architektonisch."}}, {"@type": "Question", "name": "Wann ist die beste Reisezeit für Mardin?", "acceptedAnswer": {"@type": "Answer", "text": "Frühling und Herbst sind die angenehmsten Jahreszeiten. Im Sommer ist es mittags sehr heiß, und wegen der Höhenlage der Stadt können die Winter kalt sein."}}, {"@type": "Question", "name": "Ist die antike Stadt Dara derselbe Ort wie Mardin?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Dara ist eine eigene byzantinische Garnisonsstadt etwa 30 km südöstlich von Mardin; beide lassen sich am selben Tag besuchen."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE STADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Terrassenstadt mit Blick auf die Ebene</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Mardin liegt am Südhang des von seiner Zitadelle gekrönten Hügels, am Nordrand der oberen mesopotamischen Ebene. Weil die Häuser den Hang hinaufgestapelt sind, steigen die Straßen oft in Stufen an und verbinden sich durch schmale, überwölbte Durchgänge. Das warme Gelb der Gebäude stammt vom örtlichen Kalkstein im Sonnenlicht.</p>
-        <p class="text-slateink leading-relaxed ">Die heutige Silhouette entstand überwiegend zwischen dem 12. und 15. Jahrhundert. Der Mardiner Zweig der Artukiden-Dynastie machte die Stadt zu seinem Sitz und errichtete Moscheen und Medresen; die Zinciriye-Medrese von 1385 ist eines der schönsten Beispiele. In der zweiten Hälfte des 15. Jahrhunderts gehörte die Stadt den Akkoyunlu, unter denen die Kasımiye-Medrese fertiggestellt wurde, und ab dem 16. Jahrhundert folgte die osmanische Herrschaft.</p>
-        <p class="text-slateink leading-relaxed ">Mardin zeichnet sich dadurch aus, dass religiöse und kulturelle Vielfalt in Stein geschrieben steht. Das Minarett der Großen Moschee, Glockentürme von Kirchen und Klöster wie Deyrulzafaran teilen sich dieselbe Aussicht. Das Gefüge wurde 1979 als städtisches Schutzgebiet unter Schutz gestellt und kam 2000 als „Mardin Cultural Landscape“ auf die Tentativliste der UNESCO.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Mardin liegt am Südhang des von seiner Zitadelle gekrönten Hügels, am Nordrand der oberen mesopotamischen Ebene. Weil die Häuser den Hang hinaufgestapelt sind, steigen die Straßen oft in Stufen an und verbinden sich durch schmale, überwölbte Durchgänge. Das warme Gelb der Gebäude stammt vom örtlichen Kalkstein im Sonnenlicht.</p>
+        <p class="text-slateink leading-relaxed  ">Die heutige Silhouette entstand überwiegend zwischen dem 12. und 15. Jahrhundert. Der Mardiner Zweig der Artukiden-Dynastie machte die Stadt zu seinem Sitz und errichtete Moscheen und Medresen; die Zinciriye-Medrese von 1385 ist eines der schönsten Beispiele. In der zweiten Hälfte des 15. Jahrhunderts gehörte die Stadt den Akkoyunlu, unter denen die Kasımiye-Medrese fertiggestellt wurde, und ab dem 16. Jahrhundert folgte die osmanische Herrschaft.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Mardin zeichnet sich dadurch aus, dass religiöse und kulturelle Vielfalt in Stein geschrieben steht. Das Minarett der Großen Moschee, Glockentürme von Kirchen und Klöster wie Deyrulzafaran teilen sich dieselbe Aussicht. Das Gefüge wurde 1979 als städtisches Schutzgebiet unter Schutz gestellt und kam 2000 als „Mardin Cultural Landscape“ auf die Tentativliste der UNESCO.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="origin" class="filter-btn">Ursprünge</button><button type="button" data-val="medieval" class="filter-btn">Artukiden und Akkoyunlu</button><button type="button" data-val="modern" class="filter-btn">Zeit des Schutzes</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="origin" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">493</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Gründung von Deyrulzafaran</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="religious" class="filter-btn">Moschee und Kloster</button><button type="button" data-val="madrasa" class="filter-btn">Medresen</button><button type="button" data-val="urban" class="filter-btn">Stadtgefüge</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ulu-cami" data-group="religious" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Ulu_cami.jpg?width=1920" data-cap="Große Moschee von Mardin" aria-label="Foto vergrößern: Große Moschee von Mardin"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ulu_cami.jpg?width=800" alt="Große Moschee von Mardin" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -361,6 +379,8 @@
           <a href="#m-deyrulzafaran" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (5)</button>
+      </div>
     </div>
   </section>
 
@@ -372,7 +392,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Moschee, Medrese und Kloster in einem Blick</h2>
         <p class="text-stone-300 leading-relaxed">Mardins prägendes Merkmal ist, dass es nicht die Stadt einer einzigen Epoche ist. Artukidische Portale, Akkoyunlu-Ergänzungen, osmanische Straßen und ein syrisches Kloster greifen in und um die Stadt ineinander. Besonders der gemeinsame Plan von Zinciriye und Kasımiye war Gegenstand wissenschaftlicher Untersuchungen.</p><p class="text-stone-300 leading-relaxed">Deshalb erkundet man Mardin am besten als Spaziergang und nicht als Liste von Gebäuden: Der Weg vom Basar zur Großen Moschee und hinunter zum Medresenviertel enthüllt die Schichten der Stadt der Reihe nach.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Portale</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Die Moschee- und Medresenportale des 13.–15. Jahrhunderts zeigen Mardins Tradition der Steinmetzkunst am besten.</p>
@@ -392,7 +412,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Die goldene Stadt</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Farbe von Mardins Stein wechselt im Lauf des Tages: morgens rosa, mittags golden, abends ins Rot übergehend.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Im Kloster Deyrulzafaran wird seit mehr als fünfzehnhundert Jahren gebetet. Christen, Muslime, Jesiden … Mardin hat sie alle beherbergt. Der Legende nach liegen unter dem Kloster Schicht um Schicht ältere Tempel.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In Mardin gibt es ein Sprichwort: „Wer hierherkommt, will nicht mehr gehen; wer geht, will wiederkommen.“</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Die Farbe von Mardins Stein wechselt im Lauf des Tages: morgens rosa, mittags golden, abends ins Rot übergehend.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Im Kloster Deyrulzafaran wird seit mehr als fünfzehnhundert Jahren gebetet. Christen, Muslime, Jesiden … Mardin hat sie alle beherbergt. Der Legende nach liegen unter dem Kloster Schicht um Schicht ältere Tempel.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">In Mardin gibt es ein Sprichwort: „Wer hierherkommt, will nicht mehr gehen; wer geht, will wiederkommen.“</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       
     </div>
@@ -403,7 +424,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl amtlicher Aufzeichnungen und wissenschaftlicher Veröffentlichungen zu Geschichte, Monumenten und Schutz Mardins.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/1406" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Schutz</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Mardin Cultural Landscape (Tentative List, 25 February 2000)</h3>
@@ -514,10 +535,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kloster Deyrulzafaran</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~10 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Mardin</td><td class="px-5 py-2.5 text-slateink">~20 km</td><td class="px-5 py-2.5 text-slateink">~25 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antike Stadt Dara</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Savur</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Midyat</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 Std.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Diyarbakır</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1,5 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Halber Tag: die Medresen-Route</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Steigen Sie vom Basar zur Großen Moschee hinauf, blicken Sie vom Dach der Zinciriye über die Ebene und gehen Sie dann weiter zur Kasımiye. Eine Kaffeepause in einem Café in einer Seitengasse rundet die Route ab.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ganzer Tag: Stadt und Kloster</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Besuchen Sie Deyrulzafaran am Vormittag und kehren Sie am Nachmittag in die Altstadt zurück. Erleben Sie den Sonnenuntergang auf einer Terrasse über der Ebene; im Abendlicht wechseln die Steinfassaden die Farbe.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">In der Stadt sind Gehen oder ein Taxi praktisch; in die engsten Gassen können keine Autos. Für entfernte Ziele wie Deyrulzafaran und Dara nutzen Sie ein Taxi, einen Mietwagen oder eine organisierte Tour.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Im Sommer ist es mittags sehr heiß; wählen Sie den Vormittag oder späten Nachmittag. Beachten Sie in Moscheen und im Kloster die Kleiderordnung und verhalten Sie sich während des Gottesdienstes leise.</p></div>
         </div>
@@ -602,6 +623,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -609,7 +634,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

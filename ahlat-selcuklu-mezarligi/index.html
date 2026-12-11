@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Ahlat Selçuklu Meydan Mezarlığı", "description": "Ahlat Selçuklu Meydan Mezarlığı: Türkiye'nin en büyük tarihî İslam mezarlığı, Ahlat taşından şahideler ve kümbetler. Saatler, ücretsiz giriş ve ulaşım rehberi.", "url": "https://anatoliaguides.com/ahlat-selcuklu-mezarligi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlat_Gravestones_8597.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Bitlis", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.75, "longitude": 42.49}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ahlat Selçuklu Mezarlığı'na giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Kültür ve Turizm Bakanlığı sayfasına göre yabancı ve yerli tüm ziyaretçiler için giriş ücretsiz görünüyor. Ücretler değişebildiğinden gitmeden resmî siteyi kontrol edin."}}, {"@type": "Question", "name": "Mezarlık geceleri ziyaret edilebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Kültür ve Turizm Bakanlığı'nın gece müzeciliği uygulaması kapsamında 1 Haziran–1 Ekim arasında 18.00–21.00 saatlerinde ışıklandırılmış taşlar ziyaret edilebilir."}}, {"@type": "Question", "name": "Mezarlıkta kaç mezar taşı var?", "acceptedAnswer": {"@type": "Answer", "text": "Kaynaklar farklı sayılar verir. Bakanlık yerleşim planında 6 bini aşkın mezar kaydı bulunur, diğer yayınlarda 8 bin ya da 9 binden fazla mezar taşından söz edilir. Hepsi 12.–16. yüzyıllara tarihlenir."}}, {"@type": "Question", "name": "Kümbetler mezarlığın içinde mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır, çoğu çevresine dağılmıştır. Ulu Kümbet güneyde, Emir Bayındır Kümbeti kuzeyde, Hasan Padişah Kümbeti Taht-ı Süleyman bölgesinde, Çifte Kümbetler ise şehir merkezi yönündedir; hepsini gezmek için araç gerekir."}}, {"@type": "Question", "name": "Ahlat UNESCO Dünya Mirası Listesi'nde mi?", "acceptedAnswer": {"@type": "Answer", "text": "Henüz değil. Ahlat mezar taşları 25 Şubat 2000'den beri UNESCO Dünya Mirası Geçici Listesi'nde yer alıyor."}}, {"@type": "Question", "name": "Ne zaman gitmek en iyisi?", "acceptedAnswer": {"@type": "Answer", "text": "Mayıs–Ekim arası hava elverişlidir, akşam ışığı taşlara etkileyici bir görünüm verir. Kışın karla kaplı mezar taşları da çok sayıda fotoğrafçı çeker, ancak yollar ve zemin kaygan olabilir."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">MEZARLIK</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Kubbetü&#39;l-İslam&#39;ın taş şehri</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Ahlat, Van Gölü&#39;nün batı kıyısında, tarihi Tunç Çağı&#39;na uzanan bir kenttir. 12. yüzyılda Ahlatşahlar (Şah-Armenler) Beyliği&#39;nin başkenti olarak parlak dönemini yaşadı ve Belh ile Buhara&#39;dan sonra üçüncü İslam kenti sayılarak &#34;Kubbetü&#39;l-İslam&#34; adıyla anıldı. Mezarlıklarıyla ünlü kentte altı ayrı tarihî mezarlık vardır; bunların en büyüğü yaklaşık 210 dönümlük Meydan Mezarlığı&#39;dır.</p>
-        <p class="text-slateink leading-relaxed ">Mezar taşlarının çoğu, bölgede bol bulunan kırmızı ve koyu kahverengi volkanik tüften, yani Ahlat taşından yapılmıştır. Ocaktan çıkarken yumuşak olan taş, havayla temas ettikçe sertleşir. Ustalar kazıma ve kabartma teknikleriyle, Orta Asya&#39;nın anıtsal mezar geleneği ile İslam mezar kültürünü birleştiren, şahideli sandukalı, sandukalı ve akıt denen yeraltı mezar tiplerini işlediler.</p>
-        <p class="text-slateink leading-relaxed ">Kitabelerde sülüs ve celî yazı, Arapça ayet ve hadisler, Farsça şiirler görülür; taşlarda kadı, emir, hafız, müftü, şeyh, pehlivan, hekim ve muhasebeci gibi çok çeşitli mesleklerin adı geçer. Bugün mezarlık, çevresindeki kümbetler, Ahlat Müzesi ve Eski Ahlat Şehri ile birlikte bir açık hava müzesi olarak ziyaret edilir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Ahlat, Van Gölü&#39;nün batı kıyısında, tarihi Tunç Çağı&#39;na uzanan bir kenttir. 12. yüzyılda Ahlatşahlar (Şah-Armenler) Beyliği&#39;nin başkenti olarak parlak dönemini yaşadı ve Belh ile Buhara&#39;dan sonra üçüncü İslam kenti sayılarak &#34;Kubbetü&#39;l-İslam&#34; adıyla anıldı. Mezarlıklarıyla ünlü kentte altı ayrı tarihî mezarlık vardır; bunların en büyüğü yaklaşık 210 dönümlük Meydan Mezarlığı&#39;dır.</p>
+        <p class="text-slateink leading-relaxed  ">Mezar taşlarının çoğu, bölgede bol bulunan kırmızı ve koyu kahverengi volkanik tüften, yani Ahlat taşından yapılmıştır. Ocaktan çıkarken yumuşak olan taş, havayla temas ettikçe sertleşir. Ustalar kazıma ve kabartma teknikleriyle, Orta Asya&#39;nın anıtsal mezar geleneği ile İslam mezar kültürünü birleştiren, şahideli sandukalı, sandukalı ve akıt denen yeraltı mezar tiplerini işlediler.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Kitabelerde sülüs ve celî yazı, Arapça ayet ve hadisler, Farsça şiirler görülür; taşlarda kadı, emir, hafız, müftü, şeyh, pehlivan, hekim ve muhasebeci gibi çok çeşitli mesleklerin adı geçer. Bugün mezarlık, çevresindeki kümbetler, Ahlat Müzesi ve Eski Ahlat Şehri ile birlikte bir açık hava müzesi olarak ziyaret edilir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="erken" class="filter-btn">Erken Dönem</button><button type="button" data-val="ahlatsahlar" class="filter-btn">Selçuklu ve Beylikler</button><button type="button" data-val="sonrasi" class="filter-btn">Osmanlı ve Bugün</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="erken" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Tunç Çağı&#39;ndan itibaren</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Göl kıyısında eski bir yerleşme</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="tas" class="filter-btn">Mezar Taşları</button><button type="button" data-val="kumbet" class="filter-btn">Kümbetler</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-sahideli-taslar" data-group="tas" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -392,6 +410,8 @@
           <a href="#m-cifte-kumbet" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (7)</button>
+      </div>
     </div>
   </section>
 
@@ -403,7 +423,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Taşa işlenen yazı ve ustalar</h2>
         <p class="text-stone-300 leading-relaxed">Meydan Mezarlığı&#39;nı Anadolu&#39;daki diğer mezarlıklardan ayıran özellik, taşlarda ustaların adının geçmesidir. Yaklaşık 500 taşta sanatkâr kitabesi bulunur ve bu ustalar usta-çırak geleneği içinde çalışmıştır. Standart kitabe kalıpları 13. yüzyıl sonlarında ve özellikle 14. yüzyılda oturmuştur.</p><p class="text-stone-300 leading-relaxed">Yazılar sülüs ve celî hattıyla işlenir; ayet ve hadisler Arapça, şiirler ise Farsçadır. Taşlarda kadı, emir, hafız, müftü, şeyh, pehlivan, sikkeci, çilingir, tüccar, hekim ve muhasebeci gibi çok çeşitli meslek adları geçer; bu da mezarlığı bir şehrin sosyal tarihine açılan bir kapı haline getirir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Ahlat taşı</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Kırmızı ve koyu kahverengi volkanik tüf, ocaktan çıkarken yumuşaktır ve havayla sertleşir.</p>
@@ -423,11 +443,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Ölülerin Şehri</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Ahlat Selçuklu Mezarlığı&#39;ndaki bazı taşlarda isim değil, yalnızca bir el izi bulunur. El izi bırakanların kim olduğu hâlâ merak konusudur.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Efsaneye göre her kümbetin içinde ölümsüz bir bekçi uyur. Mezarların bu kadar güzel yapılmasının sebebi, uyuyacak yerin güzel olmasıdır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bir çoban şöyle anlatmış: Gece geç vakit mezarlıktan geçerken taşların üzerinde mum ışıkları görmüş. Sabah baktığında mum izi yokmuş. Rüya mıydı, gerçek miydi, bilinmez.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Ahlat Selçuklu Mezarlığı&#39;ndaki bazı taşlarda isim değil, yalnızca bir el izi bulunur. El izi bırakanların kim olduğu hâlâ merak konusudur.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Efsaneye göre her kümbetin içinde ölümsüz bir bekçi uyur. Mezarların bu kadar güzel yapılmasının sebebi, uyuyacak yerin güzel olmasıdır.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bir çoban şöyle anlatmış: Gece geç vakit mezarlıktan geçerken taşların üzerinde mum ışıkları görmüş. Sabah baktığında mum izi yokmuş. Rüya mıydı, gerçek miydi, bilinmez.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_alparslan_ygk1ms" alt="Alparslan" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Alparslan</h3>
@@ -444,7 +465,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Mezarlık üzerine resmî kayıtlardan ve akademik yayınlardan bir seçki; özetler tanıtım amaçlıdır.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.turkishmuseums.com/museum/detail/2004-bitlis-ahlat-seljuk-tombs/2004/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî Bilgi</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Bitlis Ahlat Seljuk Tombs</h3>
@@ -555,10 +576,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ahlat Müzesi</td><td class="px-5 py-2.5 text-slateink">yanında</td><td class="px-5 py-2.5 text-slateink">birkaç dakikalık yürüyüş</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adilcevaz</td><td class="px-5 py-2.5 text-slateink">~25 km (tahmini)</td><td class="px-5 py-2.5 text-slateink">~25 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tatvan</td><td class="px-5 py-2.5 text-slateink">~40 km (tahmini)</td><td class="px-5 py-2.5 text-slateink">~40 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Malazgirt</td><td class="px-5 py-2.5 text-slateink">~45 km (tahmini)</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bitlis merkez</td><td class="px-5 py-2.5 text-slateink">~65 km (tahmini)</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van Ferit Melen Havalimanı</td><td class="px-5 py-2.5 text-slateink">~190 km (tahmini)</td><td class="px-5 py-2.5 text-slateink">~2,5–3 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ahlat tam gün</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Ahlat Müzesi ve Meydan Mezarlığı, öğleden sonra Ulu Kümbet, Hasan Padişah ve Çifte Kümbetler; gün batımında Emir Bayındır Kümbeti ve göl kıyısı.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Malazgirt + Ahlat</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Malazgirt Savaşı&#39;nın izini süren bir rota için sabah Malazgirt&#39;i görün, öğleden sonra Ahlat&#39;a geçip Selçuklu mezar taşlarını gezin. Nemrut Krater Gölü de çevredeki ek bir durak olarak eklenebilir.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ahlat, Van Gölü&#39;nün batı kıyısında Tatvan ile Adilcevaz arasındadır; özel araçla ulaşım en esnektir. Toplu taşıma için Tatvan veya Bitlis&#39;te güncel seferleri öğrenin.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Ahlat yaklaşık 1.650 metre yükseklikte olduğundan kışlar soğuk ve karlıdır; yazın ise çok sıcak olabilir. Taşlar yosunla kaplı ve nazik olduğundan üzerlerine basmayın ve tırmanmayın.</p></div>
         </div>
@@ -643,6 +664,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -650,7 +675,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

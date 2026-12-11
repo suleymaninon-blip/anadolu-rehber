@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Grand Mosque of Bursa (Ulu Cami)", "description": "Bursa's Ulu Cami, completed for Bayezid I around 1399: 20 domes, a joinery minbar, 192 calligraphic panels, plus visiting etiquette and transport tips.", "url": "https://anatoliaguides.com/en/bursa-ulu-cami/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulucami%2CBursa_-_panoramio.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Bursa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.1828, "longitude": 29.0614}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an entrance fee for the Ulu Cami in Bursa?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Ulu Cami is a working mosque; entry is free and there is no ticket office."}}, {"@type": "Question", "name": "What are the visiting hours of the Ulu Cami?", "acceptedAnswer": {"@type": "Answer", "text": "The mosque is open for worship every day, and visitors can look around outside prayer times. At the Friday midday prayer it is very crowded and not suitable for sightseeing."}}, {"@type": "Question", "name": "How should I dress to enter the mosque?", "acceptedAnswer": {"@type": "Answer", "text": "Shoulders and knees should be covered, and women should cover their hair. It has been reported that clothing is provided at the entrance for visitors without suitable clothes. You must take your shoes off at the entrance."}}, {"@type": "Question", "name": "Why does the Ulu Cami have twenty domes?", "acceptedAnswer": {"@type": "Answer", "text": "According to tradition Sultan Bayezid vowed to build twenty mosques to celebrate Nicopolis, and on Emir Sultan's advice he fulfilled the vow with a single mosque of twenty domes. This is a legend, but it is certain that the building is covered by twenty domes in four rows."}}, {"@type": "Question", "name": "When were the wall inscriptions made?", "acceptedAnswer": {"@type": "Answer", "text": "According to sources, many of the mosque's 192 inscriptions date from the 18th to the 20th centuries. After the 1855 earthquake, appointed calligraphers repaired them and added new ones. Poets and travellers describing the mosque in the 16th and 17th centuries already mention wall inscriptions."}}, {"@type": "Question", "name": "Who was the architect of the Ulu Cami?", "acceptedAnswer": {"@type": "Answer", "text": "The name most often given is Ali Neccar, but the attribution is not certain, and some scholars also suggest Hacı İvaz Paşa. The known inscription text does not mention an architect; it only records that the building was completed in 1399–1400 by order of Sultan Bayezid."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">MOSQUE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Twenty domes instead of twenty mosques</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">The Ulu Cami was commissioned by Sultan Bayezid I after his 1396 victory at Nicopolis; an inscription above the minbar door shows it was completed in 802 AH, that is 1399–1400. The name most often given for the architect is Ali Neccar, but the attribution is not certain, and some scholars also suggest Hacı İvaz Paşa.</p>
-        <p class="text-slateink leading-relaxed ">According to tradition the sultan had vowed to build twenty mosques after the victory, and on Emir Sultan&#39;s advice he fulfilled the vow with a single mosque of twenty domes. The rectangular building measures 55 by 69 metres: twenty domes in four rows rest on twelve large piers, and an ablution fountain stands under the central dome.</p>
-        <p class="text-slateink leading-relaxed ">The mosque is not the work of a single period. Its roof collapsed in the 1855 earthquake and repairs were completed in 1889, and most of the calligraphy on the walls dates from the 18th to the 20th centuries. Yet writers such as Lamiî Çelebi (d. 1532) and Evliya Çelebi (1640) already mention wall inscriptions, which shows the tradition reaches much further back.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">The Ulu Cami was commissioned by Sultan Bayezid I after his 1396 victory at Nicopolis; an inscription above the minbar door shows it was completed in 802 AH, that is 1399–1400. The name most often given for the architect is Ali Neccar, but the attribution is not certain, and some scholars also suggest Hacı İvaz Paşa.</p>
+        <p class="text-slateink leading-relaxed  ">According to tradition the sultan had vowed to build twenty mosques after the victory, and on Emir Sultan&#39;s advice he fulfilled the vow with a single mosque of twenty domes. The rectangular building measures 55 by 69 metres: twenty domes in four rows rest on twelve large piers, and an ablution fountain stands under the central dome.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The mosque is not the work of a single period. Its roof collapsed in the 1855 earthquake and repairs were completed in 1889, and most of the calligraphy on the walls dates from the 18th to the 20th centuries. Yet writers such as Lamiî Çelebi (d. 1532) and Evliya Çelebi (1640) already mention wall inscriptions, which shows the tradition reaches much further back.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="founding" class="filter-btn">Foundation</button><button type="button" data-val="ottoman" class="filter-btn">Ottoman Period</button><button type="button" data-val="modern" class="filter-btn">Recent Times</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="founding" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1396</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Victory at Nicopolis and a vow</h3>
@@ -207,7 +225,7 @@
         <button type="button" data-val="exterior" class="filter-btn">Exterior</button><button type="button" data-val="interior" class="filter-btn">Interior</button><button type="button" data-val="art" class="filter-btn">Art and Calligraphy</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kuzey-portal" data-group="exterior" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Bursa_ulu_camii_portal_DSCF1701.jpg?width=1920" data-cap="The Northern Portal" aria-label="Enlarge photo: The Northern Portal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bursa_ulu_camii_portal_DSCF1701.jpg?width=800" alt="The Northern Portal" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -300,7 +318,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A calligraphy museum written on the walls</h2>
         <p class="text-stone-300 leading-relaxed">The most distinctive feature of the Ulu Cami is that its piers and walls are covered with huge inscriptions. Works by important calligraphers from both Bursa and Istanbul stand side by side in one space, which is why the mosque is often described as a museum of calligraphy.</p><p class="text-stone-300 leading-relaxed">The inscriptions were added and repaired over centuries, and the celî sülüs and Kufic writing on the mihrab alone has been the subject of its own academic study. Looking up and trying to read the panels one by one is what turns a visit from an ordinary architectural tour into something special.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">192 inscriptions, 41 calligraphers</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">According to sources the writing is arranged in 87 compositions and comes from dozens of calligraphers.</p>
@@ -320,11 +338,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Osman&#39;s Dream</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the Ottoman foundation story, Osman Gazi dreamed one night that a tree grew from his chest, spread until its shade covered the world, and that rivers flowed from beneath its roots. The scholar who interpreted the dream told him that a great state would come from his line.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to tradition Osman Gazi died before taking Bursa, but he had asked to be buried there once the city was captured. His son Orhan Gazi conquered the city and laid his father to rest in the place he had wished.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The Ulu Cami has its own legend about its twenty domes: Sultan Bayezid vowed to build twenty mosques after his victory, but on Emir Sultan&#39;s advice he covered a single mosque with twenty domes. Thus Bursa is remembered both as the city where the state was born and as the city of the first great Ottoman mosque.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to the Ottoman foundation story, Osman Gazi dreamed one night that a tree grew from his chest, spread until its shade covered the world, and that rivers flowed from beneath its roots. The scholar who interpreted the dream told him that a great state would come from his line.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to tradition Osman Gazi died before taking Bursa, but he had asked to be buried there once the city was captured. His son Orhan Gazi conquered the city and laid his father to rest in the place he had wished.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The Ulu Cami has its own legend about its twenty domes: Sultan Bayezid vowed to build twenty mosques after his victory, but on Emir Sultan&#39;s advice he covered a single mosque with twenty domes. Thus Bursa is remembered both as the city where the state was born and as the city of the first great Ottoman mosque.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Bayezid I (the Thunderbolt)</h3>
@@ -356,7 +375,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of academic articles and official records on the Ulu Cami; the summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/en/download/article-file/214879" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Repair History</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Bursa Ulucamii&#39;nin Geçirdiği Tamirler</h3>
@@ -467,10 +486,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Koza Han</td><td class="px-5 py-2.5 text-slateink">~0.4 km</td><td class="px-5 py-2.5 text-slateink">~5 min walk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Orhan Gazi Mosque and Complex</td><td class="px-5 py-2.5 text-slateink">~0.5 km</td><td class="px-5 py-2.5 text-slateink">~7 min walk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Tombs of Osman and Orhan Gazi (Tophane)</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~15 min walk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Green Mosque and Tomb</td><td class="px-5 py-2.5 text-slateink">~2 km</td><td class="px-5 py-2.5 text-slateink">~10 min by car</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bursa Yenişehir Airport</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 h</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Istanbul</td><td class="px-5 py-2.5 text-slateink">~150 km</td><td class="px-5 py-2.5 text-slateink">~2.5 h</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ulu Cami + the Khans Area</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit the Ulu Cami early in the morning, then walk to Koza Han and Emir Han for a tea break. Spend the afternoon at the Orhan Gazi Complex and the bazaar.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">The first Ottoman capital tour</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After the Ulu Cami go to the tombs of Osman and Orhan Gazi in Tophane, then to the Green Mosque and Tomb and the Yıldırım Complex. This route covers much of the Bursa and Cumalıkızık World Heritage property.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">The Ulu Cami is right next to the Ulucami stop of the T1 tram line and lies on the route of many bus lines in the city centre. Visitors from elsewhere can reach Bursa from Istanbul by ferry, sea bus and road.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Bursa&#39;s provincial mufti&#39;s office asks visitors to historic mosques to dress modestly: shoulders and knees should be covered, and women should cover their hair. It has been reported that clothing is provided at the entrance for visitors without suitable clothes. If you want to pray inside at the Friday midday prayer, go an hour early; avoid sightseeing at those hours.</p></div>
         </div>
@@ -555,6 +574,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -562,7 +585,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

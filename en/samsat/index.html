@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Samsat (Samosata)", "description": "Samosata, capital of Commagene, now lies under the Atatürk Dam reservoir. Its history, the salvage excavations, Lucian, and realistic ways to visit Samsat.", "url": "https://anatoliaguides.com/en/samsat/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atat%C3%BCrk_Dam.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Adıyaman", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.75, "longitude": 38.3}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I visit Samosata?", "acceptedAnswer": {"@type": "Answer", "text": "No. Most of the ancient city and its acropolis have lain beneath the Atatürk Dam reservoir since 1989. What you can visit is new Samsat on the lakeshore."}}, {"@type": "Question", "name": "Why is Samsat underwater?", "acceptedAnswer": {"@type": "Answer", "text": "The reservoir of the Atatürk Dam, built on the Euphrates as part of the Southeastern Anatolia Project, covered old Samsat. The population was evacuated in 1988, and the city went under in 1989."}}, {"@type": "Question", "name": "Where can I see finds from the old city?", "acceptedAnswer": {"@type": "Answer", "text": "An important part of the excavation finds is in the Adıyaman Museum. The museum was announced closed after the 2023 earthquakes; check turkishmuseums.com for its current status before going."}}, {"@type": "Question", "name": "Are excavations still going on at Samsat?", "acceptedAnswer": {"@type": "Answer", "text": "No. Fieldwork ended in 1989 when the lake filled. Today the work continues through the study of finds and archives; the palace, for example, is being reexamined in a joint project of the universities of Münster and Leiden."}}, {"@type": "Question", "name": "Was Nemrut the capital of Commagene?", "acceptedAnswer": {"@type": "Answer", "text": "No. The capital was Samosata; Mount Nemrut was the sacred tomb sanctuary of Antiochus I, while Arsameia and Karakuş are other sacred and monumental sites of the kingdom."}}, {"@type": "Question", "name": "Are Samsat and Samsun the same place?", "acceptedAnswer": {"@type": "Answer", "text": "No. Samsat is a district of Adıyaman on the Euphrates; Samsun is a city on the Black Sea coast, on the site of ancient Amisos."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A capital on the Euphrates</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Samosata stood on a mound on the west bank of the Euphrates, at a point where the river could be crossed. In the Late Hittite age it was one of the cities of the land of Kummuh, most likely its capital; in the Hellenistic period, before 245 BC, it was refounded and grew into a large city.</p>
-        <p class="text-slateink leading-relaxed ">In the 1st century BC it became the seat of government of the Commagene kings. Excavations on the acropolis uncovered part of a large late Hellenistic palace, with frescoes, mosaics, coins and sculpture fragments. When the kingdom was annexed by Rome in AD 72–73, Samosata kept its importance as a legionary base.</p>
-        <p class="text-slateink leading-relaxed ">The city lived on after kings and legions: the satirist Lucian and Paul of Samosata, bishop of Antioch, were both natives, and in the Middle Ages the town passed between Byzantine, Crusader, Seljuk, Mongol and Ottoman hands. The residents were evacuated in 1988; the following year the Atatürk Dam reservoir covered the old city completely.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Samosata stood on a mound on the west bank of the Euphrates, at a point where the river could be crossed. In the Late Hittite age it was one of the cities of the land of Kummuh, most likely its capital; in the Hellenistic period, before 245 BC, it was refounded and grew into a large city.</p>
+        <p class="text-slateink leading-relaxed  ">In the 1st century BC it became the seat of government of the Commagene kings. Excavations on the acropolis uncovered part of a large late Hellenistic palace, with frescoes, mosaics, coins and sculpture fragments. When the kingdom was annexed by Rome in AD 72–73, Samosata kept its importance as a legionary base.</p>
+        <p class="text-slateink leading-relaxed  m-ek">The city lived on after kings and legions: the satirist Lucian and Paul of Samosata, bishop of Antioch, were both natives, and in the Middle Ages the town passed between Byzantine, Crusader, Seljuk, Mongol and Ottoman hands. The residents were evacuated in 1988; the following year the Atatürk Dam reservoir covered the old city completely.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="kommagene" class="filter-btn">Kummuh and Commagene</button><button type="button" data-val="roma" class="filter-btn">Roman Period</button><button type="button" data-val="son" class="filter-btn">Middle Ages to Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="kommagene" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">9th–8th c. BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">A city of Kummuh</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="kent" class="filter-btn">Ancient City (underwater)</button><button type="button" data-val="bugun" class="filter-btn">What You Can See Today</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-akropol" data-group="kent" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -292,7 +310,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Recording a city before the water rose</h2>
         <p class="text-stone-300 leading-relaxed">Before the Atatürk Dam reservoir filled, Samsat was the subject of a salvage excavation under the Lower Euphrates Project. From 1978 a board of about twenty scholars led by Nimet Özgüç dug the mound; the work continued until 1989, when the lake filled.</p><p class="text-stone-300 leading-relaxed">The layers ran from the Middle Bronze Age to the Middle Ages: Late Hittite remains, the frescoed Commagene palace, Roman-era walls in opus reticulatum, and an Islamic citadel and palace of the 12th century.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Layer upon layer</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Levels of the Middle Bronze, Late Hittite, Hellenistic and Commagene, Roman, Byzantine and Islamic periods were distinguished on the mound.</p>
@@ -312,11 +330,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Euphrates Crossing</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Samosata was the most important crossing point on the Euphrates. It is said that whoever held this city also held the caravans passing from east to west.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The Kingdom of Commagene is said to have used this strategic position to the full: the story goes that it collected tolls from both the Romans and the Parthians and balanced skilfully between the two superpowers.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today Samosata lies beneath the reservoir. When the Atatürk Dam filled, the city was buried by the water. According to the legend, when the water recedes the sounds of the ancient crossing can still be heard.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Samosata was the most important crossing point on the Euphrates. It is said that whoever held this city also held the caravans passing from east to west.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The Kingdom of Commagene is said to have used this strategic position to the full: the story goes that it collected tolls from both the Romans and the Parthians and balanced skilfully between the two superpowers.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today Samosata lies beneath the reservoir. When the Atatürk Dam filled, the city was buried by the water. According to the legend, when the water recedes the sounds of the ancient crossing can still be heard.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Lucian</h3>
@@ -338,7 +357,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection on Samosata&#39;s history, its salvage excavations and its present state; summaries are for orientation only.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://belleten.gov.tr/tam-metin/1874/tur" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Sümeysat Definesi</h3>
@@ -443,10 +462,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman (centre)</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Adıyaman Airport (ADF)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Kâhta</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~55 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~2 h</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Museum and lake day</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Start in Adıyaman with the Commagene collection (if the museum is open), then go down to the Samsat shore in the afternoon to look at the lake. You will know what the water is covering.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Commagene route</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Combine Samsat with the Karakuş Tumulus, Cendere Bridge, Arsameia and Nemrut on the Kâhta side in a single trip. The capital&#39;s story is completed by the kingdom&#39;s funerary monuments.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibuses to Samsat may run from Adıyaman and Kâhta, but frequency varies; a car is the easiest way. Ask at the bus station for current services.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Do not expect a place to walk over the old city; to understand Samosata, look first at the museum finds and the Commagene route. The lake level changes with season and rainfall, so take care on the shore.</p></div>
         </div>
@@ -531,6 +550,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -538,7 +561,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

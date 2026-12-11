@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Teos", "description": "Guide to Teos: the Temple of Dionysus attributed to Hermogenes, theatre, bouleuterion and harbour, the city's history, ticket price, opening hours and how to get there.", "url": "https://anatoliaguides.com/en/teos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Teos%2C_S%C4%B1%C4%9Fac%C4%B1k.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.18, "longitude": 26.79}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Teos?", "acceptedAnswer": {"@type": "Answer", "text": "In the Seferihisar district of İzmir, about 1 km south of Sığacık village. It is roughly 50 minutes by car from central İzmir."}}, {"@type": "Question", "name": "How much is the entrance fee, and is the MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "The MüzeKart is valid. Foreign visitors pay €3 and children under 8 enter free. Turkish citizens under 18 and over 65 enter free."}}, {"@type": "Question", "name": "How long does it take to visit Teos?", "acceptedAnswer": {"@type": "Answer", "text": "Allow 1.5–2 hours for the Temple of Dionysus, theatre, bouleuterion and harbour. The walls and necropolis can take longer."}}, {"@type": "Question", "name": "Who built the Temple of Dionysus, and when?", "acceptedAnswer": {"@type": "Answer", "text": "Vitruvius names Hermogenes as the architect. New excavations suggest the cella was begun in the last quarter of the 3rd century BC, while Akurgal had proposed the 2nd century BC."}}, {"@type": "Question", "name": "What was the Guild of Dionysiac Artists?", "acceptedAnswer": {"@type": "Answer", "text": "It was the professional and religious association of actors, musicians and poets in Ionia and the Hellespont. It was founded at Teos in the late 3rd century BC and later moved to Ephesus, Myonnessos and Lebedos."}}, {"@type": "Question", "name": "Are excavations still going on?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ankara University's excavation, led by Prof. Musa Kadıoğlu, has been running since 2010 on behalf of the Ministry of Culture and Tourism, with work at the theatre, the bouleuterion and the Dionysus sanctuary."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city of two harbours, wine and the stage</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">For the founding of Teos, the ancient authors Strabo and Pausanias name Athamas of Boeotia, and the poet Anacreon calls the city &#39;Athamantis&#39;. Archaeology shows that the settlement has been inhabited since the Protogeometric period, around the 11th century BC. With harbours on both sides of the narrow neck of land known as the Isthmos, the city prospered early in trade, and Thales of Miletus is said to have proposed Teos as the common centre of the twelve Ionian cities around 600 BC, though the idea was not accepted.</p>
-        <p class="text-slateink leading-relaxed ">When the Persians took the city in 545 BC, most Teians, according to Herodotus, sailed to the Thracian coast and founded Abdera; some returned later. Teos sent 17 ships to the naval battle of Lade (494 BC), paid six talents a year to the Delian League, and regained its freedom when Alexander the Great took Anatolia from the Persians in 334 BC. In later centuries it came under the Pergamene kingdom; it passed to Rome in 133 BC and, from 129 BC, belonged to the province of Asia.</p>
-        <p class="text-slateink leading-relaxed ">What survives today is mostly Hellenistic and Roman: the great city wall, the Temple of Dionysus, the bouleuterion, the theatre and the south harbour. The road from Sığacık winds through tangerine orchards and centuries-old olive trees to the precinct of the temple. Visiting Teos feels less like entering a crowded ruin than like discovering an ancient city scattered across farmland.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">For the founding of Teos, the ancient authors Strabo and Pausanias name Athamas of Boeotia, and the poet Anacreon calls the city &#39;Athamantis&#39;. Archaeology shows that the settlement has been inhabited since the Protogeometric period, around the 11th century BC. With harbours on both sides of the narrow neck of land known as the Isthmos, the city prospered early in trade, and Thales of Miletus is said to have proposed Teos as the common centre of the twelve Ionian cities around 600 BC, though the idea was not accepted.</p>
+        <p class="text-slateink leading-relaxed  ">When the Persians took the city in 545 BC, most Teians, according to Herodotus, sailed to the Thracian coast and founded Abdera; some returned later. Teos sent 17 ships to the naval battle of Lade (494 BC), paid six talents a year to the Delian League, and regained its freedom when Alexander the Great took Anatolia from the Persians in 334 BC. In later centuries it came under the Pergamene kingdom; it passed to Rome in 133 BC and, from 129 BC, belonged to the province of Asia.</p>
+        <p class="text-slateink leading-relaxed  m-ek">What survives today is mostly Hellenistic and Roman: the great city wall, the Temple of Dionysus, the bouleuterion, the theatre and the south harbour. The road from Sığacık winds through tangerine orchards and centuries-old olive trees to the precinct of the temple. Visiting Teos feels less like entering a crowded ruin than like discovering an ancient city scattered across farmland.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Early Period</button><button type="button" data-val="classical" class="filter-btn">Persian &amp; Classical</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="modern" class="filter-btn">Research</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">11th century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first settlement and the legend of Athamas</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sanctuary</button><button type="button" data-val="civic" class="filter-btn">Civic Buildings</button><button type="button" data-val="coast" class="filter-btn">Wall &amp; Harbour</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-dionysos" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-liman" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The actors and musicians of Dionysus gathered at Teos</h2>
         <p class="text-stone-300 leading-relaxed">What sets Teos apart from Ephesus or Pergamon is that it was the home of the ancient world&#39;s professional body for the performing arts. In the late 3rd century BC the Guild of Dionysiac Artists of Ionia and the Hellespont was founded here; actors, musicians and poets gathered under the protection of Dionysus and won shared privileges. The guild later moved to Ephesus, Myonnessos and Lebedos, but its name stayed linked to Teos.</p><p class="text-stone-300 leading-relaxed">This background makes the Temple of Dionysus more than a place of worship: the building is the importance the city gave to the performing arts turned to stone. Inscriptions found in the excavations also offer rare detail about Teos&#39; government, education and daily life.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The Artists&#39; Guild</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The Guild of Dionysiac Artists of Ionia and the Hellespont was founded at Teos in the late 3rd century BC and later moved to Ephesus, Myonnessos and Lebedos.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City Dedicated to the God of Wine</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Dionysus was the god of wine and patron of poets. Teos was so devoted to him that the city became famous for the god&#39;s magnificent temple and festivals, and its coins carried the mythical griffin.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The poet Anacreon was born here. They say he was a poet who urged people to live while they live, and the &#39;Anacreontic&#39; verse form that bears his name is still used today.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Teos was also the centre of the guild of actors and musicians, one of the rare cities where festivity was held sacred.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Dionysus was the god of wine and patron of poets. Teos was so devoted to him that the city became famous for the god&#39;s magnificent temple and festivals, and its coins carried the mythical griffin.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The poet Anacreon was born here. They say he was a poet who urged people to live while they live, and the &#39;Anacreontic&#39; verse form that bears his name is still used today.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Teos was also the centre of the guild of actors and musicians, one of the rare cities where festivity was held sacred.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_anakreon_jigp50" alt="Anacreon" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Anacreon</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of publications by the excavation team, official pages and ancient texts on Teos; most are in Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://teos.ankara.edu.tr/wp-content/uploads/sites/295/2025/05/Teos_Rehber_Kitap_II_2018_pdf-1.pdf" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Excavation Guide</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Teos Rehber Kitap II</h3>
@@ -551,10 +572,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sığacık</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~3 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central Seferihisar</td><td class="px-5 py-2.5 text-slateink">~5 km</td><td class="px-5 py-2.5 text-slateink">~8 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Urla</td><td class="px-5 py-2.5 text-slateink">~27 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central İzmir (Konak)</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~50 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Teos + Sığacık</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Explore the site in the cool of the morning, then head to the fish restaurants on the Sığacık waterfront or walk the walls of Sığacık Castle. Finish the day with a stroll along the shore.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Teos + Seferihisar + Urla</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After Teos, stop by Seferihisar&#39;s quiet town centre. If you have time, continue north to Urla, whose vineyards and roads lie close to the Klazomenai excavations.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dolmuş and buses run regularly from İzmir to Seferihisar, and local services run from Seferihisar towards Sığacık and Teos (route numbers and times can change). By car it is roughly 50 minutes from İzmir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is almost no shade in summer, so come early or late in the day and bring water and a hat. Signage on site may be limited, so it helps to start at the temple and work your way past the theatre and bouleuterion down to the harbour.</p></div>
         </div>
@@ -639,6 +660,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -646,7 +671,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Altstadt Doğubayazıt (Alt-Bayezid)", "description": "Alt-Bayezid unterhalb des Ararat: Burg, Alte Bayezid-Moschee, Grab des Ahmed-i Hani und Palastfriedhof einer verlassenen Grenzstadt, mit Besucherführer.", "url": "https://anatoliaguides.com/de/dogubayazit-eski-sehir/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%90%D1%80%D1%88%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0%D0%BD%2C_%D0%91%D0%B0%D1%8F%D0%B7%D0%B5%D1%82.JPG?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Ağrı", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.55, "longitude": 44.05}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sind Alt-Bayezid und der İshak-Pascha-Palast derselbe Ort?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Der İshak-Pascha-Palast ist das prächtigste Gebäude unter den Resten von Alt-Bayezid, doch zur Altstadt gehören auch Burg, Moschee, Friedhof und Grabmal. Der Palast wird separat als kostenpflichtiges Museum besucht."}}, {"@type": "Question", "name": "Kann man die Alte Bayezid-Moschee betreten?", "acceptedAnswer": {"@type": "Answer", "text": "Die Moschee ist für das Gebet geschlossen und wird durch Instandsetzungen erhalten. Wir empfehlen, vor Ort zu fragen, ob Sie hineingehen dürfen; die Außenansicht und ihr Zusammenspiel mit dem Fuß der Burg sind ohnehin die Hauptattraktion."}}, {"@type": "Question", "name": "Warum wurde die Altstadt aufgegeben?", "acceptedAnswer": {"@type": "Answer", "text": "Russische Besetzungen setzten der Stadt wiederholt zu, und ihre Bedeutung sank, als die Provinzhauptstadt in den frühen Jahren der Republik nach Karaköse zog. In den 1930er-Jahren zogen die Menschen in die neue Siedlung in der Ebene, und das neue Doğubayazıt wuchs ab 1938."}}, {"@type": "Question", "name": "Wer war Ahmed-i Hani?", "acceptedAnswer": {"@type": "Answer", "text": "Er war ein Sufi-Dichter und Denker, geboren 1651 und gestorben 1707 in Doğubayazıt. Sein bekanntestes Werk ist das Mesnewi Mem û Zîn, die Geschichte zweier junger Liebender. Sein Grab liegt nahe dem İshak-Pascha-Palast."}}, {"@type": "Question", "name": "Gibt es ein Eintrittsgeld?", "acceptedAnswer": {"@type": "Answer", "text": "Die Ruinen der Altstadt liegen unter freiem Himmel, und es ist kein Eintrittsgeld bekannt. Der İshak-Pascha-Palast ist kostenpflichtig; den aktuellen Preis und die Gültigkeit der MüzeKart finden Sie auf der Website der türkischen Museen."}}, {"@type": "Question", "name": "Wann ist die beste Reisezeit?", "acceptedAnswer": {"@type": "Answer", "text": "Sommer und Herbst bieten das angenehmste Wetter und die klarste Sicht auf den Ararat. Im Winter ist die Gegend schneebedeckt und sehr kalt, und Straßen können gesperrt sein."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DIE ALTSTADT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Eine Stadt am Fuß der Burg</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Alt-Bayezid lag etwa sieben bis acht Kilometer südöstlich des heutigen Kreisstadtzentrums auf mehr als 1.800 Metern Höhe. Die Burg Bayezid erhob sich im Nordwesten auf steilen Felsen, die Moschee lag am Fuß des Hangs, und der İshak-Pascha-Palast thronte weiter oben. Die meisten Forscher stimmen darin überein, dass der Name von Bayezid stammt, dem Bruder des Dschalairidenherrschers Ahmad Dschalair.</p>
-        <p class="text-slateink leading-relaxed ">Nach den Urartäern ging die Region durch assyrische, medische, persische, römische und byzantinische Hände; Araber, Bagratiden und ab dem 11. Jahrhundert die Seldschuken herrschten hier. Timur nahm die Burg 1386–1387 ein, und der Kara-Koyunlu-Herrscher Kara Yusuf verwahrte dort seine Wertsachen. Nach dem Feldzug von Çaldıran im Jahr 1514 kam die Stadt zum Osmanischen Reich und wurde Sitz des Sandschaks Bayezid.</p>
-        <p class="text-slateink leading-relaxed ">Im 19. Jahrhundert setzten russische und persische Angriffe der Stadt immer wieder zu. In den frühen Jahren der Republik zog die Provinzhauptstadt nach Karaköse, 1935 wurde Bayazıt in Doğubayazıt umbenannt, und die Menschen begannen, in eine neue Siedlung in der Ebene zu ziehen. Die Altstadt blieb mit ihrem Stein, ihrer Burg und ihren Friedhöfen zurück; wer sie heute besucht, liest eine ganze Vergangenheit aus wenigen erhaltenen Bauten.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Alt-Bayezid lag etwa sieben bis acht Kilometer südöstlich des heutigen Kreisstadtzentrums auf mehr als 1.800 Metern Höhe. Die Burg Bayezid erhob sich im Nordwesten auf steilen Felsen, die Moschee lag am Fuß des Hangs, und der İshak-Pascha-Palast thronte weiter oben. Die meisten Forscher stimmen darin überein, dass der Name von Bayezid stammt, dem Bruder des Dschalairidenherrschers Ahmad Dschalair.</p>
+        <p class="text-slateink leading-relaxed  ">Nach den Urartäern ging die Region durch assyrische, medische, persische, römische und byzantinische Hände; Araber, Bagratiden und ab dem 11. Jahrhundert die Seldschuken herrschten hier. Timur nahm die Burg 1386–1387 ein, und der Kara-Koyunlu-Herrscher Kara Yusuf verwahrte dort seine Wertsachen. Nach dem Feldzug von Çaldıran im Jahr 1514 kam die Stadt zum Osmanischen Reich und wurde Sitz des Sandschaks Bayezid.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Im 19. Jahrhundert setzten russische und persische Angriffe der Stadt immer wieder zu. In den frühen Jahren der Republik zog die Provinzhauptstadt nach Karaköse, 1935 wurde Bayazıt in Doğubayazıt umbenannt, und die Menschen begannen, in eine neue Siedlung in der Ebene zu ziehen. Die Altstadt blieb mit ihrem Stein, ihrer Burg und ihren Friedhöfen zurück; wer sie heute besucht, liest eine ganze Vergangenheit aus wenigen erhaltenen Bauten.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="early" class="filter-btn">Antike &amp; Mittelalter</button><button type="button" data-val="ottoman" class="filter-btn">Osmanischer Sandschak</button><button type="button" data-val="modern" class="filter-btn">Ende der Grenzstadt</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Urartäische Zeit</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Die erste Festung und Felsgräber</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="fortress" class="filter-btn">Burg</button><button type="button" data-val="sacred" class="filter-btn">Sakralbauten</button><button type="button" data-val="memory" class="filter-btn">Friedhöfe &amp; Erinnerung</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-bayezid-kalesi" data-group="fortress" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%90%D1%80%D1%88%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0%D0%BD%2C_%D0%91%D0%B0%D1%8F%D0%B7%D0%B5%D1%82.JPG?width=1920" data-cap="Burg Bayezid" aria-label="Foto vergrößern: Burg Bayezid"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D1%8C_%D0%90%D1%80%D1%88%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0%D0%BD%2C_%D0%91%D0%B0%D1%8F%D0%B7%D0%B5%D1%82.JPG?width=800" alt="Burg Bayezid" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -292,7 +310,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Eine Stadt, deren Steine fortgetragen wurden und deren Name sich änderte</h2>
         <p class="text-stone-300 leading-relaxed">Die Geschichte von Alt-Bayezid erzählt sich nicht nur durch seine Bauten, sondern auch dadurch, wie sie verschwanden. Auf den Stichen von Reisenden des 19. Jahrhunderts sind die Außenmauern um die Stadt deutlich zu erkennen; heute ist davon kaum eine Spur geblieben.</p><p class="text-stone-300 leading-relaxed">Nach der Aufgabe der Stadt wurde ihr Stein abgetragen, und ihre Ruinen litten unter Schatzsuchern. Forscher betonen daher, wie wichtig es ist, jedes noch stehende Bauwerk in der Gegend zu dokumentieren.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Die Stadt auf Stichen</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Zeichnungen französischer und britischer Reisender im 19. Jahrhundert zeigen Alt-Bayezid als ummauerte Kleinstadt.</p>
@@ -312,11 +330,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Der Berg Noahs</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Einheimischen haben eine Antwort auf die Frage, warum dieser Berg Ağrı heißt. Die Geschichte erzählt, dass Noah nach der Sintflut seine Arche an diesem Berg festmachte; als er an Land gehen wollte, verfing sich sein Fuß an einem Felsen, und er erlitt Schmerzen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Wer nach der Arche sucht, sagt, dass nahe dem Gipfel Holzstücke liegen und dass alle zehn Jahre jemand versucht, zu ihnen hinaufzusteigen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Ob Noahs Arche dort oben ist, weiß niemand. Doch der Ararat errötet jeden Morgen in der Sonne, und die Menschen, die unter ihm leben, erzählen noch immer dieselbe Legende.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Die Einheimischen haben eine Antwort auf die Frage, warum dieser Berg Ağrı heißt. Die Geschichte erzählt, dass Noah nach der Sintflut seine Arche an diesem Berg festmachte; als er an Land gehen wollte, verfing sich sein Fuß an einem Felsen, und er erlitt Schmerzen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Wer nach der Arche sucht, sagt, dass nahe dem Gipfel Holzstücke liegen und dass alle zehn Jahre jemand versucht, zu ihnen hinaufzusteigen.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Ob Noahs Arche dort oben ist, weiß niemand. Doch der Ararat errötet jeden Morgen in der Sonne, und die Menschen, die unter ihm leben, erzählen noch immer dieselbe Legende.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Ahmed-i Hani</h3>
@@ -333,7 +352,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl wissenschaftlicher Aufsätze, Enzyklopädieartikel und amtlicher Unterlagen zu Geschichte und Bauten von Alt-Bayezid.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/pub/ataunigsfd/article/33421" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Architektur</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ağrı ve Çevresinde Osmanlı Döneminde Mimari Yapılaşma</h3>
@@ -438,10 +457,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İshak-Pascha-Palast</td><td class="px-5 py-2.5 text-slateink">~0,2 km</td><td class="px-5 py-2.5 text-slateink">~3 Min. zu Fuß</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Doğubayazıt</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Iğdır</td><td class="px-5 py-2.5 text-slateink">~85 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ağrı (Stadt)</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Van</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~3 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Altstadt und Palast an einem halben Tag</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Beginnen Sie mit der Alten Bayezid-Moschee und dem Fuß der Burg, halten Sie dann am Grab des Ahmed-i Hani, bevor Sie den İshak-Pascha-Palast besuchen. Fahren Sie am Nachmittag hinunter nach Doğubayazıt und ergänzen Sie das Stadtmuseum Ahmed-i Hani.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Ararat-Ausblicke</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Beobachten Sie gegen Sonnenuntergang den Ararat von den Aussichtspunkten rund um den Palast. Essen Sie im Zentrum von Doğubayazıt zu Abend.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dolmuş-Minibusse und Taxis fahren vom Zentrum von Doğubayazıt zum Palast; die Fahrpläne ändern sich mit der Jahreszeit, fragen Sie daher vor der Abfahrt nach. Die Ruinen liegen unmittelbar an der Palaststraße.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Auf über 1.800 Metern kann das Wetter plötzlich kühl werden, nehmen Sie daher eine Windjacke mit. Klettern Sie nicht auf den Ruinen und bewegen Sie keine Steine; achten Sie vor dem Besuch auf Bekanntmachungen des Landratsamts.</p></div>
         </div>
@@ -526,6 +545,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -533,7 +556,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

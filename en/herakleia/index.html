@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Herakleia (Latmos)", "description": "Guide to Herakleia (Latmos) on Lake Bafa: Hellenistic city walls, Temple of Athena, the Endymion legend, Kapıkırı village, visiting information and access.", "url": "https://anatoliaguides.com/en/herakleia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Heraclea_Latmus_Temple_of_Athena.JPG?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.49, "longitude": 27.56}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is ancient Herakleia?", "acceptedAnswer": {"@type": "Answer", "text": "In Kapıkırı, part of Milas district in Muğla Province, on the north-eastern shore of Lake Bafa at the foot of Mount Latmos (Beşparmak)."}}, {"@type": "Question", "name": "Herakleia or Latmos?", "acceptedAnswer": {"@type": "Answer", "text": "Latmos is the name of the mountain and of the city's first, Archaic-Classical settlement. The Hellenistic city about 1 km to the west was called Herakleia."}}, {"@type": "Question", "name": "What is the Endymion legend?", "acceptedAnswer": {"@type": "Answer", "text": "It is the story of the youth Endymion, loved by the moon goddess Selene, who was put into an eternal sleep so his beauty would never fade, and who sleeps on Mount Latmos."}}, {"@type": "Question", "name": "Is there an entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "No reliable official source was found; one travel source says it is free. Ask the Milas Museum for current information."}}, {"@type": "Question", "name": "Are excavations ongoing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Work begun in 2021 continues at the Endymion Sanctuary and the Lake Castle, so some areas may be closed."}}, {"@type": "Question", "name": "When is the best time to visit?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn. In summer, choose early morning or late afternoon, as there is very little shade."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A harbour that lost its sea, a gulf that became a lake</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">The story of Herakleia is the story of a gulf turning into a lake. Silt carried by the Great Maeander slowly closed the Latmian Gulf, cutting the city&#39;s harbour off from the sea and creating today&#39;s Lake Bafa. The first settlement here was the Archaic and Classical town called Latmos, about 1 km east of the later city. In the Hellenistic period its people moved to a new planned city just to the west.</p>
-        <p class="text-slateink leading-relaxed ">According to the Princeton Encyclopedia of Classical Sites, Maussollos of Halicarnassus seized the city and fortified it with a circuit wall. At the start of the 3rd century BC, with Persian influence ended, the new city was laid out on a Hippodamian grid and enclosed by walls of more than 6 km, running from the harbour on the shore up into the mountain slopes. The core you see today dates from this period: the agora, bouleuterion, Temple of Athena, theatre and the sanctuary on the lakeshore.</p>
-        <p class="text-slateink leading-relaxed ">Latmos was also a mountain of myth. Ancient sources say that Endymion, the youth loved by the moon goddess Selene, slept his eternal sleep here, and the people of Herakleia claimed his tomb lay in their territory. The city remained an important religious centre in Byzantine times: monasteries were founded on Latmos&#39; islands and slopes, and the castle on the shore stayed in use until the mid-15th century.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">The story of Herakleia is the story of a gulf turning into a lake. Silt carried by the Great Maeander slowly closed the Latmian Gulf, cutting the city&#39;s harbour off from the sea and creating today&#39;s Lake Bafa. The first settlement here was the Archaic and Classical town called Latmos, about 1 km east of the later city. In the Hellenistic period its people moved to a new planned city just to the west.</p>
+        <p class="text-slateink leading-relaxed  ">According to the Princeton Encyclopedia of Classical Sites, Maussollos of Halicarnassus seized the city and fortified it with a circuit wall. At the start of the 3rd century BC, with Persian influence ended, the new city was laid out on a Hippodamian grid and enclosed by walls of more than 6 km, running from the harbour on the shore up into the mountain slopes. The core you see today dates from this period: the agora, bouleuterion, Temple of Athena, theatre and the sanctuary on the lakeshore.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Latmos was also a mountain of myth. Ancient sources say that Endymion, the youth loved by the moon goddess Selene, slept his eternal sleep here, and the people of Herakleia claimed his tomb lay in their territory. The city remained an important religious centre in Byzantine times: monasteries were founded on Latmos&#39; islands and slopes, and the castle on the shore stayed in use until the mid-15th century.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="early" class="filter-btn">Latmos &amp; Classical</button><button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="late" class="filter-btn">Byzantine &amp; after</button><button type="button" data-val="modern" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Archaic–Classical</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The town of Latmos</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Temples &amp; Sanctuaries</button><button type="button" data-val="civic" class="filter-btn">City &amp; Defence</button><button type="button" data-val="necropolis" class="filter-btn">Castle &amp; Tombs</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-athena" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Heraclea_Latmus_Temple_of_Athena.JPG?width=1920" data-cap="Temple of Athena" aria-label="Enlarge photo: Temple of Athena"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Heraclea_Latmus_Temple_of_Athena.JPG?width=800" alt="Temple of Athena" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Endymion&#39;s mountain and its rock paintings</h2>
         <p class="text-stone-300 leading-relaxed">Mount Latmos (Beşparmak), behind Herakleia, was linked in antiquity with the Endymion legend. Pausanias mentions a shrine of Endymion at Herakleia, while Strabo places his tomb a short distance from the city, across a small stream.</p><p class="text-stone-300 leading-relaxed">The mountain is known not only for myth but for a far older past: on Latmos&#39; slopes are rock paintings that the local press describes as around eight thousand years old. Together with the Byzantine monasteries, they make up separate walking routes around the city.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">A city left in a lake</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Lake Bafa was once part of the sea; when Maeander silt closed the gulf, Herakleia&#39;s harbour became a lakeshore.</p>
@@ -401,7 +421,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Sleep of Endymion</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the legend, the young shepherd Endymion was so beautiful that Selene, the goddess of the moon, fell in love with him. She gave him the gift of eternal sleep, so that his beauty would never fade.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Endymion sleeps on the slopes of these mountains. Every night Selene descends from the sky to visit him. Her reflection can be seen on the calm surface of Lake Bafa.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Herakleia was founded in the shadow of this legend. The reflections on the water are still enchanting.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to the legend, the young shepherd Endymion was so beautiful that Selene, the goddess of the moon, fell in love with him. She gave him the gift of eternal sleep, so that his beauty would never fade.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Endymion sleeps on the slopes of these mountains. Every night Selene descends from the sky to visit him. Her reflection can be seen on the calm surface of Lake Bafa.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Herakleia was founded in the shadow of this legend. The reflections on the water are still enchanting.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -412,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of encyclopedia entries, research publications and current excavation news on Herakleia; some are in German or English.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://www.gtp.gr/destinations/herakliaonlatmos" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Encyclopedia</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Herakleia under Latmos</h3>
@@ -517,10 +538,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bafa (Söke–Milas road junction)</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Labranda</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Didim</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas-Bodrum Airport</td><td class="px-5 py-2.5 text-slateink">~65 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Herakleia + Lake Bafa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Walk the agora, the Temple of Athena and the Endymion sanctuary inside the village, then go down to the lakeshore and rest among the boulders by the water.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Herakleia + Labranda</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Herakleia in the morning, then Labranda&#39;s Zeus sanctuary towards Milas in the afternoon. Compare two Carian sanctuaries, one by a lake and one on a mountain slope.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Kapıkırı is reached by turning off the Söke–Milas highway; the last stretch is about half an hour&#39;s drive. Regular public transport is limited, so your own vehicle or a taxi is easier.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is little shade in summer; go early or late in the day and bring water and sturdy walking shoes. Rocks and old stones can be slippery.</p></div>
         </div>
@@ -605,6 +626,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -612,7 +637,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

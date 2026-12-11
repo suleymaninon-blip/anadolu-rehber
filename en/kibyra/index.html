@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Kibyra", "description": "Kibyra in Gölhisar, Burdur: an odeon with a Medusa mosaic, a 10,000-seat stadium, the Kibyratic League's history, opening hours, fees and directions.", "url": "https://anatoliaguides.com/en/kibyra/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kibyra_Odeon_9948.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Burdur", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.09, "longitude": 29.5}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is Kibyra?", "acceptedAnswer": {"@type": "Answer", "text": "In the Gölhisar district of Burdur, on three hills overlooking the Gölhisar plain, a few kilometres north-west of the town centre."}}, {"@type": "Question", "name": "Is there an admission fee, and is MüzeKart valid?", "acceptedAnswer": {"@type": "Answer", "text": "Check turkishmuseums.com for the current price. Under the Ministry's 2027 tariff the foreign-visitor fee at Kibyra is €5 from 1 April 2027, and MüzeKart is valid."}}, {"@type": "Question", "name": "What are the opening hours?", "acceptedAnswer": {"@type": "Answer", "text": "09:00–20:00 from 1 April to 31 October and 08:30–17:30 from 31 October to 1 April; the site is open every day."}}, {"@type": "Question", "name": "Can I see the Medusa mosaic?", "acceptedAnswer": {"@type": "Answer", "text": "The mosaic is usually kept covered and is opened on certain days or periods. It is safest to check with the Burdur Museum or the excavation team's announcements before you go."}}, {"@type": "Question", "name": "Why is Kibyra called the 'city of gladiators'?", "acceptedAnswer": {"@type": "Answer", "text": "Reliefs of gladiatorial combats and animal hunts have been found in the necropolis, and the stadium is thought to have hosted such shows as well as athletic contests."}}, {"@type": "Question", "name": "Is Kibyra a UNESCO World Heritage Site?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet; Kibyra has been on Türkiye's UNESCO World Heritage Tentative List since 2016."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A capital among the mountains</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Kibyra sprawls across three hills on the western slope of the Gölhisar plain, between roughly 950 and 1,350 metres above sea level and separated by deep ravines. The public buildings stand on the central hill, while the cemeteries lie on the two flanking hills. This position placed the city at the crossroads of routes between Lycia, Phrygia, Caria, Lydia and Pisidia.</p>
-        <p class="text-slateink leading-relaxed ">The geographer Strabo reports that the Kibyratai spoke Solymian, Lydian and Pisidian as well as Greek, and that they were known for ironwork, leather and horse-breeding. In the Hellenistic period Kibyra formed a four-city league, the Tetrapolis, with Bubon, Balbura and Oenoanda. The other three cities had one vote each, while Kibyra had two because it could field 30,000 infantry and 2,000 cavalry.</p>
-        <p class="text-slateink leading-relaxed ">Around 83 BC the Roman commander Murena dissolved the Tetrapolis, yet Kibyra remained a large, wealthy city under Rome. According to Pliny it was the centre of a judicial district of 25 cities. Most of the monumental buildings seen today belong to the 2nd and 3rd centuries AD. After an earthquake in 417 the city was never fully repaired, and its last residents moved in the 8th century to Horzum, on the site of present-day Gölhisar.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Kibyra sprawls across three hills on the western slope of the Gölhisar plain, between roughly 950 and 1,350 metres above sea level and separated by deep ravines. The public buildings stand on the central hill, while the cemeteries lie on the two flanking hills. This position placed the city at the crossroads of routes between Lycia, Phrygia, Caria, Lydia and Pisidia.</p>
+        <p class="text-slateink leading-relaxed  ">The geographer Strabo reports that the Kibyratai spoke Solymian, Lydian and Pisidian as well as Greek, and that they were known for ironwork, leather and horse-breeding. In the Hellenistic period Kibyra formed a four-city league, the Tetrapolis, with Bubon, Balbura and Oenoanda. The other three cities had one vote each, while Kibyra had two because it could field 30,000 infantry and 2,000 cavalry.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Around 83 BC the Roman commander Murena dissolved the Tetrapolis, yet Kibyra remained a large, wealthy city under Rome. According to Pliny it was the centre of a judicial district of 25 cities. Most of the monumental buildings seen today belong to the 2nd and 3rd centuries AD. After an earthquake in 417 the city was never fully repaired, and its last residents moved in the 8th century to Horzum, on the site of present-day Gölhisar.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hell" class="filter-btn">Hellenistic Period</button><button type="button" data-val="roman" class="filter-btn">Roman and After</button><button type="button" data-val="research" class="filter-btn">Excavations</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hell" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">2nd century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Kibyra heads the Tetrapolis</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="civic" class="filter-btn">Civic Buildings</button><button type="button" data-val="show" class="filter-btn">Sport &amp; Spectacle</button><button type="button" data-val="necro" class="filter-btn">Necropolis</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-odeon" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Kibyra_Odeon_9948.jpg?width=1920" data-cap="The Odeon (Bouleuterion) and the Medusa Mosaic" aria-label="Enlarge photo: The Odeon (Bouleuterion) and the Medusa Mosaic"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kibyra_Odeon_9948.jpg?width=800" alt="The Odeon (Bouleuterion) and the Medusa Mosaic" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-hamam" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">See the monument →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The council hall where Medusa gazes up</h2>
         <p class="text-stone-300 leading-relaxed">Kibyra&#39;s best-known building is the odeon, built as a council hall and later used as a theatre and law court. Its orchestra floor is covered with white, red, purple and grey marble slabs, with a Medusa head at the centre. The building shows how rich Roman public architecture became even in a mountain city like Kibyra.</p><p class="text-stone-300 leading-relaxed">The mosaic is usually kept covered for protection and can be seen only on certain days or when the excavation team uncovers it. It is therefore worth checking with the Burdur Museum or the excavation team&#39;s announcements before you go.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Opus sectile floor</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">The 9.80 × 5.80 metre orchestra floor was made by cutting and fitting marble slabs of different colours.</p>
@@ -414,7 +434,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Capital of the Kibyratic League</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kibyra was the capital of a league of four cities. The league was so strong that even Rome at first preferred a treaty to a fight.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the tale, the people of Kibyra were descendants of the Lydians and traced their line back to King Croesus, which explains their passion for gold and wealth. Ancient writers do confirm a Lydian origin, but the Croesus ancestry remains a tradition.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The city&#39;s horsemen and warriors were famous too; Strabo writes that Kibyra could field 30,000 infantry and 2,000 cavalry. The stadium of some ten thousand seats and the gladiator reliefs still give the legend of a &#39;city that bred warriors&#39; a concrete backdrop today.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Kibyra was the capital of a league of four cities. The league was so strong that even Rome at first preferred a treaty to a fight.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to the tale, the people of Kibyra were descendants of the Lydians and traced their line back to King Croesus, which explains their passion for gold and wealth. Ancient writers do confirm a Lydian origin, but the Croesus ancestry remains a tradition.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">The city&#39;s horsemen and warriors were famous too; Strabo writes that Kibyra could field 30,000 infantry and 2,000 cavalry. The stadium of some ten thousand seats and the gladiator reliefs still give the legend of a &#39;city that bred warriors&#39; a concrete backdrop today.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       
     </div>
@@ -425,7 +446,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official records, excavation-team articles and the inscription corpus on Kibyra; the summaries are introductory.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/6123/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">World Heritage</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient city of Kibyra</h3>
@@ -530,10 +551,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gölhisar town centre</td><td class="px-5 py-2.5 text-slateink">~4 km</td><td class="px-5 py-2.5 text-slateink">~8 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Burdur</td><td class="px-5 py-2.5 text-slateink">~90 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Denizli</td><td class="px-5 py-2.5 text-slateink">~120 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Fethiye</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~2 hrs</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Airport</td><td class="px-5 py-2.5 text-slateink">~150 km</td><td class="px-5 py-2.5 text-slateink">~2 hrs</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya</td><td class="px-5 py-2.5 text-slateink">~190 km</td><td class="px-5 py-2.5 text-slateink">~2 hrs 45 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kibyra + Burdur Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at Kibyra&#39;s odeon, stadium and agora. Then head to the Burdur Museum to see finds from Kibyra and Sagalassos; the museum&#39;s entrance halls display objects from both cities.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Kibyratis Route</h3><p class="text-sm text-slateink mt-2 leading-relaxed">After Kibyra, continue towards Fethiye to reach Tetrapolis cities such as Balbura and Oenoanda. Research the roads and sites beforehand.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Buses and minibuses reach Gölhisar from Denizli, Fethiye and Burdur; to get to the site itself, your own car or a taxi from Gölhisar is the most practical option.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Because of the altitude, summer evenings are cool and winters are cold with a good chance of snow. The Medusa mosaic is usually covered; if you want to see it, check with the Burdur Museum or the excavation team&#39;s announcements beforehand.</p></div>
         </div>
@@ -618,6 +639,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -625,7 +650,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

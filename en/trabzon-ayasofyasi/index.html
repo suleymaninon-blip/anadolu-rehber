@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Hagia Sophia of Trabzon", "description": "Hagia Sophia of Trabzon: a 13th-century church of the Empire of Trebizond with narthex frescoes, relief portals and a bell tower, now a mosque. Visitor guide.", "url": "https://anatoliaguides.com/en/trabzon-ayasofyasi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia_Sophia_Trabzon.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Trabzon", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.0028, "longitude": 39.7197}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Hagia Sophia of Trabzon a museum or a mosque today?", "acceptedAnswer": {"@type": "Answer", "text": "It has been used as a mosque since 2013. Some parts, such as the narthex, can still be visited like a museum; rules apply to entering the main space around prayer times."}}, {"@type": "Question", "name": "Is there an entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "It does not appear on the Ministry's museum ticket lists and is open to visitors as a mosque. As no official information on ticketing was found, check the Turkish Museums website or local announcements before you go."}}, {"@type": "Question", "name": "Can the frescoes be seen?", "acceptedAnswer": {"@type": "Answer", "text": "The narthex frescoes are open to visitors. Those in the main space may be covered depending on the worship schedule; in 2020 a system that covers them automatically at prayer time was announced."}}, {"@type": "Question", "name": "Who built Hagia Sophia, and when?", "acceptedAnswer": {"@type": "Answer", "text": "According to tradition it was built under the Emperor of Trebizond Manuel I Komnenos. Semavi Eyice places the date between 1245 and 1255 on the basis of the plan and dome."}}, {"@type": "Question", "name": "Can you climb the bell tower?", "acceptedAnswer": {"@type": "Answer", "text": "No, the tower is not open to visitors. It can be seen from outside as a separate building west of the church."}}, {"@type": "Question", "name": "How much time should I allow?", "acceptedAnswer": {"@type": "Answer", "text": "The building is small; half an hour to an hour is enough to see the narthex, the exterior reliefs and the bell tower."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CHURCH</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Holy Wisdom on the Black Sea</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Hagia Sophia, in Greek the Holy Wisdom, is a name shared by many Byzantine churches. According to tradition, the Trabzon building was built under the Emperor of Trebizond Manuel I Komnenos (1238–1263). Semavi Eyice, judging from the plan and dome, dates it between 1245 and 1255 and notes that it was originally a monastery church. It has a cross-in-square plan with four columns, and a central dome rising on a tall drum.</p>
-        <p class="text-slateink leading-relaxed ">What sets the building apart is its mixed style. Its reliefs are linked with Caucasian art, and the muqarnas cushions and niches in the porches with Anatolian Seljuk art, while the plan and frescoes belong to the Byzantine tradition. Eyice calls it a composite work of Byzantine, Caucasian and Seljuk arts.</p>
-        <p class="text-slateink leading-relaxed ">After Trabzon was conquered in 1461, the church stayed for a while in Greek hands; the date of its conversion into a mosque is disputed, and most scholars favour 1583. The frescoes were whitewashed and the building was at times used as a store and for military purposes. Between 1958 and 1964 the frescoes were uncovered through work by the University of Edinburgh and the General Directorate of Foundations; the building became a museum in 1964 and was reopened for worship as a mosque in 2013.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Hagia Sophia, in Greek the Holy Wisdom, is a name shared by many Byzantine churches. According to tradition, the Trabzon building was built under the Emperor of Trebizond Manuel I Komnenos (1238–1263). Semavi Eyice, judging from the plan and dome, dates it between 1245 and 1255 and notes that it was originally a monastery church. It has a cross-in-square plan with four columns, and a central dome rising on a tall drum.</p>
+        <p class="text-slateink leading-relaxed  ">What sets the building apart is its mixed style. Its reliefs are linked with Caucasian art, and the muqarnas cushions and niches in the porches with Anatolian Seljuk art, while the plan and frescoes belong to the Byzantine tradition. Eyice calls it a composite work of Byzantine, Caucasian and Seljuk arts.</p>
+        <p class="text-slateink leading-relaxed  m-ek">After Trabzon was conquered in 1461, the church stayed for a while in Greek hands; the date of its conversion into a mosque is disputed, and most scholars favour 1583. The frescoes were whitewashed and the building was at times used as a store and for military purposes. Between 1958 and 1964 the frescoes were uncovered through work by the University of Edinburgh and the General Directorate of Foundations; the building became a museum in 1964 and was reopened for worship as a mosque in 2013.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -159,7 +177,7 @@
           <button type="button" data-val="trebizond" class="filter-btn">Empire of Trebizond</button><button type="button" data-val="ottoman" class="filter-btn">Ottoman Period</button><button type="button" data-val="modern" class="filter-btn">Republic &amp; Today</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="trebizond" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1245–1255 (estimate)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Construction</h3>
@@ -212,7 +230,7 @@
         <button type="button" data-val="building" class="filter-btn">The Building</button><button type="button" data-val="art" class="filter-btn">Decoration &amp; Painting</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-mekan" data-group="building" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -292,7 +310,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">A wall where three artistic traditions meet</h2>
         <p class="text-stone-300 leading-relaxed">What sets the Hagia Sophia of Trabzon apart from its namesakes is that it reflects the cultural crossroads at the eastern end of the Black Sea. The imperial capital of Trebizond neighboured the Byzantine world, the Caucasus and the Anatolian Seljuks alike.</p><p class="text-stone-300 leading-relaxed">The reliefs on the exterior are linked with the Caucasian tradition, the muqarnas niches and cushions in the porches with the Seljuk tradition, and the plan and painting programme with the Byzantine tradition. The University of Edinburgh&#39;s work in the 1960s documented this mixed character in detail.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Caucasian influence</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Reliefs on the exterior carry traces of the Caucasian artistic tradition to the east of Trabzon.</p>
@@ -312,11 +330,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The Sorrowful Frescoes</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">No one knows the name of the master who painted the frescoes of Hagia Sophia in Trabzon. But there is a faint sorrow in every face.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to one legend, the master&#39;s son died during construction. The father poured his grief into the frescoes and gave every figure the eyes of his son.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">In the Ottoman period the frescoes were covered with whitewash. Centuries later, when the whitewash was scraped away, the faces appeared again, as if they had never gone.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">No one knows the name of the master who painted the frescoes of Hagia Sophia in Trabzon. But there is a faint sorrow in every face.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">According to one legend, the master&#39;s son died during construction. The father poured his grief into the frescoes and gave every figure the eyes of his son.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">In the Ottoman period the frescoes were covered with whitewash. Centuries later, when the whitewash was scraped away, the faces appeared again, as if they had never gone.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Manuel I Komnenos</h3>
@@ -333,7 +352,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of encyclopaedia entries, excavation and restoration publications and recent news on the Hagia Sophia of Trabzon.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://islamansiklopedisi.org.tr/ayasofya-camii--trabzon" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Encyclopaedia</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ayasofya Camii (Trabzon)</h3>
@@ -444,10 +463,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Atatürk Square</td><td class="px-5 py-2.5 text-slateink">~3.3 km</td><td class="px-5 py-2.5 text-slateink">~10 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Trabzon Airport</td><td class="px-5 py-2.5 text-slateink">~8 km</td><td class="px-5 py-2.5 text-slateink">~20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sumela Monastery</td><td class="px-5 py-2.5 text-slateink">~50 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Uzungöl</td><td class="px-5 py-2.5 text-slateink">~100 km</td><td class="px-5 py-2.5 text-slateink">~2 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Rize</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 15 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Hagia Sophia + Trabzon city</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Visit Hagia Sophia in the morning and walk along the coast to Atatürk Square. In the afternoon add the Trabzon Museum (Kostaki Mansion) and the Boztepe viewpoint.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Hagia Sophia + Sumela</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Give the first half of the day to Sumela Monastery and return to Hagia Sophia in the afternoon. End the evening on the coast with Black Sea fish.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Dolmuş minibuses heading for Fatih from the city centre and taxis reach the building; on foot from the centre it takes about half an hour.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Follow mosque etiquette: cover your shoulders and knees, remove your shoes and do not disturb people at prayer. For the narthex frescoes, pick the midday hours when natural light is good.</p></div>
         </div>
@@ -532,6 +551,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -539,7 +562,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Harran", "description": "Şanlıurfa Harran: Emevi başkenti, Sin kültünün kenti, Ulu Cami, kale ve konik kubbeli evleriyle binlerce yıllık tarih; güncel saatler ve ulaşım rehberi.", "url": "https://anatoliaguides.com/harran/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_city_of_Harran_Ruins_-_Sanliurfa.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Şanlıurfa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.8614, "longitude": 39.0267}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Harran Ören Yeri giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Türkiye Müzeleri sayfasında tüm bilet kategorileri ücretsiz görünüyor; ancak bazı kaynaklar ana alan için küçük bir ücret alındığını yazıyor. Güncel durumu resmî sayfadan ya da kapıdan teyit edin. Kümbet evlerin bir bölümü özel işletme olduğundan içeri girişte sembolik ücret isteyebilir."}}, {"@type": "Question", "name": "Harran'da neler görülür?", "acceptedAnswer": {"@type": "Answer", "text": "Başlıca duraklar Ulu Cami kalıntıları, Harran Kalesi, surlar ve ilçe merkezindeki konik kubbeli kümbet evlerdir. Ayrıca kazı alanında saray ve diğer yapıların temelleri ziyaret edilebilir."}}, {"@type": "Question", "name": "Harran gerçekten dünyanın ilk üniversitesine mi ev sahipliği yaptı?", "acceptedAnswer": {"@type": "Answer", "text": "Ulu Cami çevresindeki kalıntılar halk arasında ilk İslam üniversitesi olarak anılır, ancak bu popüler bir ifadedir. Harran'ın gerçekten önemli bir bilim ve çeviri geleneği vardı; kalıntıların bir üniversite binası olduğuna dair kesin bir kanıt yoktur."}}, {"@type": "Question", "name": "Göbeklitepe ile aynı gün gezilebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. İkisi arasında yaklaşık bir saat vardır; sabah Göbeklitepe, öğleden sonra Harran şeklinde planlanabilir. Yazın sıcaktan kaçınmak için Harran'ı akşamüstüne bırakmak iyi olur."}}, {"@type": "Question", "name": "Harran'ı gezmek için en iyi zaman ne zaman?", "acceptedAnswer": {"@type": "Answer", "text": "İlkbahar ve sonbahar en rahat dönemlerdir. Yaz aylarında sıcaklık 40 dereceyi aşabilir; bu mevsimde sabah erken ya da akşamüstü gezmek daha uygundur."}}, {"@type": "Question", "name": "Harran'daki kümbet evler neden kubbeli?", "acceptedAnswer": {"@type": "Answer", "text": "Yerel anlatılara göre ağaç bulunmayan bir ovada kubbe, çatı için pratik bir çözümdü. Kalın duvarlar ve konik form içeriyi yazın serin, kışın ılık tutar."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Yolların kesiştiği yerde bir kent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Harran adının eski Mezopotamya dilinde &#34;yolların kesiştiği yer&#34; gibi bir anlama geldiği düşünülür; kent gerçekten de Fırat ile Dicle arasındaki ticaret yollarının kavşağındadır. Buluntular MÖ 6000&#39;e kadar uzanır, Harran adı ise MÖ 2000&#39;lerin başındaki Kültepe ve Mari tabletlerinde geçer. Kent çok erken dönemde ay tanrısı Sin&#39;in kutsal merkezi olarak ün kazandı ve bu kült Orta Çağ&#39;a kadar yaşadı.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 609&#39;da son Asur kralı II. Aššur-uballit kenti başkent yaptı; sonraki yüzyıllarda Babil, Pers, Helenistik ve Roma dünyasının sınır kenti oldu. MÖ 53&#39;te Roma ordusu, Carrhae adıyla anılan bu kentin yakınında Partlara yenildi. İslam fethinden sonra Emevi halifesi II. Mervan 744-750 arasında Harran&#39;ı başkent yaptı; kentte Ulu Cami ve bir saray yaptırdı.</p>
-        <p class="text-slateink leading-relaxed ">Orta Çağ&#39;da kent bir bilim ve çeviri merkezine dönüştü. Ardından Eyyubi döneminde yeniden parladı; ancak 13. yüzyılda Moğol ve Memlük savaşları kenti yıktı ve halkın çoğu çevre kentlere göç etti. 16. yüzyılda yapılan bir Osmanlı sayımında Harran küçük bir köy olarak kayda geçti.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Harran adının eski Mezopotamya dilinde &#34;yolların kesiştiği yer&#34; gibi bir anlama geldiği düşünülür; kent gerçekten de Fırat ile Dicle arasındaki ticaret yollarının kavşağındadır. Buluntular MÖ 6000&#39;e kadar uzanır, Harran adı ise MÖ 2000&#39;lerin başındaki Kültepe ve Mari tabletlerinde geçer. Kent çok erken dönemde ay tanrısı Sin&#39;in kutsal merkezi olarak ün kazandı ve bu kült Orta Çağ&#39;a kadar yaşadı.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 609&#39;da son Asur kralı II. Aššur-uballit kenti başkent yaptı; sonraki yüzyıllarda Babil, Pers, Helenistik ve Roma dünyasının sınır kenti oldu. MÖ 53&#39;te Roma ordusu, Carrhae adıyla anılan bu kentin yakınında Partlara yenildi. İslam fethinden sonra Emevi halifesi II. Mervan 744-750 arasında Harran&#39;ı başkent yaptı; kentte Ulu Cami ve bir saray yaptırdı.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Orta Çağ&#39;da kent bir bilim ve çeviri merkezine dönüştü. Ardından Eyyubi döneminde yeniden parladı; ancak 13. yüzyılda Moğol ve Memlük savaşları kenti yıktı ve halkın çoğu çevre kentlere göç etti. 16. yüzyılda yapılan bir Osmanlı sayımında Harran küçük bir köy olarak kayda geçti.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="ancient" class="filter-btn">Mezopotamya Çağı</button><button type="button" data-val="classical" class="filter-btn">Roma ve İslam</button><button type="button" data-val="later" class="filter-btn">Orta Çağ ve Sonrası</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ ~6000</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">İlk yerleşim izleri</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Kutsal ve Bilim Mirası</button><button type="button" data-val="defense" class="filter-btn">Savunma</button><button type="button" data-val="living" class="filter-btn">Yaşayan Mimari</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ulu-cami" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Great_Mosque_190.jpg?width=1920" data-cap="Harran Ulu Camii" aria-label="Fotoğrafı büyüt: Harran Ulu Camii"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Great_Mosque_190.jpg?width=800" alt="Harran Ulu Camii" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Ay tanrısından çeviri odalarına</h2>
         <p class="text-stone-300 leading-relaxed">Harran&#39;ın kimliği iki ayrı çağ arasında belirgin bir çizgiyle bölünür: Sin kültünün kenti ve İslam çağının çeviri merkezi. Orta Çağ kaynakları, kentin Sabii adıyla anılan topluluğunun, ay tanrısı Sin&#39;e ve gök cisimlerine dayanan bir inancı sürdürdüğünü anlatır. 830&#39;da Halife el-Me&#39;mun döneminde baskı altında kalan Harranlıların kendilerini Sabii ilan ettiği aktarılır.</p><p class="text-stone-300 leading-relaxed">Bu topluluktan yetişen bilginler, Yunanca ve Süryanice metinlerin Arapça&#39;ya aktarılmasında ve gökbilim, matematik ile tıbbın gelişiminde pay sahibi oldu. Harran kalıntıları bu yüzden, taşların yanında bir bilgi geleneğinin de mekânı olarak anılır.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Sin kültü</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Ay tanrısı Sin&#39;in Harran&#39;daki tapınağı Mezopotamya krallarının onardığı bir kutsal merkezdi; bu inanç Orta Çağ&#39;a kadar sürdü.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">İbrahim&#39;in Yurdu</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Tevrat&#39;a göre İbrahim&#39;in babası Terah, ailesini Ur&#39;dan alıp Kenan&#39;a gitmek üzere yola çıktı ve Harran&#39;da yerleşti. İbrahim yetmiş beş yaşındayken Tanrı&#39;nın çağrısıyla buradan Kenan&#39;a göç etti. Kuran&#39;da Harran adı geçmez; ancak İslam geleneği İbrahim&#39;i Urfa ve Harran bölgesiyle ilişkilendirir ve putperest düzene karşı çıkışını bu coğrafyaya yerleştirir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Harran&#39;ın konik kubbeli evleri bugün hâlâ ayaktadır. Bu sivri kubbeler yazın serinletici, kışın ısı tutucudur; yüzyılların bilgisini taşıyan bir mimari geleneğin ürünüdür.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Harran aynı zamanda ünlü bir okula ev sahipliği yaptı. 9. yüzyılda Harran Okulu&#39;nun bilginleri Yunanca ve Süryanice eserleri Arapça&#39;ya çevirdi; bu çeviri hareketi, antik felsefe ve bilimin sonraki dünyalara ulaşmasında önemli bir halka oldu.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Tevrat&#39;a göre İbrahim&#39;in babası Terah, ailesini Ur&#39;dan alıp Kenan&#39;a gitmek üzere yola çıktı ve Harran&#39;da yerleşti. İbrahim yetmiş beş yaşındayken Tanrı&#39;nın çağrısıyla buradan Kenan&#39;a göç etti. Kuran&#39;da Harran adı geçmez; ancak İslam geleneği İbrahim&#39;i Urfa ve Harran bölgesiyle ilişkilendirir ve putperest düzene karşı çıkışını bu coğrafyaya yerleştirir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Harran&#39;ın konik kubbeli evleri bugün hâlâ ayaktadır. Bu sivri kubbeler yazın serinletici, kışın ısı tutucudur; yüzyılların bilgisini taşıyan bir mimari geleneğin ürünüdür.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Harran aynı zamanda ünlü bir okula ev sahipliği yaptı. 9. yüzyılda Harran Okulu&#39;nun bilginleri Yunanca ve Süryanice eserleri Arapça&#39;ya çevirdi; bu çeviri hareketi, antik felsefe ve bilimin sonraki dünyalara ulaşmasında önemli bir halka oldu.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Hz. İbrahim</h3>
@@ -422,7 +443,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Harran&#39;ın tarihine, mimarisine ve bilim mirasına dair resmî kayıtlar ile akademik yayınlardan bir seçki.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/1160689" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Tarih</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ortaçağ&#39;da Harran</h3>
@@ -533,10 +554,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa şehir merkezi</td><td class="px-5 py-2.5 text-slateink">~44 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa GAP Havalimanı</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Göbeklitepe</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Birecik</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1,5 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gaziantep</td><td class="px-5 py-2.5 text-slateink">~200 km</td><td class="px-5 py-2.5 text-slateink">~2,5 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Göbeklitepe + Harran</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Göbeklitepe&#39;yi gezin, öğleden sonra Harran&#39;a geçin. Ulu Cami ve kaleyi gördükten sonra kümbet evlerde bir çay molası verin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Harran + Şanlıurfa tarihi merkezi</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Harran&#39;ı serinlikte gezin, öğleden sonra Şanlıurfa&#39;ya dönüp Balıklıgöl çevresini ve çarşıyı dolaşın. Akşam şehrin sofra kültürüyle günü tamamlayın.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Şanlıurfa şehir merkezinden Harran&#39;a düzenli minibüs seferleri vardır; gidiş-dönüş için dönüş saatini önceden öğrenin. Özel araç ya da taksi ile ören yeri, kümbet evler ve çevredeki diğer duraklar daha rahat gezilir.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında sıcaklık çok yükselir; sabah erken ya da akşamüstü ziyaret edin, şapka ve su alın. Kümbet evler yaşayan bir yerleşimdir; özel mülklere ve sakinlerin mahremiyetine saygı gösterin.</p></div>
         </div>
@@ -621,6 +642,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -628,7 +653,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Stratonikeia", "description": "Stratonikeia rehberi: Yatağan'da gladyatörler ve ölümsüz aşkların kenti; gymnasion, bouleuterion, yaşayan Eskihisar köyü, giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/stratonikeia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stratonicea_Gymnasium_Elaeothesium_in_2015_4052.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Muğla", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.33, "longitude": 28.06}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Stratonikeia nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Muğla'nın Yatağan ilçesine bağlı Eskihisar köyündedir. Yatağan merkezinin yaklaşık 6–7 km batısında, Yatağan–Milas karayolu üzerinde; Milas'a yaklaşık 30, Muğla'ya yaklaşık 49 km uzaklıktadır."}}, {"@type": "Question", "name": "Giriş ücreti ve ziyaret saatleri nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın turkishmuseums.com sayfasında T.C. vatandaşı yetişkinler için 200 TL, yabancı yetişkinler için 3 € yazar. Yaz döneminde 08.30–20.00, kış döneminde 08.30–18.30 arası açıktır; ücret ve saatler değişebileceği için ziyaretten önce resmî siteyi kontrol edin."}}, {"@type": "Question", "name": "Stratonikeia neden 'gladyatörler ve ölümsüz aşkların kenti' deniyor?", "acceptedAnswer": {"@type": "Answer", "text": "Kente adını veren Kraliçe Stratonike'nin Seleukos ve oğlu Antiokhos arasındaki hikâyesi antik dünyanın en çok anlatılan aşk öykülerinden biridir. Gladyatörlere ilişkin çok sayıda yazıt ve mezar steli de bulunduğu için kent bu iki unsurla anılır."}}, {"@type": "Question", "name": "Ören yerinin içinde hâlâ yaşayan var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Eskihisar halkının çoğu 1950'lerin sonundan itibaren yakındaki yeni yerleşime taşındı; eski köyde yalnızca birkaç aile kaldı. Köy kahvesi, cami ve evler ören yerinin güzergâhında ziyaretçilere açıktır."}}, {"@type": "Question", "name": "Stratonikeia UNESCO Dünya Mirası Listesi'nde mi?", "acceptedAnswer": {"@type": "Answer", "text": "Henüz değil. Alan 2015'te Türkiye tarafından UNESCO Dünya Mirası Geçici Listesi'ne önerildi; kalıcı listeye girmek için ayrı bir aday gösterme süreci gerekir."}}, {"@type": "Question", "name": "Stratonikeia ile Lagina'yı aynı günde gezmek mümkün mü?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Lagina, Stratonikeia'nın kuzeyindeki Hekate kutsal alanıdır ve antik çağda kutsal bir yolla kente bağlıydı. İkisinin biletleri ve saatleri ayrı olduğu için resmî siteden kontrol edin."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Antik kentin üzerinde süren yaşam</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Stratonikeia, Muğla&#39;nın Yatağan ilçesindeki Eskihisar köyünün tam içinde, Kadıkule Tepesi&#39;nin eteğinde yer alır. Ören yerini tanıtan Bakanlık sayfası alanın Tunç Çağı&#39;ndan beri yerleşim gördüğünü söyler; kent adını ise Hellenistik dönemde, MÖ 3. yüzyılda, Seleukos kralı I. Antiokhos&#39;un eşi Stratonike&#39;den aldı.</p>
-        <p class="text-slateink leading-relaxed ">Karya&#39;nın iç kesiminde kurulan kent Hellenistik ve Roma dönemlerinde hızla büyüdü; kazı başkanı Bilal Söğüt, en parlak çağında nüfusun 70 binin üzerine çıktığını belirtiyor. Çevredeki iki kırsal kutsal alan, Lagina&#39;daki Hekate ve Panamara&#39;daki Zeus tapınakları kentin toprağına katıldı ve Stratonikeialılar her yıl törenle bu alanlara yürüdü. Karyalıların ortak toplantı merkezi olan Zeus Khrysaoreus Tapınağı da yakınlarda aranır, ancak yeri henüz kesin olarak bulunamamıştır.</p>
-        <p class="text-slateink leading-relaxed ">Roma döneminden sonra da kent terk edilmedi: Bizans kilisesi, 15. yüzyıla tarihlenen Türk hamamı, 1876&#39;da yeniden yapılan Şaban Ağa Camii ve köy evleri aynı sokaklarda yan yana durur. Eskihisar halkının büyük bölümü 1950&#39;lerin sonundaki depremin ardından ve yakındaki linyit ocağına yer açmak için batıdaki yeni yerleşime taşındı; eski köyde yalnızca birkaç aile kaldı.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Stratonikeia, Muğla&#39;nın Yatağan ilçesindeki Eskihisar köyünün tam içinde, Kadıkule Tepesi&#39;nin eteğinde yer alır. Ören yerini tanıtan Bakanlık sayfası alanın Tunç Çağı&#39;ndan beri yerleşim gördüğünü söyler; kent adını ise Hellenistik dönemde, MÖ 3. yüzyılda, Seleukos kralı I. Antiokhos&#39;un eşi Stratonike&#39;den aldı.</p>
+        <p class="text-slateink leading-relaxed  ">Karya&#39;nın iç kesiminde kurulan kent Hellenistik ve Roma dönemlerinde hızla büyüdü; kazı başkanı Bilal Söğüt, en parlak çağında nüfusun 70 binin üzerine çıktığını belirtiyor. Çevredeki iki kırsal kutsal alan, Lagina&#39;daki Hekate ve Panamara&#39;daki Zeus tapınakları kentin toprağına katıldı ve Stratonikeialılar her yıl törenle bu alanlara yürüdü. Karyalıların ortak toplantı merkezi olan Zeus Khrysaoreus Tapınağı da yakınlarda aranır, ancak yeri henüz kesin olarak bulunamamıştır.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Roma döneminden sonra da kent terk edilmedi: Bizans kilisesi, 15. yüzyıla tarihlenen Türk hamamı, 1876&#39;da yeniden yapılan Şaban Ağa Camii ve köy evleri aynı sokaklarda yan yana durur. Eskihisar halkının büyük bölümü 1950&#39;lerin sonundaki depremin ardından ve yakındaki linyit ocağına yer açmak için batıdaki yeni yerleşime taşındı; eski köyde yalnızca birkaç aile kaldı.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button><button type="button" data-val="turkish" class="filter-btn">Türk Dönemi</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 3. yüzyıl</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Stratonike&#39;nin adını taşıyan kent</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kamusal Yapılar</button><button type="button" data-val="sacred" class="filter-btn">Kutsal Yol</button><button type="button" data-val="later" class="filter-btn">Sonraki Dönemler</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-gymnasion" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-gymnasion" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Antik, Osmanlı ve Cumhuriyet bir arada</h2>
         <p class="text-stone-300 leading-relaxed">Stratonikeia&#39;yı benzerlerinden ayıran şey, kalıntıların yanında kentin sonraki yaşamının da korunmuş olmasıdır. Taş döşeli Osmanlı sokaklarında yürürken bir yanda antik sütun başlıkları, öbür yanda köy kahvesi ve cami görürsünüz. Kazı ekibi çalışmalarında dönemleri birbirinden ayırmaz; ortaya çıkan buluntuların yaklaşık üçte biri Türk dönemine aittir.</p><p class="text-stone-300 leading-relaxed">Bu bütünlük, Anadolu&#39;da şehirlerin nasıl katman katman yaşadığını anlamak için nadir bir fırsat sunar. Yaz akşamlarında düzenlenen etkinlikler ve restore edilen giriş yapılarında geleneksel mesleklerin canlandırılması, ören yerini bir müzeden çok yaşayan bir mahalleye benzetiyor.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Üç kutsal merkez</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Kentin toprağı Lagina&#39;daki Hekate ve Panamara&#39;daki Zeus kutsal alanlarını kapsıyordu; Karyalıların ortak merkezi Zeus Khrysaoreus&#39;un tapınağı yakınlarda aranıyor.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Aşkın Bedeli: Stratonike&#39;nin Hikâyesi</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Kentin adı, Seleukos kralı I. Antiokhos&#39;un eşi Stratonike&#39;den gelir. Antik yazarların anlattığına göre Stratonike önce Antiokhos&#39;un babası Seleukos&#39;un eşiydi. Genç Antiokhos, üvey annesine duyduğu aşkı kimseye söyleyemedi ve gün geçtikçe hastalıktan eriyip gitti.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Hekim, prensin derdinin Stratonike&#39;yi görünce hızlanan nabzından anladı. Seleukos oğlunun yaşaması için karısını ona vermeye razı oldu ve Antiokhos&#39;u hem tahtın ortağı hem de Stratonike&#39;nin eşi yaptı. Bu hikâye antik dünyanın en çok anlatılan saray öykülerinden biri oldu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Ölümsüz aşk anlatısı kentin kimliğine öylesine işledi ki Stratonikeia bugün hâlâ ‘gladyatörler ve ölümsüz aşkların kenti’ diye anılıyor.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Kentin adı, Seleukos kralı I. Antiokhos&#39;un eşi Stratonike&#39;den gelir. Antik yazarların anlattığına göre Stratonike önce Antiokhos&#39;un babası Seleukos&#39;un eşiydi. Genç Antiokhos, üvey annesine duyduğu aşkı kimseye söyleyemedi ve gün geçtikçe hastalıktan eriyip gitti.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Hekim, prensin derdinin Stratonike&#39;yi görünce hızlanan nabzından anladı. Seleukos oğlunun yaşaması için karısını ona vermeye razı oldu ve Antiokhos&#39;u hem tahtın ortağı hem de Stratonike&#39;nin eşi yaptı. Bu hikâye antik dünyanın en çok anlatılan saray öykülerinden biri oldu.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Ölümsüz aşk anlatısı kentin kimliğine öylesine işledi ki Stratonikeia bugün hâlâ ‘gladyatörler ve ölümsüz aşkların kenti’ diye anılıyor.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Kraliçe Stratonike</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Stratonikeia üzerine UNESCO belgesi, kazı başkanının makaleleri ve Bakanlığın ziyaretçi sayfasından bir seçki.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/fr/listesindicatives/6041" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dünya Mirası</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ancient City of Stratonikeia</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Yatağan merkezi</td><td class="px-5 py-2.5 text-slateink">~7 km</td><td class="px-5 py-2.5 text-slateink">~10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Muğla merkezi</td><td class="px-5 py-2.5 text-slateink">~49 km</td><td class="px-5 py-2.5 text-slateink">~50 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bodrum</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 10 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Milas–Bodrum Havalimanı</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dalaman Havalimanı</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 30 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Stratonikeia + Lagina</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Eskihisar&#39;da gymnasion, bouleuterion ve köyü gezip köy kahvesinde mola verin. Öğleden sonra antik çağda kutsal yolla bağlı olan Hekate&#39;nin Lagina&#39;daki kutsal alanına geçin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Stratonikeia + Milas</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabahı Stratonikeia&#39;da geçirin, öğleden sonra Milas&#39;a inin. Milas Müzesi&#39;nde gladyatör mezar stellerinden örnekler görülür; Euromos da aynı bölgede yer alır.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Muğla, Milas ve Bodrum&#39;dan Yatağan&#39;a otobüs ve minibüs seferleri vardır; Yatağan&#39;dan Eskihisar&#39;a taksiyle ya da kendi aracınızla geçilir. En rahat seçenek kiralık araçtır; güncel seferleri yerel firmalardan öğrenin.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz sıcağında gölge azdır; sabah erken ya da akşamüstü gezin, yanınıza su ve şapka alın. Kazılar sürdüğü için bazı bölümler geçici olarak kapalı olabilir; güzergâh tabelalarını izleyin.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

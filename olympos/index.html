@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Olympos", "description": "Olympos antik kenti rehberi: Likya Birliği'nin üç oylu kenti, korsan Zeniketes, nekropolis, Bizans kiliseleri, Yanartaş, giriş ücreti, saatler ve ulaşım.", "url": "https://anatoliaguides.com/olympos/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympos_Gesamtansicht.JPG?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Antalya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.39, "longitude": 30.47}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Olympos antik kenti nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Antalya'nın Kumluca ilçesinde, Çıralı'nın hemen yanında Beydağları Sahil Milli Parkı içindedir. Antalya şehir merkezine yaklaşık 82 km uzaktadır."}}, {"@type": "Question", "name": "Olympos giriş ücreti ne kadar?", "acceptedAnswer": {"@type": "Answer", "text": "Bakanlığın müze portalına göre T.C. vatandaşı yetişkinler için 200 TL, yabancı yetişkinler için 10 €'dur. Çocuk, yaşlı ve öğrenci muafiyetleri vardır; güncel bilgi için resmî siteye bakın."}}, {"@type": "Question", "name": "Olympos'u gezmek ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "Kalıntılar için 2–3 saat yeterlidir. Plajı ve Yanartaş'ı eklemek isterseniz bütün günü ayırın."}}, {"@type": "Question", "name": "Olympos'ta yüzülebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Ören yeri plajın hemen yanındadır; Olympos ve Çıralı plajları aynı kıyı şeridini paylaşır. Kıyı ayrıca caretta caretta kaplumbağalarının yumurtlama alanı olduğundan kurallara uyun."}}, {"@type": "Question", "name": "Yanartaş Olympos'a yakın mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Yanartaş, Olympos'un birkaç kilometre kuzeybatısındaki dağ yamacındadır ve genellikle akşamları ziyaret edilir. Ayrı bir giriş koşulu olabileceğinden gitmeden öğrenin."}}, {"@type": "Question", "name": "Olympos neden önemliydi?", "acceptedAnswer": {"@type": "Answer", "text": "Likya Birliği'nde üç oy hakkı olan altı büyük kentten biriydi. Ayrıca korsan Zeniketes'in üssü olması, Roma dönemi anıt mezarları ve Bizans döneminin piskoposluk merkezi olmasıyla öne çıkar."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Üç oylu Likya kenti</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Olympos&#39;un tam kuruluş tarihi bilinmiyor; kalıntıları Helenistik, Roma ve Doğu Roma (Bizans) dönemlerine ait. Kentin adı, bölgedeki Olympos Dağı&#39;ndan (bugünkü Tahtalı Dağı) gelir. Bakanlık kayıtlarına göre kent MÖ 167–168 tarihli Likya Birliği sikkelerinde görünür ve Birlik meclisinde üç oya sahipti. Kentin konumu da araştırmacıları meşgul eder: Mustafa Adak gibi bazı araştırmacılar ilk Olympos&#39;un bugünkü Musa Dağı&#39;nda olduğunu savunur.</p>
-        <p class="text-slateink leading-relaxed ">MÖ 1. yüzyılda kent, korsan lider Zeniketes&#39;in denetimine girdi ve Likya Birliği&#39;nden koptu. Roma komutanı Publius Servilius Isauricus&#39;un seferiyle (kaynaklarda MÖ 78 civarı) Zeniketes&#39;in kalesi kuşatıldı; Strabon&#39;a göre Zeniketes yenilgiyi kabul etmek yerine kendini ve ailesini yaktı. Cicero kenti bu sırada zengin ve süslü olarak anar. Likya MS 43&#39;te Roma eyaleti olunca Olympos yeniden toparlandı; Hadrianus 130 dolayında bölgeyi ziyaret etti.</p>
-        <p class="text-slateink leading-relaxed ">Erken Hristiyanlık döneminde Olympos Myra&#39;ya bağlı bir piskoposluk merkeziydi; piskopos Methodios 3. yüzyılın sonu ile 4. yüzyıl başında yaşadı. Kent 5. ve 6. yüzyıllarda en parlak dönemini yaşadı, çok sayıda kilise ve zeminleri mozaik kaplı bazilika yapıldı. Sonrasında yerleşim zayıfladı, Ortaçağ&#39;da kıyıyı Venedikli ve Cenevizli tüccarlar kullandı. Bugün kalıntıları Beydağları Sahil Milli Parkı&#39;nın ormanı içinde, bitkilerle iç içe duruyor.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Olympos&#39;un tam kuruluş tarihi bilinmiyor; kalıntıları Helenistik, Roma ve Doğu Roma (Bizans) dönemlerine ait. Kentin adı, bölgedeki Olympos Dağı&#39;ndan (bugünkü Tahtalı Dağı) gelir. Bakanlık kayıtlarına göre kent MÖ 167–168 tarihli Likya Birliği sikkelerinde görünür ve Birlik meclisinde üç oya sahipti. Kentin konumu da araştırmacıları meşgul eder: Mustafa Adak gibi bazı araştırmacılar ilk Olympos&#39;un bugünkü Musa Dağı&#39;nda olduğunu savunur.</p>
+        <p class="text-slateink leading-relaxed  ">MÖ 1. yüzyılda kent, korsan lider Zeniketes&#39;in denetimine girdi ve Likya Birliği&#39;nden koptu. Roma komutanı Publius Servilius Isauricus&#39;un seferiyle (kaynaklarda MÖ 78 civarı) Zeniketes&#39;in kalesi kuşatıldı; Strabon&#39;a göre Zeniketes yenilgiyi kabul etmek yerine kendini ve ailesini yaktı. Cicero kenti bu sırada zengin ve süslü olarak anar. Likya MS 43&#39;te Roma eyaleti olunca Olympos yeniden toparlandı; Hadrianus 130 dolayında bölgeyi ziyaret etti.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Erken Hristiyanlık döneminde Olympos Myra&#39;ya bağlı bir piskoposluk merkeziydi; piskopos Methodios 3. yüzyılın sonu ile 4. yüzyıl başında yaşadı. Kent 5. ve 6. yüzyıllarda en parlak dönemini yaşadı, çok sayıda kilise ve zeminleri mozaik kaplı bazilika yapıldı. Sonrasında yerleşim zayıfladı, Ortaçağ&#39;da kıyıyı Venedikli ve Cenevizli tüccarlar kullandı. Bugün kalıntıları Beydağları Sahil Milli Parkı&#39;nın ormanı içinde, bitkilerle iç içe duruyor.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Helenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans ve Sonrası</button><button type="button" data-val="excavation" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Helenistik Dönem</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Kuruluş</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="civic" class="filter-btn">Kent ve Savunma</button><button type="button" data-val="sacred" class="filter-btn">Tapınak ve Kilise</button><button type="button" data-val="tomb" class="filter-btn">Nekropolis</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-surlar" data-group="civic" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-tapinak" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Olympos&#39;un sönmeyen komşusu: Yanartaş</h2>
         <p class="text-stone-300 leading-relaxed">Olympos&#39;un birkaç kilometre kuzeybatısında, dağ yamacında doğal gaz çıkışlarından beslenen, binlerce yıldır yandığına inanılan alevler vardır: Yanartaş. Antik kaynaklarda Khimaira (Chimaira) dağı olarak bilinen bu yer, Bakanlık kayıtlarında Olympos ile bağlantılı bir kutsal alan olarak geçer. Alevlerin hemen altında Hephaistos ile ilişkilendirilen yapı temelleri ve kutsal bir yol bulunur.</p><p class="text-stone-300 leading-relaxed">Olympos&#39;un Roma Dönemi&#39;ndeki başlıca tanrısı ateş ve demircilik tanrısı Hephaistos&#39;tu; kentin ateşin bulunduğu dağla bağı buradan gelir. Bugün jeologlar alevleri yer altındaki metan çıkışına bağlar. Akşam saatlerinde yapılan yürüyüşler, alevleri en etkileyici hâlleriyle gösterir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Hephaistos&#39;un izi</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Alevlerin hemen altında, ateş tanrısı Hephaistos&#39;la ilişkilendirilen yapı temelleri ve bir kutsal yol bulunur.</p>
@@ -414,7 +434,8 @@
       <div class="lg:col-span-12 max-w-3xl">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Yanmayan Ateş</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Olympos&#39;un yakınında yer altından alevler çıkar. Binlerce yıldır yanıyor ve hiç söndürülemiyor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Efsaneye göre bu ateş, Bellerophon&#39;un öldürdüğü Chimaera canavarının nefesinin kalıntısıdır. Canavar düştüğü yerde son nefesini verdi ve o nefes söndürülemiyor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Anlatıya göre eski denizciler burada Zeus&#39;a kurban keserdi. Alevlerin hemen altındaki Hephaistos tapınağı kalıntıları da ateşin bu yerde kutsal sayıldığını gösterir.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Olympos&#39;un yakınında yer altından alevler çıkar. Binlerce yıldır yanıyor ve hiç söndürülemiyor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Efsaneye göre bu ateş, Bellerophon&#39;un öldürdüğü Chimaera canavarının nefesinin kalıntısıdır. Canavar düştüğü yerde son nefesini verdi ve o nefes söndürülemiyor.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Anlatıya göre eski denizciler burada Zeus&#39;a kurban keserdi. Alevlerin hemen altındaki Hephaistos tapınağı kalıntıları da ateşin bu yerde kutsal sayıldığını gösterir.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       
     </div>
@@ -425,7 +446,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Olympos için Bakanlığın müze portalı, akademik makaleler ve kazıyı anlatan haber ile ansiklopedi maddesi; yayınların çoğu İngilizce ve Türkçedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/1967-antalya-olympos-archaeological-site/1967/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Resmî Kaynak</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Antalya Olympos Archaeological Site</h3>
@@ -530,10 +551,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Çıralı / Olympos plajı</td><td class="px-5 py-2.5 text-slateink">~1–2 km</td><td class="px-5 py-2.5 text-slateink">Yürüyerek</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Phaselis</td><td class="px-5 py-2.5 text-slateink">~28 km</td><td class="px-5 py-2.5 text-slateink">~30 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya merkez</td><td class="px-5 py-2.5 text-slateink">~82 km</td><td class="px-5 py-2.5 text-slateink">~1,5 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Antalya Havalimanı</td><td class="px-5 py-2.5 text-slateink">~95 km</td><td class="px-5 py-2.5 text-slateink">~1,5 sa</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Olympos + Yanartaş</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah erken ören yerini gezin, öğleden sonra plajda dinlenin; akşama doğru Yanartaş&#39;a yürüyün ve alevleri karanlık basarken izleyin.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Olympos + Phaselis</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Önce Olympos&#39;u gezip ardından kuzeye, Phaselis&#39;e geçin. İki Likya liman kenti aynı gün rahatça birleşir.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Antalya ve Kemer&#39;den Kemer–Kumluca (D400) üzerinden giden dolmuşlar Olympos yol ayrımında indirir; buradan Olympos ve Çıralı&#39;ya devam edilir. Kendi araçla gelmek en rahatıdır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz aylarında sıcaktan kaçınmak için sabah erken ya da öğleden sonra gelin. Kalıntılara tırmanmayın, çöp bırakmayın; ören yeri milli park içindedir.</p></div>
         </div>
@@ -618,6 +639,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -625,7 +650,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

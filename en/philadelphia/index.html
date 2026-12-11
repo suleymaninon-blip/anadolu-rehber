@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Philadelphia", "description": "Guide to Philadelphia in Alaşehir: one of the Seven Churches of Revelation, the piers of St John's Church, Toptepe, Byzantine walls, ticket and visiting information.", "url": "https://anatoliaguides.com/en/philadelphia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ala%C5%9Fehir_Church_of_St._John.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Manisa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.36, "longitude": 28.52}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is the ancient city of Philadelphia?", "acceptedAnswer": {"@type": "Answer", "text": "In the Alaşehir district of Manisa, beneath the modern town centre. It is about 110 km from Manisa city and about 145 km from İzmir."}}, {"@type": "Question", "name": "Is there an entrance fee?", "acceptedAnswer": {"@type": "Answer", "text": "According to the Ministry's museum portal, entry to the St John site is free. Because sources disagree on opening hours, it is wise to check with the Manisa Museum Directorate before going."}}, {"@type": "Question", "name": "Why is Philadelphia important?", "acceptedAnswer": {"@type": "Answer", "text": "As one of the Seven Churches mentioned in the Book of Revelation, the church of Philadelphia is one of only two that receive nothing but praise. The city was also one of the last Byzantine strongholds in Anatolia to fall."}}, {"@type": "Question", "name": "How long should I spend in Alaşehir?", "acceptedAnswer": {"@type": "Answer", "text": "Thirty to forty-five minutes is enough for the St John site. If you add the Alaşehir bazaar and nearby Sardis, plan for half a day or a full day."}}, {"@type": "Question", "name": "Why is so little of the church left?", "acceptedAnswer": {"@type": "Answer", "text": "Only foundations, wall remains and three monumental ashlar piers survive. Because most of the ancient city lies under modern Alaşehir, completing the excavations is also difficult."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -125,13 +142,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">THE CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Little Athens of the Hermos valley</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Philadelphia was founded on a slope at the edge of the Hermos (Gediz) valley, on the road linking Sardis and Laodicea. Its name comes from Attalus II of Pergamon, nicknamed Philadelphos (&#39;brother-loving&#39;) for his lifelong loyalty to his brother Eumenes II. In 133 BC the city passed to Rome with Attalus III&#39;s bequest and grew rich on farmland and vineyards within the province of Asia.</p>
-        <p class="text-slateink leading-relaxed ">A great earthquake devastated the city in AD 17, and Emperor Tiberius lifted its taxes to help rebuild. In the Roman period it became famous for its temples and festivals and was called &#39;Little Athens&#39;. It also had an important early Christian community, and the sixth of the seven letters in the Book of Revelation is addressed to the church of Philadelphia.</p>
-        <p class="text-slateink leading-relaxed ">Unlike many Anatolian cities, Philadelphia was not abandoned in late antiquity; people lived here until the last decades of the East Roman Empire, and it became one of Byzantium&#39;s last metropolitan seats in Anatolia. It was walled in the 11th century against Turkish raids and fell to Bayezid I in 1390. Today its remains lie within Alaşehir, scattered across three zones: Gavurtepe Mound, Toptepe hill and the walled Suriçi quarter.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Philadelphia was founded on a slope at the edge of the Hermos (Gediz) valley, on the road linking Sardis and Laodicea. Its name comes from Attalus II of Pergamon, nicknamed Philadelphos (&#39;brother-loving&#39;) for his lifelong loyalty to his brother Eumenes II. In 133 BC the city passed to Rome with Attalus III&#39;s bequest and grew rich on farmland and vineyards within the province of Asia.</p>
+        <p class="text-slateink leading-relaxed  ">A great earthquake devastated the city in AD 17, and Emperor Tiberius lifted its taxes to help rebuild. In the Roman period it became famous for its temples and festivals and was called &#39;Little Athens&#39;. It also had an important early Christian community, and the sixth of the seven letters in the Book of Revelation is addressed to the church of Philadelphia.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Unlike many Anatolian cities, Philadelphia was not abandoned in late antiquity; people lived here until the last decades of the East Roman Empire, and it became one of Byzantium&#39;s last metropolitan seats in Anatolia. It was walled in the 11th century against Turkish raids and fell to Bayezid I in 1390. Today its remains lie within Alaşehir, scattered across three zones: Gavurtepe Mound, Toptepe hill and the walled Suriçi quarter.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -163,7 +181,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistic</button><button type="button" data-val="roman" class="filter-btn">Roman</button><button type="button" data-val="byzantine" class="filter-btn">Byzantine</button><button type="button" data-val="ottoman" class="filter-btn">Ottoman</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">Mid-2nd century BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The city of Attalus Philadelphos</h3>
@@ -211,7 +229,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sacred Building</button><button type="button" data-val="civic" class="filter-btn">Urban Fabric</button><button type="button" data-val="defence" class="filter-btn">Defence</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-stjean" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Biblical_Philadelphia%2C_Ala%C5%9Fehir%2C_Turkey_%28%E2%80%9CSeven_Churches_of_Revelation%E2%80%9D%29_%2851966166907%29.jpg?width=1920" data-cap="Church of St John" aria-label="Enlarge photo: Church of St John"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Biblical_Philadelphia%2C_Ala%C5%9Fehir%2C_Turkey_%28%E2%80%9CSeven_Churches_of_Revelation%E2%80%9D%29_%2851966166907%29.jpg?width=800" alt="Church of St John" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -278,7 +296,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">The ancient town beneath the apartment blocks</h2>
         <p class="text-stone-300 leading-relaxed">Philadelphia is not an archaeological site on its own hill; it is scattered through a living district, between houses, streets and the bus station. That has made excavation hard, and also shows that the city was never abandoned: people lived here until the final years of the East Roman Empire.</p><p class="text-stone-300 leading-relaxed">Researchers now follow the remains in three zones. At Gavurtepe Mound, graves of late antiquity have been found but no settlement layer; on Toptepe, Roman buildings stand beside a dense late antique settlement; and the walled Suriçi quarter was the city centre from the Roman period to the Byzantine.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">One city in three zones</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Gavurtepe Mound, Toptepe and Suriçi: understanding Philadelphia means connecting all three.</p>
@@ -298,11 +316,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">The City of the Open Door</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">The Book of Revelation says to Philadelphia: &#34;I have set before you an open door that no one can shut.&#34; These words became the city&#39;s symbol.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Philadelphia was founded by Attalus II of Pergamon, famed for his devotion to his brother, who gave the city a name meaning &#39;brotherly love&#39;.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Today, in the heart of Alaşehir, the piers of the Church of St John still stand. The image of that &#39;open door&#39; lives on in visitors&#39; minds.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">The Book of Revelation says to Philadelphia: &#34;I have set before you an open door that no one can shut.&#34; These words became the city&#39;s symbol.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Philadelphia was founded by Attalus II of Pergamon, famed for his devotion to his brother, who gave the city a name meaning &#39;brotherly love&#39;.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Today, in the heart of Alaşehir, the piers of the Church of St John still stand. The image of that &#39;open door&#39; lives on in visitors&#39; minds.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Attalus II Philadelphus</h3>
@@ -319,7 +338,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of ministry records and academic publications on Philadelphia, most of them in Turkish.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://turkishmuseums.com/museum/detail/2146-manisa-alasehir-archaeological-site/2146/4" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Official Record</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Manisa Alaşehir Archaeological Site</h3>
@@ -424,10 +443,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Salihli</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~30 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Sardis (Sart) archaeological site</td><td class="px-5 py-2.5 text-slateink">~45 km</td><td class="px-5 py-2.5 text-slateink">~40 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Manisa city centre</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 20 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Central İzmir</td><td class="px-5 py-2.5 text-slateink">~145 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İzmir Adnan Menderes Airport</td><td class="px-5 py-2.5 text-slateink">~155 km</td><td class="px-5 py-2.5 text-slateink">~1 hr 50 min</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Philadelphia + Sardis</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Spend the morning at the Church of St John and the Alaşehir bazaar, then see the Temple of Artemis and the Synagogue at Sardis near Salihli. Both cities are among the Seven Churches of Revelation.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Seven Churches route</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Link Philadelphia with Sardis, Thyatira in Akhisar and Pergamon to cover the churches of Lydia and Mysia in one itinerary; an overnight in Alaşehir makes it easier.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There are road connections and suburban or regional trains between İzmir and Alaşehir, and the Alaşehir bus station is close to the remains. The site itself is explored on foot.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">There is almost no shade, so go early in summer and bring a hat and water. For Alaşehir&#39;s other sights, including underground tunnels and mosaics, ask at the municipality&#39;s information points.</p></div>
         </div>
@@ -509,6 +528,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -516,7 +539,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Клазомены", "description": "Путеводитель по Клазоменам: город Анаксагора, Лимантепе, остров Карантина, мастерская оливкового масла VI века и расписные саркофаги; вход бесплатный, часы работы, дорога в Урлу.", "url": "https://anatoliaguides.com/ru/klazomenai/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Limantepe.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.45, "longitude": 26.8}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находятся Клазомены?", "acceptedAnswer": {"@type": "Answer", "text": "В районе Урла провинции Измир, в квартале Искеле. Это примерно в 45 км от центра Измира и около 5 км от центра Урлы."}}, {"@type": "Question", "name": "Вход бесплатный?", "acceptedAnswer": {"@type": "Answer", "text": "Да. По данным Министерства культуры и туризма, вход в Клазомены бесплатный как для граждан Турции, так и для иностранных посетителей."}}, {"@type": "Question", "name": "Каковы часы работы?", "acceptedAnswer": {"@type": "Answer", "text": "Летом (1 апреля – 1 октября) открыто с 08:30 до 19:00, а зимой (1 октября – 1 апреля) с 08:30 до 17:30. Доступ в некоторые зоны может быть ограничен из-за раскопок."}}, {"@type": "Question", "name": "Чем славятся Клазомены?", "acceptedAnswer": {"@type": "Answer", "text": "Это был один из двенадцати ионийских городов, родина философа Анаксагора, известный расписными терракотовыми саркофагами и мастерской оливкового масла VI века."}}, {"@type": "Question", "name": "Можно ли посетить остров Карантина?", "acceptedAnswer": {"@type": "Answer", "text": "На острове сегодня стоит Урлинская костная больница, и он хранит часть античного города. Энциклопедия KÜRE включает остров Карантина в число районов, которые можно посетить; перед поездкой разумно уточнить текущую ситуацию в Музее Измира."}}, {"@type": "Question", "name": "Раскопки ещё ведутся?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Раскопки регулярно ведутся с 1980-х годов, а с 2007 года ими руководит проф. Яшар Эрсой."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -126,13 +143,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ГОРОД</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">От берега к острову, от холма к городу</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Клазомены никогда не оставались на одном месте. Их история начинается около 4000 года до н. э. с халколитического поселения на холме Лимантепе, ныне находящемся в Урла-Искеле, и с некоторыми перерывами продолжается до классического периода. В раннем бронзовом веке здесь стоял город с крепостной стеной; когда ионийцы поселились на эгейском побережье, то же место вновь возникло как один из двенадцати ионийских городов.</p>
-        <p class="text-slateink leading-relaxed ">VI век до н. э. был вершиной Клазомен. Они были среди первых городов, чеканивших серебряную монету, славились ленточными амфорами и расписными терракотовыми саркофагами, а большая высеченная в скале мастерская оливкового масла показывает, как производство переросло местные нужды и пошло на экспорт. После персидского владычества и Ионийского восстания начала V века до н. э. население покинуло материк и перебралось на остров Карантина неподалёку от берега.</p>
-        <p class="text-slateink leading-relaxed ">Павсаний пишет, что позднее Александр велел построить дамбу между материком и островом, превратив город в полуостров. Поселение с регулярной планировкой под названием Хитон, основанное на материке в начале IV века до н. э., было покинуто около 350 года до н. э.; при Риме Клазомены жили как торговый город провинции Азия, освобождённый от налогов. Поскольку античный город лежит под современной Урлой и вокруг неё, объект воспринимается скорее как открытый археологический ландшафт, чем как огороженные руины.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Клазомены никогда не оставались на одном месте. Их история начинается около 4000 года до н. э. с халколитического поселения на холме Лимантепе, ныне находящемся в Урла-Искеле, и с некоторыми перерывами продолжается до классического периода. В раннем бронзовом веке здесь стоял город с крепостной стеной; когда ионийцы поселились на эгейском побережье, то же место вновь возникло как один из двенадцати ионийских городов.</p>
+        <p class="text-slateink leading-relaxed  ">VI век до н. э. был вершиной Клазомен. Они были среди первых городов, чеканивших серебряную монету, славились ленточными амфорами и расписными терракотовыми саркофагами, а большая высеченная в скале мастерская оливкового масла показывает, как производство переросло местные нужды и пошло на экспорт. После персидского владычества и Ионийского восстания начала V века до н. э. население покинуло материк и перебралось на остров Карантина неподалёку от берега.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Павсаний пишет, что позднее Александр велел построить дамбу между материком и островом, превратив город в полуостров. Поселение с регулярной планировкой под названием Хитон, основанное на материке в начале IV века до н. э., было покинуто около 350 года до н. э.; при Риме Клазомены жили как торговый город провинции Азия, освобождённый от налогов. Поскольку античный город лежит под современной Урлой и вокруг неё, объект воспринимается скорее как открытый археологический ландшафт, чем как огороженные руины.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -164,7 +182,7 @@
           <button type="button" data-val="prehistoric" class="filter-btn">Доисторическое время</button><button type="button" data-val="archaic" class="filter-btn">Архаика</button><button type="button" data-val="classical" class="filter-btn">Классика и позднее время</button><button type="button" data-val="modern" class="filter-btn">Раскопки</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="prehistoric" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">~4000 до н. э.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Первое поселение на Лимантепе</h3>
@@ -217,7 +235,7 @@
         <button type="button" data-val="prehistoric" class="filter-btn">Доисторическое время</button><button type="button" data-val="city" class="filter-btn">Архаический и классический город</button><button type="button" data-val="burial" class="filter-btn">Некрополь</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-limantepe" data-group="prehistoric" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Limantepe.jpg?width=1920" data-cap="Лимантепе" aria-label="Увеличить фото: Лимантепе"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Limantepe.jpg?width=800" alt="Лимантепе" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -297,7 +315,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">От саркофагов до амфор: мастерские Клазомен</h2>
         <p class="text-stone-300 leading-relaxed">Слава Клазомен в античном мире основывалась не только на истории, но и на мастерских. Гончары города делали ленточные амфоры, некоторые с фризами из птиц и животных. Руководитель раскопок Яшар Эрсой говорит, что найденная здесь керамика отражает торговую деятельность города с VII по начало VI века до н. э.</p><p class="text-stone-300 leading-relaxed">Расписные терракотовые саркофаги, изготавливавшиеся с середины VI века до н. э., считаются лучшими образцами архаической ионийской живописи. Многие сочетают чернофигурную и краснофигурную техники, со сценами войны, охоты, гонок на колесницах и геометрическим орнаментом.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Ленточные амфоры</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Ленточные амфоры Клазомен — один из самых ясных признаков роли города в торговле. Город участвовал и в основании торговой фактории Навкратис в Египте.</p>
@@ -317,11 +335,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Город, где родился разум</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Анаксагор родился в Клазоменах и говорил: «Солнце — масса раскалённого камня, а не бог».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">За эти слова Афины предали его суду. Перикл был его другом и спас ему жизнь, но ему пришлось отправиться в изгнание.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">По преданию, когда он умирал, ученики спросили: «Не тоскуешь ли ты по родине, Клазоменам?» Он рассмеялся: «Нет. Дорога к небесам проходит повсюду».</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Анаксагор родился в Клазоменах и говорил: «Солнце — масса раскалённого камня, а не бог».</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">За эти слова Афины предали его суду. Перикл был его другом и спас ему жизнь, но ему пришлось отправиться в изгнание.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">По преданию, когда он умирал, ученики спросили: «Не тоскуешь ли ты по родине, Клазоменам?» Он рассмеялся: «Нет. Дорога к небесам проходит повсюду».</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_anaksagoras_xugbep" alt="Анаксагор" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Анаксагор</h3>
@@ -338,7 +357,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка энциклопедической статьи, записей министерства, отчёта о раскопках, докторской диссертации и античных текстов о Клазоменах; большинство на турецком или английском языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://kureansiklopedi.com/tr/detay/klazomenai-orenyeri-02e3b" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Энциклопедия</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Klazomenai Örenyeri</h3>
@@ -449,10 +468,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр города Урла</td><td class="px-5 py-2.5 text-slateink">~5 км</td><td class="px-5 py-2.5 text-slateink">~8 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Теос / Сыгаджик</td><td class="px-5 py-2.5 text-slateink">~35 км</td><td class="px-5 py-2.5 text-slateink">~40 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Чешме</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Центр Измира (Конак)</td><td class="px-5 py-2.5 text-slateink">~45 км</td><td class="px-5 py-2.5 text-slateink">~45 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Измира имени Аднана Мендереса</td><td class="px-5 py-2.5 text-slateink">~60 км</td><td class="px-5 py-2.5 text-slateink">~55 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Клазомены + город Урла</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Проведите утро на Лимантепе и в мастерской оливкового масла. Пообедайте рыбой в Искеле, а во второй половине дня посетите каменные дома и винодельни Урлы.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Клазомены + Теос</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Начните с одного из двенадцати ионийских городов — Клазомен, затем отправляйтесь в сторону Сыгаджика, чтобы увидеть храм Диониса в Теосе. Вместе они составляют однодневный тур по ионийским городам.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Регулярные автобусы и долмуши идут из Измира в Урлу; из центра Урлы до Искеле можно доехать на такси или короткой местной поездкой. На машине езжайте по дороге Измир — Чешме до Урлы и спуститесь к Искеле.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Объект открытый, и летом тени очень мало, поэтому приходите утром или ближе к вечеру и берите воду, шляпу и удобную обувь. Добавьте в планы Археологический музей Измира ради саркофагов и других мелких находок.</p></div>
         </div>
@@ -537,6 +556,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -544,7 +567,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

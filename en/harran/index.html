@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Harran", "description": "Harran near Şanlıurfa: Umayyad capital, city of the moon-god Sin, with a Great Mosque, castle and conical-domed houses; current hours and how to get there.", "url": "https://anatoliaguides.com/en/harran/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_city_of_Harran_Ruins_-_Sanliurfa.jpg?width=1200", "inLanguage": "en", "address": {"@type": "PostalAddress", "addressLocality": "Şanlıurfa", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.8614, "longitude": 39.0267}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an entrance fee for Harran?", "acceptedAnswer": {"@type": "Answer", "text": "On the Turkish Museums site all ticket categories appear as free, but some sources say a small fee is charged for the main area. Confirm the current situation on the official page or at the gate. Some beehive houses are privately run and may charge a token fee."}}, {"@type": "Question", "name": "What is there to see in Harran?", "acceptedAnswer": {"@type": "Answer", "text": "The main stops are the ruins of the Great Mosque, Harran Castle, the walls and the conical-domed beehive houses in the town centre. In the excavation area the foundations of the palace and other buildings can also be visited."}}, {"@type": "Question", "name": "Did Harran really host the world's first university?", "acceptedAnswer": {"@type": "Answer", "text": "The ruins around the Great Mosque are popularly called the first Islamic university, but that is a popular expression. Harran did have an important tradition of science and translation; there is no certain evidence that the ruins were a university building."}}, {"@type": "Question", "name": "Can Harran be visited on the same day as Göbekli Tepe?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. They are about an hour apart, and you can plan Göbekli Tepe for the morning and Harran for the afternoon. In summer it is better to leave Harran for late afternoon to avoid the heat."}}, {"@type": "Question", "name": "When is the best time to visit Harran?", "acceptedAnswer": {"@type": "Answer", "text": "Spring and autumn are the most comfortable seasons. In summer temperatures can exceed 40 degrees, so early morning or late afternoon is better."}}, {"@type": "Question", "name": "Why are the beehive houses domed?", "acceptedAnswer": {"@type": "Answer", "text": "According to local accounts, a dome was a practical roof on a plain with no trees. The thick walls and conical form keep the interior cool in summer and mild in winter."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">CITY</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">A city where the roads cross</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">The name Harran is thought to have meant something like &#34;crossing of the roads&#34; in an ancient Mesopotamian language, and the city does lie at a junction of trade routes between the Euphrates and the Tigris. Finds reach back to 6000 BC, and the name appears in the Kültepe and Mari tablets of the early 2000s BC. Very early on the city became famous as the holy centre of the moon god Sin, and the cult survived into the Middle Ages.</p>
-        <p class="text-slateink leading-relaxed ">In 609 BC the last Assyrian king, Ashur-uballit II, made the city his capital; in the following centuries it became a frontier town of the Babylonian, Persian, Hellenistic and Roman worlds. In 53 BC the Roman army was defeated by the Parthians near the city, then known as Carrhae. After the Islamic conquest the Umayyad caliph Marwan II made Harran his capital between 744 and 750 and built a Great Mosque and a palace there.</p>
-        <p class="text-slateink leading-relaxed ">In the Middle Ages the city became a centre of science and translation. It flourished again under the Ayyubids, but in the 13th century the Mongol and Mamluk wars destroyed it and most of its people moved to nearby towns. In an Ottoman survey of the 16th century Harran is recorded as a small village.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">The name Harran is thought to have meant something like &#34;crossing of the roads&#34; in an ancient Mesopotamian language, and the city does lie at a junction of trade routes between the Euphrates and the Tigris. Finds reach back to 6000 BC, and the name appears in the Kültepe and Mari tablets of the early 2000s BC. Very early on the city became famous as the holy centre of the moon god Sin, and the cult survived into the Middle Ages.</p>
+        <p class="text-slateink leading-relaxed  ">In 609 BC the last Assyrian king, Ashur-uballit II, made the city his capital; in the following centuries it became a frontier town of the Babylonian, Persian, Hellenistic and Roman worlds. In 53 BC the Roman army was defeated by the Parthians near the city, then known as Carrhae. After the Islamic conquest the Umayyad caliph Marwan II made Harran his capital between 744 and 750 and built a Great Mosque and a palace there.</p>
+        <p class="text-slateink leading-relaxed  m-ek">In the Middle Ages the city became a centre of science and translation. It flourished again under the Ayyubids, but in the 13th century the Mongol and Mamluk wars destroyed it and most of its people moved to nearby towns. In an Ottoman survey of the 16th century Harran is recorded as a small village.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="ancient" class="filter-btn">Mesopotamian Age</button><button type="button" data-val="classical" class="filter-btn">Rome and Islam</button><button type="button" data-val="later" class="filter-btn">Middle Ages and After</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">c. 6000 BC</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">The first traces of settlement</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="sacred" class="filter-btn">Sacred and Scholarly Heritage</button><button type="button" data-val="defense" class="filter-btn">Defences</button><button type="button" data-val="living" class="filter-btn">Living Architecture</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ulu-cami" data-group="sacred" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Great_Mosque_190.jpg?width=1920" data-cap="Harran Great Mosque" aria-label="Enlarge photo: Harran Great Mosque"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harran_Great_Mosque_190.jpg?width=800" alt="Harran Great Mosque" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -313,7 +331,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -370,6 +388,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Show all stops (6)</button>
+      </div>
     </div>
   </section>
 
@@ -381,7 +401,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">From the moon god to the translation rooms</h2>
         <p class="text-stone-300 leading-relaxed">Harran&#39;s identity is divided between two ages by a clear line: the city of the Sin cult and the translation centre of the Islamic age. Medieval sources describe the community of Harran known as the Sabians, who kept a faith based on the moon god Sin and the heavenly bodies. In 830, under pressure during the reign of Caliph al-Ma&#39;mun, the people of Harran are said to have declared themselves Sabians.</p><p class="text-stone-300 leading-relaxed">Scholars from this community played a part in the translation of Greek and Syriac texts into Arabic and in the development of astronomy, mathematics and medicine. For this reason the ruins of Harran are remembered not only for their stones but as the place of a tradition of knowledge.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">The Sin cult</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Sin&#39;s temple in Harran was a holy centre restored by Mesopotamian kings; the faith lasted into the Middle Ages.</p>
@@ -401,11 +421,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGEND</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Abraham&#39;s Homeland</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">According to the Torah, Abraham&#39;s father Terah left Ur with his family to go to Canaan and settled in Harran. When Abraham was seventy-five, at God&#39;s call, he left from here for Canaan. The Quran does not mention Harran by name, but Islamic tradition links Abraham to the Urfa and Harran region and places his stand against the idolatrous order in this geography.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Harran&#39;s conical-domed houses still stand today. These pointed domes cool the interior in summer and hold the heat in winter; they are the product of a building tradition that carries the knowledge of centuries.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Harran also hosted a famous school. In the 9th century the scholars of the Harran School translated Greek and Syriac works into Arabic, and this translation movement was an important link in the transmission of ancient philosophy and science to later worlds.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">According to the Torah, Abraham&#39;s father Terah left Ur with his family to go to Canaan and settled in Harran. When Abraham was seventy-five, at God&#39;s call, he left from here for Canaan. The Quran does not mention Harran by name, but Islamic tradition links Abraham to the Urfa and Harran region and places his stand against the idolatrous order in this geography.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Harran&#39;s conical-domed houses still stand today. These pointed domes cool the interior in summer and hold the heat in winter; they are the product of a building tradition that carries the knowledge of centuries.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Harran also hosted a famous school. In the 9th century the scholars of the Harran School translated Greek and Syriac works into Arabic, and this translation movement was an important link in the transmission of ancient philosophy and science to later worlds.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Read more ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">FAMOUS PEOPLE</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Abraham</h3>
@@ -422,7 +443,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">SOURCES</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Academic publications &amp; key works</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">A selection of official records and academic publications on Harran&#39;s history, architecture and scholarly heritage.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://dergipark.org.tr/tr/download/article-file/1160689" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">History</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Ortaçağ&#39;da Harran (Harran in the Middle Ages)</h3>
@@ -533,10 +554,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">From</th><th class="text-left px-5 py-2 font-medium">Distance</th><th class="text-left px-5 py-2 font-medium">Time</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa city centre</td><td class="px-5 py-2.5 text-slateink">~44 km</td><td class="px-5 py-2.5 text-slateink">~45 min</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Şanlıurfa GAP Airport</td><td class="px-5 py-2.5 text-slateink">~55 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Göbekli Tepe</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1 hr</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Birecik</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~1.5 hrs</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Gaziantep</td><td class="px-5 py-2.5 text-slateink">~200 km</td><td class="px-5 py-2.5 text-slateink">~2.5 hrs</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Göbekli Tepe + Harran</h3><p class="text-sm text-slateink mt-2 leading-relaxed">See Göbekli Tepe in the morning and move on to Harran in the afternoon. After the Great Mosque and the castle, stop for tea in the beehive houses.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Harran + the historic centre of Şanlıurfa</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Tour Harran in the cool of the morning, then return to Şanlıurfa in the afternoon to walk around Balıklıgöl and the bazaar. End the day with the city&#39;s table culture.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Public transport</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Minibuses run regularly from central Şanlıurfa to Harran; find out the return times in advance. A private car or taxi makes it easier to see the site, the beehive houses and other nearby stops.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tips</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Temperatures rise very high in summer; visit early in the morning or late in the afternoon and bring a hat and water. The beehive houses are a living settlement, so respect private property and the privacy of residents.</p></div>
         </div>
@@ -621,6 +642,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -628,7 +653,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

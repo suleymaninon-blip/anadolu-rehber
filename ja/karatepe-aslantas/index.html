@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "カラテペ＝アスランタシュ", "description": "オスマニエ県カディルリのカラテペ＝アスランタシュ。後期ヒッタイトの要塞、フェニキア語とルウィ語象形文字の二言語碑文、門のレリーフと見学案内。", "url": "https://anatoliaguides.com/ja/karatepe-aslantas/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karatepe_to_North_Gate_5285.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Osmaniye", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.297, "longitude": 36.2498}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "カラテペ＝アスランタシュはどこにありますか？", "acceptedAnswer": {"@type": "Answer", "text": "オスマニエ県カディルリ郡のクズユスフル村の近く、カラテペ＝アスランタシュ国立公園内の丘にあります。カディルリから約22～24 km、オスマニエから約30 kmです。"}}, {"@type": "Question", "name": "カラテペはなぜ世界史上重要なのですか？", "acceptedAnswer": {"@type": "Answer", "text": "門の二言語碑文は、同じ文章をフェニキア文字とルウィ語象形文字の両方で記しています。フェニキア語の文章が読めたため、象形文字の読み方とルウィ語を理解するための基本的な手がかりとなりました。"}}, {"@type": "Question", "name": "アザティワダとは誰ですか？", "acceptedAnswer": {"@type": "Answer", "text": "カラテペの碑文の中で、自らをバアルの僕、およびダヌニ人の王アワリクに力を与えられた統治者と紹介している人物です。要塞は彼にちなんでアザティワタヤと呼ばれます。在位年代は正確には分かっておらず、年代は議論されています。"}}, {"@type": "Question", "name": "カラテペはユネスコの遺産ですか？", "acceptedAnswer": {"@type": "Answer", "text": "カラテペ＝アスランタシュ考古遺跡は2020年からユネスコ世界遺産の暫定リストに載っていますが、世界遺産リストにはまだ登録されていません。遺跡の碑文は2025年にユネスコの「世界の記憶」国際登録簿に登録されました。"}}, {"@type": "Question", "name": "カラテペの見学にはどのくらいかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "門、碑文、城壁を見るには、通常1.5～2時間で足ります。博物館の小さな出土品や森の散策には、さらに時間を取ってもよいでしょう。"}}, {"@type": "Question", "name": "入場料と開館時間は？", "acceptedAnswer": {"@type": "Answer", "text": "文化観光省の博物館サイトによれば、トルコ人の大人は200 TL、外国人は3ユーロで、開館時間は季節によって変わります。資料の情報が食い違うことがあるので、出発前に公式サイトで確認してください。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">要塞</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">アダナ平野を見下ろす国境の要塞</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">カラテペはカディルリの南東約22～24 km、ジェイハン川（古代のピュラモス川）が曲がる場所にあり、現在はアスランタシュ湖に突き出した半島上にあります。北東と南西の軸に並ぶ二つの門を持つこの要塞は、チュクロヴァ平野と中央アナトリアを結ぶ古い隊商路アクヨルを見張っていました。ダムができてから丘は半島になり、「ヒッタイト半島」と呼ばれることもあります。</p>
-        <p class="text-slateink leading-relaxed ">要塞を築いたのは、碑文の中で一人称で語るアザティワダです。彼はバアルの僕と名乗り、ダヌニ人の王アワリクに力を与えられたと述べています。要塞は彼にちなんでアザティワタヤと呼ばれます。碑文には、バアルが彼をダヌニ人の父とも母ともしたこと、アダナ平野の境界を東と西に広げたことが語られています。</p>
-        <p class="text-slateink leading-relaxed ">要塞は二重の城壁と塔で守られており、文化観光省の情報によれば城壁は南北に約375 m、東西に約195 mあります。塔に挟まれた二つの壮麗な門、南門と北門から中に入ります。門の通路の壁は、碑文とレリーフをもつ玄武岩のオルソスタット（基部の石板）で覆われています。丘の上には穀物用の穴と、焼けた跡の残る二つの建物の遺構があり、宮殿だったと考えられています。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">カラテペはカディルリの南東約22～24 km、ジェイハン川（古代のピュラモス川）が曲がる場所にあり、現在はアスランタシュ湖に突き出した半島上にあります。北東と南西の軸に並ぶ二つの門を持つこの要塞は、チュクロヴァ平野と中央アナトリアを結ぶ古い隊商路アクヨルを見張っていました。ダムができてから丘は半島になり、「ヒッタイト半島」と呼ばれることもあります。</p>
+        <p class="text-slateink leading-relaxed  ">要塞を築いたのは、碑文の中で一人称で語るアザティワダです。彼はバアルの僕と名乗り、ダヌニ人の王アワリクに力を与えられたと述べています。要塞は彼にちなんでアザティワタヤと呼ばれます。碑文には、バアルが彼をダヌニ人の父とも母ともしたこと、アダナ平野の境界を東と西に広げたことが語られています。</p>
+        <p class="text-slateink leading-relaxed  m-ek">要塞は二重の城壁と塔で守られており、文化観光省の情報によれば城壁は南北に約375 m、東西に約195 mあります。塔に挟まれた二つの壮麗な門、南門と北門から中に入ります。門の通路の壁は、碑文とレリーフをもつ玄武岩のオルソスタット（基部の石板）で覆われています。丘の上には穀物用の穴と、焼けた跡の残る二つの建物の遺構があり、宮殿だったと考えられています。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="ancient" class="filter-btn">後期ヒッタイト時代</button><button type="button" data-val="research" class="filter-btn">発見・保存・認定</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="ancient" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前8世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アザティワタヤの要塞が築かれる</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="gates" class="filter-btn">門</button><button type="button" data-val="writing" class="filter-btn">碑文とレリーフ</button><button type="button" data-val="defence" class="filter-btn">防御施設</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-guney-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Karatepe_04_2004_Bilingue_von_Karatepe.jpg?width=1920" data-cap="南（南西）門" aria-label="写真を拡大: 南（南西）門"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Karatepe_04_2004_Bilingue_von_Karatepe.jpg?width=800" alt="南（南西）門" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -380,6 +398,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -391,7 +411,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">ハレト・チャンベルと「現地保存」の考え方</h2>
         <p class="text-stone-300 leading-relaxed">今日のカラテペの姿は、発掘だけでなく、保存についての考え方によっても形づくられました。ハレト・チャンベル（1916～2014年）は、碑文で名高いこの丘を1946年に見つけたチームの一員で、発掘が終わった後も長年ここで働きました。当時は最も重要な品を博物館に移し、遺跡自体は放置するのが普通でしたが、チャンベルは、作品を自然的・歴史的な環境から切り離さないよう主張しました。</p><p class="text-stone-300 leading-relaxed">石造物の約半分は破片になっていました。破片はまず修復され、もとの門に戻され、その後、保護屋根で覆われました。同じころ、チャンベルは村での学校、大工や鍛冶の講習、天然染料のキリム協同組合といった取り組みも主導しました。近年の学術研究は、この方法を、遺産管理と地域に根ざした保護を結びつけた先駆的な例と評価しています。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">その場での展示</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">レリーフや彫刻は博物館に運ばれず、発見された門の中にそのまま立っています。</p>
@@ -413,7 +433,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">カラテペに関する、保存文書から学術出版物までの選りすぐりです。要約は紹介を目的としたものです。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/6470" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Karatepe-Aslantaş Archaeological Site</h3>
@@ -524,10 +544,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カディルリ</td><td class="px-5 py-2.5 text-slateink">約22～24 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">オスマニエ市中心部</td><td class="px-5 py-2.5 text-slateink">約30～35 km</td><td class="px-5 py-2.5 text-slateink">約40分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">カスタバラ（ヒエラポリス）</td><td class="px-5 py-2.5 text-slateink">約25 km</td><td class="px-5 py-2.5 text-slateink">約30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アダナ・シャクルパシャ空港</td><td class="px-5 py-2.5 text-slateink">約125 km</td><td class="px-5 py-2.5 text-slateink">約1時間45分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">カラテペ＋カスタバラ</h3><p class="text-sm text-slateink mt-2 leading-relaxed">オスマニエを出たら、途中でカスタバラ（ヒエラポリス）に立ち寄り、そのあとカラテペへ向かいます。二つの遺跡は近いので、1日で無理なく回れます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">カラテペとアスランタシュ湖</h3><p class="text-sm text-slateink mt-2 leading-relaxed">要塞を見たあとは、森のピクニック場所で休み、湖の眺めを楽しみましょう。午後の涼しい時間にカディルリかオスマニエへ戻れます。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡への定期的な公共交通機関は見つかりませんでした。カディルリまたはオスマニエから車かタクシーで行くのが最も現実的です。道路標識が少ない場合があるので、地図アプリで博物館の名前を検索してください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は丘の上に日陰が少ないので、早朝か春や秋をおすすめします。レリーフは保護屋根の下にあります。石には触れず、周囲の森ではピクニックのルールを守ってください。</p></div>
         </div>
@@ -612,6 +632,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -619,7 +643,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

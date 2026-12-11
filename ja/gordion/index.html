@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ゴルディオン", "description": "アンカラ県ポラトル近郊の世界遺産、フリュギアの都ゴルディオン。歴史、ミダスの墳丘、城塞の門、ゴルディオスの結び目、開場時間とアクセスを紹介します。", "url": "https://anatoliaguides.com/ja/gordion/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tumulus_of_King_Midas_01.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Ankara", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.65, "longitude": 31.99}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ゴルディオンはユネスコ世界遺産ですか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。2023年にサウジアラビアのリヤドで開かれた世界遺産委員会で登録され、トルコで20番目の世界遺産となりました。"}}, {"@type": "Question", "name": "ミダスの墳丘の中に入れますか。", "acceptedAnswer": {"@type": "Answer", "text": "はい。墳丘に掘られた通路が墓室へ通じています。状況は変わることがあるため、出発前に公式サイトか博物館でご確認ください。"}}, {"@type": "Question", "name": "ゴルディオスの結び目はどこにあり、実在したのですか。", "acceptedAnswer": {"@type": "Answer", "text": "結び目が結ばれていた荷車と神殿は残っておらず、この逸話は古代の著述家の記述に基づいています。ゴルディオンは、この伝説の舞台として記憶されています。"}}, {"@type": "Question", "name": "ゴルディオン博物館では何が見られますか。", "acceptedAnswer": {"@type": "Answer", "text": "都市の発掘品が年代順に展示されており、フリュギアのモザイクと庭にあるガラティア人の墓が見どころです。墳丘墓MMの最も貴重な出土品は、アンカラのアナトリア文明博物館にあります。"}}, {"@type": "Question", "name": "ゴルディオンの見学にはどれくらいかかりますか。", "acceptedAnswer": {"@type": "Answer", "text": "博物館、ミダスの墳丘、城塞の丘をあわせて見るには、3〜4時間で十分です。アンカラからの日帰りも可能です。"}}, {"@type": "Question", "name": "訪れるのにいちばんよい時期はいつですか。", "acceptedAnswer": {"@type": "Answer", "text": "ゴルディオンは開けた平原にあるため、春と秋がもっとも快適です。夏の午後は非常に暑く、冬は寒く風が強くなります。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市の歴史</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">フリュギア王国の首都</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ゴルディオンはアンカラの南西約90キロメートル、ポラトル近郊のヤッスヒュユク村のすぐそばにあります。紀元前12世紀にヒッタイト帝国が崩壊した後、フリュギア人が中央アナトリアで力をつけ、サカリヤ川（古代のサンガリオス川）の谷にあるこの集落を首都としました。城塞の丘、下町、外町、そして周囲の墳丘墓が一体となって、一つの文化的景観をなしています。</p>
-        <p class="text-slateink leading-relaxed ">発掘は1900年のケルテ兄弟に始まり、1950年からはペンシルベニア大学博物館のロドニー・ヤングのもとで続けられ、現在もアナトリア文明博物館と緊密に協力して行われています。その成果により、城塞の丘における9つの居住段階と、火災で破壊され再建されたフリュギアの都市の配置が明らかになりました。</p>
-        <p class="text-slateink leading-relaxed ">紀元前6世紀の半ばからゴルディオンはリュディア、続いてペルシアの支配下に入り、紀元前333年にはアレクサンドロス大王が訪れた地として有名になりました。居住の痕跡はヘレニズム時代とローマ時代まで続きますが、都市の真の栄光はフリュギアの時代のものです。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ゴルディオンはアンカラの南西約90キロメートル、ポラトル近郊のヤッスヒュユク村のすぐそばにあります。紀元前12世紀にヒッタイト帝国が崩壊した後、フリュギア人が中央アナトリアで力をつけ、サカリヤ川（古代のサンガリオス川）の谷にあるこの集落を首都としました。城塞の丘、下町、外町、そして周囲の墳丘墓が一体となって、一つの文化的景観をなしています。</p>
+        <p class="text-slateink leading-relaxed  ">発掘は1900年のケルテ兄弟に始まり、1950年からはペンシルベニア大学博物館のロドニー・ヤングのもとで続けられ、現在もアナトリア文明博物館と緊密に協力して行われています。その成果により、城塞の丘における9つの居住段階と、火災で破壊され再建されたフリュギアの都市の配置が明らかになりました。</p>
+        <p class="text-slateink leading-relaxed  m-ek">紀元前6世紀の半ばからゴルディオンはリュディア、続いてペルシアの支配下に入り、紀元前333年にはアレクサンドロス大王が訪れた地として有名になりました。居住の痕跡はヘレニズム時代とローマ時代まで続きますが、都市の真の栄光はフリュギアの時代のものです。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="oncesi" class="filter-btn">それ以前</button><button type="button" data-val="frig" class="filter-btn">フリュギアの首都</button><button type="button" data-val="sonrasi" class="filter-btn">その後</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="oncesi" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前12世紀</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">ヒッタイトの崩壊とフリュギア人</h3>
@@ -215,7 +233,7 @@
         <button type="button" data-val="tumuli" class="filter-btn">墳丘墓</button><button type="button" data-val="kale" class="filter-btn">城塞</button><button type="button" data-val="muze" class="filter-btn">博物館と出土品</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-tumulus-mm" data-group="tumuli" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Tumulus_of_King_Midas_02.jpg?width=1920" data-cap="ミダスの墳丘（墳丘墓MM）" aria-label="写真を拡大: ミダスの墳丘（墳丘墓MM）"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tumulus_of_King_Midas_02.jpg?width=800" alt="ミダスの墳丘（墳丘墓MM）" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -314,7 +332,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -371,6 +389,8 @@
           <a href="#m-kale-kapisi" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（6）</button>
+      </div>
     </div>
   </section>
 
@@ -382,7 +402,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">なぜユネスコはゴルディオンを選んだのか</h2>
         <p class="text-stone-300 leading-relaxed">2023年、ユネスコは登録基準(iii)のみにより、消滅した文明の稀有な証拠として、ゴルディオンを世界遺産リストに登録しました。委員会の決議は、初期フリュギアの城塞の建物と、都市の支配者たちの墳丘墓が、フリュギアの記念碑的建築と埋葬習慣の傑出した例であることを強調しています。</p><p class="text-stone-300 leading-relaxed">登録範囲は城塞の丘だけでなく、下町、外町とその防御施設、周囲の墳丘墓にも及びます。そのためゴルディオンの見学は、一つの記念建造物ではなく、首都の景観全体を読み解くことを意味します。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">記念碑的な城塞の門</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">これまでに見つかった鉄器時代の城門の複合施設で最も保存状態がよく、石壁は高さ約10メートルに達します。</p>
@@ -402,11 +422,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">ゴルディオスの結び目</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ゴルディオンの神殿には、くびきが革ひもで柱に結びつけられた古い荷車がありました。結び目はあまりに複雑で、誰にも解けませんでした。それを解いた者はアジア全土を支配する、という予言がありました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">紀元前333年、若きアレクサンドロス大王がこの都市に入りました。結び目のまわりには人だかりができました。伝えによれば、アレクサンドロスは長いあいだ結び目を眺めた後、剣を抜いて一撃で断ち切りました。古代の記述のなかには、くびきを留めていたピンを引き抜いて解いたとするものもあります。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">どちらの話でも結末は同じです。ゴルディオスの結び目は、一見不可能に思える問題を、大胆で型破りな一手で解決することの象徴となりました。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ゴルディオンの神殿には、くびきが革ひもで柱に結びつけられた古い荷車がありました。結び目はあまりに複雑で、誰にも解けませんでした。それを解いた者はアジア全土を支配する、という予言がありました。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">紀元前333年、若きアレクサンドロス大王がこの都市に入りました。結び目のまわりには人だかりができました。伝えによれば、アレクサンドロスは長いあいだ結び目を眺めた後、剣を抜いて一撃で断ち切りました。古代の記述のなかには、くびきを留めていたピンを引き抜いて解いたとするものもあります。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">どちらの話でも結末は同じです。ゴルディオスの結び目は、一見不可能に思える問題を、大胆で型破りな一手で解決することの象徴となりました。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_midas_uf2bxs" alt="ミダス王" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">ミダス王</h3>
@@ -428,7 +449,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">このページは、ユネスコの文書、ペン博物館ゴルディオン・プロジェクトの出版物、文化観光省のウェブサイトの情報に基づいています。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/list/1669" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Gordion</h3>
@@ -539,10 +560,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">城塞の丘</td><td class="px-5 py-2.5 text-slateink">約1 km</td><td class="px-5 py-2.5 text-slateink">約5分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ポラトル</td><td class="px-5 py-2.5 text-slateink">約18 km</td><td class="px-5 py-2.5 text-slateink">約20分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンカラ</td><td class="px-5 py-2.5 text-slateink">約90 km</td><td class="px-5 py-2.5 text-slateink">約1時間15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">アンカラ・エセンボア空港</td><td class="px-5 py-2.5 text-slateink">約120 km</td><td class="px-5 py-2.5 text-slateink">約1時間30分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">半日コース：博物館＋墳丘＋城塞</h3><p class="text-sm text-slateink mt-2 leading-relaxed">まず博物館でモザイクとガラティア人の墓を見学し、それからミダスの墳丘の中へ降ります。一日の終わりに、城塞の丘の門の複合施設のまわりを歩きます。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">アンカラからの日帰り</h3><p class="text-sm text-slateink mt-2 leading-relaxed">午前中はアンカラのアナトリア文明博物館のゴルディオンの展示室で過ごし、午後に遺跡を訪れます。または先にゴルディオンを訪れ、翌日にアンカラで出土品を見るのもよいでしょう。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">アンカラからはバスか列車でポラトルへ行き、そこからタクシーでヤッスヒュユクへ向かいます。ポラトルと村のあいだに定期便はないため、自家用車がもっとも快適です。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡は日陰の少ない開けた土地です。帽子、水、歩きやすい靴をお持ちください。墳丘への通路は狭くひんやりしているため、夏でも軽い上着があると便利です。</p></div>
         </div>
@@ -627,6 +648,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -634,7 +659,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

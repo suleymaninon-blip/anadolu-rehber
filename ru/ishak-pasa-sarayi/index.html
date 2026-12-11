@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Дворец Исхак-паши", "description": "Дворец Исхак-паши в Догубаязыте: резные порталы, гарем, мечеть и мавзолей, история, актуальные цены на билеты, часы работы и как добраться.", "url": "https://anatoliaguides.com/ru/ishak-pasa-sarayi/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ishakpa%C5%9Fa_sarayiii.jpg?width=1200", "inLanguage": "ru", "address": {"@type": "PostalAddress", "addressLocality": "Ağrı", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.7167, "longitude": 44.4833}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько стоит вход и действует ли Müzekart?", "acceptedAnswer": {"@type": "Answer", "text": "Иностранные посетители платят 3 €, с 1 апреля 2027 года — 5 €. Граждане Турции платят 200 TL, Müzekart принимается; граждане Турции младше 18 и старше 65 лет проходят бесплатно."}}, {"@type": "Question", "name": "Правда ли, что дворец строили 99 лет?", "acceptedAnswer": {"@type": "Answer", "text": "Это популярное предание: Чолак Абди-паша, как говорят, начал строительство в 1685 году, а его внук Исхак-паша завершил его в 1784 году. Однако единственная датированная надпись на здании — дата 1784/85 годов над воротами гарема, а раннюю дату начала документы подтвердить не могут."}}, {"@type": "Question", "name": "Сколько времени занимает осмотр?", "acceptedAnswer": {"@type": "Answer", "text": "Одного-полутора часов хватает на дворы, селямлык, гарем, мечеть и мавзолей. Если вы хотите фотографировать и дойти до ближних руин старого города, отведите полдня."}}, {"@type": "Question", "name": "Когда лучше всего приезжать?", "acceptedAnswer": {"@type": "Answer", "text": "С мая по октябрь — самое удобное время для поездок и осмотра. Зимой дворец под снегом выглядит как из сказки, но дороги и погода могут создавать трудности."}}, {"@type": "Question", "name": "Видна ли от дворца гора Арарат?", "acceptedAnswer": {"@type": "Answer", "text": "Да — в ясный день заснеженная вершина Арарата видна из дворов и со смотровой площадки перед дворцом. Во второй половине дня вокруг горы часто собираются облака, поэтому лучше приезжать утром."}}, {"@type": "Question", "name": "Кто построил дворец и почему так далеко от столицы?", "acceptedAnswer": {"@type": "Answer", "text": "Дворец принадлежал роду Чылдыроглу, управлявшему в XVIII веке санджаком Баязид. Главная причина, по которой его построили в этом пограничном крае, — стратегическое положение, позволявшее контролировать караванный путь в Иран и на Кавказ."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ДВОРЕЦ</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Дворец паши на границе</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Догубаязыт был одними из ворот в Анатолию на караванном пути в Иран и на Кавказ. В XVIII веке род Чылдыроглу, управлявший санджаком Баязид, построил на скалистом склоне над этой стратегической равниной дворец, который одновременно служил резиденцией правителя, жилищем и крепостью. Его замкнутый, похожий на замок объём и богато украшенные порталы заявляют о власти и богатстве паши.</p>
-        <p class="text-slateink leading-relaxed ">Надпись над порталом гарема сообщает, что дворец завершил Исхак-паша в 1199 году хиджры (1784/85 г. н. э.). По популярному рассказу, строительство начал в 1685 году Чолак Абди-паша, а закончил его внук Исхак-паша; однако ни один документ эту раннюю дату не подтверждает, и исследователи относят большую часть здания к XVIII веку.</p>
-        <p class="text-slateink leading-relaxed ">Исхак-паша, правитель в ранге визиря, служивший в Чылдыре и Ахыске, позднее впал в немилость и был отправлен в ссылку. Жизнь во дворце продолжалась и в XIX веке, но российская оккупация в войну 1877–1878 годов и в Первую мировую войну нанесла ему тяжёлый ущерб. Реставрация началась после обследований 1960-х годов и продолжается по сей день; дворец открыт для посетителей под управлением Дирекции музеев Агры.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Догубаязыт был одними из ворот в Анатолию на караванном пути в Иран и на Кавказ. В XVIII веке род Чылдыроглу, управлявший санджаком Баязид, построил на скалистом склоне над этой стратегической равниной дворец, который одновременно служил резиденцией правителя, жилищем и крепостью. Его замкнутый, похожий на замок объём и богато украшенные порталы заявляют о власти и богатстве паши.</p>
+        <p class="text-slateink leading-relaxed  ">Надпись над порталом гарема сообщает, что дворец завершил Исхак-паша в 1199 году хиджры (1784/85 г. н. э.). По популярному рассказу, строительство начал в 1685 году Чолак Абди-паша, а закончил его внук Исхак-паша; однако ни один документ эту раннюю дату не подтверждает, и исследователи относят большую часть здания к XVIII веку.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Исхак-паша, правитель в ранге визиря, служивший в Чылдыре и Ахыске, позднее впал в немилость и был отправлен в ссылку. Жизнь во дворце продолжалась и в XIX веке, но российская оккупация в войну 1877–1878 годов и в Первую мировую войну нанесла ему тяжёлый ущерб. Реставрация началась после обследований 1960-х годов и продолжается по сей день; дворец открыт для посетителей под управлением Дирекции музеев Агры.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -162,7 +180,7 @@
           <button type="button" data-val="build" class="filter-btn">Строительство</button><button type="button" data-val="ottoman" class="filter-btn">Османский период</button><button type="button" data-val="modern" class="filter-btn">Республика и наши дни</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="build" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">1685 г. (по преданию)</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Чолак Абди-паша закладывает основание</h3>
@@ -210,7 +228,7 @@
         <button type="button" data-val="gates" class="filter-btn">Ворота и дворы</button><button type="button" data-val="palace" class="filter-btn">Дворцовые покои</button><button type="button" data-val="sacred" class="filter-btn">Мечеть и мавзолей</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-ana-kapi" data-group="gates" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -322,7 +340,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -388,6 +406,8 @@
           
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Показать все остановки (7)</button>
+      </div>
     </div>
   </section>
 
@@ -399,7 +419,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Стили, встретившиеся на порталах</h2>
         <p class="text-stone-300 leading-relaxed">Уникальность дворца Исхак-паши — в его порталах, каждый из которых решён по-своему, и в каменных рельефах, покрывающих его поверхности. Сельджукская традиция гробниц и ворот, османский дворцовый план, декоративный язык Ирана и Кавказа и мотивы западного влияния, распространявшиеся из Стамбула XVIII века, соседствуют здесь бок о бок.</p><p class="text-stone-300 leading-relaxed">Запись в предварительном списке ЮНЕСКО подчёркивает это сочетание и называет дворец выдающимся примером того, как западное влияние в османской архитектуре послеклассического периода дошло до провинций.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Кипарисы</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Рельефы кипарисов на главных воротах, символы вечности и рая, — излюбленный мотив анатолийской резьбы по камню.</p>
@@ -419,11 +439,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ЛЕГЕНДА</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Дворец над облаками</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Предание гласит, что строительство дворца Исхак-паши заняло ровно 99 лет. Мастера, молодыми начинавшие работу, к её завершению стали стариками; каждое поколение возводило свою часть.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Местные жители рассказывают, что позолоченные двери дворца вырвали российские солдаты во время оккупации и теперь они стоят в музее Эрмитаж. «Когда двери ушли, вместе с ними ушла душа дворца», — говорят старики.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Каждую зиму метели заносят дворец; в первые дни весны, когда тает снег, он появляется вновь. Поэтому некоторые называют его «Потерянным дворцом».</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Предание гласит, что строительство дворца Исхак-паши заняло ровно 99 лет. Мастера, молодыми начинавшие работу, к её завершению стали стариками; каждое поколение возводило свою часть.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Местные жители рассказывают, что позолоченные двери дворца вырвали российские солдаты во время оккупации и теперь они стоят в музее Эрмитаж. «Когда двери ушли, вместе с ними ушла душа дворца», — говорят старики.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Каждую зиму метели заносят дворец; в первые дни весны, когда тает снег, он появляется вновь. Поэтому некоторые называют его «Потерянным дворцом».</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Читать дальше ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИЗВЕСТНЫЕ ЛЮДИ</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_ishakpasa_nr8dbv" alt="Исхак-паша" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Исхак-паша</h3>
@@ -440,7 +461,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ИСТОЧНИКИ</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Научные публикации и основные труды</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Подборка энциклопедических статей, научных исследований и официальных материалов о дворце Исхак-паши; некоторые на турецком языке.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://islamansiklopedisi.org.tr/ishak-pasa-sarayi" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Энциклопедия</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">İshak Paşa Sarayı</h3>
@@ -551,10 +572,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Откуда</th><th class="text-left px-5 py-2 font-medium">Расстояние</th><th class="text-left px-5 py-2 font-medium">Время</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Догубаязыт (центр)</td><td class="px-5 py-2.5 text-slateink">~6 км</td><td class="px-5 py-2.5 text-slateink">~10 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ыгдыр</td><td class="px-5 py-2.5 text-slateink">~55 км</td><td class="px-5 py-2.5 text-slateink">~50 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Ыгдыр имени Шехита Бюлента Айдына</td><td class="px-5 py-2.5 text-slateink">~65 км</td><td class="px-5 py-2.5 text-slateink">~1 ч</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Агры (центр)</td><td class="px-5 py-2.5 text-slateink">~100 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 20 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Аэропорт Агры имени Ахмеда Хани</td><td class="px-5 py-2.5 text-slateink">~105 км</td><td class="px-5 py-2.5 text-slateink">~1 ч 30 мин</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ван</td><td class="px-5 py-2.5 text-slateink">~180 км</td><td class="px-5 py-2.5 text-slateink">~2 ч 30 мин</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Дворец + старый Догубаязыт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">После дворца пройдите к остаткам старого Догубаязыта на склонах сразу за ним — там мечеть Старого Баязида и крепость. Мавзолей Ахмеда Хани тоже всего в нескольких минутах.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Дворец + окрестности горы Арарат</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Приезжайте во дворец рано, когда Арарат обычно виден лучше всего. Во второй половине дня завершите день природными достопримечательностями вокруг Догубаязыта, такими как метеоритный кратер и образование, известное как след Ноева ковчега.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Общественный транспорт</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Из Догубаязыта ходят регулярные автобусы и маршрутки в Агры, Ыгдыр и Ван. От центра города до дворца можно доехать на такси; летом есть и варианты на долмуше (маршрутке).</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Советы</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Дворец стоит высоко на продуваемом склоне; вечера прохладны даже летом, а зимой снег и метели могут затруднить дорогу. Приезжайте утром, чтобы с наибольшей вероятностью увидеть Арарат без облаков.</p></div>
         </div>
@@ -639,6 +660,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -646,7 +671,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Troja", "description": "Troja bei Çanakkale: der neunschichtige Hügel, Homers Ilias, das Troja-Museum – mit aktuellen Eintrittspreisen, Öffnungszeiten und Anreise.", "url": "https://anatoliaguides.com/de/truva/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Legendary_walls_of_Troy_%288708672267%29.jpg?width=1200", "inLanguage": "de", "address": {"@type": "PostalAddress", "addressLocality": "Çanakkale", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 39.9573, "longitude": 26.2388}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sind Truva, Troya und Troja derselbe Ort?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Türken sagen gewöhnlich Truva, im wissenschaftlichen und amtlichen Gebrauch sind Troya oder Troia üblich; in griechischer und römischer Zeit hieß die Stadt Ilion. Alle bezeichnen den Hügel von Hisarlık bei Çanakkale."}}, {"@type": "Question", "name": "Hat der Trojanische Krieg wirklich stattgefunden?", "acceptedAnswer": {"@type": "Answer", "text": "Einen endgültigen Beweis gibt es nicht, doch die starken Mauern, die große Unterstadt und die Zerstörungsschichten des spätbronzezeitlichen Troja zeigen, dass das Epos um eine reale Stadt und Epoche herum entstanden ist. Die Archäologen suchen weiter nach Spuren des Krieges."}}, {"@type": "Question", "name": "Ist das Holzpferd echt?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die Pferde am Eingang der Stätte und an der Uferpromenade von Çanakkale sind modern; das an der Promenade ist eine Kulisse aus dem Film „Troja“ von 2004. Das Holzpferd gehört zum Epos und hat keine archäologische Entsprechung."}}, {"@type": "Question", "name": "Wie viel kostet das Ticket, und ist das Museum separat?", "acceptedAnswer": {"@type": "Answer", "text": "Stätte und Troja-Museum teilen sich ein Ticket, das für ausländische Besucher 27 € kostet. Türkische Staatsbürger können die MüzeKart nutzen; wer unter 18 oder über 65 Jahre alt ist, hat freien Eintritt."}}, {"@type": "Question", "name": "Wo ist Schliemanns Schatz?", "acceptedAnswer": {"@type": "Answer", "text": "Der größte Teil des Schatzes, den Schliemann 1873 fand und Priamos zuschrieb, wurde am Ende des Zweiten Weltkriegs von Berlin nach Moskau gebracht und befindet sich heute im Puschkin-Museum. Er ist in Wahrheit rund tausend Jahre älter als die von Homer beschriebene Zeit."}}, {"@type": "Question", "name": "Wie lange dauert ein Besuch?", "acceptedAnswer": {"@type": "Answer", "text": "Der Rundweg um die Stätte dauert in angenehmem Tempo 1,5–2 Stunden. Rechnen Sie das Troja-Museum hinzu und planen Sie einen halben Tag ein; wer das Museum zuerst besucht, kann die Ruinen leichter lesen."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">DER HÜGEL</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Wo das Epos auf die Erde trifft</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Troja liegt auf dem Höhenrücken von Hisarlık beim Dorf Tevfikiye, etwa 30 Kilometer südwestlich von Çanakkale. In der Antike reichte das Meer viel näher heran; eine inzwischen zu Ackerland verlandete Bucht rückte die Stadt unmittelbar an die Schifffahrtsroute zwischen Ägäis und Schwarzem Meer. Diese Lage machte Troja reich und zugleich dauerhaft begehrt.</p>
-        <p class="text-slateink leading-relaxed ">Die Archäologen unterscheiden im Hügel neun Hauptsiedlungsschichten, von der kleinen Burg Troja I im frühen dritten Jahrtausend v. Chr. bis zum römischen Ilion. Jede neue Stadt erhob sich auf den Ruinen der vorigen, zerstört durch Erdbeben, Feuer oder Krieg. Diese lückenlose Abfolge macht Troja zu einem Bezugspunkt der Archäologie der Ägäis und Anatoliens.</p>
-        <p class="text-slateink leading-relaxed ">Seinen eigentlichen Ruhm verdankt der Ort jedoch Homers Ilias. In der Späten Bronzezeit, in den als Troja VI und VIIa bekannten Phasen, war die Burg mit ihrer Unterstadt und ihren Verteidigungsgräben eines der stärksten Zentren der Region. Der in hethitischen Texten genannte Name Wilusa wird mit Troja (griechisch Wilios/Ilios) gleichgesetzt, ein Hinweis darauf, dass hinter dem Epos eine reale historische Welt steht.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Troja liegt auf dem Höhenrücken von Hisarlık beim Dorf Tevfikiye, etwa 30 Kilometer südwestlich von Çanakkale. In der Antike reichte das Meer viel näher heran; eine inzwischen zu Ackerland verlandete Bucht rückte die Stadt unmittelbar an die Schifffahrtsroute zwischen Ägäis und Schwarzem Meer. Diese Lage machte Troja reich und zugleich dauerhaft begehrt.</p>
+        <p class="text-slateink leading-relaxed  ">Die Archäologen unterscheiden im Hügel neun Hauptsiedlungsschichten, von der kleinen Burg Troja I im frühen dritten Jahrtausend v. Chr. bis zum römischen Ilion. Jede neue Stadt erhob sich auf den Ruinen der vorigen, zerstört durch Erdbeben, Feuer oder Krieg. Diese lückenlose Abfolge macht Troja zu einem Bezugspunkt der Archäologie der Ägäis und Anatoliens.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Seinen eigentlichen Ruhm verdankt der Ort jedoch Homers Ilias. In der Späten Bronzezeit, in den als Troja VI und VIIa bekannten Phasen, war die Burg mit ihrer Unterstadt und ihren Verteidigungsgräben eines der stärksten Zentren der Region. Der in hethitischen Texten genannte Name Wilusa wird mit Troja (griechisch Wilios/Ilios) gleichgesetzt, ein Hinweis darauf, dass hinter dem Epos eine reale historische Welt steht.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -165,7 +183,7 @@
           <button type="button" data-val="tunc" class="filter-btn">Bronzezeit</button><button type="button" data-val="ilion" class="filter-btn">Griechisches &amp; römisches Ilion</button><button type="button" data-val="kazi" class="filter-btn">Ausgrabungen &amp; Gegenwart</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="tunc" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">ca. 2920 v. Chr.</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Troja I: die erste Burg</h3>
@@ -218,7 +236,7 @@
         <button type="button" data-val="tunc" class="filter-btn">Bronzezeit</button><button type="button" data-val="ilion" class="filter-btn">Griechisch &amp; römisch</button><button type="button" data-val="kazi" class="filter-btn">Grabung &amp; Museum</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-troya6-surlari" data-group="tunc" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Troy_%281%29.jpg?width=1920" data-cap="Mauern von Troja VI und Osttor" aria-label="Foto vergrößern: Mauern von Troja VI und Osttor"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Troy_%281%29.jpg?width=800" alt="Mauern von Troja VI und Osttor" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -330,7 +348,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -405,6 +423,8 @@
           <a href="#m-odeion-bouleuterion" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Zum Bauwerk →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Alle Stationen zeigen (8)</button>
+      </div>
     </div>
   </section>
 
@@ -416,7 +436,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">War Homers Troja real?</h2>
         <p class="text-stone-300 leading-relaxed">Ob der Trojanische Krieg wirklich stattfand, wird seit anderthalb Jahrhunderten diskutiert. Schliemann suchte die Stadt des Epos in den untersten Schichten und irrte sich: Sein „Schatz“ war etwa tausend Jahre älter als Homers Priamos. Heute verorten die meisten Forscher die Welt hinter der Ilias im 13.–12. Jahrhundert v. Chr., am Ende von Troja VI und in Troja VIIa.</p><p class="text-stone-300 leading-relaxed">Die Grabungen seit 1988 haben das Bild erheblich verändert: Jenseits der Burg wurde eine große, durch in den Fels gehauene Gräben geschützte Unterstadt gefunden, die zeigt, dass Troja ein weit größeres regionales Zentrum war als früher angenommen. Auch die Erwähnungen von Wilusa in den hethitischen Archiven weisen auf enge Verbindungen zur anatolischen Welt hin. Nicht jedes Detail des Epos ist Geschichte, aber sein Schauplatz ist real.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Die Wilusa-Verbindung</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">Das in hethitischen Texten genannte Wilusa gilt als derselbe Ort wie das griechische Wilios/Ilios und verortet Troja auf der politischen Landkarte des bronzezeitlichen Anatolien.</p>
@@ -436,11 +456,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">LEGENDE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Der Fall Trojas</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Zehn Jahre lang belagerten die Achaier Troja, ohne die Mauern zu durchbrechen, und die Trojaner konnten sie nicht vom Strand vertreiben. Schließlich ersann Odysseus, berühmt für seine List, einen Plan: ein riesiges hölzernes Pferd, dessen Bauch mit auserlesenen Kriegern gefüllt war.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Eines Morgens fanden die Trojaner die Achaier abgesegelt vor und am Strand ein riesiges Holzpferd zurückgelassen. Überzeugt, es sei eine Gabe an die Göttin Athena, zogen sie es hinter ihre Mauern. In jener Nacht schlüpften die Krieger aus dem Pferd und öffneten die Tore; das zurückgekehrte Heer strömte herein, und Troja wurde in Brand gesteckt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Die Archäologie hat gezeigt, dass die von Homer beschriebene Stadt keine Fantasie war. In Hisarlık wurden neun Hauptstadtschichten gefunden, jede aus der Asche der vorherigen erwachsen, einige von Feuer und Zerstörung gezeichnet. Das Holzpferd hat es vielleicht nie gegeben, aber Troja mit seinen Mauern, seinen Toren und seinem Fall war real.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Zehn Jahre lang belagerten die Achaier Troja, ohne die Mauern zu durchbrechen, und die Trojaner konnten sie nicht vom Strand vertreiben. Schließlich ersann Odysseus, berühmt für seine List, einen Plan: ein riesiges hölzernes Pferd, dessen Bauch mit auserlesenen Kriegern gefüllt war.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Eines Morgens fanden die Trojaner die Achaier abgesegelt vor und am Strand ein riesiges Holzpferd zurückgelassen. Überzeugt, es sei eine Gabe an die Göttin Athena, zogen sie es hinter ihre Mauern. In jener Nacht schlüpften die Krieger aus dem Pferd und öffneten die Tore; das zurückgekehrte Heer strömte herein, und Troja wurde in Brand gesteckt.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Die Archäologie hat gezeigt, dass die von Homer beschriebene Stadt keine Fantasie war. In Hisarlık wurden neun Hauptstadtschichten gefunden, jede aus der Asche der vorherigen erwachsen, einige von Feuer und Zerstörung gezeichnet. Das Holzpferd hat es vielleicht nie gegeben, aber Troja mit seinen Mauern, seinen Toren und seinem Fall war real.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Weiterlesen ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">BERÜHMTE PERSÖNLICHKEITEN</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             <img src="https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_homeros_szjoed" alt="Homer" loading="lazy" class="w-14 h-14 rounded-full object-cover shrink-0" />
             <div><h3 class="font-display font-bold text-obsidian">Homer</h3>
@@ -457,7 +478,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">QUELLEN</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Fachliteratur und Standardwerke</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Eine Auswahl wichtiger Publikationen und amtlicher Unterlagen zu Troja; die Zusammenfassungen sind als Einstieg gedacht.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://zenon.dainst.org/Record/000158887" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Klassische Studie</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Troy and the Trojans</h3>
@@ -568,10 +589,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Von</th><th class="text-left px-5 py-2 font-medium">Entfernung</th><th class="text-left px-5 py-2 font-medium">Fahrzeit</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Dorf Tevfikiye</td><td class="px-5 py-2.5 text-slateink">~1 km</td><td class="px-5 py-2.5 text-slateink">~3 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zentrum von Çanakkale</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Flughafen Çanakkale</td><td class="px-5 py-2.5 text-slateink">~30 km</td><td class="px-5 py-2.5 text-slateink">~30 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Geyikli (Fähre nach Bozcaada)</td><td class="px-5 py-2.5 text-slateink">~35 km</td><td class="px-5 py-2.5 text-slateink">~40 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Assos (Behramkale)</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 Std. 15 Min.</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Istanbul</td><td class="px-5 py-2.5 text-slateink">~330 km</td><td class="px-5 py-2.5 text-slateink">~4 Std.</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Troja + Troja-Museum</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Gehen Sie den Rundweg um die Ruinen in der Kühle des Vormittags und lassen Sie sich im Museum die Geschichte hinter den eben gesehenen Mauern und Funden erzählen. Beschließen Sie den Tag beim Filmpferd an der Uferpromenade von Çanakkale.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Troja + Alexandria Troas + Assos</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Folgen Sie nach Troja der Küste nach Süden zu den Ruinen von Alexandria Troas. Beenden Sie den Tag bei Sonnenuntergang am Athenatempel in Behramkale; das Kombiticket schließt Assos ein.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Öffentliche Verkehrsmittel</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Von Çanakkale fahren regelmäßig Minibusse in Richtung Tevfikiye/Troja; die Fahrpläne ändern sich saisonal, prüfen Sie die letzte Rückfahrt also vorab. Von Istanbul aus führt die Fahrt über die Çanakkale-1915-Brücke.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Tipps</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Auf dem Hügel gibt es wenig Schatten: Kommen Sie im Sommer früh oder spät am Tag und nehmen Sie Hut und Wasser mit. Wenn Sie den nummerierten Infotafeln am Weg der Reihe nach folgen, lässt sich das Gewirr der Schichten viel leichter verstehen.</p></div>
         </div>
@@ -656,6 +677,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -663,7 +688,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

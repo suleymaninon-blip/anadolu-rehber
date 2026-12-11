@@ -35,6 +35,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "ラオディキア", "description": "ラオディキアのガイド。デニズリ近郊の七つの教会の一つで、アナトリア最大の競技場、シリア通り、二つの劇場、教会があります。料金、開館時間、交通。", "url": "https://anatoliaguides.com/ja/laodikeia/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laodikeia%2C_Tempel.jpg?width=1200", "inLanguage": "ja", "address": {"@type": "PostalAddress", "addressLocality": "Denizli", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.8394, "longitude": 29.1072}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ラオディキアはどこにありますか？", "acceptedAnswer": {"@type": "Answer", "text": "デニズリの北約6 km、ゴンジャル地区のパムッカレへ向かう道沿いにあります。デニズリ中心部から車で約10分です。"}}, {"@type": "Question", "name": "入場料はいくらですか？ミュゼカルトは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、ミュゼカルトが使えます。大人料金は、トルコ国民が200 TL、外国人が€12で、2027年4月1日から外国人料金は€13になります。18歳未満と65歳以上のトルコ国民は無料です。"}}, {"@type": "Question", "name": "いつ開いていますか？", "acceptedAnswer": {"@type": "Answer", "text": "毎日開いています。夏季（5月1日〜10月1日）は08:00〜21:00、冬季（10月1日〜4月30日）は08:00〜17:00で、チケット売り場は閉場時刻に閉まります。"}}, {"@type": "Question", "name": "ラオディキアとヒエラポリスは同じ場所ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。隣り合ってはいますが、別々の古代都市です。ヒエラポリスはパムッカレの石灰棚の上にあり、ラオディキアはそこから約10 km南のデニズリ近くにあります。1日で両方を見学できます。"}}, {"@type": "Question", "name": "なぜラオディキアは七つの教会の一つなのですか？", "acceptedAnswer": {"@type": "Answer", "text": "ヨハネの黙示録（1:11および3:14〜22）は小アジアの七つの教会に宛てられており、ラオディキアはその一つだからです。2010年に発見された大きなバシリカは、このキリスト教の歴史を示す最も印象的な証拠です。"}}, {"@type": "Question", "name": "ラオディキアはユネスコ世界遺産ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。都市は2013年にユネスコの世界遺産暫定リストに登録されました。これは、正式登録に向けた予備的な段階です。"}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -128,13 +145,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">都市</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">リュコス谷の豊かな大都市</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">ラオディキアは、デニズリの北約6 km、リュコス（チュリュクス川）、カプロス（バシュル川）、アソポス（ギュミュシュ川）の流れに囲まれた台地にあります。都市の面積は約5平方キロメートルで、四方を墓地に囲まれています。発掘により、集落が銅石器時代（紀元前5500年ごろ）から紀元7世紀まで途切れずに続いたことがわかっています。</p>
-        <p class="text-slateink leading-relaxed ">最初の名はロアスで、続いてゼウスの都市を意味するディオスポリスと呼ばれました。紀元前3世紀半ば、アンティオコス2世が都市を再建し、妃ラオディケにちなんで名づけました。ローマの支配は紀元前130〜129年ごろに始まりました。十字路にあることから交易の中心となり、最も重要な商品は織物で、ラオディキアの布は紀元301年のディオクレティアヌスの最高価格令にも登場します。</p>
-        <p class="text-slateink leading-relaxed ">ラオディキアは、1〜3世紀に最盛期を迎え、4〜6世紀に二度目の隆盛を迎えました。ヨハネの黙示録の七つの教会の一つであり、初期キリスト教の重要な中心でしたが、7世紀初めのポカス帝の時代の大地震の後に放棄されました。人々はデニズリの城塞周辺とヒサルキョイに移り、中世の都市名ラディクが、やがてデニズリとなりました。</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">ラオディキアは、デニズリの北約6 km、リュコス（チュリュクス川）、カプロス（バシュル川）、アソポス（ギュミュシュ川）の流れに囲まれた台地にあります。都市の面積は約5平方キロメートルで、四方を墓地に囲まれています。発掘により、集落が銅石器時代（紀元前5500年ごろ）から紀元7世紀まで途切れずに続いたことがわかっています。</p>
+        <p class="text-slateink leading-relaxed  ">最初の名はロアスで、続いてゼウスの都市を意味するディオスポリスと呼ばれました。紀元前3世紀半ば、アンティオコス2世が都市を再建し、妃ラオディケにちなんで名づけました。ローマの支配は紀元前130〜129年ごろに始まりました。十字路にあることから交易の中心となり、最も重要な商品は織物で、ラオディキアの布は紀元301年のディオクレティアヌスの最高価格令にも登場します。</p>
+        <p class="text-slateink leading-relaxed  m-ek">ラオディキアは、1〜3世紀に最盛期を迎え、4〜6世紀に二度目の隆盛を迎えました。ヨハネの黙示録の七つの教会の一つであり、初期キリスト教の重要な中心でしたが、7世紀初めのポカス帝の時代の大地震の後に放棄されました。人々はデニズリの城塞周辺とヒサルキョイに移り、中世の都市名ラディクが、やがてデニズリとなりました。</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         <blockquote class="bg-obsidian text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
@@ -166,7 +184,7 @@
           <button type="button" data-val="early" class="filter-btn">最初の集落</button><button type="button" data-val="hellen" class="filter-btn">ヘレニズム期とローマ期</button><button type="button" data-val="christian" class="filter-btn">キリスト教時代</button><button type="button" data-val="modern" class="filter-btn">発掘</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="early" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">紀元前5500年ごろ</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">アソポスの丘の最初の集落</h3>
@@ -219,7 +237,7 @@
         <button type="button" data-val="public" class="filter-btn">公共建築</button><button type="button" data-val="sacred" class="filter-btn">聖域と教会</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-syria" data-group="public" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         
         <div class="p-6 flex-1 flex flex-col">
@@ -331,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -397,6 +415,8 @@
           <a href="#m-stadium" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">見どころを見る →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">すべての見どころを表示（7）</button>
+      </div>
     </div>
   </section>
 
@@ -408,7 +428,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">黙示録の「なまぬるい」教会</h2>
         <p class="text-stone-300 leading-relaxed">ラオディキアは、小アジアの七つの教会に宛てたヨハネの黙示録の手紙の一つ（1:11および3:14〜22）にその名を与えています。パウロもコロサイ人への手紙（4:16）で、ヒエラポリス、コロサイとともにラオディキアに言及しています。キリスト教は、1世紀後半にこの谷に伝わったと考えられています。</p><p class="text-stone-300 leading-relaxed">発掘では、都市内でいくつもの教会と家の教会が見つかっています。2010年に発見された大きなバシリカは、ラオディキアのキリスト教の歴史を示す最も印象的な証拠です。</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">黙示録3:14〜22</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">ラオディキアの共同体への手紙は、彼らを「なまぬるい」と責めており、その文言は何世紀にもわたって解釈されてきました。</p>
@@ -428,11 +448,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">伝説</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">七つの教会の一つ</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">ヨハネの黙示録には、ラオディキアの教会に宛てた厳しい手紙があります。「あなたは熱くも冷たくもなく、なまぬるい。わたしはあなたを口から吐き出そう」。解釈者たちは、この言葉を都市の富と誇りに結びつけることもあります。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">古代の歴史家タキトゥスは、紀元60年ごろにこの都市を襲った大地震の後、ラオディキアがローマに援助を求めず、自力で再建したと報告しています。豊かな交易都市にとって、それは誇りを超えた自信の表れでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">今日の発掘は、この都市がなぜこれほど自信にあふれていたかを示しています。記念碑的な街路、巨大な競技場、二つの劇場、そして壮麗な教会があるのです。</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">ヨハネの黙示録には、ラオディキアの教会に宛てた厳しい手紙があります。「あなたは熱くも冷たくもなく、なまぬるい。わたしはあなたを口から吐き出そう」。解釈者たちは、この言葉を都市の富と誇りに結びつけることもあります。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">古代の歴史家タキトゥスは、紀元60年ごろにこの都市を襲った大地震の後、ラオディキアがローマに援助を求めず、自力で再建したと報告しています。豊かな交易都市にとって、それは誇りを超えた自信の表れでした。</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">今日の発掘は、この都市がなぜこれほど自信にあふれていたかを示しています。記念碑的な街路、巨大な競技場、二つの劇場、そして壮麗な教会があるのです。</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">続きを読む ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ゆかりの人物</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">アントニウス・ポレモン</h3>
@@ -449,7 +470,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">参考文献</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">学術文献と主要文献</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">ユネスコの文書、発掘責任者の出版物、文化観光省の資料の一部です。トルコ語のものもあります。</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://whc.unesco.org/en/tentativelists/5823/" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">世界遺産</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Archaeological Site of Laodikeia</h3>
@@ -554,10 +575,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">出発地</th><th class="text-left px-5 py-2 font-medium">距離</th><th class="text-left px-5 py-2 font-medium">所要時間</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デニズリ市街</td><td class="px-5 py-2.5 text-slateink">~6 km</td><td class="px-5 py-2.5 text-slateink">~10分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">パムッカレ（ヒエラポリス）</td><td class="px-5 py-2.5 text-slateink">~10 km</td><td class="px-5 py-2.5 text-slateink">~15分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">ホナズ（コロサイの近く）</td><td class="px-5 py-2.5 text-slateink">~25 km</td><td class="px-5 py-2.5 text-slateink">~30分</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">デニズリ・チャルダク空港</td><td class="px-5 py-2.5 text-slateink">~70 km</td><td class="px-5 py-2.5 text-slateink">~1時間</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">セルチュク（エフェソス）</td><td class="px-5 py-2.5 text-slateink">~200 km</td><td class="px-5 py-2.5 text-slateink">~2時間30分</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">ラオディキア＋ヒエラポリス</h3><p class="text-sm text-slateink mt-2 leading-relaxed">朝の涼しいうちにラオディキアを見学し、午後はパムッカレのヒエラポリスと石灰棚へ向かいます。二つの遺跡は約10 km離れています。</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">夏の夕方の見学</h3><p class="text-sm text-slateink mt-2 leading-relaxed">夏は遺跡が21:00まで開いています。昼の暑さを避けて、夕方の光の中を歩くのがおすすめです。</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">公共交通機関</h3><p class="text-sm text-slateink mt-2 leading-relaxed">デニズリのバスターミナルからパムッカレまたはコルジュク方面のミニバスに乗ると、遺跡の近くまで行けます。路線と停留所は事前にご確認ください。</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">ヒント</h3><p class="text-sm text-slateink mt-2 leading-relaxed">遺跡には日陰が少ないため、夏は帽子、水、歩きやすい靴をお持ちください。発掘が続いているため、一部の区域が一時的に閉鎖されることがあります。</p></div>
         </div>
@@ -642,6 +663,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -649,7 +674,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {

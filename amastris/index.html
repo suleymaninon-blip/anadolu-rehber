@@ -34,6 +34,23 @@
   <link rel="stylesheet" href="/yerler/site.css" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TouristAttraction", "name": "Amastris (Amasra)", "description": "Bartın Amasra'daki Amastris: iki limanlı yarımada, Kemere Köprüsü, Bedesten, Kuşkayası Yol Anıtı ve Amasra Müzesi; tarih, ulaşım ve ziyaret bilgileri.", "url": "https://anatoliaguides.com/amastris/", "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amasra%2C_Turkey%2C_Castle%2C_view_from_the_island.jpg?width=1200", "inLanguage": "tr", "address": {"@type": "PostalAddress", "addressLocality": "Bartın", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.75, "longitude": 32.38}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Amastris ile Amasra aynı yer mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Amasra, antik Amastris'in değişmiş adıdır; antik kent bugünkü Amasra yarımadasının altındadır."}}, {"@type": "Question", "name": "Amasra hangi ilde?", "acceptedAnswer": {"@type": "Answer", "text": "Amasra Bartın iline bağlı bir ilçedir. Bazı eski kaynaklarda Karabük'le karıştırıldığı olur, ancak Karabük ayrı bir ildir."}}, {"@type": "Question", "name": "Kenti kim kurdu?", "acceptedAnswer": {"@type": "Answer", "text": "Strabon'a göre Oxyathres'in kızı, III. Dareios'un yeğeni olan Amastris, Sesamos, Kytoros, Kromna ve Tieion yerleşimlerini birleştirerek kenti kurdu."}}, {"@type": "Question", "name": "Giriş ücretli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Köprü, limanlar ve Kuşkayası açık alandır. Müze ve kale için güncel ücreti muze.gov.tr'den doğrulayın; biz resmî bir rakam teyit edemedik."}}, {"@type": "Question", "name": "Kuşkayası Yol Anıtı nerede?", "acceptedAnswer": {"@type": "Answer", "text": "Amasra'nın yaklaşık 4 km güneyinde, Bartın–Amasra yolunun kenarındadır; araçla ya da taksiyle ulaşılır."}}, {"@type": "Question", "name": "Ne kadar sürede gezilir?", "acceptedAnswer": {"@type": "Answer", "text": "Köprü, kale, Bedesten ve müze için yarım gün yeterlidir. Kuşkayası ve Boztepe'yi eklerseniz bir günü planlayın."}}]}]}</script>
   <script src="/assets/kaynak.js" data-kaynak="web"></script>
+  <style>
+    /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
+    @media (max-width: 639px) {
+      .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+        margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
+        -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
+      .m-kaydir::-webkit-scrollbar { display: none; }
+      .m-kaydir > * { flex: 0 0 84%; scroll-snap-align: start; }
+      .m-kaydir > [hidden] { display: none; }
+      .m-devam.m-kapali > .m-ek { display: none; }
+      #walk-stops.m-kisa > li:nth-child(n+4) { display: none; }
+      #walk-stops.m-kisa > li:nth-child(3) { padding-bottom: 0; }
+      #walk-stops.m-kisa > li:nth-child(3) > span.absolute.w-px { display: none; }
+    }
+    @media (min-width: 640px) { .m-yalniz { display: none; } }
+    .m-yalniz-gizli { display: none !important; }
+  </style>
 </head>
 <body class="antialiased bg-limestone text-obsidian font-sans selection:bg-terracotta selection:text-white">
 
@@ -127,13 +144,14 @@
 
   <section id="story" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-7 space-y-5">
+      <div class="lg:col-span-7 space-y-5 m-devam m-kapali">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KENT</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian">Bir kraliçenin kurduğu kent</h2>
-        <p class="text-slateink leading-relaxed text-base sm:text-lg">Strabon, Amastris&#39;i Parthenios Irmağı&#39;nın doğusunda, iki yanında liman bulunan bir yarımada üzerinde anlatır. Kenti kuran Amastris, Herakleia tiranı Dionysios&#39;un karısı ve Oxyathres&#39;in kızıdır; yani Perslerin son kralı III. Dareios&#39;un yeğenidir. Strabon&#39;a göre kenti Sesamos, Kytoros, Kromna ve Tieion adlı dört yerleşimi birleştirerek kurdu; Tieion çok geçmeden ayrıldı, diğerleri birlikte kaldı. Sesamos kentin kalesi sayıldı.</p>
-        <p class="text-slateink leading-relaxed ">Amastris, Büyük İskender&#39;in komutanı Krateros&#39;la, sonra Herakleia tiranı Dionysios&#39;la, MÖ 302&#39;de de Lysimakhos&#39;la evlendi. Lysimakhos ayrılınca Herakleia&#39;ya dönüp kendi adına yönetti; MÖ 284 dolayında öldü. Kent onun adıyla anılmayı sürdürdü, Roma çağında da Paphlagonia&#39;nın önemli limanlarından biri oldu.</p>
-        <p class="text-slateink leading-relaxed ">Genç Plinius, Bithynia valisiyken İmparator Traianus&#39;a yazdığı mektupta Amastris&#39;i güzel bir kent olarak anar ve uzun bir caddesinin kenarındaki akarsuyun kapatılmasını önerir. Bizans döneminde piskoposluk merkezi olan kent, 13. yüzyıldan sonra Cenevizlilerin Karadeniz ticaret üssü oldu, 15. yüzyılda Osmanlı yönetimine geçti. Bugünkü adı Amastris&#39;ten gelir.</p>
+        <p class="text-slateink leading-relaxed text-base sm:text-lg ">Strabon, Amastris&#39;i Parthenios Irmağı&#39;nın doğusunda, iki yanında liman bulunan bir yarımada üzerinde anlatır. Kenti kuran Amastris, Herakleia tiranı Dionysios&#39;un karısı ve Oxyathres&#39;in kızıdır; yani Perslerin son kralı III. Dareios&#39;un yeğenidir. Strabon&#39;a göre kenti Sesamos, Kytoros, Kromna ve Tieion adlı dört yerleşimi birleştirerek kurdu; Tieion çok geçmeden ayrıldı, diğerleri birlikte kaldı. Sesamos kentin kalesi sayıldı.</p>
+        <p class="text-slateink leading-relaxed  ">Amastris, Büyük İskender&#39;in komutanı Krateros&#39;la, sonra Herakleia tiranı Dionysios&#39;la, MÖ 302&#39;de de Lysimakhos&#39;la evlendi. Lysimakhos ayrılınca Herakleia&#39;ya dönüp kendi adına yönetti; MÖ 284 dolayında öldü. Kent onun adıyla anılmayı sürdürdü, Roma çağında da Paphlagonia&#39;nın önemli limanlarından biri oldu.</p>
+        <p class="text-slateink leading-relaxed  m-ek">Genç Plinius, Bithynia valisiyken İmparator Traianus&#39;a yazdığı mektupta Amastris&#39;i güzel bir kent olarak anar ve uzun bir caddesinin kenarındaki akarsuyun kapatılmasını önerir. Bizans döneminde piskoposluk merkezi olan kent, 13. yüzyıldan sonra Cenevizlilerin Karadeniz ticaret üssü oldu, 15. yüzyılda Osmanlı yönetimine geçti. Bugünkü adı Amastris&#39;ten gelir.</p>
         
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button>
       </div>
       <div class="lg:col-span-5 space-y-5">
         
@@ -161,7 +179,7 @@
           <button type="button" data-val="hellenistic" class="filter-btn">Hellenistik</button><button type="button" data-val="roman" class="filter-btn">Roma</button><button type="button" data-val="byzantine" class="filter-btn">Bizans</button><button type="button" data-val="genoese" class="filter-btn">Ceneviz &amp; Osmanlı</button><button type="button" data-val="modern" class="filter-btn">Kazılar</button>
         </div>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <article data-group="hellenistic" class="timeline-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm">
           <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2.5 py-1 rounded-full">MÖ 300 dolayı</span>
           <h3 class="font-display text-lg font-bold text-obsidian mt-3">Amastris kuruldu</h3>
@@ -214,7 +232,7 @@
         <button type="button" data-val="roman" class="filter-btn">Roma Kalıntıları</button><button type="button" data-val="fortress" class="filter-btn">Kale &amp; Liman</button><button type="button" data-val="museum" class="filter-btn">Müze</button>
       </div>
     </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
       <article id="m-kuskayasi" data-group="roman" class="monument-item bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition-shadow flex flex-col">
         <button type="button" class="zoom block h-48 w-full overflow-hidden bg-obsidian" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Amasra_Ku%C5%9Fkayas%C4%B1.jpg?width=1920" data-cap="Kuşkayası Yol Anıtı" aria-label="Fotoğrafı büyüt: Kuşkayası Yol Anıtı"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amasra_Ku%C5%9Fkayas%C4%B1.jpg?width=800" alt="Kuşkayası Yol Anıtı" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></button>
         <div class="p-6 flex-1 flex flex-col">
@@ -326,7 +344,7 @@
           </ul>
         </div>
       </div>
-      <ol class="lg:col-span-7 relative">
+      <div class="lg:col-span-7"><ol id="walk-stops" class="relative m-kisa">
         <li class="walk-stop relative pl-14 pb-8 last:pb-0 transition-colors" data-i="0">
           <span class="absolute left-[19px] top-10 bottom-0 w-px bg-white/15" aria-hidden="true"></span>
           <span class="walk-num absolute left-0 top-0 w-10 h-10 rounded-full border border-gold/60 text-gold font-display font-bold flex items-center justify-center">1</span>
@@ -383,6 +401,8 @@
           <a href="#m-limanlar" class="inline-block mt-2 text-xs font-semibold text-gold hover:text-white">Yapıyı gör →</a>
         </li>
       </ol>
+      <button type="button" id="walk-more" class="m-yalniz mt-6 w-full px-5 py-3 rounded-full border border-gold/60 text-gold text-sm font-semibold">Bütün durakları göster (6)</button>
+      </div>
     </div>
   </section>
 
@@ -394,7 +414,7 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold">Amastris yeniden topraktan çıkıyor</h2>
         <p class="text-stone-300 leading-relaxed">2022&#39;de Amasra Müzesi&#39;nin kurtarma kazısıyla başlayan çalışmalar, 2024&#39;ten itibaren Bartın Üniversitesi&#39;nin yönettiği bilimsel kazıya dönüştü. Çalışmalar Bedesten çevresinde ve sütunlu yapıda yoğunlaşıyor; Roma kentinin sokak düzenini ve kamu yapılarını yeniden okumayı amaçlıyor.</p><p class="text-stone-300 leading-relaxed">Bu yüzden Amasra&#39;da gezerken sadece kaleiçi sokaklarını değil, kentin altındaki Roma katmanını da gözünüzün önüne getirebilirsiniz. Kazı alanlarına giriş duruma göre kısıtlı olabilir.</p>
       </div>
-      <div class="lg:col-span-6 grid gap-4">
+      <div class="m-kaydir lg:col-span-6 grid gap-4">
         <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
           <div class="flex items-center gap-3"><span class="font-display text-gold text-lg">01</span><h3 class="font-semibold text-white">Sütunlu yapı restorasyonu</h3></div>
           <p class="text-sm text-stone-300 mt-2 leading-relaxed">2022&#39;de başlayan restorasyon, Roma sütunlu yapısının ayakta kalan bölümlerini yeniden düzenledi.</p>
@@ -414,11 +434,12 @@
       <div class="lg:col-span-7">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">EFSANE</span>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1 mb-5">Kytoros&#39;un Şimşiri</h2>
-        <p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Strabon, Amastris topraklarında en iyi şimşirin yetiştiğini, özellikle Kytoros çevresinde bolca bulunduğunu yazar. Kytoros, Amastris&#39;in kurulduğu sırada birleştirilen dört yerleşimden biridir ve eskiden Sinopluların ticaret iskelesiydi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Bu şimşir antik dünyada ünlüydü; Romalı şair Catullus bir şiirinde, eski yatını anlatan bir hikâyeyi ‘Pontus&#39;lu Amastris&#39;e ve şimşirli Kytoros&#39;a&#39; seslenerek başlatır. Bu dizeler, kentin Roma dünyasında bir deniz ve ticaret adı olarak bilindiğini gösterir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4">Amasra&#39;nın kıyı sokaklarında yürürken adı geçen bu şimşirin Kytoros dağlarından geldiğini düşünmek, kentin antik ticaret ağındaki yerini hayal etmenin güzel bir yoludur.</p>
+        <div class="m-devam m-kapali"><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 ">Strabon, Amastris topraklarında en iyi şimşirin yetiştiğini, özellikle Kytoros çevresinde bolca bulunduğunu yazar. Kytoros, Amastris&#39;in kurulduğu sırada birleştirilen dört yerleşimden biridir ve eskiden Sinopluların ticaret iskelesiydi.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Bu şimşir antik dünyada ünlüydü; Romalı şair Catullus bir şiirinde, eski yatını anlatan bir hikâyeyi ‘Pontus&#39;lu Amastris&#39;e ve şimşirli Kytoros&#39;a&#39; seslenerek başlatır. Bu dizeler, kentin Roma dünyasında bir deniz ve ticaret adı olarak bilindiğini gösterir.</p><p class="font-editorial text-xl leading-relaxed text-slateink mb-4 m-ek">Amasra&#39;nın kıyı sokaklarında yürürken adı geçen bu şimşirin Kytoros dağlarından geldiğini düşünmek, kentin antik ticaret ağındaki yerini hayal etmenin güzel bir yoludur.</p>
+        <button type="button" class="m-devam-btn m-yalniz mt-1 text-sm font-semibold text-terracotta">Devamını oku ↓</button></div>
       </div>
       <div class="lg:col-span-5">
         <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">ÜNLÜ KİŞİLER</span>
-        <div class="mt-4 grid gap-4 ">
+        <div class="m-kaydir mt-4 grid gap-4 ">
           <div class="bg-white rounded-2xl border border-stone-200 p-5 flex gap-4">
             
             <div><h3 class="font-display font-bold text-obsidian">Kraliçe Amastris</h3>
@@ -435,7 +456,7 @@
       <span class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">KAYNAKLAR</span>
       <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">Akademik yayınlar ve temel eserler</h2>
       <p class="text-slateink mt-2 max-w-2xl mb-10">Amastris üzerine antik kaynaklar, resmî bir kent rehberi, kazı haberleri ve bir üniversite tanıtımı; çoğu Türkçe ya da İngilizcedir.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="m-kaydir grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/12C*.html" target="_blank" rel="noopener" class="bg-white rounded-2xl p-6 border border-stone-200 hover:border-terracotta/60 hover:shadow-md transition flex flex-col">
           <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Antik Kaynak</span>
           <h3 class="font-display font-bold text-obsidian mt-2 leading-snug">Geographika XII.3.10</h3>
@@ -546,10 +567,10 @@
           <table class="w-full text-sm"><thead class="text-stone-500 text-xs"><tr><th class="text-left px-5 py-2 font-medium">Nereden</th><th class="text-left px-5 py-2 font-medium">Mesafe</th><th class="text-left px-5 py-2 font-medium">Süre</th></tr></thead>
             <tbody><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Bartın şehir merkezi</td><td class="px-5 py-2.5 text-slateink">~15 km</td><td class="px-5 py-2.5 text-slateink">~20 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Zonguldak</td><td class="px-5 py-2.5 text-slateink">~75 km</td><td class="px-5 py-2.5 text-slateink">~1 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Safranbolu</td><td class="px-5 py-2.5 text-slateink">~110 km</td><td class="px-5 py-2.5 text-slateink">~2 sa</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Karabük</td><td class="px-5 py-2.5 text-slateink">~125 km</td><td class="px-5 py-2.5 text-slateink">~2 sa 15 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">Ankara</td><td class="px-5 py-2.5 text-slateink">~370 km</td><td class="px-5 py-2.5 text-slateink">~4 sa 45 dk</td></tr><tr class="border-t border-stone-100"><td class="px-5 py-2.5 text-obsidian">İstanbul</td><td class="px-5 py-2.5 text-slateink">~420 km</td><td class="px-5 py-2.5 text-slateink">~5 sa 30 dk</td></tr></tbody></table>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Amasra tek gün</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Sabah Kuşkayası Yol Anıtı&#39;nı görün, öğleden önce Kemere Köprüsü&#39;nden kale ve müzeye geçin; öğleden sonra Bedesten ve limanlarda dolaşıp günü Boztepe&#39;de gün batımıyla kapatın.</p></div><div class="bg-travertine rounded-2xl p-5"><h3 class="font-semibold text-obsidian text-sm">Paphlagonia rotası</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Bartın&#39;dan Uzunöz köyü ve Kuşkayası üzerinden Amasra&#39;ya inen antik yol rotasını izleyin; bu güzergâh resmî Paphlagonia Rüyası rehberinde tanımlanmıştır.</p></div>
         </div>
-        <div class="grid sm:grid-cols-2 gap-4">
+        <div class="m-kaydir grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">Toplu taşıma</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Bartın otogarından Amasra&#39;ya düzenli minibüs ve otobüs seferleri vardır; yaz sezonunda seferler sıklaşır. Araçla gelenler yarımadaya girişteki otoparkları kullanmalıdır.</p></div>
           <div class="rounded-2xl border border-stone-200 p-5"><h3 class="font-semibold text-obsidian text-sm">İpuçları</h3><p class="text-sm text-slateink mt-2 leading-relaxed">Yaz hafta sonlarında erken gelin; yarımada sokakları dar ve taş döşelidir, rahat ayakkabı giyin. Kuşkayası için araç ya da taksi gerekir; yol kenarında dikkatli olun.</p></div>
         </div>
@@ -634,6 +655,10 @@
   <script src="/assets/ziyaretci.js" defer></script>
   
   <script>
+    document.querySelectorAll('.m-devam-btn').forEach(b => b.addEventListener('click', () => { b.closest('.m-devam').classList.remove('m-kapali'); b.classList.add('m-yalniz-gizli'); }));
+    (() => { const ol = document.getElementById('walk-stops'), b = document.getElementById('walk-more'); if (!ol || !b) return;
+      const ac = () => { ol.classList.remove('m-kisa'); b.classList.add('m-yalniz-gizli'); };
+      b.addEventListener('click', ac); const loc = document.getElementById('walk-locate'); if (loc) loc.addEventListener('click', ac); })();
     document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
     document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
     document.querySelectorAll('[data-filter]').forEach(bar => {
@@ -641,7 +666,7 @@
       bar.addEventListener('click', e => {
         const b = e.target.closest('.filter-btn'); if (!b) return;
         bar.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('is-on', x === b));
-        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; });
+        document.querySelectorAll(sel).forEach(el => { el.hidden = b.dataset.val !== 'all' && el.dataset.group !== b.dataset.val; }); const k = document.querySelector(sel) && document.querySelector(sel).parentElement; if (k) k.scrollLeft = 0;
       });
     });
     {
