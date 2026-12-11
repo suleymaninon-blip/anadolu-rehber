@@ -151,9 +151,11 @@
       kart.innerHTML = `<div style="font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:${renk(ev.renk)};margin-bottom:4px">${esc(u.legend[ev.renk])} · ${i + 1}/${N}</div>
         <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.1;margin-bottom:6px">${esc(baslik)}</div>
         <div style="font-size:13px;line-height:1.5;color:rgba(243,239,230,.88)">${esc(yazi)}</div>
+        ${ev.tartisma ? `<div style="font-size:11.5px;line-height:1.45;color:rgba(243,239,230,.6);font-style:italic;margin-top:6px">${esc(u.debated)}</div>` : ''}
         <div style="display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px">
         ${url ? `<a href="${url}" style="font-size:12px;font-weight:600;color:${renk(ev.renk)}">${ev.ekler ? esc(({ tr: 'Göbeklitepe', en: 'Göbeklitepe', de: 'Göbekli Tepe', ru: 'Гёбекли-Тепе', ja: 'ギョベクリ・テペ' })[dil()]) + ' →' : esc(u.read)}</a>` : ''}
-        ${(ev.ekler || []).map(ek => { const u2 = yerUrl(ek.slug); return u2 ? `<a href="${u2}" style="font-size:12px;font-weight:600;color:${renk(ev.renk)}">${esc(ek.ad[dil()] || ek.ad.en)} →</a>` : ''; }).join('')}</div>`;
+        ${(ev.ekler || []).map(ek => { const u2 = yerUrl(ek.slug); return u2 ? `<a href="${u2}" style="font-size:12px;font-weight:600;color:${renk(ev.renk)}">${esc(ek.ad[dil()] || ek.ad.en)} →</a>` : ''; }).join('')}</div>
+        ${ev.kaynak ? `<div style="font-size:11px;margin-top:8px;color:rgba(243,239,230,.55)">${esc(u.src)}: <a href="${esc(ev.kaynak[1])}" target="_blank" rel="noopener" style="color:rgba(243,239,230,.75);text-decoration:underline">${esc(ev.kaynak[0])}</a></div>` : ''}`;
       const gorulen = [...new Set(E.slice(0, i + 1).map(x => x.renk))];
       lejant.innerHTML = gorulen.map(r => `<span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${renk(r)};box-shadow:0 0 6px ${renk(r)};margin-right:5px;vertical-align:middle"></span>${esc(u.legend[r])}</span>`).join('');
     }
