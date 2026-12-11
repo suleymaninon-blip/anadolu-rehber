@@ -942,7 +942,7 @@ function cizIstatistik() {
   const enCokBegeni = F.filter(f => f.onaylandi).sort((a, b) => (b.begeni || 0) - (a.begeni || 0))[0];
   const enAktif = [...liste].sort((a, b) => b.toplam - a.toplam)[0];
   const ozet = [
-    [Object.keys(satirlar).length, 'ören yerine katkı geldi', `118 yerin %${Math.round(Object.keys(satirlar).length / 118 * 100)}'si`],
+    [Object.keys(satirlar).length, 'ören yerine katkı geldi', `128 yerin %${Math.round(Object.keys(satirlar).length / 128 * 100)}'si`],
     [enAktif ? enAktif.ad : '—', 'en hareketli yer', enAktif ? `${enAktif.toplam} kayıt` : ''],
     [enCokBegeni ? `♥ ${enCokBegeni.begeni || 0}` : '—', 'en çok beğenilen fotoğraf', enCokBegeni ? `${enCokBegeni.kullanici_adi} · ${orenIsim(enCokBegeni.oren_yeri_id)}` : ''],
     [new Set(F.map(f => (f.kullanici_adi || '').trim().toLocaleLowerCase('tr'))).size, 'farklı fotoğrafçı', 'gönüllü fotoğrafçılarımız'],

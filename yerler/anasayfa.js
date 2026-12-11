@@ -1,4 +1,4 @@
-// Ana sayfanın yer verisini (kökteki sites-data.js) uygulamadaki 118 yerden ve hazır sayfalardan üretir.
+// Ana sayfanın yer verisini (kökteki sites-data.js) uygulamadaki uygulamadaki yerlerden ve hazır sayfalardan üretir.
 // Kullanım: node yerler/anasayfa.js   (derle.py her derlemede bunu da çalıştırır)
 const fs = require('fs');
 const path = require('path');
@@ -131,7 +131,7 @@ const out = YERLER.map(y => {
 const featured = out.filter(s => s.ready).sort((a, b) => a.rank - b.rank).slice(0, 24).map(s => s.slug);
 out.forEach(s => { s.featured = featured.includes(s.slug); delete s.rank; });
 
-const header = '// Anatolia Guides — 118 ören yeri. BU DOSYA OTOMATİK ÜRETİLİR (node yerler/anasayfa.js); elle düzenlemeyin.\n' +
+const header = '// Anatolia Guides — ören yerleri. BU DOSYA OTOMATİK ÜRETİLİR (node yerler/anasayfa.js); elle düzenlemeyin.\n' +
   '// Kaynak: uygulama.html (YERLER, KOORDINATLAR, GALERI_MAP, ISIMLER_EN, ACIKLAMALAR_EN) ve yerler/icerik/*.json\n';
 fs.writeFileSync(path.join(ROOT, 'sites-data.js'), header + 'window.ANATOLIA_SITES_DATA = ' + JSON.stringify(out, null, 1) +
   ';\nwindow.ANATOLIA_PHOTO_CREDITS = ' + JSON.stringify(credits) + ';\n');
