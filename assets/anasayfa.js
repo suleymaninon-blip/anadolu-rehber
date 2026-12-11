@@ -54,7 +54,7 @@
       film_troy_title: 'Anatolia: A Story Twelve Thousand Years Long',
       film_troy_desc: 'From Göbekli Tepe to Ani — ten sites, one journey across the civilizations of Anatolia.',
       film_2_title: 'Hermogenes & The Marble of Magnesia', film_2_desc: 'The architectural revolution of the pseudodipteral temple in the Meander Valley.',
-      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESUS · SELÇUK', film_label_next: 'COMING NEXT · 03',
+      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESUS · SELÇUK', film_label_next: 'COMING NEXT · 04', film_label_kap: "03 · 01:00 MIN", film_kap_place: "CAPPADOCIA · NEVŞEHİR", film_kap_title: "Cappadocia: The Story Inside the Stone", film_kap_desc: "From volcanic ash to fairy chimneys, rock-cut churches, underground cities and balloons at dawn — one minute in Cappadocia.",
       film_efes_title: 'Ephesus: The Light That Never Faded',
       film_efes_desc: 'From the last column of the Artemision to the Library of Celsus at sunset — one minute in the great city of Ionia.',
       film_3_title: 'Taş Tepeler: Before Agriculture', film_3_desc: 'Göbeklitepe and Karahantepe under the first light of Upper Mesopotamia.',
@@ -119,7 +119,7 @@
       film_troy_title: 'Anadolu: On İki Bin Yılın Hikâyesi',
       film_troy_desc: 'Göbeklitepe’den Ani’ye — on ören yeri, Anadolu medeniyetlerinde tek bir yolculuk.',
       film_2_title: 'Hermogenes & Magnesia’nın Mermeri', film_2_desc: 'Menderes Vadisi’nde psödodipteros tapınağın getirdiği mimari devrim.',
-      film_label_efes: '02 · 01:00 DK', film_efes_place: 'EFES · SELÇUK', film_label_next: 'SIRADAKİ · 03',
+      film_label_efes: '02 · 01:00 DK', film_efes_place: 'EFES · SELÇUK', film_label_next: 'SIRADAKİ · 04', film_label_kap: "03 · 01:00 DK", film_kap_place: "KAPADOKYA · NEVŞEHİR", film_kap_title: "Kapadokya: Taşın İçindeki Hikâye", film_kap_desc: "Volkan külünden peri bacalarına, kaya kiliselerinden yeraltı şehirlerine ve şafakta balonlara — Kapadokya’da bir dakika.",
       film_efes_title: 'Efes: Sönmeyen Işık',
       film_efes_desc: 'Artemision’un son sütunundan gün batımındaki Celsus Kütüphanesi’ne — İonia’nın büyük kentinde bir dakika.',
       film_3_title: 'Taş Tepeler: Tarımdan Önce', film_3_desc: 'Yukarı Mezopotamya’nın ilk ışığında Göbeklitepe ve Karahantepe.',
@@ -184,7 +184,7 @@
       film_troy_title: 'Anatolien: Eine Geschichte von zwölftausend Jahren',
       film_troy_desc: 'Von Göbekli Tepe bis Ani — zehn Stätten, eine Reise durch die Kulturen Anatoliens.',
       film_2_title: 'Hermogenes & der Marmor von Magnesia', film_2_desc: 'Die architektonische Revolution des pseudodipteralen Tempels im Mäandertal.',
-      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESOS · SELÇUK', film_label_next: 'DEMNÄCHST · 03',
+      film_label_efes: '02 · 01:00 MIN', film_efes_place: 'EPHESOS · SELÇUK', film_label_next: 'DEMNÄCHST · 04', film_label_kap: "03 · 01:00 MIN", film_kap_place: "KAPPADOKIEN · NEVŞEHİR", film_kap_title: "Kappadokien: Die Geschichte im Stein", film_kap_desc: "Von Vulkanasche zu Feenkaminen, Felsenkirchen, unterirdischen Städten und Ballons im Morgenlicht — eine Minute in Kappadokien.",
       film_efes_title: 'Ephesos: Das Licht, das nie erlosch',
       film_efes_desc: 'Von der letzten Säule des Artemisions bis zur Celsus-Bibliothek im Abendlicht — eine Minute in der großen Stadt Ioniens.',
       film_3_title: 'Taş Tepeler: Vor dem Ackerbau', film_3_desc: 'Göbekli Tepe und Karahan Tepe im ersten Licht Obermesopotamiens.',
@@ -249,7 +249,7 @@
       film_troy_title: 'Анатолия: история длиной в двенадцать тысяч лет',
       film_troy_desc: 'От Гёбекли-Тепе до Ани — десять памятников, одно путешествие по цивилизациям Анатолии.',
       film_2_title: 'Гермоген и мрамор Магнесии', film_2_desc: 'Архитектурная революция псевдодиптерального храма в долине Меандра.',
-      film_label_efes: '02 · 01:00 МИН', film_efes_place: 'ЭФЕС · СЕЛЬЧУК', film_label_next: 'СКОРО · 03',
+      film_label_efes: '02 · 01:00 МИН', film_efes_place: 'ЭФЕС · СЕЛЬЧУК', film_label_next: 'СКОРО · 04', film_label_kap: "03 · 01:00 МИН", film_kap_place: "КАППАДОКИЯ · НЕВШЕХИР", film_kap_title: "Каппадокия: история, скрытая в камне", film_kap_desc: "От вулканического пепла к «дымоходам фей», скальным церквям, подземным городам и воздушным шарам на рассвете — одна минута в Каппадокии.",
       film_efes_title: 'Эфес: свет, который не погас',
       film_efes_desc: 'От последней колонны Артемисиона до библиотеки Цельса на закате — одна минута в великом городе Ионии.',
       film_3_title: 'Таш-Тепелер: до земледелия', film_3_desc: 'Гёбекли-Тепе и Карахан-Тепе в первом свете Верхней Месопотамии.',
@@ -314,7 +314,7 @@
       film_troy_title: 'アナトリア：1万2千年の物語',
       film_troy_desc: 'ギョベクリ・テペからアニまで。10の遺跡を巡る、アナトリア文明の旅。',
       film_2_title: 'ヘルモゲネスとマグネシアの大理石', film_2_desc: 'メアンドロス渓谷に生まれた擬二重周柱式神殿という建築革命。',
-      film_label_efes: '02 · 1分00秒', film_efes_place: 'エフェソス · セルチュク', film_label_next: '次回作 · 03',
+      film_label_efes: '02 · 1分00秒', film_efes_place: 'エフェソス · セルチュク', film_label_next: '次回作 · 04', film_label_kap: "03 · 1分00秒", film_kap_place: "カッパドキア · ネヴシェヒル", film_kap_title: "カッパドキア：岩に秘められた物語", film_kap_desc: "火山灰から妖精の煙突、岩窟教会、地下都市、そして夜明けの気球まで。カッパドキアの1分間。",
       film_efes_title: 'エフェソス：消えることのない光',
       film_efes_desc: 'アルテミス神殿に残る最後の柱から、夕日に染まるケルスス図書館まで。イオニアの大都市を巡る1分間。',
       film_3_title: 'タシュ・テペレル：農耕以前', film_3_desc: '上部メソポタミアの最初の光に照らされたギョベクリ・テペとカラハン・テペ。',
@@ -390,6 +390,7 @@
   const FILMS = {
     anadolu: { file: 'anadolu', poster: '/assets/film/anadolu-poster.jpg', label: 'film_label_1', place: 'film_1_place', title: 'film_troy_title', desc: 'film_troy_desc' },
     efes: { file: 'efes', poster: '/assets/film/efes-poster.jpg', label: 'film_label_efes', place: 'film_efes_place', title: 'film_efes_title', desc: 'film_efes_desc' },
+    kapadokya: { file: 'kapadokya', poster: '/assets/film/kapadokya-poster.jpg', label: 'film_label_kap', place: 'film_kap_place', title: 'film_kap_title', desc: 'film_kap_desc' },
   };
   const FILM_LANGS = ['tr', 'en', 'de', 'ru', 'ja']; // seslendirmesi olan diller; diğerlerinde EN oynar
   let activeFilm = 'anadolu';
@@ -398,21 +399,37 @@
     const src = '/assets/film/' + FILMS[activeFilm].file + '-' + (FILM_LANGS.includes(currentLang) ? currentLang : 'en') + '.mp4';
     if (v.getAttribute('src') !== src) { const playing = !v.paused; v.setAttribute('src', src); if (playing) v.play(); }
   }
+  // Yan sütun: oynatıcıda olmayan bütün filmler kart olarak (tıklayınca ana oynatıcıya geçer)
+  function renderFilmAlts() {
+    const box = document.getElementById('film-alts'); if (!box) return;
+    box.innerHTML = Object.keys(FILMS).filter(k => k !== activeFilm).map(k => { const f = FILMS[k]; return `
+          <button type="button" data-film="${k}" class="film-alt w-full text-left p-3 rounded-xl bg-travertine/5 border border-travertine/10 hover:border-travertine/40 transition flex gap-4 items-center group/alt">
+            <span class="relative shrink-0 w-28 aspect-video rounded-lg overflow-hidden bg-black">
+              <img src="${f.poster}" alt="" class="w-full h-full object-cover" loading="lazy">
+              <span class="absolute inset-0 flex items-center justify-center"><span class="w-8 h-8 rounded-full bg-travertine/90 text-olive flex items-center justify-center group-hover/alt:scale-110 transition"><svg viewBox="0 0 24 24" class="w-4 h-4 ml-0.5" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-[10px] tracking-[0.2em] uppercase text-sand/60" data-i18n="${f.label}">${esc(t(f.label))}</span>
+              <span class="block font-serif-display text-xl mt-1 leading-snug" data-i18n="${f.title}">${esc(t(f.title))}</span>
+            </span>
+          </button>`; }).join('');
+  }
   function showFilm(key) {
-    activeFilm = key; const f = FILMS[key], other = FILMS[key === 'anadolu' ? 'efes' : 'anadolu'];
+    activeFilm = key; const f = FILMS[key];
     const set = (id, k) => { const el = document.getElementById(id); if (el) { el.setAttribute('data-i18n', k); el.textContent = t(k); } };
     set('film-main-label', f.label); set('film-main-place', f.place); set('film-main-title', f.title); set('film-main-desc', f.desc);
-    set('film-alt-label', other.label); set('film-alt-title', other.title);
-    const p = document.getElementById('film-alt-poster'); if (p) p.src = other.poster;
+    renderFilmAlts();
     const v = document.getElementById('film-1-video'); v.pause(); v.poster = f.poster; v.removeAttribute('src'); setFilmLang();
   }
   (function () {
     const v = document.getElementById('film-1-video'), b = document.getElementById('film-1-play'); if (!v || !b) return;
     b.addEventListener('click', () => { b.classList.add('hidden'); v.controls = true; v.play(); });
     v.addEventListener('ended', () => { v.controls = false; v.load(); b.classList.remove('hidden'); });
-    const alt = document.getElementById('film-alt');
-    if (alt) alt.addEventListener('click', () => {
-      showFilm(activeFilm === 'anadolu' ? 'efes' : 'anadolu');
+    renderFilmAlts();
+    const box = document.getElementById('film-alts');
+    if (box) box.addEventListener('click', e => {
+      const btn = e.target.closest('[data-film]'); if (!btn) return;
+      showFilm(btn.getAttribute('data-film'));
       b.classList.add('hidden'); v.controls = true; v.play();
       document.getElementById('film-1').scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
