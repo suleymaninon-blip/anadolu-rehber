@@ -61,7 +61,7 @@
       idx_kicker: 'THE COMPLETE DIRECTORY', idx_title: '118 Archaeological Sites',
       tab_visual: 'Visual Selection (24)', tab_full: 'Full Index (118)', all_regions: 'All 7 Regions',
       atlas_kicker: 'GEOGRAPHIC ATLAS', atlas_title: 'Explore by Region & Proximity',
-      atlas_all: 'All Anatolia', atlas_aegean: 'Aegean', atlas_lycia: 'Lycia & Pamphylia', atlas_tas: 'Taş Tepeler',
+      atlas_all: 'All Anatolia', atlas_aegean: 'Aegean', atlas_lycia: 'Lycia & Pamphylia', atlas_tas: 'Taş Tepeler', atlas_time: 'Time Journey',
       mag_kicker: 'GUIDE OF THE WEEK', mag_btn: 'Read the Guide', mag_title: 'Magnesia on the Maeander',
       mag_desc: 'Discover the architectural genius of Hermogenes, the sacred precinct of Artemis Leucophryene and one of the largest marble stadiums of antiquity.',
       mag_v1: '400 BCE', mag_s1: 'Refounded', mag_v2: '~30,000', mag_s2: 'Stadium Seats', mag_s3: 'From Ephesus',
@@ -126,7 +126,7 @@
       idx_kicker: 'TAM DİZİN', idx_title: '118 Ören Yeri',
       tab_visual: 'Görsel Seçki (24)', tab_full: 'Tam Dizin (118)', all_regions: 'Tüm 7 Bölge',
       atlas_kicker: 'COĞRAFİ ATLAS', atlas_title: 'Bölge ve Yakınlığa Göre Keşfet',
-      atlas_all: 'Tüm Anadolu', atlas_aegean: 'Ege', atlas_lycia: 'Likya & Pamfilya', atlas_tas: 'Taş Tepeler',
+      atlas_all: 'Tüm Anadolu', atlas_aegean: 'Ege', atlas_lycia: 'Likya & Pamfilya', atlas_tas: 'Taş Tepeler', atlas_time: 'Zaman Yolculuğu',
       mag_kicker: 'HAFTANIN REHBERİ', mag_btn: 'Rehberi Oku', mag_title: 'Menderes Magnesiası',
       mag_desc: 'Mimar Hermogenes’in dehasını, Artemis Leukophryene’nin kutsal alanını ve antik dünyanın en büyük mermer stadyumlarından birini keşfedin.',
       mag_v1: 'MÖ 400', mag_s1: 'Yeniden kuruluş', mag_v2: '~30.000', mag_s2: 'Stadyum kapasitesi', mag_s3: 'Efes’e uzaklık',
@@ -191,7 +191,7 @@
       idx_kicker: 'DAS VOLLSTÄNDIGE VERZEICHNIS', idx_title: '118 archäologische Stätten',
       tab_visual: 'Bildauswahl (24)', tab_full: 'Gesamtindex (118)', all_regions: 'Alle 7 Regionen',
       atlas_kicker: 'GEOGRAFISCHER ATLAS', atlas_title: 'Nach Region und Nähe entdecken',
-      atlas_all: 'Ganz Anatolien', atlas_aegean: 'Ägäis', atlas_lycia: 'Lykien & Pamphylien', atlas_tas: 'Taş Tepeler',
+      atlas_all: 'Ganz Anatolien', atlas_aegean: 'Ägäis', atlas_lycia: 'Lykien & Pamphylien', atlas_tas: 'Taş Tepeler', atlas_time: 'Zeitreise',
       mag_kicker: 'GUIDE DER WOCHE', mag_btn: 'Guide lesen', mag_title: 'Magnesia am Mäander',
       mag_desc: 'Entdecken Sie das architektonische Genie des Hermogenes, den heiligen Bezirk der Artemis Leukophryene und eines der größten Marmorstadien der Antike.',
       mag_v1: '400 v. Chr.', mag_s1: 'Neugründung', mag_v2: '~30.000', mag_s2: 'Plätze im Stadion', mag_s3: 'Von Ephesos',
@@ -256,7 +256,7 @@
       idx_kicker: 'ПОЛНЫЙ УКАЗАТЕЛЬ', idx_title: '118 археологических памятников',
       tab_visual: 'Избранное (24)', tab_full: 'Полный указатель (118)', all_regions: 'Все 7 регионов',
       atlas_kicker: 'ГЕОГРАФИЧЕСКИЙ АТЛАС', atlas_title: 'По регионам и расстоянию',
-      atlas_all: 'Вся Анатолия', atlas_aegean: 'Эгейский регион', atlas_lycia: 'Ликия и Памфилия', atlas_tas: 'Таш-Тепелер',
+      atlas_all: 'Вся Анатолия', atlas_aegean: 'Эгейский регион', atlas_lycia: 'Ликия и Памфилия', atlas_tas: 'Таш-Тепелер', atlas_time: 'Путешествие во времени',
       mag_kicker: 'ПУТЕВОДИТЕЛЬ НЕДЕЛИ', mag_btn: 'Читать путеводитель', mag_title: 'Магнесия на Меандре',
       mag_desc: 'Откройте архитектурный гений Гермогена, святилище Артемиды Левкофриены и один из крупнейших мраморных стадионов античности.',
       mag_v1: '400 до н. э.', mag_s1: 'Новое основание', mag_v2: '~30 000', mag_s2: 'Мест на стадионе', mag_s3: 'От Эфеса',
@@ -321,7 +321,7 @@
       idx_kicker: '完全版一覧', idx_title: '118の考古遺跡',
       tab_visual: 'ビジュアル選集（24）', tab_full: '全遺跡一覧（118）', all_regions: '全7地方',
       atlas_kicker: '地図で探す', atlas_title: '地方と距離から探す',
-      atlas_all: 'アナトリア全域', atlas_aegean: 'エーゲ海地方', atlas_lycia: 'リュキアとパンフィリア', atlas_tas: 'タシュ・テペレル',
+      atlas_all: 'アナトリア全域', atlas_aegean: 'エーゲ海地方', atlas_lycia: 'リュキアとパンフィリア', atlas_tas: 'タシュ・テペレル', atlas_time: '時の旅',
       mag_kicker: '今週のガイド', mag_btn: 'ガイドを読む', mag_title: 'メアンドロス河畔のマグネシア',
       mag_desc: '建築家ヘルモゲネスの才能、アルテミス・レウコフリュエネの聖域、そして古代最大級の大理石スタジアムを訪ねましょう。',
       mag_v1: '紀元前400年', mag_s1: '再建', mag_v2: '約3万', mag_s2: 'スタジアムの収容人数', mag_s3: 'エフェソスから',
@@ -581,6 +581,7 @@
     map = L.map('atlas-map', { scrollWheelZoom: false }).setView([38.9, 34.5], 6);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
     markersLayer = L.layerGroup().addTo(map);
+    window.agAtlas = () => ({ map, markersLayer });
     renderMapMarkers();
   }
   function renderMapMarkers() {
@@ -595,7 +596,7 @@
         .addTo(markersLayer);
     });
   }
-  function focusRegion(lat, lng, zoom) { if (map) map.setView([lat, lng], zoom, { animate: true }); }
+  function focusRegion(lat, lng, zoom) { if (window.agZaman) window.agZaman.kapat(); if (map) map.setView([lat, lng], zoom, { animate: true }); }
 
   function renderCredits() {
     const ul = document.getElementById('photo-credits'); if (!ul) return;

@@ -39,6 +39,8 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     #atlas-map { z-index: 10; }
+    #atlas-map.zaman-acik .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.62) saturate(.35) contrast(1.05); transition: filter .6s; }
+    #atlas-map.zaman-acik { background: #0d0f12; }
   </style>
 </head>
 <body class="antialiased selection:bg-terracotta/20 selection:text-olive">
@@ -314,6 +316,7 @@
           <button onclick="focusRegion(37.85, 27.6, 8)" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" data-i18n="atlas_aegean">Aegean</button>
           <button onclick="focusRegion(36.7, 30.3, 8)" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" data-i18n="atlas_lycia">Lycia & Pamphylia</button>
           <button onclick="focusRegion(37.4, 38.8, 8)" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" data-i18n="atlas_tas">Taş Tepeler</button>
+          <button onclick="agZaman && agZaman.ac()" data-atlas-btn="zaman" class="px-3 py-1.5 rounded-full bg-olive text-travertine border border-olive hover:bg-terracotta hover:border-terracotta">✦ <span data-i18n="atlas_time">Time Journey</span></button>
         </div>
       </div>
       <div id="atlas-map" class="w-full h-[460px] rounded-2xl border border-olive/15 shadow-sm"></div>
@@ -516,6 +519,8 @@
   <!-- SITE DATA & APP LOGIC -->
   <script src="sites-data.js"></script>
   <script src="assets/anasayfa.js"></script>
+  <script src="/assets/zaman-veri.js" defer></script>
+  <script src="/assets/zaman.js" defer></script>
 <script src="/assets/cevrimdisi.js" defer></script>
 <script src="/assets/nasil.js" defer></script>
 </body>
