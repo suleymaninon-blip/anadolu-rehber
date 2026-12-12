@@ -229,3 +229,16 @@ Sahibi Hattuşa Aslanlı Kapı'nın sivri kemerinden "A" logosunu (kendi üretti
 **SİTE YAYINDA (12 Aralık 2026, ~22:15):** `yayin` dalı main'e alındı; ön izleme kilidi ve noindex herkese açık sayfalardan kalktı (uygulama.html, admin, nokta, kayitli kapalı kalır), sitemap açık (645 adres). Artık main doğrudan yayındır; `yayin` dalı kullanılmıyor. Google Search Console: alan adı mülkü info@anatoliaguides.com hesabında doğrulandı (Workspace üzerinden otomatik), sitemap (tam URL ile) gönderildi, 12 Aralık: Başarılı, 645 sayfa.
 Sahibinin yapacakları: (`rehber_dogrulama.sql`, `ziyaretci_fotolari.sql`, `panel_roller.sql` 12 Aralık'ta çalıştırıldı ve doğrulandı; anon belge yükleme izni `rb_belge_yukle` de 12 Aralık'ta kaldırıldı, depoda yalnız `rb_belge_admin_oku` ve `rb_belge_admin_sil` var) Okyay gizlilik metnini okudu (12 Aralık); avukat (KVKK m.9 standart sözleşmeler, gizlilik metni, ortaklık sözleşmesi); eski kimlik belgesi yok (sahibi kontrol etti); X ve Instagram biyografi + site bağlantısı + X passkey.
 Açılışı beklemeyenler (12 Aralık'ta biten: Resend doğrulama + gönderen adresi, .com.tr → .com Natro "Direkt" yönlendirme, GitHub Pages Enforce HTTPS açık, `mail-gonder` JWT kapalı, keep-alive yeşil): fotoğrafı az yerler için fotoğraf turu (Adada, Pompeiopolis tek fotoğraflı); Gemini/Replicate harcama sınırı (uygulama açılmadan); DE/RU/JA metinlerinin anadili konuşan birine okutulması.
+
+## Sabah e-posta özeti (13 Aralık 2026)
+
+Sahibinin kuralları (değiştirme):
+- Posta kutusu yalnız **info@anatoliaguides.com** (Google Workspace). Gmail bağlantısı bu hesapla olmalı, kişisel hesapla değil; başka hesap görünüyorsa dur ve sahibine söyle.
+- **Hiçbir e-posta onaysız gönderilmez.** Rehberlere ve ziyaretçilere cevaplar yalnız Gmail'de **taslak** olarak hazırlanır; `send_message`, `reply`, `forward` kullanılmaz. Silme, arşivleme, spam işaretleme de yapılmaz.
+- Her gün **08:00 (Europe/Istanbul)**, her seferinde yeni oturum açan zamanlanmış görev; telefon bildirimi açık.
+
+Özetin içeriği (Türkçe, kısa):
+1. Son özetten (ya da son 24 saatten) beri gelen bildirim e-postaları — `yeni-kayit-bildirim` işlevinin attıkları: yeni rehber başvurusu, iletişim talebi, ziyaretçi fotoğrafı, ören yeri yorumu, rehber yorumu. Her biri için tek satır + "panelde onay bekliyor" (admin-panel.html'deki ilgili sayfa: `#rehberler`, `#talepler`, `#fotolar`, yorumlar).
+2. Cevap bekleyen ziyaretçi soruları (info@'ya yazan gerçek kişiler, otomatik bildirimler hariç), **en eskisi en üstte**, her birinde geçen süre. Talebe 48 saat içinde dönülmeli: 36 saati geçenler "48 saat dolmak üzere", 48'i geçenler "süre geçti" diye işaretlenir. Her biri için cevap taslağı hazırlanır (sorunun dilinde; rehber modeli komisyonsuz, ödemeye aracılık yok — bkz. "Rehber modeli").
+3. Google uyarıları: Search Console (ve diğer Google) e-postaları varsa konu + ne yapılması gerektiği.
+Hiçbir şey yoksa "Gece yeni bir şey gelmedi" de.
