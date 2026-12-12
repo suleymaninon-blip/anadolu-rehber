@@ -48,6 +48,8 @@
     #atlas-map { z-index: 10; }
     #atlas-map.zaman-acik .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.62) saturate(.35) contrast(1.05); transition: filter .6s; }
     #atlas-map.zaman-acik { background: #0d0f12; }
+    /* Zaman Yolculuğu / Anadolu'nun Mirası açıkken harita %50 büyük (460 → 690 px; ekrana sığacak kadar) */
+    @media (min-width: 640px) { #atlas-map.zaman-acik { height: max(460px, min(690px, calc(100vh - 150px))); } }
     /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
     @media (max-width: 639px) {
       .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;

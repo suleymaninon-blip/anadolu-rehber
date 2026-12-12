@@ -89,6 +89,7 @@
     harita = a.map; katmanlar = a.markersLayer;
     const zatenAcik = acik; acik = true;
     document.getElementById('atlas-map').classList.add('zaman-acik');
+    harita.invalidateSize({ animate: false });
     document.getElementById('zaman-katman').style.display = 'block'; kart.style.display = 'block';
     cubuk.classList.remove('hidden');
     if (katmanlar && harita.hasLayer(katmanlar)) harita.removeLayer(katmanlar);
@@ -105,6 +106,7 @@
     if (!acik) return;
     acik = false; oynuyor = false; cancelAnimationFrame(raf);
     document.getElementById('atlas-map').classList.remove('zaman-acik');
+    harita.invalidateSize({ animate: false });
     document.getElementById('zaman-katman').style.display = 'none'; kart.style.display = 'none';
     cubuk.classList.add('hidden');
     if (katmanlar && !harita.hasLayer(katmanlar)) harita.addLayer(katmanlar);
