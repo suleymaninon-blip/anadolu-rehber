@@ -13,6 +13,8 @@ BASE = "https://anatoliaguides.com"
 YAYINDA = False  # ön izleme kilidi açıkken arama motorlarına kapalı
 # Onaylı rehber olana kadar yer sayfalarındaki kutu rehber başvurusuna yönlendirir
 REHBER_VAR = False
+# Mobil uygulama yayına girene kadar yer sayfalarında "Uygulamada aç" yerine tıklanmayan "Uygulama yakında" görünür.
+UYGULAMA_VAR = False
 CLD = "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_{w}/{k}"
 
 UI = {
@@ -24,7 +26,7 @@ UI = {
                directions="Yol tarifi al", distances="Yaklaşık mesafeler (araçla)", **{"from": "Nereden"}, distance="Mesafe", time="Süre",
                transport="Toplu taşıma", tips="İpuçları", faqShort="SSS", faq="Sık Sorulan Sorular",
                nearby="Yakındaki ören yerleri", footerDesc="Anadolu'nun ören yerlerini tanıtan bağımsız rehber.",
-               footerNote="Tarihler ve ölçüler genel kabul gören kaynaklara dayanır.", credits="Fotoğraf künyeleri", guideTitle="Rehberle gezin", guideText="Bu yer için sertifikalı bir yerel rehber ayırtın ya da yeri uygulamada harita ve efsaneleriyle açın.", guideBtn="Rehber bul", guideSoonTitle="Rehber ağımız kuruluyor", guideSoonText="Sertifikalı rehber rezervasyonu çok yakında. Bu bölgede rehberlik yapıyorsanız başvurun; bu arada yeri uygulamada harita ve efsaneleriyle açabilirsiniz.", guideApplyBtn="Rehber olarak başvur", appBtn="Uygulamada aç", enlarge="Fotoğrafı büyüt", close="Kapat", prev="Önceki fotoğraf", next="Sonraki fotoğraf",
+               footerNote="Tarihler ve ölçüler genel kabul gören kaynaklara dayanır.", credits="Fotoğraf künyeleri", guideTitle="Rehberle gezin", guideText="Bu yer için sertifikalı bir yerel rehber ayırtın ya da yeri uygulamada harita ve efsaneleriyle açın.", guideBtn="Rehber bul", guideSoonTitle="Rehber ağımız kuruluyor", guideSoonText="Sertifikalı rehber rezervasyonu çok yakında. Bu bölgede rehberlik yapıyorsanız başvurun.", guideApplyBtn="Rehber olarak başvur", appBtn="Uygulamada aç", appSoon="Uygulama yakında", enlarge="Fotoğrafı büyüt", close="Kapat", prev="Önceki fotoğraf", next="Sonraki fotoğraf",
                nav=[("story", "Tanıtım"), ("history", "Tarihçe"), ("monuments", "Yapılar"), ("walk", "__WALK__"), ("sources", "Kaynaklar"), ("visit", "Ziyaret"), ("faq", "SSS")]),
     "en": dict(home="Home", menu="Open menu", explore="Explore", visitInfo="Visitor Info", history="HISTORY", all="All",
                monuments="KEY MONUMENTS", more="Read more", legend="LEGEND", people="FAMOUS PEOPLE",
@@ -34,7 +36,7 @@ UI = {
                directions="Get directions", distances="Approximate distances (by car)", **{"from": "From"}, distance="Distance", time="Time",
                transport="Public transport", tips="Tips", faqShort="FAQ", faq="Frequently Asked Questions",
                nearby="Nearby ancient sites", footerDesc="An independent guide to the ancient sites of Anatolia.",
-               footerNote="Dates and measurements are based on generally accepted sources.", credits="Photo credits", guideTitle="Visit with a guide", guideText="Book a certified local guide for this site, or open it in the app with its map and legends.", guideBtn="Find a guide", guideSoonTitle="Our guide network is opening", guideSoonText="Booking certified guides is coming soon. If you guide in this region, apply now; meanwhile, open the site in the app with its map and legends.", guideApplyBtn="Apply as a guide", appBtn="Open in the app", enlarge="Enlarge photo", close="Close", prev="Previous photo", next="Next photo",
+               footerNote="Dates and measurements are based on generally accepted sources.", credits="Photo credits", guideTitle="Visit with a guide", guideText="Book a certified local guide for this site, or open it in the app with its map and legends.", guideBtn="Find a guide", guideSoonTitle="Our guide network is opening", guideSoonText="Booking certified guides is coming soon. If you guide in this region, apply now.", guideApplyBtn="Apply as a guide", appBtn="Open in the app", appSoon="App coming soon", enlarge="Enlarge photo", close="Close", prev="Previous photo", next="Next photo",
                nav=[("story", "About"), ("history", "History"), ("monuments", "Monuments"), ("walk", "__WALK__"), ("sources", "Sources"), ("visit", "Visit"), ("faq", "FAQ")]),
 }
 
@@ -55,7 +57,7 @@ UI["de"] = dict(home="Startseite", menu="Menü öffnen", explore="Entdecken", vi
                directions="Route planen", distances="Ungefähre Entfernungen (mit dem Auto)", **{"from": "Von"}, distance="Entfernung", time="Fahrzeit",
                transport="Öffentliche Verkehrsmittel", tips="Tipps", faqShort="FAQ", faq="Häufige Fragen",
                nearby="Antike Stätten in der Nähe", footerDesc="Ein unabhängiger Führer zu den antiken Stätten Anatoliens.",
-               footerNote="Daten und Maße beruhen auf allgemein anerkannten Quellen.", credits="Bildnachweise", guideTitle="Mit Guide besichtigen", guideText="Buchen Sie für diese Stätte einen zertifizierten lokalen Guide oder öffnen Sie sie in der App mit Karte und Legenden.", guideBtn="Guide finden", guideSoonTitle="Unser Guide-Netzwerk entsteht", guideSoonText="Die Buchung zertifizierter Guides startet bald. Wenn Sie in dieser Region führen, bewerben Sie sich jetzt; bis dahin können Sie die Stätte in der App mit Karte und Legenden öffnen.", guideApplyBtn="Als Guide bewerben", appBtn="In der App öffnen", enlarge="Foto vergrößern", close="Schließen", prev="Vorheriges Foto", next="Nächstes Foto",
+               footerNote="Daten und Maße beruhen auf allgemein anerkannten Quellen.", credits="Bildnachweise", guideTitle="Mit Guide besichtigen", guideText="Buchen Sie für diese Stätte einen zertifizierten lokalen Guide oder öffnen Sie sie in der App mit Karte und Legenden.", guideBtn="Guide finden", guideSoonTitle="Unser Guide-Netzwerk entsteht", guideSoonText="Die Buchung zertifizierter Guides startet bald. Wenn Sie in dieser Region führen, bewerben Sie sich jetzt.", guideApplyBtn="Als Guide bewerben", appBtn="In der App öffnen", appSoon="App bald verfügbar", enlarge="Foto vergrößern", close="Schließen", prev="Vorheriges Foto", next="Nächstes Foto",
                nav=[("story", "Überblick"), ("history", "Geschichte"), ("monuments", "Bauwerke"), ("walk", "__WALK__"), ("sources", "Quellen"), ("visit", "Besuch"), ("faq", "FAQ")])
 UI["ru"] = dict(home="Главная", menu="Открыть меню", explore="Исследовать", visitInfo="Для посетителей", history="ИСТОРИЯ", all="Все",
                monuments="ГЛАВНЫЕ ПАМЯТНИКИ", more="Подробнее", legend="ЛЕГЕНДА", people="ИЗВЕСТНЫЕ ЛЮДИ",
@@ -65,7 +67,7 @@ UI["ru"] = dict(home="Главная", menu="Открыть меню", explore="
                directions="Проложить маршрут", distances="Примерные расстояния (на машине)", **{"from": "Откуда"}, distance="Расстояние", time="Время",
                transport="Общественный транспорт", tips="Советы", faqShort="Вопросы", faq="Часто задаваемые вопросы",
                nearby="Древние памятники поблизости", footerDesc="Независимый путеводитель по древним памятникам Анатолии.",
-               footerNote="Даты и размеры основаны на общепринятых источниках.", credits="Авторы фотографий", guideTitle="Экскурсия с гидом", guideText="Закажите сертифицированного местного гида или откройте это место в приложении с картой и легендами.", guideBtn="Найти гида", guideSoonTitle="Сеть гидов скоро откроется", guideSoonText="Бронирование сертифицированных гидов скоро станет доступно. Если вы работаете гидом в этом регионе, подайте заявку; а пока откройте место в приложении с картой и легендами.", guideApplyBtn="Стать гидом", appBtn="Открыть в приложении", enlarge="Увеличить фото", close="Закрыть", prev="Предыдущее фото", next="Следующее фото",
+               footerNote="Даты и размеры основаны на общепринятых источниках.", credits="Авторы фотографий", guideTitle="Экскурсия с гидом", guideText="Закажите сертифицированного местного гида или откройте это место в приложении с картой и легендами.", guideBtn="Найти гида", guideSoonTitle="Сеть гидов скоро откроется", guideSoonText="Бронирование сертифицированных гидов скоро станет доступно. Если вы работаете гидом в этом регионе, подайте заявку.", guideApplyBtn="Стать гидом", appBtn="Открыть в приложении", appSoon="Приложение скоро", enlarge="Увеличить фото", close="Закрыть", prev="Предыдущее фото", next="Следующее фото",
                nav=[("story", "Обзор"), ("history", "История"), ("monuments", "Памятники"), ("walk", "__WALK__"), ("sources", "Источники"), ("visit", "Посещение"), ("faq", "Вопросы")])
 UI["ja"] = dict(home="ホーム", menu="メニューを開く", explore="詳しく見る", visitInfo="訪問情報", history="歴史", all="すべて",
                monuments="主な見どころ", more="詳しく読む", legend="伝説", people="ゆかりの人物",
@@ -75,7 +77,7 @@ UI["ja"] = dict(home="ホーム", menu="メニューを開く", explore="詳し�
                directions="経路を表示", distances="おおよその距離（車）", **{"from": "出発地"}, distance="距離", time="所要時間",
                transport="公共交通機関", tips="ヒント", faqShort="FAQ", faq="よくある質問",
                nearby="近くの古代遺跡", footerDesc="アナトリアの古代遺跡を紹介する独立系ガイド。",
-               footerNote="年代と寸法は一般に認められた資料に基づいています。", credits="写真クレジット", guideTitle="ガイドと巡る", guideText="この遺跡の公認現地ガイドを予約するか、地図と伝説付きでアプリで開きましょう。", guideBtn="ガイドを探す", guideSoonTitle="ガイドネットワークを準備中", guideSoonText="公認ガイドの予約はまもなく開始します。この地域でガイドをされている方はご応募ください。それまではアプリで地図と伝説をご覧いただけます。", guideApplyBtn="ガイドとして応募", appBtn="アプリで開く", enlarge="写真を拡大", close="閉じる", prev="前の写真", next="次の写真",
+               footerNote="年代と寸法は一般に認められた資料に基づいています。", credits="写真クレジット", guideTitle="ガイドと巡る", guideText="この遺跡の公認現地ガイドを予約するか、地図と伝説付きでアプリで開きましょう。", guideBtn="ガイドを探す", guideSoonTitle="ガイドネットワークを準備中", guideSoonText="公認ガイドの予約はまもなく開始します。この地域でガイドをされている方はご応募ください。", guideApplyBtn="ガイドとして応募", appBtn="アプリで開く", appSoon="アプリは近日公開", enlarge="写真を拡大", close="閉じる", prev="前の写真", next="次の写真",
                nav=[("story", "概要"), ("history", "歴史"), ("monuments", "見どころ"), ("walk", "__WALK__"), ("sources", "文献"), ("visit", "訪問"), ("faq", "FAQ")])
 LANGS = ("tr", "en", "de", "ru", "ja")
 LOCALE = {"tr": "tr_TR", "en": "en_US", "de": "de_DE", "ru": "ru_RU", "ja": "ja_JP"}
@@ -174,7 +176,7 @@ def main():
             ui = dict(UI[lang], **WALK_UI[lang], **WALK_MAP_UI[lang], **ZF_UI[lang], **MOBIL_UI[lang])
             ui['zfJson'] = json.dumps({k: v for k, v in ZF_UI[lang].items()}, ensure_ascii=False).replace('</', '<\\/')
             alts = [dict(code=l, url=BASE + page_path(l, slug), path=page_path(l, slug)) for l in avail]
-            html = tpl.render(walk_geo=(data.get("walkGeo") if c.get("walk") and data.get("walkGeo") and len(data["walkGeo"].get("stops") or []) == len(c["walk"]["stops"]) and all(data["walkGeo"]["stops"]) else None), rehber_var=REHBER_VAR, site_id=data["id"], noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=[(i, ui["walkNav"] if i == "walk" else l) for i, l in ui["nav"] if i != "walk" or c.get("walk")], url=url, url_tr=BASE + page_path("tr", slug),
+            html = tpl.render(walk_geo=(data.get("walkGeo") if c.get("walk") and data.get("walkGeo") and len(data["walkGeo"].get("stops") or []) == len(c["walk"]["stops"]) and all(data["walkGeo"]["stops"]) else None), rehber_var=REHBER_VAR, uygulama_var=UYGULAMA_VAR, site_id=data["id"], noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=[(i, ui["walkNav"] if i == "walk" else l) for i, l in ui["nav"] if i != "walk" or c.get("walk")], url=url, url_tr=BASE + page_path("tr", slug),
                               url_en=BASE + page_path("en", slug), path_tr=page_path("tr", slug), path_en=page_path("en", slug), alts=alts, locale=LOCALE[lang],
                               og_image=og, hero=hero, side_photos=side, mon_photos=mon, credits=credits, coords=coords,
                               unesco=data.get("unesco", seed.get("unesco")), nearby=nearby, home=BASE + ("/" if lang == "tr" else f"/?lang={lang}"),

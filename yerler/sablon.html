@@ -344,7 +344,8 @@
           <div class="flex flex-wrap gap-2 mt-4">
             {% if rehber_var %}<a href="/uygulama.html?rehber={{ site_id }}" class="px-4 py-2 rounded-full bg-gold hover:bg-[#D6BA80] text-obsidian text-xs font-semibold">{{ ui.guideBtn }}</a>
             {% else %}<a href="/rehber-ol/{% if lang != 'tr' %}?lang={{ lang }}{% endif %}" class="px-4 py-2 rounded-full bg-gold hover:bg-[#D6BA80] text-obsidian text-xs font-semibold">{{ ui.guideApplyBtn }}</a>{% endif %}
-            <a href="/uygulama.html?yer={{ site_id }}" class="px-4 py-2 rounded-full border border-white/30 hover:bg-white/10 text-xs font-semibold">{{ ui.appBtn }}</a>
+            {% if uygulama_var %}<a href="/uygulama.html?yer={{ site_id }}" class="px-4 py-2 rounded-full border border-white/30 hover:bg-white/10 text-xs font-semibold">{{ ui.appBtn }}</a>
+            {% else %}<span class="px-4 py-2 rounded-full border border-white/15 text-white/55 text-xs font-semibold cursor-default">{{ ui.appSoon }}</span>{% endif %}
           </div>
         </div>
       </div>
