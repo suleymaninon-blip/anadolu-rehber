@@ -16,7 +16,7 @@
 <style>
 /* Rehber başvuru sayfası — sitenin renkleri ve yazı tipleri (muzekart/ ve rota/ ile aynı dil).
    Gönderilen alanlar uygulama.html'deki rehberBasvuruGonder() ile aynıdır (Supabase rehberler tablosu,
-   rehber-fotolar ve rehber-belgeler kovaları; SQL: supabase/rehber_dogrulama.sql). */
+   rehber-fotolar kovası; kimlik/oda belgesi 12 Aralık 2026 itibarıyla istenmiyor; SQL: supabase/rehber_dogrulama.sql). */
 :root{--bg:#FAF8F4;--sand:#F1ECE2;--ink:#1C1E1B;--terra:#A85A3A;--bronze:#8A6B42;--stone:#6B6860;--line:rgba(28,30,27,.12);--err:#A33A2A;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -135,7 +135,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(
       <p class="lede" data-t="lede">Anatolia Guides, yolculuğunu ören yerleri etrafında kuran gezginleri ruhsatlı rehberlerle buluşturur. Başvurunuzu bir kez doldurun; ruhsatınızı ve oda kaydınızı doğruladıktan sonra profiliniz, uzman olduğunuz yerlerin sayfalarında görünür.</p>
     </div>
     <ol class="steps">
-      <li><span class="n">1</span><div><b data-t="s1t">Başvurun</b><span data-t="s1d">Yaklaşık 5 dakika. Kimlik ve oda belgenizi hazır tutun.</span></div></li>
+      <li><span class="n">1</span><div><b data-t="s1t">Başvurun</b><span data-t="s1d">Yaklaşık 5 dakika. Ruhsat ya da oda numaranızı hazır tutun.</span></div></li>
       <li><span class="n">2</span><div><b data-t="s2t">Doğrulama</b><span data-t="s2d">Ruhsat ve oda üyelik numaranızı kontrol ederiz, size e-postayla döneriz.</span></div></li>
       <li><span class="n">3</span><div><b data-t="s3t">Profiliniz yayında</b><span data-t="s3d">Seçtiğiniz ören yerlerinde "Bu yerin uzmanı" olarak öne çıkarsınız.</span></div></li>
     </ol>
@@ -185,23 +185,13 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(
 
       <!-- 3 -->
       <section class="card" id="sec3">
-        <h2><span class="no">03</span><span data-t="c3">Ruhsat ve belgeler</span></h2>
-        <p class="sub" data-t="c3s">Yalnızca ruhsatlı turist rehberlerini kabul ediyoruz. Bilgileriniz oda kayıtlarıyla karşılaştırılır.</p>
+        <h2><span class="no">03</span><span data-t="c3">Ruhsat bilgileri</span></h2>
+        <p class="sub" data-t="c3s">Yalnızca ruhsatlı turist rehberlerini kabul ediyoruz. Ruhsat numaranızı ya da oda üyelik numaranızı yazın (en az biri zorunlu); bilgileriniz oda kayıtlarıyla karşılaştırılır.</p>
         <div class="grid2">
-          <div class="f" data-req="ruhsat"><label for="ruhsat"><span data-t="ruhsat">Rehberlik ruhsat no (kokart no)</span> <span class="req">*</span></label><input type="text" id="ruhsat" inputmode="numeric"><span class="msg" data-t="m_req">Bu alan zorunlu.</span></div>
-          <div class="f" data-req="odaNo"><label for="odaNo"><span data-t="oda">Oda üyelik no</span> <span class="req">*</span></label><input type="text" id="odaNo" data-ph="oda_ph" placeholder="Oda kayıt belgenizdeki numara"><span class="msg" data-t="m_req">Bu alan zorunlu.</span></div>
-          <div class="f" data-req="kimlik">
-            <span class="lbl"><span data-t="kimlik">Kimlik (ön yüz)</span> <span class="req">*</span></span>
-            <label class="drop" id="d-kimlik"><input type="file" id="kimlik" accept="image/jpeg,image/png,image/webp,application/pdf"><span class="ic">▭</span><span><span class="t" data-t="pick_doc">Dosya seçin</span><br><span class="s" data-t="pick_doc_s">JPG, PNG veya PDF · en fazla 8 MB</span></span></label>
-            <span class="msg" data-t="m_dosya">Bu belge zorunlu (PDF en fazla 8 MB).</span>
-          </div>
-          <div class="f" data-req="odaBelge">
-            <span class="lbl"><span data-t="odabelge">Oda kayıt belgesi</span> <span class="req">*</span></span>
-            <label class="drop" id="d-odaBelge"><input type="file" id="odaBelge" accept="image/jpeg,image/png,image/webp,application/pdf"><span class="ic">▤</span><span><span class="t" data-t="pick_doc">Dosya seçin</span><br><span class="s" data-t="pick_doc_s">JPG, PNG veya PDF · en fazla 8 MB</span></span></label>
-            <span class="msg" data-t="m_dosya">Bu belge zorunlu (PDF en fazla 8 MB).</span>
-          </div>
+          <div class="f" data-req="no"><label for="ruhsat"><span data-t="ruhsat">Rehberlik ruhsat no (kokart no)</span></label><input type="text" id="ruhsat" inputmode="numeric"><span class="msg" data-t="m_no">Ruhsat no ya da oda üyelik no yazın.</span></div>
+          <div class="f" data-req="no"><label for="odaNo"><span data-t="oda">Oda üyelik no</span></label><input type="text" id="odaNo" data-ph="oda_ph" placeholder="Oda kayıt belgenizdeki numara"><span class="msg" data-t="m_no">Ruhsat no ya da oda üyelik no yazın.</span></div>
         </div>
-        <div class="note"><span>🔒</span><span data-t="gizli">Kimlik ve oda belgeniz yalnızca doğrulama için kullanılır, gizli bir alanda saklanır ve sitede hiçbir zaman gösterilmez. Başvurunuz sonuçlandığında silinebilir.</span></div>
+        <div class="note"><span>🔒</span><span data-t="gizli">Kimlik ya da belge yüklemeniz gerekmez. Ruhsat ve oda numaranız yalnızca doğrulama için kullanılır, sitede gösterilmez.</span></div>
       </section>
 
       <!-- 4 -->
@@ -225,7 +215,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(
       <section class="card" id="sec5">
         <h2><span class="no">05</span><span data-t="c5">Onay</span></h2>
         <div class="f" data-req="kvkk" style="margin-top:14px">
-          <label class="consent"><input type="checkbox" id="kvkk"><span data-t="kvkk">Kişisel verilerimin (kimlik ve oda belgesi dahil) rehberlik başvurumun değerlendirilmesi ve doğrulanması amacıyla işlenmesine açık rıza veriyorum.</span></label>
+          <label class="consent"><input type="checkbox" id="kvkk"><span data-t="kvkk">Kişisel verilerimin rehberlik başvurumun değerlendirilmesi ve doğrulanması amacıyla işlenmesine açık rıza veriyorum.</span></label>
           <a href="/gizlilik/" target="_blank" rel="noopener" style="font-size:13px;color:var(--terra)" data-t="kvkk_link">KVKK aydınlatma metnini okuyun</a>
           <span class="msg" data-t="m_kvkk">Devam etmek için onay vermeniz gerekiyor.</span>
         </div>
@@ -245,7 +235,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(
         <div class="prog" id="prog">
           <div data-s="1" data-t="c1">Kişisel bilgiler</div>
           <div data-s="2" data-t="c2">Diller ve bölgeler</div>
-          <div data-s="3" data-t="c3">Ruhsat ve belgeler</div>
+          <div data-s="3" data-t="c3">Ruhsat bilgileri</div>
           <div data-s="5" data-t="c5">Onay</div>
         </div>
       </div>
@@ -278,14 +268,14 @@ const HIZMETLER=[['Kendi aracıyla tur','Tours in own vehicle'],['Otel / havalim
 const T={
 tr:{},
 en:{home:'← Home',kick:'For guides',title:'Show cultural travellers your Anatolia',lede:'Anatolia Guides connects travellers who plan their journey around ancient sites with licensed guides. Fill in this application once; after we verify your licence and chamber registration, your profile appears on the pages of the sites you specialise in.',
-s1t:'Apply',s1d:'About 5 minutes. Keep your ID and chamber document at hand.',s2t:'Verification',s2d:'We check your licence and chamber membership numbers and reply by email.',s3t:'Your profile goes live',s3d:'You are featured as "Expert for this site" on the sites you chose.',
+s1t:'Apply',s1d:'About 5 minutes. Keep your licence or chamber number at hand.',s2t:'Verification',s2d:'We check your licence and chamber membership numbers and reply by email.',s3t:'Your profile goes live',s3d:'You are featured as "Expert for this site" on the sites you chose.',
 c1:'Personal details',c1s:'Your email and phone stay with us; travellers reach you through bookings.',ad:'Full name',email:'Email',tel:'Phone',sehir:'City you live in',foto:'Profile photo',foto_h:'Shown on your profile once approved. Choose a photo where your face is clearly visible.',pick_photo:'Choose a photo',pick_photo_s:'JPG, PNG or WEBP',
 c2:'Languages and regions',c2s:'Select the languages you guide in and the sites you can show.',diller:'Languages you guide in',dil_diger:'Other languages (comma separated)',bolgeler:'Regions you work in',yerler:'Sites you can guide at',yer_ara:'Search a site or city…',
-c3:'Licence and documents',c3s:'We only accept licensed tourist guides. Your details are checked against chamber records.',ruhsat:'Guide licence no (badge no)',oda:'Chamber membership no',oda_ph:'Number on your chamber document',kimlik:'ID card (front)',odabelge:'Chamber registration document',pick_doc:'Choose a file',pick_doc_s:'JPG, PNG or PDF · max 8 MB',gizli:'Your ID and chamber document are used only for verification, kept in a private store and never shown on the site. They can be deleted once your application is decided.',
+c3:'Licence details',c3s:'We only accept licensed tourist guides. Enter your licence number or your chamber membership number (at least one is required); your details are checked against chamber records.',ruhsat:'Guide licence no (badge no)',oda:'Chamber membership no',oda_ph:'Number on your chamber document',kimlik:'ID card (front)',odabelge:'Chamber registration document',pick_doc:'Choose a file',pick_doc_s:'JPG, PNG or PDF · max 8 MB',gizli:'You do not need to upload an ID or any document. Your licence and chamber numbers are used only for verification and never shown on the site.',
 c4:'Services and experience',c4s:'Travellers look at these when choosing a guide. Optional, but recommended.',hizmetler:'Extra services and features',hizmet_diger:'Other services (comma separated)',deneyim:'Guiding experience',dy0:'Just starting',dy1:'1–2 years',dy3:'3–5 years',dy6:'6–10 years',dy11:'More than 10 years',ucret:'Daily fee (₺)',ucret_h:'Full day, one group',hakkinda:'About you',hakkinda_ph:'Your specialism, favourite sites, how you like to guide…',
-c5:'Consent',kvkk:'I give my explicit consent to the processing of my personal data (including my ID and chamber document) for the review and verification of my guide application.',send:'Send application',
+c5:'Consent',kvkk:'I give my explicit consent to the processing of my personal data for the review and verification of my guide application.',send:'Send application',
 a_t:'Who are we looking for?',a1:'Tourist guides licensed by the Ministry of Culture and Tourism and registered with a chamber',a2:'Guides who can explain ancient sites in depth and love history and archaeology',a3:'Guides who work in foreign languages are preferred',
-m_req:'This field is required.',m_email:'Enter a valid email address.',m_foto:'A profile photo is required.',m_dil:'Select at least one language.',m_bolge:'Select at least one region.',m_yer:'Select at least one site.',m_dosya:'This document is required (PDF max 8 MB).',m_kvkk:'Please give your consent to continue.',kvkk_link:'Read the privacy notice',
+m_req:'This field is required.',m_email:'Enter a valid email address.',m_foto:'A profile photo is required.',m_dil:'Select at least one language.',m_bolge:'Select at least one region.',m_yer:'Select at least one site.',m_dosya:'This document is required (PDF max 8 MB).',m_kvkk:'Please give your consent to continue.',m_no:'Enter your licence number or chamber membership number.',kvkk_link:'Read the privacy notice',
 pick_region:'Select a region above, or search.',none:'No results.',all:'Select all',selected:'{n} selected',uploading:'Uploading documents…',sending:'Sending…',fix:'Please check the highlighted fields.',fail:'The application could not be sent. Please try again; if it keeps failing, make sure your files are JPG, PNG or PDF.',
 ok_t:'Your application has reached us',ok_p:'Thank you. We will check your licence and chamber registration and reply by email within a few working days. Once approved, your profile appears on the pages of the sites you selected.',ok_btn:'Back to home'}
 };
@@ -339,7 +329,7 @@ function renderStatic(){
   document.querySelectorAll('[data-ph]').forEach(el=>{el.placeholder=t(el.dataset.ph)});
   document.querySelectorAll('.chip span').forEach(el=>{el.textContent=el.dataset[lang]});
   document.title=(lang==='tr'?'Rehber olarak başvur':'Apply as a guide')+' — Anatolia Guides';
-  ['foto','kimlik','odaBelge'].forEach(showFile);
+  ['foto'].forEach(showFile);
   renderSites();
 }
 
@@ -370,14 +360,11 @@ function checks(){
     diller:v.diller.length>0,
     bolgeler:v.bolgeler.length>0,
     yerler:secili.size>0,
-    ruhsat:!!$('#ruhsat').value.trim(),
-    odaNo:!!$('#odaNo').value.trim(),
-    kimlik:fileOk($('#kimlik').files[0]),
-    odaBelge:fileOk($('#odaBelge').files[0]),
+    no:!!($('#ruhsat').value.trim()||$('#odaNo').value.trim()),
     kvkk:$('#kvkk').checked
   };
 }
-const SECS={1:['ad','email','sehir','foto'],2:['diller','bolgeler','yerler'],3:['ruhsat','odaNo','kimlik','odaBelge'],5:['kvkk']};
+const SECS={1:['ad','email','sehir','foto'],2:['diller','bolgeler','yerler'],3:['no'],5:['kvkk']};
 function progress(){const c=checks();document.querySelectorAll('#prog [data-s]').forEach(el=>el.classList.toggle('done',SECS[el.dataset.s].every(k=>c[k])))}
 let tried=false;
 function mark(){const c=checks();document.querySelectorAll('[data-req]').forEach(el=>el.classList.toggle('bad',tried&&!c[el.dataset.req]));if(!document.querySelector('[data-req].bad'))$('#errbox').style.display='none';return c}
@@ -408,15 +395,13 @@ $('#form').addEventListener('submit',async e=>{
   try{
     const v=vals();
     const fotoYol=await upload('rehber-fotolar',$('#foto').files[0],800);
-    const kimlikYol=await upload('rehber-belgeler',$('#kimlik').files[0],1800);
-    const odaYol=await upload('rehber-belgeler',$('#odaBelge').files[0],1800);
     btn.textContent=t('sending');
     const ruhsat=$('#ruhsat').value.trim();
     const r=await fetch(SAPI+'/rehberler',{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({
       ad_soyad:$('#ad').value.trim(),email:$('#email').value.trim(),telefon:$('#tel').value.trim()||null,sehir:$('#sehir').value.trim(),
-      diller:v.diller,bolgeler:v.bolgeler,sertifika:ruhsat,ruhsat_no:ruhsat,oda_uyelik_no:$('#odaNo').value.trim(),
+      diller:v.diller,bolgeler:v.bolgeler,sertifika:ruhsat||null,ruhsat_no:ruhsat||null,oda_uyelik_no:$('#odaNo').value.trim()||null,
       oren_yerleri:[...secili],ek_hizmetler:v.hizmetler,
-      foto_url:`${SUPABASE_URL}/storage/v1/object/public/rehber-fotolar/${fotoYol}`,kimlik_dosya:kimlikYol,oda_belge_dosya:odaYol,
+      foto_url:`${SUPABASE_URL}/storage/v1/object/public/rehber-fotolar/${fotoYol}`,
       kvkk_onay:true,kvkk_onay_tarihi:new Date().toISOString(),
       deneyim_yil:parseInt($('#deneyim').value)||0,gunluk_ucret:parseInt($('#ucret').value)||null,hakkinda:$('#hakkinda').value.trim()||null,onaylandi:false
     })});

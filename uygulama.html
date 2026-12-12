@@ -1862,22 +1862,14 @@
             <input class="form-input" id="bFoto" type="file" accept="image/jpeg,image/png,image/webp">
           </div>
           <div class="form-grup">
-            <label class="form-label">Rehberlik Ruhsat No (Kokart No) *</label>
+            <label class="form-label">Rehberlik Ruhsat No (Kokart No)</label>
             <input class="form-input" id="bRuhsat" placeholder="Ör. 12345">
           </div>
           <div class="form-grup">
-            <label class="form-label">Oda Üyelik No *</label>
+            <label class="form-label">Oda Üyelik No</label>
             <input class="form-input" id="bOdaNo" placeholder="Oda kayıt belgenizdeki üyelik numarası">
           </div>
-          <div class="form-grup">
-            <label class="form-label">Kimlik Fotoğrafı (ön yüz) *</label>
-            <input class="form-input" id="bKimlik" type="file" accept="image/jpeg,image/png,image/webp,application/pdf">
-          </div>
-          <div class="form-grup">
-            <label class="form-label">Oda Kayıt Belgesi *</label>
-            <input class="form-input" id="bOdaBelge" type="file" accept="image/jpeg,image/png,image/webp,application/pdf">
-          </div>
-          <div class="form-not">🔒 Kimlik ve oda belgeniz yalnızca ruhsat ve oda kaydınızın doğrulanması için kullanılır, gizli bir alanda saklanır ve sitede hiçbir zaman gösterilmez.</div>
+          <div class="form-not">🔒 Kimlik ya da belge yüklemeniz gerekmez. Ruhsat ve oda numaranızdan en az birini yazın; yalnızca doğrulama için kullanılır, sitede gösterilmez.</div>
           <div class="form-grup">
             <label class="form-label">Ek Hizmetler ve Özellikler</label>
             <div class="form-checkbox-grup">
@@ -1915,7 +1907,7 @@
             <input class="form-input" id="bHakkinda" placeholder="Kendinizi kısaca tanıtın...">
           </div>
           <div class="form-grup">
-            <div class="form-checkbox"><input type="checkbox" id="bKvkk"><label for="bKvkk">Kişisel verilerimin (kimlik ve oda belgesi dahil) rehberlik başvurumun değerlendirilmesi ve doğrulanması amacıyla işlenmesine açık rıza veriyorum. *</label></div>
+            <div class="form-checkbox"><input type="checkbox" id="bKvkk"><label for="bKvkk">Kişisel verilerimin rehberlik başvurumun değerlendirilmesi ve doğrulanması amacıyla işlenmesine açık rıza veriyorum. *</label></div>
           </div>
           <button class="form-gonder-btn" onclick="rehberBasvuruGonder()">🧭  Başvuruyu Gönder</button>
         </div>
@@ -5823,8 +5815,6 @@ async function rehberBasvuruGonder() {
   const ruhsat = document.getElementById('bRuhsat').value.trim();
   const odaNo = document.getElementById('bOdaNo').value.trim();
   const foto = document.getElementById('bFoto').files[0];
-  const kimlik = document.getElementById('bKimlik').files[0];
-  const odaBelge = document.getElementById('bOdaBelge').files[0];
 
   if (!ad || !email || !sehir) { alert('Lütfen zorunlu alanları doldurun.'); return; }
 
@@ -5837,20 +5827,15 @@ async function rehberBasvuruGonder() {
   if (!diller.length) { alert('En az bir dil seçin.'); return; }
   if (!bolgeler.length) { alert('En az bir bölge seçin.'); return; }
   if (!rehberSeciliYerler.size) { alert('Gezdirebildiğiniz en az bir ören yerini seçin.'); return; }
-  if (!ruhsat || !odaNo) { alert('Ruhsat (kokart) numaranızı ve oda üyelik numaranızı yazın.'); return; }
+  if (!ruhsat && !odaNo) { alert('Ruhsat (kokart) numaranızı ya da oda üyelik numaranızı yazın.'); return; }
   if (!foto) { alert('Lütfen bir profil fotoğrafı ekleyin.'); return; }
-  if (!kimlik || !odaBelge) { alert('Lütfen kimlik fotoğrafınızı ve oda kayıt belgenizi ekleyin.'); return; }
-  const MAX = 8 * 1024 * 1024;
-  if ([kimlik, odaBelge].some(f => f.type === 'application/pdf' && f.size > MAX)) { alert('PDF dosyası en fazla 8 MB olabilir.'); return; }
   if (!document.getElementById('bKvkk').checked) { alert('Devam etmek için kişisel verilerin işlenmesine onay vermeniz gerekiyor.'); return; }
 
   const btn = document.querySelector('#tabBasvuru .form-gonder-btn');
-  btn.disabled = true; btn.textContent = 'Belgeler yükleniyor...';
+  btn.disabled = true; btn.textContent = 'Fotoğraf yükleniyor...';
 
   try {
     const fotoYol = await rehberDosyaYukle('rehber-fotolar', foto, 800);
-    const kimlikYol = await rehberDosyaYukle('rehber-belgeler', kimlik, 1800);
-    const odaYol = await rehberDosyaYukle('rehber-belgeler', odaBelge, 1800);
     btn.textContent = 'Gönderiliyor...';
     const res = await fetch(`${SAPI}/rehberler`, {
       method: 'POST',
@@ -5862,14 +5847,12 @@ async function rehberBasvuruGonder() {
         sehir: sehir,
         diller: diller,
         bolgeler: bolgeler,
-        sertifika: ruhsat,
-        ruhsat_no: ruhsat,
-        oda_uyelik_no: odaNo,
+        sertifika: ruhsat || null,
+        ruhsat_no: ruhsat || null,
+        oda_uyelik_no: odaNo || null,
         oren_yerleri: [...rehberSeciliYerler],
         ek_hizmetler: ekHizmetler,
         foto_url: `${SUPABASE_URL}/storage/v1/object/public/rehber-fotolar/${fotoYol}`,
-        kimlik_dosya: kimlikYol,
-        oda_belge_dosya: odaYol,
         kvkk_onay: true,
         kvkk_onay_tarihi: new Date().toISOString(),
         deneyim_yil: parseInt(document.getElementById('bDeneyim').value) || 0,
