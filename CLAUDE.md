@@ -204,6 +204,7 @@ Uygulamaya ids 122–131 eklendi (toplam 128 yer, 122 hazır sayfa, 5 dilde): ar
 
 ## Telefon görünümü sadeleştirme (11 Aralık 2026)
 
+Taşma düzeltmesi (12 Aralık 2026): şablonun telefon CSS'inde `.grid > * { min-width: 0; }` var; yoksa `m-kaydir` şeridi ya da uzaklık tablosu ızgara sütununu ekrandan genişletiyordu (16 sayfada efsane/ünlüler ve ziyaret bölümü yana kayıyordu). Kökteki `404.html` GitHub Pages'in hata sayfası (5 dil, `ag_lang`; yanlış yazılmış yer adresine `sites-data.js`'ten en yakın sayfayı önerir; bağlantılar kökten `/`).
 Yalnız <640 px'te (masaüstü değişmedi), CSS ile: `.m-kaydir` kart ızgaralarını yana kaydırılan şeride çevirir (ana sayfa: atmosfer, mevsim, görsel seçki, rehber adımları; yer sayfaları: tarihçe, yapılar, öne çıkan, ünlü kişiler, kaynaklar, rotalar, ulaşım/ipuçları). `.m-devam.m-kapali > .m-ek` hikâyenin 3. paragrafından, efsanenin 2. paragrafından sonrasını gizler, "Devamını oku" (`readMore`) açar. Gezi planında 4'ten fazla durak varsa ilk 3'ü görünür, "Bütün durakları göster" (`wMore`) ya da "Konumumu göster" hepsini açar. Metinler `derle.py` `MOBIL_UI`. Ana sayfanın CSS'i index.html `<style>`'da, yer sayfalarınınki şablon `<head>`'inde (Tailwind derlemesi gerekmez). Sonuç: ana sayfa telefonda 26 → 11 ekran, yer sayfaları ~20–25 → ~13–17 ekran.
 
 ## Anadolu'nun Mirası: atlasın 6. düğmesi (11 Aralık 2026)

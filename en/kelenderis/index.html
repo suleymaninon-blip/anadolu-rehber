@@ -38,6 +38,8 @@
   <style>
     /* Telefon: kart ızgaraları yana kaydırılan şeritlere dönüşür (sayfa kısalır) */
     @media (max-width: 639px) {
+      /* Izgara sütunları içeriklerine (kart şeridi, tablo) göre ekrandan genişlemesin */
+      .grid > * { min-width: 0; }
       .m-kaydir.m-kaydir { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
         margin-left: -1rem; margin-right: -1rem; padding: 2px 1rem 10px; scroll-padding-left: 1rem;
         -ms-overflow-style: none; scrollbar-width: none; align-items: stretch; }
