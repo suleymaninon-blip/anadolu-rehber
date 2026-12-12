@@ -10,7 +10,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent
 BASE = "https://anatoliaguides.com"
 # Sayfalar onaylanıp yayına açılana kadar arama motorlarına kapalı tutulur
-YAYINDA = True  # site 2026 Aralık sonunda yayına açıldı
+YAYINDA = True  # site 12 Aralık 2026 akşamı yayına açıldı
 # Onaylı rehber olana kadar yer sayfalarındaki kutu rehber başvurusuna yönlendirir
 REHBER_VAR = False
 # Mobil uygulama yayına girene kadar yer sayfalarında "Uygulamada aç" yerine tıklanmayan "Uygulama yakında" görünür.
