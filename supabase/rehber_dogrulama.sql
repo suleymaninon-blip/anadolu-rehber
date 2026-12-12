@@ -40,8 +40,7 @@ drop policy if exists rb_belge_admin_sil on storage.objects;
 drop policy if exists rb_foto_yukle on storage.objects;
 drop policy if exists rb_foto_admin_sil on storage.objects;
 
-create policy rb_belge_yukle on storage.objects for insert to anon
-  with check (bucket_id = 'rehber-belgeler' and (storage.foldername(name))[1] = 'basvuru');
+-- rb_belge_yukle (anon belge yükleme) 12 Aralık 2026'da kaldırıldı: belge artık istenmiyor (bkz. belge_yukleme_kapat.sql).
 create policy rb_belge_admin_oku on storage.objects for select to authenticated
   using (bucket_id = 'rehber-belgeler' and public.is_admin());
 create policy rb_belge_admin_sil on storage.objects for delete to authenticated
