@@ -30,8 +30,9 @@
       b.classList.toggle('bg-olive', on); b.classList.toggle('text-travertine', on); b.classList.toggle('border-olive', on);
       b.classList.toggle('text-olive', !on);
     });
-    video.poster = '/assets/film/nasil/' + CLIPS[i] + '.jpg';
-    video.src = '/assets/film/nasil/' + CLIPS[i] + '.mp4';
+    const lang = ['tr', 'en', 'de', 'ru', 'ja'].includes(window.agLang) ? window.agLang : 'en';
+    const base = '/assets/film/nasil/' + CLIPS[i] + '-' + lang;
+    if (!video.src.endsWith(base + '.mp4')) { video.poster = base + '.jpg'; video.src = base + '.mp4'; }
     texts();
     if (play && visible && !reduce) video.play().catch(() => {});
   }
@@ -50,7 +51,7 @@
       if (visible && !reduce) video.play().catch(() => {}); else video.pause();
     }), { threshold: 0.35 }).observe(video);
   }
-  document.addEventListener('ag-lang', texts);
+  document.addEventListener('ag-lang', () => { const was = !video.paused; show(active, was); });
   video.preload = 'none';
   show(0, false);
 })();
