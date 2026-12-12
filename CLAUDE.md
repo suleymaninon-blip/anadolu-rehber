@@ -235,7 +235,7 @@ Açılışı beklemeyenler (12 Aralık'ta biten: Resend doğrulama + gönderen a
 Sahibinin kuralları (değiştirme):
 - Posta kutusu yalnız **info@anatoliaguides.com** (Google Workspace). Gmail bağlantısı bu hesapla olmalı, kişisel hesapla değil; başka hesap görünüyorsa dur ve sahibine söyle.
 - **Hiçbir e-posta onaysız gönderilmez.** Rehberlere ve ziyaretçilere cevaplar yalnız Gmail'de **taslak** olarak hazırlanır; `send_message`, `reply`, `forward` kullanılmaz. Silme, arşivleme, spam işaretleme de yapılmaz.
-- Her gün **08:00 (Europe/Istanbul)**, her seferinde yeni oturum açan zamanlanmış görev; telefon bildirimi açık.
+- Zamanlanmış görev "Sabah e-posta özeti" (trig_013aMk94991dec4VQiFBmvYs, 12 Aralık kuruldu): her gün 07:40 Europe/Istanbul çalışır, 08:00'de özet hazırdır; her seferinde yeni oturum, telefon bildirimi açık. Kuralların tamamı görevin isteminde. Görev bağlayıcısız oluşturuldu; Gmail'in görev ayarlarına (claude.ai/code/routines) eklenip eklenmediğini ilk çalışmada kontrol et.
 
 Özetin içeriği (Türkçe, kısa):
 1. Son özetten (ya da son 24 saatten) beri gelen bildirim e-postaları — `yeni-kayit-bildirim` işlevinin attıkları: yeni rehber başvurusu, iletişim talebi, ziyaretçi fotoğrafı, ören yeri yorumu, rehber yorumu. Her biri için tek satır + "panelde onay bekliyor" (admin-panel.html'deki ilgili sayfa: `#rehberler`, `#talepler`, `#fotolar`, yorumlar).
