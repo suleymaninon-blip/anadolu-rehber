@@ -5,19 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <title>Anatolia Guides — Yönetim Paneli</title>
-<link rel="icon" href="/assets/ikon-192.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#2B2722">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --zemin: #F6F2EA; --yuzey: #FFFFFF; --yuzey2: #FBF8F3;
     --cizgi: #E8E1D4; --cizgi2: #F0EBE1;
-    --metin: #1A1A18; --metin2: #5B5A55; --metin3: #8E8B83;
-    --vurgu: #B85C2A; --vurgu2: #9C4B20; --vurgu-acik: #F7E8DE;
-    --koyu: #1A1A18; --koyu2: #26251F; --koyu-metin: #CFC9BD;
+    --metin: #2B2722; --metin2: #5B5A55; --metin3: #8E8B83;
+    --vurgu: #87652C; --vurgu2: #6B4E22; --vurgu-acik: #F5EEDF; --altin-marka: #C9A96A;
+    --koyu: #2B2722; --koyu2: #36312A; --koyu-metin: #CFC9BD;
     --yesil: #2F855A; --yesil-acik: #E3F3EA; --kirmizi: #C0392B; --kirmizi-acik: #FBE9E6;
     --mavi: #2B6CB0; --mavi-acik: #E6EFFA; --altin: #A8801E; --altin-acik: #FAF1DA;
-    --golge: 0 1px 2px rgba(26,26,24,.05), 0 4px 16px rgba(26,26,24,.04);
+    --golge: 0 1px 2px rgba(43,39,34,.05), 0 4px 16px rgba(43,39,34,.04);
     --r: 14px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -33,7 +35,11 @@
     background: radial-gradient(1200px 600px at 20% 10%, #2a241d 0%, var(--koyu) 60%); }
   .giris-kutu { width: 100%; max-width: 380px; background: var(--yuzey); border-radius: 20px; padding: 40px 32px 32px; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
   .marka { font-family: Cinzel, serif; font-weight: 700; letter-spacing: .14em; color: var(--vurgu); }
-  .giris-kutu .marka { font-size: 22px; text-align: center; }
+  .marka { display: flex; align-items: center; gap: 10px; }
+  .marka .isaret { width: 1.6em; height: 1.5em; flex: none; }
+  .giris-kutu .marka { font-size: 22px; justify-content: center; flex-direction: column; gap: 12px; }
+  .giris-kutu .marka .isaret { width: 52px; height: 49px; }
+  .yan-ust .marka { color: var(--altin-marka); }
   .giris-alt { text-align: center; color: var(--metin3); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; margin: 6px 0 28px; }
   .alan { width: 100%; border: 1px solid var(--cizgi); background: var(--yuzey2); border-radius: 10px; padding: 12px 14px; outline: none; transition: border-color .15s, box-shadow .15s; }
   .alan:focus { border-color: var(--vurgu); box-shadow: 0 0 0 3px var(--vurgu-acik); }
@@ -65,7 +71,7 @@
   .menu-grup { font-size: 10.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #79746A; padding: 16px 10px 6px; }
   .menu-oge { display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: none; color: var(--koyu-metin); text-align: left; padding: 9px 10px; border-radius: 9px; font-size: 13.5px; transition: background .15s, color .15s; }
   .menu-oge:hover { background: rgba(255,255,255,.06); color: #fff; }
-  .menu-oge.aktif { background: rgba(184,92,42,.22); color: #fff; }
+  .menu-oge.aktif { background: rgba(201,169,106,.22); color: #fff; }
   .menu-oge .ikon { width: 20px; text-align: center; flex: none; }
   .menu-oge .rozet { margin-left: auto; background: var(--vurgu); color: #fff; font-size: 11px; font-weight: 600; border-radius: 999px; padding: 1px 7px; min-width: 20px; text-align: center; }
   .menu-oge .rozet:empty, .menu-oge .rozet[data-sayi="0"] { display: none; }
@@ -232,7 +238,7 @@
 <!-- GİRİŞ -->
 <div id="giris">
   <form class="giris-kutu" onsubmit="event.preventDefault(); girisYap()">
-    <div class="marka">ANATOLIA GUIDES</div>
+    <div class="marka"><svg class="isaret" viewBox="8 12 104 98" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M24 106 V78 C24 52 40 30 60 17 C80 30 96 52 96 78 V106" stroke-width="7"/><path d="M38 106 V81 C38 62 48 48 60 39 C72 48 82 62 82 81 V106" stroke-width="2.6"/><path d="M12 74 H108" stroke-width="2.6"/><path d="M12 106 H108" stroke-width="2.6"/></g></svg><span>ANATOLIA GUIDES</span></div>
     <div class="giris-alt">Yönetim paneli</div>
     <input type="email" class="alan" id="girisEposta" placeholder="E-posta" autocomplete="username" required>
     <input type="password" class="alan" id="girisSifre" placeholder="Şifre" autocomplete="current-password" required>
@@ -241,7 +247,7 @@
     <button type="button" class="giris-link" onclick="sifreUnuttum()">Şifremi unuttum</button>
   </form>
   <form class="giris-kutu gizli" id="yeniSifreKutu" onsubmit="event.preventDefault(); yeniSifreKaydet()">
-    <div class="marka">ANATOLIA GUIDES</div>
+    <div class="marka"><svg class="isaret" viewBox="8 12 104 98" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M24 106 V78 C24 52 40 30 60 17 C80 30 96 52 96 78 V106" stroke-width="7"/><path d="M38 106 V81 C38 62 48 48 60 39 C72 48 82 62 82 81 V106" stroke-width="2.6"/><path d="M12 74 H108" stroke-width="2.6"/><path d="M12 106 H108" stroke-width="2.6"/></g></svg><span>ANATOLIA GUIDES</span></div>
     <div class="giris-alt">Yeni şifre belirleyin</div>
     <input type="password" class="alan" id="yeniSifre1" placeholder="Yeni şifre (en az 8 karakter)" autocomplete="new-password" minlength="8" required>
     <input type="password" class="alan" id="yeniSifre2" placeholder="Yeni şifre (tekrar)" autocomplete="new-password" minlength="8" required>
@@ -253,7 +259,7 @@
 <div class="kabuk">
   <nav id="yan" aria-label="Menü">
     <div class="yan-ust">
-      <div class="marka">ANATOLIA GUIDES</div>
+      <div class="marka"><svg class="isaret" viewBox="8 12 104 98" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M24 106 V78 C24 52 40 30 60 17 C80 30 96 52 96 78 V106" stroke-width="7"/><path d="M38 106 V81 C38 62 48 48 60 39 C72 48 82 62 82 81 V106" stroke-width="2.6"/><path d="M12 74 H108" stroke-width="2.6"/><path d="M12 106 H108" stroke-width="2.6"/></g></svg><span>ANATOLIA GUIDES</span></div>
       <small>Web sitesi + mobil uygulama paneli</small>
     </div>
     <div class="menu" id="menu">
@@ -550,9 +556,9 @@ async function mailGonder(to, subject, html) {
 }
 
 // ───────── E-POSTA ŞABLONLARI ─────────
-const MAIL_UST = `<div style="text-align:center;margin-bottom:32px"><h1 style="font-family:Georgia,serif;font-size:26px;color:#B85C2A;letter-spacing:3px;margin:0">ANATOLIA GUIDES</h1><p style="font-size:12px;color:#9B9B97;letter-spacing:2px;text-transform:uppercase;margin:4px 0 0">anatoliaguides.com</p></div>`;
+const MAIL_UST = `<div style="text-align:center;margin-bottom:32px"><img src="https://anatoliaguides.com/assets/ikon-192.png" width="56" height="56" alt="Anatolia Guides" style="display:block;margin:0 auto 14px;border-radius:12px"><h1 style="font-family:Georgia,serif;font-size:24px;color:#2B2722;letter-spacing:3px;margin:0;font-weight:normal">ANATOLIA GUIDES</h1><p style="font-size:12px;color:#9B9B97;letter-spacing:2px;text-transform:uppercase;margin:4px 0 0">anatoliaguides.com</p></div>`;
 const MAIL_ALT = `<p style="text-align:center;color:#9B9B97;font-size:12px;margin-top:24px">Anatolia Guides ziyaretçileri ruhsatlı rehberlerle buluşturur; ücret almaz ve ödemeye aracılık etmez. Rehberlik hizmeti ve ücreti ziyaretçi ile rehber arasında kararlaştırılır.</p>`;
-const mailKabuk = ic => `<div style="font-family:Georgia,serif;max-width:600px;margin:0 auto;padding:40px 20px;background:#FAFAF8;color:#1A1A18">${MAIL_UST}<div style="background:#fff;border:1px solid #E8E6E0;border-radius:8px;padding:32px">${ic}</div>${MAIL_ALT}</div>`;
+const mailKabuk = ic => `<div style="font-family:Georgia,serif;max-width:600px;margin:0 auto;padding:40px 20px;background:#F6F2EA;color:#2B2722">${MAIL_UST}<div style="background:#fff;border:1px solid #E8E6E0;border-radius:8px;padding:32px">${ic}</div>${MAIL_ALT}</div>`;
 const tSatir = (k, v) => `<tr><td style="padding:6px 0;color:#9B9B97;font-size:13px">${k}</td><td style="padding:6px 0;font-weight:500">${v}</td></tr>`;
 function talepTablosu(r) {
   return `<div style="background:#FAFAF8;border-radius:6px;padding:20px;margin-bottom:24px"><table style="width:100%;border-collapse:collapse">
@@ -571,10 +577,10 @@ const rehberTalepMaili = (r, rehberAd) => mailKabuk(`<h2 style="font-size:22px;m
 const talepKapatildiMaili = r => mailKabuk(`<h2 style="font-size:22px;margin:0 0 8px">Talebiniz hakkında</h2>
   <p style="color:#6B6B67;margin:0 0 24px">Sayın ${e(r.musteri_adi)}, ${tarihFormat(r.tur_tarihi)} tarihli ${e(orenIsim(r.oren_yeri_id))} talebiniz için şu anda uygun bir rehber bulamadık.</p>
   <p style="color:#6B6B67;font-size:14px">Başka bir tarih ya da başka bir rehberle yeniden deneyebilirsiniz.</p>
-  <div style="text-align:center;margin-top:24px"><a href="https://anatoliaguides.com/" style="background:#B85C2A;color:#fff;padding:12px 32px;border-radius:6px;text-decoration:none;font-size:14px;display:inline-block">Rehberlere göz at</a></div>`);
+  <div style="text-align:center;margin-top:24px"><a href="https://anatoliaguides.com/" style="background:#87652C;color:#fff;padding:12px 32px;border-radius:6px;text-decoration:none;font-size:14px;display:inline-block">Rehberlere göz at</a></div>`);
 const degerlendirmeMaili = (ad, link) => mailKabuk(`<h2 style="font-size:22px;margin:0 0 12px">Turunuzu nasıl buldunuz?</h2>
   <p style="color:#6B6B67;margin:0 0 24px">Sayın ${e(ad)}, turunuzun tamamlandığını öğrendik. Rehberinizi değerlendirmeniz hem diğer gezginlere hem de rehberimize yol gösterir.</p>
-  <div style="text-align:center;margin:32px 0"><a href="${e(link)}" style="background:#B85C2A;color:#fff;padding:16px 40px;border-radius:8px;text-decoration:none;font-size:16px;display:inline-block">⭐ Rehberimi değerlendir</a></div>
+  <div style="text-align:center;margin:32px 0"><a href="${e(link)}" style="background:#87652C;color:#fff;padding:16px 40px;border-radius:8px;text-decoration:none;font-size:16px;display:inline-block">⭐ Rehberimi değerlendir</a></div>
   <p style="color:#9B9B97;font-size:12px;text-align:center">Değerlendirme tamamen isteğe bağlıdır.</p>`);
 
 // ───────── DURUM ─────────
@@ -680,7 +686,7 @@ function cizGenel() {
   $('istatlar').innerHTML = istat.map(([d, et, alt]) => `<div class="kart kart-govde istat"><div class="deger">${d}</div><div class="etiket">${et}</div><div class="alt">${e(alt)}</div></div>`).join('');
 
   // 14 günlük grafik
-  const turler = [['Fotoğraf', '#B85C2A', F], ['Yorum', '#C9A84C', Y], ['Rehber yorumu', '#8E8B83', RY]];
+  const turler = [['Fotoğraf', '#87652C', F], ['Yorum', '#C9A84C', Y], ['Rehber yorumu', '#8E8B83', RY]];
   if (yonetici()) turler.push(['Talep', '#2B6CB0', T], ['Başvuru', '#2F855A', R]);
   const gunler = [...Array(14)].map((_, i) => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - 13 + i); return d; });
   const sayim = gunler.map(g => turler.map(([, , L]) => L.filter(x => { const t = new Date(x.olusturma_tarihi); return t >= g && t < new Date(+g + 864e5); }).length));
@@ -808,7 +814,27 @@ function cizRehberler() {
       </div>
     </div>`).join('') : bos('🧭', SEKME.rehber === 'bekleyen' ? 'Bekleyen başvuru yok' : 'Henüz onaylı rehber yok');
 }
-const rehberOnayla = (id, b) => islem(b, () => sbPatch('rehberler', id, { onaylandi: true }), 'Rehber onaylandı ✓');
+const rehberOnaylandiMaili = r => mailKabuk(`<h2 style="font-size:22px;margin:0 0 8px">Başvurunuz onaylandı</h2>
+  <p style="color:#6B6B67;margin:0 0 16px">Sayın ${e(r.ad_soyad)}, Anatolia Guides rehber başvurunuzu inceledik ve onayladık. Profiliniz rehber listemize eklendi.</p>
+  <p style="color:#6B6B67;margin:0 0 16px">Bir ziyaretçi sizinle iletişime geçmek istediğinde talebi bu e-posta adresine iletiriz; program ve ücreti doğrudan ziyaretçiyle konuşursunuz. Bilgilerinizde bir değişiklik olursa <a href="mailto:info@anatoliaguides.com" style="color:#87652C">info@anatoliaguides.com</a> adresine yazabilirsiniz.</p>
+  <p style="color:#6B6B67;margin:0">Aramıza hoş geldiniz.</p>
+  <hr style="border:none;border-top:1px solid #E8E1D4;margin:24px 0">
+  <p style="color:#8E8B83;font-size:13px;margin:0"><b>Your application has been approved.</b> Your profile has been added to the Anatolia Guides guide list. When a visitor wants to reach you, we will forward their request to this email address; you agree on the programme and fee directly with the visitor.</p>`);
+const rehberRedMaili = r => mailKabuk(`<h2 style="font-size:22px;margin:0 0 8px">Rehber başvurunuz hakkında</h2>
+  <p style="color:#6B6B67;margin:0 0 16px">Sayın ${e(r.ad_soyad)}, Anatolia Guides'a gösterdiğiniz ilgi için teşekkür ederiz. Başvurunuzu inceledik; şu an için sizi rehber listemize ekleyemiyoruz.</p>
+  <p style="color:#6B6B67;margin:0 0 16px">Bunun en sık nedeni ruhsat ya da oda üyelik bilgilerinin doğrulanamamasıdır. Bilgilerinizi güncelleyerek yeniden başvurabilir ya da sorularınız için <a href="mailto:info@anatoliaguides.com" style="color:#87652C">info@anatoliaguides.com</a> adresine yazabilirsiniz.</p>
+  <p style="color:#6B6B67;margin:0">Başvurunuzdaki kişisel bilgiler kayıtlarımızdan silinmiştir.</p>
+  <hr style="border:none;border-top:1px solid #E8E1D4;margin:24px 0">
+  <p style="color:#8E8B83;font-size:13px;margin:0"><b>About your guide application.</b> Thank you for your interest. We have reviewed your application and cannot add you to our guide list at this time, most often because the licence or chamber membership details could not be verified. You are welcome to apply again with updated details or write to info@anatoliaguides.com.</p>`);
+function rehberOnayla(id, b) {
+  const r = V.rehberler.find(x => String(x.id) === String(id)) || {};
+  if (!confirm(`${r.ad_soyad || 'Rehber'} onaylansın mı?${r.email ? ' Kendisine onay e-postası gider.' : ''}`)) return;
+  islem(b, async () => {
+    const p = await sbPatch('rehberler', id, { onaylandi: true });
+    if (p.ok && r.email && !(await mailGonder(r.email, 'Rehber başvurunuz onaylandı — Anatolia Guides', rehberOnaylandiMaili(r)))) bildirim('Onaylandı ama e-posta gönderilemedi', 'hata');
+    return p;
+  }, 'Rehber onaylandı ✓');
+}
 const rehberOneCikar = (id, d, b) => islem(b, () => sbPatch('rehberler', id, { one_cikan: d }), d ? 'Rehber öne çıkarıldı ★' : 'Öne çıkarma kaldırıldı');
 async function depodanSil(kova, yollar) {
   if (!yollar.length) return { ok: true };
@@ -832,8 +858,9 @@ function belgeleriSil(id, b) {
 }
 function rehberSil(id, b) {
   const r = V.rehberler.find(x => String(x.id) === String(id)) || {};
-  if (!confirm(`${r.ad_soyad || 'Rehber'} ${r.onaylandi ? 'silinsin' : 'reddedilsin'} mi? Belgeleri ve fotoğrafı da silinir.`)) return;
+  if (!confirm(`${r.ad_soyad || 'Rehber'} ${r.onaylandi ? 'silinsin' : 'reddedilsin'} mi? Belgeleri ve fotoğrafı da silinir.${!r.onaylandi && r.email ? ' Kendisine kibar bir ret e-postası gider.' : ''}`)) return;
   islem(b, async () => {
+    if (!r.onaylandi && r.email && !(await mailGonder(r.email, 'Rehber başvurunuz hakkında — Anatolia Guides', rehberRedMaili(r)))) bildirim('Ret e-postası gönderilemedi', 'hata');
     try {
       await depodanSil('rehber-belgeler', [r.kimlik_dosya, r.oda_belge_dosya].filter(Boolean));
       const fm = (r.foto_url || '').match(/rehber-fotolar\/(.+)$/); if (fm) await depodanSil('rehber-fotolar', [fm[1]]);
