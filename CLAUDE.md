@@ -242,3 +242,8 @@ Sahibinin kuralları (değiştirme):
 2. Cevap bekleyen ziyaretçi soruları (info@'ya yazan gerçek kişiler, otomatik bildirimler hariç), **en eskisi en üstte**, her birinde geçen süre. Talebe 48 saat içinde dönülmeli: 36 saati geçenler "48 saat dolmak üzere", 48'i geçenler "süre geçti" diye işaretlenir. Her biri için cevap taslağı hazırlanır (sorunun dilinde; rehber modeli komisyonsuz, ödemeye aracılık yok — bkz. "Rehber modeli").
 3. Google uyarıları: Search Console (ve diğer Google) e-postaları varsa konu + ne yapılması gerektiği.
 Hiçbir şey yoksa "Gece yeni bir şey gelmedi" de.
+
+## Ajanlar: sosyal medya, büyüme, güncelleme (13 Aralık 2026)
+
+Talimatlar `ajanlar/` klasöründe: `ORTAK.md` (ortak kurallar: onaysız dışarıya hiçbir şey çıkmaz, sade Türkçe, uydurma yok), `SOSYAL.md` (hafta içi her sabah bir yer gönderisi; Picsart üzerinden Instagram @anatolia.guides ve X @anatoliaguides, ikisi de 13 Aralık'ta Picsart'a bağlı; Commons künyesi zorunlu), `BUYUME.md` (pazartesi haftalık rapor: Search Console Supermetrics `GW` üzerinden — 13 Aralık'ta Supermetrics'te GSC girişi YOK, sahibi bir kez giriş yapmalı; `ajanlar/haftalik-plan.md`'yi yazar), `GUNCELLEME.md` (çarşamba: ücret/saat/kapanış ve bozuk bağlantı denetimi; değişiklikleri `guncelleme/YYYY-MM-DD` dalında hazırlar, "yayınla" onayından sonra main'e alır). Kayıtlar: `ajanlar/sosyal-gecmis.json`, `ajanlar/guncelleme-gecmis.json`, `ajanlar/haftalik-plan.md`. Zamanlanmış görevler: "AG · Sosyal medya gönderisi", "AG · Haftalık büyüme raporu", "AG · Haftalık site güncellemesi". E-posta bu ajanlarda yok (yukarıdaki "Sabah e-posta özeti" ve sahibinin Claude Duet'i).
+
