@@ -21,7 +21,7 @@
 
   const i18n = {
     en: {
-      nav_films: 'Films', nav_timeline: 'Timeline', nav_atlas: 'Atlas', nav_index: 'Index 128', nav_guides: 'Guides', nav_time: 'Time Journey',
+      nav_films: 'Films', nav_timeline: 'Timeline', nav_atlas: 'Atlas', nav_index: 'Index 128', nav_guides: 'Guides',
       gd_kicker: 'GUIDE NETWORK · MOBILE APP', gd_title: 'Our Guide Network Is Opening',
       gd_desc: 'Booking certified local guides through Anatolia Guides is coming soon. We are now inviting our first licensed guides — if you guide in Anatolia, apply today. Meanwhile, carry all 128 sites in your pocket with the app: map, legends, famous people and nearby sites.',
       gd_btn_guide: 'Apply as a Guide', gd_btn_app: 'Open the App',
@@ -86,7 +86,7 @@
       ready_note: n => `${n} of 128 guides published — more are added every week.`,
     },
     tr: {
-      nav_films: 'Filmler', nav_timeline: 'Zaman Çizelgesi', nav_atlas: 'Atlas', nav_index: 'Dizin 128', nav_guides: 'Rehberler', nav_time: 'Zaman Yolculuğu',
+      nav_films: 'Filmler', nav_timeline: 'Zaman Çizelgesi', nav_atlas: 'Atlas', nav_index: 'Dizin 128', nav_guides: 'Rehberler',
       gd_kicker: 'REHBER AĞI · MOBİL UYGULAMA', gd_title: 'Rehber Ağımız Kuruluyor',
       gd_desc: 'Sertifikalı yerel rehberleri Anatolia Guides üzerinden ayırtmak çok yakında mümkün olacak. İlk lisanslı rehberlerimizi arıyoruz — Anadolu’da rehberlik yapıyorsanız hemen başvurun. Bu arada 128 ören yerini uygulamayla cebinizde taşıyabilirsiniz: harita, efsaneler, ünlü kişiler ve yakındaki yerler.',
       gd_btn_guide: 'Rehber Olarak Başvur', gd_btn_app: 'Uygulamayı Aç',
@@ -151,7 +151,7 @@
       ready_note: n => `128 rehberden ${n} tanesi yayında — her hafta yenileri ekleniyor.`,
     },
     de: {
-      nav_films: 'Filme', nav_timeline: 'Zeitleiste', nav_atlas: 'Atlas', nav_index: 'Index 128', nav_guides: 'Guides', nav_time: 'Zeitreise',
+      nav_films: 'Filme', nav_timeline: 'Zeitleiste', nav_atlas: 'Atlas', nav_index: 'Index 128', nav_guides: 'Guides',
       gd_kicker: 'GUIDE-NETZWERK · MOBILE APP', gd_title: 'Unser Guide-Netzwerk entsteht',
       gd_desc: 'Bald können Sie zertifizierte lokale Guides direkt über Anatolia Guides buchen. Wir suchen jetzt unsere ersten lizenzierten Guides — wenn Sie in Anatolien führen, bewerben Sie sich noch heute. Bis dahin haben Sie mit der App alle 128 Stätten in der Tasche: Karte, Legenden, berühmte Persönlichkeiten und Orte in der Nähe.',
       gd_btn_guide: 'Als Guide bewerben', gd_btn_app: 'App öffnen',
@@ -216,7 +216,7 @@
       ready_note: n => `${n} von 128 Guides veröffentlicht — jede Woche kommen neue hinzu.`,
     },
     ru: {
-      nav_films: 'Фильмы', nav_timeline: 'Хронология', nav_atlas: 'Атлас', nav_index: 'Указатель 128', nav_guides: 'Гиды', nav_time: 'Сквозь время',
+      nav_films: 'Фильмы', nav_timeline: 'Хронология', nav_atlas: 'Атлас', nav_index: 'Указатель 128', nav_guides: 'Гиды',
       gd_kicker: 'СЕТЬ ГИДОВ · МОБИЛЬНОЕ ПРИЛОЖЕНИЕ', gd_title: 'Наша сеть гидов скоро откроется',
       gd_desc: 'Скоро сертифицированных местных гидов можно будет заказать прямо через Anatolia Guides. Сейчас мы приглашаем первых лицензированных гидов — если вы проводите экскурсии в Анатолии, подайте заявку уже сегодня. А пока все 128 памятников всегда с вами в приложении: карта, легенды, известные люди и места поблизости.',
       gd_btn_guide: 'Стать гидом', gd_btn_app: 'Открыть приложение',
@@ -281,7 +281,7 @@
       ready_note: n => `Опубликовано ${n} из 128 путеводителей — новые появляются каждую неделю.`,
     },
     ja: {
-      nav_films: '映像', nav_timeline: '年表', nav_atlas: '地図', nav_index: '128遺跡一覧', nav_guides: 'ガイド', nav_time: '時の旅',
+      nav_films: '映像', nav_timeline: '年表', nav_atlas: '地図', nav_index: '128遺跡一覧', nav_guides: 'ガイド',
       gd_kicker: 'ガイドネットワーク · モバイルアプリ', gd_title: 'ガイドネットワークを準備中です',
       gd_desc: 'まもなくAnatolia Guidesから公認の現地ガイドを予約できるようになります。現在、最初の公認ガイドを募集しています。アナトリアでガイドをされている方は、ぜひご応募ください。それまでは、地図・伝説・ゆかりの人物・周辺の遺跡を収めたアプリで、128の遺跡をいつでも持ち歩けます。',
       gd_btn_guide: 'ガイドとして応募', gd_btn_app: 'アプリを開く',
@@ -579,15 +579,6 @@
   }
   function toggleSavedDrawer(open) { document.getElementById('saved-drawer').classList.toggle('hidden', !open); }
 
-  // "✦ Zaman Yolculuğu" menü bağlantısı ve #zaman adresi: atlasa kaydır, zaman yolculuğunu başlat
-  const zamanBaslat = () => {
-    const sec = document.getElementById('atlas');
-    const hdr = document.querySelector('header');
-    if (sec) window.scrollTo({ top: sec.getBoundingClientRect().top + window.scrollY - (hdr ? hdr.offsetHeight : 0) - 8, behavior: 'smooth' });
-    setTimeout(() => { const b = document.querySelector('[data-atlas-btn="zaman"]'); if (b && !(window.agZaman && window.agZaman.acik && window.agZaman.aktif === 'zaman')) b.click(); }, 700);
-  };
-  document.querySelectorAll('[data-zaman-link]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', '#zaman'); zamanBaslat(); }));
-  if (location.hash === '#zaman') setTimeout(zamanBaslat, 400);
   function initMap() {
     if (!window.L) return;
     map = L.map('atlas-map', { scrollWheelZoom: false }).setView([38.9, 34.5], 6);
