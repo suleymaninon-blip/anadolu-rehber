@@ -593,8 +593,8 @@
     SITES.forEach(s => {
       if (s.lat == null) return;
       const url = siteUrl(s);
-      const link = url ? `<a href="${url}" style="color:#A85A3A;font-size:11px;font-weight:600">${t('read')}</a>` : `<span style="font-size:11px;color:#888">${t('soon')}</span>`;
-      L.circleMarker([s.lat, s.lng], { radius: s.ready ? 6 : 4, fillColor: s.ready ? '#A85A3A' : '#8A6B42', color: '#FAF8F4', weight: 1.5, fillOpacity: s.ready ? 0.95 : 0.6 })
+      const link = url ? `<a href="${url}" style="color:#87652C;font-size:11px;font-weight:600">${t('read')}</a>` : `<span style="font-size:11px;color:#888">${t('soon')}</span>`;
+      L.circleMarker([s.lat, s.lng], { radius: s.ready ? 6 : 4, fillColor: s.ready ? '#A8803F' : '#9A9384', color: '#FAF8F4', weight: 1.5, fillOpacity: s.ready ? 0.95 : 0.6 })
         .bindPopup(`<strong>${esc(nameOf(s))}</strong><br/><span style="font-size:11px;color:#666">${esc(s.city)}</span><br/>${link}`)
         .addTo(markersLayer);
     });

@@ -54,7 +54,7 @@
       <button type="button" data-z="geri" class="w-8 h-8 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" aria-label="">‹</button>
       <button type="button" data-z="oynat" class="px-4 py-1.5 rounded-full bg-olive text-travertine min-w-[96px]"></button>
       <button type="button" data-z="ileri" class="w-8 h-8 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" aria-label="">›</button>
-      <input type="range" min="0" max="${N}" step="0.01" value="0" class="flex-1 min-w-[140px] accent-[#A85A3A]" aria-label="">
+      <input type="range" min="0" max="${N}" step="0.01" value="0" class="flex-1 min-w-[140px] accent-[#87652C]" aria-label="">
       <button type="button" data-z="hiz" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta"></button>
       <button type="button" data-z="cik" class="px-3 py-1.5 rounded-full bg-travertine border border-olive/15 hover:border-terracotta" data-zt="exit"></button>
       <div id="zaman-lejant"></div>
