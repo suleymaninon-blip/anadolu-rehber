@@ -13,9 +13,9 @@ On `main`:
 - `index.html` — public TR/EN homepage (see note above). `?degerlendirme=` links are forwarded to `uygulama.html`.
 - `uygulama.html` — mobile-first user app (~6 600 lines, `noindex`). Simulates a 430 px phone viewport on desktop. All data (`YERLER` etc.) is inline here.
 - `admin-panel.html` — desktop admin dashboard (~1 400 lines). Login via Supabase Auth (email + password).
-- `robots.txt` blocks `/uygulama.html`, `/admin-panel.html` and `/web.html`.
+- `robots.txt` blocks `/uygulama.html`, `/admin-panel.html`, `/web.html`, `/nokta/` and `/kayitli/`; sitemap at `/sitemap.xml`.
 
-On branch `claude/web-sitesi` (not merged yet):
+On branch `claude/web-sitesi` (old desktop-site draft from 5 Dec, not merged; superseded by the homepage and `yerler/` pages — check with the owner before reviving it):
 
 - `web.html` — desktop website with hash routes (`#/`, `#/yerler`, `#/yer/:id`, `#/rehberler`, `#/tur-planla`, `#/hakkimizda`, `#/rehber-ol`, `#/iletisim`), its own 4-language `T` dictionary, `ILETISIM` config (still empty). Screens < 760 px redirect to the mobile app.
 - `veri.js` — shared data (YERLER, translations, GALERI_MAP, KOORDINATLAR, LEZZETLER, EFSANELER, UNLULER, UNLULER_DETAY, DONEM_META) used by both the app and `web.html`.
@@ -151,33 +151,15 @@ Edit the `YERLER` array in `uygulama.html` (main) — or `veri.js` once `claude/
 
 Cloudinary images are transformed via `cldUrl(key, width)` in the app, which constructs `https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_{w}/{key}`. Wikipedia images and fallback emoji are also used; `foto: null` on a `YERLER` entry triggers the emoji fallback.
 
-## Durum ve yapılacaklar (5 Aralık 2026)
+## Sahibiyle çalışma ve kalıcı notlar
 
 The project owner writes in Turkish; answer in Turkish. They are not a developer: give step-by-step panel instructions, and never ask them to paste passwords or API keys into chat (secrets go only into Supabase/Resend panels).
 
-### Yayın durumu
-- anatoliaguides.com (+ .com.tr bought) on GitHub Pages via `CNAME`; DNS at Natro: 4 A records 185.199.108–111.153 and `www` CNAME → `suleymaninon-blip.github.io`.
-- Site is public since 7 Dec 2026: homepage + ören yeri pages. The app (`uygulama.html`) is still noindex/pre-launch.
-- Supabase project `vdtfjxyktzbuyyvwbufl` is on the free plan and **pauses after ~1 week of inactivity**; a GitHub Actions keep-alive pings it every 3 days. If requests still fail, ask the owner to resume it in the dashboard.
+- Domain: anatoliaguides.com on GitHub Pages via `CNAME`; DNS at Natro (4 A records 185.199.108–111.153, `www` CNAME → `suleymaninon-blip.github.io`). anatoliaguides.com.tr forwards to .com. Current launch state: see "Güncel yapılacaklar" at the end of this file.
+- Supabase project `vdtfjxyktzbuyyvwbufl` is on the free plan and pauses after ~1 week of inactivity; `.github/workflows/supabase-keepalive.yml` pings it every 3 days. If requests still fail, ask the owner to resume it in the dashboard.
+- Claude chats in the owner's app (claude.ai/chat links) cannot be read from a Code session; ask the owner to paste the relevant part or share a Claude Docs link instead.
 
-### Tamamlananlar
-- Security: both `supabase/guvenlik_*.sql` files have been run; RLS verified from outside (personal guide data, reservations and commissions are closed to anon). Admin panel uses Supabase Auth; `mail-gonder` Edge Function deployed (returns 401 without login); Resend key and old admin password removed from HTML.
-- Content: 118 sites; 4-language descriptions and coordinates 118/118; galleries 113/118 (checked photo by photo); efsaneler 118 (TR only); ünlü kişiler 100 people on 85 sites (TR only, 40 without portrait); audio guide only Efes.
-- Dönem Penceresi (Pollinations images, no auto-open) works.
-
-### Kalan işler
-1. EN/DE/RU translations of the 118 efsaneler and 100 ünlü kişiler.
-2. Gallery photos for: İstanbul Tarihi Yarımadası, Daskyleion, Diyarbakır Surları, Pompeiopolis, Arsameia (their Cloudinary files were missing or wrong). Minor: Bergama photos 1 and 2 are identical; Teos photo 3 looks like the Pergamon theatre; an Asklepion photo shows the acropolis theatre; Doğubayazıt photos show the mountain.
-3. 40 missing portraits for ünlü kişiler.
-4. Cost protection: spending limits on Gemini and Replicate; make Dönem Penceresi texts static (7 dönem × 4 dil); rate limits in the `tur-planlayici` and `generate-period-portrait` Edge Functions (their code is not in this repo).
-5. Supabase pausing: `.github/workflows/supabase-keepalive.yml` pings the DB every 3 days — check in GitHub → Actions that it runs green.
-6. Website: contact info (`ILETISIM`), guide photos and bios, final brand name decision.
-7. Redirect anatoliaguides.com.tr → .com (Natro URL forwarding, 301) once the domain is active.
-8. Check that "Verify JWT with legacy secret" is OFF on `mail-gonder`, and that "Enforce HTTPS" is on in GitHub Pages.
-9. At launch: merge `claude/web-sitesi` into main, move `uygulama.html` back to `index.html` (keep the `?degerlendirme=` handling), remove the Yakında page and the `noindex`/`robots.txt` blocks.
-
-### Sonraki oturum
-The owner wants to talk about the "Stoa yönetim merkezi" built in the Stoikos project. That lives in a separate repo (`stoikos-app`); add it with `add_repo` to read it.
+Older open items (from 5 Dec 2026, not re-checked since — verify before working on them): EN/DE/RU translations of the efsaneler and ünlü kişiler in the app; ~40 missing ünlü portraits; static Dönem Penceresi texts (7 dönem × 4 dil) and rate limits in the `tur-planlayici` / `generate-period-portrait` Edge Functions (their code is not in this repo). The owner also mentioned the "Stoa yönetim merkezi" from the Stoikos project (separate repo `stoikos-app`; add it with `add_repo` to read it).
 
 ## Nasıl kullanılır bölümü (10 Aralık 2026)
 
