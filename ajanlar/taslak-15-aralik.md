@@ -5,7 +5,7 @@ Videolar `ajanlar/medya/` klasöründe.
 
 ---
 
-## 1 · Salı 15 Aralık · 10:00 · Nasıl kullanılır: Gezi planı ve konum (17,5 sn)
+## 1 · Salı 15 Aralık · 10:00 · Nasıl kullanılır: Gezi planı ve konum (16 sn)
 
 Dosya: `nasil-03-gezi-konum-dikey-en.mp4`
 
