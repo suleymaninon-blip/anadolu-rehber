@@ -33,7 +33,8 @@ async function yerAdi(id: unknown): Promise<string> {
     YERLER = {};
     try {
       const t = await (await fetch("https://anatoliaguides.com/sites-data.js")).text();
-      const liste = JSON.parse(t.slice(t.indexOf("["), t.lastIndexOf("]") + 1));
+      const bas = t.indexOf("["), son = t.indexOf("\n];", bas); // dosyada ikinci bir dizi (foto künyeleri) da var
+      const liste = JSON.parse(t.slice(bas, son + 2));
       for (const y of liste) YERLER[String(y.id)] = y.name_tr || y.name_en || String(y.id);
     } catch (_) { /* ad bulunamazsa numara yazılır */ }
   }
