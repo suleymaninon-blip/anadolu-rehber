@@ -240,10 +240,35 @@ def ziyaret_bilgi():
         (OUT / "assets" / "ziyaret" / f"{l}.json").write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("assets/ziyaret/*.json:", {l: len(o) for l, o in out.items()})
 
+def uygulama_icerik():
+    """Mobil uygulamanın efsane/ünlü/lezzet/test çevirileri: assets/uygulama-icerik/<dil>.json.
+    Efsaneler yer sayfalarının legend çevirilerinden (uygulamadaki Türkçe efsane = icerik/ tr.legend, efsane_esitle.py),
+    gerisi ve sayfası farklı 5 efsane yerler/uygulama-ceviri/<dil>.json'dan (elle/ajanla çevrildi; anahtarlar uygulamadaki Türkçe veriyle aynı)."""
+    for l in LANGS:
+        if l == "tr":
+            continue
+        p = HERE / "uygulama-ceviri" / f"{l}.json"
+        el = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+        efs = {}
+        for f in sorted((HERE / "icerik").glob("*.json")):
+            d = json.loads(f.read_text(encoding="utf-8"))
+            if not d["tr"].get("legend"):
+                continue
+            c, _ = load_lang(d["slug"], l, d)
+            g = (c or {}).get("legend")
+            if g and g.get("text"):
+                efs[str(d["id"])] = {"baslik": g.get("title", ""), "icerik": g["text"]}
+        efs.update(el.get("efsaneler") or {})
+        out = dict(el, efsaneler=efs)
+        (OUT / "assets" / "uygulama-icerik").mkdir(parents=True, exist_ok=True)
+        (OUT / "assets" / "uygulama-icerik" / f"{l}.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"assets/uygulama-icerik/{l}.json: {len(efs)} efsane, {len(out.get('unluler') or {})} yer ünlüsü")
+
 if __name__ == "__main__":
     rc = main()
     nokta_duraklar()
     ziyaret_bilgi()
+    uygulama_icerik()
     if YAYINDA:
         sitemap()
     import subprocess

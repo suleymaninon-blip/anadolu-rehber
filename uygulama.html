@@ -32,6 +32,7 @@
   .dil-menu button.aktif { background: #F5EEDF; color: #87652C; font-weight: 600; }
   .yalniz-tr-not { display: none; font-size: 12px; line-height: 1.45; color: #6B4E22; background: #F5EEDF; border-radius: 8px; padding: 6px 10px; margin: 0 0 10px; }
   html:not([lang="tr"]) .yalniz-tr-not { display: block; }
+  html.icerik-cevrili .yalniz-tr-not { display: none !important; }
   .yalniz-tr-not--koyu { background: rgba(201,169,106,0.15); color: #C9A96A; margin: 0 auto 14px; max-width: 360px; text-align: center; }
   .yalniz-tr-not--modal { margin: 12px 20px 0; }
   .arama-ac-btn { width: 36px; height: 36px; border-radius: 18px; border: 0.5px solid #E8E6E0; background: #fff; font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
@@ -3730,6 +3731,58 @@ function dilUygula() {
   kapaliNotlariYaz();
   yalnizTrNotlariYaz();
   ceviriUygula(document.body);
+  icerikDiliUygula();
+}
+
+// Efsaneler, ünlü kişiler, yerel lezzetler ve kişilik testi çevirileri (13 Aralık 2026):
+// assets/uygulama-icerik/<dil>.json (yerler/derle.py → uygulama_icerik() üretir). Türkçe asıllar ilk çağrıda saklanır;
+// çeviri yüklenince nesnelerin metin alanları yerinde değiştirilir, html'e `icerik-cevrili` sınıfı eklenir (yalnız-TR notları gizlenir).
+let _icerikTR = null, _icerikIstek = 0;
+const _icerikOnbellek = {};
+function _icerikAsil() {
+  return {
+    efsaneler: Object.fromEntries(Object.entries(EFSANELER).map(([k, v]) => [k, { baslik: v.baslik, icerik: v.icerik }])),
+    unluler: Object.fromEntries(Object.entries(UNLULER).map(([k, a]) => [k, a.map(u => ({ isim: u.isim, unvan: u.unvan, donem: u.donem, ozet: u.ozet }))])),
+    unlu_detay: Object.fromEntries(Object.entries(UNLULER_DETAY).map(([k, v]) => [k, { sozler: v.sozler, eserler: v.eserler }])),
+    lezzetler: Object.fromEntries(Object.entries(LEZZETLER).map(([k, v]) => [k, { baslik: v.baslik, aciklama: v.aciklama, lezzetler: v.lezzetler.map(l => ({ isim: l.isim, aciklama: l.aciklama })) }])),
+    quiz_sorular: QUIZ_SORULAR.map(q => ({ soru: q.soru, secenekler: q.secenekler.map(x => x.metin) })),
+    quiz_tipler: Object.fromEntries(Object.entries(QUIZ_TIPLER).map(([k, v]) => [k, { tip: v.tip, aciklama: v.aciklama, kisiler: v.kisiler.map(x => ({ isim: x.isim, unvan: x.unvan, soz: x.soz })) }])),
+  };
+}
+function _icerikYaz(c, tr) {
+  // c: çeviri (eksik olabilir), tr: Türkçe asıl. Eksik alanlarda Türkçe kalır.
+  const al = (a, b) => (typeof a === 'string' && a.trim()) ? a : b;
+  for (const k in tr.efsaneler) { const e = EFSANELER[k], x = c.efsaneler?.[k] || {}; if (e) { e.baslik = al(x.baslik, tr.efsaneler[k].baslik); e.icerik = al(x.icerik, tr.efsaneler[k].icerik); } }
+  for (const k in tr.unluler) (UNLULER[k] || []).forEach((u, i) => { const t = tr.unluler[k][i], x = c.unluler?.[k]?.[i] || {}; u._k = t.isim; ['isim', 'unvan', 'donem', 'ozet'].forEach(f => u[f] = al(x[f], t[f])); });
+  for (const k in tr.unlu_detay) { const d = UNLULER_DETAY[k], t = tr.unlu_detay[k], x = c.unlu_detay?.[k] || {}; if (!d) continue;
+    ['sozler', 'eserler'].forEach(f => { if (t[f]) d[f] = t[f].map((v, i) => al(x[f]?.[i], v)); }); }
+  for (const k in tr.lezzetler) { const l = LEZZETLER[k], t = tr.lezzetler[k], x = c.lezzetler?.[k] || {}; if (!l) continue;
+    l.baslik = al(x.baslik, t.baslik); l.aciklama = al(x.aciklama, t.aciklama);
+    l.lezzetler.forEach((z, i) => { z.isim = al(x.lezzetler?.[i]?.isim, t.lezzetler[i].isim); z.aciklama = al(x.lezzetler?.[i]?.aciklama, t.lezzetler[i].aciklama); }); }
+  QUIZ_SORULAR.forEach((q, i) => { const t = tr.quiz_sorular[i], x = c.quiz_sorular?.[i] || {}; q.soru = al(x.soru, t.soru); q.secenekler.forEach((o, j) => o.metin = al(x.secenekler?.[j], t.secenekler[j])); });
+  for (const k in tr.quiz_tipler) { const q = QUIZ_TIPLER[k], t = tr.quiz_tipler[k], x = c.quiz_tipler?.[k] || {}; if (!q) continue;
+    q.tip = al(x.tip, t.tip); q.aciklama = al(x.aciklama, t.aciklama);
+    q.kisiler.forEach((p, i) => ['isim', 'unvan', 'soz'].forEach(f => p[f] = al(x.kisiler?.[i]?.[f], t.kisiler[i][f]))); }
+}
+function _icerikYenidenCiz() {
+  const det = document.getElementById('detayEkrani');
+  if (det?.classList.contains('acik') && aktifOrenYeriId != null) {
+    try { lezzetlerGoster(aktifOrenYeriId); efsaneGoster(aktifOrenYeriId); unlulerGoster(aktifOrenYeriId); } catch (e) { console.warn('icerik', e); }
+  }
+}
+function icerikDiliUygula() {
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', icerikDiliUygula, { once: true }); return; }
+  const dil = aktifDil, istek = ++_icerikIstek, kok = document.documentElement;
+  if (!_icerikTR) _icerikTR = _icerikAsil();
+  if (dil === 'tr') { _icerikYaz({}, _icerikTR); kok.classList.remove('icerik-cevrili'); _icerikYenidenCiz(); return; }
+  kok.classList.remove('icerik-cevrili');
+  _icerikOnbellek[dil] = _icerikOnbellek[dil] || fetch('/assets/uygulama-icerik/' + dil + '.json')
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .catch(e => { delete _icerikOnbellek[dil]; throw e; });
+  _icerikOnbellek[dil].then(c => {
+    if (istek !== _icerikIstek) return;
+    _icerikYaz(c, _icerikTR); kok.classList.add('icerik-cevrili'); _icerikYenidenCiz();
+  }).catch(e => { if (istek === _icerikIstek) { _icerikYaz({}, _icerikTR); _icerikYenidenCiz(); } console.warn('icerik çevirisi yüklenemedi', e); });
 }
 
 
@@ -5154,7 +5207,7 @@ function sinemaBaslat() {
   sinemaCumleler = [];
   paragraflar.forEach(p => {
     // Her paragrafı 1-2 cümleye böl
-    const cumleler = p.match(/[^.!?]+[.!?]+/g) || [p];
+    const cumleler = p.match(/[^.!?。！？]+[.!?。！？]+/g) || [p];
     // 2'şer cümle grupla
     for (let i = 0; i < cumleler.length; i += 2) {
       const grup = cumleler.slice(i, i + 2).join(' ').trim();
@@ -6000,7 +6053,7 @@ function unluModalAc(kisi) {
   document.getElementById('unluModalOzet').textContent = kisi.ozet;
 
   // Sözler
-  const detay = UNLULER_DETAY[kisi.isim];
+  const detay = UNLULER_DETAY[kisi._k || kisi.isim];
   const sozBolum = document.getElementById('unluSozBolum');
   if (detay?.sozler?.length) {
     _sozler = detay.sozler;
