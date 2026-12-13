@@ -1,6 +1,6 @@
 # Sosyal medya taslağı · Salı 15 Aralık 2026 (3 video, Instagram + X)
 
-Onay bekliyor. Pazartesi Patara ve rota videoları zaten kullanıldığı için Salı yeniden düzenlendi.
+Onaylandı ve zamanlandı (14 Aralık gecesi). Pazartesi Patara ve rota videoları zaten kullanıldığı için Salı yeniden düzenlendi.
 Videolar `ajanlar/medya/` klasöründe.
 
 ---
