@@ -46,37 +46,38 @@ function satir(k: string, v: unknown) {
   return `<tr><td style="padding:5px 12px 5px 0;color:#8E8B83;font-size:13px;vertical-align:top;white-space:nowrap">${k}</td><td style="padding:5px 0;font-size:14px">${kacir(d)}</td></tr>`;
 }
 
+// Veri azaltma (KVKK m. 4/2-ç): e-posta yalnızca "panelde yeni kayıt var" demek için gider.
+// Ad soyad, iletişim bilgisi, ruhsat/oda numarası, not ve yorum metni e-postaya YAZILMAZ;
+// bunlar yalnızca panelde görülür. Buraya kişisel veri ekleme.
 async function icerik(tablo: string, r: Record<string, any>): Promise<{ konu: string; tablo: string }> {
   const yer = await yerAdi(r.oren_yeri_id);
   switch (tablo) {
     case "rehberler":
       return {
-        konu: `Yeni rehber başvurusu: ${r.ad_soyad || ""}${r.sehir ? " — " + r.sehir : ""}`,
-        tablo: satir("Ad soyad", r.ad_soyad) + satir("Şehir", r.sehir) + satir("Diller", r.diller) +
-          satir("Deneyim", r.deneyim_yil ? `${r.deneyim_yil} yıl` : "") + satir("Ruhsat no", r.ruhsat_no || r.sertifika) +
-          satir("Oda üyelik no", r.oda_uyelik_no) + satir("Kaynak", r.kaynak),
+        konu: `Yeni rehber başvurusu${r.sehir ? " — " + r.sehir : ""}`,
+        tablo: satir("Şehir", r.sehir) + satir("Diller", r.diller) +
+          satir("Deneyim", r.deneyim_yil ? `${r.deneyim_yil} yıl` : "") + satir("Kaynak", r.kaynak),
       };
     case "rezervasyonlar":
       return {
         konu: `Yeni iletişim talebi: ${yer}${r.tur_tarihi ? " · " + r.tur_tarihi : ""}`,
-        tablo: satir("Ören yeri", yer) + satir("Ziyaretçi", r.musteri_adi) + satir("İstenen tarih", r.tur_tarihi) +
-          satir("Kişi sayısı", r.kisi_sayisi) + satir("Dil", r.dil) + satir("Not", r.notlar) + satir("Kaynak", r.kaynak),
+        tablo: satir("Ören yeri", yer) + satir("İstenen tarih", r.tur_tarihi) +
+          satir("Kişi sayısı", r.kisi_sayisi) + satir("Dil", r.dil) + satir("Kaynak", r.kaynak),
       };
     case "kullanici_fotograflar":
       return {
         konu: `Yeni ziyaretçi fotoğrafı: ${yer}`,
-        tablo: satir("Ören yeri", yer) + satir("Gönderen", r.kullanici_adi) + satir("Şehir", r.sehir) +
-          satir("Not", r.aciklama) + satir("Kaynak", r.kaynak),
+        tablo: satir("Ören yeri", yer) + satir("Kaynak", r.kaynak),
       };
     case "yorumlar":
       return {
         konu: `Yeni yorum: ${yer}${r.puan ? " · " + "★".repeat(Number(r.puan) || 0) : ""}`,
-        tablo: satir("Ören yeri", yer) + satir("Yazan", r.kullanici_adi) + satir("Puan", r.puan) + satir("Yorum", r.yorum),
+        tablo: satir("Ören yeri", yer) + satir("Puan", r.puan) + satir("Kaynak", r.kaynak),
       };
     default:
       return {
         konu: `Yeni rehber yorumu${r.puan ? " · " + "★".repeat(Number(r.puan) || 0) : ""}`,
-        tablo: satir("Yazan", r.musteri_adi) + satir("Puan", r.puan) + satir("Yorum", r.yorum),
+        tablo: satir("Puan", r.puan),
       };
   }
 }
@@ -105,7 +106,7 @@ Deno.serve(async (req) => {
     <h2 style="font-family:Georgia,serif;font-weight:normal;font-size:22px;margin:0 0 16px">${kacir(t.ad)}</h2>
     <div style="background:#fff;border:1px solid #E8E1D4;border-radius:8px;padding:16px 20px"><table style="border-collapse:collapse;width:100%">${satirlar}</table></div>
     <p style="margin:20px 0 0"><a href="${PANEL}#${t.sayfa}" style="background:#87652C;color:#fff;padding:11px 24px;border-radius:6px;text-decoration:none;font-size:14px;display:inline-block">Panelde aç</a></p>
-    <p style="font-size:11px;color:#8E8B83;margin:20px 0 0">Bu e-posta sitedeki yeni bir kayıt üzerine otomatik gönderildi. Onay ve yanıt panelden yapılır.</p></div>`;
+    <p style="font-size:11px;color:#8E8B83;margin:20px 0 0">Bu e-posta sitedeki yeni bir kayıt üzerine otomatik gönderildi. Kişisel bilgiler e-postaya yazılmaz; ayrıntılar, onay ve yanıt paneldedir.</p></div>`;
 
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
