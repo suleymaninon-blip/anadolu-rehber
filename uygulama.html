@@ -232,7 +232,7 @@
   .form-kapali-not { display: none; background: #F5F3EE; border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.55; color: #5F5B52; margin-top: 12px; }
   .form-kapali-not a { color: #87652C; }
   html.formlar-kapali .form-kapali-not { display: block; }
-  html.formlar-kapali .foto-yukle-bolum, html.formlar-kapali #rezervForm, html.formlar-kapali #basvuruForm,
+  html.formlar-kapali .foto-yukle-bolum, html.formlar-kapali #yorumFormu, html.formlar-kapali #rezervForm, html.formlar-kapali #basvuruForm,
   html.formlar-kapali #rezervBasarili, html.formlar-kapali #basvuruBasarili { display: none !important; }
   html.filmim-kapali .film-btn { display: none !important; }
   .foto-yukle-bolum { background: #fff; border-radius: 14px; border: 0.5px solid #E8E6E0; padding: 16px; margin-top: 16px; }
@@ -1540,7 +1540,8 @@
       <div class="bolum" style="margin-top:20px">
         <div class="bolum-baslik">Yorumlar & Puanlar</div>
         <div id="puanOzet"></div>
-        <div class="yorum-form">
+        <div class="form-kapali-not" data-kapali="yorum"></div>
+        <div class="yorum-form" id="yorumFormu">
           <div style="font-size:13px;color:#6B6B67;margin-bottom:10px">Puan ver:</div>
           <div class="yildiz-wrap" id="yildizWrap">
             <span class="yildiz" onclick="yildizSec(1)">⭐</span>
@@ -2144,7 +2145,7 @@ let aktifDil = _lang.startsWith('tr') ? 'tr' : _lang.startsWith('de') ? 'de' : _
 
 // ── GEÇİCİ KAPATMALAR (13 Aralık 2026, sahibinin kararı) ─────────────────────
 // KVKK yurt dışı aktarım konusu avukatla netleşene kadar kişisel veri toplayan
-// formlar (iletişim talebi, rehber başvurusu, ziyaretçi fotoğrafı) ve yüz
+// formlar (iletişim talebi, rehber başvurusu, ziyaretçi fotoğrafı, yer yorumu) ve yüz
 // fotoğrafıyla yapay zekâ portresi yapan "Filmimi Yap" kapalı. Açmak için true yap.
 const FORMLAR_ACIK = false;
 const FILMIM_ACIK = false;
@@ -2153,16 +2154,20 @@ document.documentElement.classList.toggle('filmim-kapali', !FILMIM_ACIK);
 const KAPALI_NOT = {
   tr: { iletisim: 'Rehberle iletişim formu çok yakında açılacak. Şimdilik bize <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a> adresinden yazabilirsiniz.',
         basvuru: 'Rehber başvuruları çok yakında açılacak. Haber almak için <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a> adresine yazabilirsiniz.',
-        foto: 'Fotoğraf paylaşımı çok yakında açılacak.' },
+        foto: 'Fotoğraf paylaşımı çok yakında açılacak.',
+        yorum: 'Yorum ve puan verme çok yakında açılacak.' },
   en: { iletisim: 'The guide contact form opens soon. Meanwhile, write to us at <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
         basvuru: 'Guide applications open soon. To hear when, write to <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
-        foto: 'Photo sharing opens soon.' },
+        foto: 'Photo sharing opens soon.',
+        yorum: 'Reviews and ratings open soon.' },
   de: { iletisim: 'Das Kontaktformular für Reiseführer öffnet bald. Schreiben Sie uns bis dahin an <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
         basvuru: 'Bewerbungen als Reiseführer sind bald möglich. Schreiben Sie an <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>, um informiert zu werden.',
-        foto: 'Das Teilen von Fotos ist bald möglich.' },
+        foto: 'Das Teilen von Fotos ist bald möglich.',
+        yorum: 'Bewertungen sind bald möglich.' },
   ru: { iletisim: 'Форма связи с гидом скоро откроется. Пока пишите нам на <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
         basvuru: 'Приём заявок от гидов скоро откроется. Чтобы узнать первым, напишите на <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
-        foto: 'Обмен фотографиями скоро откроется.' },
+        foto: 'Обмен фотографиями скоро откроется.',
+        yorum: 'Отзывы и оценки скоро откроются.' },
 };
 function kapaliNotlariYaz() {
   const d = KAPALI_NOT[aktifDil] || KAPALI_NOT.en;
@@ -5289,6 +5294,7 @@ async function yorumlariYukle(orenYeriId) {
 }
 
 async function yorumGonder() {
+  if (!FORMLAR_ACIK) return;
   const isim = document.getElementById('yorumIsim').value.trim();
   const sehir = document.getElementById('yorumSehir').value.trim();
   const metin = document.getElementById('yorumMetin').value.trim();
