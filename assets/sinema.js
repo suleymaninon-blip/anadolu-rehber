@@ -47,15 +47,30 @@
 
   var sahneler = [], baslik = '', sira = 0, zaman = null, muzik = null, sesAcma = null, donus = null;
 
+  // Cümlelere böl: . ! ? ancak ardından boşluk ya da metin sonu gelirse (anatoliaguides.com, 1.5 gibi yerler bölünmez); 。！？ her zaman.
+  function cumleler(t) {
+    var out = [], bas = 0, kapanis = '"\'”»」』)';
+    for (var i = 0; i < t.length; i++) {
+      var ch = t[i];
+      if ('。！？'.indexOf(ch) >= 0 || '.!?'.indexOf(ch) >= 0) {
+        var j = i + 1;
+        while (j < t.length && ('.!?。！？'.indexOf(t[j]) >= 0 || kapanis.indexOf(t[j]) >= 0)) j++;
+        if ('。！？'.indexOf(ch) >= 0 || j >= t.length || /\s/.test(t[j])) {
+          out.push(t.slice(bas, j)); bas = j; i = j - 1;
+        }
+      }
+    }
+    if (t.slice(bas).trim()) out.push(t.slice(bas));
+    return out.map(function (x) { return x.trim(); }).filter(Boolean);
+  }
+
   function sahneleriKur(paragraflar) {
     var dil = dilAl(), sonuc = [];
     var sinir = dil === 'ja' ? 90 : 230;
     paragraflar.forEach(function (t) {
       t = String(t || '').trim();
       if (!t) return;
-      var c = t.match(/[^.!?。！？]+[.!?。！？]+["'”»」』)]*\s*/g) || [t];
-      var kalan = t.slice(c.join('').length).trim();
-      if (kalan) c.push(kalan);
+      var c = cumleler(t);
       // En fazla iki cümle; ikisi birlikte çok uzunsa tek cümle (telefonda ekrana sığsın)
       for (var i = 0; i < c.length; ) {
         var g = c[i].trim(), ikinci = c[i + 1] ? c[i + 1].trim() : '';

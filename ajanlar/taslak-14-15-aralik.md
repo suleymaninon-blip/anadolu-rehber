@@ -1,68 +1,60 @@
-# Sosyal medya taslağı · 14–15 Aralık 2026 (günde 3 gönderi, Instagram + X)
+# Sosyal medya taslağı · 14–15 Aralık 2026 (günde 3 video, Instagram + X)
 
-Saatler Türkiye saati. ⭐ = reklamla öne çıkarmaya en uygun gönderi.
-Bütün metinler içerik dosyalarından (yerler/icerik/<slug>.json, `en`); fotoğraflar Wikimedia Commons, künyeli.
-
----
-
-## 1 · Pazartesi 14 Aralık · 10:00 · Göbeklitepe (fotoğraf)
-Görsel: `Göbekli Tepe, Urfa.jpg` — Teomancimit, CC BY-SA 3.0
-
-**Instagram**
-```
-Built around 11,500 years ago, by people who had not yet learned to make pottery.
-
-On a limestone ridge north-east of Şanlıurfa, hunter-gatherers quarried blocks several metres long, carved them with snakes, foxes and boars, and raised giant T-shaped pillars inside circular walls. Göbekli Tepe has forced archaeologists to rethink how the Neolithic began.
-
-For years it was called "the world's first temple". Today excavators see a large centre where shared ceremonies and daily life went hand in hand. A UNESCO World Heritage Site since 2018.
-
-🔗 Full guide: link in bio · anatoliaguides.com/en/gobeklitepe/
-
-📷 Teomancimit · CC BY-SA 3.0 · Wikimedia Commons
-
-#anatoliaguides #gobeklitepe #sanliurfa #turkey #türkiye #neolithic #archaeology #ancienthistory #unesco
-```
-**X**
-```
-Giant T-shaped pillars raised by hunter-gatherers ~11,500 years ago: Göbekli Tepe changed how we think the Neolithic began.
-anatoliaguides.com/en/gobeklitepe/
-📷 Teomancimit, CC BY-SA 3.0
-#GobekliTepe #archaeology
-```
-Türkçe özet: 11.500 yıl önce, çömlek bile yapamayan avcı-toplayıcıların diktiği dev T-dikilitaşlar; "ilk tapınak mı, yerleşim mi" tartışması; UNESCO 2018.
+Sahibinin kararı (13 Aralık): bu hafta her gün 3 video: 1 "nasıl kullanılır" videosu, 1 efsane (Sinema Modu), 1 kısa film.
+Saatler Türkiye saati. ⭐ = reklamla öne çıkarmaya en uygun gönderi. Metinler içerik dosyalarından (`en`).
+Videolar: nasıl kullanılır ve filmler ana sayfadakilerin dikey (1080×1920) sürümü; efsaneler sitedeki Sinema Modu'nun ekran kaydı + sitenin sinema müziği.
 
 ---
 
-## 2 · Pazartesi 14 Aralık · 15:00 · Troya efsanesi (fotoğraf)
-Görsel: `Legendary walls of Troy (8708672267).jpg` — Jorge Láscar, CC BY 2.0
+## 1 · Pazartesi 14 Aralık · 10:00 · Nasıl kullanılır: Müze kartı hesaplayıcı (18 sn)
 
-**Instagram**
+**Instagram (Reels)**
 ```
-The wooden horse may never have existed. Troy did.
+Is a Museum Pass worth it for your route? 🎟️
 
-For ten years the Achaeans could not breach its walls. Then one morning the Trojans woke to an empty shore and a giant wooden horse, believed it was an offering to Athena, and hauled it inside. That night the soldiers hidden in its belly opened the gates.
+Tick the sites you plan to visit in Türkiye: our free calculator puts single tickets, regional passes and the Museum Pass side by side and shows your saving.
 
-Archaeology has shown that Homer's city was no fantasy. At Hisarlık, near Çanakkale, nine main city layers rise one on top of another, some marked by fire and destruction. These are the walls of Troy VI at the East Gate.
+No sign-up, works right in your browser.
 
-🔗 Read the legend and the full guide: link in bio · anatoliaguides.com/en/truva/
+🔗 anatoliaguides.com/muzekart/ · link in bio
 
-📷 Jorge Láscar · CC BY 2.0 · Wikimedia Commons
-
-#anatoliaguides #troy #iliad #homer #canakkale #turkey #türkiye #mythology #archaeology
+#anatoliaguides #museumpass #turkey #türkiye #travelturkey #traveltips #ephesus #cappadocia
 ```
 **X**
 ```
-The wooden horse may never have existed. Troy did: nine city layers at Hisarlık, some marked by fire and destruction.
+Is a Museum Pass worth it for your Türkiye route? Tick your sites and compare single tickets, regional passes and the Museum Pass side by side. Free, no sign-up.
+anatoliaguides.com/muzekart/
+#Türkiye #TravelTips
+```
+Türkçe özet: Müze kartı hesaplayıcının tanıtımı: gideceğin yerleri işaretle, tek tek bilet ile kartları karşılaştırsın; ücretsiz, üyelik yok.
+
+---
+
+## 2 · Pazartesi 14 Aralık · 15:00 · Efsane: Troya'nın Düşüşü (Sinema Modu, ~57 sn)
+
+**Instagram (Reels)**
+```
+The wooden horse may never have existed. Troy did. 🐎
+
+For ten years the Achaeans could not breach its walls, until Odysseus devised a plan. Watch the legend unfold, then the twist archaeology adds: nine city layers at Hisarlık, near Çanakkale, some marked by fire and destruction.
+
+This is Cinema Mode: every legend in our guides can be played like this, with music, scene by scene.
+
+🔗 Full guide: link in bio · anatoliaguides.com/en/truva/
+
+#anatoliaguides #troy #iliad #homer #trojanhorse #canakkale #turkey #türkiye #mythology
+```
+**X**
+```
+The wooden horse may never have existed. Troy did. Watch the legend in Cinema Mode, then see what archaeology found at Hisarlık.
 anatoliaguides.com/en/truva/
-📷 Jorge Láscar, CC BY 2.0
 #Troy #Iliad
 ```
-Türkçe özet: Truva atı efsanesi kısaca; "at belki hiç olmadı ama Troya gerçekti", 9 kent katmanı; fotoğraf Troya VI surları.
+Türkçe özet: Truva atı efsanesi Sinema Modu'nda; "at belki hiç olmadı ama Troya gerçekti"; sitedeki her efsanenin böyle izlenebildiği söyleniyor.
 
 ---
 
-## 3 · Pazartesi 14 Aralık · 20:30 · ⭐ Kapadokya filmi (dikey video, 60 sn, İngilizce ses)
-Video: ana sayfadaki Kapadokya filminin dikey sürümü
+## 3 · Pazartesi 14 Aralık · 20:30 · ⭐ Film: Kapadokya (60 sn)
 
 **Instagram (Reels)**
 ```
@@ -89,64 +81,55 @@ Türkçe özet: Kapadokya filmi; peribacaları, kayaya oyulmuş evler ve kilisel
 
 ---
 
-## 4 · Salı 15 Aralık · 10:00 · Hierapolis–Pamukkale (fotoğraf)
-Görsel: `Pamukkale Travertines - 2014.10 - panoramio.jpg` — rheins, CC BY 3.0
+## 4 · Salı 15 Aralık · 10:00 · Nasıl kullanılır: Rota planlayıcı (18 sn)
 
-**Instagram**
+**Instagram (Reels)**
 ```
-Hot water that turns to stone.
+Plan your Türkiye trip, day by day 🗺️
 
-An active fault beneath Hierapolis brings spring water rich in calcium to the surface. As it flows down the slope it leaves lime behind, building the snow-white travertine terraces of Pamukkale.
+Pick a region, a starting point, how many days and your pace: our free route planner orders the ancient sites day by day on a map, right in your browser.
 
-The same fault fed a poison-gas cave that the ancients took for a gateway to the underworld, so the city's healing and its terror came from the very same source. Above the travertines lie a theatre, monumental gates and one of the largest ancient cemeteries in Anatolia. UNESCO World Heritage Site since 1988.
+Then check whether a Museum Pass pays off for that route with one tap.
 
-🔗 Full guide: link in bio · anatoliaguides.com/en/hierapolis-pamukkale/
+🔗 anatoliaguides.com/rota/ · link in bio
 
-📷 rheins · CC BY 3.0 · Wikimedia Commons
-
-#anatoliaguides #pamukkale #hierapolis #denizli #turkey #türkiye #travelturkey #unesco #ancienthistory
+#anatoliaguides #turkey #türkiye #travelturkey #roadtrip #itinerary #traveltips #ancientsites
 ```
 **X**
 ```
-Pamukkale: a fault line brings calcium-rich hot water to the surface, and it turns to stone. The same fault fed a cave the ancients called a gate to the underworld.
-anatoliaguides.com/en/hierapolis-pamukkale/
-📷 rheins, CC BY 3.0
-#Pamukkale
+Plan your Türkiye trip day by day: pick a region, a start, days and pace, and the ancient sites are ordered on a map. Free, in your browser.
+anatoliaguides.com/rota/
+#Türkiye #TravelTips
 ```
-Türkçe özet: Travertenlerin nasıl oluştuğu; aynı fay hattının "yeraltı dünyasının kapısı" sayılan zehirli gaz mağarasını da beslediği; UNESCO 1988.
+Türkçe özet: Rota planlayıcının tanıtımı: bölge, başlangıç, gün ve tempo seç; yerler haritada gün gün sıralansın; ardından müze kartı hesabı.
 
 ---
 
-## 5 · Salı 15 Aralık · 15:00 · Nemrut Dağı (fotoğraf)
-Görsel: `Nemrut dağı 1.jpg` — Ferit Gölgül, CC BY-SA 4.0
+## 5 · Salı 15 Aralık · 15:00 · ⭐ Efsane: Noel Baba'nın Yurdu, Patara (Sinema Modu, ~35 sn)
 
-**Instagram**
+**Instagram (Reels)**
 ```
-A king who wished to sit among the gods.
+The Santa Claus legend began in Türkiye. 🎄
 
-On a 2,150-metre summit overlooking the Euphrates, King Antiochus I of Commagene built his own tomb sanctuary. Colossal statues show him enthroned beside the gods, in a unique blend of the Persian and Greek worlds.
+Tradition says Bishop Nicholas came from a wealthy family in Patara, on the Lycian coast, and gave his money to the poor. One night he secretly threw bags of gold through the windows of three sisters too poor to marry. That quiet kindness became the seed of the Santa Claus legend.
 
-The tumulus of crushed stone stands about 50 metres high and 145 metres across. His burial chamber has never been found, and what lies beneath remains Nemrut's greatest mystery. UNESCO World Heritage Site since 1987, famous for its sunrises and sunsets.
+Patara was also one of Lycia's important oracle centres: two fames in one city, prophecy and kindness.
 
-🔗 Full guide: link in bio · anatoliaguides.com/en/nemrut-dagi/
+🔗 Full guide: link in bio · anatoliaguides.com/en/patara/
 
-📷 Ferit Gölgül · CC BY-SA 4.0 · Wikimedia Commons
-
-#anatoliaguides #nemrut #mountnemrut #adiyaman #commagene #turkey #türkiye #archaeology #unesco
+#anatoliaguides #santaclaus #saintnicholas #patara #lycia #antalya #turkey #türkiye #christmas
 ```
 **X**
 ```
-At 2,150 m, King Antiochus I of Commagene set his statue among the gods. His burial chamber under Nemrut's tumulus has never been found.
-anatoliaguides.com/en/nemrut-dagi/
-📷 Ferit Gölgül, CC BY-SA 4.0
-#Nemrut
+The Santa Claus legend began on the Lycian coast: tradition says Nicholas of Patara secretly threw bags of gold through the windows of three poor sisters. 🎄
+anatoliaguides.com/en/patara/
+#SantaClaus #Türkiye
 ```
-Türkçe özet: Kommagene Kralı I. Antiokhos'un kendini tanrıların yanına koyduğu zirve; 50 m'lik tümülüs, mezar odası hâlâ bulunamadı; UNESCO 1987.
+Türkçe özet: Noel Baba efsanesi: Patara'lı Nikolaos'un üç yoksul kız kardeşin penceresinden gizlice altın kesesi atması; Noel'e on gün kala, reklam için de uygun.
 
 ---
 
-## 6 · Salı 15 Aralık · 20:30 · ⭐ Efes filmi (dikey video, 60 sn, İngilizce ses)
-Video: ana sayfadaki Efes filminin dikey sürümü
+## 6 · Salı 15 Aralık · 20:30 · ⭐ Film: Efes (60 sn)
 
 **Instagram (Reels)**
 ```
