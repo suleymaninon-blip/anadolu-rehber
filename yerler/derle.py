@@ -264,11 +264,32 @@ def uygulama_icerik():
         (OUT / "assets" / "uygulama-icerik" / f"{l}.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"assets/uygulama-icerik/{l}.json: {len(efs)} efsane, {len(out.get('unluler') or {})} yer ünlüsü")
 
+def efsane_listesi():
+    """Ana sayfadaki Sinema Modu için yer sayfalarının efsaneleri: assets/efsaneler/<dil>.json = {slug: [başlık, metin]}.
+    Metin sayfadakiyle aynıdır (paragraflar boş satırla ayrılır); çevirisi olmayan dilde o yer listede yoktur."""
+    (OUT / "assets" / "efsaneler").mkdir(parents=True, exist_ok=True)
+    for l in LANGS:
+        efs = {}
+        for f in sorted((HERE / "icerik").glob("*.json")):
+            d = json.loads(f.read_text(encoding="utf-8"))
+            if not d["tr"].get("legend"):
+                continue
+            if l in ("tr", "en"):
+                g = d[l].get("legend")
+            else:
+                c, _ = load_lang(d["slug"], l, d)
+                g = (c or {}).get("legend")
+            if g and g.get("text"):
+                efs[d["slug"]] = [g.get("title", ""), g["text"]]
+        (OUT / "assets" / "efsaneler" / f"{l}.json").write_text(json.dumps(efs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"assets/efsaneler/{l}.json: {len(efs)} efsane")
+
 if __name__ == "__main__":
     rc = main()
     nokta_duraklar()
     ziyaret_bilgi()
     uygulama_icerik()
+    efsane_listesi()
     if YAYINDA:
         sitemap()
     import subprocess

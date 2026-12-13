@@ -1,21 +1,18 @@
-/* Sinema Modu — yer sayfalarındaki efsaneyi tam ekranda, müzikle, sahne sahne gösterir.
-   Uygulamadaki (uygulama.html) sinema modunun site sürümü. Metin sayfadaki #legend bölümünden okunur,
-   bu yüzden her dilde kendiliğinden çalışır. Müzik sitenin kendi dosyası: /assets/muzik/sinema.mp3 */
+/* Sinema Modu — bir efsaneyi tam ekranda, müzikle, sahne sahne gösterir (uygulamadaki sinema modunun site sürümü).
+   Motor: window.agSinema.ac(baslik, paragraflar[], donusOdagi) — ana sayfa (assets/efsane-ana.js) bunu kullanır.
+   Yer sayfalarında: #legend bölümü varsa efsanenin altına düğme ekler, metni sayfadan okur (5 dilde kendiliğinden).
+   Müzik sitenin kendi dosyası: /assets/muzik/sinema.mp3 (KVKK: dış sunucudan çalınmaz). */
 (function () {
-  var bolum = document.getElementById('legend');
-  if (!bolum) return;
-  var baslikEl = bolum.querySelector('h2');
-  var parEls = bolum.querySelectorAll('.m-devam > p');
-  if (!baslikEl || !parEls.length) return;
-
-  var dil = (document.documentElement.lang || 'tr').slice(0, 2);
-  var YAZI = {
+  if (window.agSinema) return;
+  var YAZILAR = {
     tr: ['Sinema Modu', 'Kapat', 'Sonraki sahne için dokunun'],
     en: ['Cinema Mode', 'Close', 'Tap for the next scene'],
     de: ['Kinomodus', 'Schließen', 'Für die nächste Szene tippen'],
     ru: ['Режим кино', 'Закрыть', 'Нажмите, чтобы перейти дальше'],
     ja: ['シネマモード', '閉じる', 'タップで次の場面へ']
-  }[dil] || ['Cinema Mode', 'Close', 'Tap for the next scene'];
+  };
+  function dilAl() { return (document.documentElement.lang || 'tr').slice(0, 2); }
+  function yazi() { return YAZILAR[dilAl()] || YAZILAR.en; }
 
   var css = document.createElement('style');
   css.textContent =
@@ -36,49 +33,38 @@
     '@media (prefers-reduced-motion:reduce){.sin-ekran,.sin-baslik,.sin-cumle,.sin-ayrac{transition:none}}';
   document.head.appendChild(css);
 
-  // Düğme: efsane metninin altına
-  var btn = document.createElement('button');
-  btn.type = 'button';
-  btn.className = 'sin-btn';
-  btn.innerHTML = '<svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20"/></svg><span></span>';
-  btn.lastChild.textContent = YAZI[0];
-  var kutu = bolum.querySelector('.m-devam');
-  kutu.parentNode.insertBefore(btn, kutu.nextSibling);
-
   var ekran = document.createElement('div');
   ekran.className = 'sin-ekran';
   ekran.setAttribute('role', 'dialog');
   ekran.setAttribute('aria-modal', 'true');
-  ekran.setAttribute('aria-label', YAZI[0]);
   ekran.innerHTML = '<div class="sin-dokunma"></div><button type="button" class="sin-kapat">✕</button>' +
     '<div class="sin-baslik"></div><div class="sin-ayrac"></div><div class="sin-cumle" aria-live="polite"></div>' +
     '<div class="sin-ilerleme"></div><div class="sin-ipucu"></div>';
-  document.body.appendChild(ekran);
+  var eklendi = false;
   var eBaslik = ekran.querySelector('.sin-baslik'), eAyrac = ekran.querySelector('.sin-ayrac'),
       eCumle = ekran.querySelector('.sin-cumle'), eIler = ekran.querySelector('.sin-ilerleme'),
-      eKapat = ekran.querySelector('.sin-kapat');
-  eKapat.setAttribute('aria-label', YAZI[1]);
-  ekran.querySelector('.sin-ipucu').textContent = YAZI[2];
+      eKapat = ekran.querySelector('.sin-kapat'), eIpucu = ekran.querySelector('.sin-ipucu');
 
-  var sahneler = [], sira = 0, zaman = null, muzik = null, sesAcma = null;
+  var sahneler = [], baslik = '', sira = 0, zaman = null, muzik = null, sesAcma = null, donus = null;
 
-  function sahneleriKur() {
-    sahneler = [];
-    Array.prototype.forEach.call(parEls, function (p) {
-      var t = p.textContent.trim();
+  function sahneleriKur(paragraflar) {
+    var dil = dilAl(), sonuc = [];
+    var sinir = dil === 'ja' ? 90 : 230;
+    paragraflar.forEach(function (t) {
+      t = String(t || '').trim();
       if (!t) return;
       var c = t.match(/[^.!?。！？]+[.!?。！？]+["'”»」』)]*\s*/g) || [t];
       var kalan = t.slice(c.join('').length).trim();
       if (kalan) c.push(kalan);
       // En fazla iki cümle; ikisi birlikte çok uzunsa tek cümle (telefonda ekrana sığsın)
-      var sinir = dil === 'ja' ? 90 : 230;
       for (var i = 0; i < c.length; ) {
         var g = c[i].trim(), ikinci = c[i + 1] ? c[i + 1].trim() : '';
         if (ikinci && (g + ' ' + ikinci).length <= sinir) { g += ' ' + ikinci; i += 2; } else { i += 1; }
         g = g.replace(/\s+/g, ' ').trim();
-        if (g) sahneler.push(g);
+        if (g) sonuc.push(g);
       }
     });
+    return sonuc;
   }
 
   function goster(i) {
@@ -87,7 +73,7 @@
     eCumle.classList.remove('g');
     setTimeout(function () {
       if (i === 0) {
-        eBaslik.textContent = baslikEl.textContent.trim();
+        eBaslik.textContent = baslik;
         setTimeout(function () { eBaslik.classList.add('g'); }, 100);
         setTimeout(function () { eAyrac.classList.add('g'); }, 400);
       }
@@ -100,9 +86,18 @@
     }, 400);
   }
 
-  function ac() {
-    sahneleriKur();
+  function ac(b, paragraflar, donusOdagi) {
+    sahneler = sahneleriKur(paragraflar || []);
     if (!sahneler.length) return;
+    if (!eklendi) { document.body.appendChild(ekran); eklendi = true; }
+    var y = yazi();
+    ekran.setAttribute('aria-label', y[0]);
+    eKapat.setAttribute('aria-label', y[1]);
+    eIpucu.textContent = y[2];
+    baslik = String(b || '').trim();
+    donus = donusOdagi || null;
+    clearTimeout(zaman);
+    eBaslik.classList.remove('g'); eAyrac.classList.remove('g'); eCumle.classList.remove('g');
     eIler.innerHTML = sahneler.map(function () { return '<div class="sin-nokta"></div>'; }).join('');
     if (!muzik) { muzik = new Audio('/assets/muzik/sinema.mp3'); muzik.loop = true; muzik.preload = 'none'; }
     muzik.volume = 0;
@@ -127,17 +122,35 @@
       var v = muzik.volume;
       var kis = setInterval(function () { v = Math.max(v - 0.04, 0); muzik.volume = v; if (v <= 0) { muzik.pause(); clearInterval(kis); } }, 80);
     }
-    btn.focus();
+    if (donus && donus.focus) donus.focus();
   }
 
   function sonraki() { clearTimeout(zaman); eCumle.classList.remove('g'); setTimeout(function () { goster(sira + 1); }, 300); }
 
-  btn.addEventListener('click', ac);
   eKapat.addEventListener('click', kapat);
   ekran.querySelector('.sin-dokunma').addEventListener('click', sonraki);
   document.addEventListener('keydown', function (e) {
     if (!ekran.classList.contains('aktif')) return;
     if (e.key === 'Escape') kapat();
     else if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') { if (e.target !== eKapat) { e.preventDefault(); sonraki(); } }
+  });
+
+  window.agSinema = { ac: ac, kapat: kapat, yazi: yazi };
+
+  // Yer sayfası: efsanenin altına düğme
+  var bolum = document.getElementById('legend');
+  if (!bolum) return;
+  var baslikEl = bolum.querySelector('h2');
+  var parEls = bolum.querySelectorAll('.m-devam > p');
+  if (!baslikEl || !parEls.length) return;
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'sin-btn';
+  btn.innerHTML = '<svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20"/></svg><span></span>';
+  btn.lastChild.textContent = yazi()[0];
+  var kutu = bolum.querySelector('.m-devam');
+  kutu.parentNode.insertBefore(btn, kutu.nextSibling);
+  btn.addEventListener('click', function () {
+    ac(baslikEl.textContent, Array.prototype.map.call(parEls, function (p) { return p.textContent; }), btn);
   });
 })();
