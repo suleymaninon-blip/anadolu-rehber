@@ -79,6 +79,7 @@
 
   // Gönderme formu
   const form = document.getElementById('zf-form'), openBtn = document.getElementById('zf-share'), msg = document.getElementById('zf-msg');
+  if (form && openBtn) { // yükleme kapalıyken (derle.py ZF_ACIK = False) form yok, yalnız galeri çalışır
   const fileIn = document.getElementById('zf-file'), prev = document.getElementById('zf-preview');
   openBtn.addEventListener('click', () => { form.classList.toggle('hidden'); if (!form.classList.contains('hidden')) document.getElementById('zf-name').focus(); });
   let blob = null;
@@ -118,6 +119,7 @@
     } catch (err) { msg.textContent = UI.zfErrSend; }
     btn.disabled = false; btn.textContent = UI.zfSend;
   });
+  }
 
   // Bölüm görünür olunca yükle
   if ('IntersectionObserver' in window) {

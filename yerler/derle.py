@@ -15,6 +15,10 @@ YAYINDA = True  # site 12 Aralık 2026 akşamı yayına açıldı
 REHBER_VAR = False
 # Mobil uygulama yayına girene kadar yer sayfalarında "Uygulamada aç" yerine tıklanmayan "Uygulama yakında" görünür.
 UYGULAMA_VAR = False
+# Ziyaretçi fotoğrafı yükleme (13 Aralık 2026'da KVKK yurt dışı aktarım netleşene kadar kapatıldı).
+# True yapınca form ve "Fotoğrafını paylaş" düğmesi geri gelir; onaylı fotoğraflar her iki durumda da görünür.
+ZF_ACIK = False
+ZF_SOON = {'tr': 'Fotoğraf paylaşımı çok yakında açılacak.', 'en': 'Photo sharing opens soon.', 'de': 'Das Teilen von Fotos ist bald möglich.', 'ru': 'Возможность делиться фото скоро появится.', 'ja': '写真の投稿はまもなく開始します。'}
 CLD = "https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_{w}/{k}"
 
 UI = {
@@ -174,9 +178,12 @@ def main():
                 {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in c["faq"]]},
             ]}
             ui = dict(UI[lang], **WALK_UI[lang], **WALK_MAP_UI[lang], **ZF_UI[lang], **MOBIL_UI[lang])
-            ui['zfJson'] = json.dumps({k: v for k, v in ZF_UI[lang].items()}, ensure_ascii=False).replace('</', '<\\/')
+            zfj = dict(ZF_UI[lang])
+            if not ZF_ACIK: zfj['zfEmpty'] = ZF_SOON[lang]
+            ui['zfSoon'] = ZF_SOON[lang]
+            ui['zfJson'] = json.dumps({k: v for k, v in zfj.items()}, ensure_ascii=False).replace('</', '<\\/')
             alts = [dict(code=l, url=BASE + page_path(l, slug), path=page_path(l, slug)) for l in avail]
-            html = tpl.render(walk_geo=(data.get("walkGeo") if c.get("walk") and data.get("walkGeo") and len(data["walkGeo"].get("stops") or []) == len(c["walk"]["stops"]) and all(data["walkGeo"]["stops"]) else None), rehber_var=REHBER_VAR, uygulama_var=UYGULAMA_VAR, site_id=data["id"], noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=[(i, ui["walkNav"] if i == "walk" else l) for i, l in ui["nav"] if i != "walk" or c.get("walk")], url=url, url_tr=BASE + page_path("tr", slug),
+            html = tpl.render(walk_geo=(data.get("walkGeo") if c.get("walk") and data.get("walkGeo") and len(data["walkGeo"].get("stops") or []) == len(c["walk"]["stops"]) and all(data["walkGeo"]["stops"]) else None), rehber_var=REHBER_VAR, uygulama_var=UYGULAMA_VAR, zf_acik=ZF_ACIK, site_id=data["id"], noindex=not YAYINDA, lang=lang, c=c, ui=ui, nav=[(i, ui["walkNav"] if i == "walk" else l) for i, l in ui["nav"] if i != "walk" or c.get("walk")], url=url, url_tr=BASE + page_path("tr", slug),
                               url_en=BASE + page_path("en", slug), path_tr=page_path("tr", slug), path_en=page_path("en", slug), alts=alts, locale=LOCALE[lang],
                               og_image=og, hero=hero, side_photos=side, mon_photos=mon, credits=credits, coords=coords,
                               unesco=data.get("unesco", seed.get("unesco")), nearby=nearby, home=BASE + ("/" if lang == "tr" else f"/?lang={lang}"),

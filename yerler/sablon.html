@@ -301,8 +301,9 @@
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-obsidian mt-1">{{ ui.zfTitle }}</h2>
         <p class="text-slateink mt-3 leading-relaxed">{{ ui.zfLead }}</p>
       </div>
-      <button type="button" id="zf-share" class="self-start sm:self-auto shrink-0 inline-flex items-center gap-2 rounded-full bg-terracotta text-white px-5 py-3 text-sm font-semibold hover:opacity-90">📷 {{ ui.zfShare }}</button>
+      {% if zf_acik %}      <button type="button" id="zf-share" class="self-start sm:self-auto shrink-0 inline-flex items-center gap-2 rounded-full bg-terracotta text-white px-5 py-3 text-sm font-semibold hover:opacity-90">📷 {{ ui.zfShare }}</button>{% endif %}
     </div>
+{% if zf_acik %}
     <form id="zf-form" class="hidden mb-10 rounded-2xl border border-stone-200 bg-travertine/60 p-5 sm:p-6 grid sm:grid-cols-2 gap-4" novalidate>
       <label class="text-sm text-obsidian font-semibold">{{ ui.zfName }}<input id="zf-name" maxlength="60" autocomplete="name" class="mt-1 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal" required></label>
       <label class="text-sm text-obsidian font-semibold">{{ ui.zfCity }}<input id="zf-city" maxlength="60" class="mt-1 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 font-normal"></label>
@@ -316,6 +317,7 @@
         <p class="text-xs text-slateink/80 mt-2">{{ ui.zfNote }}</p>
       </div>
     </form>
+    {% endif %}
     <div id="zf-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"></div>
     <div id="zf-box" class="hidden fixed inset-0 z-[400] bg-black/90 items-center justify-center p-4" role="dialog" aria-modal="true">
       <button type="button" data-close class="absolute top-4 right-4 text-white text-3xl leading-none px-3" aria-label="×">×</button>

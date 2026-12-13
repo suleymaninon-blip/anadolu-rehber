@@ -99,6 +99,7 @@ aside .prog div::before{content:"";width:16px;height:16px;border-radius:50%;bord
 aside .prog div.done{color:var(--ink)}
 aside .prog div.done::before{background:var(--terra);border-color:var(--terra);box-shadow:inset 0 0 0 3px #fff}
 
+.soon{text-align:center;max-width:720px;margin:0 auto 40px}.soon h2{margin:0 0 10px;display:block;text-align:center}.soon p{margin:0 0 18px}.soon a.send{display:inline-block;width:auto;min-height:0;padding:17px 30px;text-decoration:none;text-transform:none;letter-spacing:.02em;font-size:15px}
 .thanks{display:none;text-align:center;padding:clamp(40px,8vw,90px) 20px}
 .thanks .seal{width:84px;height:84px;margin:0 auto 22px;border-radius:50%;border:1.5px solid var(--terra);display:grid;place-items:center;color:var(--terra);font-size:36px}
 .thanks h2{font-size:clamp(34px,4.6vw,48px)}
@@ -136,6 +137,13 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(
       <li><span class="n">2</span><div><b data-t="s2t">Doğrulama</b><span data-t="s2d">Ruhsat ve oda üyelik numaranızı kontrol ederiz, size e-postayla döneriz.</span></div></li>
       <li><span class="n">3</span><div><b data-t="s3t">Profiliniz yayında</b><span data-t="s3d">Seçtiğiniz ören yerlerinde "Bu yerin uzmanı" olarak öne çıkarsınız.</span></div></li>
     </ol>
+  </section>
+
+  <!-- Başvurular geçici olarak kapalı (13 Aralık 2026, KVKK yurt dışı aktarım netleşene kadar). Açmak için aşağıdaki BASVURU_ACIK = true. -->
+  <section class="card soon" id="soon" hidden>
+    <h2 data-t="soon_t">Başvurular çok yakında açılıyor</h2>
+    <p data-t="soon_p">Rehber başvuru formumuzu kısa süre içinde açacağız. İlgileniyorsanız şimdiden bize yazın; form açıldığında size haber verelim.</p>
+    <p><a class="send" href="mailto:info@anatoliaguides.com?subject=Rehber%20ba%C5%9Fvurusu" data-t="soon_btn">info@anatoliaguides.com adresine yazın</a></p>
   </section>
 
   <div class="layout" id="formArea">
@@ -269,10 +277,12 @@ c5:'Send',kvkk:'The details in your application are processed to review it and v
 a_t:'Who are we looking for?',a1:'Tourist guides licensed by the Ministry of Culture and Tourism and registered with a chamber',a2:'Guides who can explain ancient sites in depth and love history and archaeology',a3:'Guides who work in foreign languages are preferred',
 m_req:'This field is required.',m_email:'Enter a valid email address.',m_foto:'A profile photo is required.',m_dil:'Select at least one language.',m_bolge:'Select at least one region.',m_yer:'Select at least one site.',m_dosya:'This document is required (PDF max 8 MB).',m_no:'Enter your licence number or chamber membership number.',kvkk_link:'Privacy and KVKK notice',
 pick_region:'Select a region above, or search.',none:'No results.',all:'Select all',selected:'{n} selected',uploading:'Uploading documents…',sending:'Sending…',fix:'Please check the highlighted fields.',fail:'The application could not be sent. Please try again; if it keeps failing, make sure your files are JPG, PNG or PDF.',
-ok_t:'Your application has reached us',ok_p:'Thank you. We will check your licence and chamber registration and reply by email within a few working days. Once approved, your profile appears on the pages of the sites you selected.',ok_btn:'Back to home'}
+soon_t:'Applications open very soon',soon_p:'We will open our guide application form shortly. If you are interested, write to us now and we will let you know when it opens.',soon_btn:'Write to info@anatoliaguides.com',ok_t:'Your application has reached us',ok_p:'Thank you. We will check your licence and chamber registration and reply by email within a few working days. Once approved, your profile appears on the pages of the sites you selected.',ok_btn:'Back to home'}
 };
 // TR metinleri sayfadaki HTML'den okunur (tek kaynak).
 document.querySelectorAll('[data-t]').forEach(el=>{T.tr[el.dataset.t]=T.tr[el.dataset.t]||el.textContent});
+const BASVURU_ACIK=false; // KVKK yurt dışı aktarım netleşince true yapın
+if(!BASVURU_ACIK){document.getElementById('formArea').style.display='none';document.getElementById('soon').hidden=false;}
 document.querySelectorAll('[data-ph]').forEach(el=>{T.tr[el.dataset.ph]=el.placeholder});
 Object.assign(T.tr,{pick_region:'Önce yukarıdan bölge seçin ya da arayın.',none:'Sonuç yok.',all:'Tümünü seç',selected:'{n} seçili',uploading:'Belgeler yükleniyor…',sending:'Gönderiliyor…',fix:'Lütfen işaretli alanları kontrol edin.',fail:'Başvuru gönderilemedi. Lütfen tekrar deneyin; sorun sürerse dosyalarınızın JPG, PNG veya PDF olduğundan emin olun.'});
 
