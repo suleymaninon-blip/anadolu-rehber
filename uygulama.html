@@ -824,7 +824,7 @@
     padding: 12px 18px 20px; max-height: 48%; overflow-y: auto;
     box-shadow: 0 -8px 28px rgba(21,18,15,0.14);
     border-top: 1px solid var(--border);
-    z-index: 1000; transform: translateY(calc(100% - 46px)); transition: transform 0.3s ease;
+    z-index: 1000; transform: translateY(calc(100% - 196px)); transition: transform 0.3s ease;
   }
   .pin-listesi.acik { transform: translateY(0); }
   .pin-tutamac { width: 38px; height: 4px; background: #D4CEC2; border-radius: 99px; margin: 0 auto 14px; cursor: pointer; }
@@ -835,7 +835,8 @@
   .popup-btn { background: var(--ink); color: #fff; border: none; border-radius: 10px; padding: 7px 12px; font-size: 12px; font-weight: 600; cursor: pointer; width: 100%; }
   .pin-row { display: flex; align-items: center; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--border); cursor: pointer; }
   .pin-row:last-child { border-bottom: none; }
-  .pin-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--bronze); flex-shrink: 0; }
+  .pin-dot { width: 3px; height: 30px; border-radius: 2px; background: var(--bronze) !important; flex-shrink: 0; }
+  .pin-ok { color: var(--muted); flex-shrink: 0; display: flex; }
   .pin-isim { font-family: var(--font-display); font-size: 13.5px; font-weight: 600; color: var(--ink); }
   .pin-sehir { font-size: 12px; color: var(--muted); }
 
@@ -1118,7 +1119,8 @@
   .quiz-puan-bar { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; width: 100%; }
   .quiz-puan-bant { height: 4px; border-radius: 99px; background: rgba(201,169,106,0.16); flex: 1; max-width: 38px; }
   .quiz-puan-bant.dolu { background: var(--gold); }
-  .quiz-sonuc-foto-wrap { margin: 14px 0 16px; }
+  .quiz-sonuc-foto-wrap { margin: 14px 0 16px; display: flex; justify-content: center; }
+  .quiz-sonuc-harf { width: 132px; height: 132px; border-radius: 50%; border: 3px solid var(--gold); box-shadow: 0 0 0 8px rgba(201,169,106,0.12); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 56px; font-weight: 700; color: var(--gold); background: rgba(201,169,106,0.06); }
   .quiz-sonuc-foto { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; border: 3px solid var(--gold); box-shadow: 0 0 0 8px rgba(201,169,106,0.12); }
   .quiz-sonuc-isim { font-family: var(--font-display); font-size: 22px; font-weight: 700; color: #F7EFE0; text-align: center; margin-bottom: 4px; }
   .quiz-sonuc-unvan { font-size: 13px; color: rgba(201,169,106,0.75); text-align: center; margin-bottom: 18px; }
@@ -1245,6 +1247,7 @@
       <div class="quiz-puan-bar" id="qsPuanBar"></div>
       <div class="quiz-sonuc-foto-wrap">
         <img class="quiz-sonuc-foto" id="qsFoto" src="" alt="">
+        <div class="quiz-sonuc-harf" id="qsHarf" style="display:none"></div>
       </div>
       <div class="quiz-sonuc-isim" id="qsIsim"></div>
       <div class="quiz-sonuc-unvan" id="qsUnvan"></div>
@@ -4229,8 +4232,8 @@ function haritaAc(odakId) {
       const m = L.marker(krd, { icon: markerIcon(y) })
         .addTo(leafletHarita)
         .bindPopup(`
-          <div class="popup-isim">${y.emoji} ${yerIsim(y)}</div>
-          <div class="popup-sehir">${y.sehir} · ${yilGoster(y.baslangic)}</div>
+          <div class="popup-isim">${yerIsim(y)}</div>
+          <div class="popup-sehir">${y.sehir} · ${yilGoster(y.baslangic)}${y.unesco ? ' · UNESCO' : ''}</div>
           <button class="popup-btn" onclick="detayAc('${y.id}');haritaKapat()">Detayları Gör →</button>
         `, { maxWidth: 200 });
       haritaMarkers.push(m);
@@ -4253,7 +4256,7 @@ function haritaAc(odakId) {
       <div class="pin-row" onclick="detayAc('${y.id}');haritaKapat()">
         <div class="pin-dot" style="background:${y.renk}"></div>
         <div style="flex:1"><div class="pin-isim">${yerIsim(y)}</div><div class="pin-sehir">${y.sehir} · ${yilGoster(y.baslangic)}</div></div>
-        <div style="font-size:16px;color:#9B9B97">→</div>
+        <div class="pin-ok"><svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
       </div>`).join('');
   }, 100);
 }
@@ -6946,14 +6949,17 @@ function quizSonucGoster() {
 
   // UI doldur
   document.getElementById('qsTip').textContent = tipData.tip;
-  document.getElementById('qsFoto').src = kisi.foto;
-  document.getElementById('qsFoto').onerror = function() { this.src = ''; };
+  const qsFoto = document.getElementById('qsFoto'), qsHarf = document.getElementById('qsHarf');
+  const harfGoster = () => { qsFoto.style.display = 'none'; qsHarf.textContent = (kisi.isim || '?').trim().charAt(0); qsHarf.style.display = 'flex'; };
+  qsFoto.style.display = ''; qsHarf.style.display = 'none';
+  qsFoto.onerror = harfGoster;
+  if (kisi.foto) qsFoto.src = kisi.foto; else harfGoster();
   document.getElementById('qsIsim').textContent = kisi.isim;
   document.getElementById('qsUnvan').textContent = kisi.unvan;
   const qsSoz = document.getElementById('qsSoz'); qsSoz.textContent = kisi.soz ? `"${kisi.soz}"` : ''; qsSoz.style.display = kisi.soz ? '' : 'none';
 
   if (_quizSonucYer) {
-    document.getElementById('qsYerEmoji').textContent = _quizSonucYer.emoji || '🏛';
+    document.getElementById('qsYerEmoji').innerHTML = '<svg class="ico" viewBox="0 0 24 24" style="color:var(--gold)"><path d="M12 22s-7-5.686-7-12a7 7 0 1 1 14 0c0 6.314-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>';
     document.getElementById('qsYerIsim').textContent = _quizSonucYer.isim;
   }
 
