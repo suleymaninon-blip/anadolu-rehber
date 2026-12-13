@@ -96,14 +96,15 @@
   }
   .header-arama.aktif { display: flex; }
   .header-normal.gizli { display: none; }
+  .header-normal { padding-bottom: 14px !important; }
   .brand-wrap { display: flex; align-items: center; gap: 10px; min-width: 0; }
   .brand-icon {
-    width: 38px; height: 38px; border-radius: 11px; flex-shrink: 0;
+    width: 44px; height: 44px; border-radius: 13px; flex-shrink: 0;
     box-shadow: 0 3px 10px rgba(30,27,24,0.16);
   }
   .logo {
     font-family: var(--font-display);
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 700;
     color: var(--ink);
     letter-spacing: 1.8px;
@@ -111,12 +112,11 @@
   }
   .logo span { color: var(--bronze); }
   .logo-sub {
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 500;
-    color: var(--muted);
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
-    margin-top: 2px;
+    color: var(--ink-2);
+    letter-spacing: 0.1px;
+    margin-top: 3px;
   }
   .header-saglar { display: flex; align-items: center; gap: 7px; position: relative; }
   .icon-btn {
@@ -129,7 +129,32 @@
     transition: all 0.2s ease;
   }
   .icon-btn:active { transform: scale(0.93); background: var(--surface-soft); }
-  #dilBtn { font-size: 16px; }
+  .dil-btn {
+    height: 40px; padding: 0 14px 0 11px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+    display: flex; align-items: center; gap: 6px; cursor: pointer;
+    font-size: 13px; font-weight: 700; letter-spacing: 0.3px;
+  }
+  .dil-btn .ico { width: 17px; height: 17px; color: var(--ink-2); }
+  .header-saglar .icon-btn { width: 40px; height: 40px; }
+  .header-arama { padding: 0 16px 12px !important; }
+  .header-arama .arama-input-wrap { height: 48px; border-radius: 16px; padding: 0 6px 0 14px; box-shadow: 0 2px 10px rgba(30,27,24,0.04); }
+  .header-arama .arama-input { font-size: 14.5px; }
+  .arama-iptal { display: none; }
+  .arama-ayrac { width: 1px; height: 22px; background: var(--border); flex-shrink: 0; }
+  .filtre-btn {
+    width: 38px; height: 38px; border: none; background: none; color: var(--ink);
+    border-radius: 12px; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .filtre-btn.aktif { background: var(--bronze-soft); color: var(--bronze-dark); }
+  .header { border-bottom: none; }
+  .zaman-hap {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--bronze-soft); color: var(--bronze-dark);
+    border: none; border-radius: 999px; padding: 7px 13px;
+    font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }
+  .zaman-hap.aktif { background: var(--bronze); color: #fff; }
   .harita-btn { display: none; } /* Harita artık alt menüde birincil sekme */
 
   /* Dil menüsü */
@@ -188,7 +213,8 @@
   .donem-scroll, .bolge-scroll { display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none; }
   .donem-scroll::-webkit-scrollbar, .bolge-scroll::-webkit-scrollbar { display: none; }
   .donem-scroll { padding: 10px 18px 0; }
-  .bolge-scroll { padding: 8px 18px 0; }
+  .bolge-scroll { padding: 2px 16px 0; }
+  .filtreler { border-bottom: none !important; padding-bottom: 4px !important; }
   .pill {
     white-space: nowrap;
     padding: 7px 14px;
@@ -204,7 +230,7 @@
   }
   .pill:active { transform: scale(0.96); }
   .pill.aktif { background: var(--bronze); border-color: var(--bronze); color: #fff; font-weight: 600; }
-  .pill.bolge { padding: 5px 12px; font-size: 12px; background: transparent; border-color: transparent; color: var(--muted); }
+  .pill.bolge { padding: 8px 15px; font-size: 13px; font-weight: 600; background: var(--surface); border-color: var(--border); color: var(--ink-2); }
   .pill.bolge.aktif { background: var(--ink); border-color: var(--ink); color: #fff; }
 
   .donem-pencere-btn {
@@ -265,8 +291,9 @@
     display: flex; align-items: center; justify-content: space-between;
     padding: 14px 18px 10px;
   }
-  .sonuc-sayi { font-size: 12.5px; font-weight: 600; color: var(--muted); letter-spacing: 0.3px; }
-  .sonuc-yil { font-family: var(--font-display); font-size: 12.5px; font-weight: 600; color: var(--bronze); }
+  .sonuc-sayi { font-size: 13px; font-weight: 500; color: var(--ink-2); letter-spacing: 0.1px; }
+  .sonuc-yil { display: none; }
+  .sonuc-yil-eski { font-family: var(--font-display); font-size: 12.5px; font-weight: 600; color: var(--bronze); }
 
   /* ── QUIZ BANNER (Refined Obsidian & Gold inside feed) ── */
   .quiz-banner {
@@ -324,7 +351,7 @@
   @keyframes fadeUp { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
   .kart:active { transform: scale(0.985); }
   .kart-gorsel {
-    height: 214px;
+    height: 236px;
     display: flex; align-items: center; justify-content: center;
     position: relative; overflow: hidden;
     background: #2C2620;
@@ -345,8 +372,8 @@
     pointer-events: none;
   }
   .unesco-badge {
-    position: absolute; top: 12px; right: 12px; z-index: 3;
-    background: rgba(21,18,15,0.58);
+    position: absolute; top: 14px; left: 14px; z-index: 3;
+    background: rgba(70,72,76,0.62);
     backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
     border: 1px solid rgba(255,255,255,0.18);
     padding: 4px 10px; border-radius: 999px;
@@ -365,6 +392,14 @@
   .favori-btn:active { transform: scale(1.18); }
   .favori-btn.aktif { background: rgba(154,116,52,0.92); border-color: var(--gold); color: #fff; }
   .favori-btn.aktif svg { fill: #fff; }
+  .kart .favori-btn { width: 40px; height: 40px; background: rgba(255,255,255,0.94); border-color: transparent; color: var(--bronze); }
+  .kart .favori-btn.aktif { background: rgba(255,255,255,0.94); border-color: transparent; color: var(--bronze); }
+  .kart .favori-btn.aktif svg { fill: var(--bronze); }
+  .kart-alt-satir { font-size: 13px; color: rgba(255,255,255,0.85); margin-top: 4px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .kart-alt-satir .nokta { opacity: 0.6; }
+  .kart-alt-satir .yil { color: var(--gold); font-weight: 600; }
+  .kart-hero-meta .kart-etiketler { margin-top: 10px; }
+  .kart-hero-meta .kart-etiket { background: rgba(255,255,255,0.2); border-color: transparent; color: #fff; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-size: 11.5px; padding: 4px 11px; }
 
   .kart-hero-meta {
     position: absolute; left: 16px; right: 16px; bottom: 14px; z-index: 3;
@@ -372,7 +407,7 @@
   }
   .kart-isim {
     font-family: var(--font-display);
-    font-size: 18px; font-weight: 600; color: #FFFFFF;
+    font-size: 22px; font-weight: 600; color: #FFFFFF;
     letter-spacing: 0.5px; line-height: 1.2;
     text-shadow: 0 2px 10px rgba(0,0,0,0.35);
   }
@@ -1106,28 +1141,27 @@
   <div class="header">
     <div class="header-normal" id="headerNormal">
       <div class="brand-wrap">
-        <img class="brand-icon" src="/assets/favicon.svg" width="38" height="38" alt="Anatolia Guides"/>
+        <img class="brand-icon" src="/assets/favicon.svg" width="44" height="44" alt="Anatolia Guides"/>
         <div>
           <div class="logo">ANATOLIA <span>GUIDES</span></div>
-          <div class="logo-sub">Tarihin İzinde</div>
+          <div class="logo-sub">Anadolu Tarih Atlası</div>
         </div>
       </div>
       <div class="header-saglar">
-        <button id="dilBtn" class="icon-btn" onclick="dilDegistir(event)" aria-label="Dil">🇬🇧</button>
+        <button id="dilBtn" class="dil-btn" onclick="dilDegistir(event)" aria-label="Dil"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span id="dilKod">TR</span></button>
         <button class="icon-btn" onclick="yakinHeaderTikla()" id="yakinHeaderBtn" title="Yakınımdaki ören yerleri" aria-label="Yakınımdaki ören yerleri">
           <svg class="ico" viewBox="0 0 24 24"><path d="M12 22s-7-5.686-7-12a7 7 0 1 1 14 0c0 6.314-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        </button>
-        <button class="icon-btn arama-ac-btn" onclick="aramaAc()" aria-label="Ara">
-          <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </button>
         <button class="harita-btn" onclick="haritaAc()">Harita</button>
       </div>
     </div>
-    <div class="header-arama" id="headerArama">
+    <div class="header-arama aktif" id="headerArama">
       <div class="arama-input-wrap">
-        <svg class="ico ico-sm" style="color:var(--muted)" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <svg class="ico" style="color:var(--muted)" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input class="arama-input" id="aramaInput" type="text" placeholder="Ören yeri, şehir veya medeniyet ara..." oninput="aramaGuncelle(this.value)">
-        <button class="arama-temizle" id="aramaTmzBtn" onclick="aramaTemizle()">✕</button>
+        <button class="arama-temizle" id="aramaTmzBtn" onclick="aramaTemizle()" aria-label="Temizle">✕</button>
+        <span class="arama-ayrac"></span>
+        <button class="filtre-btn" id="filtreBtn" onclick="donemPaneliAc()" aria-label="Dönem" title="Dönem"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/><path d="M4 12h2M10 12h10"/><circle cx="8" cy="12" r="2"/></svg></button>
       </div>
       <button class="arama-iptal" onclick="aramaKapat()">İptal</button>
     </div>
@@ -1139,7 +1173,7 @@
   </div>
 
   <div class="filtreler" id="filtreler">
-    <div class="donem-scroll" id="donemScroll">
+    <div class="donem-scroll" id="donemScroll" style="display:none">
       <div class="pill aktif" onclick="donemSec(this,null)">Tümü</div>
       <div class="pill" onclick="donemSec(this,'1')" style="--renk:#7A6855">Taş Devri</div>
       <div class="pill" onclick="donemSec(this,'2')" style="--renk:#9A7434">Tunç Çağı</div>
@@ -1160,12 +1194,15 @@
       <div class="zaman-aciklama">Çubuğu sürükleyerek o yılı seç</div>
     </div>
     <div class="bolge-scroll" id="bolgeScroll">
-      <div class="pill bolge aktif" onclick="bolgeSec(this,null)">Tümü</div>
-      <div class="pill bolge" onclick="bolgeSec(this,'ege')">Ege</div>
-      <div class="pill bolge" onclick="bolgeSec(this,'marmara')">Marmara</div>
-      <div class="pill bolge" onclick="bolgeSec(this,'akdeniz')">Akdeniz</div>
-      <div class="pill bolge" onclick="bolgeSec(this,'ic')">İç Anadolu</div>
-      <div class="pill bolge" onclick="bolgeSec(this,'guneydogu')">Güneydoğu</div>
+      <div class="pill bolge aktif" data-k="tumBol" onclick="bolgeSec(this,null)">Tümü</div>
+      <div class="pill bolge" onclick="bolgeSec(this,'unesco')">UNESCO</div>
+      <div class="pill bolge" data-k="ege" onclick="bolgeSec(this,'ege')">Ege</div>
+      <div class="pill bolge" data-k="akdeniz" onclick="bolgeSec(this,'akdeniz')">Akdeniz</div>
+      <div class="pill bolge" data-k="ic" onclick="bolgeSec(this,'ic')">İç Anadolu</div>
+      <div class="pill bolge" data-k="marmara" onclick="bolgeSec(this,'marmara')">Marmara</div>
+      <div class="pill bolge" data-k="karadeniz" onclick="bolgeSec(this,'karadeniz')">Karadeniz</div>
+      <div class="pill bolge" data-k="guneydogu" onclick="bolgeSec(this,'guneydogu')">Güneydoğu</div>
+      <div class="pill bolge" data-k="dogu" onclick="bolgeSec(this,'dogu')">Doğu Anadolu</div>
     </div>
   </div>
 
@@ -1174,9 +1211,10 @@
     <div class="sonuc-baslik">
       <span class="sonuc-sayi" id="sonucSayi">8 ören yeri</span>
       <span class="sonuc-yil" id="sonucYil"></span>
+      <button class="zaman-hap" id="zamanHap" onclick="modSec(aktifMod==='zaman'?'donem':'zaman')"><svg class="ico ico-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg><span id="zamanHapLbl">Zaman Çubuğu</span></button>
     </div>
 
-    <!-- Tarihin Ruhu Sende — Quiz Banner -->
+<template id="quizBannerSablon">
     <div class="quiz-banner" onclick="quizBaslat()">
       <div class="quiz-banner-sol">
         <div class="quiz-banner-tag">✦ Kişilik Testi</div>
@@ -1186,6 +1224,7 @@
       <button class="quiz-banner-btn">Keşfet →</button>
     </div>
 
+</template>
     <div class="kartlar" id="kartlar"></div>
   </div>
 
@@ -1915,7 +1954,7 @@ function kapaliNotlariYaz() {
 // ── DİL SİSTEMİ ──────────────────────────────────────────────────────────────
 const TERCUMELER = {
   tr: {
-    baslik: 'ANADOLU', baslikAlt: 'Tarih Rehberi',
+    baslik: 'ANADOLU', baslikAlt: 'Anadolu Tarih Atlası',
     harita: '🗺 Harita', ara: 'Ören yeri, şehir veya medeniyet ara...',
     iptal: 'İptal', donem: 'Dönem', zamanCubugu: 'Zaman Çubuğu',
     tumDon: 'Tümü', tumBol: 'Tümü',
@@ -1960,7 +1999,7 @@ const TERCUMELER = {
     filmKayitIpucu: '<b>İpucu:</b> Film başlamadan önce telefonunda <b>Ekran Kaydı</b>\'nı aç (Kontrol Merkezi → 🔴 kayıt butonu). Film tamamlandığında kaydı durdur, Instagram\'a yükle.',
   },
   en: {
-    baslik: 'ANADOLU', baslikAlt: 'History Guide',
+    baslik: 'ANADOLU', baslikAlt: 'Atlas of Anatolian History',
     harita: '🗺 Map', ara: 'Search sites, cities or civilizations...',
     iptal: 'Cancel', donem: 'Period', zamanCubugu: 'Timeline',
     tumDon: 'All', tumBol: 'All',
@@ -2005,7 +2044,7 @@ const TERCUMELER = {
     filmKayitIpucu: '<b>Tip:</b> Before the film starts, turn on <b>Screen Recording</b> on your phone (Control Center → 🔴 record button). When the film ends, stop recording and share to Instagram.',
   },
   de: {
-    baslik: 'ANADOLU', baslikAlt: 'Geschichtsführer',
+    baslik: 'ANADOLU', baslikAlt: 'Geschichtsatlas Anatoliens',
     harita: '🗺 Karte', ara: 'Stätten, Städte oder Zivilisationen suchen...',
     iptal: 'Abbrechen', donem: 'Epoche', zamanCubugu: 'Zeitstrahl',
     tumDon: 'Alle', tumBol: 'Alle',
@@ -2050,7 +2089,7 @@ const TERCUMELER = {
     filmKayitIpucu: '<b>Tipp:</b> Starte vor dem Film die <b>Bildschirmaufnahme</b> auf deinem Telefon (Kontrollzentrum → 🔴 Aufnahme). Beende die Aufnahme nach dem Film und teile es auf Instagram.',
   },
   ru: {
-    baslik: 'ANADOLU', baslikAlt: 'Путеводитель по истории',
+    baslik: 'ANADOLU', baslikAlt: 'Исторический атлас Анатолии',
     harita: '🗺 Карта', ara: 'Поиск мест, городов или цивилизаций...',
     iptal: 'Отмена', donem: 'Эпоха', zamanCubugu: 'Лента времени',
     tumDon: 'Все', tumBol: 'Все',
@@ -2095,7 +2134,7 @@ const TERCUMELER = {
     filmKayitIpucu: '<b>Совет:</b> Перед началом фильма включите <b>Запись экрана</b> (Пункт управления → 🔴 кнопка записи). После фильма остановите запись и поделитесь в Instagram.',
   },
   ja: {
-    baslik: 'ANADOLU', baslikAlt: '歴史ガイド',
+    baslik: 'ANADOLU', baslikAlt: 'アナトリア歴史アトラス',
     harita: '🗺 地図', ara: '遺跡・都市・文明を検索...',
     iptal: 'キャンセル', donem: '時代', zamanCubugu: 'タイムライン',
     tumDon: 'すべて', tumBol: 'すべて',
@@ -3041,6 +3080,7 @@ const ARAYUZ_SATIRLAR = [
   ['Tarihin İzinde','In the Footsteps of History','Auf den Spuren der Geschichte','По следам истории','歴史の足跡をたどって'],
   ['Harita','Map','Karte','Карта','地図'],
   ['Zaman','Time','Zeit','Время','時間'],
+  ['Anadolu Tarih Atlası','Atlas of Anatolian History','Geschichtsatlas Anatoliens','Исторический атлас Анатолии','アナトリア歴史アトラス'],
   ['Dönem','Period','Epoche','Эпоха','時代'],
   ['Zaman Çubuğu','Timeline','Zeitleiste','Шкала времени','タイムライン'],
   ['Tümü','All','Alle','Все','すべて'],
@@ -3425,7 +3465,7 @@ function dilSec(d) {
 function dilUygula() {
   document.documentElement.lang = aktifDil;
   const b = document.getElementById('dilBtn');
-  if (b) { b.textContent = DIL_BAYRAK[aktifDil]; b.title = DIL_ADLARI[aktifDil]; }
+  if (b) { const k = document.getElementById('dilKod'); if (k) k.textContent = aktifDil.toUpperCase(); else b.textContent = DIL_BAYRAK[aktifDil]; b.title = DIL_ADLARI[aktifDil]; }
   try { arayuzGuncelle(); } catch (e) { console.warn('arayuzGuncelle', e); }
   kartlarGoster();
   if (aktifSekme === 'favori') favoriEkraniGoster();
@@ -3524,12 +3564,11 @@ function arayuzGuncelle() {
   _set('.arama-iptal', t('iptal'));
   _set('#btnDonem', t('donem'));
   _set('#btnZaman', t('zamanCubugu'));
+  _set('#zamanHapLbl', t('zamanCubugu'));
   const donemler = document.querySelectorAll('#donemScroll .pill');
   const donemKeys = ['tumDon','tasDev','tuncCag','demirCag','antik','bizans','selcuklu','osmanli'];
   donemler.forEach((p,i) => { if(donemKeys[i]) p.textContent = t(donemKeys[i]); });
-  const bolgePills = document.querySelectorAll('#bolgeScroll .pill');
-  const bolgeKeys = ['tumBol','ege','marmara','akdeniz','ic','guneydogu'];
-  bolgePills.forEach((p,i) => { if(bolgeKeys[i]) p.textContent = t(bolgeKeys[i]); });
+  document.querySelectorAll('#bolgeScroll .pill[data-k]').forEach(p => { p.textContent = t(p.dataset.k); });
   _set('.zaman-aciklama', t('cubukAciklama'));
   _set('#navKesif .nav-label', t('kesif'));
   _set('#navFavori .nav-label', t('favoriler'));
@@ -3762,20 +3801,16 @@ function kartHtml(y) {
         <span class="kart-gorsel-fallback" style="${foto?'opacity:0':'opacity:0.45'}">${_SVG_COL}</span>
         <div class="kart-gorsel-grad"></div>
         ${y.unesco?`<div class="unesco-badge">UNESCO</div>`:''}
-        <button class="favori-btn ${favAktif?'aktif':''}" onclick="favoriToggle('${y.id}',event)" style="position:absolute;top:12px;left:12px" aria-label="Favori">
+        <button class="favori-btn ${favAktif?'aktif':''}" onclick="favoriToggle('${y.id}',event)" style="position:absolute;top:14px;right:14px" aria-label="Favori">
           ${_SVG_HEART}
         </button>
         <div class="kart-hero-meta">
           <div style="min-width:0">
             <div class="kart-isim">${vurgula(isim,aramaSorgusu)}</div>
-            <div class="kart-konum">${_SVG_PIN}<span>${vurgula(y.sehir,aramaSorgusu)}</span></div>
+            <div class="kart-alt-satir"><span>${vurgula(y.sehir,aramaSorgusu)}</span><span class="nokta">·</span><span class="yil">${yilGoster(y.baslangic)}</span></div>
+            <div class="kart-etiketler">${y.medeniyetler.slice(0,3).map(m=>`<div class="kart-etiket">${vurgula(medEnCevir(m),aramaSorgusu)}</div>`).join('')}</div>
           </div>
-          <div class="kart-yil">${yilGoster(y.baslangic)}</div>
         </div>
-      </div>
-      <div class="kart-icerik">
-        <div class="kart-aciklama">${aciklama}</div>
-        <div class="kart-etiketler">${y.medeniyetler.slice(0,3).map(m=>`<div class="kart-etiket">${vurgula(medEnCevir(m),aramaSorgusu)}</div>`).join('')}</div>
       </div>
     </div>`;
 }
@@ -3791,7 +3826,8 @@ function getFiltreli() {
   let liste = YERLER;
   if (aktifMod==='zaman') liste = liste.filter(y => y.baslangic<=zamanYili && y.bitis>=zamanYili);
   else if (aktifDonem) liste = liste.filter(y => y.donem===aktifDonem);
-  if (aktifBolge) liste = liste.filter(y => y.bolge===aktifBolge);
+  if (aktifBolge === 'unesco') liste = liste.filter(y => y.unesco);
+  else if (aktifBolge) liste = liste.filter(y => y.bolge===aktifBolge);
   if (aramaSorgusu.trim()) {
     const k = aramaSorgusu.toLowerCase().trim();
     liste = liste.filter(y => [y.isim,yerIsim(y),y.sehir,...y.medeniyetler,...y.medeniyetler.map(medEnCevir),y.aciklama,yerAciklama(y)].some(a=>a?.toLowerCase().includes(k)));
@@ -3806,22 +3842,27 @@ function kartlarGoster() {
   document.getElementById('sonucYil').textContent = (aktifMod==='zaman' && !aramaSorgusu) ? yilGoster(zamanYili) : '';
   const el = document.getElementById('kartlar');
   if (!liste.length) { el.innerHTML=`<div class="bos"><div class="bos-emoji"><svg class="ico ico-lg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><div class="bos-text">Sonuç bulunamadı.<br><small>Farklı bir terim dene.</small></div></div>`; return; }
-  el.innerHTML = liste.map(y => kartHtml(y)).join('');
+  const kartlar = liste.map(y => kartHtml(y));
+  if (!aramaSorgusu.trim()) {
+    const sb = document.getElementById('quizBannerSablon');
+    if (sb) kartlar.splice(Math.min(3, kartlar.length), 0, sb.innerHTML);
+  }
+  el.innerHTML = kartlar.join('');
 }
 
 function aramaAc() {
-  document.getElementById('headerNormal').classList.add('gizli');
-  document.getElementById('headerArama').classList.add('aktif');
-  document.getElementById('toggleWrap').style.display='none';
-  document.getElementById('filtreler').style.display='none';
-  setTimeout(()=>document.getElementById('aramaInput').focus(),150);
+  setTimeout(()=>document.getElementById('aramaInput').focus(),50);
 }
 function aramaKapat() {
-  document.getElementById('headerNormal').classList.remove('gizli');
-  document.getElementById('headerArama').classList.remove('aktif');
-  
-  document.getElementById('filtreler').style.display='block';
   aramaTemizle();
+}
+// Arama çubuğundaki süzgeç düğmesi: dönem şeridini açar/kapar
+function donemPaneliAc() {
+  if (aktifMod === 'zaman') modSec('donem');
+  const ds = document.getElementById('donemScroll');
+  const acik = ds.style.display !== 'none';
+  ds.style.display = acik ? 'none' : 'flex';
+  document.getElementById('filtreBtn').classList.toggle('aktif', !acik || !!aktifDonem);
 }
 function aramaTemizle() { aramaSorgusu=''; document.getElementById('aramaInput').value=''; document.getElementById('aramaTmzBtn').classList.remove('gorsel'); kartlarGoster(); }
 function aramaGuncelle(val) { aramaSorgusu=val; document.getElementById('aramaTmzBtn').classList.toggle('gorsel',val.length>0); kartlarGoster(); }
@@ -3830,8 +3871,11 @@ function modSec(mod) {
   aktifMod=mod;
   document.getElementById('btnDonem').classList.toggle('aktif',mod==='donem');
   document.getElementById('btnZaman').classList.toggle('aktif',mod==='zaman');
-  document.getElementById('donemScroll').style.display=mod==='donem'?'flex':'none';
+  if (mod==='zaman') document.getElementById('donemScroll').style.display='none';
   document.getElementById('zamanWrap').style.display=mod==='zaman'?'block':'none';
+  document.getElementById('zamanHap')?.classList.toggle('aktif', mod==='zaman');
+  document.getElementById('filtreBtn')?.classList.toggle('aktif', mod!=='zaman' && !!aktifDonem);
+  if (typeof _navAktifYap === 'function' && aktifSekme !== 'harita' && aktifSekme !== 'plan' && aktifSekme !== 'favori') _navAktifYap(mod==='zaman' ? 'navZaman' : 'navKesif');
   donemPencereBtnGuncelle();
   kartlarGoster();
 }
@@ -3840,6 +3884,7 @@ function donemSec(el,id) {
   document.querySelectorAll('#donemScroll .pill').forEach(p=>{p.classList.remove('aktif');p.style.background='';p.style.borderColor='';p.style.color='';});
   el.classList.add('aktif');
   if(id){const r=el.style.getPropertyValue('--renk')||'#87652C';el.style.background=r;el.style.borderColor=r;el.style.color='#fff';}
+  document.getElementById('filtreBtn')?.classList.toggle('aktif', !!id || document.getElementById('donemScroll').style.display !== 'none');
   kartlarGoster();
   donemPencereBtnGuncelle();
 }
