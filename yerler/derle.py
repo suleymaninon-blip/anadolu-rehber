@@ -224,9 +224,26 @@ def nokta_duraklar():
     (OUT / "nokta" / "duraklar.js").write_text("// OTOMATİK ÜRETİLİR (yerler/derle.py → nokta_duraklar). Elle düzenlemeyin.\nwindow.NOKTA_DURAKLAR = " + json.dumps(out, ensure_ascii=False) + ";\n", encoding="utf-8")
     print("nokta/duraklar.js:", len(out), "yer")
 
+def ziyaret_bilgi():
+    """Mobil uygulama (uygulama.html) için: her yerin ziyaret bilgisi (ücret, saat, olanaklar), dil başına bir dosya.
+    Anahtar uygulamadaki YERLER id'si. Ücret/saat güncellemeleri yalnız icerik/ ve ceviri/ dosyalarında yapılır."""
+    out = {l: {} for l in LANGS}
+    for f in sorted((HERE / "icerik").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for l in langs_of(d["slug"]):
+            c, _ = load_lang(d["slug"], l, d)
+            v = (c or {}).get("visit") or {}
+            if v.get("fee") or v.get("hours"):
+                out[l][str(d["id"])] = [v.get("fee", ""), v.get("hours", ""), v.get("facilities", ""), d["slug"]]
+    (OUT / "assets" / "ziyaret").mkdir(parents=True, exist_ok=True)
+    for l, o in out.items():
+        (OUT / "assets" / "ziyaret" / f"{l}.json").write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print("assets/ziyaret/*.json:", {l: len(o) for l, o in out.items()})
+
 if __name__ == "__main__":
     rc = main()
     nokta_duraklar()
+    ziyaret_bilgi()
     if YAYINDA:
         sitemap()
     import subprocess

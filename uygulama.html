@@ -159,6 +159,10 @@
   .zayirac2 { height: 0.5px; background: #E8E6E0; margin: 0 14px; }
   .zlabel { font-size: 14px; color: #6B6B67; }
   .zdeger { font-size: 14px; font-weight: 500; color: #2B2722; }
+  .ziyaret-kart.uzun .zrow { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .ziyaret-kart.uzun .zdeger { font-weight: 400; line-height: 1.5; color: #3A3632; }
+  .ziyaret-alt { font-size: 12px; color: #8A877F; line-height: 1.5; margin: 8px 2px 0; }
+  .ziyaret-alt a { color: #87652C; font-weight: 600; text-decoration: none; display: inline-block; margin-top: 4px; }
   .harita-btn-buyuk { background: #2B2722; border-radius: 14px; padding: 16px; text-align: center; color: #fff; font-family: 'Crimson Pro', serif; font-size: 15px; font-weight: 500; cursor: pointer; margin-top: 4px; border: none; width: 100%; }
   .harita-btn-row { display: flex; gap: 8px; margin-top: 4px; }
   .harita-btn-row .harita-btn-buyuk { margin-top: 0; }
@@ -1514,6 +1518,7 @@
           <div class="zayirac2"></div>
           <div class="zrow"><span class="zlabel" id="lPark">Otopark</span><span class="zdeger" id="dPark"></span></div>
         </div>
+        <div class="ziyaret-alt" id="ziyaretAlt" style="display:none"><span id="ziyaretNot">Saat ve ücretler değişebilir; gitmeden önce resmî müze sitesinden kontrol edin.</span><br><a id="ziyaretLink" href="#" target="_blank" rel="noopener"><span id="ziyaretLinkYazi">Ayrıntılı ziyaret rehberi</span> →</a></div>
       </div>
       <div class="harita-btn-row">
         <button class="harita-btn-buyuk" id="detayHaritaBtn" onclick="haritaAc()" style="flex:1">🗺  Haritada Göster</button>
@@ -3284,6 +3289,47 @@ function t(key) { return (TERCUMELER[aktifDil] || TERCUMELER.tr)[key] || key; }
 // DESENLER'le çevrilir. Yeni bir Türkçe düğme/başlık eklersen buraya bir satır ekle.
 // Efsaneler, ünlüler, lezzetler, kişilik testi ve dönem penceresi şimdilik
 // yalnız Türkçe; diğer dillerde üstlerinde .yalniz-tr-not notu görünür.
+// Ziyaret bilgisi (13 Aralık 2026): ücret, saat ve olanaklar sitedeki yer sayfalarından gelir
+// (assets/ziyaret/<dil>.json, `python3 yerler/derle.py` üretir). Ücret/saat güncellemesi yalnız yerler/icerik ve yerler/ceviri'de yapılır.
+const ZIYARET_BILGI = {};
+function ziyaretVerisi(dil) {
+  if (!ZIYARET_BILGI[dil]) {
+    ZIYARET_BILGI[dil] = fetch('/assets/ziyaret/' + dil + '.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(e => { delete ZIYARET_BILGI[dil]; throw e; });
+  }
+  return ZIYARET_BILGI[dil];
+}
+function ziyaretBilgiYaz(y) {
+  const kart = document.querySelector('.ziyaret-kart'), alt = document.getElementById('ziyaretAlt');
+  const ucret = document.getElementById('dUcret'), saat = document.getElementById('dSaatler'), park = document.getElementById('dPark'), lPark = document.getElementById('lPark');
+  const eskisi = () => {
+    kart.classList.remove('uzun'); alt.style.display = 'none';
+    [ucret, saat, park].forEach(el => el.classList.remove('ceviri-yok'));
+    ucret.textContent = y.ucret == null ? '—' : `₺${y.ucret}`;
+    saat.textContent = y.saatler;
+    lPark.textContent = t('park');
+    park.textContent = y.park ? t('mevcut') : t('yok'); park.style.color = y.park ? '#2E7D52' : '#87652C';
+  };
+  const dil = aktifDil;
+  kart.dataset.yer = y.id;
+  eskisi(); ucret.textContent = '…'; saat.textContent = '…';
+  ziyaretVerisi(dil).then(v => {
+    if (kart.dataset.yer != y.id || aktifDil !== dil) return;
+    const z = v[y.id];
+    if (!z) return eskisi();
+    const [fee, hours, fac, slug] = z;
+    kart.classList.add('uzun');
+    [ucret, saat, park].forEach(el => el.classList.add('ceviri-yok'));
+    ucret.textContent = fee || '—';
+    saat.textContent = hours || '—';
+    lPark.textContent = 'Olanaklar ve süre';
+    park.textContent = fac || (y.park ? t('mevcut') : t('yok'));
+    park.style.color = '';
+    document.getElementById('ziyaretLink').href = (dil === 'tr' ? '' : '/' + dil) + '/' + slug + '/#visit';
+    alt.style.display = '';
+  }).catch(eskisi);
+}
+
 const ARAYUZ_SATIRLAR = [
   // Üst kısım, süzgeçler, alt menü
   ['Tarihin İzinde','In the Footsteps of History','Auf den Spuren der Geschichte','По следам истории','歴史の足跡をたどって'],
@@ -3349,6 +3395,9 @@ const ARAYUZ_SATIRLAR = [
   ['Giriş ücreti','Entrance fee','Eintritt','Входной билет','入場料'],
   ['Çalışma saatleri','Opening hours','Öffnungszeiten','Часы работы','開館時間'],
   ['Otopark','Parking','Parken','Парковка','駐車場'],
+  ['Olanaklar ve süre','Facilities and time needed','Ausstattung und Zeitbedarf','Удобства и время на осмотр','設備と所要時間'],
+  ['Saat ve ücretler değişebilir; gitmeden önce resmî müze sitesinden kontrol edin.','Hours and fees may change; check the official museum website before you go.','Öffnungszeiten und Preise können sich ändern; prüfen Sie vor dem Besuch die offizielle Museumsseite.','Часы работы и цены могут меняться; перед поездкой проверьте официальный сайт музея.','開館時間と料金は変更される場合があります。お出かけ前に公式サイトでご確認ください。'],
+  ['Ayrıntılı ziyaret rehberi','Full visitor guide','Ausführlicher Besucherführer','Подробный путеводитель для посетителей','詳しい訪問ガイド'],
   ['Mevcut','Available','Vorhanden','Есть','あり'],
   ['Yok','None','Keine','Нет','なし'],
   ['Haritada Göster','Show on Map','Auf der Karte zeigen','Показать на карте','地図で見る'],
@@ -4195,9 +4244,7 @@ function detayAc(id) {
 efsaneGoster(y.id);
 unlulerGoster(y.id);
   document.getElementById('dMed').innerHTML=y.medeniyetler.map((m,i)=>`<div class="med-etiket ${i===0?'birincil':''}">${medEnCevir(m)}</div>`).join('');
-  document.getElementById('dUcret').textContent=y.ucret==null?'—':`₺${y.ucret}`;
-  document.getElementById('dSaatler').textContent=y.saatler;
-  const p=document.getElementById('dPark'); p.textContent=y.park?t('mevcut'):t('yok'); p.style.color=y.park?'#2E7D52':'#87652C';
+  ziyaretBilgiYaz(y);
   // Detay etiketleri çevir
   document.getElementById('lKuruluş').textContent=t('kuruluş');
   document.getElementById('lSonAktif').textContent=t('sonAktif');
@@ -4207,7 +4254,6 @@ unlulerGoster(y.id);
   document.getElementById('lZiyaret').textContent=t('ziyaret');
   document.getElementById('lGiris').textContent=t('giris');
   document.getElementById('lSaatler').textContent=t('saatler');
-  document.getElementById('lPark').textContent=t('park');
   document.getElementById('detayHaritaBtn').textContent=t('haritaGoster');
   document.getElementById('detayYolTariflBtn').textContent=t('yolTarifi');
   // Rehber butonu
