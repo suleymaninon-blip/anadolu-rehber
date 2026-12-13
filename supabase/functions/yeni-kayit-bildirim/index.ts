@@ -6,7 +6,8 @@
 // kayıtlar için e-posta atar; bu yüzden ayrı bir gizli anahtar gerekmez. Dışarıdan biri
 // çağırsa bile yalnızca gerçekten yeni eklenmiş bir kayıt için bildirim tetikleyebilir.
 //
-// Gerekli gizli değişkenler (Supabase'te zaten var): RESEND_API_KEY.
+// Gerekli gizli değişkenler: GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN
+// (yoksa geçici olarak RESEND_API_KEY ile Resend kullanılır).
 // SUPABASE_URL ve SUPABASE_SERVICE_ROLE_KEY Supabase tarafından otomatik verilir.
 // Panelde "Verify JWT" KAPALI olmalı.
 
@@ -25,6 +26,48 @@ const yanit = (govde: unknown, durum = 200) =>
 
 const kacir = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
+
+// --- Gmail (Google Workspace) ile gönderim, 13 Aralık 2026 ---
+// Resend KVKK standart sözleşmesini imzalamadığı için e-postalar info@anatoliaguides.com
+// Google Workspace hesabından Gmail API ile gönderilir. Gizli değişkenler (Supabase → Edge
+// Functions → Secrets): GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN
+// (Google Cloud'da "Internal" OAuth istemcisi, kapsam gmail.send). Bu üçü yoksa geçici
+// olarak eski yol (Resend, RESEND_API_KEY) kullanılır.
+const b64 = (s: string) => {
+  const bytes = new TextEncoder().encode(s);
+  let bin = "";
+  for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return btoa(bin);
+};
+const b64url = (s: string) => b64(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+
+async function gmailGonder(from: string, to: string, subject: string, html: string): Promise<boolean | null> {
+  const id = Deno.env.get("GMAIL_CLIENT_ID"), sec = Deno.env.get("GMAIL_CLIENT_SECRET"), rt = Deno.env.get("GMAIL_REFRESH_TOKEN");
+  if (!id || !sec || !rt) return null;
+  const tok = await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ client_id: id, client_secret: sec, refresh_token: rt, grant_type: "refresh_token" }),
+  }).then((r) => r.json()).catch(() => ({}));
+  if (!tok.access_token) { console.error("Gmail token alınamadı", tok.error); return false; }
+  const mesaj = [
+    `From: ${from}`,
+    `To: ${to}`,
+    `Subject: =?UTF-8?B?${b64(subject)}?=`,
+    "MIME-Version: 1.0",
+    "Content-Type: text/html; charset=UTF-8",
+    "Content-Transfer-Encoding: base64",
+    "",
+    b64(html).replace(/.{76}/g, "$&\r\n"),
+  ].join("\r\n");
+  const res = await fetch("https://gmail.googleapis.com/gmail/v1/users/me/messages/send", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${tok.access_token}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ raw: b64url(mesaj) }),
+  });
+  if (!res.ok) console.error("Gmail gönderim hatası", res.status, await res.text());
+  return res.ok;
+}
 
 let YERLER: Record<string, string> | null = null;
 async function yerAdi(id: unknown): Promise<string> {
@@ -109,6 +152,8 @@ Deno.serve(async (req) => {
     <p style="margin:20px 0 0"><a href="${PANEL}#${t.sayfa}" style="background:#87652C;color:#fff;padding:11px 24px;border-radius:6px;text-decoration:none;font-size:14px;display:inline-block">Panelde aç</a></p>
     <p style="font-size:11px;color:#8E8B83;margin:20px 0 0">Bu e-posta sitedeki yeni bir kayıt üzerine otomatik gönderildi. Kişisel bilgiler e-postaya yazılmaz; ayrıntılar, onay ve yanıt paneldedir.</p></div>`;
 
+  const g = await gmailGonder("Anatolia Guides Panel <info@anatoliaguides.com>", ALICI, konu, html);
+  if (g !== null) return yanit({ ok: g, kanal: "gmail" }, g ? 200 : 502);
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${Deno.env.get("RESEND_API_KEY")}`, "Content-Type": "application/json" },
