@@ -13,10 +13,8 @@
 <meta property="og:site_name" content="Anatolia Guides">
 <meta property="og:title" content="Route Planner — Anatolia Guides">
 <meta property="og:url" content="https://anatoliaguides.com/rota/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link href="/assets/fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/leaflet/leaflet.css">
 <style>
 /* Rota planlayıcı — sitenin renkleri ve yazı tipleri. Veri: /sites-data.js (koordinat, bölge, ad, sayfa).
    Yapay zekâ kullanmaz; seçim ve sıralama tarayıcıda, aşağıdaki plan() içinde yapılır. */
@@ -121,7 +119,7 @@ button,input,select{font:inherit;color:inherit}a{color:inherit}
   <section id="plan" aria-live="polite"></section>
 </main>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/assets/leaflet/leaflet.js"></script>
 <script src="/sites-data.js"></script>
 <script>
 {
@@ -249,7 +247,7 @@ function renderPlan(){
   drawMap(p);
 }
 function shareUrl(){const u=new URL(location.href);u.search='';const q=u.searchParams;q.set('bolge',st.region);q.set('bas',st.start);q.set('gun',st.days);q.set('tempo',st.pace);if(st.ints.length)q.set('ilgi',st.ints.join(','));q.set('lang',lang);return u.toString()}
-function fontJa(){if(lang!=='ja'||document.getElementById('font-ja'))return;const l=document.createElement('link');l.id='font-ja';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap';document.head.appendChild(l)}
+function fontJa(){if(lang!=='ja'||document.getElementById('font-ja'))return;const l=document.createElement('link');l.id='font-ja';l.rel='stylesheet';l.href='/assets/fonts/fonts-jp.css';document.head.appendChild(l)}
 function renderForm(){
   const t=T();document.documentElement.lang=lang;fontJa();document.title=t.title+' — Anatolia Guides';
   $('#lang').value=lang;

@@ -70,6 +70,8 @@ self.addEventListener('fetch', e => {
   if (u.origin === location.origin) {
     if (ATLA.test(u.pathname) || u.pathname.startsWith('/assets/film/') || u.pathname === '/sw.js') return;
     if (req.mode === 'navigate') return e.respondWith(sayfa(req));
+    // Yazı tipleri ve Leaflet artık sitenin kendi dosyaları (13 Aralık 2026); değişmedikleri için önce önbellekten
+    if (/^\/assets\/(fonts|leaflet)\//.test(u.pathname)) return e.respondWith(onbellekOnce(req, true));
     if (/\.(css|js|json|webmanifest|png|jpg|svg|webp)$/.test(u.pathname)) return e.respondWith(agOnce(req));
     return;
   }

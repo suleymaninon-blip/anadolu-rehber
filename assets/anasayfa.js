@@ -366,7 +366,7 @@
     document.documentElement.lang = lang;
     if (lang === 'ja' && !document.getElementById('font-ja')) {
       const l = document.createElement('link'); l.id = 'font-ja'; l.rel = 'stylesheet';
-      l.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;500;600&display=swap';
+      l.href = '/assets/fonts/fonts-jp.css';
       document.head.appendChild(l);
       const st = document.createElement('style');
       st.textContent = 'html[lang=ja] body{font-family:"Noto Sans JP","Plus Jakarta Sans",sans-serif}html[lang=ja] .font-serif-display,html[lang=ja] .font-serif{font-family:"Noto Serif JP",serif;letter-spacing:.02em}html[lang=ja] .italic{font-style:normal}';
