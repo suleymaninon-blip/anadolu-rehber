@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<script src="/assets/kilit.js"></script>
 <meta charset="UTF-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -229,6 +228,13 @@
   .rezerv-basarili { background: #E8F5EE; border: 0.5px solid #2E7D52; border-radius: 12px; padding: 16px; text-align: center; margin-top: 12px; }
   .rezerv-basarili-ikon { font-size: 32px; margin-bottom: 8px; }
   .rezerv-basarili-text { font-size: 14px; color: #2E7D52; font-weight: 500; }
+  /* Geçici kapatma (13 Aralık 2026): FORMLAR_ACIK / FILMIM_ACIK false iken */
+  .form-kapali-not { display: none; background: #F5F3EE; border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.55; color: #5F5B52; margin-top: 12px; }
+  .form-kapali-not a { color: #87652C; }
+  html.formlar-kapali .form-kapali-not { display: block; }
+  html.formlar-kapali .foto-yukle-bolum, html.formlar-kapali #rezervForm, html.formlar-kapali #basvuruForm,
+  html.formlar-kapali #rezervBasarili, html.formlar-kapali #basvuruBasarili { display: none !important; }
+  html.filmim-kapali .film-btn { display: none !important; }
   .foto-yukle-bolum { background: #fff; border-radius: 14px; border: 0.5px solid #E8E6E0; padding: 16px; margin-top: 16px; }
   .foto-yukle-baslik { font-size: 13px; color: #2B2722; font-weight: 500; margin-bottom: 12px; }
   .foto-yukle-alan { border: 1.5px dashed #E8E6E0; border-radius: 10px; padding: 20px; text-align: center; cursor: pointer; background: #FAFAF8; margin-bottom: 10px; transition: border-color 0.2s; }
@@ -1555,6 +1561,7 @@
       <div class="bolum" style="margin-top:20px">
         <div class="bolum-baslik" id="lKullFoto">Ziyaretçi Fotoğrafları</div>
         <div id="kullFotoGrid" class="kullanici-foto-grid"></div>
+        <div class="form-kapali-not" data-kapali="foto"></div>
         <div class="foto-yukle-bolum">
           <div class="foto-yukle-baslik">📸 Sen de fotoğraf paylaş!</div>
           <input type="file" id="fotoInput" accept="image/*" style="display:none" onchange="fotoDosyaSec(event)">
@@ -1748,6 +1755,7 @@
       </div>
       <!-- REZERVASYON FORMU -->
       <div class="rehber-tab-icerik gizli" id="tabRezasyon">
+        <div class="form-kapali-not" data-kapali="iletisim"></div>
         <div id="rezervBasarili" style="display:none" class="rezerv-basarili">
           <div class="rezerv-basarili-ikon">✅</div>
           <div class="rezerv-basarili-text">Talebiniz alındı!<br>Rehbere iletilecek; rehber size e-postayla dönecek. Fiyat ve ödeme rehberle aranızda kararlaştırılır.</div>
@@ -1798,6 +1806,7 @@
       </div>
       <!-- REHBER BAŞVURU FORMU -->
       <div class="rehber-tab-icerik gizli" id="tabBasvuru">
+        <div class="form-kapali-not" data-kapali="basvuru"></div>
         <div id="basvuruBasarili" style="display:none" class="rezerv-basarili">
           <div class="rezerv-basarili-ikon">🎉</div>
           <div class="rezerv-basarili-text">Başvurunuz alındı!<br>En kısa sürede sizinle iletişime geçeceğiz.</div>
@@ -2132,6 +2141,33 @@ let favoriler = new Set();
 let aktifSekme = 'kesif';
 const _lang = navigator.language?.toLowerCase() || 'tr';
 let aktifDil = _lang.startsWith('tr') ? 'tr' : _lang.startsWith('de') ? 'de' : _lang.startsWith('ru') ? 'ru' : 'en';
+
+// ── GEÇİCİ KAPATMALAR (13 Aralık 2026, sahibinin kararı) ─────────────────────
+// KVKK yurt dışı aktarım konusu avukatla netleşene kadar kişisel veri toplayan
+// formlar (iletişim talebi, rehber başvurusu, ziyaretçi fotoğrafı) ve yüz
+// fotoğrafıyla yapay zekâ portresi yapan "Filmimi Yap" kapalı. Açmak için true yap.
+const FORMLAR_ACIK = false;
+const FILMIM_ACIK = false;
+document.documentElement.classList.toggle('formlar-kapali', !FORMLAR_ACIK);
+document.documentElement.classList.toggle('filmim-kapali', !FILMIM_ACIK);
+const KAPALI_NOT = {
+  tr: { iletisim: 'Rehberle iletişim formu çok yakında açılacak. Şimdilik bize <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a> adresinden yazabilirsiniz.',
+        basvuru: 'Rehber başvuruları çok yakında açılacak. Haber almak için <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a> adresine yazabilirsiniz.',
+        foto: 'Fotoğraf paylaşımı çok yakında açılacak.' },
+  en: { iletisim: 'The guide contact form opens soon. Meanwhile, write to us at <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
+        basvuru: 'Guide applications open soon. To hear when, write to <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
+        foto: 'Photo sharing opens soon.' },
+  de: { iletisim: 'Das Kontaktformular für Reiseführer öffnet bald. Schreiben Sie uns bis dahin an <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
+        basvuru: 'Bewerbungen als Reiseführer sind bald möglich. Schreiben Sie an <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>, um informiert zu werden.',
+        foto: 'Das Teilen von Fotos ist bald möglich.' },
+  ru: { iletisim: 'Форма связи с гидом скоро откроется. Пока пишите нам на <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
+        basvuru: 'Приём заявок от гидов скоро откроется. Чтобы узнать первым, напишите на <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
+        foto: 'Обмен фотографиями скоро откроется.' },
+};
+function kapaliNotlariYaz() {
+  const d = KAPALI_NOT[aktifDil] || KAPALI_NOT.en;
+  document.querySelectorAll('.form-kapali-not').forEach(el => { el.innerHTML = d[el.dataset.kapali] || ''; });
+}
 
 // ── DİL SİSTEMİ ──────────────────────────────────────────────────────────────
 const TERCUMELER = {
@@ -2918,6 +2954,7 @@ function dilDegistir() {
   document.getElementById('dilBtn').textContent = bayraklar[sonraki];
   arayuzGuncelle();
   kartlarGoster();
+  kapaliNotlariYaz();
   if (aktifSekme === 'favori') favoriEkraniGoster();
 }
 
@@ -5300,6 +5337,7 @@ function fotoDosyaSec(event) {
 }
 
 async function fotoGonder() {
+  if (!FORMLAR_ACIK) return;
   if (!seciliFotoDosya) { alert('Lütfen bir fotoğraf seçin.'); return; }
   const isim = document.getElementById('fotoIsim').value.trim();
   if (!isim) { alert('Lütfen adınızı girin.'); return; }
@@ -5721,6 +5759,7 @@ function rehberSec(rehberId, adSoyad) {
 }
 
 async function rezervasyonGonder() {
+  if (!FORMLAR_ACIK) return;
   const ad = document.getElementById('rMusteriAd').value.trim();
   const email = document.getElementById('rMusteriEmail').value.trim();
   const tarih = document.getElementById('rTurTarihi').value;
@@ -5806,6 +5845,7 @@ async function rehberDosyaYukle(kova, file, maxPx) {
 }
 
 async function rehberBasvuruGonder() {
+  if (!FORMLAR_ACIK) return;
   const ad = document.getElementById('bAdSoyad').value.trim();
   const email = document.getElementById('bEmail').value.trim();
   const sehir = document.getElementById('bSehir').value.trim();
@@ -6113,6 +6153,7 @@ async function quizPaylasVeyaKopyala() {
 kartlarGoster();
 tokenKontrol();
 // Web sitesinden gelen bağlantılar: ?yer=<id> yerin sayfasını, ?rehber=<id|1> rehber listesini açar
+kapaliNotlariYaz();
 (function derinBaglanti() {
   const p = new URLSearchParams(window.location.search);
   const yer = p.get('yer'), rehber = p.get('rehber'), basvuru = p.get('basvuru');
@@ -6376,6 +6417,7 @@ let filmAktifYer = null;
 let filmTimerIds = [];
 
 function filmiYapAc() {
+  if (!FILMIM_ACIK) return;
   // Aktif ören yeri detayAc üzerinden globalde gelir - son detayı açılan yer
   // detayAc() fonksiyonunda global aktif yer tutulur zaten (aktifYer değişkeni varsa)
   filmAktifYer = window._aktifDetayYer || null;
@@ -7077,6 +7119,7 @@ function aiPortreFotoKucult(dosya) {
 }
 
 async function aiPortreSecildi(e) {
+  if (!FILMIM_ACIK) return;
   const dosya = e.target.files?.[0];
   if (!dosya) return;
 
