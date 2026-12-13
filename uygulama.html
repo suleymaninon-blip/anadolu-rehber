@@ -24,9 +24,18 @@
   .logo { font-family: 'Cinzel', serif; font-size: 18px; font-weight: 600; color: #2B2722; letter-spacing: 2px; }
   .logo span { color: #87652C; }
   .logo-sub { font-size: 10px; color: #9B9B97; letter-spacing: 1px; margin-top: 2px; }
-  .header-saglar { display: flex; align-items: center; gap: 8px; }
+  .header-saglar { display: flex; align-items: center; gap: 8px; position: relative; }
+  /* Dil menüsü ve "yalnız Türkçe" notu (13 Aralık 2026) */
+  .dil-menu { position: absolute; top: 44px; left: 0; z-index: 600; background: #fff; border: 0.5px solid #E8E6E0; border-radius: 14px; box-shadow: 0 10px 30px rgba(43,39,34,0.18); padding: 6px; min-width: 150px; }
+  .dil-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background: none; padding: 9px 12px; border-radius: 10px; font-family: 'Crimson Pro', serif; font-size: 15px; color: #2B2722; cursor: pointer; text-align: left; }
+  .dil-menu button span { font-size: 18px; }
+  .dil-menu button.aktif { background: #F5EEDF; color: #87652C; font-weight: 600; }
+  .yalniz-tr-not { display: none; font-size: 12px; line-height: 1.45; color: #6B4E22; background: #F5EEDF; border-radius: 8px; padding: 6px 10px; margin: 0 0 10px; }
+  html:not([lang="tr"]) .yalniz-tr-not { display: block; }
+  .yalniz-tr-not--koyu { background: rgba(201,169,106,0.15); color: #C9A96A; margin: 0 auto 14px; max-width: 360px; text-align: center; }
+  .yalniz-tr-not--modal { margin: 12px 20px 0; }
   .arama-ac-btn { width: 36px; height: 36px; border-radius: 18px; border: 0.5px solid #E8E6E0; background: #fff; font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
-  .harita-btn { padding: 8px 14px; border-radius: 20px; border: 0.5px solid #E8E6E0; background: #fff; font-family: 'Crimson Pro', serif; font-size: 13px; color: #2B2722; cursor: pointer; }
+  .harita-btn { white-space: nowrap; padding: 8px 14px; border-radius: 20px; border: 0.5px solid #E8E6E0; background: #fff; font-family: 'Crimson Pro', serif; font-size: 13px; color: #2B2722; cursor: pointer; }
   .arama-input-wrap { flex: 1; display: flex; align-items: center; gap: 8px; background: #fff; border-radius: 14px; border: 0.5px solid #E8E6E0; padding: 0 12px; height: 44px; }
   .arama-input-wrap:focus-within { border-color: #87652C; }
   .arama-input { flex: 1; border: none; outline: none; background: transparent; font-family: 'Crimson Pro', serif; font-size: 14px; color: #2B2722; }
@@ -1358,7 +1367,7 @@
         </div>
       </div>
       <div class="header-saglar">
-        <button id="dilBtn" onclick="dilDegistir()" style="width:36px;height:36px;border-radius:18px;border:0.5px solid #E8E6E0;background:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;">🇬🇧</button>
+        <button id="dilBtn" onclick="dilDegistir(event)" style="width:36px;height:36px;border-radius:18px;border:0.5px solid #E8E6E0;background:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;">🇬🇧</button>
         <button class="arama-ac-btn" onclick="aramaAc()">🔍</button>
         <button class="arama-ac-btn" onclick="yakinHeaderTikla()" id="yakinHeaderBtn" title="Yakınımdaki ören yerleri">📍</button>
         <button class="harita-btn" onclick="haritaAc()">🗺 Harita</button>
@@ -1431,12 +1440,14 @@
     <div class="quiz-ilerleme" id="quizIlerleme"></div>
     <button class="quiz-kapat-btn" onclick="quizKapat()">✕</button>
     <div class="quiz-icerik">
+      <div class="yalniz-tr-not--koyu yalniz-tr-not"></div>
       <div class="quiz-no" id="quizNo">SORU 1 / 5</div>
       <div class="quiz-soru" id="quizSoru"></div>
       <div class="quiz-secenekler" id="quizSecenekler"></div>
     </div>
     <!-- Sonuç Ekranı -->
     <div class="quiz-sonuc" id="quizSonuc">
+      <div class="yalniz-tr-not--koyu yalniz-tr-not"></div>
       <div class="quiz-sonuc-etiket">Senin Tarihin Ruhu</div>
       <div class="quiz-sonuc-tip" id="qsTip"></div>
       <div class="quiz-puan-bar" id="qsPuanBar"></div>
@@ -1483,6 +1494,7 @@
 
       <div class="bolum" id="efsanelerBolum" style="display:none">
         <div class="bolum-baslik">⚡ Efsaneler & Destanlar</div>
+        <div class="yalniz-tr-not"></div>
         <div id="efsaneIcerik" style="background:#fff;border-radius:14px;border:0.5px solid #E8E6E0;padding:16px;">
           <div style="font-family:'Cinzel',serif;font-size:14px;color:#87652C;margin-bottom:10px" id="efsaneBaslik"></div>
           <div style="font-size:14px;color:#4A4A48;line-height:1.8;white-space:pre-wrap;display:none" id="efsaneMetin"></div>
@@ -1522,11 +1534,13 @@
 
       <div class="bolum" id="unlulerBolum" style="display:none">
         <div class="bolum-baslik" id="lUnluler">Bu Topraklarda Yaşayanlar</div>
+        <div class="yalniz-tr-not"></div>
         <div class="unlu-scroll" id="unlulerScroll"></div>
       </div>
 
       <div class="bolum" id="lezzetlerBolum" style="display:none">
         <div class="bolum-baslik">🍽️ Yerel Lezzetler</div>
+        <div class="yalniz-tr-not"></div>
         <div class="lezzet-bolge-baslik" id="lezzetBolgeBaslik"></div>
         <div class="lezzet-bolge-alt" id="lezzetBolgeAlt"></div>
         <div class="lezzet-kaydirici" id="lezzetKaydirici"></div>
@@ -1662,6 +1676,7 @@
     <div class="sinema-alt"></div>
     <button class="sinema-kapat" onclick="sinemaKapat()">✕</button>
     <div class="sinema-dokunma" onclick="sinemaSonraki()"></div>
+    <div class="yalniz-tr-not--koyu yalniz-tr-not"></div>
     <div class="sinema-baslik" id="sinemaBaslik"></div>
     <div class="sinema-ayrac" id="sinemaAyrac"></div>
     <div class="sinema-cumle" id="sinemaCumle"></div>
@@ -1710,6 +1725,7 @@
         <div class="unlu-hero-isim" id="unluHeroUnvan"></div>
         <div class="unlu-hero-alt-golge"></div>
       </div>
+      <div class="yalniz-tr-not--modal yalniz-tr-not"></div>
       <div class="unlu-modal-info">
         <div id="unluModalIsim" class="unlu-modal-isim"></div>
         <div id="unluModalUnvan" class="unlu-modal-unvan"></div>
@@ -1788,8 +1804,8 @@
           <div class="form-grup">
             <label class="form-label">Tur Dili</label>
             <select class="form-select" id="rDil">
-              <option>Türkçe</option><option>İngilizce</option>
-              <option>Almanca</option><option>Rusça</option>
+              <option value="Türkçe">Türkçe</option><option value="İngilizce">İngilizce</option>
+              <option value="Almanca">Almanca</option><option value="Rusça">Rusça</option><option value="Japonca">Japonca</option>
             </select>
           </div>
           <div class="form-grup">
@@ -2140,8 +2156,15 @@ const YERLER = [
 let aktifDonem=null, aktifBolge=null, aktifMod='donem', zamanYili=-200, aramaSorgusu='';
 let favoriler = new Set();
 let aktifSekme = 'kesif';
+const DILLER = ['tr','en','de','ru','ja'];
 const _lang = navigator.language?.toLowerCase() || 'tr';
-let aktifDil = _lang.startsWith('tr') ? 'tr' : _lang.startsWith('de') ? 'de' : _lang.startsWith('ru') ? 'ru' : 'en';
+// Dil: ?lang= > sitedeki seçim (ag_lang, ana sayfayla ortak) > telefonun dili > İngilizce
+let aktifDil = (() => {
+  try { const q = new URLSearchParams(location.search).get('lang'); if (DILLER.includes(q)) return q; } catch (e) {}
+  try { const k = localStorage.getItem('ag_lang'); if (DILLER.includes(k)) return k; } catch (e) {}
+  return DILLER.find(d => _lang.startsWith(d)) || 'en';
+})();
+document.documentElement.lang = aktifDil;
 
 // ── GEÇİCİ KAPATMALAR (13 Aralık 2026, sahibinin kararı) ─────────────────────
 // KVKK yurt dışı aktarım konusu avukatla netleşene kadar kişisel veri toplayan
@@ -2168,6 +2191,10 @@ const KAPALI_NOT = {
         basvuru: 'Приём заявок от гидов скоро откроется. Чтобы узнать первым, напишите на <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a>.',
         foto: 'Обмен фотографиями скоро откроется.',
         yorum: 'Отзывы и оценки скоро откроются.' },
+  ja: { iletisim: 'ガイドへの問い合わせフォームは近日公開予定です。それまでは <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a> までご連絡ください。',
+        basvuru: 'ガイドの応募受付は近日開始予定です。お知らせをご希望の方は <a href="mailto:info@anatoliaguides.com">info@anatoliaguides.com</a> までご連絡ください。',
+        foto: '写真の共有は近日公開予定です。',
+        yorum: 'レビューと評価は近日公開予定です。' },
 };
 function kapaliNotlariYaz() {
   const d = KAPALI_NOT[aktifDil] || KAPALI_NOT.en;
@@ -2355,6 +2382,51 @@ const TERCUMELER = {
     filmFotoSecAlt: '3-6 фотографий • С вашего телефона',
     filmBaslat: '🎬  Начать фильм',
     filmKayitIpucu: '<b>Совет:</b> Перед началом фильма включите <b>Запись экрана</b> (Пункт управления → 🔴 кнопка записи). После фильма остановите запись и поделитесь в Instagram.',
+  },
+  ja: {
+    baslik: 'ANADOLU', baslikAlt: '歴史ガイド',
+    harita: '🗺 地図', ara: '遺跡・都市・文明を検索...',
+    iptal: 'キャンセル', donem: '時代', zamanCubugu: 'タイムライン',
+    tumDon: 'すべて', tumBol: 'すべて',
+    tasDev: '石器時代', tuncCag: '青銅器時代', demirCag: '鉄器時代',
+    antik: '古典古代', bizans: 'ビザンツ', selcuklu: 'セルジューク', osmanli: 'オスマン',
+    ege: 'エーゲ海地方', marmara: 'マルマラ地方', akdeniz: '地中海地方', ic: '中央アナトリア',
+    karadeniz: '黒海地方', dogu: '東アナトリア', guneydogu: '南東アナトリア',
+    orenYeri: 'か所', kesif: '探す', favoriler: 'お気に入り',
+    kuruluş: '創建', sonAktif: '最終期', sure: '期間',
+    medeniyetler: '文明', hakkinda: '概要', ziyaret: '訪問情報',
+    giris: '入場料', saatler: '開館時間', park: '駐車場',
+    mevcut: 'あり', yok: 'なし', haritaGoster: '🗺  地図で見る', yolTarifi: '🧭  行き方', plKacinGun: '何日間ありますか？', plNereden: '現在地は？', plIlgi: '興味のあるテーマ', plBolge: '希望の地域', plButce: '予算', plEkBilgi: 'その他', planGonderBtn: '✨ プランを作成', planHazirlanıyor: '⏳ プランを作成中...',
+    rehberBtn: '🧭  プロのガイドと巡る', yakin: '近日公開',
+    yorumlar: 'レビューと評価', puanVer: '評価：',
+    adiniz: 'お名前（例：太郎）', sehriniz: 'お住まいの都市（任意）',
+    yorumYaz: '訪問の感想をお聞かせください...', gonder: 'レビューを送信',
+    gonderiliyor: '送信中...', gonderildi: '✓ 送信しました！',
+    henuzYorum: 'まだレビューはありません。',
+    degerlendirme: '件のレビュー', yuklenemedi: 'レビューを読み込めませんでした。',
+    gonderilemedi: '送信できませんでした。もう一度お試しください。',
+    lutfenAd: 'お名前を入力してください。', lutfenYorum: 'レビューを書いてください。',
+    lutfenPuan: '評価を選んでください。',
+    favBos: 'まだお気に入りはありません。<br>ハートをタップして保存しましょう！',
+    favKaydedildi: 'か所を保存',
+    cubukAciklama: 'スライダーを動かして時代を旅しよう',
+    geri: '← 戻る', unesco: 'ユネスコ世界遺産',
+    haritaBaslik: '遺跡', noktaIsaretlendi: 'か所を表示',
+    rehberBaslik: '🧭 プロのガイドと巡る',
+    rehberAlt: '近日公開！公認ガイドと忘れられない歴史の旅へ。',
+    bildir: '🔔  公開時に知らせる', bildirildi: '✓ お知らせします！', kapat: '閉じる',
+    yil: '年間',
+    sesliRehberBtn: '🎙️  音声ガイドを聴く',
+    sesliRehberAlt: 'ナレーション：ダニエル',
+    sesliYukleniyor: '音声を読み込み中...',
+    sesliHata: '音声を読み込めませんでした。接続を確認してください。',
+    filmBtn: '🎬  マイ映画をつくる',
+    filmBaslik: 'あなただけの映画をつくる',
+    filmAlt: 'エフェソスの思い出から15秒の映画を',
+    filmFotoSec: '写真を選ぶ',
+    filmFotoSecAlt: '3〜6枚・スマホから',
+    filmBaslat: '🎬  映画をスタート',
+    filmKayitIpucu: '<b>ヒント：</b>映画が始まる前にスマホの<b>画面収録</b>をオンにしてください。',
   },
 };
 
@@ -2927,41 +2999,714 @@ const MEDENIYETLER_RU = {
   'Karya':'Карийский','Aiol':'Эолийский','Makedon':'Македонский','Bitinya':'Вифинский','Süryani':'Сирийский',
   'Geç Hitit':'Позднехеттский','Gürcü':'Грузинский','Beylik':'Бейлик',
 };
+
+// ── JAPONCA (13 Aralık 2026; adlar ve açıklamalar sites-data.js'teki name_ja / intro_ja'nın ilk cümlesinden) ──
+const ISIMLER_JA = {
+  '1': "エフェソス",
+  '2': "アフロディシアス",
+  '3': "ペルガモン（ベルガマ）",
+  '4': "ヒエラポリス・パムッカレ",
+  '5': "ミレトス",
+  '6': "ディディマのアポロン神殿",
+  '7': "サルデス",
+  '8': "プリエネ",
+  '9': "アッソス（ベフラムカレ）",
+  '10': "アイザノイ",
+  '11': "ラオディキア",
+  '12': "ストラトニケイア",
+  '13': "クニドス",
+  '14': "テオス",
+  '15': "コロフォン",
+  '16': "トロイ",
+  '17': "イスタンブール歴史地区",
+  '18': "ブルサのウル・ジャーミィ（大モスク）",
+  '19': "キュジコス",
+  '20': "ダスキュレイオン",
+  '21': "アスペンドス",
+  '22': "パタラ",
+  '23': "クサントス",
+  '24': "シデ",
+  '25': "テルメッソス",
+  '26': "ペルゲ",
+  '27': "ミラと聖ニコラオス教会",
+  '28': "サガラッソス",
+  '29': "アリュカンダ",
+  '30': "セルゲ",
+  '31': "ファセリス",
+  '32': "アネモリウム",
+  '33': "アナザルボス（アナヴァルザ）",
+  '34': "チャタルホユック",
+  '35': "ハットゥシャ",
+  '36': "カッパドキア",
+  '37': "デリンクユ地下都市",
+  '38': "ゴルディオン",
+  '39': "アラジャホユック",
+  '40': "ディヴリイ大モスクと病院",
+  '41': "メヴラーナ博物館",
+  '42': "カラハンテペ",
+  '43': "キュルテペ（カネシュ＝カルム）",
+  '44': "アンカラ城",
+  '45': "ハジュ・ベクタシュ・ヴェリ複合施設",
+  '46': "ギョベクリ・テペ",
+  '47': "ネムルト山",
+  '48': "ハッラン",
+  '49': "ゼウグマ・モザイク博物館",
+  '50': "ディヤルバクル城壁とヘヴセル庭園",
+  '51': "マルディン旧市街",
+  '52': "ダラ古代都市",
+  '53': "サムサット(サモサタ)",
+  '54': "カラクシュ古墳",
+  '55': "アニ遺跡",
+  '56': "アクダマル教会",
+  '57': "チャヴシュテペ要塞",
+  '58': "イシャク・パシャ宮殿",
+  '59': "ヴァン要塞",
+  '60': "アフラット・セルジューク方形墓地",
+  '61': "ドウバヤズット旧市街（旧バヤズット）",
+  '62': "スメラ修道院",
+  '63': "トラブゾンのアヤソフィア",
+  '64': "シノップ城",
+  '65': "サフランボル",
+  '66': "アマスヤ城",
+  '67': "アミソス（サムスン）",
+  '68': "カスタモヌ城",
+  '69': "レトオン",
+  '70': "オリュンポス",
+  '71': "エライウッサ・セバステ",
+  '72': "ニュサ",
+  '73': "トラレイス（トラレス）",
+  '74': "マグネシア（マイアンドロス河畔）",
+  '75': "アラバンダ",
+  '76': "アリンダ",
+  '77': "エウロモス",
+  '78': "ラブランダ",
+  '79': "ヘラクレイア（ラトモス）",
+  '80': "イアソス",
+  '81': "ケラモス",
+  '82': "カウノス",
+  '83': "カディアンダ",
+  '84': "ピナラ",
+  '85': "トゥロス",
+  '86': "キビュラ",
+  '87': "クレムナ",
+  '88': "アダダ",
+  '89': "ピシディアのアンティオキア",
+  '90': "オルバ",
+  '91': "ウズンジャブルチ",
+  '92': "ソリ=ポンペイオポリス",
+  '93': "アイゲアイ",
+  '94': "ペッシヌス",
+  '95': "メトロポリス",
+  '96': "クラロス",
+  '97': "ノティオン",
+  '98': "エリュトライ",
+  '99': "フォカイア",
+  '100': "クラゾメナイ",
+  '101': "スミュルナ",
+  '102': "アイガイ",
+  '103': "ティアティラ",
+  '104': "フィラデルフィア",
+  '105': "キュメ",
+  '106': "ミュリナ",
+  '107': "ペルガモンのアスクレピオン",
+  '108': "アドラミュッティオン",
+  '109': "アレクサンドリア・トロアス",
+  '110': "ニカイア（イズニク）",
+  '111': "プルシアス・アド・ヒュピウム",
+  '112': "アマストリス（アマスラ）",
+  '113': "ポンペイオポリス",
+  '114': "ネオカイサレイア（ニクサル）",
+  '116': "アルサメイア（エスキ・カレ）",
+  '117': "ペルレ(ピリン)",
+  '118': "ケレンデリス",
+  '120': "カスタバラ",
+  '122': "アルスランテペ",
+  '123': "カルカムシュ(カルケミシュ)",
+  '124': "カラテペ＝アスランタシュ",
+  '125': "チャヨニュ",
+  '126': "アシュクル・ホユク",
+  '127': "ミダスの都",
+  '128': "セリミエ・モスクと複合施設",
+  '129': "ビルギ",
+  '130': "オシュク・ヴァンク修道院（Öşk Vank）",
+  '131': "デイルルザファラン（モル・ハナニョ）修道院",
+};
+const ACIKLAMALAR_JA = {
+  '1': "エフェソスは、かつて小メンデレス川が海に注ぐ場所に築かれ、ローマ帝国のアジア属州の首都として、古代世界屈指の港湾都市に栄えました。",
+  '2': "アフロディシアスは、バーバダー山のふもとの肥沃なダンダラズ谷に位置し、愛の女神の聖域を中心に発展しました。",
+  '3': "ペルガモンは、バクルチャイ川（古代のカイコス川）の平野を見下ろす急な丘の上に築かれ、アッタロス朝の首都として、ヘレニズム世界で最も輝かしい文化の中心地の一つでした。",
+  '4': "カルシウムを豊富に含む温泉が長い年月をかけて築いた雪のように白い石灰棚の真上に、ローマ世界で名高い温泉保養都市ヒエラポリスがそびえています。",
+  '5': "ミレトスは大メンデレス川の河口に築かれましたが、今は平野の真ん中に取り残されています。",
+  '6': "ディディムのヒサル地区の家々のあいだにそびえるアポロン神殿は、デルフォイと並ぶギリシア世界で最も崇敬された神託所の一つでした。",
+  '7': "ボズダー山(古代のトモロス山)のふもと、ゲディズ平野を見下ろすサルデスは、伝説的な富で知られたリディア王国の首都でした。",
+  '8': "ディレク山脈（古代のミュカレ）の南斜面に段状に築かれたプリエネは、小さいながらも驚くほど整然としたイオニアの都市で、ビュユク・メンデレス川の平野を見下ろします。",
+  '9': "レスボス島の真向かい、海から約238メートルそびえる火山岩の上にあるアッソスには、アナトリアで唯一の古拙期のドーリス式神殿が残っています。",
+  '10': "キュタヒヤ県チャヴダルヒサルの標高約1,000 mの台地に築かれたアイザノイは、アナトリアで最も保存状態のよいローマ時代の都市の一つです。",
+  '11': "デニズリの北約6 km、パムッカレへ向かう道沿いにあるラオディキアは、ヘレニズム時代からビザンツ時代まで、リュコス谷で最も豊かな都市の一つでした。",
+  '12': "ヤタウアン近郊のエスキヒサル村にあるストラトニケイアは、ヘレニズム時代にその名を得た都市で、古代都市とトルコ時代の村が絡み合って立つ、アナトリアでも数少ない場所の一つです。",
+  '13': "ダトチャ半島のまさに先端、テキル岬に位置するクニドスは、二つの港、碁盤目状の街路、プラクシテレスの名高いアフロディテ像を持つ、古代世界で最もよく知られた都市のひとつでした。",
+  '14': "テオスは、スアジュク (Sığacık) のすぐ南、細い地峡の両側に港を備えて築かれた、イオニア十二都市のひとつです。",
+  '15': "コロフォンは、デイルメンデレ（Değirmendere）の東にある3つの丘に築かれ、イオニア十二都市の一つでありながら、唯一海に面していない都市でした。",
+  '16': "ダーダネルス海峡の南の入口を見下ろすヒサルルクの丘には、約5千年にわたって重なり合った都市の跡が眠っています。",
+  '17': "金角湾、ボスポラス海峡、マルマラ海に囲まれたこの半島は、約1,600年にわたって、最初は東ローマ帝国の、のちにオスマン帝国の首都でした。",
+  '18': "ブルサ旧市街のバザールの中心、アタテュルク大通りのそばにそびえるウル・ジャーミィは、飾り気のない石造りの外観の内側に、書で埋め尽くされた20のドームの空間を秘めています。",
+  '19': "カプダー半島（Kapıdağ）が本土とつながる地峡に築かれたキュジコスは、古代のマルマラ海で最も強大な港湾都市の一つでした。",
+  '20': "マニャス湖（鳥の湖、クシュ・ギョリュ）のほとり、ヒサルテペの丘にあったダスキュレイオンは、ペルシアのヘレスポントス・フリギア州の総督の所在地でした。",
+  '21': "アスペンドスは、古代のエウリュメドン川にあたるキョプリュチャイ川を見下ろす低い丘の上にあり、パンフィリア地方で最も豊かな都市の一つでした。",
+  '22': "エシェン川が海に注ぐ場所、長い浜辺と砂丘のそばに築かれたパタラは、古代にはリキアの主要な港であり、リキア同盟の首都でした。",
+  '23': "エシェン川の谷を見下ろす二つの丘に築かれたクサントスは、リキア最大の都市であり、リキア同盟の首都でした。",
+  '24': "シデは、パンフィリア地方の海岸に沿って海へ伸びる細い半島に築かれた古代の港湾都市です。",
+  '25': "テルメッソスは、標高およそ1,000メートルのギュリュク山の斜面に築かれ、アナトリアで最も保存状態がよく、発掘がほとんど進んでいない古代都市の一つです。",
+  '26': "アンタルヤの東わずか17 km、かつてケストロスと呼ばれた川の近くにあるペルゲは、パンフィリアを代表する都市の一つでした。",
+  '27': "デムレの北のはずれには、家や神殿の正面をかたどった墓が刻まれた断崖の下に、大きなローマ劇場があります。",
+  '28': "サガラッソスは、タウロス山脈の斜面、標高約1,500メートルの高地に築かれ、ローマ時代には自らを「ピシディア第一の都市」と称するほど豊かで強大でした。",
+  '29': "アリュカンダは、ベイ山地の南斜面、シャヒンカヤ (Şahinkaya) の断崖の真下に、5段の段丘にわたって広がる遺跡で、リュキア東部でも屈指の印象的な都市です。",
+  '30': "キョプリュリュ・カニオン国立公園の中、海抜約1000mに位置するセルゲは、ピシディアで最も強く、最も独立心の強い都市の一つでした。",
+  '31': "ファセリスは、両側に港を持つ細い地峡と、近くのもう一つの港の上に築かれ、リュキアとパンフィリアの境にあって、古代地中海で最もにぎわった交易の寄港地のひとつでした。",
+  '32': "アネモリウムは、アナトリア沿岸でキプロス島に最も近い、アナムル岬のふもとに築かれ、ローマ時代とビザンツ時代にはキリキアで最もにぎわった港湾都市の一つでした。",
+  '33': "アナザルボスは、肥沃なチュクロヴァ平野から突き出た一つの岩の麓に築かれ、ローマ時代とビザンツ時代にはキリキアで最も重要な都市の一つでした。",
+  '34': "コンヤ平原の真ん中にそびえる二つの丘の下には、世界でも最古かつ最大級の初期農耕集落が眠っています。",
+  '35': "アナトリア中央部の険しく風の吹き抜ける尾根に広がるハットゥシャは、エジプトやバビロニアと対等に渡り合った青銅器時代の大国、ヒッタイト帝国の首都でした。",
+  '36': "エルジェス山とハサン山の火山灰が積もってできた柔らかい凝灰岩は、風雨に削られて数千もの妖精の煙突、渓谷、断崖になりました。",
+  '37': "カッパドキアの柔らかい火山性凝灰岩を掘って造られたデリンクユは、深さ約85メートルに達し、数千人を収容できる規模でした。",
+  '38': "ゴルディオンは、ヒッタイト帝国の崩壊後に興ったフリュギア王国の首都でした。",
+  '39': "ハットゥシャの北東にあるアラジャホユックには、およそ6000年にわたる集落の歴史が一つの丘に重なっています。",
+  '40': "ディヴリイの斜面に立つモスクと病院は、13世紀初頭に一人の君主とその妃が並べて建てさせたもので、セルジューク朝の石彫の最も並外れた例とされています。",
+  '41': "コンヤの中心にそびえるトルコ石色のタイルの「緑のドーム」は、メヴラーナ・ジャラールッディーン・ルーミーの廟と、何世紀にもわたってメヴレヴィー教団の中心だった修道場を見守っています。",
+  '42': "テクテク山地国立公園の石灰岩の尾根にあるカラハンテペは、ギョベクリ・テペと同じ時代の「石の丘（タシュ・テペレル）」の集落の一つです。",
+  '43': "カイセリの北東約20 km、エルジエス山の麓の平原にあるキュルテペは、古代都市カネシュで、アナトリアの文字による歴史が始まった場所です。",
+  '44': "アンカラ城は、アンカラの中心を見下ろす丘の上にそびえ、何世紀にもわたって都市の中心であり続けました。",
+  '45': "カッパドキアの東、クズルウルマク川がステップと出会う町ハジュベクタシュには、13世紀に生きたハジュ・ベクタシュ・ヴェリの修道場と廟があります。",
+  '46': "シャンルウルファの北東の尾根に立ち、ハッラン平原を見下ろすギョベクリ・テペには、人類が知る最古級の記念碑的建築が残っています。",
+  '47': "ユーフラテス川を見下ろす東タウルス山脈の標高2,150 mの山頂に、コンマゲネ王アンティオコス1世が自身のために築いた聖域があります。",
+  '48': "ハッラン平原の中央、シャンルウルファの南44 kmに位置するハッランは、メソポタミアで最も古い集落の一つです。",
+  '49': "ガズィアンテプのシェヒトカーミル地区にあるこの博物館には、ユーフラテス川沿いの古代都市ゼウグマの邸宅から救い出された床のモザイク、壁画、彫像が集められています。",
+  '50': "ディヤルバクル城塞とヘヴセル庭園の文化的景観は、ティグリス川を見下ろす岩の崖の上で旧市街スル地区を囲む玄武岩の城壁と、川まで続く庭園が一体となった遺産です。",
+  '51': "マルディンは、メソポタミア平原を見下ろす丘の斜面にテラス状に広がり、ほぼすべてが蜂蜜色の石灰岩で造られています。",
+  '52': "ダラは、マルディンの南東約30キロメートル、現在のオウズ村とその周辺に広がる東ローマ帝国の国境駐屯都市です。",
+  '53': "サモサタはコマゲネ王たちの首都で、ユーフラテス川の主要な渡河地点の一つを押さえた都市でした。",
+  '54': "ネムルト山へ向かう道のキャフタの北にあるカラクシュ古墳は、コンマゲネ王ミトリダテス2世が、母イシアス、妹アンティオキス、姪アカのために築いた墓の記念建造物です。",
+  '55': "カルスの東約42 km、アルパチャイ川（アハリャン川）の深い渓谷を見下ろす三角形の台地には、中世で最も心に残る都市遺跡の一つが広がっています。",
+  '56': "ワン湖のターコイズブルーの水面に浮かぶ小さな島にそびえる聖十字架教会は、中世アルメニア建築の傑作の一つに数えられています。",
+  '57': "ヴァンの南東約25キロメートル、ギュルプナル平原を見下ろす尾根にそびえるチャヴシュテペは、紀元前8世紀にウラルトゥ王サルドゥリ2世が築いたサルドゥリヒニリです。",
+  '58': "ドゥバヤジットの南東数キロメートル、平野を見下ろす丘の斜面に建つイシャク・パシャ宮殿は、18世紀のオスマン世界に残る最も壮麗な民用建築の一つです。",
+  '59': "ヴァン要塞は、紀元前9世紀に、ウラルトゥ王国の都トゥシュパの城塞として築かれました。",
+  '60': "12世紀から16世紀の墓石と墓塔が並ぶアフラット・セルジューク方形墓地は、トルコ最大の歴史的イスラム墓地です。",
+  '61': "旧バヤズットは、現在のドウバヤズットの南東7〜8キロメートル、岩の尾根の麓にあります。",
+  '62': "スメラは、森に覆われたアルトゥンデレ渓谷の谷底から約300メートルの高さにある岩のくぼみに築かれ、黒海沿岸で最も劇的な光景の一つです。",
+  '63': "トラブゾンの西側、海に面した段丘に立つアヤソフィア（ハギア・ソフィア）は、13世紀のトレビゾンド帝国の時代に建てられました。",
+  '64': "ボズテペ半島の最もくびれた場所にそびえるシノップ城は、黒海沿岸で最も重要な要塞の一つで、古代のシノペに由来します。",
+  '65': "サフランボルは、何世紀ものあいだ東西を結ぶ隊商交易の宿場であり、その富で邸宅、隊商宿、モスク、バザールを築きました。",
+  '66': "イェシルウルマクの約300メートル上、ハルシェナ山の岩稜にそびえるアマスヤ城は、この町の象徴であり、かつてポントス王たちの都の中心でした。",
+  '67': "サムスンの最も古い核となったアミソスは、ミレトス人の植民者が黒海沿岸に築いた港湾都市で、のちにポントス王たちの重要な都市の一つとなりました。",
+  '68': "カスタモヌ城は、街の西にある大きな岩塊の上に建ち、約120mの高さから町を見下ろしています。",
+  '69': "レトオンは、レトとその子アポロン、アルテミスに捧げられた、リュキア同盟の共同の聖域でした。",
+  '70': "オリュンポスは、ベイダーラル海岸国立公園の中、海へ流れる川の両岸に広がり、リュキア連邦で3票を持っていました。",
+  '71': "エライウッサ・セバステは、二つの天然の港にはさまれた小さな半島の両側に発達した、ヘレニズム時代からローマ時代、初期ビザンツ時代にかけての都市です。",
+  '72': "ニュサは、ビュユク・メンデレス渓谷を見下ろす斜面にあり、洪水の流路によって二つに分けられた、古代の著述家が「双子の都市」と呼んだ集落です。",
+  '73': "トラレイスは、マイアンドロス（メンデレス）川の谷を見下ろすメソギス山脈のふもとに築かれ、ヘレニズム時代とローマ時代に栄えた豊かな都市のひとつでした。",
+  '74': "マグネシアは、メンデレス平野の北端、ギュミュシュダー山のふもとに位置し、「白い眉のアルテミス」（レウコプリュエネ）を祀る聖なる都市でした。",
+  '75': "チネの西約7 km、二つの丘にはさまれた鞍部にあるアラバンダは、ストラボンによればカリア内陸の三大都市の一つでした。",
+  '76': "アイドゥン県カルプズル平野を見下ろす二つの岩の丘の上に築かれたアリンダは、カリアのアダ女王が追われて拠点とした都でした。",
+  '77': "ミラスとバファ湖のあいだ、D525幹線道路のすぐ脇にあるエウロモスには、アナトリアで最も保存状態のよいローマ神殿の一つがあります。",
+  '78': "ミラスの北約14 kmにあるラブランダは、松に覆われた斜面にテラス状に広がる、カリアで最も崇敬された聖域でした。",
+  '79': "かつて海に開いていたラトモス湾の奥に築かれたヘラクレイアは、現在、丸みを帯びた花崗岩の巨石の間に広がるバフ湖の岸に立っています。",
+  '80': "イアソスは、かつて島で、のちに本土とつながった半島に築かれたカリア人の都市です。",
+  '81': "ケラモスは、現代の集落オレンの下と周辺に広がるカリアの都市です。",
+  '82': "カウノスは、キョイジェイズ湖と地中海を結ぶダルヤン川に築かれ、カリアとリュキアの境に位置した港湾都市です。",
+  '83': "カディアンダは、フェティエの北東、海抜約970 mのイェシルユズュムリュ村の上にあるテキルリク丘に築かれた、リキア西端の山の都市です。",
+  '84': "ピナラは、クサントス谷を見下ろすババダー山(Babadağ)の斜面に段状に築かれ、リュキア同盟の六大都市のひとつとして3票を持っていました。",
+  '85': "トゥロスは、アクダー山脈のふもとの急な岩の突端に立ち、クサントス渓谷を見下ろす、リュキアで最も古く重要な都市のひとつでした。",
+  '86': "ブルドゥル県のギョルヒサル平野を見下ろす三つの丘に広がるキビュラは、リュキア、フリュギア、カリア、リュディア、ピシディアが出会う場所にあり、交易と司法の重要な中心でした。",
+  '87': "クレムナはタウロス山脈の丘の上、三方を断崖に囲まれ、アクス谷を見下ろす場所に築かれました。",
+  '88': "アダダは標高約1,200メートルの高原の谷にあり、松とビャクシンの森に囲まれています。",
+  '89': "ピシディアのアンティオキアは、スルタン山地のふもと、現在のヤルヴァチのすぐ隣にあり、アウグストゥスがアナトリアに築いた最も重要な植民市の一つでした。",
+  '90': "山岳キリキアの奥、シェイタン・デレシ（悪魔の谷）の入口にあるオルバは、ゼウス・オルビオスの司祭王であるテウクロス朝の中心集落でした。",
+  '91': "ウズンジャブルチは、スィリフケの北約30 km、標高1,200 mの高原にあり、ローマ人がディオカイサレイアと呼んだ古代都市です。",
+  '92': "にぎやかなメルシンのメジトリ区、集合住宅に囲まれたヴィランシェヒル地区に、かつてキリキアで最も重要な港の一つだったソリの遺構があります。",
+  '93': "アダナ県ユムルタルクの町の下に眠るアイゲアイは、ヘレニズム時代に海軍基地として建設され、ローマ時代のアスクレピオス信仰で名高いキリキアの港町となりました。",
+  '94': "ペッシヌスは、エスキシェヒル県シヴリヒサル郡のバッルハヒサル(Ballıhisar)村のそばに、一部は村の下に広がる遺跡で、古代世界で最も名高い大地母神の中心地のひとつでした。",
+  '95': "メトロポリスは、イズミル県トルバル郡のイェニキョイ村とエズベイ村の間の丘にあり、その名は「母神の都市」を意味します。",
+  '96': "メンデレスの南、アフメトベイリ谷の底にひっそりと広がるクラロスは、デルフォイやディディマと並ぶ古代世界の三大神託所のひとつでした。",
+  '97': "アフメットベイリの東、二つの岬に築かれたノティオンは、コロフォンとクラロスの港として栄えました。",
+  '98': "エリュトライは、チェシュメ半島北岸のウルドゥル村の上、キオス島に面した丘に築かれ、イオニア十二都市の一つに数えられました。",
+  '99': "イズミル湾の北側にあるフォチャ(Foça)は、古代で最も大胆な航海者たちの都市フォカイアの上に広がっています。",
+  '100': "イズミル湾の南岸、ウルラ・イスケレに築かれたクラゾメナイは、イオニア同盟の12都市のひとつでした。",
+  '101': "現在のイズミルの下に眠る古代スミュルナは、ホメロスの生誕地を名乗った都市の一つでした。",
+  '102': "アイガイは、ヘロドトスが挙げたアイオリス人の十二都市の一つで、海岸から遠く離れたユント山の険しい丘の上に築かれました。",
+  '103': "ティアティラ (Thyateira) は、現在のアクヒサル (Akhisar) のすぐ下に広がる、古代リディアの都市です。",
+  '104': "フィラデルフィアは、現在のアラシェヒル(Alaşehir)の町の下にあります。",
+  '105': "アリアー（Aliağa）のチャクマクル地区、ネムルート湾の岸辺にあるキュメは、アイオリス十二都市の中で最大かつ最も重要な都市でした。",
+  '106': "ミュリナは、チャンダルル湾の奥、ギュゼルヒサル川が海に注ぐ場所に築かれました。",
+  '107': "ペルガモンの下の小さな谷にひっそりと位置するアスクレピオンは、古代世界で最も尊敬された癒しの聖域の一つでした。",
+  '108': "アドラミュッティオンは、ブルハニイェのオレン (Ören) の家々の下に眠る古代の海港都市です。",
+  '109': "エーゲ海岸のボズジャアダ島の向かい、ダルヤン村の近くにそびえるアレクサンドリア・トロアスは、アンティゴノスが築き、リュシマコスがアレクサンドロス大王を偲んで改名した大港湾都市でした。",
+  '110': "イズニク湖の東岸にあるニカイアは、紀元前316年頃に創建され、ビテュニアの王たち、ビザンツ皇帝、初期のオスマン朝のスルタンの首都となりました。",
+  '111': "ドゥズジェ北方の現在のコヌラルプ(Konuralp)の下には、ヒュピオス川(メレン川)のほとりの丘に築かれた、ビテュニアとローマの都市プルシアス・アド・ヒュピウムの遺構があります。",
+  '112': "アマストリスは、紀元前300年頃、一人の女王が四つの小さな集落をまとめて、現在のアマスラの半島に築いたパプラゴニアの都市です。",
+  '113': "ポンペイオポリスは、現在のタシュキョプリュの対岸、ギョクウルマク川の谷にあるズムブッル丘(Zımbıllı Tepe)に広がるローマ都市です。",
+  '114': "ケルキト渓谷の北の入口を守るニクサルは、古代にはカベイラ、ディオスポリス、セバステ、ネオカイサレイアと呼ばれました。",
+  '116': "ネムルト山へ向かう道沿い、カフタ川のほとりのコジャヒサル村に、古代アルサメイアのエスキ・カレの丘がそびえています。",
+  '117': "アドゥヤマン北端のオレンリ(ピリン)地区、マラティヤとサムサットを結ぶ古い街道沿いに、コンマゲネ王国の五大都市のひとつペルレがありました。",
+  '118': "メルシン県アイドゥンジュクの漁港のすぐそばにあるケレンデリスは、約2800年の歴史をもつ山岳キリキア屈指の港湾都市です。",
+  '120': "オスマニエの北約12km、ジェイハン川に近い小さな平野の端に、キリキア有数の信仰の中心地だったカスタバラ=ヒエラポリスがあります。",
+  '122': "アルスランテペはマラティヤ平野にそびえ、約30メートルの堆積層と7000年を超える居住の歴史を秘めています。",
+  '123': "ユーフラテス川の西岸にあるカルケミシュは、アナトリアとメソポタミアを結ぶ戦略的な渡河点に位置し、まずシリアにおけるヒッタイトの行政中心となり、のちに後期ヒッタイト王国の首都となりました。",
+  '124': "オスマニエ県カディルリ郡の森に覆われた丘は、アスランタシュ湖に突き出しています。",
+  '125': "ディヤルバクル県エルガニ郡、ヒラルの岩山のすぐ北にあるチャヨニュ・テペシは、ティグリス川上流域で数千年にわたり続いた新石器時代の集落です。",
+  '126': "アクサライの南東約25km、メレンディズ川のほとりにあるアシュクル・ホユクは、約1万年前に築かれたカッパドキア最古の村落遺跡として知られます。",
+  '127': "エスキシェヒル県ハン郡のヤズルカヤ村のすぐ西、フリギアの谷の南端にあるミダスの都には、フリギア人の最も重要な岩窟遺跡が残ります。",
+  '128': "エディルネの平らな平野にそびえるセリミエは、ミマール・シナンがセリム2世のために建てたモスクで、シナン自身の言葉によれば彼の最高傑作です。",
+  '129': "オデミシュの北東約10キロ、ボズダー山のふもとにあるビルギは、ビザンツ時代のピルギオンで、14世紀初めにアイドゥン侯国の最初の拠点となりました。",
+  '130': "ウズンデレ郡のチャムルヤマチ村にそびえるオシュク・ヴァンクは、10世紀後半にタオ＝クラルジェティのバグラティオニ家の公子たちが建てた洗礼者ヨハネ聖堂です。",
+  '131': "マルディンの東の岩山の斜面に建つデイルルザファランは、正式にはモル・ハナニョ修道院といい、今もシリア正教会の信徒が使っている現役の修道院です。",
+};
+const MEDENIYETLER_JA = {
+  'Yunan':'ギリシア','Roma':'ローマ','Bizans':'ビザンツ','Helenistik':'ヘレニズム',
+  'İyon':'イオニア','Pers':'ペルシア','Lidya':'リュディア','Hitit':'ヒッタイト',
+  'Neolitik':'新石器時代','Neolitik Öncesi':'先土器新石器時代','Tunç Çağı':'青銅器時代',
+  'Kalkolitik':'銅石器時代','Frig':'フリュギア','Urartu':'ウラルトゥ','Ermeni':'アルメニア',
+  'Selçuklu':'セルジューク','Osmanlı':'オスマン','Kommagene':'コンマゲネ',
+  'Sümer':'シュメール','Asur':'アッシリア','İslam':'イスラム','Dor':'ドーリス',
+  'Likya':'リュキア','Pisidya':'ピシディア','Pontus':'ポントス','Artuklu':'アルトゥク朝',
+  'Ahlatşahlar':'アフラトシャー朝','Trabzon İmparatorluğu':'トレビゾンド帝国','Hristiyan':'キリスト教',
+  'Karya':'カリア','Aiol':'アイオリス','Makedon':'マケドニア','Bitinya':'ビテュニア','Süryani':'シリア正教',
+  'Geç Hitit':'後期ヒッタイト','Gürcü':'ジョージア','Beylik':'君侯国',
+};
 // ─────────────────────────────────────────────────────────────────────────────
 
 function t(key) { return (TERCUMELER[aktifDil] || TERCUMELER.tr)[key] || key; }
+
+// ── ÇOK DİLLİ ARAYÜZ (13 Aralık 2026) ────────────────────────────────────────
+// Kodun içinde Türkçe yazılmış arayüz metinleri ekrana gelince burada çevrilir:
+// ARAYUZ sözlüğü [tr, en, de, ru, ja] satırlarından oluşur; aranan, metnin baştaki
+// ve sondaki işaretler (emoji, ←, →, ▼, ✦ …) atılmış hâlidir. Sayılı metinler
+// DESENLER'le çevrilir. Yeni bir Türkçe düğme/başlık eklersen buraya bir satır ekle.
+// Efsaneler, ünlüler, lezzetler, kişilik testi ve dönem penceresi şimdilik
+// yalnız Türkçe; diğer dillerde üstlerinde .yalniz-tr-not notu görünür.
+const ARAYUZ_SATIRLAR = [
+  // Üst kısım, süzgeçler, alt menü
+  ['Tarihin İzinde','In the Footsteps of History','Auf den Spuren der Geschichte','По следам истории','歴史の足跡をたどって'],
+  ['Harita','Map','Karte','Карта','地図'],
+  ['Dönem','Period','Epoche','Эпоха','時代'],
+  ['Zaman Çubuğu','Timeline','Zeitleiste','Шкала времени','タイムライン'],
+  ['Tümü','All','Alle','Все','すべて'],
+  ['Taş Devri','Stone Age','Steinzeit','Каменный век','石器時代'],
+  ['Tunç Çağı','Bronze Age','Bronzezeit','Бронзовый век','青銅器時代'],
+  ['Demir Çağı','Iron Age','Eisenzeit','Железный век','鉄器時代'],
+  ['Antik Çağ','Classical Antiquity','Antike','Античность','古典古代'],
+  ['Bizans','Byzantine','Byzanz','Византия','ビザンツ'],
+  ['Selçuklu','Seljuk','Seldschuken','Сельджуки','セルジューク'],
+  ['Osmanlı','Ottoman','Osmanen','Османы','オスマン'],
+  ['Ege','Aegean','Ägäis','Эгейский регион','エーゲ海地方'],
+  ['Marmara','Marmara','Marmara','Мраморноморский регион','マルマラ地方'],
+  ['Akdeniz','Mediterranean','Mittelmeer','Средиземноморье','地中海地方'],
+  ['İç Anadolu','Central Anatolia','Zentralanatolien','Центральная Анатолия','中央アナトリア'],
+  ['Güneydoğu','Southeast','Südosten','Юго-Восток','南東アナトリア'],
+  ['Karadeniz','Black Sea','Schwarzes Meer','Черноморье','黒海地方'],
+  ['Doğu','East','Osten','Восток','東アナトリア'],
+  ['Doğu Anadolu','Eastern Anatolia','Ostanatolien','Восточная Анатолия','東アナトリア'],
+  ['Kapadokya','Cappadocia','Kappadokien','Каппадокия','カッパドキア'],
+  ['Kişilik Testi','Personality Test','Persönlichkeitstest','Тест личности','性格診断'],
+  ['Tarihin Ruhu Sende','The Spirit of History in You','Der Geist der Geschichte in dir','Дух истории в тебе','あなたの中の歴史の魂'],
+  ['Hangi antik kişiliğin ruhunu taşıyorsun?','Which ancient figure\'s spirit do you carry?','Welche antike Persönlichkeit steckt in dir?','Чей античный дух живёт в тебе?','あなたに宿るのはどの古代の人物の魂？'],
+  ['Keşfet','Explore','Entdecken','Обзор','探す'],
+  ['Tur Planla','Plan a Tour','Tour planen','План поездки','旅のプラン'],
+  ['Favoriler','Favorites','Favoriten','Избранное','お気に入り'],
+  ['Favorilerim','My Favorites','Meine Favoriten','Моё избранное','お気に入り'],
+  ['İptal','Cancel','Abbrechen','Отмена','キャンセル'],
+  ['Ören yeri, şehir veya medeniyet ara...','Search sites, cities or civilizations...','Stätten, Städte oder Kulturen suchen...','Поиск мест, городов, цивилизаций...','遺跡・都市・文明を検索...'],
+  ['Çubuğu sürükleyerek o yılı seç','Drag the slider to pick a year','Ziehe den Regler, um ein Jahr zu wählen','Перетащите ползунок, чтобы выбрать год','スライダーを動かして年を選んでください'],
+  ['Yakınımdaki ören yerleri','Sites near me','Stätten in meiner Nähe','Места рядом со мной','近くの遺跡'],
+  ['Yakınımdaki Ören Yerleri','Sites Near Me','Stätten in meiner Nähe','Места рядом со мной','近くの遺跡'],
+  ['Bulunduğunuz şehri seçin','Choose your city','Wählen Sie Ihre Stadt','Выберите ваш город','現在いる都市を選んでください'],
+  ['Sonuç bulunamadı.','No results found.','Keine Ergebnisse.','Ничего не найдено.','見つかりませんでした。'],
+  ['Farklı bir terim dene.','Try a different term.','Versuche einen anderen Begriff.','Попробуйте другой запрос.','別の言葉で検索してください。'],
+  ['Sonuç yok.','No results.','Keine Ergebnisse.','Нет результатов.','結果なし。'],
+  ['Henüz favori eklemedin.','No favorites yet.','Noch keine Favoriten.','В избранном пока пусто.','まだお気に入りはありません。'],
+  ['Keşfet sekmesinde kalp ikonuna bas!','Tap the heart icon in the Explore tab!','Tippe im Tab „Entdecken“ auf das Herz!','Нажмите на сердечко во вкладке «Обзор»!','「探す」タブのハートをタップしてください！'],
+  ['Detayları Gör','See Details','Details ansehen','Подробнее','詳細を見る'],
+  ['Bu yer için koordinat bilgisi bulunamadı.','No coordinates are available for this site.','Für diesen Ort liegen keine Koordinaten vor.','Для этого места нет координат.','この場所の座標情報はありません。'],
+  ['Dönem penceresi hazırlanıyor…','Preparing the period window…','Epochenfenster wird vorbereitet…','Готовим окно эпохи…','時代の窓を準備しています…'],
+  ['DÖNEM PENCERESİ','PERIOD WINDOW','EPOCHENFENSTER','ОКНО ЭПОХИ','時代の窓'],
+  ['Görsel yapay zeka tarafından oluşturulmuştur','Image generated by AI','Bild mit KI erstellt','Изображение создано ИИ','画像はAIで生成されています'],
+  // Kişilik testi
+  ['Senin Tarihin Ruhu','Your Spirit of History','Dein Geist der Geschichte','Твой дух истории','あなたの歴史の魂'],
+  ['Ruhunun mekânı','Your soul\'s place','Der Ort deiner Seele','Место твоей души','あなたの魂の場所'],
+  ['Yeri Keşfet','Explore the Site','Ort entdecken','Открыть место','この場所を見る'],
+  ['Paylaş','Share','Teilen','Поделиться','シェア'],
+  ['Tekrar dene','Try again','Nochmal','Ещё раз','もう一度'],
+  ['Sonuç panoya kopyalandı!','Result copied to clipboard!','Ergebnis in die Zwischenablage kopiert!','Результат скопирован!','結果をコピーしました！'],
+  // Yer sayfası
+  ['Geri','Back','Zurück','Назад','戻る'],
+  ['UNESCO Dünya Mirası','UNESCO World Heritage','UNESCO-Welterbe','Всемирное наследие ЮНЕСКО','ユネスコ世界遺産'],
+  ['Kuruluş','Founded','Gegründet','Основан','創建'],
+  ['Son aktif','Last active','Zuletzt aktiv','Существовал до','最終期'],
+  ['Süre','Duration','Dauer','Продолжительность','期間'],
+  ['Medeniyetler','Civilizations','Zivilisationen','Цивилизации','文明'],
+  ['Hakkında','About','Über den Ort','Об объекте','概要'],
+  ['Ziyaret Bilgisi','Visit Info','Besucherinfo','Информация для посетителей','訪問情報'],
+  ['Giriş ücreti','Entrance fee','Eintritt','Входной билет','入場料'],
+  ['Çalışma saatleri','Opening hours','Öffnungszeiten','Часы работы','開館時間'],
+  ['Otopark','Parking','Parken','Парковка','駐車場'],
+  ['Mevcut','Available','Vorhanden','Есть','あり'],
+  ['Yok','None','Keine','Нет','なし'],
+  ['Haritada Göster','Show on Map','Auf der Karte zeigen','Показать на карте','地図で見る'],
+  ['Yol Tarifi','Directions','Route','Маршрут','行き方'],
+  ['Profesyonel Rehberle Gez','Tour with a Pro Guide','Mit einem Profi-Guide','С профессиональным гидом','プロのガイドと巡る'],
+  ['Yakında','Coming soon','Bald','Скоро','近日公開'],
+  ['Sesli Rehberi Dinle','Listen to Audio Guide','Audioguide hören','Слушать аудиогид','音声ガイドを聴く'],
+  ['Efsaneler & Destanlar','Legends & Epics','Legenden & Epen','Легенды и сказания','伝説と叙事詩'],
+  ['Efsaneyi Oku','Read the Legend','Legende lesen','Читать легенду','伝説を読む'],
+  ['Kapat','Close','Schließen','Закрыть','閉じる'],
+  ['Sinema Modu','Cinema Mode','Kinomodus','Режим кино','シネマモード'],
+  ['Bu Topraklarda Yaşayanlar','Who Lived Here','Wer hier lebte','Кто здесь жил','この地に生きた人々'],
+  ['Yerel Lezzetler','Local Flavors','Lokale Spezialitäten','Местная кухня','郷土料理'],
+  ['Bu Bölgenin Mutfağını Keşfet','Discover This Region\'s Cuisine','Die Küche der Region entdecken','Кухня этого региона','この地方の料理を知る'],
+  ['Hazırlanıyor...','Preparing...','Wird vorbereitet...','Готовим...','準備中...'],
+  ['Bağlantı hatası, tekrar deneyin.','Connection error, please try again.','Verbindungsfehler, bitte erneut versuchen.','Ошибка соединения, попробуйте ещё раз.','接続エラーです。もう一度お試しください。'],
+  ['Eserleri & Başarıları','Works & Achievements','Werke & Leistungen','Труды и достижения','業績と作品'],
+  ['Yorumlar & Puanlar','Reviews & Ratings','Bewertungen','Отзывы и оценки','レビューと評価'],
+  ['Henüz yorum yok.','No reviews yet.','Noch keine Bewertungen.','Отзывов пока нет.','まだレビューはありません。'],
+  ['Henüz yorum yok. İlk yorumu sen yap!','No reviews yet. Be the first!','Noch keine Bewertungen. Sei der Erste!','Отзывов пока нет. Будьте первым!','まだレビューはありません。最初のレビューを書きませんか？'],
+  ['Yorumlar yüklenemedi.','Could not load reviews.','Bewertungen konnten nicht geladen werden.','Не удалось загрузить отзывы.','レビューを読み込めませんでした。'],
+  ['Puan ver:','Rate:','Bewerten:','Оценка:','評価：'],
+  ['Adınız (örn: Ahmet)','Your name (e.g. John)','Ihr Name (z. B. Anna)','Ваше имя (напр. Иван)','お名前（例：太郎）'],
+  ['Şehriniz (örn: İzmir) — isteğe bağlı','Your city (optional)','Ihre Stadt (optional)','Ваш город (необязательно)','お住まいの都市（任意）'],
+  ['Ziyaret deneyiminizi paylaşın...','Share your visit experience...','Wie war Ihr Besuch?...','Поделитесь впечатлениями...','訪問の感想をお聞かせください...'],
+  ['Yorumu Gönder','Submit Review','Bewertung senden','Отправить отзыв','レビューを送信'],
+  ['Ziyaretçi Fotoğrafları','Visitor Photos','Besucherfotos','Фото посетителей','訪問者の写真'],
+  ['Henüz ziyaretçi fotoğrafı yok.','No visitor photos yet.','Noch keine Besucherfotos.','Фото посетителей пока нет.','まだ訪問者の写真はありません。'],
+  ['Henüz ziyaretçi fotoğrafı yok. İlk sen paylaş!','No visitor photos yet. Be the first to share!','Noch keine Besucherfotos. Teile als Erster!','Фото посетителей пока нет. Поделитесь первым!','まだ訪問者の写真はありません。最初に共有しませんか？'],
+  ['Sen de fotoğraf paylaş!','Share your photo too!','Teile auch dein Foto!','Поделитесь своим фото!','あなたの写真も共有しよう！'],
+  ['Fotoğraf seçmek için dokun','Tap to choose a photo','Tippen, um ein Foto zu wählen','Нажмите, чтобы выбрать фото','タップして写真を選択'],
+  ['Adınız (örn: Ayşe)','Your name (e.g. Anna)','Ihr Name (z. B. Anna)','Ваше имя (напр. Анна)','お名前（例：花子）'],
+  ['Bu fotoğrafı ben çektim; adımla Anatolia Guides\'ta yayımlanmasına izin veriyorum. Tanınabilir başka kişilerin yüzü yok.','I took this photo myself and allow Anatolia Guides to publish it with my name. It shows no other recognisable faces.','Ich habe dieses Foto selbst aufgenommen und erlaube Anatolia Guides, es mit meinem Namen zu veröffentlichen. Es zeigt keine anderen erkennbaren Gesichter.','Я сам(а) сделал(а) это фото и разрешаю Anatolia Guides опубликовать его с моим именем. На нём нет узнаваемых лиц других людей.','この写真は私が撮影したもので、私の名前とともに Anatolia Guides に掲載することを許可します。ほかの人の顔は写っていません。'],
+  ['Fotoğrafı Paylaş','Share Photo','Foto teilen','Поделиться фото','写真を共有'],
+  ['Daniel eşlik ediyor','Narrated by Daniel','Gesprochen von Daniel','Читает Даниэль','ナレーション：ダニエル'],
+  ['Ses yükleniyor...','Loading audio...','Audio wird geladen...','Загрузка аудио...','音声を読み込み中...'],
+  // Rehber
+  ['Rehberle Gez','Tour with a Guide','Mit Guide entdecken','Экскурсия с гидом','ガイドと巡る'],
+  ['Bu bölge için sertifikalı rehberler','Certified guides for this region','Zertifizierte Guides für diese Region','Сертифицированные гиды региона','この地域の公認ガイド'],
+  ['Rehberler','Guides','Guides','Гиды','ガイド'],
+  ['İletişim','Contact','Kontakt','Связаться','問い合わせ'],
+  ['Rehber Ol','Become a Guide','Guide werden','Стать гидом','ガイドになる'],
+  ['Yükleniyor...','Loading...','Wird geladen...','Загрузка...','読み込み中...'],
+  ['Bu bölge için henüz rehber bulunmuyor.','There are no guides for this region yet.','Für diese Region gibt es noch keine Guides.','Для этого региона гидов пока нет.','この地域にはまだガイドがいません。'],
+  ['İlk rehber siz olun! "Rehber Ol" sekmesine bakın.','Are you a guide? See the "Become a Guide" tab.','Sind Sie Guide? Siehe Tab „Guide werden“.','Вы гид? Загляните во вкладку «Стать гидом».','ガイドの方は「ガイドになる」タブをご覧ください。'],
+  ['En İyi Rehber','Top Guide','Top-Guide','Лучший гид','トップガイド'],
+  ['2. En İyi','2nd Best','Platz 2','2-е место','第2位'],
+  ['Öne Çıkan','Featured','Empfohlen','Рекомендуем','おすすめ'],
+  ['Yeni','New','Neu','Новый','新着'],
+  ['Uzman','Expert','Experte','Эксперт','専門'],
+  ['Bu yerin uzmanı','Expert on this site','Experte für diesen Ort','Эксперт по этому месту','この場所の専門家'],
+  ['Henüz puan yok','No ratings yet','Noch keine Bewertung','Пока без оценок','評価はまだありません'],
+  ['Bu Rehberle İletişime Geç','Contact This Guide','Diesen Guide kontaktieren','Связаться с гидом','このガイドに問い合わせる'],
+  ['Değerlendir','Rate','Bewerten','Оценить','評価する'],
+  ['Rehberler yüklenemedi.','Could not load guides.','Guides konnten nicht geladen werden.','Не удалось загрузить гидов.','ガイドを読み込めませんでした。'],
+  ['Türkçe','Turkish','Türkisch','Турецкий','トルコ語'],
+  ['İngilizce','English','Englisch','Английский','英語'],
+  ['Almanca','German','Deutsch','Немецкий','ドイツ語'],
+  ['Rusça','Russian','Russisch','Русский','ロシア語'],
+  ['Fransızca','French','Französisch','Французский','フランス語'],
+  ['İspanyolca','Spanish','Spanisch','Испанский','スペイン語'],
+  ['İtalyanca','Italian','Italienisch','Итальянский','イタリア語'],
+  ['Japonca','Japanese','Japanisch','Японский','日本語'],
+  ['Çince','Chinese','Chinesisch','Китайский','中国語'],
+  ['Korece','Korean','Koreanisch','Корейский','韓国語'],
+  ['Arapça','Arabic','Arabisch','Арабский','アラビア語'],
+  ['Felemenkçe','Dutch','Niederländisch','Нидерландский','オランダ語'],
+  ['Farsça','Persian','Persisch','Персидский','ペルシャ語'],
+  // İletişim talebi (FORMLAR_ACIK false iken gizli)
+  ['Adınız Soyadınız *','Full name *','Vor- und Nachname *','Имя и фамилия *','お名前 *'],
+  ['E-posta *','Email *','E-Mail *','Эл. почта *','メールアドレス *'],
+  ['Telefon','Phone','Telefon','Телефон','電話番号'],
+  ['Tur Tarihi *','Tour date *','Tourdatum *','Дата экскурсии *','ツアー日 *'],
+  ['Kişi Sayısı','Number of people','Personenzahl','Количество человек','人数'],
+  ['Tur Dili','Tour language','Toursprache','Язык экскурсии','ツアーの言語'],
+  ['Notlar','Notes','Notizen','Примечания','備考'],
+  ['Ahmet Yılmaz','John Smith','Max Mustermann','Иван Иванов','山田 太郎'],
+  ['ahmet@email.com','name@email.com','name@email.com','name@email.com','name@email.com'],
+  ['Özel istek veya bilgi...','Special requests or info...','Besondere Wünsche oder Hinweise...','Особые пожелания...','ご要望など...'],
+  ['Talebinizi iletebilmemiz için adınız, e-postanız ve telefonunuz yalnızca seçtiğiniz rehberle paylaşılır.','To forward your request, your name, email and phone are shared only with the guide you choose.','Damit wir Ihre Anfrage weiterleiten können, werden Name, E-Mail und Telefon nur mit dem gewählten Guide geteilt.','Чтобы передать запрос, ваше имя, e-mail и телефон сообщаются только выбранному гиду.','リクエストを届けるため、お名前・メール・電話番号は選んだガイドにのみ共有されます。'],
+  ['Gizlilik ve KVKK','Privacy','Datenschutz','Конфиденциальность','プライバシー'],
+  ['Anatolia Guides sizi ruhsatlı rehberlerle buluşturur; ücret almaz ve ödemeye aracılık etmez. Rehberlik hizmeti ve ücreti siz ile rehber arasında kararlaştırılır.','Anatolia Guides connects you with licensed guides; we charge no fee and do not handle payments. The service and its price are agreed between you and the guide.','Anatolia Guides bringt Sie mit lizenzierten Guides zusammen; wir erheben keine Gebühr und wickeln keine Zahlungen ab. Leistung und Preis vereinbaren Sie direkt mit dem Guide.','Anatolia Guides знакомит вас с лицензированными гидами; мы не берём плату и не участвуем в расчётах. Услуги и цену вы согласуете с гидом напрямую.','Anatolia Guides は公認ガイドとの橋渡しをするだけで、手数料はいただかず、支払いの仲介もしません。内容と料金はガイドと直接お決めください。'],
+  ['Talebi Gönder','Send Request','Anfrage senden','Отправить запрос','リクエストを送信'],
+  ['Talebiniz alındı!','Your request has been received!','Ihre Anfrage ist eingegangen!','Ваш запрос получен!','リクエストを受け付けました！'],
+  ['Rehbere iletilecek; rehber size e-postayla dönecek. Fiyat ve ödeme rehberle aranızda kararlaştırılır.','We will forward it to the guide, who will reply by email. Price and payment are agreed between you and the guide.','Wir leiten sie an den Guide weiter, der Ihnen per E-Mail antwortet. Preis und Zahlung vereinbaren Sie mit dem Guide.','Мы передадим его гиду, он ответит по e-mail. Цену и оплату вы согласуете с гидом.','ガイドに転送し、ガイドからメールで返信が届きます。料金と支払いはガイドと直接お決めください。'],
+  ['Gönderiliyor...','Sending...','Wird gesendet...','Отправка...','送信中...'],
+  ['Lütfen adınızı girin.','Please enter your name.','Bitte geben Sie Ihren Namen ein.','Пожалуйста, введите имя.','お名前を入力してください。'],
+  ['Lütfen adınızı girin','Please enter your name','Bitte geben Sie Ihren Namen ein','Пожалуйста, введите имя','お名前を入力してください'],
+  ['Lütfen e-posta adresinizi girin.','Please enter your email address.','Bitte geben Sie Ihre E-Mail-Adresse ein.','Пожалуйста, введите e-mail.','メールアドレスを入力してください。'],
+  ['Lütfen tur tarihini seçin.','Please choose a tour date.','Bitte wählen Sie ein Tourdatum.','Пожалуйста, выберите дату.','ツアー日を選んでください。'],
+  ['Talep gönderilemedi, tekrar deneyin.','Could not send the request, please try again.','Anfrage konnte nicht gesendet werden, bitte erneut versuchen.','Не удалось отправить запрос, попробуйте ещё раз.','送信できませんでした。もう一度お試しください。'],
+  ['Lütfen puan verin.','Please give a rating.','Bitte geben Sie eine Bewertung ab.','Пожалуйста, поставьте оценку.','評価を選んでください。'],
+  ['Lütfen puan seçin','Please choose a rating','Bitte wählen Sie eine Bewertung','Пожалуйста, выберите оценку','評価を選んでください'],
+  ['Lütfen yorum yazın.','Please write a review.','Bitte schreiben Sie eine Bewertung.','Пожалуйста, напишите отзыв.','レビューを書いてください。'],
+  ['Lütfen yorum yazın','Please write a review','Bitte schreiben Sie eine Bewertung','Пожалуйста, напишите отзыв','レビューを書いてください'],
+  ['Yorum gönderilemedi, tekrar deneyin.','Could not send the review, please try again.','Bewertung konnte nicht gesendet werden, bitte erneut versuchen.','Не удалось отправить отзыв, попробуйте ещё раз.','レビューを送信できませんでした。もう一度お試しください。'],
+  ['Gönderilemedi, tekrar deneyin.','Could not send, please try again.','Senden fehlgeschlagen, bitte erneut versuchen.','Не удалось отправить, попробуйте ещё раз.','送信できませんでした。もう一度お試しください。'],
+  ['Hata oluştu, tekrar deneyin.','Something went wrong, please try again.','Ein Fehler ist aufgetreten, bitte erneut versuchen.','Произошла ошибка, попробуйте ещё раз.','エラーが発生しました。もう一度お試しください。'],
+  ['Lütfen bir fotoğraf seçin.','Please choose a photo.','Bitte wählen Sie ein Foto.','Пожалуйста, выберите фото.','写真を選んでください。'],
+  ['Fotoğraf 10MB\'dan küçük olmalı.','The photo must be smaller than 10 MB.','Das Foto muss kleiner als 10 MB sein.','Фото должно быть меньше 10 МБ.','写真は10MB未満にしてください。'],
+  ['Fotoğraf yüklenemedi, tekrar deneyin.','Could not upload the photo, please try again.','Foto konnte nicht hochgeladen werden, bitte erneut versuchen.','Не удалось загрузить фото, попробуйте ещё раз.','写真をアップロードできませんでした。もう一度お試しください。'],
+  ['Lütfen fotoğrafın size ait olduğunu ve yayımlanmasına izin verdiğinizi onaylayın.','Please confirm that you took the photo and allow it to be published.','Bitte bestätigen Sie, dass das Foto von Ihnen stammt und veröffentlicht werden darf.','Подтвердите, что фото ваше и вы разрешаете его публикацию.','写真がご自身のもので、掲載に同意することを確認してください。'],
+  ['Teşekkürler! İncelendikten sonra yayınlanacak.','Thank you! It will be published after review.','Danke! Es wird nach Prüfung veröffentlicht.','Спасибо! Опубликуем после проверки.','ありがとうございます！確認後に公開されます。'],
+  // Rehber değerlendirme
+  ['Rehberi Değerlendir','Rate the Guide','Guide bewerten','Оценить гида','ガイドを評価'],
+  ['Yorum yazabilmek için talep numaranızı girin','Enter your request number to write a review','Geben Sie Ihre Anfragenummer ein, um zu bewerten','Введите номер заявки, чтобы оставить отзыв','レビューを書くにはリクエスト番号を入力してください'],
+  ['Talep numarası','Request number','Anfragenummer','Номер заявки','リクエスト番号'],
+  ['Doğrula','Verify','Prüfen','Проверить','確認'],
+  ['Doğrulanıyor...','Verifying...','Wird geprüft...','Проверка...','確認中...'],
+  ['Talebiniz rehbere iletildiğinde gelen e-postada yazar','You\'ll find it in the email sent when your request was forwarded to the guide','Steht in der E-Mail, die Sie bei Weiterleitung Ihrer Anfrage erhalten haben','Указан в письме, которое пришло, когда заявку передали гиду','リクエストがガイドに転送された際のメールに記載されています'],
+  ['Puanınız:','Your rating:','Ihre Bewertung:','Ваша оценка:','あなたの評価：'],
+  ['Adınız','Your name','Ihr Name','Ваше имя','お名前'],
+  ['Rehber hakkında düşüncelerinizi paylaşın...','Share your thoughts about the guide...','Wie war Ihr Guide?...','Поделитесь впечатлениями о гиде...','ガイドについての感想をお聞かせください...'],
+  ['Teşekkürler!','Thank you!','Danke!','Спасибо!','ありがとうございます！'],
+  ['Yorumunuz incelendikten sonra yayınlanacak.','Your review will be published after moderation.','Ihre Bewertung wird nach Prüfung veröffentlicht.','Отзыв будет опубликован после проверки.','レビューは確認後に公開されます。'],
+  ['Talep numaranızı girin','Enter your request number','Geben Sie Ihre Anfragenummer ein','Введите номер заявки','リクエスト番号を入力してください'],
+  ['Bu talep bulunamadı. Lütfen numarayı kontrol edin.','Request not found. Please check the number.','Anfrage nicht gefunden. Bitte prüfen Sie die Nummer.','Заявка не найдена. Проверьте номер.','リクエストが見つかりません。番号をご確認ください。'],
+  ['Bu değerlendirme linki geçersiz.','This review link is not valid.','Dieser Bewertungslink ist ungültig.','Эта ссылка для отзыва недействительна.','この評価リンクは無効です。'],
+  // Tur planı
+  ['Kaç gününüz var?','How many days do you have?','Wie viele Tage haben Sie?','Сколько у вас дней?','何日間ありますか？'],
+  ['1 hafta','1 week','1 Woche','1 неделя','1週間'],
+  ['2 hafta','2 weeks','2 Wochen','2 недели','2週間'],
+  ['Neredesiniz / nereden başlıyorsunuz?','Where are you / where do you start?','Wo sind Sie / wo starten Sie?','Где вы / откуда начинаете?','現在地・出発地は？'],
+  ['Neredesiniz?','Where are you?','Wo sind Sie?','Где вы?','現在地は？'],
+  ['örn: İzmir, Ankara, İstanbul...','e.g. Izmir, Ankara, Istanbul...','z. B. Izmir, Ankara, Istanbul...','напр.: Измир, Анкара, Стамбул...','例：イズミル、アンカラ、イスタンブール...'],
+  ['İlgi alanlarınız','Your interests','Ihre Interessen','Ваши интересы','興味のあるテーマ'],
+  ['Antik kentler','Ancient cities','Antike Städte','Античные города','古代都市'],
+  ['Bizans & Hristiyan','Byzantine & Christian','Byzantinisch & christlich','Византия и христианство','ビザンツとキリスト教'],
+  ['İslam mimarisi','Islamic architecture','Islamische Architektur','Исламская архитектура','イスラム建築'],
+  ['Prehistorik','Prehistoric','Prähistorisch','Доисторические','先史時代'],
+  ['Osmanlı tarihi','Ottoman history','Osmanische Geschichte','Османская история','オスマン史'],
+  ['Doğa & manzara','Nature & scenery','Natur & Landschaft','Природа и пейзажи','自然と景色'],
+  ['Sanat & heykel','Art & sculpture','Kunst & Skulptur','Искусство и скульптура','芸術と彫刻'],
+  ['Felsefe & bilim','Philosophy & science','Philosophie & Wissenschaft','Философия и наука','哲学と科学'],
+  ['Bölge tercihi','Region preference','Regionswunsch','Предпочтительный регион','希望の地域'],
+  ['Bütçe','Budget','Budget','Бюджет','予算'],
+  ['Ekonomik','Budget','Günstig','Эконом','エコノミー'],
+  ['Orta','Mid-range','Mittel','Средний','スタンダード'],
+  ['Konforlu','Comfort','Komfort','Комфорт','快適'],
+  ['Ekstra bilgi (isteğe bağlı)','Extra info (optional)','Weitere Infos (optional)','Доп. информация (необязательно)','その他（任意）'],
+  ['Ekstra bilgi','Extra info','Weitere Infos','Доп. информация','その他'],
+  ['örn: 2 çocuklu aile, fotoğrafçılık ilgim var...','e.g. family with 2 kids, into photography...','z. B. Familie mit 2 Kindern, Fotografie...','напр.: семья с 2 детьми, люблю фотографию...','例：子ども2人の家族、写真が好き...'],
+  ['Tur Planımı Oluştur','Create My Tour Plan','Meinen Tourplan erstellen','Составить мой план','プランを作成'],
+  ['Planınız hazırlanıyor...','Creating your plan...','Ihr Plan wird erstellt...','Составляем план...','プランを作成中...'],
+  ['Kişisel Tur Planınız','Your Personal Tour Plan','Ihr persönlicher Tourplan','Ваш личный план','あなただけの旅のプラン'],
+  ['PDF Olarak İndir & Paylaş','Download & Share as PDF','Als PDF laden & teilen','Скачать и поделиться (PDF)','PDFで保存・共有'],
+  // Ziyaret saatleri (YERLER.saatler içindeki cümleler)
+  ['Her zaman açık','Always open','Immer geöffnet','Открыто всегда','常時開放'],
+  ['08:00–19:00 (kışın 17:00), pazartesi kapalı','08:00–19:00 (winter 17:00), closed Mondays','08:00–19:00 (im Winter 17:00), montags geschlossen','08:00–19:00 (зимой до 17:00), пн — выходной','08:00〜19:00（冬季は17:00まで）、月曜休館'],
+  ['Pazartesi kapalı; saatleri gitmeden teyit edin','Closed Mondays; check hours before you go','Montags geschlossen; Zeiten vorher prüfen','Пн — выходной; уточняйте часы заранее','月曜休館。訪問前に時間をご確認ください'],
+  ['09:00–18:30 (kışın 08:00–16:30)','09:00–18:30 (winter 08:00–16:30)','09:00–18:30 (im Winter 08:00–16:30)','09:00–18:30 (зимой 08:00–16:30)','09:00〜18:30（冬季は08:00〜16:30）'],
+  ['Ziyaret koşulları belirsiz; Ergani\'de sorun','Visiting conditions unclear; ask locally in Ergani','Besuchsbedingungen unklar; in Ergani nachfragen','Условия посещения неясны; уточняйте в Эргани','見学条件は不明。エルガニで確認してください'],
+  ['Namaz vakitleri dışında; ibadet edenlere öncelik','Outside prayer times; worshippers have priority','Außerhalb der Gebetszeiten; Betende haben Vorrang','Вне времени молитв; приоритет у молящихся','礼拝時間外のみ。礼拝者が優先です'],
+  ['Kasaba her zaman açık; Çakırağa Konağı 08:30–19:00 (kışın 17:30), pazartesi kapalı','Town always open; Çakırağa Mansion 08:30–19:00 (winter 17:30), closed Mondays','Ort immer zugänglich; Çakırağa-Konak 08:30–19:00 (im Winter 17:30), montags geschlossen','Городок открыт всегда; особняк Чакырага 08:30–19:00 (зимой до 17:30), пн — выходной','町は常時見学可。チャクルアー邸は08:30〜19:00（冬季17:30まで）、月曜休館'],
+  ['Dışarıdan her zaman görülebilir; içi kapalı','Always visible from outside; interior closed','Von außen jederzeit sichtbar; innen geschlossen','Снаружи можно осмотреть всегда; внутрь не пускают','外観はいつでも見学可。内部は非公開'],
+  ['08:30–12:00 ve 13:00–17:00 (kışın 16:30)','08:30–12:00 and 13:00–17:00 (winter 16:30)','08:30–12:00 und 13:00–17:00 (im Winter 16:30)','08:30–12:00 и 13:00–17:00 (зимой до 16:30)','08:30〜12:00、13:00〜17:00（冬季は16:30まで）'],
+  ['Plan oluşturulamadı, tekrar deneyin.','Could not create the plan, please try again.','Plan konnte nicht erstellt werden, bitte erneut versuchen.','Не удалось составить план, попробуйте ещё раз.','プランを作成できませんでした。もう一度お試しください。'],
+];
+
+// "yalnız Türkçe" notu (efsane, ünlü, lezzet, test, dönem penceresi)
+const YALNIZ_TR_NOT = {
+  en: 'This section is currently available in Turkish only.',
+  de: 'Dieser Abschnitt ist derzeit nur auf Türkisch verfügbar.',
+  ru: 'Этот раздел пока доступен только на турецком языке.',
+  ja: 'このセクションは現在トルコ語のみです。',
+};
+
+const DIL_ADLARI = { tr: 'Türkçe', en: 'English', de: 'Deutsch', ru: 'Русский', ja: '日本語' };
+const DIL_BAYRAK = { tr: '🇹🇷', en: '🇬🇧', de: '🇩🇪', ru: '🇷🇺', ja: '🇯🇵' };
+const DIL_YEREL = { tr: 'tr-TR', en: 'en-GB', de: 'de-DE', ru: 'ru-RU', ja: 'ja-JP' };
+
+const ARAYUZ = new Map();
+const _dilIdx = { en: 1, de: 2, ru: 3, ja: 4 };
+const _norm = s => s.replace(/\s+/g, ' ').trim();
+ARAYUZ_SATIRLAR.forEach(r => ARAYUZ.set(_norm(r[0]), r));
+function arayuzSoz(tr) {
+  const r = ARAYUZ.get(_norm(tr));
+  return r ? r[_dilIdx[aktifDil]] : null;
+}
+
+// Rusça çoğul: 1 год, 2 года, 5 лет
+function _ruCogul(n, bir, iki, bes) {
+  const m10 = n % 10, m100 = n % 100;
+  if (m10 === 1 && m100 !== 11) return bir;
+  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return iki;
+  return bes;
+}
+function yilYaz(y, isaret) { // isaret: 'MÖ' | 'MS'
+  const n = Math.abs(y);
+  const mo = isaret === 'MÖ';
+  switch (aktifDil) {
+    case 'en': return mo ? `${n} BC` : `AD ${n}`;
+    case 'de': return mo ? `${n} v. Chr.` : `${n} n. Chr.`;
+    case 'ru': return mo ? `${n} до н. э.` : `${n} н. э.`;
+    case 'ja': return mo ? `紀元前${n}年` : `${n}年`;
+    default: return mo ? `M.Ö. ${n}` : `G.S. ${n}`;
+  }
+}
+const _YIL = '(M\\.Ö\\.|M\\.S\\.|G\\.S\\.)\\s?(\\d[\\d.]*)';
+const _isaret = s => s === 'M.Ö.' ? 'MÖ' : 'MS';
+const _sayi = s => parseInt(String(s).replace(/\./g, ''), 10);
+const DESENLER = [
+  [new RegExp('^' + _YIL + '$'), m => yilYaz(_sayi(m[2]), _isaret(m[1]))],
+  [new RegExp('^' + _YIL + '\\s*[–-]\\s*(\\d[\\d.]*)$'), m => {
+    const i = _isaret(m[1]); const a = yilYaz(_sayi(m[2]), i);
+    if (aktifDil === 'en') return i === 'MÖ' ? `${_sayi(m[2])}–${_sayi(m[3])} BC` : `AD ${_sayi(m[2])}–${_sayi(m[3])}`;
+    if (aktifDil === 'ja') return i === 'MÖ' ? `紀元前${_sayi(m[2])}〜${_sayi(m[3])}年` : `${_sayi(m[2])}〜${_sayi(m[3])}年`;
+    return a.replace(String(_sayi(m[2])), `${_sayi(m[2])}–${_sayi(m[3])}`);
+  }],
+  [new RegExp('^' + _YIL + '\\s*[–-]\\s*' + _YIL + '$'), m => `${yilYaz(_sayi(m[2]), _isaret(m[1]))} – ${yilYaz(_sayi(m[4]), _isaret(m[3]))}`],
+  [new RegExp('^(.+) · ' + _YIL + '$'), m => `${m[1]} · ${yilYaz(_sayi(m[3]), _isaret(m[2]))}`],
+  [/^(\d+) [öÖ]ren [yY]eri$/, m => { const n = +m[1]; return { en: `${n} sites`, de: `${n} Stätten`, ru: `${n} ${_ruCogul(n, 'место', 'места', 'мест')}`, ja: `${n}か所` }[aktifDil]; }],
+  [/^(\d+) ören yeri kaydedildi$/, m => ({ en: `${m[1]} saved`, de: `${m[1]} gespeichert`, ru: `Сохранено: ${m[1]}`, ja: `${m[1]}か所を保存` }[aktifDil])],
+  [/^(\d+) yıl$/, m => { const n = +m[1]; return { en: `${n} years`, de: `${n} Jahre`, ru: `${n} ${_ruCogul(n, 'год', 'года', 'лет')}`, ja: `${n}年間` }[aktifDil]; }],
+  [/^(\d+) gün$/, m => { const n = +m[1]; return { en: n === 1 ? '1 day' : `${n} days`, de: n === 1 ? '1 Tag' : `${n} Tage`, ru: `${n} ${_ruCogul(n, 'день', 'дня', 'дней')}`, ja: `${n}日` }[aktifDil]; }],
+  [/^(\d+) değerlendirme$/, m => ({ en: `${m[1]} reviews`, de: `${m[1]} Bewertungen`, ru: `Отзывов: ${m[1]}`, ja: `${m[1]}件のレビュー` }[aktifDil])],
+  [/^SORU (\d+) \/ (\d+)$/, m => ({ en: `QUESTION ${m[1]} / ${m[2]}`, de: `FRAGE ${m[1]} / ${m[2]}`, ru: `ВОПРОС ${m[1]} / ${m[2]}`, ja: `質問 ${m[1]} / ${m[2]}` }[aktifDil])],
+  [/^(.+) · (\d+)\+ yıl deneyim$/, m => ({ en: `${m[1]} · ${m[2]}+ yrs experience`, de: `${m[1]} · ${m[2]}+ J. Erfahrung`, ru: `${m[1]} · опыт ${m[2]}+ лет`, ja: `${m[1]} · 経験${m[2]}年以上` }[aktifDil])],
+  [/^₺(\d[\d.,]*)\/gün$/, m => ({ en: `₺${m[1]}/day`, de: `₺${m[1]}/Tag`, ru: `₺${m[1]}/день`, ja: `₺${m[1]}/日` }[aktifDil])],
+  [/^(.+) için sertifikalı rehberler$/, m => ({ en: `Certified guides for ${m[1]}`, de: `Zertifizierte Guides für ${m[1]}`, ru: `Сертифицированные гиды: ${m[1]}`, ja: `${m[1]}の公認ガイド` }[aktifDil])],
+  [/^(.+) — Değerlendir$/, m => `${m[1]} — ${arayuzSoz('Değerlendir')}`],
+  [/^(.+) Penceresi'ni aç$/, m => { const d = arayuzSoz(m[1]) || m[1]; return { en: `Open the ${d} window`, de: `Fenster „${d}“ öffnen`, ru: `Открыть окно: ${d}`, ja: `「${d}」の窓を開く` }[aktifDil]; }],
+];
+
+// Baştaki/sondaki işaretleri (emoji, ok, ✦ …) ayırıp çekirdeği çevirir.
+function metinCevir(ham) {
+  if (aktifDil === 'tr' || !ham) return null;
+  const s = _norm(ham);
+  if (!s || !/\p{L}/u.test(s)) return null;
+  const tam = arayuzSoz(s); if (tam) return tam;
+  for (const [re, f] of DESENLER) { const m = s.match(re); if (m) { const v = f(m); if (v) return v; } }
+  const p = s.match(/^([^\p{L}\p{N}"'«(]*)(.*?)([\s→↗↺▼▲…:]*)$/u);
+  if (p && (p[1] || p[3])) {
+    const ic = p[2];
+    let v = arayuzSoz(ic);
+    if (!v) for (const [re, f] of DESENLER) { const m = ic.match(re); if (m) { v = f(m); if (v) break; } }
+    if (v) return p[1] + v + p[3];
+  }
+  return null;
+}
+
+// Metin düğümlerinin Türkçe aslını saklar, dil değişince ondan çevirir.
+const _asil = new WeakMap(), _yazilan = new WeakMap();
+let _cevirmeMesgul = false;
+function _dugumCevir(n) {
+  const simdi = n.nodeValue;
+  if (_yazilan.get(n) !== simdi) _asil.set(n, simdi);   // kod yeni metin yazmış
+  const asil = _asil.get(n);
+  const v = metinCevir(asil);
+  const yeni = v ? asil.replace(asil.trim(), v) : asil;
+  if (yeni !== simdi) n.nodeValue = yeni;
+  _yazilan.set(n, yeni);
+}
+const _ATTR = ['placeholder', 'title', 'aria-label'];
+function _ogeCevir(el) {
+  for (const a of _ATTR) {
+    if (!el.hasAttribute(a)) continue;
+    const k = 'data-tr-' + a, simdi = el.getAttribute(a);
+    if (!el.hasAttribute(k) || el.getAttribute('data-tr-yaz-' + a) !== simdi) el.setAttribute(k, simdi);
+    const asil = el.getAttribute(k), v = metinCevir(asil) || asil;
+    if (v !== simdi) el.setAttribute(a, v);
+    el.setAttribute('data-tr-yaz-' + a, v);
+  }
+}
+function ceviriUygula(kok) {
+  if (!kok) return;
+  _cevirmeMesgul = true;
+  try {
+    if (kok.nodeType === 3) { _dugumCevir(kok); return; }
+    if (kok.nodeType !== 1 || kok.closest?.('script,style,.ceviri-yok')) return;
+    _ogeCevir(kok);
+    kok.querySelectorAll?.('[placeholder],[title],[aria-label]').forEach(_ogeCevir);
+    const w = document.createTreeWalker(kok, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.parentElement && !n.parentElement.closest('script,style,.ceviri-yok') ? 1 : 2
+    });
+    let n; while ((n = w.nextNode())) _dugumCevir(n);
+  } finally { _cevirmeMesgul = false; }
+}
+new MutationObserver(kayitlar => {
+  if (_cevirmeMesgul) return;
+  for (const k of kayitlar) {
+    if (k.type === 'characterData') ceviriUygula(k.target);
+    else if (k.type === 'attributes') { if (!_cevirmeMesgul) { _cevirmeMesgul = true; try { _ogeCevir(k.target); } finally { _cevirmeMesgul = false; } } }
+    else k.addedNodes.forEach(ceviriUygula);
+  }
+}).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: _ATTR });
+
+// Uyarı pencereleri de çevrilsin
+const _alertAsil = window.alert.bind(window);
+window.alert = m => _alertAsil(metinCevir(String(m)) || m);
+
+function yalnizTrNotlariYaz() {
+  document.querySelectorAll('.yalniz-tr-not').forEach(el => { el.textContent = YALNIZ_TR_NOT[aktifDil] || ''; });
+}
+
+function dilMenusuAc(e) {
+  if (e) e.stopPropagation();
+  let m = document.getElementById('dilMenu');
+  if (m) { m.remove(); return; }
+  m = document.createElement('div');
+  m.id = 'dilMenu'; m.className = 'dil-menu ceviri-yok';
+  m.innerHTML = DILLER.map(d => `<button class="${d === aktifDil ? 'aktif' : ''}" onclick="dilSec('${d}')"><span>${DIL_BAYRAK[d]}</span>${DIL_ADLARI[d]}</button>`).join('');
+  document.getElementById('dilBtn').after(m);
+  setTimeout(() => document.addEventListener('click', function kapat(ev) {
+    if (!m.contains(ev.target)) { m.remove(); document.removeEventListener('click', kapat); }
+  }), 0);
+}
+
+function dilSec(d) {
+  document.getElementById('dilMenu')?.remove();
+  if (!DILLER.includes(d)) return;
+  aktifDil = d;
+  try { localStorage.setItem('ag_lang', d); } catch (e) {}
+  dilUygula();
+}
+
+// Bütün ekranı aktif dile göre yeniden yazar (açılışta da çağrılır)
+function dilUygula() {
+  document.documentElement.lang = aktifDil;
+  const b = document.getElementById('dilBtn');
+  if (b) { b.textContent = DIL_BAYRAK[aktifDil]; b.title = DIL_ADLARI[aktifDil]; }
+  try { arayuzGuncelle(); } catch (e) { console.warn('arayuzGuncelle', e); }
+  kartlarGoster();
+  if (aktifSekme === 'favori') favoriEkraniGoster();
+  const det = document.getElementById('detayEkrani');
+  if (det?.classList.contains('acik') && window._aktifDetayYer) {
+    const st = det.querySelector('.detay-icerik, .ekran-icerik') || det;
+    const y = st.scrollTop; detayAc(window._aktifDetayYer.id); st.scrollTop = y;
+  }
+  kapaliNotlariYaz();
+  yalnizTrNotlariYaz();
+  ceviriUygula(document.body);
+}
+
 
 function yerIsim(y) {
   if (aktifDil==='en' && ISIMLER_EN[y.id]) return ISIMLER_EN[y.id];
   if (aktifDil==='de' && ISIMLER_DE[y.id]) return ISIMLER_DE[y.id];
   if (aktifDil==='ru' && ISIMLER_RU[y.id]) return ISIMLER_RU[y.id];
+  if (aktifDil==='ja') return ISIMLER_JA[y.id] || ISIMLER_EN[y.id] || y.isim;
   return y.isim;
 }
 function yerAciklama(y) {
   if (aktifDil==='en' && ACIKLAMALAR_EN[y.id]) return ACIKLAMALAR_EN[y.id];
   if (aktifDil==='de' && ACIKLAMALAR_DE[y.id]) return ACIKLAMALAR_DE[y.id];
   if (aktifDil==='ru' && ACIKLAMALAR_RU[y.id]) return ACIKLAMALAR_RU[y.id];
+  if (aktifDil==='ja') return ACIKLAMALAR_JA[y.id] || ACIKLAMALAR_EN[y.id] || y.aciklama;
   return y.aciklama;
 }
 function medEnCevir(m) {
   if (aktifDil==='en') return MEDENIYETLER_EN[m] || m;
   if (aktifDil==='de') return MEDENIYETLER_DE[m] || m;
   if (aktifDil==='ru') return MEDENIYETLER_RU[m] || m;
+  if (aktifDil==='ja') return MEDENIYETLER_JA[m] || m;
   return m;
 }
 
-function dilDegistir() {
-  const sirala = ['tr','en','de','ru'];
-  const simdiki = sirala.indexOf(aktifDil);
-  aktifDil = sirala[(simdiki + 1) % sirala.length];
-  const bayraklar = { tr:'🇹🇷', en:'🇬🇧', de:'🇩🇪', ru:'🇷🇺' };
-  const sonraki = sirala[(sirala.indexOf(aktifDil) + 1) % sirala.length];
-  document.getElementById('dilBtn').textContent = bayraklar[sonraki];
-  arayuzGuncelle();
-  kartlarGoster();
-  kapaliNotlariYaz();
-  if (aktifSekme === 'favori') favoriEkraniGoster();
-}
+function dilDegistir(e) { dilMenusuAc(e); }
 
 function arayuzGuncelle() {
   // Header
@@ -3129,7 +3874,7 @@ function galeriListesi(y) {
 }
 // ────────────────────────────────────────────────────────────────────────────
 
-const yilGoster = y => y < 0 ? `M.Ö. ${Math.abs(y)}` : `G.S. ${y}`;
+const yilGoster = y => y < 0 ? yilYaz(y, 'MÖ') : yilYaz(y, 'MS');
 
 function favoriToggle(id, e) {
   e.stopPropagation();
@@ -3223,7 +3968,7 @@ function getFiltreli() {
   if (aktifBolge) liste = liste.filter(y => y.bolge===aktifBolge);
   if (aramaSorgusu.trim()) {
     const k = aramaSorgusu.toLowerCase().trim();
-    liste = liste.filter(y => [y.isim,y.sehir,...y.medeniyetler,y.aciklama].some(a=>a?.toLowerCase().includes(k)));
+    liste = liste.filter(y => [y.isim,yerIsim(y),y.sehir,...y.medeniyetler,...y.medeniyetler.map(medEnCevir),y.aciklama,yerAciklama(y)].some(a=>a?.toLowerCase().includes(k)));
   }
   return liste;
 }
@@ -3355,7 +4100,8 @@ async function donemPortresiAc(donemId) {
   img.onload = () => { if (_portreAktif !== donemId) return; gorsel.src = imgUrl; requestAnimationFrame(() => gorsel.classList.add('yuklendi')); document.getElementById('portreGorselNot').style.display = 'block'; };
   img.src = imgUrl;
 
-  if (_portreOnbellek[donemId]) {
+  const _pk = donemId + ':' + aktifDil;
+  if (_portreOnbellek[_pk]) {
     _portreOnbellegiGoster(donemId, meta);
     return;
   }
@@ -3364,11 +4110,11 @@ async function donemPortresiAc(donemId) {
     const res = await fetch('https://vdtfjxyktzbuyyvwbufl.supabase.co/functions/v1/tur-planlayici', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${SUPABASE_KEY}`, 'apikey': SUPABASE_KEY },
-      body: JSON.stringify({ prompt: meta.aiPrompt })
+      body: JSON.stringify({ prompt: meta.aiPrompt + (aktifDil === 'tr' ? '' : `\n\nYanıtını yalnızca ${DIL_ADLARI[aktifDil]} dilinde yaz.`) })
     });
     const data = await res.json();
     const metin = res.ok && (data.plan || data.response || data.result);
-    if (metin) _portreOnbellek[donemId] = metin;
+    if (metin) _portreOnbellek[_pk] = metin;
   } catch(e) {}
   if (_portreAktif !== donemId) return;
   _portreOnbellegiGoster(donemId, meta);
@@ -3378,10 +4124,10 @@ function _portreOnbellegiGoster(donemId, meta) {
   document.getElementById('portreYuklenme').style.display = 'none';
   const metinEl = document.getElementById('portreMetin');
   // Yanıt alınamazsa önbelleğe yazılmaz; dönem yeniden açılınca tekrar denenir
-  metinEl.textContent = _portreOnbellek[donemId] || `${meta.isim} dönemi, Anadolu'nun en önemli çağlarından biridir. Bu dönemde Anadolu, büyük uygarlıklara ev sahipliği yapmış ve insanlık tarihine derin izler bırakmıştır.`;
+  metinEl.textContent = _portreOnbellek[donemId + ':' + aktifDil] || `${meta.isim} dönemi, Anadolu'nun en önemli çağlarından biridir. Bu dönemde Anadolu, büyük uygarlıklara ev sahipliği yapmış ve insanlık tarihine derin izler bırakmıştır.`;
   metinEl.style.display = 'block';
   const chipler = document.getElementById('portreChipler');
-  chipler.innerHTML = meta.medeniyetler.map(m => `<span class="portre-chip">${m}</span>`).join('');
+  chipler.innerHTML = meta.medeniyetler.map(m => `<span class="portre-chip">${medEnCevir(m)}</span>`).join('');
   chipler.style.display = 'flex';
 }
 
@@ -3619,7 +4365,7 @@ function haritaAc(odakId) {
       const m = L.marker(krd, { icon: markerIcon(y) })
         .addTo(leafletHarita)
         .bindPopup(`
-          <div class="popup-isim">${y.emoji} ${y.isim}</div>
+          <div class="popup-isim">${y.emoji} ${yerIsim(y)}</div>
           <div class="popup-sehir">${y.sehir} · ${yilGoster(y.baslangic)}</div>
           <button class="popup-btn" onclick="detayAc('${y.id}');haritaKapat()">Detayları Gör →</button>
         `, { maxWidth: 200 });
@@ -3642,7 +4388,7 @@ function haritaAc(odakId) {
     document.getElementById('pinListesiIcerik').innerHTML = liste.map(y => `
       <div class="pin-row" onclick="detayAc('${y.id}');haritaKapat()">
         <div class="pin-dot" style="background:${y.renk}"></div>
-        <div style="flex:1"><div class="pin-isim">${y.isim}</div><div class="pin-sehir">${y.sehir} · ${yilGoster(y.baslangic)}</div></div>
+        <div style="flex:1"><div class="pin-isim">${yerIsim(y)}</div><div class="pin-sehir">${y.sehir} · ${yilGoster(y.baslangic)}</div></div>
         <div style="font-size:16px;color:#9B9B97">→</div>
       </div>`).join('');
   }, 100);
@@ -4493,7 +5239,7 @@ async function lezzetAiSor() {
   cevapEl.style.display = 'none';
   const yer = YERLER.find(y => y.id === aktifOrenYeriId);
   const yerIsmi = yer ? yerIsim(yer) : '';
-  const dilAdi = { tr: 'Türkçe', en: 'English', de: 'Deutsch', ru: 'на русском' }[aktifDil] || 'Türkçe';
+  const dilAdi = { tr: 'Türkçe', en: 'English', de: 'Deutsch', ru: 'на русском', ja: '日本語' }[aktifDil] || 'Türkçe';
   const prompt = `Sen bir gastronomi uzmanısın. ${data.baslik} hakkında ${yerIsmi} yakınında yemek yemek isteyen bir turist için kısa ve ilgi çekici bir rehber yaz. Yanıtını ${dilAdi} dilinde ver.
 
 Şunları anlat:
@@ -5278,7 +6024,7 @@ async function yorumlariYukle(orenYeriId) {
       </div>`;
     } else { ozet.innerHTML = ''; }
     const liste = document.getElementById('yorumListesi');
-    if (!yorumlar.length) { liste.innerHTML = '<div class="yorum-bos">Henüz yorum yok. İlk yorumu sen yap!</div>'; return; }
+    if (!yorumlar.length) { liste.innerHTML = `<div class="yorum-bos">${FORMLAR_ACIK ? 'Henüz yorum yok. İlk yorumu sen yap!' : 'Henüz yorum yok.'}</div>`; return; }
     liste.innerHTML = yorumlar.map(y => {
       const tarih = new Date(y.olusturma_tarihi).toLocaleDateString('tr-TR');
       const isimGoster = y.sehir ? `${y.kullanici_adi}, ${y.sehir}` : y.kullanici_adi;
@@ -5408,7 +6154,7 @@ async function kullFotolariYukle(orenYeriId) {
       headers: { 'apikey': SUPABASE_KEY, 'Authorization': `Bearer ${SUPABASE_KEY}` }
     });
     const fotolar = await res.json();
-    if (!fotolar.length) { grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:12px;font-size:13px;color:#9B9B97;font-style:italic">Henüz ziyaretçi fotoğrafı yok. İlk sen paylaş!</div>'; return; }
+    if (!fotolar.length) { grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:12px;font-size:13px;color:#9B9B97;font-style:italic">' + (FORMLAR_ACIK ? 'Henüz ziyaretçi fotoğrafı yok. İlk sen paylaş!' : 'Henüz ziyaretçi fotoğrafı yok.') + '</div>'; return; }
     grid.innerHTML = fotolar.map(f => `
       <div class="kullanici-foto-item" onclick="kullFotoAc('${encodeURI(f.foto_url)}')">
         <img src="${encodeURI(f.foto_url)}" alt="${htmlKac(f.kullanici_adi)}" loading="lazy">
@@ -5468,7 +6214,7 @@ async function turPlaniOlustur() {
   document.getElementById('planSonuc').style.display = 'none';
 
   // Dile göre prompt dili
-  const dilAdi = { tr: 'Türkçe', en: 'English', de: 'Deutsch', ru: 'на русском языке' }[aktifDil] || 'Türkçe';
+  const dilAdi = { tr: 'Türkçe', en: 'English', de: 'Deutsch', ru: 'на русском языке', ja: '日本語' }[aktifDil] || 'Türkçe';
 
   const prompt = `Sen Türkiye'nin tarihi ören yerleri konusunda uzman bir tur rehberisin. Aşağıdaki bilgilere göre kişiselleştirilmiş bir tur planı oluştur. Yanıtını ${dilAdi} dilinde ver.
 
@@ -6159,12 +6905,12 @@ async function quizPaylasVeyaKopyala() {
 kartlarGoster();
 tokenKontrol();
 // Web sitesinden gelen bağlantılar: ?yer=<id> yerin sayfasını, ?rehber=<id|1> rehber listesini açar
-kapaliNotlariYaz();
+dilUygula();
 (function derinBaglanti() {
   const p = new URLSearchParams(window.location.search);
   const yer = p.get('yer'), rehber = p.get('rehber'), basvuru = p.get('basvuru');
   if (basvuru !== null) {
-    setTimeout(() => { rehberModalAc(); rehberTabSec('basvuru', [...document.querySelectorAll('.rehber-tab')].find(t => t.textContent.includes('Rehber Ol'))); }, 300);
+    setTimeout(() => { rehberModalAc(); rehberTabSec('basvuru', document.querySelectorAll('.rehber-tab')[2]); }, 300);
     return;
   }
   if (!yer && rehber === null) return;
@@ -6318,7 +7064,7 @@ function sesliRehberKapat() {
 
 function srSesYukle() {
   if (!srAktifYer) return;
-  const url = SESLI_REHBER_URLS[srAktifYer.audioGuideSlug]?.[aktifDil];
+  const url = SESLI_REHBER_URLS[srAktifYer.audioGuideSlug]?.[aktifDil] || SESLI_REHBER_URLS[srAktifYer.audioGuideSlug]?.en;
   const hataEl = document.getElementById('srHata');
   const yukEl = document.getElementById('srYukleniyor');
 
@@ -6613,7 +7359,7 @@ function filmOynatBaslat() {
 
   const oynatEkran = document.getElementById('filmOynat');
   const yerIsim = filmAktifYer ? (filmAktifYer.isim || 'ANADOLU').toUpperCase() : 'ANADOLU';
-  const tarih = new Date().toLocaleDateString(aktifDil === 'tr' ? 'tr-TR' : aktifDil === 'de' ? 'de-DE' : aktifDil === 'ru' ? 'ru-RU' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  const tarih = new Date().toLocaleDateString(DIL_YEREL[aktifDil] || 'en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 
   // Çıkış butonu + watermark'ı koru
   oynatEkran.innerHTML = `
