@@ -1157,11 +1157,74 @@
   .quiz-sonuc-btn.ana { background: var(--gold); color: var(--obsidian); }
   .quiz-sonuc-btn.ikincil { background: rgba(255,255,255,0.06); color: var(--gold); border: 1px solid rgba(201,169,106,0.3); }
 
+
+  /* ── AÇILIŞ EKRANI + İLK AÇILIŞ TANITIMI (14 Aralık 2026, Kalker teması) ── */
+  #acilis { position: absolute; inset: 0; z-index: 9000; color: #2B2722; font-family: var(--font-sans);
+    background: radial-gradient(ellipse at 50% 40%, #FFFDF8 0%, #F5EEDF 55%, #E9DFCB 100%); transition: opacity .45s ease; }
+  #acilis::before { content: ""; position: absolute; inset: 0; background: url('/assets/acilis-desen.svg') 0 0 / 430px; pointer-events: none; }
+  #acilis.kapaniyor { opacity: 0; pointer-events: none; }
+  .ac-splash { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: opacity .4s ease; }
+  .ac-splash.gizli { opacity: 0; pointer-events: none; }
+  .ac-halka { position: absolute; left: 50%; top: 50%; width: 240px; height: 240px; margin: -180px 0 0 -120px; border-radius: 50%; border: 1px solid rgba(168,128,63,.33); }
+  .ac-halka.b { width: 320px; height: 320px; margin: -220px 0 0 -160px; border-color: rgba(168,128,63,.16); }
+  .ac-marka { position: relative; text-align: center; animation: acBelir .7s ease both; }
+  .ac-marka svg { width: 92px; height: 86px; }
+  .ac-ad { font-family: var(--font-display); font-size: 30px; letter-spacing: 9px; margin-top: 26px; line-height: 1.25; padding-left: 9px; }
+  .ac-slog { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; color: #87652C; font-size: 21px; margin-top: 10px; }
+  .ac-yil { position: absolute; bottom: 58px; left: 0; right: 0; text-align: center; font-family: var(--font-display); font-size: 11px; letter-spacing: 5px; color: #87652C; opacity: .7; }
+  @keyframes acBelir { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .ac-tanitim { position: absolute; inset: 0; display: none; }
+  #acilis.tanitim .ac-tanitim { display: block; }
+  .ac-atla { position: absolute; top: max(18px, env(safe-area-inset-top)); right: 14px; z-index: 2; background: none; border: 0; color: #2B2722; opacity: .62; font-size: 14px; font-weight: 600; padding: 10px 12px; cursor: pointer; }
+  .ac-sahne { position: absolute; top: 44px; left: 0; right: 0; bottom: var(--ac-alt, 330px); display: flex; align-items: center; justify-content: center; }
+  .ac-alt { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; box-shadow: 0 -10px 30px rgba(0,0,0,.06); border-radius: 30px 30px 0 0; padding: 30px 26px calc(28px + env(safe-area-inset-bottom)); }
+  .ac-alt h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 31px; line-height: 1.08; margin: 0 0 12px; color: #2B2722; }
+  .ac-alt p { font-size: 15px; line-height: 1.55; color: #57524A; margin: 0 0 16px; }
+  .ac-nok { display: flex; gap: 7px; margin: 6px 0 20px; }
+  .ac-nok i { width: 7px; height: 7px; border-radius: 99px; background: #D8CDB8; transition: width .25s; }
+  .ac-nok i.a { width: 22px; background: #87652C; }
+  .ac-btn { display: block; width: 100%; text-align: center; background: #87652C; color: #fff; border: 0; border-radius: 16px; padding: 17px; font-weight: 700; font-size: 15.5px; letter-spacing: .3px; cursor: pointer; font-family: var(--font-sans); }
+  .ac-btn:active { transform: scale(.985); }
+  .ac-btn2 { display: block; width: 100%; text-align: center; background: none; border: 0; color: #87652C; font-weight: 600; font-size: 14.5px; padding: 14px 0 0; cursor: pointer; font-family: var(--font-sans); }
+  .ac-diller { display: flex; gap: 6px; margin: 0 0 18px; flex-wrap: wrap; }
+  .ac-diller button { border: 1px solid #D8CDB8; background: #fff; border-radius: 99px; padding: 8px 11px; font-size: 13px; font-weight: 600; color: #57524A; cursor: pointer; font-family: var(--font-sans); }
+  .ac-diller button.s { background: #87652C; border-color: #87652C; color: #fff; }
+  .ac-not { font-size: 12.5px; color: #8E887E; margin: -6px 0 16px; }
+  .ac-daire { width: 210px; height: 210px; border-radius: 50%; border: 1px solid rgba(168,128,63,.4); display: flex; align-items: center; justify-content: center; position: relative; background: rgba(255,255,255,.55); }
+  .ac-daire::after { content: ""; position: absolute; inset: 24px; border-radius: 50%; border: 1px dashed rgba(168,128,63,.27); }
+  .ac-sayi { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 78px; line-height: 1; text-align: center; }
+  .ac-sayi small { display: block; font-family: var(--font-display); font-size: 12px; letter-spacing: 5px; color: #87652C; margin-top: 8px; }
+  .ac-harita { position: relative; width: 300px; height: 230px; }
+  .ac-pin { position: absolute; width: 20px; height: 20px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #87652C; border: 2px solid #fff; box-shadow: 0 3px 8px rgba(0,0,0,.2); }
+  .ac-ben { position: absolute; left: 141px; top: 106px; width: 18px; height: 18px; border-radius: 50%; background: #2F6FDB; border: 3px solid #fff; box-shadow: 0 0 0 14px rgba(47,111,219,.2), 0 0 0 40px rgba(47,111,219,.08); }
+  .ac-uc { display: flex; gap: 14px; }
+  .ac-kutu { width: 94px; height: 116px; border: 1px solid rgba(168,128,63,.33); border-radius: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; font-size: 12px; font-weight: 600; text-align: center; padding: 0 4px; background: rgba(255,255,255,.75); box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+  .ac-kutu svg { width: 36px; height: 36px; fill: none; stroke: #87652C; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+  .ac-icerik { animation: acBelir .35s ease both; }
+  html:lang(ja) .ac-alt h2 { font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-size: 25px; line-height: 1.35; }
+  html:lang(ja) .ac-sayi small, html:lang(ru) .ac-sayi small { font-family: var(--font-sans); letter-spacing: 3px; font-weight: 600; }
+  @media (max-height: 700px) { .ac-alt { padding-top: 24px; } .ac-alt h2 { font-size: 26px; } .ac-alt p { font-size: 14px; margin-bottom: 12px; } .ac-nok { margin-bottom: 14px; }
+    .ac-daire { width: 150px; height: 150px; } .ac-daire::after { inset: 16px; } .ac-sayi { font-size: 54px; } .ac-harita { transform: scale(.7); } .ac-uc { transform: scale(.85); } }
+  @media (prefers-reduced-motion: reduce) { #acilis, .ac-splash, .ac-marka, .ac-icerik { transition: none; animation: none; } }
 </style>
   <script src="/assets/kaynak.js" data-kaynak="uygulama"></script>
 </head>
 <body>
 <div class="phone">
+
+  <!-- Açılış ekranı (her açılışta ~1 sn) + ilk açılışta 3 adımlı tanıtım. Mantık: acilisBaslat() -->
+  <div id="acilis" class="ceviri-yok" role="dialog" aria-label="Anatolia Guides">
+    <div class="ac-splash" id="acSplash">
+      <div class="ac-halka"></div><div class="ac-halka b"></div>
+      <div class="ac-marka">
+        <svg viewBox="8 12 104 98" aria-hidden="true"><g fill="none" stroke="#87652C" stroke-linecap="round" stroke-linejoin="round"><path d="M24 106 V78 C24 52 40 30 60 17 C80 30 96 52 96 78 V106" stroke-width="7"/><path d="M38 106 V81 C38 62 48 48 60 39 C72 48 82 62 82 81 V106" stroke-width="2.6"/><path d="M12 74 H108" stroke-width="2.6"/><path d="M12 106 H108" stroke-width="2.6"/></g></svg>
+        <div class="ac-ad">ANATOLIA<br>GUIDES</div>
+        <div class="ac-slog" id="acSlog"></div>
+      </div>
+      <div class="ac-yil">GÖBEKLİTEPE · ANİ</div>
+    </div>
+    <div class="ac-tanitim" id="acTanitim"></div>
+  </div>
 
   <div class="header">
     <div class="header-normal" id="headerNormal">
@@ -8452,6 +8515,139 @@ const origFilmiYapAc = typeof filmiYapAc === 'function' ? filmiYapAc : null;
   <button class="film-cikis" onclick="filmOynatKapat()">✕</button>
 </div>
 <audio id="filmMuzik" loop preload="auto" crossorigin="anonymous" src="https://res.cloudinary.com/dsnmabr1p/video/upload/v1776507051/lexin_music-ancient-world-118017_2_g1mibh.mp3"></audio>
+
+
+<script>
+// ── AÇILIŞ EKRANI + İLK AÇILIŞ TANITIMI (14 Aralık 2026) ─────────────────────
+// Her açılışta ~1 sn marka ekranı; ilk açılışta (localStorage ag_tanitim yoksa) 3 adım:
+// dil seçimi, konum izninin nedeni, uygulamanın neler yaptığı. "Atla" ile geçilir.
+// Derin bağlantıyla (?yer=, ?rehber=, ?basvuru=, ?degerlendirme=) gelende tanıtım gösterilmez.
+// Konum yalnız tarayıcıda kullanılır, hiçbir yere gönderilmez.
+const ACILIS_YAZI = {
+  tr: { slog:'12.000 yıllık bir yolculuk', atla:'Atla', devam:'Devam',
+    b1:'Anadolu’nun 12.000 yılı cebinde', m1:'Göbeklitepe’den Ani’ye 128 ören yeri: tarihçe, efsaneler, ziyaret bilgileri. Dilini seç:', oren:'ÖREN YERİ',
+    b2:'Yakınındaki yerleri keşfet', m2:'Harita seni ve çevrendeki ören yerlerini gösterir; en yakını en üstte, kaç km uzakta olduğuyla.',
+    n2:'🔒 Konumun yalnız telefonunda kullanılır, hiçbir yere gönderilmez.', izin:'Konumuma izin ver', sonra:'Şimdi değil',
+    b3:'Efsaneler, rotalar ve daha fazlası', m3:'Efsaneleri Sinema Modu’nda izle, gezini gün gün planla, beğendiğin yerleri kaydet.',
+    k1:'Efsaneler', k2:'Gezi planı', k3:'Favoriler', basla:'Keşfetmeye başla' },
+  en: { slog:'A journey of 12,000 years', atla:'Skip', devam:'Continue',
+    b1:'12,000 years of Anatolia in your pocket', m1:'128 ancient sites from Göbeklitepe to Ani: history, legends and visitor information. Choose your language:', oren:'ANCIENT SITES',
+    b2:'Discover the sites near you', m2:'The map shows you and the ancient sites around you, nearest first, with the distance in km.',
+    n2:'🔒 Your location is used only on your phone and is never sent anywhere.', izin:'Allow my location', sonra:'Not now',
+    b3:'Legends, routes and more', m3:'Watch legends in Cinema Mode, plan your trip day by day and save the places you love.',
+    k1:'Legends', k2:'Trip plan', k3:'Favourites', basla:'Start exploring' },
+  de: { slog:'Eine Reise durch 12.000 Jahre', atla:'Überspringen', devam:'Weiter',
+    b1:'12.000 Jahre Anatolien in der Tasche', m1:'128 antike Stätten von Göbeklitepe bis Ani: Geschichte, Legenden und Besucherinfos. Wähle deine Sprache:', oren:'ANTIKE STÄTTEN',
+    b2:'Entdecke Orte in deiner Nähe', m2:'Die Karte zeigt dich und die antiken Stätten um dich herum, die nächste zuerst, mit Entfernung in km.',
+    n2:'🔒 Dein Standort wird nur auf deinem Telefon verwendet und nirgendwohin gesendet.', izin:'Standort erlauben', sonra:'Jetzt nicht',
+    b3:'Legenden, Routen und mehr', m3:'Erlebe Legenden im Kinomodus, plane deine Reise Tag für Tag und speichere deine Lieblingsorte.',
+    k1:'Legenden', k2:'Reiseplan', k3:'Favoriten', basla:'Los geht’s' },
+  ru: { slog:'Путешествие длиной в 12 000 лет', atla:'Пропустить', devam:'Далее',
+    b1:'12 000 лет Анатолии в вашем кармане', m1:'128 древних мест от Гёбекли-Тепе до Ани: история, легенды, информация для посетителей. Выберите язык:', oren:'ДРЕВНИХ МЕСТ',
+    b2:'Откройте места рядом с вами', m2:'Карта покажет вас и древние места вокруг: ближайшие сверху, с расстоянием в км.',
+    n2:'🔒 Ваше местоположение используется только на телефоне и никуда не отправляется.', izin:'Разрешить геолокацию', sonra:'Не сейчас',
+    b3:'Легенды, маршруты и многое другое', m3:'Смотрите легенды в режиме кино, планируйте поездку по дням и сохраняйте любимые места.',
+    k1:'Легенды', k2:'План поездки', k3:'Избранное', basla:'Начать' },
+  ja: { slog:'1万2000年の旅', atla:'スキップ', devam:'次へ',
+    b1:'アナトリアの1万2000年を、ポケットに', m1:'ギョベクリ・テペからアニまで128の遺跡。歴史、伝説、見学情報。言語を選んでください：', oren:'遺跡',
+    b2:'近くの遺跡を見つけよう', m2:'地図に現在地と周辺の遺跡を表示します。近い順に、距離（km）付きで。',
+    n2:'🔒 位置情報はお使いの端末内でのみ使用され、どこにも送信されません。', izin:'位置情報を許可', sonra:'今はしない',
+    b3:'伝説、ルート、そのほかにも', m3:'伝説をシネマモードで鑑賞し、旅を日ごとに計画し、お気に入りの場所を保存できます。',
+    k1:'伝説', k2:'旅行プラン', k3:'お気に入り', basla:'はじめる' },
+};
+const ACILIS_DIL_ADI = { tr:'Türkçe', en:'English', de:'Deutsch', ru:'Русский', ja:'日本語' };
+let acilisAdim = 0;
+
+function acilisY() { return ACILIS_YAZI[aktifDil] || ACILIS_YAZI.en; }
+
+function acilisAdimCiz() {
+  const Y = acilisY(), kutu = document.getElementById('acTanitim');
+  if (!kutu) return;
+  const nok = `<div class="ac-nok">${[0,1,2].map(j => `<i class="${j === acilisAdim ? 'a' : ''}"></i>`).join('')}</div>`;
+  let sahne, alt;
+  if (acilisAdim === 0) {
+    sahne = `<div class="ac-daire"><div class="ac-sayi">${YERLER.length}<small>${Y.oren}</small></div></div>`;
+    alt = `<h2>${Y.b1}</h2><p>${Y.m1}</p>
+      <div class="ac-diller">${DILLER.map(d => `<button type="button" lang="${d}" class="${d === aktifDil ? 's' : ''}" onclick="acilisDilSec('${d}')">${ACILIS_DIL_ADI[d]}</button>`).join('')}</div>
+      ${nok}<button type="button" class="ac-btn" onclick="acilisIleri()">${Y.devam}</button>`;
+  } else if (acilisAdim === 1) {
+    sahne = `<div class="ac-harita"><div class="ac-pin" style="left:40px;top:34px"></div><div class="ac-pin" style="left:230px;top:54px"></div><div class="ac-pin" style="left:90px;top:176px"></div><div class="ac-pin" style="left:250px;top:166px"></div><div class="ac-pin" style="left:180px;top:14px"></div><div class="ac-ben"></div></div>`;
+    alt = `<h2>${Y.b2}</h2><p>${Y.m2}</p><div class="ac-not">${Y.n2}</div>
+      ${nok}<button type="button" class="ac-btn" id="acIzinBtn" onclick="acilisKonumIste()">${Y.izin}</button>
+      <button type="button" class="ac-btn2" onclick="acilisIleri()">${Y.sonra}</button>`;
+  } else {
+    sahne = `<div class="ac-uc">
+      <div class="ac-kutu"><svg viewBox="0 0 24 24"><path d="M3 18a9 9 0 0 1 18 0M6 18a6 6 0 0 1 12 0M9 18a3 3 0 0 1 6 0M2 21h20"/></svg>${Y.k1}</div>
+      <div class="ac-kutu"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5"/></svg>${Y.k2}</div>
+      <div class="ac-kutu"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>${Y.k3}</div></div>`;
+    alt = `<h2>${Y.b3}</h2><p>${Y.m3}</p>${nok}<button type="button" class="ac-btn" onclick="acilisBitir()">${Y.basla}</button>`;
+  }
+  kutu.innerHTML = `<button type="button" class="ac-atla" onclick="acilisBitir()">${Y.atla}</button>
+    <div class="ac-sahne"><div class="ac-icerik">${sahne}</div></div><div class="ac-alt"><div class="ac-icerik">${alt}</div></div>`;
+  // Sahne, alttaki beyaz kartın üstünde kalan boşluğun ortasında dursun
+  const a = kutu.querySelector('.ac-alt');
+  if (a) kutu.style.setProperty('--ac-alt', a.offsetHeight + 'px');
+}
+
+function acilisDilSec(d) {
+  dilSec(d);
+  document.getElementById('acSlog').textContent = acilisY().slog;
+  acilisAdimCiz();
+}
+
+function acilisIleri() {
+  if (acilisAdim < 2) { acilisAdim++; acilisAdimCiz(); } else acilisBitir();
+}
+
+function acilisKonumIste() {
+  if (!navigator.geolocation) { acilisIleri(); return; }
+  const b = document.getElementById('acIzinBtn'); if (b) b.disabled = true;
+  let bitti = false;
+  const sonra = () => { if (!bitti) { bitti = true; acilisIleri(); } };
+  navigator.geolocation.getCurrentPosition(pos => {
+    const k = [pos.coords.latitude, pos.coords.longitude];
+    if (k[0] > 35.5 && k[0] < 42.5 && k[1] > 25.5 && k[1] < 45) benKonum = k;
+    sonra();
+  }, sonra, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
+}
+
+function acilisKapat() {
+  const el = document.getElementById('acilis');
+  if (!el) return;
+  el.classList.add('kapaniyor');
+  setTimeout(() => el.remove(), 500);
+}
+
+function acilisBitir() {
+  try { localStorage.setItem('ag_tanitim', '1'); } catch (e) {}
+  acilisKapat();
+}
+
+(function acilisBaslat() {
+  const el = document.getElementById('acilis');
+  if (!el) return;
+  document.getElementById('acSlog').textContent = acilisY().slog;
+  let gorulmus = false;
+  try { gorulmus = localStorage.getItem('ag_tanitim') === '1'; } catch (e) { gorulmus = true; }
+  const q = new URLSearchParams(location.search);
+  const derinBag = ['yer', 'rehber', 'basvuru', 'degerlendirme'].some(k => q.has(k));
+  const basla = performance.now();
+  let calisti = false;
+  const sonra = () => {
+    if (calisti) return; calisti = true;
+    const bekle = Math.max(0, 1000 - (performance.now() - basla));
+    setTimeout(() => {
+      if (gorulmus || derinBag) { acilisKapat(); return; }
+      el.classList.add('tanitim');
+      acilisAdimCiz();
+      document.getElementById('acSplash').classList.add('gizli');
+    }, bekle);
+  };
+  if (document.readyState === 'complete') sonra(); else window.addEventListener('load', sonra, { once: true });
+  // Ağ yavaşsa açılış ekranında takılı kalmasın
+  setTimeout(sonra, 3500);
+})();
+</script>
 
 </body>
 </html>
