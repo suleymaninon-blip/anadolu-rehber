@@ -7400,12 +7400,7 @@ function yakinPanelKapat() {
 // ElevenLabs kayıtları sitenin kendisinden (KVKK: Cloudinary'den çalınmaz): /assets/sesli-rehber/<slug>-<dil>.mp3
 const SR_YEREL = slug => Object.fromEntries(['tr','en','de','ru','ja'].map(d => [d, `/assets/sesli-rehber/${slug}-${d}.mp3`]));
 const SESLI_REHBER_URLS = {
-  efes: {
-    tr: 'https://res.cloudinary.com/dsnmabr1p/video/upload/v1776938828/efes_tr.mp3',
-    en: 'https://res.cloudinary.com/dsnmabr1p/video/upload/v1776938824/efes_en.mp3',
-    de: 'https://res.cloudinary.com/dsnmabr1p/video/upload/v1776938824/efes_de.mp3',
-    ru: 'https://res.cloudinary.com/dsnmabr1p/video/upload/v1776938824/efes_ru.mp3',
-  },
+  efes: SR_YEREL('efes'),
   'truva': SR_YEREL('truva'),
   'istanbul-tarihi-yarimadasi': SR_YEREL('istanbul-tarihi-yarimadasi'),
   'hierapolis-pamukkale': SR_YEREL('hierapolis-pamukkale'),
