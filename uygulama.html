@@ -379,6 +379,9 @@
     padding: 4px 10px; border-radius: 999px;
     font-size: 10px; font-weight: 600; letter-spacing: 1px; color: #F7EFE0;
   }
+  .pill-ses { display: inline-flex; align-items: center; gap: 6px; }
+  .pill-ses svg { width: 14px; height: 14px; color: #87652C; flex: none; }
+  .pill-ses.aktif svg { color: inherit; }
   .kart-rozetler { position: absolute; top: 14px; left: 14px; z-index: 3; display: flex; gap: 6px; align-items: center; }
   .kart-rozetler .unesco-badge { position: static; }
   /* Kayıtlı sesli rehberi olan yerler */
@@ -1317,6 +1320,7 @@
     </div>
     <div class="bolge-scroll" id="bolgeScroll">
       <div class="pill bolge aktif" data-k="tumBol" onclick="bolgeSec(this,null)">Tümü</div>
+      <div class="pill bolge pill-ses" onclick="bolgeSec(this,'ses')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.5"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.5"/></svg><span>Sesli rehber</span></div>
       <div class="pill bolge" onclick="bolgeSec(this,'unesco')">UNESCO</div>
       <div class="pill bolge" data-k="ege" onclick="bolgeSec(this,'ege')">Ege</div>
       <div class="pill bolge" data-k="akdeniz" onclick="bolgeSec(this,'akdeniz')">Akdeniz</div>
@@ -3959,6 +3963,7 @@ function getFiltreli() {
   if (aktifMod==='zaman') liste = liste.filter(y => y.baslangic<=zamanYili && y.bitis>=zamanYili);
   else if (aktifDonem) liste = liste.filter(y => y.donem===aktifDonem);
   if (aktifBolge === 'unesco') liste = liste.filter(y => y.unesco);
+  else if (aktifBolge === 'ses') liste = liste.filter(y => y.audioGuideSlug);
   else if (aktifBolge) liste = liste.filter(y => y.bolge===aktifBolge);
   if (aramaSorgusu.trim()) {
     const k = aramaSorgusu.toLowerCase().trim();
