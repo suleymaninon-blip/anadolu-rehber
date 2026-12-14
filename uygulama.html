@@ -818,6 +818,13 @@
   .harita-baslik { font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--ink); flex: 1; letter-spacing: 0.6px; }
   .harita-icerik { flex: 1; position: relative; overflow: hidden; }
   #leafletHarita { width: 100%; height: 100%; }
+  .harita-kontrol { position: absolute; top: 12px; right: 12px; z-index: 1001; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
+  .harita-kbtn { display: flex; align-items: center; gap: 6px; background: rgba(249,248,244,0.96); color: var(--ink); border: 1px solid var(--border); border-radius: 999px; padding: 8px 13px; font-family: var(--font-sans); font-size: 12.5px; font-weight: 600; box-shadow: 0 4px 14px rgba(21,18,15,0.14); cursor: pointer; }
+  .harita-kbtn svg { width: 15px; height: 15px; stroke: var(--bronze); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .harita-kbtn.bekliyor { opacity: 0.6; }
+  .harita-durum { position: absolute; top: 12px; left: 56px; right: 140px; z-index: 1001; background: rgba(30,27,24,0.86); color: #F3EEE4; font-size: 12px; line-height: 1.4; border-radius: 12px; padding: 8px 11px; display: none; }
+  .ben-nokta { width: 18px; height: 18px; border-radius: 50%; background: #2F6FDB; border: 3px solid #fff; box-shadow: 0 0 0 6px rgba(47,111,219,0.22), 0 2px 8px rgba(0,0,0,0.3); }
+  .pin-uzak { font-size: 12px; font-weight: 600; color: var(--bronze); flex-shrink: 0; }
   .pin-listesi {
     position: absolute; bottom: 0; left: 0; right: 0;
     background: var(--bg); border-radius: 22px 22px 0 0;
@@ -1708,6 +1715,11 @@
     </div>
     <div class="harita-icerik">
       <div id="leafletHarita"></div>
+      <div class="harita-kontrol">
+        <button class="harita-kbtn" id="haritaKonumBtn" onclick="haritaKonumum()"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg><span>Konumum</span></button>
+        <button class="harita-kbtn" onclick="haritaTumu()"><svg viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><span>Tüm Türkiye</span></button>
+      </div>
+      <div class="harita-durum ceviri-yok" id="haritaDurum"></div>
     </div>
     <div class="pin-listesi" id="pinListesi">
       <div class="pin-tutamac" onclick="pinListesiToggle()"></div>
@@ -3310,6 +3322,8 @@ const ARAYUZ_SATIRLAR = [
   ['Tur Planımı Oluştur','Create My Tour Plan','Meinen Tourplan erstellen','Составить мой план','プランを作成'],
   ['Planınız hazırlanıyor...','Creating your plan...','Ihr Plan wird erstellt...','Составляем план...','プランを作成中...'],
   ['Kişisel Tur Planınız','Your Personal Tour Plan','Ihr persönlicher Tourplan','Ваш личный план','あなただけの旅のプラン'],
+  ['Konumum','My location','Mein Standort','Моё место','現在地'],
+  ['Tüm Türkiye','All of Türkiye','Ganze Türkei','Вся Турция','トルコ全体'],
   ['PDF Olarak İndir & Paylaş','Download & Share as PDF','Als PDF laden & teilen','Скачать и поделиться (PDF)','PDFで保存・共有'],
   // Ziyaret saatleri (YERLER.saatler içindeki cümleler)
   ['Her zaman açık','Always open','Immer geöffnet','Открыто всегда','常時開放'],
@@ -4215,6 +4229,7 @@ function haritaAc(odakId) {
       leafletHarita = L.map('leafletHarita', {
         center: [39.0, 35.0],
         zoom: 6,
+        zoomSnap: 0.25,
         zoomControl: true,
         attributionControl: false
       });
@@ -4231,14 +4246,14 @@ function haritaAc(odakId) {
       className: '',
       html: `<div style="
         background:${y.unesco ? '#9A7434' : '#1E1B18'};
-        width:28px;height:28px;border-radius:50% 50% 50% 0;
+        width:24px;height:24px;border-radius:50% 50% 50% 0;
         transform:rotate(-45deg);border:2px solid #F9F8F4;
         box-shadow:0 4px 12px rgba(21,18,15,0.35);
         display:flex;align-items:center;justify-content:center;
       "><span style="width:7px;height:7px;border-radius:50%;background:${y.unesco ? '#FFF' : '#C9A96A'};display:block"></span></div>`,
-      iconSize: [28, 28],
-      iconAnchor: [14, 28],
-      popupAnchor: [0, -28]
+      iconSize: [24, 24],
+      iconAnchor: [12, 24],
+      popupAnchor: [0, -24]
     });
 
     const bounds = [];
@@ -4257,25 +4272,100 @@ function haritaAc(odakId) {
       if (odakId === y.id) setTimeout(() => m.openPopup(), 300);
     });
 
-    if (bounds.length) {
-      if (odakId) {
-        const krd = KOORDINATLAR[odakId];
-        if (krd) leafletHarita.setView(krd, 12);
-      } else {
-        leafletHarita.fitBounds(bounds, { padding: [30, 30] });
-      }
-    }
-
     leafletHarita.invalidateSize();
+    haritaListe = liste;
+    haritaSinir = bounds;
+    pinListesiCiz();
 
-    // Pin listesi
-    document.getElementById('pinListesiIcerik').innerHTML = liste.map(y => `
+    if (odakId) {
+      const krd = KOORDINATLAR[odakId];
+      if (krd) leafletHarita.setView(krd, 12);
+    } else if (benKonum) {
+      haritaCevremiGoster();
+      haritaKonumum(true);
+    } else {
+      haritaTumu();
+      haritaKonumum(true);
+    }
+  }, 350);
+}
+
+// ── Harita: kullanıcının konumu (yalnız tarayıcıda kullanılır, hiçbir yere gönderilmez)
+let haritaListe = [], haritaSinir = [], benKonum = null, benIsaret = null, benDaire = null;
+const HARITA_ALT_BOSLUK = 210; // alttaki liste paneli
+function haritaDolgu() { return { paddingTopLeft: [24, 60], paddingBottomRight: [24, HARITA_ALT_BOSLUK] }; }
+function uzaklikKm(a, b) {
+  const R = 6371, r = Math.PI / 180;
+  const dLat = (b[0] - a[0]) * r, dLng = (b[1] - a[1]) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function haritaDurumYaz(metin) {
+  const d = document.getElementById('haritaDurum');
+  d.textContent = metin || ''; d.style.display = metin ? 'block' : 'none';
+  clearTimeout(haritaDurumYaz.z); if (metin) haritaDurumYaz.z = setTimeout(() => d.style.display = 'none', 5000);
+}
+const HARITA_YAZI = {
+  tr: ['Konumunuz bulunamadı; bütün Türkiye gösteriliyor.', 'Türkiye dışındasınız; bütün Türkiye gösteriliyor.', 'Konum izni verilmedi. Tarayıcı ayarlarından izin verebilirsiniz.', 'km'],
+  en: ['Your location could not be found; showing all of Türkiye.', "You're outside Türkiye; showing the whole country.", 'Location permission was not given. You can allow it in your browser settings.', 'km'],
+  de: ['Standort nicht gefunden; die ganze Türkei wird gezeigt.', 'Sie sind außerhalb der Türkei; das ganze Land wird gezeigt.', 'Standortfreigabe nicht erteilt. Sie können sie in den Browsereinstellungen erlauben.', 'km'],
+  ru: ['Местоположение не найдено; показана вся Турция.', 'Вы за пределами Турции; показана вся страна.', 'Доступ к геолокации не дан. Его можно разрешить в настройках браузера.', 'км'],
+  ja: ['現在地が見つかりません。トルコ全体を表示しています。', 'トルコ国外にいます。トルコ全体を表示しています。', '位置情報が許可されていません。ブラウザの設定で許可できます。', 'km']
+};
+function pinListesiCiz() {
+  const km = (HARITA_YAZI[aktifDil] || HARITA_YAZI.tr)[3];
+  const satirlar = haritaListe.map(y => {
+    const krd = KOORDINATLAR[y.id];
+    return { y, d: benKonum && krd ? uzaklikKm(benKonum, krd) : null };
+  });
+  if (benKonum) satirlar.sort((a, b) => (a.d ?? 1e9) - (b.d ?? 1e9));
+  document.getElementById('pinListesiIcerik').innerHTML = satirlar.map(({ y, d }) => `
       <div class="pin-row" onclick="detayAc('${y.id}');haritaKapat()">
         <div class="pin-dot" style="background:${y.renk}"></div>
         <div style="flex:1"><div class="pin-isim">${yerIsim(y)}</div><div class="pin-sehir">${y.sehir} · ${yilGoster(y.baslangic)}</div></div>
+        ${d != null ? `<div class="pin-uzak ceviri-yok">${d < 10 ? d.toFixed(1).replace('.', aktifDil === 'en' || aktifDil === 'ja' ? '.' : ',') : Math.round(d)} ${km}</div>` : ''}
         <div class="pin-ok"><svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
       </div>`).join('');
-  }, 100);
+}
+function haritaTumu() {
+  if (!leafletHarita) return;
+  const sinir = haritaSinir.length ? haritaSinir : [[36, 26], [42, 44.8]];
+  leafletHarita.stop();
+  leafletHarita.fitBounds(sinir, { ...haritaDolgu(), animate: false });
+}
+function haritaCevremiGoster() {
+  if (!leafletHarita || !benKonum) return;
+  const uzak = haritaListe.map(y => KOORDINATLAR[y.id]).filter(Boolean).map(k => [uzaklikKm(benKonum, k), k]).sort((a, b) => a[0] - b[0]);
+  // En yakın 5 yer görünecek kadar, ama 40–250 km arası bir çevre
+  const yaricap = Math.min(250, Math.max(40, (uzak[Math.min(4, uzak.length - 1)] || [80])[0] * 1.1));
+  const dLat = yaricap / 111, dLng = yaricap / (111 * Math.cos(benKonum[0] * Math.PI / 180));
+  const sinir = [[benKonum[0] - dLat, benKonum[1] - dLng], [benKonum[0] + dLat, benKonum[1] + dLng]];
+  // Süren bir yakınlaştırma animasyonu varken Leaflet yeni isteği yok sayar; bitmesini bekle
+  const git = () => leafletHarita.flyToBounds(sinir, { ...haritaDolgu(), duration: 0.9 });
+  if (leafletHarita._animatingZoom) leafletHarita.once('zoomend', git); else git();
+}
+function haritaKonumum(sessiz) {
+  const Y = HARITA_YAZI[aktifDil] || HARITA_YAZI.tr;
+  if (!navigator.geolocation) { if (!sessiz) haritaDurumYaz(Y[0]); return; }
+  const btn = document.getElementById('haritaKonumBtn');
+  btn.classList.add('bekliyor');
+  navigator.geolocation.getCurrentPosition(pos => {
+    btn.classList.remove('bekliyor');
+    const k = [pos.coords.latitude, pos.coords.longitude];
+    const turkiyede = k[0] > 35.5 && k[0] < 42.5 && k[1] > 25.5 && k[1] < 45;
+    if (!turkiyede) { benKonum = null; haritaDurumYaz(Y[1]); haritaTumu(); return; }
+    benKonum = k;
+    if (benIsaret) { benIsaret.setLatLng(k); benDaire.setLatLng(k).setRadius(pos.coords.accuracy || 0); }
+    else {
+      benDaire = L.circle(k, { radius: pos.coords.accuracy || 0, color: '#2F6FDB', weight: 1, fillOpacity: 0.08, interactive: false }).addTo(leafletHarita);
+      benIsaret = L.marker(k, { icon: L.divIcon({ className: '', html: '<div class="ben-nokta"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }), zIndexOffset: 1000, interactive: false }).addTo(leafletHarita);
+    }
+    pinListesiCiz();
+    haritaCevremiGoster();
+  }, err => {
+    btn.classList.remove('bekliyor');
+    if (!sessiz || err.code !== 1) haritaDurumYaz(err.code === 1 ? Y[2] : Y[0]);
+  }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
 }
 
 function pinListesiToggle() {
