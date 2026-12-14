@@ -7455,18 +7455,39 @@ function srSesYukle() {
   yukEl.classList.add('goster');
 
   const audio = document.getElementById('srAudio');
-  if (audio.src !== url) {
+  if (audio.src !== new URL(url, location.href).href) {
     audio.src = url;
     audio.load();
   }
+  // iPhone dokunulmadan önce sesi indirmez (preload'ı yok sayar): "yükleniyor" yazısı takılı kalmasın
+  clearTimeout(srYukZaman);
+  srYukZaman = setTimeout(() => { if (audio.paused && audio.readyState === 0) yukEl.classList.remove('goster'); }, 2500);
+}
+let srYukZaman = null, srBekleZaman = null;
+
+function srHataGoster() {
+  document.getElementById('srYukleniyor').classList.remove('goster');
+  const hataEl = document.getElementById('srHata');
+  hataEl.textContent = t('sesliHata');
+  hataEl.classList.add('goster');
+  srCalmaDurumu(false);
 }
 
 function srOynatKapat() {
   if (telSes.acik) { telSesOynatDurdur(); return; }
   const audio = document.getElementById('srAudio');
   if (audio.paused) {
-    audio.play();
+    document.getElementById('srHata').classList.remove('goster');
+    if (audio.readyState < 3) document.getElementById('srYukleniyor').classList.add('goster');
     srCalmaDurumu(true);
+    const p = audio.play();
+    if (p && p.catch) p.catch(() => {
+      // Bir kez daha dene (ağ kesildiyse ya da dosya yarım kaldıysa)
+      audio.load();
+      audio.play().catch(srHataGoster);
+    });
+    clearTimeout(srBekleZaman);
+    srBekleZaman = setTimeout(() => { if (audio.readyState < 2 && !audio.paused) { audio.pause(); srHataGoster(); } }, 20000);
   } else {
     audio.pause();
     srCalmaDurumu(false);
@@ -7492,7 +7513,7 @@ function srSureFormat(s) {
 }
 
 // Audio event'lerini bağla
-(function srAudioInit() {
+function srAudioInit() {
   const audio = document.getElementById('srAudio');
   if (!audio) return;
 
@@ -7503,12 +7524,15 @@ function srSureFormat(s) {
   audio.addEventListener('canplay', () => {
     document.getElementById('srYukleniyor').classList.remove('goster');
   });
-  audio.addEventListener('error', () => {
+  audio.addEventListener('playing', () => {
+    clearTimeout(srBekleZaman);
     document.getElementById('srYukleniyor').classList.remove('goster');
-    const hataEl = document.getElementById('srHata');
-    hataEl.textContent = t('sesliHata');
-    hataEl.classList.add('goster');
+    document.getElementById('srHata').classList.remove('goster');
+    srCalmaDurumu(true);
   });
+  audio.addEventListener('waiting', () => document.getElementById('srYukleniyor').classList.add('goster'));
+  audio.addEventListener('pause', () => srCalmaDurumu(false));
+  audio.addEventListener('error', () => { if (audio.getAttribute('src')) srHataGoster(); });
   audio.addEventListener('timeupdate', () => {
     const pct = (audio.currentTime / audio.duration) * 100;
     document.getElementById('srIlerlemeDolu').style.width = pct + '%';
@@ -7539,7 +7563,9 @@ function srSureFormat(s) {
       if (telSes.acik) telSesHiz(parseFloat(btn.dataset.hiz));
     };
   });
-})();
+}
+// <audio id="srAudio"> bu betikten sonra geliyor: sayfa hazır olunca bağla (yoksa "yükleniyor" ve süre hiç güncellenmiyordu)
+if (document.getElementById('srAudio')) srAudioInit(); else document.addEventListener('DOMContentLoaded', srAudioInit);
 
 /* ====================================================================
    TELEFON SESİYLE ANLATIM (14 Aralık 2026) — ücretsiz, Web Speech API
