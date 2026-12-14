@@ -7053,8 +7053,8 @@ const QUIZ_TIPLER = {
     kisiler: [
       {"isim":"Homeros","unvan":"Destanların Atası","foto":"https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_homeros_g6mvqj","soz":"Tanrılar insanlara yıkımı, gelecek kuşaklara şarkı olsun diye dokudu.","yerSlug":"truva (troia)"},
       {"isim":"Mimar Sinan","unvan":"Taşın Ustası","foto":"https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_sinan_uzfetf","soz":"Selimiye benim ustalık eserim.","yerSlug":"selimiye camii"},
-      {"isim":"Praksiteles","unvan":"Mermerin Şairi","foto":"https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_praksiteles_b1vwwh","soz":"","yerSlug":"efes"},
-      {"isim":"Anakreon","unvan":"Aşkın Ozanı","foto":"https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_anakreon_cphqxk","soz":"Yine seviyorum ve sevmiyorum; deliriyorum ve delirmiyorum.","yerSlug":"efes"},
+      {"isim":"Praksiteles","unvan":"Mermerin Şairi","foto":"https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_praksiteles_b1vwwh","soz":"","yerSlug":"knidos"},
+      {"isim":"Anakreon","unvan":"Aşkın Ozanı","foto":"https://res.cloudinary.com/dsnmabr1p/image/upload/f_auto,q_auto,w_400/unlu_anakreon_cphqxk","soz":"Yine seviyorum ve sevmiyorum; deliriyorum ve delirmiyorum.","yerSlug":"teos"},
     ],
   },
   "k": {
@@ -7141,8 +7141,16 @@ function quizSonucGoster() {
   _quizSonucKisi = kisi;
 
   // Yer bul
-  const slug = kisi.yerSlug.toLowerCase();
-  _quizSonucYer = YERLER.find(y => y.isim.toLowerCase() === slug || y.isim.toLowerCase().includes(slug.split(' ')[0]));
+  // Kişinin yeri: ada göre değil kimliğe göre (adlar dile göre değişiyor, bazı yerler uygulamada yok)
+  const QUIZ_YER_ID = { 'efes': 1, 'milet': 5, 'konya (mevlana)': 41, 'gordion': 38,
+    'malazgirt': 55,                              // Ani: Alparslan 1064'te aldı (Malazgirt uygulamada yok)
+    'istanbul surları ve boğaz hisarları': 128,   // Edirne: Fatih'in doğduğu kent (İstanbul uygulamada yok)
+    'hattuşa': 35, 'truva (troia)': 16, 'selimiye camii': 128, 'edirne': 128,
+    'amasya': 66, 'göbeklitepe': 46, 'klazomenai': 100, 'knidos': 13, 'teos': 14 };
+  const slug = kisi.yerSlug.toLocaleLowerCase('tr');
+  const yerId = QUIZ_YER_ID[slug];
+  _quizSonucYer = yerId ? YERLER.find(y => String(y.id) === String(yerId))
+    : YERLER.find(y => y.isim.toLocaleLowerCase('tr') === slug || y.isim.toLocaleLowerCase('tr').includes(slug.split(' ')[0]));
 
   // UI doldur
   document.getElementById('qsTip').textContent = tipData.tip;
@@ -7155,9 +7163,13 @@ function quizSonucGoster() {
   document.getElementById('qsUnvan').textContent = kisi.unvan;
   const qsSoz = document.getElementById('qsSoz'); qsSoz.textContent = kisi.soz ? `"${kisi.soz}"` : ''; qsSoz.style.display = kisi.soz ? '' : 'none';
 
+  const yerKutu = document.getElementById('qsYerIsim').closest('.quiz-sonuc-yer');
+  const yerBtn = document.querySelector('.quiz-sonuc-btn.ana');
+  if (yerKutu) yerKutu.style.display = _quizSonucYer ? '' : 'none';
+  if (yerBtn) yerBtn.style.display = _quizSonucYer ? '' : 'none';
   if (_quizSonucYer) {
     document.getElementById('qsYerEmoji').innerHTML = '<span class="qs-yer-kutu"><svg class="ico" viewBox="0 0 24 24"><path d="M3 21h18M4 18h16M6 18V9M10 18V9M14 18V9M18 18V9M2 9l10-6 10 6z"/></svg></span>';
-    document.getElementById('qsYerIsim').textContent = _quizSonucYer.isim;
+    document.getElementById('qsYerIsim').textContent = yerIsim(_quizSonucYer);
   }
 
   // Puan barları
@@ -7183,7 +7195,7 @@ function quizTekrarla() {
 
 async function quizPaylasVeyaKopyala() {
   if (!_quizSonucKisi) return;
-  const metin = `🏺 Tarihin Ruhu Sende testi yaptım!\n\nBenim ruhumda "${_quizSonucKisi.isim}" var.\n"${_quizSonucKisi.soz}"\n\nSen de dene → anadolurehberi.com`;
+  const metin = `🏺 Tarihin Ruhu Sende testi yaptım!\n\nBenim ruhumda "${_quizSonucKisi.isim}" var.\n${_quizSonucKisi.soz ? `"${_quizSonucKisi.soz}"\n` : ''}\nSen de dene → anatoliaguides.com`;
   if (navigator.share) {
     try { await navigator.share({ text: metin, title: 'Tarihin Ruhu Sende — Anatolia Guides' }); return; } catch(e) {}
   }
