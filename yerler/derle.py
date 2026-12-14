@@ -284,12 +284,42 @@ def efsane_listesi():
         (OUT / "assets" / "efsaneler" / f"{l}.json").write_text(json.dumps(efs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"assets/efsaneler/{l}.json: {len(efs)} efsane")
 
+# Uygulamada telefonun kendi sesiyle okunan anlatım (Web Speech API, ücretsiz). Önce 5 yer (14 Aralık 2026);
+# yer eklemek için listeye slug ekle ve derle.py'yi çalıştır.
+SESLI_TELEFON = ["gobeklitepe", "hattusa", "truva", "hierapolis-pamukkale", "kapadokya"]
+
+def sesli_metin():
+    """assets/sesli/<dil>.json: YERLER id'si → [başlık, [paragraflar]] (tanıtım + tarihçe + efsane)."""
+    out = {l: {} for l in LANGS}
+    for slug in SESLI_TELEFON:
+        d = json.loads((HERE / "icerik" / f"{slug}.json").read_text(encoding="utf-8"))
+        for l in langs_of(slug):
+            c, _ = load_lang(slug, l, d)
+            if not c:
+                continue
+            par = [c.get("heroIntro", "")]
+            st = c.get("story") or {}
+            if st.get("title"):
+                par.append(st["title"] + ".")
+            par += st.get("paragraphs") or []
+            g = c.get("legend") or {}
+            if g.get("text"):
+                par.append((g.get("title") or "").rstrip(".") + ".")
+                par += [x for x in g["text"].split("\n") if x.strip()]
+            par = [x.strip() for x in par if x and x.strip()]
+            out[l][str(d["id"])] = [c.get("name", ""), par]
+    (OUT / "assets" / "sesli").mkdir(parents=True, exist_ok=True)
+    for l, o in out.items():
+        (OUT / "assets" / "sesli" / f"{l}.json").write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print("assets/sesli/*.json:", {l: len(o) for l, o in out.items()})
+
 if __name__ == "__main__":
     rc = main()
     nokta_duraklar()
     ziyaret_bilgi()
     uygulama_icerik()
     efsane_listesi()
+    sesli_metin()
     if YAYINDA:
         sitemap()
     import subprocess

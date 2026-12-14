@@ -4191,6 +4191,13 @@ unlulerGoster(y.id);
       srBtn.onclick = () => sesliRehberAc(y);
     } else {
       srBtn.style.display = 'none';
+      // Kayıtlı sesi olmayan yerde: telefonun kendi sesiyle anlatım (varsa)
+      telSesVarMi(y.id).then(var_ => {
+        if (!var_ || window._aktifDetayYer?.id !== y.id) return;
+        srBtn.style.display = 'flex';
+        srLabel.textContent = TEL_SES_YAZI[aktifDil]?.btn || TEL_SES_YAZI.en.btn;
+        srBtn.onclick = () => telSesAc(y);
+      });
     }
   }
   const filmLbl = document.getElementById('filmiYapBtnLabel');
@@ -7406,6 +7413,7 @@ let srAktifYer = null;
 function sesliRehberAc(yer) {
   if (!yer || !yer.audioGuideSlug) return;
   srAktifYer = yer;
+  srModAyarla(false);
 
   // Başlık ve alt yazı
   document.getElementById('srBaslik').textContent = (yerIsim ? yerIsim(yer) : yer.isim).toUpperCase();
@@ -7421,6 +7429,7 @@ function sesliRehberAc(yer) {
 
 function sesliRehberKapat() {
   document.getElementById('srModal').classList.remove('acik');
+  telSesDur();
   const audio = document.getElementById('srAudio');
   audio.pause();
   srCalmaDurumu(false);
@@ -7450,6 +7459,7 @@ function srSesYukle() {
 }
 
 function srOynatKapat() {
+  if (telSes.acik) { telSesOynatDurdur(); return; }
   const audio = document.getElementById('srAudio');
   if (audio.paused) {
     audio.play();
@@ -7466,6 +7476,7 @@ function srCalmaDurumu(calan) {
 }
 
 function srAtla(saniye) {
+  if (telSes.acik) { telSesParagraf(saniye < 0 ? -1 : 1); return; }
   const audio = document.getElementById('srAudio');
   audio.currentTime = Math.max(0, Math.min(audio.duration || 0, audio.currentTime + saniye));
 }
@@ -7504,6 +7515,7 @@ function srSureFormat(s) {
 
   // İlerleme çubuğuna tıklama
   document.getElementById('srIlerleme').addEventListener('click', (e) => {
+    if (telSes.acik) { const r = e.currentTarget.getBoundingClientRect(); telSesKonum((e.clientX - r.left) / r.width); return; }
     if (!audio.duration) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const pct = (e.clientX - rect.left) / rect.width;
@@ -7521,9 +7533,135 @@ function srSureFormat(s) {
       document.querySelectorAll('.sr-hiz-btn').forEach(b => b.classList.remove('aktif'));
       btn.classList.add('aktif');
       audio.playbackRate = parseFloat(btn.dataset.hiz);
+      if (telSes.acik) telSesHiz(parseFloat(btn.dataset.hiz));
     };
   });
 })();
+
+/* ====================================================================
+   TELEFON SESİYLE ANLATIM (14 Aralık 2026) — ücretsiz, Web Speech API
+   Metin: /assets/sesli/<dil>.json (derle.py sesli_metin(): tanıtım + tarihçe + efsane).
+   Yer eklemek: derle.py'de SESLI_TELEFON listesine slug ekle, derle.py'yi çalıştır.
+   Ses telefonun kendi sesi; hiçbir yere bir şey gönderilmez.
+   ==================================================================== */
+const TEL_SES_YAZI = {
+  tr: { btn: 'Sesli Anlatımı Dinle', alt: 'Telefonunuzun sesiyle okunuyor', yok: 'Bu telefonda sesli okuma desteklenmiyor.', dilYok: 'Telefonunuzda bu dilde okuma sesi yok.', ipucu: 'Daha doğal ses için: iPhone’da Ayarlar › Erişilebilirlik › Sesli İçerik › Sesler.' },
+  en: { btn: 'Listen to the Story', alt: 'Read aloud by your phone’s voice', yok: 'Read-aloud is not supported on this phone.', dilYok: 'Your phone has no voice for this language.', ipucu: 'For a more natural voice on iPhone: Settings › Accessibility › Spoken Content › Voices.' },
+  de: { btn: 'Erzählung anhören', alt: 'Vorgelesen mit der Stimme Ihres Telefons', yok: 'Vorlesen wird auf diesem Telefon nicht unterstützt.', dilYok: 'Ihr Telefon hat keine Stimme für diese Sprache.', ipucu: 'Natürlichere Stimme auf dem iPhone: Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen.' },
+  ru: { btn: 'Слушать рассказ', alt: 'Читает голос вашего телефона', yok: 'Чтение вслух на этом телефоне не поддерживается.', dilYok: 'На телефоне нет голоса для этого языка.', ipucu: 'Более естественный голос на iPhone: Настройки › Универсальный доступ › Устный контент › Голоса.' },
+  ja: { btn: '音声で聴く', alt: 'お使いの端末の音声で読み上げます', yok: 'この端末は読み上げに対応していません。', dilYok: 'この言語の読み上げ音声が端末にありません。', ipucu: 'より自然な音声にするには：iPhoneの設定 › アクセシビリティ › 読み上げコンテンツ › 声。' },
+};
+const TEL_SES_BCP = { tr: 'tr-TR', en: 'en-GB', de: 'de-DE', ru: 'ru-RU', ja: 'ja-JP' };
+const telSesVeri = {};
+const telSes = { acik: false, calan: false, cumleler: [], par: [], i: 0, hiz: 1, ses: null, kusak: 0 };
+
+function telSesYukle(dil) {
+  if (!telSesVeri[dil]) telSesVeri[dil] = fetch('/assets/sesli/' + dil + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  return telSesVeri[dil];
+}
+async function telSesVarMi(id) {
+  if (!('speechSynthesis' in window)) return false;
+  const v = await telSesYukle(aktifDil);
+  return !!v[String(id)];
+}
+function telSesSecim() {
+  const hedef = TEL_SES_BCP[aktifDil] || 'en-GB', kok = hedef.slice(0, 2);
+  const sesler = speechSynthesis.getVoices().filter(v => v.lang && v.lang.replace('_', '-').toLowerCase().startsWith(kok));
+  if (!sesler.length) return null;
+  const puan = v => (/premium|enhanced|natural|neural|siri/i.test(v.name) ? 4 : 0) + (/google/i.test(v.name) ? 2 : 0)
+    + (v.lang.replace('_', '-').toLowerCase() === hedef.toLowerCase() ? 1 : 0) + (v.localService ? 0.5 : 0) - (/compact|eloquence/i.test(v.name) ? 3 : 0);
+  return sesler.sort((a, b) => puan(b) - puan(a))[0];
+}
+function telSesBol(metin) {
+  const p = aktifDil === 'ja' ? metin.split(/(?<=[。！？])/) : metin.split(/(?<=[.!?…])\s+(?=[^a-zçğıöşü0-9])/u);
+  return p.map(x => x.trim()).filter(Boolean);
+}
+function srModAyarla(tel) {
+  telSes.acik = tel;
+  const b = document.querySelectorAll('.sr-kontroller .sr-btn');
+  if (b.length === 3) { b[0].textContent = tel ? '⏮' : '-15'; b[2].textContent = tel ? '⏭' : '+15'; }
+  document.getElementById('srIpucu')?.remove();
+}
+async function telSesAc(yer) {
+  const Y = TEL_SES_YAZI[aktifDil] || TEL_SES_YAZI.en;
+  const audio = document.getElementById('srAudio'); audio.pause();
+  srCalmaDurumu(false);
+  srModAyarla(true);
+  srAktifYer = null;
+  const veri = (await telSesYukle(aktifDil))[String(yer.id)];
+  const baslik = (veri?.[0] || (yerIsim ? yerIsim(yer) : yer.isim)).toUpperCase();
+  document.getElementById('srBaslik').textContent = baslik;
+  document.getElementById('srAltbaslik').textContent = Y.alt;
+  document.getElementById('srYukleniyor').classList.remove('goster');
+  const hata = document.getElementById('srHata'); hata.classList.remove('goster');
+  document.getElementById('srModal').classList.add('acik');
+  telSes.cumleler = []; telSes.par = []; telSes.i = 0;
+  (veri?.[1] || []).forEach((p, pi) => telSesBol(p).forEach(c => { telSes.cumleler.push(c); telSes.par.push(pi); }));
+  telSes.ses = telSesSecim();
+  if (!telSes.ses && speechSynthesis.getVoices().length === 0) {
+    await new Promise(r => { speechSynthesis.addEventListener('voiceschanged', r, { once: true }); setTimeout(r, 1500); });
+    telSes.ses = telSesSecim();
+  }
+  if (!telSes.ses) { hata.textContent = Y.dilYok; hata.classList.add('goster'); }
+  const ip = document.createElement('div');
+  ip.id = 'srIpucu'; ip.className = 'sr-altbaslik ceviri-yok'; ip.style.cssText = 'margin:14px 0 0;font-size:11.5px;text-align:center';
+  ip.textContent = Y.ipucu;
+  document.querySelector('.sr-hiz')?.after(ip);
+  telSesCiz();
+}
+function telSesSure(n) { // yaklaşık süre (sn): Türkçe/Avrupa dilleri ~14, Japonca ~7 karakter/sn
+  return n / ((aktifDil === 'ja' ? 7 : 14) * telSes.hiz);
+}
+function telSesCiz() {
+  const c = telSes.cumleler, tum = c.reduce((a, x) => a + x.length, 0) || 1;
+  const once = c.slice(0, telSes.i).reduce((a, x) => a + x.length, 0);
+  document.getElementById('srIlerlemeDolu').style.width = (once / tum * 100) + '%';
+  document.getElementById('srSimdi').textContent = srSureFormat(telSesSure(once)) === '--:--' ? '0:00' : srSureFormat(telSesSure(once));
+  document.getElementById('srToplam').textContent = '~' + srSureFormat(telSesSure(tum));
+}
+function telSesBaslat() {
+  const k = ++telSes.kusak;
+  speechSynthesis.cancel();
+  if (!telSes.ses || telSes.i >= telSes.cumleler.length) { telSes.calan = false; srCalmaDurumu(false); return; }
+  telSes.calan = true; srCalmaDurumu(true);
+  // Bütün cümleler tek seferde sıraya: iPhone'da dokunuşsuz sonraki cümle başlamayabiliyor
+  for (let j = telSes.i; j < telSes.cumleler.length; j++) {
+    const u = new SpeechSynthesisUtterance(telSes.cumleler[j]);
+    u.voice = telSes.ses; u.lang = telSes.ses.lang; u.rate = telSes.hiz;
+    u.onstart = () => { if (k === telSes.kusak) { telSes.i = j; telSesCiz(); } };
+    u.onend = () => { if (k === telSes.kusak && j === telSes.cumleler.length - 1) { telSes.i = telSes.cumleler.length; telSes.calan = false; srCalmaDurumu(false); telSesCiz(); telSes.i = 0; } };
+    speechSynthesis.speak(u);
+  }
+}
+function telSesDur() {
+  if (!telSes.acik) return;
+  telSes.kusak++; telSes.calan = false;
+  try { speechSynthesis.cancel(); } catch (e) {}
+  srCalmaDurumu(false);
+}
+function telSesOynatDurdur() {
+  if (telSes.calan) { telSesDur(); telSesCiz(); } else telSesBaslat();
+}
+function telSesParagraf(yon) {
+  const p = telSes.par, simdi = p[telSes.i] ?? 0;
+  let hedef = simdi + yon;
+  if (yon < 0 && telSes.i > p.indexOf(simdi) + 1) hedef = simdi; // paragrafın ortasındaysa başına dön
+  const j = p.indexOf(Math.max(0, hedef));
+  telSes.i = j < 0 ? (yon > 0 ? telSes.cumleler.length - 1 : 0) : j;
+  if (telSes.calan) telSesBaslat(); else telSesCiz();
+}
+function telSesKonum(oran) {
+  const c = telSes.cumleler, tum = c.reduce((a, x) => a + x.length, 0);
+  let t = 0, j = 0;
+  while (j < c.length - 1 && t + c[j].length < oran * tum) { t += c[j].length; j++; }
+  telSes.i = j;
+  if (telSes.calan) telSesBaslat(); else telSesCiz();
+}
+function telSesHiz(h) {
+  telSes.hiz = h;
+  if (telSes.calan) telSesBaslat(); else telSesCiz();
+}
+window.addEventListener('pagehide', () => { try { speechSynthesis.cancel(); } catch (e) {} });
 
 /* ====================================================================
    KENDI FILMIN - Reels Generator
