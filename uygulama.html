@@ -1022,59 +1022,63 @@
   .portre-gorsel-not { font-size: 11px; color: #57524A; text-align: center; margin-top: 6px; display: none; }
 
   /* ── SESLİ REHBER MODAL ── */
+  /* Sesli rehber oynatıcısı — Kalker teması (açılış ekranıyla aynı: krem zemin, bronz desen, bazalt yazı) */
   .sr-modal { position: fixed; inset: 0; z-index: 2000; display: none; align-items: flex-end; justify-content: center; background: rgba(0,0,0,0); transition: background 0.3s ease; }
-  .sr-modal.acik { display: flex; background: rgba(10,8,6,0.76); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+  .sr-modal.acik { display: flex; background: rgba(43,39,34,0.62); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
   .sr-modal-icerik {
     position: relative; overflow: hidden;
     width: 100%; max-width: 430px;
-    background: #14110E;
-    border-top: 1px solid rgba(201,169,106,0.4);
-    border-radius: 26px 26px 0 0;
-    padding: 14px 22px max(22px, env(safe-area-inset-bottom, 22px));
-    color: #F4E4C1; box-shadow: 0 -20px 60px rgba(0,0,0,0.7);
+    background: #F3EEE4;
+    border-radius: 28px 28px 0 0;
+    padding: 12px 24px max(22px, env(safe-area-inset-bottom, 22px));
+    color: #2B2722; box-shadow: 0 -18px 50px rgba(21,18,15,0.45);
+    font-family: var(--font-sans);
   }
-  /* Yerin fotoğrafı arkada bulanık, üstte kapak olarak */
-  .sr-zemin { position: absolute; inset: -40px; background-size: cover; background-position: center; filter: blur(34px) saturate(0.8); opacity: 0.32; z-index: 0; }
-  .sr-zemin::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,17,14,0.35) 0%, #14110E 62%); }
-  .sr-modal-icerik > *:not(.sr-zemin) { position: relative; z-index: 1; }
-  .sr-handle { width: 40px; height: 4px; background: rgba(201,169,106,0.35); border-radius: 99px; margin: 0 auto 14px; }
+  .sr-modal-icerik::before { content: ''; position: absolute; inset: 0; background: url('/assets/acilis-desen.svg') 0 0 / 430px; opacity: 0.35; pointer-events: none; }
+  .sr-modal-icerik::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, transparent, #A8803F 20%, #C9A96A 50%, #A8803F 80%, transparent); }
+  .sr-zemin { display: none; }
+  .sr-modal-icerik > * { position: relative; z-index: 1; }
+  .sr-handle { width: 38px; height: 4px; background: rgba(43,39,34,0.18); border-radius: 99px; margin: 0 auto 6px; }
   .sr-header { display: flex; justify-content: flex-end; }
-  .sr-kapat { width: 34px; height: 34px; background: rgba(255,255,255,0.07); border: 1px solid rgba(201,169,106,0.28); color: var(--gold); border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 15px; }
-  .sr-kapak { width: 168px; height: 168px; margin: -6px auto 16px; border-radius: 20px; background: #2B2722 center/cover no-repeat; box-shadow: 0 18px 40px rgba(0,0,0,0.55), 0 0 0 1px rgba(201,169,106,0.25); display: flex; align-items: center; justify-content: center; }
-  .sr-kapak.bos::before { content: ''; width: 64px; height: 64px; background: url('/assets/favicon.svg') center/contain no-repeat; opacity: 0.85; }
-  .sr-baslik { font-family: var(--font-display); font-size: 21px; font-weight: 700; color: #F4E4C1; letter-spacing: 1.5px; text-align: center; line-height: 1.25; }
-  .sr-altbaslik { color: rgba(201,169,106,0.9); font-size: 12.5px; text-align: center; margin: 5px 0 0; letter-spacing: 0.3px; }
-  .sr-dalga { display: flex; justify-content: center; align-items: center; gap: 3px; height: 30px; margin: 14px 0 6px; opacity: 0.3; transition: opacity 0.3s; }
+  .sr-kapat { width: 34px; height: 34px; background: rgba(255,255,255,0.6); border: 1px solid rgba(135,101,44,0.35); color: #2B2722; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+  .sr-kapak { display: block; width: 150px; height: 168px; margin: -18px auto 14px; filter: drop-shadow(0 12px 22px rgba(43,39,34,0.28)); }
+  .sr-baslik { font-family: var(--font-display); font-size: 22px; font-weight: 700; color: #2B2722; letter-spacing: 2px; text-align: center; line-height: 1.25; }
+  .sr-altbaslik { color: #87652C; font-size: 11px; font-weight: 700; text-align: center; margin: 6px 0 0; letter-spacing: 2.5px; text-transform: uppercase; }
+  .sr-altbaslik::before, .sr-altbaslik::after { content: ''; display: inline-block; width: 22px; height: 1px; background: #A8803F; vertical-align: middle; margin: 0 10px; opacity: 0.7; }
+  #srIpucu.sr-altbaslik { text-transform: none; letter-spacing: 0; font-weight: 500; color: #6E6458; }
+  #srIpucu.sr-altbaslik::before, #srIpucu.sr-altbaslik::after { display: none; }
+  .sr-dalga { display: flex; justify-content: center; align-items: center; gap: 3px; height: 26px; margin: 14px 0 4px; opacity: 0.35; transition: opacity 0.3s; }
   .sr-dalga.calan { opacity: 1; }
-  .sr-dalga .bar { width: 3px; height: 30%; border-radius: 99px; background: linear-gradient(to top, var(--bronze), var(--gold)); }
+  .sr-dalga .bar { width: 3px; height: 30%; border-radius: 99px; background: #A8803F; }
   .sr-dalga.calan .bar { animation: sr-wave 1.3s ease-in-out infinite; }
   .sr-dalga .bar:nth-child(2n) { animation-delay: 0.15s; }
   .sr-dalga .bar:nth-child(3n) { animation-delay: 0.3s; }
   .sr-dalga .bar:nth-child(5n) { animation-delay: 0.45s; }
-  .sr-zaman { text-align: center; font-variant-numeric: tabular-nums; margin: 4px 0 10px; }
-  .sr-zaman #srSimdi { font-size: 34px; font-weight: 600; color: #F4E4C1; letter-spacing: 0.5px; }
-  .sr-zaman .ayrac { font-size: 18px; color: rgba(244,228,193,0.4); margin: 0 6px; }
-  .sr-zaman #srToplam { font-size: 18px; color: rgba(244,228,193,0.6); }
   @keyframes sr-wave { 0%,100% { height: 22%; } 50% { height: 100%; } }
-  .sr-ilerleme-wrap { margin: 0 0 6px; }
+  .sr-zaman { text-align: center; font-variant-numeric: tabular-nums; margin: 2px 0 8px; }
+  .sr-zaman #srSimdi { font-size: 36px; font-weight: 600; color: #2B2722; letter-spacing: 0.5px; }
+  .sr-zaman .ayrac { font-size: 18px; color: rgba(43,39,34,0.35); margin: 0 6px; }
+  .sr-zaman #srToplam { font-size: 18px; color: #6E6458; font-weight: 500; }
+  .sr-ilerleme-wrap { margin: 0 0 4px; }
   .sr-ilerleme { position: relative; height: 26px; cursor: pointer; touch-action: none; }
-  .sr-ilerleme::before { content: ''; position: absolute; left: 0; right: 0; top: 11px; height: 4px; background: rgba(244,228,193,0.16); border-radius: 99px; }
-  .sr-ilerleme-dolu { position: absolute; left: 0; top: 11px; height: 4px; background: linear-gradient(to right, var(--bronze), var(--gold)); width: 0%; border-radius: 99px; }
-  .sr-ilerleme-dolu::after { content: ''; position: absolute; right: -8px; top: -6px; width: 16px; height: 16px; border-radius: 50%; background: #F4E4C1; box-shadow: 0 0 0 4px rgba(201,169,106,0.3), 0 2px 6px rgba(0,0,0,0.5); }
-  .sr-sureler { display: flex; justify-content: space-between; font-size: 12.5px; color: rgba(244,228,193,0.75); font-variant-numeric: tabular-nums; }
-  .sr-kontroller { display: flex; justify-content: center; align-items: center; gap: 30px; margin: 14px 0 6px; }
-  .sr-btn { width: 54px; height: 54px; background: none; border: none; color: #F4E4C1; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; position: relative; padding: 0; }
+  .sr-ilerleme::before { content: ''; position: absolute; left: 0; right: 0; top: 11px; height: 4px; background: rgba(43,39,34,0.12); border-radius: 99px; }
+  .sr-ilerleme-dolu { position: absolute; left: 0; top: 11px; height: 4px; background: linear-gradient(to right, #A8803F, #87652C); width: 0%; border-radius: 99px; }
+  .sr-ilerleme-dolu::after { content: ''; position: absolute; right: -8px; top: -6px; width: 16px; height: 16px; border-radius: 50%; background: #87652C; box-shadow: 0 0 0 3px #F3EEE4, 0 2px 6px rgba(43,39,34,0.35); }
+  .sr-sureler { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 500; color: #6E6458; font-variant-numeric: tabular-nums; }
+  .sr-kontroller { display: flex; justify-content: center; align-items: center; gap: 30px; margin: 12px 0 4px; }
+  .sr-btn { width: 54px; height: 54px; background: none; border: none; color: #2B2722; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; position: relative; padding: 0; }
   .sr-btn svg { width: 30px; height: 30px; }
   .sr-btn .sr-sn { position: absolute; font-size: 9.5px; font-weight: 700; top: 50%; left: 50%; transform: translate(-50%, -36%); }
-  .sr-btn:active { background: rgba(255,255,255,0.08); }
-  .sr-btn.main { width: 74px; height: 74px; background: var(--gold); color: var(--obsidian); box-shadow: 0 8px 26px rgba(201,169,106,0.38); }
-  .sr-btn.main svg { width: 30px; height: 30px; }
-  .sr-hiz { display: flex; justify-content: center; gap: 4px; margin: 14px auto 0; padding: 4px; background: rgba(255,255,255,0.05); border-radius: 999px; width: max-content; }
-  .sr-hiz-btn { padding: 6px 13px; background: transparent; border: none; color: rgba(244,228,193,0.6); border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer; font-variant-numeric: tabular-nums; }
-  .sr-hiz-btn.aktif { background: rgba(201,169,106,0.25); color: #F4E4C1; }
-  .sr-yukleniyor, .sr-hata { text-align: center; font-size: 12.5px; padding: 4px 6px 8px; display: none; }
-  .sr-yukleniyor { color: var(--gold); }
-  .sr-hata { color: #E28B6B; }
+  .sr-btn:active { background: rgba(135,101,44,0.12); }
+  .sr-btn.main { width: 74px; height: 74px; background: #2B2722; color: #F3EEE4; box-shadow: 0 0 0 4px #F3EEE4, 0 0 0 5px rgba(168,128,63,0.6), 0 10px 24px rgba(43,39,34,0.35); }
+  .sr-btn.main:active { background: #3A342D; }
+  .sr-btn.main svg { width: 28px; height: 28px; }
+  .sr-hiz { display: flex; justify-content: center; gap: 4px; margin: 14px auto 0; padding: 4px; background: rgba(43,39,34,0.06); border: 1px solid rgba(135,101,44,0.18); border-radius: 999px; width: max-content; }
+  .sr-hiz-btn { padding: 6px 13px; background: transparent; border: none; color: #6E6458; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer; font-variant-numeric: tabular-nums; }
+  .sr-hiz-btn.aktif { background: #87652C; color: #FFFFFF; }
+  .sr-yukleniyor, .sr-hata { text-align: center; font-size: 12.5px; font-weight: 500; padding: 4px 6px 8px; display: none; }
+  .sr-yukleniyor { color: #87652C; }
+  .sr-hata { color: #A4442A; }
   .sr-yukleniyor.goster, .sr-hata.goster { display: block; }
 
   /* ── FILM & AI PORTRE MODALS (Unified Obsidian & Bronze) ── */
@@ -7535,9 +7539,9 @@ function srZamanYaz(gecen, toplam, yaklasik) {
 }
 function srKapakAyarla(yer) {
   const u = yer && typeof fotoUrl === 'function' ? fotoUrl(yer) : null;
-  const k = document.getElementById('srKapak'), z = document.getElementById('srZemin');
-  k.style.backgroundImage = u ? `url("${u}")` : ''; k.classList.toggle('bos', !u);
-  z.style.backgroundImage = u ? `url("${u}")` : '';
+  const img = document.getElementById('srKapakImg');
+  img.setAttribute('href', u || ''); img.style.display = u ? '' : 'none';
+  document.getElementById('srKapakLogo').style.display = u ? 'none' : '';
 }
 
 function srCalmaDurumu(calan) {
@@ -8639,7 +8643,14 @@ const origFilmiYapAc = typeof filmiYapAc === 'function' ? filmiYapAc : null;
     <div class="sr-header">
       <button class="sr-kapat" onclick="sesliRehberKapat()" aria-label="Kapat">✕</button>
     </div>
-    <div class="sr-kapak bos" id="srKapak"></div>
+    <svg class="sr-kapak" id="srKapak" viewBox="0 0 150 168" aria-hidden="true">
+      <defs><clipPath id="srKemer"><path d="M3 165 V92 C3 56 22 26 75 4 C128 26 147 56 147 92 V165 Z"/></clipPath></defs>
+      <path d="M3 165 V92 C3 56 22 26 75 4 C128 26 147 56 147 92 V165 Z" fill="#2B2722"/>
+      <g id="srKapakLogo" fill="none" stroke="#C9A96A" stroke-linecap="round" stroke-linejoin="round" transform="translate(39 52) scale(0.62)"><path d="M24 106 V78 C24 52 40 30 60 17 C80 30 96 52 96 78 V106" stroke-width="7"/><path d="M38 106 V81 C38 62 48 48 60 39 C72 48 82 62 82 81 V106" stroke-width="2.6"/><path d="M12 74 H108" stroke-width="2.6"/><path d="M12 106 H108" stroke-width="2.6"/></g>
+      <image id="srKapakImg" x="0" y="0" width="150" height="168" preserveAspectRatio="xMidYMid slice" clip-path="url(#srKemer)" href=""/>
+      <path d="M3 165 V92 C3 56 22 26 75 4 C128 26 147 56 147 92 V165 Z" fill="none" stroke="#A8803F" stroke-width="2.5"/>
+      <path d="M12 165 V94 C12 62 29 35 75 15 C121 35 138 62 138 94 V165" fill="none" stroke="#F3EEE4" stroke-width="1" opacity="0.45"/>
+    </svg>
     <div class="sr-baslik" id="srBaslik">EFES</div>
     <div class="sr-altbaslik" id="srAltbaslik">Sesli rehber</div>
 
