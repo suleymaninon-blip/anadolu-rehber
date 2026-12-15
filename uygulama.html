@@ -4334,7 +4334,8 @@ function yolTarifiAc() {
 }
 
 function haritaAc(odakId) {
-  const liste = getFiltreli();
+  // Harita her zaman bütün yerleri gösterir; Keşfet'teki filtre (bölge, sesli rehber, arama, zaman) haritayı daraltmaz
+  const liste = YERLER;
   document.getElementById('haritaBaslik').textContent = `${liste.length} Ören Yeri`;
   document.getElementById('haritaEkrani').classList.add('acik');
 
