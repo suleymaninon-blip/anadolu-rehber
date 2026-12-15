@@ -6672,47 +6672,140 @@ function planYerBagla(kutu) {
   });
 }
 
-function planPdfIndir() {
+// Gerçek PDF dosyası üretir (telefonda yazdırma penceresi açılmıyordu). Kütüphaneler sitede:
+// /assets/pdf/ (jsPDF, html2canvas; MIT), yalnız düğmeye basılınca yüklenir. Sayfa bölüm bölüm
+// resme çevrilir, gün blokları sayfa arasında bölünmez. Sonra paylaş menüsü ya da indirme.
+let planPdfDosya = null;
+function betikYukle(src) {
+  return new Promise((ok, hata) => {
+    if (document.querySelector(`script[src="${src}"]`)) return ok();
+    const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = hata; document.head.appendChild(s);
+  });
+}
+const PDF_YAZI = {
+  tr: ['PDF hazırlanıyor…', 'PDF hazır · Paylaş', 'PDF oluşturulamadı. Lütfen tekrar deneyin.'],
+  en: ['Preparing PDF…', 'PDF ready · Share', 'Could not create the PDF. Please try again.'],
+  de: ['PDF wird erstellt…', 'PDF fertig · Teilen', 'PDF konnte nicht erstellt werden. Bitte erneut versuchen.'],
+  ru: ['Готовим PDF…', 'PDF готов · Поделиться', 'Не удалось создать PDF. Попробуйте ещё раз.'],
+  ja: ['PDFを作成中…', 'PDF完成・共有', 'PDFを作成できませんでした。もう一度お試しください。'],
+};
+async function planPdfPaylas(dosya) {
+  if (navigator.canShare && navigator.canShare({ files: [dosya] })) {
+    try { await navigator.share({ files: [dosya], title: dosya.name }); return true; }
+    catch (e) { if (e.name === 'AbortError') return true; if (e.name === 'NotAllowedError') return false; }
+  }
+  const url = URL.createObjectURL(dosya);
+  const a = document.createElement('a'); a.href = url; a.download = dosya.name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+  return true;
+}
+async function planPdfIndir() {
+  const btn = document.querySelector('.plan-indir-btn');
+  const Y = PDF_YAZI[aktifDil] || PDF_YAZI.tr;
+  const eskiYazi = 'PDF Olarak İndir & Paylaş';
+  // İkinci dokunuş: PDF zaten hazır (paylaşım izni ilk seferde zaman aşımına uğradıysa)
+  if (planPdfDosya) { const d = planPdfDosya; planPdfDosya = null; btn.classList.remove('ceviri-yok'); btn.textContent = eskiYazi; await planPdfPaylas(d); return; }
+  if (btn.disabled) return;
+  btn.disabled = true; btn.classList.add('ceviri-yok'); btn.textContent = Y[0];
   const P = PLAN_YAZI[aktifDil] || PLAN_YAZI.tr;
   const icerik = planMd(planSonMetin || document.getElementById('planSonucMetin').innerText);
   const gun = document.getElementById('planGun').value;
   const konum = document.getElementById('planKonum').value.trim() || 'Türkiye';
-  const esc = x => x.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const html = `<!DOCTYPE html><html lang="${aktifDil}"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Anatolia Guides · ${esc(P.baslik)}</title>
-  <link rel="stylesheet" href="${location.origin}/assets/fonts/fonts.css">
-  <style>
-    @page { margin: 16mm 14mm; }
-    body { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; max-width: 720px; margin: 32px auto; padding: 0 22px; color: #2B2722; line-height: 1.6; font-size: 13.5px; }
-    header { text-align: center; padding-bottom: 18px; border-bottom: 1px solid #E6DECF; margin-bottom: 18px; }
-    header svg { width: 34px; height: 32px; }
-    .marka { font-family: Cinzel, Georgia, serif; letter-spacing: 6px; font-size: 13px; color: #87652C; margin-top: 6px; }
-    .alt { color: #8E887E; font-size: 12px; margin-top: 4px; }
-    .pl-baslik { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 30px; font-weight: 600; margin: 0 0 6px; line-height: 1.15; text-align: center; }
-    .pl-ozet { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 17px; text-align: center; color: #57524A; margin: 0 0 8px; }
-    .pl-gun { border-top: 1px solid #E6DECF; padding-top: 16px; margin-top: 18px; break-inside: avoid-page; }
-    .pl-gun-no { display: inline-block; font-family: Cinzel, Georgia, serif; font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #fff; background: #87652C; border-radius: 999px; padding: 4px 11px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    h4 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 22px; font-weight: 600; margin: 6px 0 8px; }
-    h5 { font-size: 14px; margin: 14px 0 4px; padding-left: 11px; border-left: 3px solid #C9A96A; break-after: avoid; }
-    p { margin: 0 0 8px; } ul, ol { margin: 4px 0 10px; padding-left: 18px; } li { margin: 3px 0; } li::marker { color: #87652C; }
-    .pl-satir { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px dashed #E6DECF; }
-    .pl-satir span:last-child { font-weight: 600; }
-    footer { margin-top: 30px; padding-top: 14px; border-top: 1px solid #E6DECF; color: #8E887E; font-size: 11px; text-align: center; line-height: 1.5; }
-  </style></head><body>
-  <header><svg viewBox="8 12 104 98"><g fill="none" stroke="#87652C" stroke-linecap="round" stroke-linejoin="round"><path d="M24 106 V78 C24 52 40 30 60 17 C80 30 96 52 96 78 V106" stroke-width="7"/><path d="M38 106 V81 C38 62 48 48 60 39 C72 48 82 62 82 81 V106" stroke-width="2.6"/><path d="M12 74 H108" stroke-width="2.6"/><path d="M12 106 H108" stroke-width="2.6"/></g></svg>
-  <div class="marka">ANATOLIA GUIDES</div><div class="alt">${esc(P.baslik)} · ${esc(P.gunler.replace('{n}', gun))} · ${esc(konum)}</div></header>
-  ${icerik}
-  <footer>${esc(P.not)}<br>© ${new Date().getFullYear()} Anatolia Guides · anatoliaguides.com</footer>
-  <script>window.addEventListener('load',function(){setTimeout(function(){window.print()},500)});<\/script>
-  </body></html>`;
-  const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const w = window.open(url, '_blank');
-  if (!w) {
-    const a = document.createElement('a');
-    a.href = url; a.download = `anatolia-guides-plan-${gun}.html`; a.click();
+  const esc = x => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const kap = document.createElement('div');
+  kap.className = 'pdf-kap ceviri-yok';
+  kap.setAttribute('lang', aktifDil);
+  kap.innerHTML = `<style>
+    .pdf-kap { position: fixed; left: -10000px; top: 0; width: 720px; background: #fff; color: #2B2722; font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; line-height: 1.6; font-size: 14px; }
+    .pdf-kap .pb { padding: 0 34px; background: #fff; display: flow-root; }
+    .pdf-kap .pl-gun-dvm { display: flow-root; }
+    .pdf-kap header { text-align: center; padding: 30px 0 18px; border-bottom: 1px solid #E6DECF; margin-bottom: 6px; }
+    .pdf-kap header svg { width: 34px; height: 32px; }
+    .pdf-kap .marka { font-family: Cinzel, Georgia, serif; letter-spacing: 6px; font-size: 13px; color: #87652C; margin-top: 6px; }
+    .pdf-kap .alt { color: #8E887E; font-size: 12px; margin-top: 4px; }
+    .pdf-kap .pl-baslik { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 30px; font-weight: 600; margin: 14px 0 6px; line-height: 1.15; text-align: center; }
+    .pdf-kap .pl-ozet { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 17px; text-align: center; color: #57524A; margin: 0 0 8px; }
+    .pdf-kap .pl-gun { border-top: 1px solid #E6DECF; padding-top: 16px; margin-top: 12px; }
+    .pdf-kap .pl-gun-no { display: inline-block; font-family: Cinzel, Georgia, serif; font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #fff; background: #87652C; border-radius: 999px; padding: 4px 11px; }
+    .pdf-kap h4 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 22px; font-weight: 600; margin: 6px 0 8px; }
+    .pdf-kap h5 { font-size: 14px; margin: 14px 0 4px; padding-left: 11px; border-left: 3px solid #C9A96A; }
+    .pdf-kap p { margin: 0 0 8px; } .pdf-kap ul, .pdf-kap ol { margin: 4px 0 10px; padding-left: 18px; } .pdf-kap li { margin: 3px 0; }
+    .pdf-kap .pl-satir { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px dashed #E6DECF; }
+    .pdf-kap .pl-satir span:last-child { font-weight: 600; }
+    .pdf-kap .pl-yer { display: none; }
+    .pdf-kap footer { margin-top: 22px; padding: 14px 0 26px; border-top: 1px solid #E6DECF; color: #8E887E; font-size: 11px; text-align: center; line-height: 1.5; }
+  </style>
+  <div class="pb"><header><svg viewBox="8 12 104 98"><g fill="none" stroke="#87652C" stroke-linecap="round" stroke-linejoin="round"><path d="M24 106 V78 C24 52 40 30 60 17 C80 30 96 52 96 78 V106" stroke-width="7"/><path d="M38 106 V81 C38 62 48 48 60 39 C72 48 82 62 82 81 V106" stroke-width="2.6"/><path d="M12 74 H108" stroke-width="2.6"/><path d="M12 106 H108" stroke-width="2.6"/></g></svg>
+  <div class="marka">ANATOLIA GUIDES</div><div class="alt">${esc(P.baslik)} · ${esc(P.gunler.replace('{n}', gun))} · ${esc(konum)}</div></header></div>
+  <div class="pb pdf-icerik">${icerik}</div>
+  <div class="pb"><footer>${esc(P.not)}<br>© ${new Date().getFullYear()} Anatolia Guides · anatoliaguides.com</footer></div>`;
+  document.body.appendChild(kap);
+  try {
+    await Promise.all([betikYukle('/assets/pdf/html2canvas.min.js'), betikYukle('/assets/pdf/jspdf.umd.min.js')]);
+    if (document.fonts && document.fonts.ready) await document.fonts.ready;
+    // Bloklar: üst bilgi, içeriğin her üst düzey öğesi (gün kutuları bölünmez), alt bilgi
+    const icerikKutu = kap.querySelector('.pdf-icerik');
+    const bloklar = [kap.children[1]];
+    // Gün kutuları başlıkları altındaki ilk öğeyle birlikte, öğe öğe bölünür: sayfa yalnız öğe arasında biter
+    const sar = (dugumler, sinif) => {
+      const d = document.createElement('div'); d.className = 'pb'; icerikKutu.before(d);
+      const ic = sinif ? document.createElement(sinif === 'pl-gun' ? 'section' : 'div') : d;
+      if (sinif) { ic.className = sinif; d.appendChild(ic); }
+      dugumler.forEach(n => ic.appendChild(n)); bloklar.push(d);
+    };
+    [...icerikKutu.children].forEach(c => {
+      if (!c.classList.contains('pl-gun')) return sar([c]);
+      let grup = [], ilk = true;
+      [...c.children].forEach(n => {
+        grup.push(n);
+        if (!/^(H4|H5)$/.test(n.tagName) && !n.classList.contains('pl-gun-no')) { sar(grup, ilk ? 'pl-gun' : 'pl-gun-dvm'); grup = []; ilk = false; }
+      });
+      if (grup.length) sar(grup, ilk ? 'pl-gun' : 'pl-gun-dvm');
+      c.remove();
+    });
+    icerikKutu.remove();
+    bloklar.push(kap.lastElementChild);
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF({ unit: 'mm', format: 'a4', compress: true });
+    const SG = 210, SY = 297, UST = 12, ALT = 12;
+    const mmPx = SG / 720; // 720 px genişlik = sayfa genişliği
+    let y = UST;
+    for (const blok of bloklar) {
+      if (!blok.offsetHeight) continue;
+      const tuval = await html2canvas(blok, { scale: 2, backgroundColor: '#ffffff', logging: false, useCORS: false });
+      const yukMm = blok.offsetHeight * mmPx;
+      const bos = SY - ALT - y;
+      if (yukMm <= bos) {
+        pdf.addImage(tuval.toDataURL('image/jpeg', 0.82), 'JPEG', 0, y, SG, yukMm, undefined, 'FAST'); y += yukMm;
+      } else {
+        const sayfaYuk = SY - UST - ALT;
+        if (yukMm <= sayfaYuk) { pdf.addPage(); y = UST; pdf.addImage(tuval.toDataURL('image/jpeg', 0.82), 'JPEG', 0, y, SG, yukMm, undefined, 'FAST'); y += yukMm; continue; }
+        // Bir sayfadan uzun blok: dilimlere böl
+        if (bos < 40) { pdf.addPage(); y = UST; }
+        const pxMm = tuval.height / yukMm;
+        let kaynakY = 0;
+        while (kaynakY < tuval.height) {
+          const dilimMm = Math.min(SY - ALT - y, (tuval.height - kaynakY) / pxMm);
+          const dilimPx = Math.round(dilimMm * pxMm);
+          const c = document.createElement('canvas'); c.width = tuval.width; c.height = dilimPx;
+          c.getContext('2d').drawImage(tuval, 0, kaynakY, tuval.width, dilimPx, 0, 0, tuval.width, dilimPx);
+          pdf.addImage(c.toDataURL('image/jpeg', 0.82), 'JPEG', 0, y, SG, dilimMm, undefined, 'FAST');
+          kaynakY += dilimPx; y += dilimMm;
+          if (kaynakY < tuval.height) { pdf.addPage(); y = UST; }
+        }
+      }
+    }
+    const ad = `anatolia-guides-plan-${gun}${aktifDil === 'tr' ? '-gun' : '-days'}.pdf`;
+    const dosya = new File([pdf.output('blob')], ad, { type: 'application/pdf' });
+    const tamam = await planPdfPaylas(dosya);
+    if (!tamam) { planPdfDosya = dosya; btn.textContent = Y[1]; btn.disabled = false; return; }
+  } catch (e) {
+    console.error(e); alert(Y[2]);
+  } finally {
+    kap.remove();
   }
-  setTimeout(() => URL.revokeObjectURL(url), 60000);
+  btn.disabled = false; btn.classList.remove('ceviri-yok'); btn.textContent = eskiYazi;
 }
 // ─────────────────────────────────────────────────────────────────────────────
 
