@@ -3246,6 +3246,10 @@ const ARAYUZ_SATIRLAR = [
   ['Yakınımdaki ören yerleri','Sites near me','Stätten in meiner Nähe','Места рядом со мной','近くの遺跡'],
   ['Yakınımdaki Ören Yerleri','Sites Near Me','Stätten in meiner Nähe','Места рядом со мной','近くの遺跡'],
   ['Bulunduğunuz şehri seçin','Choose your city','Wählen Sie Ihre Stadt','Выберите ваш город','現在いる都市を選んでください'],
+  ['Konumunuz alınıyor…','Finding your location…','Standort wird ermittelt…','Определяем ваше местоположение…','現在地を取得しています…'],
+  ['Konumunuz alınamadı. Bulunduğunuz şehri seçin.','Your location could not be found. Choose your city.','Ihr Standort konnte nicht ermittelt werden. Wählen Sie Ihre Stadt.','Не удалось определить местоположение. Выберите город.','現在地を取得できませんでした。都市を選んでください。'],
+  ['Türkiye dışındasınız. Gezeceğiniz şehri seçin.','You are outside Türkiye. Choose the city you will visit.','Sie sind nicht in der Türkei. Wählen Sie die Stadt, die Sie besuchen.','Вы не в Турции. Выберите город, который посетите.','トルコ国外にいます。訪れる都市を選んでください。'],
+  ['Başka bir şehir seç','Choose another city','Andere Stadt wählen','Выбрать другой город','別の都市を選ぶ'],
   ['Sonuç bulunamadı.','No results found.','Keine Ergebnisse.','Ничего не найдено.','見つかりませんでした。'],
   ['Farklı bir terim dene.','Try a different term.','Versuche einen anderen Begriff.','Попробуйте другой запрос.','別の言葉で検索してください。'],
   ['Sonuç yok.','No results.','Keine Ergebnisse.','Нет результатов.','結果なし。'],
@@ -7380,7 +7384,7 @@ function yakinHesapla(kulLat, kulLon) {
         </div>
         <div class="mesafe-badge">📍 ${mesafeTxt}</div>
       </div>`;
-  }).join('');
+  }).join('') + yakinSehirAltSatir();
 }
 
 function yakinHeaderTikla() {
@@ -7408,13 +7412,30 @@ const SEHIR_KOORDINATLARI = {
   'Karabük':[41.2000,32.6200],'Sinop':[42.0258,35.1536],
 };
 
+// Önce telefonun konumu (GPS); izin yoksa, alınamazsa ya da Türkiye dışındaysa şehir listesi
+const turkiyedeMi = k => k[0] > 35.5 && k[0] < 42.5 && k[1] > 25.5 && k[1] < 45;
+function yakinSehirAltSatir() {
+  return `<div style="text-align:center;margin-top:16px"><span onclick="yakinSehirListesi()" style="display:inline-block;color:#C9A96A;font-size:13px;border-bottom:1px solid rgba(201,169,106,0.5);padding-bottom:2px;cursor:pointer">Başka bir şehir seç</span></div>`;
+}
 function yakinPillSec(el) {
-  const panel = document.getElementById('yakinPanel');
+  document.getElementById('yakinPanel').classList.add('acik');
   const liste = document.getElementById('yakinListesi');
-  panel.classList.add('acik');
-  const sehirler = Object.keys(SEHIR_KOORDINATLARI).sort();
+  if (benKonum) { yakinHesapla(benKonum[0], benKonum[1]); return; }
+  if (!navigator.geolocation) { yakinSehirListesi('Konumunuz alınamadı. Bulunduğunuz şehri seçin.'); return; }
+  liste.innerHTML = '<div style="color:#C9A96A;text-align:center;padding:24px;font-size:13px">Konumunuz alınıyor…</div>';
+  navigator.geolocation.getCurrentPosition(pos => {
+    const k = [pos.coords.latitude, pos.coords.longitude];
+    if (!turkiyedeMi(k)) { yakinSehirListesi('Türkiye dışındasınız. Gezeceğiniz şehri seçin.'); return; }
+    benKonum = k;
+    if (document.getElementById('yakinPanel').classList.contains('acik')) yakinHesapla(k[0], k[1]);
+  }, () => yakinSehirListesi('Konumunuz alınamadı. Bulunduğunuz şehri seçin.'),
+  { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
+}
+function yakinSehirListesi(not) {
+  const liste = document.getElementById('yakinListesi');
+  const sehirler = Object.keys(SEHIR_KOORDINATLARI).sort((a, b) => a.localeCompare(b, 'tr'));
   liste.innerHTML = `
-    <div style="color:#F5D5A0;font-size:13px;margin-bottom:12px;text-align:center;letter-spacing:0.5px">Bulunduğunuz şehri seçin</div>
+    <div style="color:#F5D5A0;font-size:13px;margin-bottom:12px;text-align:center;letter-spacing:0.5px">${not || 'Bulunduğunuz şehri seçin'}</div>
     <div style="display:flex;flex-wrap:wrap;gap:8px">
       ${sehirler.map(s => `<div onclick="sehirdenHesapla('${s}')" style="background:rgba(255,255,255,0.07);border:1px solid rgba(135,101,44,0.3);border-radius:20px;padding:7px 14px;font-size:13px;color:#F5D5A0;cursor:pointer">${s}</div>`).join('')}
     </div>`;
@@ -8851,7 +8872,7 @@ function acilisKonumIste() {
   const sonra = () => { if (!bitti) { bitti = true; acilisIleri(); } };
   navigator.geolocation.getCurrentPosition(pos => {
     const k = [pos.coords.latitude, pos.coords.longitude];
-    if (k[0] > 35.5 && k[0] < 42.5 && k[1] > 25.5 && k[1] < 45) benKonum = k;
+    if (turkiyedeMi(k)) benKonum = k;
     sonra();
   }, sonra, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
 }
