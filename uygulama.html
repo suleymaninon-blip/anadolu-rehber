@@ -58,6 +58,7 @@
     max-height: 932px;
     background: var(--bg);
     overflow: hidden;
+    overflow: clip; /* hidden kutu yine de kaydırılabiliyordu (klavye, scrollIntoView): kapalı test/plan ekranları alttan görünüyordu */
     position: relative;
     display: flex;
     flex-direction: column;
@@ -931,6 +932,9 @@
   .plan-sonuc-metin .pl-satir span:last-child { font-weight: 600; color: var(--ink); text-align: right; }
   .plan-sonuc-metin .pl-yer { display: inline-block; margin: 0 0 6px 14px; font-size: 12px; font-weight: 600; color: var(--bronze); cursor: pointer; }
   .plan-not { font-size: 11.5px; color: var(--muted); line-height: 1.5; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--border); }
+  .plan-rehber { margin-top: 10px; }
+  .plan-rehber-btn { width: 100%; background: transparent; color: #87652C; border: 1.5px solid #87652C; border-radius: 12px; padding: 12px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .plan-rehber-not { font-size: 11.5px; color: var(--muted); text-align: center; margin-top: 7px; line-height: 1.45; }
   .plan-indir-btn { width: 100%; background: var(--ink); color: #fff; border: none; border-radius: 12px; padding: 13px; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 14px; }
 
   /* ── ALT NAVİGASYON (5 Clean SVG Tabs) ── */
@@ -970,10 +974,11 @@
     background: var(--obsidian); border-top: 1px solid rgba(201,169,106,0.35);
     border-radius: 26px 26px 0 0; z-index: 1100;
     max-height: 74vh; overflow-y: auto; padding: 20px 18px 28px;
-    transition: transform 0.35s cubic-bezier(0.32,0.72,0,1);
+    transition: transform 0.35s cubic-bezier(0.32,0.72,0,1), visibility 0s linear 0.35s;
     box-shadow: 0 -16px 48px rgba(0,0,0,0.55);
+    visibility: hidden; /* kapalıyken iPhone'da klavye kapanınca ekranın altından görünüyordu */
   }
-  .yakin-panel.acik { transform: translate(-50%, 0); }
+  .yakin-panel.acik { transform: translate(-50%, 0); visibility: visible; transition: transform 0.35s cubic-bezier(0.32,0.72,0,1); }
   .yakin-panel-baslik {
     display: flex; align-items: center; justify-content: space-between;
     margin-bottom: 16px; font-family: var(--font-display);
@@ -1607,6 +1612,10 @@
         <div class="plan-sonuc-metin ceviri-yok" id="planSonucMetin"></div>
         <div class="plan-not ceviri-yok" id="planNot"></div>
         <button class="plan-indir-btn" onclick="planPdfIndir()">PDF Olarak İndir & Paylaş</button>
+        <div class="plan-rehber" id="planRehber" style="display:none">
+          <button class="plan-rehber-btn" onclick="planRehberBul()">Bu rotadaki yerler için ruhsatlı rehber bul</button>
+          <div class="plan-rehber-not">Rehberle doğrudan anlaşırsınız. Tur, ulaşım ya da konaklama satmayız.</div>
+        </div>
       </div>
     </div>
   </div>
@@ -2055,6 +2064,18 @@ document.documentElement.lang = aktifDil;
 // fotoğrafıyla yapay zekâ portresi yapan "Filmimi Yap" kapalı. Açmak için true yap.
 const FORMLAR_ACIK = false;
 const FILMIM_ACIK = false;
+// Tur planının altındaki "ruhsatlı rehber bul" düğmesi: onaylı rehber yokken ve iletişim formu kapalıyken boş listeye
+// gideceği için gizli. İlk rehberler onaylanıp FORMLAR_ACIK true olunca bunu da true yap (15 Aralık 2026).
+const PLAN_REHBER_ACIK = false;
+// iPhone'da klavye kapanınca pencere kaymış kalıyordu (uygulamanın altında boşluk görünüyordu): yerine getir
+document.addEventListener('focusout', e => {
+  if (!/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  setTimeout(() => {
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
+    if (window.scrollY || document.documentElement.scrollTop) window.scrollTo(0, 0);
+    document.querySelectorAll('.phone').forEach(f => { if (f.scrollTop) f.scrollTop = 0; });
+  }, 120);
+});
 document.documentElement.classList.toggle('formlar-kapali', !FORMLAR_ACIK);
 document.documentElement.classList.toggle('filmim-kapali', !FILMIM_ACIK);
 const KAPALI_NOT = {
@@ -3249,6 +3270,9 @@ const ARAYUZ_SATIRLAR = [
   ['Konumunuz alınıyor…','Finding your location…','Standort wird ermittelt…','Определяем ваше местоположение…','現在地を取得しています…'],
   ['Konumunuz alınamadı. Bulunduğunuz şehri seçin.','Your location could not be found. Choose your city.','Ihr Standort konnte nicht ermittelt werden. Wählen Sie Ihre Stadt.','Не удалось определить местоположение. Выберите город.','現在地を取得できませんでした。都市を選んでください。'],
   ['Türkiye dışındasınız. Gezeceğiniz şehri seçin.','You are outside Türkiye. Choose the city you will visit.','Sie sind nicht in der Türkei. Wählen Sie die Stadt, die Sie besuchen.','Вы не в Турции. Выберите город, который посетите.','トルコ国外にいます。訪れる都市を選んでください。'],
+  ['Bu rotadaki yerler için ruhsatlı rehber bul','Find a licensed guide for the sites on this route','Lizenzierte Reiseleiter für die Orte dieser Route finden','Найти лицензированного гида для мест этого маршрута','このルートの遺跡の公認ガイドを探す'],
+  ['Rehberle doğrudan anlaşırsınız. Tur, ulaşım ya da konaklama satmayız.','You arrange directly with the guide. We do not sell tours, transport or accommodation.','Sie vereinbaren alles direkt mit dem Reiseleiter. Wir verkaufen keine Touren, Transfers oder Unterkünfte.','Вы договариваетесь с гидом напрямую. Мы не продаём туры, трансфер или проживание.','ガイドとは直接やり取りしてください。当サービスはツアー・交通・宿泊を販売しません。'],
+  ['Planınızdaki yerler için ruhsatlı rehberler','Licensed guides for the sites in your plan','Lizenzierte Reiseleiter für die Orte Ihres Plans','Лицензированные гиды для мест вашего плана','プランの遺跡の公認ガイド'],
   ['Başka bir şehir seç','Choose another city','Andere Stadt wählen','Выбрать другой город','別の都市を選ぶ'],
   ['Sonuç bulunamadı.','No results found.','Keine Ergebnisse.','Ничего не найдено.','見つかりませんでした。'],
   ['Farklı bir terim dene.','Try a different term.','Versuche einen anderen Begriff.','Попробуйте другой запрос.','別の言葉で検索してください。'],
@@ -6580,6 +6604,7 @@ KURALLAR: Tablo, emoji, kod bloğu ve yatay çizgi kullanma. Uydurma yer, saat y
     const kutu = document.getElementById('planSonucMetin');
     kutu.innerHTML = planMd(planMetni);
     planYerBagla(kutu);
+    document.getElementById('planRehber').style.display = PLAN_REHBER_ACIK && planYerleri.length ? 'block' : 'none';
     document.getElementById('planNot').textContent = P.not;
     document.getElementById('planSonuc').style.display = 'block';
     document.getElementById('planSonuc').scrollIntoView({ behavior: 'smooth' });
@@ -6631,12 +6656,15 @@ function planMd(md) {
 }
 
 // Plandaki ören yeri başlıklarına uygulamadaki sayfasını bağlar
+let planYerleri = []; // son planda geçen ören yerlerinin id'leri (rehber düğmesi için)
 function planYerBagla(kutu) {
   const P = PLAN_YAZI[aktifDil] || PLAN_YAZI.tr;
+  planYerleri = [];
   const kucuk = x => (x || '').toLocaleLowerCase(aktifDil === 'tr' ? 'tr' : undefined);
   const adlar = YERLER.flatMap(y => String(y.isim).split(/[()]|\s[-–—]\s/).map(z => [y.id, kucuk(z.trim())])).filter(a => a[1].length >= 4).sort((a, b) => b[1].length - a[1].length);
   kutu.querySelectorAll('h5').forEach(b => {
     const t = kucuk(b.textContent); const bul = adlar.find(a => t.includes(a[1]));
+    adlar.filter(x => t.includes(x[1])).forEach(x => { if (!planYerleri.includes(String(x[0]))) planYerleri.push(String(x[0])); });
     if (!bul) return;
     const a = document.createElement('a'); a.className = 'pl-yer'; a.textContent = P.rehber;
     a.onclick = () => { turPlanlaKapat(); detayAc(String(bul[0])); };
@@ -6796,9 +6824,19 @@ async function rehberYorumlariniYukle(rehberId) {
 // ── REHBER SİSTEMİ ───────────────────────────────────────────────────────────
 let aktifRehberId = null;
 let aktifOrenYeriIdRehber = null;
+let aktifOrenYerleriRehber = []; // tur planından açılınca plandaki bütün yerler (uzman rozeti için)
 
-function rehberModalAc(orenYeriId) {
+// Tur planındaki yerler için: plandaki herhangi bir yerin uzmanı öne çıkar; yerler tek bölgedeyse o bölgenin rehberleri
+function planRehberBul() {
+  if (!planYerleri.length) return;
+  const bolgeler = [...new Set(planYerleri.map(id => YERLER.find(y => y.id === id)?.bolge).filter(Boolean))];
+  turPlanlaKapat();
+  rehberModalAc(planYerleri[0], { yerler: planYerleri, bolge: bolgeler.length === 1 ? bolgeler[0] : null });
+  document.getElementById('rehberModalAlt').textContent = 'Planınızdaki yerler için ruhsatlı rehberler';
+}
+function rehberModalAc(orenYeriId, secenek) {
   aktifOrenYeriIdRehber = orenYeriId;
+  aktifOrenYerleriRehber = secenek?.yerler || (orenYeriId ? [orenYeriId] : []);
   const y = YERLER.find(x => x.id === orenYeriId);
   if (y) {
     document.getElementById('rehberModalAlt').textContent = `${yerIsim(y)} için sertifikalı rehberler`;
@@ -6813,7 +6851,7 @@ function rehberModalAc(orenYeriId) {
   const ilkTab = document.querySelector('.rehber-tab');
   rehberTabSec('liste', ilkTab);
   document.getElementById('rehberModal').classList.add('acik');
-  rehberlerYukle(y?.bolge);
+  rehberlerYukle(secenek ? secenek.bolge : y?.bolge);
 }
 
 function rehberModalKapat() {
@@ -6855,7 +6893,7 @@ async function rehberlerYukle(bolge) {
       const yorumSayisi = parseInt(r.yorum_sayisi) || 0;
       const tamamlananTur = parseInt(r.tamamlanan_tur) || 0;
       const deneyim = parseInt(r.deneyim_yil) || 0;
-      const uzman = !!(aktifOrenYeriIdRehber && (r.oren_yerleri || []).map(Number).includes(+aktifOrenYeriIdRehber));
+      const uzman = (r.oren_yerleri || []).map(Number).some(id => aktifOrenYerleriRehber.map(Number).includes(id));
       const skor = (uzman ? 1000 : 0) + (puan * 40) + (Math.min(yorumSayisi, 50) * 0.5) + (Math.min(tamamlananTur, 100) * 0.2) + (Math.min(deneyim, 20) * 0.3);
       return { ...r, _skor: skor, _uzman: uzman };
     }).sort((a, b) => b._skor - a._skor);
