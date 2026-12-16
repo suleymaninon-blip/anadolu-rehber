@@ -2046,7 +2046,9 @@ const YERLER = [
 
 
 let aktifDonem=null, aktifBolge=null, aktifMod='donem', zamanYili=-200, aramaSorgusu='';
-let favoriler = new Set();
+// Favoriler yalnız telefonda saklanır (localStorage 'ag_favoriler'), hiçbir yere gönderilmez.
+let favoriler = new Set((() => { try { return (JSON.parse(localStorage.getItem('ag_favoriler')) || []).map(String).filter(n => /^\d+$/.test(n)); } catch (e) { return []; } })());
+function favorileriKaydet() { try { localStorage.setItem('ag_favoriler', JSON.stringify([...favoriler])); } catch (e) {} }
 let aktifSekme = 'kesif';
 const DILLER = ['tr','en','de','ru','ja'];
 const _lang = navigator.language?.toLowerCase() || 'tr';
@@ -3884,8 +3886,10 @@ const yilGoster = y => y < 0 ? yilYaz(y, 'MÖ') : yilYaz(y, 'MS');
 
 function favoriToggle(id, e) {
   e.stopPropagation();
+  id = String(id);
   if (favoriler.has(id)) favoriler.delete(id);
   else favoriler.add(id);
+  favorileriKaydet();
   favoriGuncelle();
   kartlarGoster();
   if (aktifSekme === 'favori') favoriEkraniGoster();
@@ -3905,6 +3909,7 @@ function _navAktifYap(id) {
 function favoriGuncelle() {
   const sayi = favoriler.size;
   const el = document.getElementById('favSayac');
+  if (!el) return;
   el.textContent = sayi;
   el.classList.toggle('gorsel', sayi > 0);
   const svg = document.getElementById('navFavSvg');
@@ -7792,6 +7797,7 @@ function srAudioInit() {
 }
 // <audio id="srAudio"> bu betikten sonra geliyor: sayfa hazır olunca bağla (yoksa "yükleniyor" ve süre hiç güncellenmiyordu)
 if (document.getElementById('srAudio')) srAudioInit(); else document.addEventListener('DOMContentLoaded', srAudioInit);
+if (document.getElementById('favSayac')) favoriGuncelle(); else document.addEventListener('DOMContentLoaded', favoriGuncelle);
 
 /* ====================================================================
    TELEFON SESİYLE ANLATIM (14 Aralık 2026) — ücretsiz, Web Speech API
