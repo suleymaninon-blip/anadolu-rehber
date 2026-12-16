@@ -88,7 +88,7 @@ Film künyesi (açıklamaya eklenecek): kullanılan her fotoğrafın sahibi + CC
 ## Durum (16 Aralık 2026 akşamı)
 
 - Klipler geldi (Gemini, 1280×720, 10 sn): sahne 1 = video_5, 2 = video_4, 3 = video_3, 4 = video_2, 5 = video_1, 6 = gemini_generated_video.
-- **Sahne 4 yeniden yapılmalı:** Gemini ~1 sn sonra başka çekime geçiyor ve haçlı taşlar (haçkar) uyduruyor. Selçuklu mezarlığında yanlış.
+- **Sahne 4:** Gemini iki denemede de ~1–2 sn sonra başka çekime geçip haçlı taşlar (haçkar) uydurdu (Selçuklu mezarlığında yanlış). Bu yüzden yapay zekâsız yapıldı: `kb.py` gerçek fotoğrafı (Ahlat_Gravestones_0662, 2000 px) yavaş kaydırma + yakınlaşma ve gezinen sıcak ışıkla canlandırır; ortam sesi Gemini klibinden.
 - Sahne 6: gerçek fotoğraftaki sokak lambası, elektrik direkleri ve modern evler görünüyor (fotoğrafta da var).
 - Seslendirme EN + TR üretildi (ElevenLabs, eleven_multilingual_v2; EN Daniel - Steady Broadcaster, TR Şükrü Terzi): `ses/`. EN 3. ve 5. cümle süreye sığsın diye kısaltıldı. EN 1,03 tempo.
 - Taslak kurgu `kurgu.py <dil> <tempo>`: 6 × 9,53 sn + 0,6 sn geçiş + marka kartı (geçici: Side filminin son 6,4 sn'si), geçici müzik `assets/muzik/sinema.mp3`. ~−20,5 LUFS.

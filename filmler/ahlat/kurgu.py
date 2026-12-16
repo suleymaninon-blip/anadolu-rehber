@@ -1,13 +1,13 @@
 import subprocess,sys
 U='/root/.claude/uploads/9f27b53d-87e9-5223-be32-d7934113bcd5/'
 K=[U+'9d8f3bd3-gemini_generated_video_1.mp4']  # placeholder
-SIRA=['da87b87a-gemini_generated_video_5.mp4','bfa3a512-gemini_generated_video_4.mp4','1795a4a5-gemini_generated_video_3.mp4','c8850e0e-gemini_generated_video_2.mp4','9d8f3bd3-gemini_generated_video_1.mp4','696ced42-gemini_generated_video.mp4']
+SIRA=['da87b87a-gemini_generated_video_5.mp4','bfa3a512-gemini_generated_video_4.mp4','1795a4a5-gemini_generated_video_3.mp4','/tmp/claude-0/s/229094107549/scratchpad/ahlat/sahne4.mp4','9d8f3bd3-gemini_generated_video_1.mp4','696ced42-gemini_generated_video.mp4']
 A='/tmp/claude-0/s/229094107549/scratchpad/ahlat/'
 L=9.53; X=0.6
 dil=sys.argv[1]; tempo=float(sys.argv[2])
 inp=[]; f=[]
 for i,s in enumerate(SIRA):
-    inp+=['-ss','0.25','-t',str(L),'-i',U+s]
+    inp+=['-ss','0.25','-t',str(L),'-i',s if s.startswith('/') else U+s]
     f.append(f'[{i}:v]scale=1280:720,fps=24,format=yuv420p,setsar=1[v{i}]')
     f.append(f'[{i}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.35[a{i}]')
 inp+=['-ss',str(59.917-6.4),'-t','6.4','-i','/home/user/anadolu-rehber/assets/film/side-en.mp4']
