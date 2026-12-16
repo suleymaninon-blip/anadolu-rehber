@@ -141,7 +141,7 @@ Uygulama (`uygulama.html`, 13 Aralık 2026): 5 dil `tr | en | de | ru | ja`. Dil
 - **Modals** (e.g., `.unlu-modal`, `.rehber-modal`): fixed overlay, fade via `opacity` + `pointer-events`.
 - **Cards** (`.kart`): rendered by `kartHtml()` and inserted via `innerHTML` in `kartlarGoster()`.
 - **Filtering**: `getFiltreli()` applies `aktifDonem`, `aktifBolge`, `zamanYili`, and `aramaSorgusu` against `YERLER`.
-- **Favourites**: stored in a `Set` called `favoriler` and persisted to `localStorage`.
+- **Favourites**: stored in a `Set` called `favoriler` (YERLER ids are STRINGS, e.g. `'1'`) and persisted to `localStorage.ag_favoriler` (16 Aralık 2026; before that they were lost on reload).
 
 ## Adding or editing historical sites
 
