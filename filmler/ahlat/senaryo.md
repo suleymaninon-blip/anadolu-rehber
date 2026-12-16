@@ -67,9 +67,20 @@ Genel kural: her klip 16:9, 8 sn, sinematik, yazı/logo/filigran YOK, modern nes
 
 ## Gerçek fotoğraflar (Wikimedia Commons, künye zorunlu)
 
-- F1: Ahlat Gravestones 8597.jpg — Dosseman, CC BY-SA 4.0
-- F2: Ancient tombstones in the historical cemetery of Selcuk Turks from 12th century, in the town of Ahlat, Turkey.jpg — Mehmetkrckrc, CC BY-SA 4.0
-- F3: Ahlat, tomba dell'emiro ali, 1306, 04 rilievo sufi.jpg — Francesco Bini, CC BY-SA 4.0
-- F4: Ahlat Kümbet 0622.jpg (Ulu Kümbet) — Dosseman, CC BY-SA 4.0
-- Yedek: Ahlat Kümbet 0705.jpg (Emir Bayındır) — Dosseman, CC BY-SA 4.0
-(Daha yüksek çözünürlüklü seçenekler Commons'ta aranıyor; değişirse bu liste güncellenir.)
+Her bağlantıyı açın, fotoğrafın altındaki "Download / İndir" düğmesinden **Original file / Özgün dosya** seçin (en yüksek çözünürlük) ve Gemini'ye o dosyayı yükleyin.
+
+**F1 · Sahne 2: mezar taşı sıraları** (seçilen: taşlar orman gibi, derinlik var)
+https://commons.wikimedia.org/wiki/File:Ahlat_Gravestones_0633.jpg — Dosseman, CC BY-SA 4.0
+Yedek (6720×4480, çok yüksek çözünürlük): https://commons.wikimedia.org/wiki/File:Ahlat,_cimitero_selgiuchide,_01.jpg — Francesco Bini, CC BY-SA 4.0 (02–06 numaralıları da aynı mezarlık; en beğendiğinizi seçin)
+
+**F2 · Sahne 4: oymalı taş yakın** (seçilen: üç taş, oymalar net, gök mavi)
+https://commons.wikimedia.org/wiki/File:Ahlat_Gravestones_0662.jpg — Dosseman, CC BY-SA 4.0
+Yedek: https://commons.wikimedia.org/wiki/File:Ahlat,_tomba_dell%27emiro_ali,_1306,_03_rilievo_sufi.jpg — Francesco Bini, CC BY-SA 4.0
+
+**F4 · Sahne 6: Ulu Kümbet, gün batımı**
+https://commons.wikimedia.org/wiki/File:Ahlat,_mausoleo_di_usta_sagirt_(tomba_grande),_1190_ca._01.jpg — Francesco Bini, CC BY-SA 4.0 (6720×4480)
+Yedek: https://commons.wikimedia.org/wiki/File:Ahlat_K%C3%BCmbet_0622.jpg — Dosseman, CC BY-SA 4.0
+
+Fotoğraf gündüz çekilmişse istemin sonuna şunu ekleyin: "Gradually shift the light to a warm golden sunset, keep the building exactly as it is."
+
+Film künyesi (açıklamaya eklenecek): kullanılan her fotoğrafın sahibi + CC BY-SA 4.0.
