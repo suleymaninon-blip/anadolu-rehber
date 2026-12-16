@@ -22,9 +22,9 @@ Bütün iddialar yer sayfasındaki kaynaklı bilgilerden (yerler/icerik/ahlat-se
 
 1. On the shore of Lake Van stands a forest that never grows. Its trees are made of stone.
 2. Thousands of tombstones, some twice the height of a man, carved between the twelfth and sixteenth centuries.
-3. Masons cut them from Ahlat stone: soft when it leaves the quarry, hardening in the open air. Around five hundred still carry their makers' names.
+3. Masons cut them from Ahlat stone, soft in the quarry, hard in the open air. Around five hundred still carry their makers' names.
 4. Read them closely. A judge. A wrestler. A physician. An accountant. A whole city, remembered by its trades.
-5. Just north of here, at Malazgirt in 1071, a battle opened Anatolia to the Seljuks. Ahlat grew so great that people called it the Dome of Islam.
+5. Near here, at Malazgirt in 1071, a battle opened Anatolia to the Seljuks. Ahlat grew so great it was called the Dome of Islam.
 6. The city is gone. The stones remain, still telling us who they were. Ahlat. Türkiye.
 
 ### Türkçe
@@ -84,3 +84,11 @@ Yedek: https://commons.wikimedia.org/wiki/File:Ahlat_K%C3%BCmbet_0622.jpg — Do
 Fotoğraf gündüz çekilmişse istemin sonuna şunu ekleyin: "Gradually shift the light to a warm golden sunset, keep the building exactly as it is."
 
 Film künyesi (açıklamaya eklenecek): kullanılan her fotoğrafın sahibi + CC BY-SA 4.0.
+
+## Durum (16 Aralık 2026 akşamı)
+
+- Klipler geldi (Gemini, 1280×720, 10 sn): sahne 1 = video_5, 2 = video_4, 3 = video_3, 4 = video_2, 5 = video_1, 6 = gemini_generated_video.
+- **Sahne 4 yeniden yapılmalı:** Gemini ~1 sn sonra başka çekime geçiyor ve haçlı taşlar (haçkar) uyduruyor. Selçuklu mezarlığında yanlış.
+- Sahne 6: gerçek fotoğraftaki sokak lambası, elektrik direkleri ve modern evler görünüyor (fotoğrafta da var).
+- Seslendirme EN + TR üretildi (ElevenLabs, eleven_multilingual_v2; EN Daniel - Steady Broadcaster, TR Şükrü Terzi): `ses/`. EN 3. ve 5. cümle süreye sığsın diye kısaltıldı. EN 1,03 tempo.
+- Taslak kurgu `kurgu.py <dil> <tempo>`: 6 × 9,53 sn + 0,6 sn geçiş + marka kartı (geçici: Side filminin son 6,4 sn'si), geçici müzik `assets/muzik/sinema.mp3`. ~−20,5 LUFS.
