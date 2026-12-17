@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/ikon-192.png" type="image/png">
+<link rel="manifest" href="/manifest.webmanifest">
+<title>Bülten — Anatolia Guides</title>
+<meta name="description" content="Anatolia Guides bülteni: her ay bir antik kent, bir mimari detay ve bir kadim hikâye.">
+<link rel="canonical" href="https://anatoliaguides.com/bulten/">
+<meta property="og:title" content="Newsletter — Anatolia Guides">
+<meta property="og:description" content="Anatolia Guides bülteni: her ay bir antik kent, bir mimari detay ve bir kadim hikâye.">
+<meta property="og:image" content="https://anatoliaguides.com/assets/og-anasayfa.jpg">
+<link href="/assets/fonts/fonts.css" rel="stylesheet">
+<style>
+/* Anatolia Guides bülteni (ayda bir, yalnız sitede; e-posta ile gönderilmez, abone toplanmaz).
+   Yeni sayı: bulten/YYYY-AA/ klasörünü bir önceki sayıdan kopyala, metni değiştir, bulten/index.html listesine ve sitemap'e ekle.
+   TR asıl, EN çevirisi; DE/RU/JA'da EN gösterilir. Bilgiler yalnız yer sayfalarındaki kaynaklı içerikten. */
+
+
+:root{--bg:#FAF8F4;--sand:#F1ECE2;--ink:#2B2722;--terra:#87652C;--bronze:#A8803F;--stone:#6B6860;--line:rgba(28,30,27,.12);color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:var(--terra)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.nav{border-bottom:1px solid var(--line);background:rgba(250,248,244,.94)}
+.nav .in{max-width:900px;margin:0 auto;padding:0 max(5vw,16px);height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;line-height:1}
+.mark b{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600}.mark i{font-weight:400}
+.mark small{font-size:9px;letter-spacing:.26em;color:var(--stone);margin-top:3px}
+.navr{display:flex;align-items:center;gap:14px;font-size:14px}
+.navr a{text-decoration:none;color:var(--stone)}
+.navr select{min-height:40px;border:1px solid var(--line);border-radius:20px;background:#fff;padding:0 10px;font:inherit;font-size:14px}
+main{max-width:900px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 80px}
+.kick{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);font-weight:600;margin:0 0 12px}
+h1{font-size:clamp(36px,5vw,56px)}
+.date{color:var(--stone);font-size:14px;margin:12px 0 28px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:0 0 28px}
+.box p{margin:4px 0}
+h2{font-size:28px;margin:36px 0 10px}
+h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:22px;margin:24px 0 8px}
+p,li{color:#2c2e2a}
+ul{padding-left:20px}
+li{margin:6px 0}
+.note{font-size:14px;color:var(--stone);border-top:1px solid var(--line);margin-top:40px;padding-top:18px}
+article[hidden]{display:none}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--stone)}
+footer .in{max-width:900px;margin:0 auto;padding:0 max(5vw,16px)}
+
+.lead{font-size:19px;color:#3a3832;margin:0 0 8px}
+.bol{margin:44px 0 0;padding-top:36px;border-top:1px solid var(--line)}
+.bol:first-of-type{border-top:0;padding-top:8px}
+figure{margin:18px 0 18px}
+figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;background:var(--sand);display:block}
+figcaption{font-size:12px;color:var(--stone);margin-top:6px}
+blockquote{margin:18px 0;padding:4px 0 4px 18px;border-left:3px solid var(--bronze);font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-style:italic;color:var(--ink)}
+blockquote cite{display:block;font:13px "Plus Jakarta Sans",sans-serif;color:var(--stone);font-style:normal;margin-top:4px}
+.devam{display:inline-block;margin-top:6px;font-weight:600;text-decoration:none}
+.devam:hover{text-decoration:underline}
+.ipucu{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;margin:16px 0 0}
+.kunye{font-size:12px;color:var(--stone)}
+
+.sayilar{list-style:none;padding:0;margin:8px 0 0}
+.sayilar a{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;color:var(--ink)}
+.sayilar a:hover{border-color:var(--bronze)}
+.sayilar span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);font-weight:600}
+.sayilar b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;font-weight:600;margin:6px 0 4px}
+.sayilar i{font-style:normal;color:var(--stone);font-size:14px}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <a class="mark" href="/" style="flex-direction:row;align-items:center;gap:10px"><svg viewBox="8 12 104 98" width="34" height="34" aria-hidden="true" style="flex:none"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M24 106 V78 C24 52 40 30 60 17 C80 30 96 52 96 78 V106" stroke-width="7"/><path d="M38 106 V81 C38 62 48 48 60 39 C72 48 82 62 82 81 V106" stroke-width="2.6"/><path d="M12 74 H108" stroke-width="2.6"/><path d="M12 106 H108" stroke-width="2.6"/></g></svg><span style="display:flex;flex-direction:column;line-height:1"><b>Anatolia<i>Guides</i></b><small>ANATOLIAGUIDES.COM</small></span></a>
+  <div class="navr">
+    <a href="/" id="home">← Ana sayfa</a>
+    <select id="lang" aria-label="Dil / Language"><option value="tr">TR</option><option value="en">EN</option></select>
+  </div>
+</div></header>
+
+<main>
+<article lang="tr" id="tr">
+  <p class="kick">Bülten</p>
+  <h1>Anadolu'dan bir mektup, ayda bir</h1>
+  <p class="date">Her ay bir antik kent, bir mimari detay ve bir kadim hikâye. Abonelik yok, e-posta istemiyoruz: yeni sayı her ay burada yayımlanır.</p>
+  <ul class="sayilar">
+    <li><a href="/bulten/2026-12/"><span>Sayı 1 · Aralık 2026</span><b>Bir aziz, bir kemer, bir düğüm</b><i>Myra ve Aziz Nikolaos · Aslanlı Kapı'nın kemeri · Gordion Düğümü</i></a></li>
+  </ul>
+</article>
+
+<article lang="en" id="en" hidden>
+  <p class="kick">Newsletter</p>
+  <h1>A letter from Anatolia, once a month</h1>
+  <p class="date">Every month: one ancient city, one architectural detail, one enduring story. No sign-up and no email address needed: each new issue is published here.</p>
+  <ul class="sayilar">
+    <li><a href="/bulten/2026-12/"><span>Issue 1 · December 2026</span><b>A saint, an arch, a knot</b><i>Myra and St Nicholas · The arch of the Lion Gate · The Gordian Knot</i></a></li>
+  </ul>
+</article>
+</main>
+
+<footer><div class="in">© Anatolia Guides · <a href="/">anatoliaguides.com</a></div></footer>
+
+<script>
+(function(){
+  var get=function(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+  var q=new URLSearchParams(location.search).get('lang');
+  var l=q||get('ag_lang')||((navigator.language||'').toLowerCase().indexOf('tr')===0?'tr':'en');
+  function set(x){
+    var tr=x==='tr';
+    document.getElementById('tr').hidden=!tr; document.getElementById('en').hidden=tr;
+    document.documentElement.lang=tr?'tr':'en';
+    document.getElementById('home').textContent=tr?'← Ana sayfa':'← Home';
+    document.title=tr?'Bülten'+' — Anatolia Guides':'Newsletter'+' — Anatolia Guides';
+    document.getElementById('lang').value=tr?'tr':'en';
+  }
+  set(l);
+  document.getElementById('lang').addEventListener('change',function(e){set(e.target.value);try{localStorage.setItem('ag_lang',JSON.stringify(e.target.value))}catch(_){}});
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a63f5991f7b44a5184003de9f7000e9e"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
