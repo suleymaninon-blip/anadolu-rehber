@@ -196,7 +196,7 @@ def main():
 
 def sitemap():
     built = sorted(p.stem for p in (HERE / "icerik").glob("*.json"))
-    rows = [f"<url><loc>{BASE}/</loc></url>", f"<url><loc>{BASE}/muzekart/</loc></url>", f"<url><loc>{BASE}/rota/</loc></url>", f"<url><loc>{BASE}/rehber-ol/</loc></url>", f"<url><loc>{BASE}/gizlilik/</loc></url>"]
+    rows = [f"<url><loc>{BASE}/</loc></url>", f"<url><loc>{BASE}/muzekart/</loc></url>", f"<url><loc>{BASE}/rota/</loc></url>", f"<url><loc>{BASE}/rehber-ol/</loc></url>", f"<url><loc>{BASE}/gizlilik/</loc></url>"] + [f"<url><loc>{BASE}/bulten/{d}</loc></url>" for d in [""] + sorted(x.name + "/" for x in (HERE.parent / "bulten").iterdir() if x.is_dir())]
     for slug in built:
         avail = langs_of(slug)
         for lang in avail:
