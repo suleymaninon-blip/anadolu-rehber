@@ -313,6 +313,45 @@ def sesli_metin():
         (OUT / "assets" / "sesli" / f"{l}.json").write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("assets/sesli/*.json:", {l: len(o) for l, o in out.items()})
 
+def yerel_lezzet():
+    """Mobil uygulama için ören yerine özgü, kaynaklı yerel lezzetler (yerler/lezzet/, 18 Aralık 2026).
+    assets/lezzet/<dil>.json: {YERLER id: {b: başlık, k: "ilce"|"il", l: [[emoji, ad, açıklama, mekân türü, [[kaynak, url]], coğrafi işaret]]}}.
+    TR/EN araştırma dosyalarından (arastirma/*.json), DE/RU/JA ceviri/<dil>.json'dan (slug → [[ad, açıklama, mekân türü]], aynı sıra)."""
+    kok = HERE / "lezzet"
+    kayit = []
+    for f in sorted((kok / "arastirma").glob("*.json")):
+        kayit += json.loads(f.read_text(encoding="utf-8"))
+    if not kayit:
+        return
+    cev = {}
+    for l in ("de", "ru", "ja"):
+        f = kok / "ceviri" / f"{l}.json"
+        cev[l] = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    out = {l: {} for l in LANGS}
+    for k in kayit:
+        ym = [y for y in k.get("yemekler", []) if y.get("kaynak")]
+        if not ym:
+            continue
+        yer = k["ilce"] if k.get("kapsam") == "ilce" and k.get("ilce") else ""
+        bas = f"{yer} · {k['il']}" if yer and yer != k["il"] else k["il"]
+        for l in LANGS:
+            sat = []
+            for i, y in enumerate(ym):
+                kay = [[x["ad"], x["url"]] for x in y["kaynak"]]
+                if l == "tr":
+                    t = [y["tr"], y["aciklama_tr"], y.get("yerTuru_tr", "")]
+                elif l == "en":
+                    t = [y["en"], y["aciklama_en"], y.get("yerTuru_en", "")]
+                else:
+                    c = cev[l].get(k["slug"])
+                    t = c[i] if c and i < len(c) else [y["en"], y["aciklama_en"], y.get("yerTuru_en", "")]
+                sat.append([y.get("emoji", "🍽️"), *t, kay, bool(y.get("cografiIsaret"))])
+            out[l][str(k["id"])] = {"b": bas, "k": "ilce" if yer else "il", "l": sat}
+    (OUT / "assets" / "lezzet").mkdir(parents=True, exist_ok=True)
+    for l, o in out.items():
+        (OUT / "assets" / "lezzet" / f"{l}.json").write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print("assets/lezzet/*.json:", {l: len(o) for l, o in out.items()})
+
 if __name__ == "__main__":
     rc = main()
     nokta_duraklar()
@@ -320,6 +359,7 @@ if __name__ == "__main__":
     uygulama_icerik()
     efsane_listesi()
     sesli_metin()
+    yerel_lezzet()
     if YAYINDA:
         sitemap()
     import subprocess

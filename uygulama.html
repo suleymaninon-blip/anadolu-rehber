@@ -685,6 +685,11 @@
   .lezzet-emoji { font-size: 24px; margin-bottom: 8px; }
   .lezzet-isim { font-family: var(--font-display); font-size: 12.5px; font-weight: 700; color: var(--ink); margin-bottom: 4px; line-height: 1.3; }
   .lezzet-aciklama { font-size: 11.5px; color: var(--muted); line-height: 1.5; }
+  .lezzet-kart { display: flex; flex-direction: column; }
+  .lezzet-tur { font-size: 11px; color: var(--bronze); font-weight: 600; margin-top: 6px; }
+  .lezzet-kaynak { font-size: 10px; color: var(--muted); margin-top: auto; padding-top: 8px; line-height: 1.4; }
+  .lezzet-kaynak a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+  .lezzet-ci { color: #87652C; font-weight: 600; }
   .lezzet-bolge-baslik { font-size: 13px; color: var(--bronze); font-weight: 600; margin-bottom: 3px; }
   .lezzet-bolge-alt { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
   .lezzet-ai-btn {
@@ -5360,21 +5365,59 @@ function sinemaKapat() {
 // ── LEZZETLER FONKSİYONLARI ──────────────────────────────────────────────────
 let aktifLezzetBolge = null;
 
-function lezzetlerGoster(yerId) {
+// Yerel lezzetler (18 Aralık 2026): ören yerine özgü, kaynaklı liste assets/lezzet/<dil>.json
+// (derle.py yerel_lezzet(), kaynak yerler/lezzet/). Yoksa eski bölge listesi (LEZZETLER) gösterilir.
+const YEREL_LEZZET = {};
+const LEZZET_YAZI = {
+  tr: { alt: 'Bu yöreyle tanınan lezzetler', il: 'Bu ilin bilinen lezzetleri', kaynak: 'Kaynak', ci: 'Coğrafi işaretli' },
+  en: { alt: 'Dishes this area is known for', il: 'Dishes this province is known for', kaynak: 'Source', ci: 'Geographical indication' },
+  de: { alt: 'Wofür die Gegend bekannt ist', il: 'Wofür die Provinz bekannt ist', kaynak: 'Quelle', ci: 'Geografische Angabe' },
+  ru: { alt: 'Чем славится эта местность', il: 'Чем славится эта провинция', kaynak: 'Источник', ci: 'Географическое указание' },
+  ja: { alt: 'この地域の名物', il: 'この県の名物', kaynak: '出典', ci: '地理的表示' },
+};
+async function yerelLezzetYukle(dil) {
+  if (YEREL_LEZZET[dil] !== undefined) return YEREL_LEZZET[dil];
+  try { const r = await fetch(`/assets/lezzet/${dil}.json`); YEREL_LEZZET[dil] = r.ok ? await r.json() : null; }
+  catch (e) { YEREL_LEZZET[dil] = null; }
+  return YEREL_LEZZET[dil];
+}
+const lzEsc = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+let aktifYerelLezzet = null;
+
+async function lezzetlerGoster(yerId) {
   const yer = YERLER.find(y => y.id === yerId);
   if (!yer) return;
-  const bolge = yer.bolge;
-  aktifLezzetBolge = bolge;
-  const data = LEZZETLER[bolge];
+  aktifLezzetBolge = yer.bolge;
+  aktifYerelLezzet = null;
   const bolum = document.getElementById('lezzetlerBolum');
-  if (!data) { bolum.style.display = 'none'; return; }
-  bolum.style.display = 'block';
-  document.getElementById('lezzetBolgeBaslik').textContent = data.baslik;
-  document.getElementById('lezzetBolgeAlt').textContent = data.aciklama;
   document.getElementById('lezzetAiCevap').style.display = 'none';
   document.getElementById('lezzetAiBtn').disabled = false;
   document.getElementById('lezzetAiBtn').textContent = '✨ Bu Bölgenin Mutfağını Keşfet';
   const kaydirici = document.getElementById('lezzetKaydirici');
+  const veri = await yerelLezzetYukle(aktifDil) || await yerelLezzetYukle('en');
+  if (aktifOrenYeriId && aktifOrenYeriId !== yerId) return; // bu arada başka yer açıldı
+  const yl = veri && veri[yerId];
+  if (yl && yl.l && yl.l.length) {
+    aktifYerelLezzet = yl;
+    const Y = LEZZET_YAZI[aktifDil] || LEZZET_YAZI.en;
+    bolum.style.display = 'block';
+    document.getElementById('lezzetBolgeBaslik').textContent = yl.b;
+    document.getElementById('lezzetBolgeAlt').textContent = yl.k === 'il' ? Y.il : Y.alt;
+    kaydirici.innerHTML = yl.l.map(([emoji, ad, aciklama, tur, kaynak, ci]) => `
+    <div class="lezzet-kart ceviri-yok">
+      <div class="lezzet-emoji">${lzEsc(emoji)}</div>
+      <div class="lezzet-isim">${lzEsc(ad)}</div>
+      <div class="lezzet-aciklama">${lzEsc(aciklama)}</div>
+      ${tur ? `<div class="lezzet-tur">${lzEsc(tur)}</div>` : ''}
+      <div class="lezzet-kaynak">${ci ? `<span class="lezzet-ci">${Y.ci}</span> · ` : ''}${(kaynak || []).slice(0, 2).map(([ad2, url]) => `<a href="${lzEsc(url)}" target="_blank" rel="noopener">${Y.kaynak}: ${lzEsc(ad2)}</a>`).join(' · ')}</div>
+    </div>`).join('');
+    return;
+  }
+  const data = LEZZETLER[yer.bolge];
+  if (!data) { bolum.style.display = 'none'; return; }
+  bolum.style.display = 'block';
+  document.getElementById('lezzetBolgeBaslik').textContent = data.baslik;
+  document.getElementById('lezzetBolgeAlt').textContent = data.aciklama;
   kaydirici.innerHTML = data.lezzetler.map(l => `
     <div class="lezzet-kart">
       <div class="lezzet-emoji">${l.emoji}</div>
@@ -5392,8 +5435,7 @@ const LEZZET_AI_NOT = {
 };
 
 async function lezzetAiSor() {
-  const data = LEZZETLER[aktifLezzetBolge];
-  if (!data) return;
+  const data = LEZZETLER[aktifLezzetBolge] || { baslik: '' };
   const btn = document.getElementById('lezzetAiBtn');
   const cevapEl = document.getElementById('lezzetAiCevap');
   btn.disabled = true;
@@ -5402,13 +5444,14 @@ async function lezzetAiSor() {
   const yer = YERLER.find(y => y.id === aktifOrenYeriId);
   const yerIsmi = yer ? yerIsim(yer) : '';
   const dilAdi = { tr: 'Türkçe', en: 'English', de: 'Deutsch', ru: 'на русском', ja: '日本語' }[aktifDil] || 'Türkçe';
-  const sehir = yer ? yer.sehir : '';
-  const bilinen = (data.lezzetler || []).map(l => l.isim).join(', ');
+  const sehir = aktifYerelLezzet ? aktifYerelLezzet.b : (yer ? yer.sehir : '');
+  // Yerel liste varsa yalnız ona dayan (bölge listesi Karacasu'ya midye önermişti)
+  const bilinen = aktifYerelLezzet ? aktifYerelLezzet.l.map(l => l[1]).join(', ') : '';
   // Mekân adı ve uydurma yemek yazmasın (18 Aralık 2026: "Etli Einkara", "Dede Korkut" gibi uydurmalar çıktı)
-  const prompt = `Sen bir gastronomi uzmanısın. ${data.baslik} (${sehir}${yerIsmi ? ', ' + yerIsmi + ' yakını' : ''}) için turiste kısa bir yemek rehberi yaz. Yanıtını ${dilAdi} dilinde ver.
+  const prompt = `Sen bir gastronomi uzmanısın. ${aktifYerelLezzet ? '' : data.baslik + ' '}(${sehir}${yerIsmi ? ', ' + yerIsmi + ' yakını' : ''}) için turiste kısa bir yemek rehberi yaz. Yanıtını ${dilAdi} dilinde ver.
 
 Kurallar:
-- YALNIZCA gerçekten var olan, bu şehir ya da bölgeyle tanınan yemekleri yaz. Emin olmadığın yemeği yazma. Bölgenin bilinen yemeklerinden bazıları: ${bilinen}.
+${bilinen ? `- YALNIZCA şu kaynaklı yerel listedeki yemekleri öner, listede olmayan yemek ekleme: ${bilinen}.` : '- YALNIZCA gerçekten var olan, bu şehirle tanınan yemekleri yaz. Emin olmadığın yemeği yazma. Başka şehrin ya da kıyının yemeğini (ör. iç bölgede deniz ürünü) yazma.'}
 - Lokanta, kafe ya da dükkân ADI VERME; "nerede" sorusuna yalnız mekân türüyle cevap ver (ör. "kebapçılarda", "esnaf lokantalarında", "fırınlarda").
 - Fiyat, adres, açılış saati yazma.
 
