@@ -5409,7 +5409,7 @@ async function lezzetlerGoster(yerId) {
       <div class="lezzet-isim">${lzEsc(ad)}</div>
       <div class="lezzet-aciklama">${lzEsc(aciklama)}</div>
       ${tur ? `<div class="lezzet-tur">${lzEsc(tur)}</div>` : ''}
-      <div class="lezzet-kaynak">${ci ? `<span class="lezzet-ci">${Y.ci}</span> · ` : ''}${(kaynak || []).slice(0, 2).map(([ad2, url]) => `<a href="${lzEsc(url)}" target="_blank" rel="noopener">${Y.kaynak}: ${lzEsc(ad2)}</a>`).join(' · ')}</div>
+      <div class="lezzet-kaynak">${ci ? `<span class="lezzet-ci">${Y.ci}</span> · ` : ''}${(kaynak || []).slice(0, 1).map(([ad2, url]) => `<a href="${lzEsc(url)}" target="_blank" rel="noopener">${Y.kaynak}: ${lzEsc(String(ad2).split(/[:(]/)[0].trim())}</a>`).join('')}</div>
     </div>`).join('');
     return;
   }
@@ -5448,7 +5448,7 @@ async function lezzetAiSor() {
   // Yerel liste varsa yalnız ona dayan (bölge listesi Karacasu'ya midye önermişti)
   const bilinen = aktifYerelLezzet ? aktifYerelLezzet.l.map(l => l[1]).join(', ') : '';
   // Mekân adı ve uydurma yemek yazmasın (18 Aralık 2026: "Etli Einkara", "Dede Korkut" gibi uydurmalar çıktı)
-  const prompt = `Sen bir gastronomi uzmanısın. ${aktifYerelLezzet ? '' : data.baslik + ' '}(${sehir}${yerIsmi ? ', ' + yerIsmi + ' yakını' : ''}) için turiste kısa bir yemek rehberi yaz. Yanıtını ${dilAdi} dilinde ver.
+  const prompt = `Sen bir gastronomi uzmanısın. ${aktifYerelLezzet ? sehir + ' yöresi' : data.baslik + ' (' + sehir + ')'}${yerIsmi ? ' (' + yerIsmi + ' yakını)' : ''} için turiste kısa bir yemek rehberi yaz. Yanıtını ${dilAdi} dilinde ver.
 
 Kurallar:
 ${bilinen ? `- YALNIZCA şu kaynaklı yerel listedeki yemekleri öner, listede olmayan yemek ekleme: ${bilinen}.` : '- YALNIZCA gerçekten var olan, bu şehirle tanınan yemekleri yaz. Emin olmadığın yemeği yazma. Başka şehrin ya da kıyının yemeğini (ör. iç bölgede deniz ürünü) yazma.'}
