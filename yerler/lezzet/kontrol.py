@@ -20,7 +20,8 @@ for f in sorted((K / "arastirma").glob("*.json")):
             if not y.get("kaynak"): hata.append(f"{i}: '{y.get('tr')}' kaynaksız")
             for x in y.get("kaynak", []):
                 if not str(x.get("url", "")).startswith("http") or not x.get("ad"): hata.append(f"{i}: '{y.get('tr')}' kaynak bozuk")
-            if any(d in (y.get("tr", "") + " " + y.get("aciklama_tr", "")).lower() for d in DENIZ):
+            metin = (y.get("tr", "") + " " + y.get("aciklama_tr", "")).lower().replace("balıkesir", "")
+            if any(d in metin for d in DENIZ):
                 uyari.append(f"{i} {k.get('slug')}: deniz ürünü? '{y.get('tr')}' (kıyıda değilse sil)")
 eksik = [f"{i} {y['slug']}" for i, y in yerler.items() if i not in gor]
 print(f"{len(gor)}/{len(yerler)} yer · hata {len(hata)} · uyarı {len(uyari)}")
