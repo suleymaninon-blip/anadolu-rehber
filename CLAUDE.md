@@ -157,6 +157,7 @@ The project owner writes in Turkish; answer in Turkish. They are not a developer
 
 - Domain: anatoliaguides.com on GitHub Pages via `CNAME`; DNS at Natro (4 A records 185.199.108–111.153, `www` CNAME → `suleymaninon-blip.github.io`). anatoliaguides.com.tr forwards to .com. Current launch state: see "Güncel yapılacaklar" at the end of this file.
 - Supabase project `vdtfjxyktzbuyyvwbufl` is on the free plan and pauses after ~1 week of inactivity; `.github/workflows/supabase-keepalive.yml` pings it every 3 days. If requests still fail, ask the owner to resume it in the dashboard.
+- GitHub Pages derlemesi GitHub'ın kendi ağ hatasıyla düşerse (Checkout adımında "Failed to connect to github.com"; 18 Aralık 2026'da oldu) bu oturum derlemeyi yeniden başlatamaz (rerun ve pages/builds 403). Sahibi Actions → Re-run failed jobs yapar ya da main'e anlamlı yeni bir commit yeni derleme başlatır.
 - Claude chats in the owner's app (claude.ai/chat links) cannot be read from a Code session; ask the owner to paste the relevant part or share a Claude Docs link instead.
 
 Older open items (from 5 Dec 2026, not re-checked since — verify before working on them): EN/DE/RU translations of the efsaneler and ünlü kişiler in the app; ~40 missing ünlü portraits; static Dönem Penceresi texts (7 dönem × 4 dil) and rate limits in the `tur-planlayici` / `generate-period-portrait` Edge Functions (their code is not in this repo). The owner also mentioned the "Stoa yönetim merkezi" from the Stoikos project (separate repo `stoikos-app`; add it with `add_repo` to read it).
